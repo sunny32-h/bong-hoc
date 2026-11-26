@@ -1,0 +1,267 @@
+{
+  "id": "de-a1-u04",
+  "course": "de",
+  "level": "A1",
+  "order": 4,
+  "title": "Dinge & Wohnung",
+  "title_vi": "Đồ vật và nhà ở",
+  "can_do_vi": [
+    "Tôi có thể gọi tên đồ vật trong nhà, kèm đúng der/die/das.",
+    "Tôi có thể nói một thứ gì đó mới, cũ, to, nhỏ, đẹp.",
+    "Tôi có thể nói ở đây không có cái gì (kein/keine)."
+  ],
+  "vocab": [
+    { "id": "de-a1-u04-v01", "lemma": "Tisch", "pos": "noun", "gender": "m", "article": "der", "plural": "die Tische",
+      "meaning_vi": "cái bàn", "examples": [{ "de": "Der Tisch ist neu.", "vi": "Cái bàn mới." }],
+      "tip_vi": "Không có quy tắc đuôi từ cho chữ này, phải học thuộc: der Tisch.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v02", "lemma": "Stuhl", "pos": "noun", "gender": "m", "article": "der", "plural": "die Stühle",
+      "meaning_vi": "cái ghế", "examples": [{ "de": "Das sind zwei Stühle.", "vi": "Đây là hai cái ghế." }],
+      "tip_vi": "Số nhiều đổi u thành ü: Stuhl → Stühle.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v03", "lemma": "Bett", "pos": "noun", "gender": "n", "article": "das", "plural": "die Betten",
+      "meaning_vi": "cái giường", "examples": [{ "de": "Das Bett ist groß.", "vi": "Cái giường to." }],
+      "tip_vi": "Hai chữ t: Bett. Nguyên âm e đọc ngắn.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v04", "lemma": "Schrank", "pos": "noun", "gender": "m", "article": "der", "plural": "die Schränke",
+      "meaning_vi": "cái tủ", "examples": [{ "de": "Der Schrank ist alt.", "vi": "Cái tủ cũ." }],
+      "tip_vi": "sch đọc gần giống \"s\" uốn lưỡi, như \"sh\" trong tiếng Anh. Số nhiều: Schränke.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v05", "lemma": "Sofa", "pos": "noun", "gender": "n", "article": "das", "plural": "die Sofas",
+      "meaning_vi": "ghế sofa", "examples": [{ "de": "Hier ist kein Sofa.", "vi": "Ở đây không có ghế sofa." }],
+      "tip_vi": "Từ vay mượn, số nhiều thêm -s: Sofas.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v06", "lemma": "Lampe", "pos": "noun", "gender": "f", "article": "die", "plural": "die Lampen",
+      "meaning_vi": "cái đèn", "examples": [{ "de": "Das ist eine Lampe.", "vi": "Đây là một cái đèn." }],
+      "tip_vi": "Danh từ tận cùng bằng -e thường là die (nhưng có ngoại lệ, ví dụ der Käse, das Auge).", "rule": "e",
+      "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v07", "lemma": "Fenster", "pos": "noun", "gender": "n", "article": "das", "plural": "die Fenster",
+      "meaning_vi": "cửa sổ", "examples": [{ "de": "Das Fenster ist klein.", "vi": "Cửa sổ nhỏ." }],
+      "tip_vi": "Số nhiều giống hệt số ít, chỉ mạo từ đổi: das Fenster → die Fenster.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v08", "lemma": "Tür", "pos": "noun", "gender": "f", "article": "die", "plural": "die Türen",
+      "meaning_vi": "cửa ra vào", "examples": [{ "de": "Die Tür ist neu.", "vi": "Cửa ra vào mới." }],
+      "tip_vi": "ü: môi tròn như nói \"u\" nhưng lưỡi đặt như nói \"i\".", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v09", "lemma": "Teppich", "pos": "noun", "gender": "m", "article": "der", "plural": "die Teppiche",
+      "meaning_vi": "tấm thảm", "examples": [{ "de": "Der Teppich ist schön.", "vi": "Tấm thảm đẹp." }],
+      "tip_vi": "ich ở cuối đọc nhẹ như tiếng xì \"h\", không đọc thành \"ích\" hay \"ít\".", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v10", "lemma": "Regal", "pos": "noun", "gender": "n", "article": "das", "plural": "die Regale",
+      "meaning_vi": "cái kệ, giá để đồ", "examples": [{ "de": "Das ist ein Regal.", "vi": "Đây là một cái kệ." }],
+      "tip_vi": "Trọng âm ở âm tiết sau: Re-GAL.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v11", "lemma": "Küche", "pos": "noun", "gender": "f", "article": "die", "plural": "die Küchen",
+      "meaning_vi": "nhà bếp", "examples": [{ "de": "Die Küche ist klein, aber schön.", "vi": "Nhà bếp nhỏ nhưng đẹp." }],
+      "tip_vi": "Tận cùng -e → thường là die. ch sau ü đọc nhẹ như trong \"ich\".", "rule": "e",
+      "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v12", "lemma": "Bad", "pos": "noun", "gender": "n", "article": "das", "plural": "die Bäder",
+      "meaning_vi": "phòng tắm", "examples": [{ "de": "Wo ist das Bad?", "vi": "Phòng tắm ở đâu?" }],
+      "tip_vi": "d ở cuối từ đọc thành t, a đọc dài: Bad ≈ \"baat\".", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v13", "lemma": "Zimmer", "pos": "noun", "gender": "n", "article": "das", "plural": "die Zimmer",
+      "meaning_vi": "căn phòng", "examples": [{ "de": "Das Zimmer ist groß.", "vi": "Căn phòng rộng." }],
+      "tip_vi": "z đọc như \"ts\". Số nhiều giống số ít: die Zimmer.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v14", "lemma": "Wohnung", "pos": "noun", "gender": "f", "article": "die", "plural": "die Wohnungen",
+      "meaning_vi": "căn hộ", "examples": [{ "de": "Meine Wohnung ist alt.", "vi": "Căn hộ của tôi cũ." }],
+      "tip_vi": "Danh từ tận cùng bằng -ung luôn là die. Quy tắc này rất chắc.", "rule": "ung",
+      "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v15", "lemma": "Haus", "pos": "noun", "gender": "n", "article": "das", "plural": "die Häuser",
+      "meaning_vi": "ngôi nhà", "examples": [{ "de": "Das Haus ist neu.", "vi": "Ngôi nhà mới." }],
+      "tip_vi": "au đọc như \"ao\". Số nhiều: Häuser (äu đọc như \"oi\").", "cognate_group": "haus-house",
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v16", "lemma": "Kühlschrank", "pos": "noun", "gender": "m", "article": "der", "plural": "die Kühlschränke",
+      "meaning_vi": "tủ lạnh", "examples": [{ "de": "Der Kühlschrank ist neu.", "vi": "Tủ lạnh mới." }],
+      "tip_vi": "Từ ghép: kühl (mát) + der Schrank (tủ). Giống của từ ghép theo từ CUỐI → der Kühlschrank.", "rule": "compound",
+      "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v17", "lemma": "Uhr", "pos": "noun", "gender": "f", "article": "die", "plural": "die Uhren",
+      "meaning_vi": "đồng hồ", "examples": [{ "de": "Die Uhr ist alt.", "vi": "Cái đồng hồ cũ." }],
+      "tip_vi": "Uhr còn dùng để nói giờ: Es ist acht Uhr. (Bây giờ là tám giờ.)", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v18", "lemma": "Buch", "pos": "noun", "gender": "n", "article": "das", "plural": "die Bücher",
+      "meaning_vi": "quyển sách", "examples": [{ "de": "Das sind meine Bücher.", "vi": "Đây là sách của tôi." }],
+      "tip_vi": "ch sau u đọc mạnh, khàn trong cổ họng (như \"kh\" tiếng Việt). Số nhiều: Bücher.", "cognate_group": "buch-book",
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v19", "lemma": "Spiegel", "pos": "noun", "gender": "m", "article": "der", "plural": "die Spiegel",
+      "meaning_vi": "cái gương", "examples": [{ "de": "Der Spiegel ist groß.", "vi": "Cái gương to." }],
+      "tip_vi": "sp ở đầu từ đọc là \"schp\". ie đọc là \"i\" dài.", "cognate_group": null,
+      "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v20", "lemma": "Waschmaschine", "pos": "noun", "gender": "f", "article": "die", "plural": "die Waschmaschinen",
+      "meaning_vi": "máy giặt", "examples": [{ "de": "Hier ist keine Waschmaschine.", "vi": "Ở đây không có máy giặt." }],
+      "tip_vi": "Từ ghép: waschen (giặt) + die Maschine (máy). Theo từ cuối → die Waschmaschine.", "rule": "compound",
+      "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v21", "lemma": "neu", "pos": "adj", "meaning_vi": "mới",
+      "examples": [{ "de": "Das Sofa ist neu.", "vi": "Ghế sofa mới." }],
+      "tip_vi": "eu đọc như \"oi\": neu ≈ \"noi\".", "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v22", "lemma": "alt", "pos": "adj", "meaning_vi": "cũ; già",
+      "examples": [{ "de": "Das Haus ist alt.", "vi": "Ngôi nhà cũ." }],
+      "tip_vi": "Dùng cho đồ vật là \"cũ\", cho người là \"già\".", "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v23", "lemma": "groß", "pos": "adj", "meaning_vi": "to, lớn, rộng",
+      "examples": [{ "de": "Das Fenster ist groß.", "vi": "Cửa sổ to." }],
+      "tip_vi": "ß đọc như \"s\" kéo dài. Không có bàn phím ß thì gõ ss: gross.", "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v24", "lemma": "klein", "pos": "adj", "meaning_vi": "nhỏ",
+      "examples": [{ "de": "Das Bad ist klein.", "vi": "Phòng tắm nhỏ." }],
+      "tip_vi": "ei đọc như \"ai\": klein ≈ \"klain\".", "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] },
+    { "id": "de-a1-u04-v25", "lemma": "schön", "pos": "adj", "meaning_vi": "đẹp",
+      "examples": [{ "de": "Die Lampe ist schön.", "vi": "Cái đèn đẹp." }],
+      "tip_vi": "ö: môi tròn như nói \"ô\" nhưng lưỡi đặt như nói \"ê\".", "cognate_group": null, "status": "verified", "refs": ["DWDS", "de.wiktionary"] }
+  ],
+  "grammar": {
+    "id": "de-g-artikel-nom",
+    "title_vi": "der, die, das · ein, eine · kein, keine · số nhiều",
+    "explain_vi": [
+      "Mỗi danh từ tiếng Đức có một giống: giống đực (der), giống cái (die) hoặc giống trung (das). Giống này là của chữ, không phải của vật: cái bàn không có gì là \"đàn ông\" nhưng vẫn là der Tisch.",
+      "Vì vậy hãy LUÔN học danh từ kèm mạo từ và số nhiều: der Tisch, die Tische. Đừng học riêng chữ \"Tisch\".",
+      "\"Một cái\": ein cho der và das, eine cho die. \"Không có / không phải\": thêm k vào trước: kein, keine.",
+      "Số nhiều: mạo từ luôn là die. Không có \"một\" cho số nhiều. Phủ định số nhiều là keine.",
+      "Đây là một cái: Das ist … (số ít). Đây là những cái: Das sind … (số nhiều).",
+      "kein đi với danh từ. Với tính từ thì dùng nicht: Das Bad ist nicht groß."
+    ],
+    "table": {
+      "head": ["", "giống đực", "giống cái", "giống trung", "số nhiều"],
+      "rows": [
+        ["xác định", "der Tisch", "die Lampe", "das Bett", "die Tische"],
+        ["một", "ein Tisch", "eine Lampe", "ein Bett", "— Tische"],
+        ["không", "kein Tisch", "keine Lampe", "kein Bett", "keine Tische"]
+      ]
+    },
+    "compare_vi": "Tiếng Việt dùng loại từ (cái, quyển, chiếc) và không đổi danh từ khi nhiều: \"một cái bàn\", \"hai cái bàn\". Tiếng Đức không có loại từ, nhưng có giống, và danh từ đổi dạng ở số nhiều: ein Tisch → zwei Tische. Danh từ tiếng Đức luôn viết hoa chữ đầu, ở bất kỳ vị trí nào trong câu.",
+    "correct": ["Das ist eine Lampe.", "Hier ist kein Sofa.", "Das sind zwei Stühle.", "Das Bad ist nicht groß."],
+    "wrong": [
+      { "text": "Das ist ein Lampe.", "fix": "Das ist eine Lampe.", "why_vi": "Lampe là giống cái (die) nên dùng eine." },
+      { "text": "Das ist nicht ein Tisch.", "fix": "Das ist kein Tisch.", "why_vi": "\"nicht ein\" ghép lại thành kein." },
+      { "text": "Das ist eine tür.", "fix": "Das ist eine Tür.", "why_vi": "Danh từ luôn viết hoa." },
+      { "text": "Das sind ein Bücher.", "fix": "Das sind Bücher.", "why_vi": "Số nhiều không có \"ein\"." },
+      { "text": "Das Bad ist kein groß.", "fix": "Das Bad ist nicht groß.", "why_vi": "kein đi với danh từ; với tính từ dùng nicht." }
+    ],
+    "rules_vi": {
+      "ung": "Tận cùng -ung → luôn là die.",
+      "e": "Tận cùng -e → thường là die. Cẩn thận ngoại lệ: der Käse, das Auge.",
+      "compound": "Từ ghép → giống theo từ cuối cùng.",
+      "none": "Không có quy tắc chắc chắn, phải học thuộc."
+    }
+  },
+  "listening": {
+    "title_vi": "Lena khoe căn hộ với Tom",
+    "lines": [
+      { "speaker": "Lena", "text": "Hallo Tom! Das ist meine Wohnung.", "vi": "Chào Tom! Đây là căn hộ của tớ." },
+      { "speaker": "Tom", "text": "Oh, schön! Ist die Wohnung neu?", "vi": "Ồ, đẹp quá! Căn hộ mới à?" },
+      { "speaker": "Lena", "text": "Nein, die Wohnung ist alt. Aber die Küche ist neu.", "vi": "Không, căn hộ cũ. Nhưng nhà bếp thì mới." },
+      { "speaker": "Tom", "text": "Und das Zimmer hier? Das ist groß!", "vi": "Còn căn phòng này? Rộng thật!" },
+      { "speaker": "Lena", "text": "Ja. Hier sind ein Bett, ein Schrank und ein Regal.", "vi": "Ừ. Ở đây có một cái giường, một cái tủ và một cái kệ." },
+      { "speaker": "Tom", "text": "Und ein Sofa?", "vi": "Thế còn ghế sofa?" },
+      { "speaker": "Lena", "text": "Nein, hier ist kein Sofa.", "vi": "Không, ở đây không có sofa." },
+      { "speaker": "Tom", "text": "Und das Bad?", "vi": "Còn phòng tắm?" },
+      { "speaker": "Lena", "text": "Das Bad ist klein, aber schön. Da ist auch eine Waschmaschine.", "vi": "Phòng tắm nhỏ nhưng đẹp. Ở đó còn có một cái máy giặt." }
+    ],
+    "questions": [
+      { "q_vi": "Căn hộ của Lena thế nào?", "options": ["neu", "alt", "klein"], "answer": 1 },
+      { "q_vi": "Cái gì mới?", "options": ["die Küche", "das Bad", "das Bett"], "answer": 0 },
+      { "q_vi": "Trong phòng có ghế sofa không?", "options": ["Có", "Không"], "answer": 1 },
+      { "q_vi": "Phòng tắm thế nào?", "options": ["groß", "klein, aber schön", "alt"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title_vi": "Tin nhắn của Mai từ Berlin",
+    "text": "Hallo Anna,\nich bin jetzt in Berlin. Meine Wohnung ist klein, aber schön. Die Küche ist alt, aber der Kühlschrank ist neu. Das Zimmer ist klein. Da sind ein Bett, ein Schrank und eine Lampe. Ein Sofa? Nein, da ist kein Sofa. Aber das Fenster ist groß!\nLiebe Grüße\nMai",
+    "vi": "Chào Anna, giờ mình đang ở Berlin. Căn hộ của mình nhỏ nhưng đẹp. Nhà bếp cũ, nhưng tủ lạnh thì mới. Căn phòng nhỏ. Ở đó có một cái giường, một cái tủ và một cái đèn. Sofa à? Không, ở đó không có sofa. Nhưng cửa sổ thì to! Thân mến, Mai",
+    "questions": [
+      { "q_vi": "Mai đang ở đâu?", "options": ["in Hanoi", "in Berlin", "in Wien"], "answer": 1 },
+      { "q_vi": "Cái gì mới?", "options": ["die Küche", "der Kühlschrank", "das Zimmer"], "answer": 1 },
+      { "q_vi": "Cái gì to?", "options": ["das Fenster", "das Zimmer", "die Wohnung"], "answer": 0 },
+      { "q_vi": "Trong phòng có sofa không?", "options": ["Có", "Không"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      { "text": "Das ist der Tisch.", "vi": "Đây là cái bàn." },
+      { "text": "Das ist eine Lampe.", "vi": "Đây là một cái đèn." },
+      { "text": "Das Zimmer ist klein, aber schön.", "vi": "Căn phòng nhỏ nhưng đẹp." },
+      { "text": "Hier ist kein Sofa.", "vi": "Ở đây không có sofa." },
+      { "text": "Das sind zwei Stühle.", "vi": "Đây là hai cái ghế." }
+    ]
+  },
+  "practice": {
+    "build": [
+      { "answer": "Das ist eine Lampe.", "vi": "Đây là một cái đèn." },
+      { "answer": "Die Küche ist neu.", "vi": "Nhà bếp mới." },
+      { "answer": "Hier ist kein Sofa.", "vi": "Ở đây không có sofa." },
+      { "answer": "Das sind zwei Stühle.", "vi": "Đây là hai cái ghế." },
+      { "answer": "Das Bad ist klein, aber schön.", "vi": "Phòng tắm nhỏ nhưng đẹp." }
+    ],
+    "gap": [
+      { "text": "Das ist ___ Tisch.", "vi": "Đây là một cái bàn.", "options": ["ein", "eine"], "answer": "ein", "hint_vi": "der Tisch → ein" },
+      { "text": "Das ist ___ Lampe.", "vi": "Đây là một cái đèn.", "options": ["ein", "eine"], "answer": "eine", "hint_vi": "die Lampe → eine" },
+      { "text": "___ Fenster ist groß.", "vi": "Cửa sổ to.", "options": ["Der", "Die", "Das"], "answer": "Das", "hint_vi": "das Fenster" },
+      { "text": "Hier ist ___ Sofa.", "vi": "Ở đây không có sofa.", "options": ["kein", "keine", "nicht"], "answer": "kein", "hint_vi": "das Sofa → kein" },
+      { "text": "Das ist ___ Uhr.", "vi": "Đây không phải cái đồng hồ.", "options": ["kein", "keine", "nicht"], "answer": "keine", "hint_vi": "die Uhr → keine" },
+      { "text": "Das sind zwei ___.", "vi": "Đây là hai cái ghế. (Stuhl)", "answer": "Stühle", "hint_vi": "Số nhiều của Stuhl" },
+      { "text": "Die ___ sind neu.", "vi": "Những quyển sách mới. (Buch)", "answer": "Bücher", "hint_vi": "Số nhiều của Buch" },
+      { "text": "Das Zimmer ist ___ groß.", "vi": "Căn phòng không rộng.", "options": ["kein", "nicht"], "answer": "nicht", "hint_vi": "groß là tính từ → nicht" }
+    ],
+    "dictation": [
+      { "text": "Das ist ein Stuhl.", "vi": "Đây là một cái ghế." },
+      { "text": "Die Lampe ist neu.", "vi": "Cái đèn mới." },
+      { "text": "Hier ist kein Bett.", "vi": "Ở đây không có giường." },
+      { "text": "Das Zimmer ist groß.", "vi": "Căn phòng rộng." }
+    ],
+    "dialogue": {
+      "title_vi": "Đi xem căn hộ thuê",
+      "scene_vi": "Mày đi xem một căn hộ. Ông Weber là chủ nhà.",
+      "turns": [
+        { "speaker": "Herr Weber", "text": "Guten Tag! Das ist die Wohnung.", "vi": "Chào cô! Đây là căn hộ." },
+        { "choose": [
+          { "text": "Guten Tag! Oh, die Wohnung ist schön.", "ok": true, "why_vi": "Chào lại và khen: rất tự nhiên." },
+          { "text": "Tschüss!", "ok": false, "why_vi": "Tschüss là \"tạm biệt\", vừa gặp mà đã chào tạm biệt rồi!" },
+          { "text": "Ich bin eine Wohnung.", "ok": false, "why_vi": "Câu này nghĩa là \"Tôi là một căn hộ\"." }
+        ] },
+        { "speaker": "Herr Weber", "text": "Hier ist die Küche. Der Kühlschrank ist neu.", "vi": "Đây là nhà bếp. Tủ lạnh mới." },
+        { "choose": [
+          { "text": "Und die Waschmaschine?", "ok": true, "why_vi": "Hỏi tiếp về máy giặt: đúng và tự nhiên." },
+          { "text": "Die Kühlschrank ist neu.", "ok": false, "why_vi": "Kühlschrank là der (theo Schrank), không phải die." },
+          { "text": "Der Kühlschrank ist ein Tisch.", "ok": false, "why_vi": "Câu đúng ngữ pháp nhưng vô nghĩa: \"Tủ lạnh là một cái bàn\"." }
+        ] },
+        { "speaker": "Herr Weber", "text": "Da ist das Bad. Die Waschmaschine ist hier.", "vi": "Kia là phòng tắm. Máy giặt ở đây." },
+        { "choose": [
+          { "text": "Das Bad ist klein, aber schön.", "ok": true, "why_vi": "Đúng: nhỏ nhưng đẹp." },
+          { "text": "Das Bad sind klein.", "ok": false, "why_vi": "Một phòng tắm → ist, không phải sind." },
+          { "text": "Das Bad ist kein schön.", "ok": false, "why_vi": "Với tính từ dùng nicht, không dùng kein." }
+        ] },
+        { "speaker": "Herr Weber", "text": "Ist alles gut?", "vi": "Mọi thứ ổn chứ?" },
+        { "choose": [
+          { "text": "Ja, sehr gut. Danke!", "ok": true, "why_vi": "Ổn lắm, cảm ơn!" },
+          { "text": "Ja, ich bin gut Wohnung.", "ok": false, "why_vi": "Câu này sai ngữ pháp và không có nghĩa." }
+        ] }
+      ]
+    },
+    "fix": [
+      { "words": ["Die", "Tisch", "ist", "neu."], "wrong": 0, "fix": "Der", "why_vi": "der Tisch: giống đực." },
+      { "words": ["Das", "sind", "zwei", "Stuhl."], "wrong": 3, "fix": "Stühle.", "why_vi": "Hai cái → số nhiều Stühle." },
+      { "words": ["Das", "ist", "eine", "tür."], "wrong": 3, "fix": "Tür.", "why_vi": "Danh từ luôn viết hoa." },
+      { "words": ["Das", "Bad", "ist", "kein", "schön."], "wrong": 3, "fix": "nicht", "why_vi": "Tính từ → nicht." },
+      { "words": ["Hier", "ist", "keine", "Sofa."], "wrong": 2, "fix": "kein", "why_vi": "das Sofa → kein." }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      { "type": "mc", "skill": "vocab", "q_vi": "\"der Spiegel\" nghĩa là gì?", "options": ["cái gương", "cái kệ", "cửa sổ", "tấm thảm"], "answer": 0 },
+      { "type": "mc", "skill": "vocab", "q_vi": "\"tủ lạnh\" tiếng Đức là gì?", "options": ["der Schrank", "der Kühlschrank", "die Küche", "das Regal"], "answer": 1 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Chọn mạo từ đúng: ___ Küche", "options": ["der", "die", "das"], "answer": 1 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Chọn mạo từ đúng: ___ Bett", "options": ["der", "die", "das"], "answer": 2 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Chọn mạo từ đúng: ___ Schrank", "options": ["der", "die", "das"], "answer": 0 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Chọn mạo từ đúng: ___ Wohnung", "options": ["der", "die", "das"], "answer": 1 },
+      { "type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cái bàn\"", "answer": ["der Tisch"] },
+      { "type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"das Buch\" (gõ cả mạo từ)", "answer": ["die Bücher"] },
+      { "type": "mc", "skill": "grammar", "q_vi": "Hier ist ___ Lampe. (Ở đây không có đèn.)", "options": ["kein", "keine", "nicht"], "answer": 1 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Das Fenster ist ___ groß. (Cửa sổ không to.)", "options": ["kein", "keine", "nicht"], "answer": 2 },
+      { "type": "mc", "skill": "grammar", "q_vi": "Câu nào đúng?", "options": ["Das sind ein Stühle.", "Das sind zwei Stühle.", "Das ist zwei Stühle."], "answer": 1 },
+      { "type": "listen", "skill": "listening", "audio": "Die Küche ist neu.", "q_vi": "Nghe và chọn: cái gì mới?", "options": ["nhà bếp", "phòng tắm", "căn phòng"], "answer": 0 },
+      { "type": "listen", "skill": "listening", "audio": "Hier ist kein Sofa.", "q_vi": "Nghe và chọn nghĩa đúng", "options": ["Ở đây có sofa.", "Ở đây không có sofa.", "Sofa mới."], "answer": 1 },
+      { "type": "mc", "skill": "reading", "passage": "Meine Wohnung ist alt, aber die Küche ist neu.", "q_vi": "Cái gì cũ?", "options": ["căn hộ", "nhà bếp"], "answer": 0 },
+      { "type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"đẹp\"", "answer": ["schön"] }
+    ]
+  },
+  "review_from": []
+}

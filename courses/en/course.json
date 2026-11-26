@@ -1,0 +1,423 @@
+{
+ "id": "en",
+ "name": "Tiếng Anh",
+ "levels": [
+  {
+   "id": "A1",
+   "title_vi": "Mới bắt đầu",
+   "units": [
+    {
+     "id": "en-a1-u00",
+     "order": 0,
+     "title": "Sounds of English",
+     "title_vi": "Âm tiếng Anh",
+     "grammar_vi": "Âm cuối, /θ/ /ð/, IPA"
+    },
+    {
+     "id": "en-a1-u01",
+     "order": 1,
+     "title": "Hello",
+     "title_vi": "Chào hỏi",
+     "grammar_vi": "to be; đại từ"
+    },
+    {
+     "id": "en-a1-u02",
+     "order": 2,
+     "title": "Personal info",
+     "title_vi": "Thông tin cá nhân",
+     "grammar_vi": "my/your/his/her; câu hỏi Wh-"
+    },
+    {
+     "id": "en-a1-u03",
+     "order": 3,
+     "title": "Family",
+     "title_vi": "Gia đình",
+     "grammar_vi": "'s; have got / have"
+    },
+    {
+     "id": "en-a1-u04",
+     "order": 4,
+     "title": "Things",
+     "title_vi": "Đồ vật",
+     "grammar_vi": "a/an; số nhiều; this/these, that/those",
+     "file": "a1/u04.json"
+    },
+    {
+     "id": "en-a1-u05",
+     "order": 5,
+     "title": "Home & town",
+     "title_vi": "Nhà và phố",
+     "grammar_vi": "there is/are; giới từ nơi chốn"
+    },
+    {
+     "id": "en-a1-u06",
+     "order": 6,
+     "title": "Daily routine",
+     "title_vi": "Một ngày",
+     "grammar_vi": "Present simple"
+    },
+    {
+     "id": "en-a1-u07",
+     "order": 7,
+     "title": "His/her day",
+     "title_vi": "Ngày của anh ấy/cô ấy",
+     "grammar_vi": "-s ngôi thứ ba; do/does"
+    },
+    {
+     "id": "en-a1-u08",
+     "order": 8,
+     "title": "Food & drink",
+     "title_vi": "Ăn uống",
+     "grammar_vi": "would like"
+    },
+    {
+     "id": "en-a1-u09",
+     "order": 9,
+     "title": "Dates",
+     "title_vi": "Ngày tháng",
+     "grammar_vi": "in/on/at"
+    },
+    {
+     "id": "en-a1-u10",
+     "order": 10,
+     "title": "Abilities",
+     "title_vi": "Khả năng",
+     "grammar_vi": "can/can't"
+    },
+    {
+     "id": "en-a1-u11",
+     "order": 11,
+     "title": "Right now",
+     "title_vi": "Ngay lúc này",
+     "grammar_vi": "Present continuous"
+    },
+    {
+     "id": "en-a1-u12",
+     "order": 12,
+     "title": "Getting around",
+     "title_vi": "Đi lại",
+     "grammar_vi": "Câu mệnh lệnh; was/were"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title_vi": "Sơ cấp",
+   "units": [
+    {
+     "id": "en-a2-u00",
+     "order": 0,
+     "title": "Last weekend",
+     "title_vi": "Cuối tuần trước",
+     "grammar_vi": "Past simple có quy tắc; -ed"
+    },
+    {
+     "id": "en-a2-u01",
+     "order": 1,
+     "title": "Travel stories",
+     "title_vi": "Chuyện du lịch",
+     "grammar_vi": "Past simple bất quy tắc"
+    },
+    {
+     "id": "en-a2-u02",
+     "order": 2,
+     "title": "Plans",
+     "title_vi": "Kế hoạch",
+     "grammar_vi": "going to"
+    },
+    {
+     "id": "en-a2-u03",
+     "order": 3,
+     "title": "Predictions & offers",
+     "title_vi": "Dự đoán, đề nghị",
+     "grammar_vi": "will / going to"
+    },
+    {
+     "id": "en-a2-u04",
+     "order": 4,
+     "title": "Shopping",
+     "title_vi": "Mua sắm",
+     "grammar_vi": "Đếm được / không đếm được"
+    },
+    {
+     "id": "en-a2-u05",
+     "order": 5,
+     "title": "Comparing places",
+     "title_vi": "So sánh địa điểm",
+     "grammar_vi": "So sánh hơn và nhất"
+    },
+    {
+     "id": "en-a2-u06",
+     "order": 6,
+     "title": "Habits",
+     "title_vi": "Thói quen",
+     "grammar_vi": "Trạng từ tần suất"
+    },
+    {
+     "id": "en-a2-u07",
+     "order": 7,
+     "title": "Experiences",
+     "title_vi": "Trải nghiệm",
+     "grammar_vi": "Present perfect cơ bản"
+    },
+    {
+     "id": "en-a2-u08",
+     "order": 8,
+     "title": "Rules & advice",
+     "title_vi": "Quy định, lời khuyên",
+     "grammar_vi": "should, must, have to"
+    },
+    {
+     "id": "en-a2-u09",
+     "order": 9,
+     "title": "At the hotel",
+     "title_vi": "Ở khách sạn",
+     "grammar_vi": "can/could, would like"
+    },
+    {
+     "id": "en-a2-u10",
+     "order": 10,
+     "title": "Telling a story",
+     "title_vi": "Kể chuyện",
+     "grammar_vi": "Liên từ"
+    },
+    {
+     "id": "en-a2-u11",
+     "order": 11,
+     "title": "Describing",
+     "title_vi": "Miêu tả",
+     "grammar_vi": "Tính từ và trạng từ"
+    },
+    {
+     "id": "en-a2-u12",
+     "order": 12,
+     "title": "What happened?",
+     "title_vi": "Chuyện gì xảy ra?",
+     "grammar_vi": "Past continuous"
+    },
+    {
+     "id": "en-a2-u13",
+     "order": 13,
+     "title": "Articles deep-dive",
+     "title_vi": "Mạo từ chuyên sâu",
+     "grammar_vi": "a/an/the/không mạo từ"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "title_vi": "Trung cấp",
+   "units": [
+    {
+     "id": "en-b1-u00",
+     "order": 0,
+     "title": "Life so far",
+     "title_vi": "Cuộc sống đến giờ",
+     "grammar_vi": "Present perfect vs past simple"
+    },
+    {
+     "id": "en-b1-u01",
+     "order": 1,
+     "title": "Recent activities",
+     "title_vi": "Gần đây",
+     "grammar_vi": "Present perfect continuous"
+    },
+    {
+     "id": "en-b1-u02",
+     "order": 2,
+     "title": "If…",
+     "title_vi": "Nếu…",
+     "grammar_vi": "Điều kiện loại 0, 1"
+    },
+    {
+     "id": "en-b1-u03",
+     "order": 3,
+     "title": "Imagine",
+     "title_vi": "Tưởng tượng",
+     "grammar_vi": "Điều kiện loại 2"
+    },
+    {
+     "id": "en-b1-u04",
+     "order": 4,
+     "title": "Made in…",
+     "title_vi": "Được làm ở…",
+     "grammar_vi": "Bị động"
+    },
+    {
+     "id": "en-b1-u05",
+     "order": 5,
+     "title": "He said…",
+     "title_vi": "Anh ấy nói…",
+     "grammar_vi": "Câu tường thuật"
+    },
+    {
+     "id": "en-b1-u06",
+     "order": 6,
+     "title": "People & places",
+     "title_vi": "Người và nơi chốn",
+     "grammar_vi": "Mệnh đề quan hệ"
+    },
+    {
+     "id": "en-b1-u07",
+     "order": 7,
+     "title": "The old days",
+     "title_vi": "Ngày xưa",
+     "grammar_vi": "used to"
+    },
+    {
+     "id": "en-b1-u08",
+     "order": 8,
+     "title": "Likes & plans",
+     "title_vi": "Sở thích, dự định",
+     "grammar_vi": "Gerund vs infinitive"
+    },
+    {
+     "id": "en-b1-u09",
+     "order": 9,
+     "title": "Getting on",
+     "title_vi": "Phrasal verbs",
+     "grammar_vi": "Phrasal verbs"
+    },
+    {
+     "id": "en-b1-u10",
+     "order": 10,
+     "title": "Must be…",
+     "title_vi": "Chắc là…",
+     "grammar_vi": "Modal phỏng đoán"
+    },
+    {
+     "id": "en-b1-u11",
+     "order": 11,
+     "title": "Polite questions",
+     "title_vi": "Hỏi lịch sự",
+     "grammar_vi": "Câu hỏi gián tiếp, câu hỏi đuôi"
+    },
+    {
+     "id": "en-b1-u12",
+     "order": 12,
+     "title": "Booking emails",
+     "title_vi": "Email đặt tour",
+     "grammar_vi": "Email trang trọng"
+    },
+    {
+     "id": "en-b1-u13",
+     "order": 13,
+     "title": "Before that…",
+     "title_vi": "Trước đó…",
+     "grammar_vi": "Past perfect"
+    },
+    {
+     "id": "en-b1-u14",
+     "order": 14,
+     "title": "Tour talk",
+     "title_vi": "Thuyết minh",
+     "grammar_vi": "Nêu ý kiến"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title_vi": "Trung cao cấp",
+   "units": [
+    {
+     "id": "en-b2-u00",
+     "order": 0,
+     "title": "Regrets",
+     "title_vi": "Tiếc nuối",
+     "grammar_vi": "Điều kiện loại 3, hỗn hợp"
+    },
+    {
+     "id": "en-b2-u01",
+     "order": 1,
+     "title": "Wishes",
+     "title_vi": "Ước muốn",
+     "grammar_vi": "wish / if only"
+    },
+    {
+     "id": "en-b2-u02",
+     "order": 2,
+     "title": "It is said…",
+     "title_vi": "Người ta nói…",
+     "grammar_vi": "Bị động nâng cao"
+    },
+    {
+     "id": "en-b2-u03",
+     "order": 3,
+     "title": "Never have I…",
+     "title_vi": "Đảo ngữ",
+     "grammar_vi": "Đảo ngữ"
+    },
+    {
+     "id": "en-b2-u04",
+     "order": 4,
+     "title": "However…",
+     "title_vi": "Tuy nhiên…",
+     "grammar_vi": "Liên kết nâng cao"
+    },
+    {
+     "id": "en-b2-u05",
+     "order": 5,
+     "title": "Formal style",
+     "title_vi": "Văn phong trang trọng",
+     "grammar_vi": "Danh từ hóa"
+    },
+    {
+     "id": "en-b2-u06",
+     "order": 6,
+     "title": "Being careful",
+     "title_vi": "Nói thận trọng",
+     "grammar_vi": "Hedging"
+    },
+    {
+     "id": "en-b2-u07",
+     "order": 7,
+     "title": "By 2030…",
+     "title_vi": "Đến 2030…",
+     "grammar_vi": "Future continuous/perfect"
+    },
+    {
+     "id": "en-b2-u08",
+     "order": 8,
+     "title": "Should have…",
+     "title_vi": "Lẽ ra…",
+     "grammar_vi": "Modal quá khứ"
+    },
+    {
+     "id": "en-b2-u09",
+     "order": 9,
+     "title": "Natural English",
+     "title_vi": "Tiếng Anh tự nhiên",
+     "grammar_vi": "Collocation, thành ngữ"
+    },
+    {
+     "id": "en-b2-u10",
+     "order": 10,
+     "title": "What I mean is…",
+     "title_vi": "Ý tôi là…",
+     "grammar_vi": "Câu chẻ"
+    },
+    {
+     "id": "en-b2-u11",
+     "order": 11,
+     "title": "Complaints",
+     "title_vi": "Phàn nàn",
+     "grammar_vi": "Viết trang trọng"
+    },
+    {
+     "id": "en-b2-u12",
+     "order": 12,
+     "title": "Debate",
+     "title_vi": "Tranh luận",
+     "grammar_vi": "Lập luận"
+    },
+    {
+     "id": "en-b2-u13",
+     "order": 13,
+     "title": "Heritage tours",
+     "title_vi": "Tour di sản",
+     "grammar_vi": "Thuyết minh di sản"
+    }
+   ]
+  }
+ ]
+}

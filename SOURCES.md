@@ -1,7 +1,7 @@
 # Nguồn tham khảo
 
 Nguồn chỉ dùng làm **tham chiếu** để chọn từ và điểm ngữ pháp. Nghĩa, câu ví dụ, bài nghe/đọc và bài tập đều tự viết, không chép nguyên văn.
-Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 0 (2026-11-27).
+Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 1 (2026-11-27).
 
 ## Tiếng Đức
 
@@ -15,6 +15,8 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Goethe-Zertifikat B1, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb1/inf.html) | Cấu trúc đề B1 (4 mô-đun) |
 | [Goethe: B1 Wortliste](https://www.goethe.de/pro/relaunch/prf/da/Goethe-Zertifikat_B1_Wortliste.pdf) | Chọn từ B1 |
 | [Goethe-Zertifikat B2, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb2/wi9.html) · [Durchführungsbestimmungen B2](https://www.goethe.de/resources/files/pdf325/durchfuehrungsbestimmungen_b2.pdf) | Cấu trúc đề B2 |
+| [DWDS](https://www.dwds.de/wb/Tisch) (trang `dwds.de/wb/<Wort>` của từng từ) | Đức A1 U4: giống, số nhiều của 20 danh từ; từ loại và nghĩa của 5 tính từ (nguồn 1) |
+| [de.wiktionary](https://de.wiktionary.org/wiki/Tisch) (trang `de.wiktionary.org/wiki/<Wort>`) | Đức A1 U4: giống, số nhiều 20 danh từ và 5 tính từ (nguồn 2, khớp hoàn toàn với DWDS) |
 | [Deutsche Welle: Nicos Weg (qua LingoClub)](https://www.lingoclub.com/nicos-weg) | Thứ tự chủ đề A1–B1 tham khảo |
 | [Duden: Rat](https://www.duden.de/rechtschreibung/Rat) · [Wahrig Synonym: Rat](https://www.wissen.de/synonym/rat) | Từ dễ nhầm *Rat* |
 | [Wahrig Herkunftswörterbuch: Gift](https://www.wissen.de/wortherkunft/Gift) · [Duden: Mitgift](https://www.duden.de/rechtschreibung/Mitgift) | Từ dễ nhầm *Gift* |
@@ -28,6 +30,7 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Oxford 3000 và 5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) · [Danh sách theo CEFR](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr) | Chọn từ theo cấp (3000: A1–B2; 5000: thêm B2–C1) |
 | [English Vocabulary Profile (Cambridge Core)](https://www.cambridge.org/core/product/418955FC7ED2455E98A499BC40C2C816) · [Text Inspector: EVP](https://textinspector.com/help/lexis-evp/) | Cấp CEFR của từng nghĩa |
 | [Cambridge B1 Preliminary vocabulary list](https://www.cambridgeenglish.org/Images/506887-b1-preliminary-2020-vocabulary-list.pdf) | Từ vựng B1 |
+| [en.wiktionary](https://en.wiktionary.org/wiki/book) (trang `en.wiktionary.org/wiki/<word>`) | Anh A1 U4: IPA giọng Mỹ (General American) và số nhiều của 22 danh từ. **Mới 1 nguồn**: Oxford, Cambridge, Collins, Britannica chặn truy cập tự động nên chưa đối chiếu được nguồn thứ 2 |
 | [British Council LearnEnglish: Grammar](https://learnenglish.britishcouncil.org/category/resource-skill/grammar) | Chia ngữ pháp theo A1–A2 / B1–B2 / C1 |
 | [Cambridge A2 Key format](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) · [B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/) · [B2 First](https://www.cambridgeenglish.org/exams-and-tests/first/exam-format) | Mô phỏng đề cuối cấp |
 | [IELTS test format (British Council)](https://takeielts.britishcouncil.org/take-ielts/prepare/test-format) | Nhánh IELTS: cấu trúc đề |

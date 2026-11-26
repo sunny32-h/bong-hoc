@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiểm thử · Bông học</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; color: #3A3550; background: #FFF9F0; }
+    .ok { color: #1E5A7A; } .fail { color: #8F3A1F; font-weight: 700; }
+    pre { white-space: pre-wrap; background: #ECE7F3; padding: 8px; border-radius: 8px; }
+    li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <h1>Kiểm thử tự động</h1>
+  <p id="sum">Đang chạy…</p>
+  <ul id="list"></ul>
+  <h2>Cảnh báo nội dung</h2>
+  <ul id="warn"></ul>
+  <script type="module">
+    import { run } from './tests/harness.js';
+    import './tests/core.test.js';
+    import './tests/contrast.test.js';
+    import { contentWarnings } from './tests/content.test.js';
+    const res = await run();
+    const fails = res.filter((r) => !r.ok);
+    document.getElementById('sum').textContent = `${res.length - fails.length}/${res.length} test qua${fails.length ? ` · ${fails.length} TRƯỢT` : ''}`;
+    const list = document.getElementById('list');
+    for (const r of res) {
+      const li = document.createElement('li');
+      li.className = r.ok ? 'ok' : 'fail';
+      li.textContent = (r.ok ? '✓ ' : '✗ ') + r.name;
+      if (!r.ok) { const p = document.createElement('pre'); p.textContent = r.error; li.append(p); }
+      list.append(li);
+    }
+    const w = document.getElementById('warn');
+    for (const x of contentWarnings) { const li = document.createElement('li'); li.textContent = x; w.append(li); }
+    if (!contentWarnings.length) w.innerHTML = '<li>Không có.</li>';
+    window.__testResults = { total: res.length, failed: fails, warnings: contentWarnings.length };
+  </script>
+</body>
+</html>

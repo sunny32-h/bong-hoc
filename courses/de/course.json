@@ -1,0 +1,437 @@
+{
+ "id": "de",
+ "name": "Tiếng Đức",
+ "levels": [
+  {
+   "id": "A1",
+   "title_vi": "Mới bắt đầu",
+   "units": [
+    {
+     "id": "de-a1-u00",
+     "order": 0,
+     "title": "Aussprache",
+     "title_vi": "Phát âm và chữ cái",
+     "grammar_vi": "Chữ cái, ä ö ü ß, ei/ie, ch, r, nguyên âm dài/ngắn"
+    },
+    {
+     "id": "de-a1-u01",
+     "order": 1,
+     "title": "Hallo!",
+     "title_vi": "Chào hỏi",
+     "grammar_vi": "sein, heißen, kommen aus; câu hỏi W-; du và Sie"
+    },
+    {
+     "id": "de-a1-u02",
+     "order": 2,
+     "title": "Zahlen & Kontakt",
+     "title_vi": "Số và thông tin liên lạc",
+     "grammar_vi": "Số 0–100; haben; Präsens; câu hỏi Có/Không"
+    },
+    {
+     "id": "de-a1-u03",
+     "order": 3,
+     "title": "Familie",
+     "title_vi": "Gia đình",
+     "grammar_vi": "mein/dein/sein/ihr"
+    },
+    {
+     "id": "de-a1-u04",
+     "order": 4,
+     "title": "Dinge & Wohnung",
+     "title_vi": "Đồ vật và nhà ở",
+     "grammar_vi": "der/die/das, ein/eine, kein; số nhiều",
+     "file": "a1/u04.json"
+    },
+    {
+     "id": "de-a1-u05",
+     "order": 5,
+     "title": "Essen & Einkaufen",
+     "title_vi": "Ăn uống và mua sắm",
+     "grammar_vi": "Akkusativ; möchte"
+    },
+    {
+     "id": "de-a1-u06",
+     "order": 6,
+     "title": "Tagesablauf",
+     "title_vi": "Một ngày của tôi",
+     "grammar_vi": "Giờ giấc; động từ tách; động từ đứng thứ 2"
+    },
+    {
+     "id": "de-a1-u07",
+     "order": 7,
+     "title": "Freizeit",
+     "title_vi": "Thời gian rảnh",
+     "grammar_vi": "Động từ bất quy tắc; gern; nicht và kein"
+    },
+    {
+     "id": "de-a1-u08",
+     "order": 8,
+     "title": "Termine",
+     "title_vi": "Lịch hẹn",
+     "grammar_vi": "können, müssen, wollen; khung câu"
+    },
+    {
+     "id": "de-a1-u09",
+     "order": 9,
+     "title": "In der Stadt",
+     "title_vi": "Trong thành phố",
+     "grammar_vi": "Imperativ; cụm giới từ cố định"
+    },
+    {
+     "id": "de-a1-u10",
+     "order": 10,
+     "title": "Unterwegs",
+     "title_vi": "Đi lại",
+     "grammar_vi": "dürfen, sollen; mich, dich…"
+    },
+    {
+     "id": "de-a1-u11",
+     "order": 11,
+     "title": "Kleidung & Wetter",
+     "title_vi": "Quần áo và thời tiết",
+     "grammar_vi": "Màu sắc; es regnet; tính từ sau sein"
+    },
+    {
+     "id": "de-a1-u12",
+     "order": 12,
+     "title": "Körper & Gesundheit",
+     "title_vi": "Cơ thể và sức khỏe",
+     "grammar_vi": "Imperativ; wehtun"
+    },
+    {
+     "id": "de-a1-u13",
+     "order": 13,
+     "title": "Arbeit & Beruf",
+     "title_vi": "Công việc",
+     "grammar_vi": "Nghề nam/nữ; war, hatte"
+    },
+    {
+     "id": "de-a1-u14",
+     "order": 14,
+     "title": "Formulare & Nachrichten",
+     "title_vi": "Điền phiếu, viết tin nhắn",
+     "grammar_vi": "und, aber, oder, denn"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title_vi": "Sơ cấp",
+   "units": [
+    {
+     "id": "de-a2-u00",
+     "order": 0,
+     "title": "Erinnerungen",
+     "title_vi": "Kỷ niệm",
+     "grammar_vi": "Perfekt với haben"
+    },
+    {
+     "id": "de-a2-u01",
+     "order": 1,
+     "title": "Reisen & Urlaub",
+     "title_vi": "Du lịch",
+     "grammar_vi": "Perfekt với sein"
+    },
+    {
+     "id": "de-a2-u02",
+     "order": 2,
+     "title": "Wohnen",
+     "title_vi": "Nhà ở",
+     "grammar_vi": "Giới từ hai cách"
+    },
+    {
+     "id": "de-a2-u03",
+     "order": 3,
+     "title": "Geschenke & Feste",
+     "title_vi": "Quà và lễ",
+     "grammar_vi": "Dativ"
+    },
+    {
+     "id": "de-a2-u04",
+     "order": 4,
+     "title": "In der Stadt unterwegs",
+     "title_vi": "Đi trong phố",
+     "grammar_vi": "Giới từ + Dativ / + Akkusativ"
+    },
+    {
+     "id": "de-a2-u05",
+     "order": 5,
+     "title": "Gesundheit & Gefühle",
+     "title_vi": "Sức khỏe, cảm xúc",
+     "grammar_vi": "weil; deshalb"
+    },
+    {
+     "id": "de-a2-u06",
+     "order": 6,
+     "title": "Arbeit & Bewerbung",
+     "title_vi": "Xin việc",
+     "grammar_vi": "dass; Präteritum Modalverben"
+    },
+    {
+     "id": "de-a2-u07",
+     "order": 7,
+     "title": "Mode & Einkaufen",
+     "title_vi": "Thời trang",
+     "grammar_vi": "Đuôi tính từ (mạo từ xác định)"
+    },
+    {
+     "id": "de-a2-u08",
+     "order": 8,
+     "title": "Vergleiche",
+     "title_vi": "So sánh",
+     "grammar_vi": "So sánh hơn và nhất"
+    },
+    {
+     "id": "de-a2-u09",
+     "order": 9,
+     "title": "Alltag",
+     "title_vi": "Sinh hoạt",
+     "grammar_vi": "Động từ phản thân"
+    },
+    {
+     "id": "de-a2-u10",
+     "order": 10,
+     "title": "Medien",
+     "title_vi": "Truyền thông",
+     "grammar_vi": "wenn; câu hỏi gián tiếp"
+    },
+    {
+     "id": "de-a2-u11",
+     "order": 11,
+     "title": "Essen gehen",
+     "title_vi": "Đi ăn",
+     "grammar_vi": "Đuôi tính từ (mạo từ không xác định)"
+    },
+    {
+     "id": "de-a2-u12",
+     "order": 12,
+     "title": "Pläne & Termine",
+     "title_vi": "Kế hoạch",
+     "grammar_vi": "Giới từ thời gian"
+    },
+    {
+     "id": "de-a2-u13",
+     "order": 13,
+     "title": "Natur & Umwelt",
+     "title_vi": "Thiên nhiên",
+     "grammar_vi": "Động từ đi với giới từ"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "title_vi": "Trung cấp",
+   "units": [
+    {
+     "id": "de-b1-u00",
+     "order": 0,
+     "title": "Lebenswege",
+     "title_vi": "Đường đời",
+     "grammar_vi": "Präteritum; Plusquamperfekt"
+    },
+    {
+     "id": "de-b1-u01",
+     "order": 1,
+     "title": "Wünsche & Träume",
+     "title_vi": "Ước mơ",
+     "grammar_vi": "Konjunktiv II"
+    },
+    {
+     "id": "de-b1-u02",
+     "order": 2,
+     "title": "Ratschläge",
+     "title_vi": "Lời khuyên",
+     "grammar_vi": "Konjunktiv II lịch sự"
+    },
+    {
+     "id": "de-b1-u03",
+     "order": 3,
+     "title": "Menschen beschreiben",
+     "title_vi": "Tả người",
+     "grammar_vi": "Câu quan hệ"
+    },
+    {
+     "id": "de-b1-u04",
+     "order": 4,
+     "title": "Arbeitswelt",
+     "title_vi": "Thế giới việc làm",
+     "grammar_vi": "Passiv hiện tại"
+    },
+    {
+     "id": "de-b1-u05",
+     "order": 5,
+     "title": "Geschichte & Orte",
+     "title_vi": "Lịch sử, địa danh",
+     "grammar_vi": "Passiv quá khứ"
+    },
+    {
+     "id": "de-b1-u06",
+     "order": 6,
+     "title": "Zukunft",
+     "title_vi": "Tương lai",
+     "grammar_vi": "Futur I"
+    },
+    {
+     "id": "de-b1-u07",
+     "order": 7,
+     "title": "Konsum",
+     "title_vi": "Tiêu dùng",
+     "grammar_vi": "Genitiv; wegen, trotz"
+    },
+    {
+     "id": "de-b1-u08",
+     "order": 8,
+     "title": "Beziehungen",
+     "title_vi": "Các mối quan hệ",
+     "grammar_vi": "Liên từ hai phần"
+    },
+    {
+     "id": "de-b1-u09",
+     "order": 9,
+     "title": "Lernen",
+     "title_vi": "Học tập",
+     "grammar_vi": "zu + Infinitiv; um…zu"
+    },
+    {
+     "id": "de-b1-u10",
+     "order": 10,
+     "title": "Reiseprobleme",
+     "title_vi": "Sự cố khi đi du lịch",
+     "grammar_vi": "obwohl, trotzdem"
+    },
+    {
+     "id": "de-b1-u11",
+     "order": 11,
+     "title": "Kultur & Freizeit",
+     "title_vi": "Văn hóa",
+     "grammar_vi": "Câu phụ thời gian"
+    },
+    {
+     "id": "de-b1-u12",
+     "order": 12,
+     "title": "Gesundheit & Umwelt",
+     "title_vi": "Sức khỏe, môi trường",
+     "grammar_vi": "n-Deklination; đuôi tính từ đầy đủ"
+    },
+    {
+     "id": "de-b1-u13",
+     "order": 13,
+     "title": "Briefe & E-Mails",
+     "title_vi": "Thư và email",
+     "grammar_vi": "Email trang trọng"
+    },
+    {
+     "id": "de-b1-u14",
+     "order": 14,
+     "title": "Präsentieren & Diskutieren",
+     "title_vi": "Thuyết trình, thảo luận",
+     "grammar_vi": "Nêu ý kiến"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title_vi": "Trung cao cấp",
+   "units": [
+    {
+     "id": "de-b2-u00",
+     "order": 0,
+     "title": "Nachrichten",
+     "title_vi": "Tin tức",
+     "grammar_vi": "Konjunktiv I"
+    },
+    {
+     "id": "de-b2-u01",
+     "order": 1,
+     "title": "Hätte, wäre…",
+     "title_vi": "Giá như…",
+     "grammar_vi": "Konjunktiv II quá khứ"
+    },
+    {
+     "id": "de-b2-u02",
+     "order": 2,
+     "title": "Beschreiben",
+     "title_vi": "Miêu tả",
+     "grammar_vi": "Partizipialattribute"
+    },
+    {
+     "id": "de-b2-u03",
+     "order": 3,
+     "title": "Fachtexte",
+     "title_vi": "Văn bản chuyên môn",
+     "grammar_vi": "Danh từ hóa"
+    },
+    {
+     "id": "de-b2-u04",
+     "order": 4,
+     "title": "Prozesse",
+     "title_vi": "Quy trình",
+     "grammar_vi": "Thay thế Passiv"
+    },
+    {
+     "id": "de-b2-u05",
+     "order": 5,
+     "title": "Vermutungen",
+     "title_vi": "Phỏng đoán",
+     "grammar_vi": "Modalverben chủ quan"
+    },
+    {
+     "id": "de-b2-u06",
+     "order": 6,
+     "title": "Zusammenhänge",
+     "title_vi": "Liên hệ",
+     "grammar_vi": "je…desto, falls, indem, sodass"
+    },
+    {
+     "id": "de-b2-u07",
+     "order": 7,
+     "title": "Feste Wendungen",
+     "title_vi": "Cụm cố định",
+     "grammar_vi": "Nomen-Verb-Verbindungen"
+    },
+    {
+     "id": "de-b2-u08",
+     "order": 8,
+     "title": "Behördensprache",
+     "title_vi": "Ngôn ngữ hành chính",
+     "grammar_vi": "Giới từ + Genitiv"
+    },
+    {
+     "id": "de-b2-u09",
+     "order": 9,
+     "title": "Tourismus & Kulturerbe",
+     "title_vi": "Du lịch và di sản",
+     "grammar_vi": "Dẫn tour"
+    },
+    {
+     "id": "de-b2-u10",
+     "order": 10,
+     "title": "Berufsleben",
+     "title_vi": "Đời sống công sở",
+     "grammar_vi": "Thư trang trọng"
+    },
+    {
+     "id": "de-b2-u11",
+     "order": 11,
+     "title": "Stellung nehmen",
+     "title_vi": "Nêu quan điểm",
+     "grammar_vi": "Viết lập luận"
+    },
+    {
+     "id": "de-b2-u12",
+     "order": 12,
+     "title": "Diskussion",
+     "title_vi": "Thảo luận",
+     "grammar_vi": "Phản biện lịch sự"
+    },
+    {
+     "id": "de-b2-u13",
+     "order": 13,
+     "title": "Gesellschaft",
+     "title_vi": "Xã hội",
+     "grammar_vi": "Mô tả số liệu"
+    }
+   ]
+  }
+ ]
+}
