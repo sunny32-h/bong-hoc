@@ -57,7 +57,7 @@ export async function unitScreen(view, { args, onCleanup }) {
         h('h2', {}, unit.title_vi),
         h('p', { class: 'muted small' }, 'Học xong unit này, mày có thể:'),
         h('ul', {}, unit.can_do_vi.map((c) => h('li', {}, c))),
-        h('p', { class: 'small muted' }, `${unit.vocab.length} từ mới · 1 điểm ngữ pháp · nghe · đọc · nói · ${gamesFor(L).length} game · kiểm tra (đạt từ 80%)`)));
+        h('p', { class: 'small muted' }, `${unit.vocab.length} từ mới · 1 điểm ngữ pháp · nghe · đọc · nói · ${gamesFor(L, unit).length} game · kiểm tra (đạt từ 80%)`)));
       if (fastLevels.includes(unit.level) && !us.passed) {
         add(body, h('div', { class: 'card soft' },
           h('h3', {}, icon('zap'), ' Đi nhanh'),
@@ -127,7 +127,7 @@ export async function unitScreen(view, { args, onCleanup }) {
 
     practice() {
       const list = h('div', { class: 'grid2' });
-      for (const g of gamesFor(L)) {
+      for (const g of gamesFor(L, unit)) {
         const info = GAMES[g];
         const best = us.games?.[g];
         add(list, h('a', { class: 'card', href: `#/game/${unitId}/${g}`, style: { textDecoration: 'none', color: 'inherit', marginBottom: 0 } },

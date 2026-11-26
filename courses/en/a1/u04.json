@@ -1,287 +1,1343 @@
 {
-  "id": "en-a1-u04",
-  "course": "en",
-  "level": "A1",
-  "order": 4,
-  "title": "Things",
-  "title_vi": "Đồ vật quanh ta",
-  "can_do_vi": [
-    "Tôi có thể gọi tên đồ vật quen thuộc với a hoặc an cho đúng.",
-    "Tôi có thể nói số nhiều và ĐỌC RÕ âm cuối -s, -es.",
-    "Tôi có thể chỉ đồ vật gần/xa bằng this, these, that, those."
+ "id": "en-a1-u04",
+ "course": "en",
+ "level": "A1",
+ "order": 4,
+ "title": "Things",
+ "title_vi": "Đồ vật quanh ta",
+ "can_do_vi": [
+  "Tôi có thể gọi tên đồ vật quen thuộc với a hoặc an cho đúng.",
+  "Tôi có thể nói số nhiều và ĐỌC RÕ âm cuối -s, -es.",
+  "Tôi có thể chỉ đồ vật gần/xa bằng this, these, that, those."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u04-v01",
+   "lemma": "book",
+   "pos": "noun",
+   "article": "a",
+   "plural": "books",
+   "plural_sound": "s",
+   "ipa": {
+    "us": "/bʊk/"
+   },
+   "meaning_vi": "quyển sách",
+   "collocations": [
+    "read a book"
+   ],
+   "examples": [
+    {
+     "en": "This is my book.",
+     "vi": "Đây là quyển sách của tôi."
+    }
+   ],
+   "tip_vi": "books: âm cuối /s/ nhẹ, không đọc thành \"búc\".",
+   "cognate_group": "buch-book",
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v02",
+   "lemma": "bag",
+   "pos": "noun",
+   "article": "a",
+   "plural": "bags",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/bæɡ/"
+   },
+   "meaning_vi": "cái túi, cái cặp",
+   "collocations": [
+    "a school bag"
+   ],
+   "examples": [
+    {
+     "en": "Is this your bag?",
+     "vi": "Đây có phải túi của bạn không?"
+    }
+   ],
+   "tip_vi": "Đừng nuốt âm /ɡ/ cuối: bag khác back.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v03",
+   "lemma": "phone",
+   "pos": "noun",
+   "article": "a",
+   "plural": "phones",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ˈfoʊn/"
+   },
+   "meaning_vi": "điện thoại",
+   "collocations": [
+    "a mobile phone"
+   ],
+   "examples": [
+    {
+     "en": "My phone is new.",
+     "vi": "Điện thoại của tôi mới."
+    }
+   ],
+   "tip_vi": "ph đọc là /f/.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v04",
+   "lemma": "key",
+   "pos": "noun",
+   "article": "a",
+   "plural": "keys",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ki/"
+   },
+   "meaning_vi": "chìa khóa",
+   "collocations": [
+    "a car key"
+   ],
+   "examples": [
+    {
+     "en": "These are my keys.",
+     "vi": "Đây là chìa khóa của tôi."
+    }
+   ],
+   "tip_vi": "Nguyên âm + y → chỉ thêm -s: key → keys (không phải \"kies\").",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v05",
+   "lemma": "umbrella",
+   "pos": "noun",
+   "article": "an",
+   "plural": "umbrellas",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ʌmˈbrɛlə/"
+   },
+   "meaning_vi": "cái ô, cái dù",
+   "collocations": [
+    "open an umbrella"
+   ],
+   "examples": [
+    {
+     "en": "This is an umbrella.",
+     "vi": "Đây là một cái ô."
+    }
+   ],
+   "tip_vi": "Bắt đầu bằng âm nguyên âm /ʌ/ → an umbrella.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v06",
+   "lemma": "apple",
+   "pos": "noun",
+   "article": "an",
+   "plural": "apples",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ˈæpəl/"
+   },
+   "meaning_vi": "quả táo",
+   "collocations": [
+    "eat an apple"
+   ],
+   "examples": [
+    {
+     "en": "I have an apple.",
+     "vi": "Tôi có một quả táo."
+    }
+   ],
+   "tip_vi": "an apple: nối âm, đọc gần như \"a-náp-pồ\".",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v07",
+   "lemma": "box",
+   "pos": "noun",
+   "article": "a",
+   "plural": "boxes",
+   "plural_sound": "iz",
+   "ipa": {
+    "us": "/bɑks/"
+   },
+   "meaning_vi": "cái hộp",
+   "collocations": [
+    "a big box"
+   ],
+   "examples": [
+    {
+     "en": "I have two boxes.",
+     "vi": "Tôi có hai cái hộp."
+    }
+   ],
+   "tip_vi": "Tận cùng -x → thêm -es, đọc thêm một âm tiết /ɪz/: boxes.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v08",
+   "lemma": "watch",
+   "pos": "noun",
+   "article": "a",
+   "plural": "watches",
+   "plural_sound": "iz",
+   "ipa": {
+    "us": "/ˈwɑtʃ/"
+   },
+   "meaning_vi": "đồng hồ đeo tay",
+   "collocations": [
+    "a new watch"
+   ],
+   "examples": [
+    {
+     "en": "This is a new watch.",
+     "vi": "Đây là một chiếc đồng hồ mới."
+    }
+   ],
+   "tip_vi": "watch còn là động từ \"xem\" (watch TV). Ở đây là danh từ. Tận cùng -ch → watches.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v09",
+   "lemma": "glass",
+   "pos": "noun",
+   "article": "a",
+   "plural": "glasses",
+   "plural_sound": "iz",
+   "ipa": {
+    "us": "/ɡlæs/"
+   },
+   "meaning_vi": "cái cốc thủy tinh",
+   "collocations": [
+    "a glass of water"
+   ],
+   "examples": [
+    {
+     "en": "Two glasses, please.",
+     "vi": "Cho tôi hai cái cốc."
+    }
+   ],
+   "tip_vi": "glasses còn có nghĩa \"kính đeo mắt\".",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v10",
+   "lemma": "bus",
+   "pos": "noun",
+   "article": "a",
+   "plural": "buses",
+   "plural_sound": "iz",
+   "ipa": {
+    "us": "/bʌs/"
+   },
+   "meaning_vi": "xe buýt",
+   "collocations": [
+    "a tour bus"
+   ],
+   "examples": [
+    {
+     "en": "The bus is here.",
+     "vi": "Xe buýt đến rồi."
+    }
+   ],
+   "tip_vi": "Tận cùng -s → buses, đọc /ˈbʌsɪz/.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v11",
+   "lemma": "city",
+   "pos": "noun",
+   "article": "a",
+   "plural": "cities",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ˈsɪti/"
+   },
+   "meaning_vi": "thành phố",
+   "collocations": [
+    "a big city"
+   ],
+   "examples": [
+    {
+     "en": "Hanoi is a city.",
+     "vi": "Hà Nội là một thành phố."
+    }
+   ],
+   "tip_vi": "Phụ âm + y → đổi y thành -ies: city → cities.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v12",
+   "lemma": "baby",
+   "pos": "noun",
+   "article": "a",
+   "plural": "babies",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ˈbeɪbi/"
+   },
+   "meaning_vi": "em bé",
+   "collocations": [
+    "a new baby"
+   ],
+   "examples": [
+    {
+     "en": "The baby is small.",
+     "vi": "Em bé nhỏ xíu."
+    }
+   ],
+   "tip_vi": "Phụ âm + y → -ies: babies.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v13",
+   "lemma": "child",
+   "pos": "noun",
+   "article": "a",
+   "plural": "children",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "ipa": {
+    "us": "/tʃaɪld/",
+    "us_plural": "/ˈtʃɪldrən/"
+   },
+   "meaning_vi": "đứa trẻ",
+   "collocations": [
+    "two children"
+   ],
+   "examples": [
+    {
+     "en": "I have two children.",
+     "vi": "Tôi có hai đứa con."
+    }
+   ],
+   "tip_vi": "Bất quy tắc: child → children (không phải \"childs\").",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v14",
+   "lemma": "person",
+   "pos": "noun",
+   "article": "a",
+   "plural": "people",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "ipa": {
+    "us": "/ˈpɝsən/",
+    "us_plural": "/ˈpipəl/"
+   },
+   "meaning_vi": "người",
+   "collocations": [
+    "ten people"
+   ],
+   "examples": [
+    {
+     "en": "This person is my friend. These people are tourists.",
+     "vi": "Người này là bạn tôi. Những người này là khách du lịch."
+    }
+   ],
+   "tip_vi": "Số nhiều thường dùng là people.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v15",
+   "lemma": "man",
+   "pos": "noun",
+   "article": "a",
+   "plural": "men",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "ipa": {
+    "us": "/ˈmæn/",
+    "us_plural": "/mɛn/"
+   },
+   "meaning_vi": "người đàn ông",
+   "collocations": [
+    "a tall man"
+   ],
+   "examples": [
+    {
+     "en": "That man is my father.",
+     "vi": "Người đàn ông kia là bố tôi."
+    }
+   ],
+   "tip_vi": "man /æ/ (miệng mở rộng) khác men /ɛ/.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v16",
+   "lemma": "woman",
+   "pos": "noun",
+   "article": "a",
+   "plural": "women",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "ipa": {
+    "us": "/ˈwʊmən/",
+    "us_plural": "/ˈwɪmən/"
+   },
+   "meaning_vi": "người phụ nữ",
+   "collocations": [
+    "a young woman"
+   ],
+   "examples": [
+    {
+     "en": "This woman is a tour guide.",
+     "vi": "Người phụ nữ này là hướng dẫn viên du lịch."
+    }
+   ],
+   "tip_vi": "women đọc /ˈwɪmən/: chữ o đọc như \"i\"!",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v17",
+   "lemma": "knife",
+   "pos": "noun",
+   "article": "a",
+   "plural": "knives",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "ipa": {
+    "us": "/ˈnaɪf/",
+    "us_plural": "/naɪvz/"
+   },
+   "meaning_vi": "con dao",
+   "collocations": [
+    "a sharp knife"
+   ],
+   "examples": [
+    {
+     "en": "Two knives, please.",
+     "vi": "Cho tôi hai con dao."
+    }
+   ],
+   "tip_vi": "k câm. -fe → -ves: knife → knives.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v18",
+   "lemma": "egg",
+   "pos": "noun",
+   "article": "an",
+   "plural": "eggs",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ɛɡ/"
+   },
+   "meaning_vi": "quả trứng",
+   "collocations": [
+    "a boiled egg"
+   ],
+   "examples": [
+    {
+     "en": "I have an egg.",
+     "vi": "Tôi có một quả trứng."
+    }
+   ],
+   "tip_vi": "Âm đầu là nguyên âm → an egg.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v19",
+   "lemma": "hour",
+   "pos": "noun",
+   "article": "an",
+   "plural": "hours",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/aʊɚ/"
+   },
+   "meaning_vi": "giờ (khoảng 60 phút)",
+   "collocations": [
+    "an hour"
+   ],
+   "examples": [
+    {
+     "en": "The tour is one hour.",
+     "vi": "Tour kéo dài một tiếng."
+    }
+   ],
+   "tip_vi": "h câm! Đọc bắt đầu bằng nguyên âm /aʊ/ → AN hour.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v20",
+   "lemma": "university",
+   "pos": "noun",
+   "article": "a",
+   "plural": "universities",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/junɪˈvɝsəti/"
+   },
+   "meaning_vi": "trường đại học",
+   "collocations": [
+    "a big university"
+   ],
+   "examples": [
+    {
+     "en": "It is a university.",
+     "vi": "Đó là một trường đại học."
+    }
+   ],
+   "tip_vi": "Chữ u nhưng đọc /ju/ (phụ âm) → A university.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v21",
+   "lemma": "photo",
+   "pos": "noun",
+   "article": "a",
+   "plural": "photos",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/ˈfoʊtoʊ/"
+   },
+   "meaning_vi": "tấm ảnh",
+   "collocations": [
+    "take a photo"
+   ],
+   "examples": [
+    {
+     "en": "Can I take a photo?",
+     "vi": "Tôi chụp một tấm ảnh được không?"
+    }
+   ],
+   "tip_vi": "Cụm rất hay dùng khi dẫn tour: take a photo. Số nhiều: photos (không có e).",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  },
+  {
+   "id": "en-a1-u04-v22",
+   "lemma": "tomato",
+   "pos": "noun",
+   "article": "a",
+   "plural": "tomatoes",
+   "plural_sound": "z",
+   "ipa": {
+    "us": "/təˈmeɪtoʊ/"
+   },
+   "meaning_vi": "quả cà chua",
+   "collocations": [
+    "two tomatoes"
+   ],
+   "examples": [
+    {
+     "en": "I have three tomatoes.",
+     "vi": "Tôi có ba quả cà chua."
+    }
+   ],
+   "tip_vi": "tomato → tomatoes (có e), nhưng photo → photos. Phải học thuộc.",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ]
+  }
+ ],
+ "grammar": {
+  "id": "en-g-nouns-a-an-plural",
+  "title_vi": "a / an · số nhiều -s, -es · this, these, that, those",
+  "explain_vi": [
+   "a và an đều là \"một\". Chọn theo ÂM ĐỌC đầu tiên, không theo chữ viết: âm nguyên âm → an (an apple, an hour); âm phụ âm → a (a bag, a university /ju/).",
+   "Số nhiều thường thêm -s: book → books. Sau s, ss, x, ch, sh thêm -es: box → boxes, watch → watches. Phụ âm + y → -ies: city → cities. Một số từ -f/-fe → -ves: knife → knives.",
+   "Có từ bất quy tắc phải học thuộc: child → children, man → men, woman → women, person → people.",
+   "Đọc đuôi số nhiều: /s/ sau âm vô thanh như /k/ /p/ /t/ /f/ (books); /ɪz/ sau âm xì như /s/ /z/ /ʃ/ /tʃ/ /dʒ/ (boxes, watches); /z/ ở các trường hợp còn lại (bags, keys).",
+   "Gần mình: this (1 cái), these (nhiều cái). Xa mình: that (1 cái), those (nhiều cái). Số nhiều thì động từ là are: These are my keys."
   ],
-  "vocab": [
-    { "id": "en-a1-u04-v01", "lemma": "book", "pos": "noun", "article": "a", "plural": "books", "plural_sound": "s",
-      "ipa": { "us": "/bʊk/" }, "meaning_vi": "quyển sách", "collocations": ["read a book"],
-      "examples": [{ "en": "This is my book.", "vi": "Đây là quyển sách của tôi." }],
-      "tip_vi": "books: âm cuối /s/ nhẹ, không đọc thành \"búc\".", "cognate_group": "buch-book",
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v02", "lemma": "bag", "pos": "noun", "article": "a", "plural": "bags", "plural_sound": "z",
-      "ipa": { "us": "/bæɡ/" }, "meaning_vi": "cái túi, cái cặp", "collocations": ["a school bag"],
-      "examples": [{ "en": "Is this your bag?", "vi": "Đây có phải túi của bạn không?" }],
-      "tip_vi": "Đừng nuốt âm /ɡ/ cuối: bag khác back.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v03", "lemma": "phone", "pos": "noun", "article": "a", "plural": "phones", "plural_sound": "z",
-      "ipa": { "us": "/foʊn/" }, "meaning_vi": "điện thoại", "collocations": ["a mobile phone"],
-      "examples": [{ "en": "My phone is new.", "vi": "Điện thoại của tôi mới." }],
-      "tip_vi": "ph đọc là /f/.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v04", "lemma": "key", "pos": "noun", "article": "a", "plural": "keys", "plural_sound": "z",
-      "ipa": { "us": "/ki/" }, "meaning_vi": "chìa khóa", "collocations": ["a car key"],
-      "examples": [{ "en": "These are my keys.", "vi": "Đây là chìa khóa của tôi." }],
-      "tip_vi": "Nguyên âm + y → chỉ thêm -s: key → keys (không phải \"kies\").", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v05", "lemma": "umbrella", "pos": "noun", "article": "an", "plural": "umbrellas", "plural_sound": "z",
-      "ipa": { "us": "/ʌmˈbrɛlə/" }, "meaning_vi": "cái ô, cái dù", "collocations": ["open an umbrella"],
-      "examples": [{ "en": "This is an umbrella.", "vi": "Đây là một cái ô." }],
-      "tip_vi": "Bắt đầu bằng âm nguyên âm /ʌ/ → an umbrella.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v06", "lemma": "apple", "pos": "noun", "article": "an", "plural": "apples", "plural_sound": "z",
-      "ipa": { "us": "/ˈæpəl/" }, "meaning_vi": "quả táo", "collocations": ["eat an apple"],
-      "examples": [{ "en": "I have an apple.", "vi": "Tôi có một quả táo." }],
-      "tip_vi": "an apple: nối âm, đọc gần như \"a-náp-pồ\".", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v07", "lemma": "box", "pos": "noun", "article": "a", "plural": "boxes", "plural_sound": "iz",
-      "ipa": { "us": "/bɑks/" }, "meaning_vi": "cái hộp", "collocations": ["a big box"],
-      "examples": [{ "en": "I have two boxes.", "vi": "Tôi có hai cái hộp." }],
-      "tip_vi": "Tận cùng -x → thêm -es, đọc thêm một âm tiết /ɪz/: boxes.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v08", "lemma": "watch", "pos": "noun", "article": "a", "plural": "watches", "plural_sound": "iz",
-      "ipa": { "us": "/wɑtʃ/" }, "meaning_vi": "đồng hồ đeo tay", "collocations": ["a new watch"],
-      "examples": [{ "en": "This is a new watch.", "vi": "Đây là một chiếc đồng hồ mới." }],
-      "tip_vi": "watch còn là động từ \"xem\" (watch TV). Ở đây là danh từ. Tận cùng -ch → watches.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v09", "lemma": "glass", "pos": "noun", "article": "a", "plural": "glasses", "plural_sound": "iz",
-      "ipa": { "us": "/ɡlæs/" }, "meaning_vi": "cái cốc thủy tinh", "collocations": ["a glass of water"],
-      "examples": [{ "en": "Two glasses, please.", "vi": "Cho tôi hai cái cốc." }],
-      "tip_vi": "glasses còn có nghĩa \"kính đeo mắt\".", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v10", "lemma": "bus", "pos": "noun", "article": "a", "plural": "buses", "plural_sound": "iz",
-      "ipa": { "us": "/bʌs/" }, "meaning_vi": "xe buýt", "collocations": ["a tour bus"],
-      "examples": [{ "en": "The bus is here.", "vi": "Xe buýt đến rồi." }],
-      "tip_vi": "Tận cùng -s → buses, đọc /ˈbʌsɪz/.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v11", "lemma": "city", "pos": "noun", "article": "a", "plural": "cities", "plural_sound": "z",
-      "ipa": { "us": "/ˈsɪti/" }, "meaning_vi": "thành phố", "collocations": ["a big city"],
-      "examples": [{ "en": "Hanoi is a city.", "vi": "Hà Nội là một thành phố." }],
-      "tip_vi": "Phụ âm + y → đổi y thành -ies: city → cities.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v12", "lemma": "baby", "pos": "noun", "article": "a", "plural": "babies", "plural_sound": "z",
-      "ipa": { "us": "/ˈbeɪbi/" }, "meaning_vi": "em bé", "collocations": ["a new baby"],
-      "examples": [{ "en": "The baby is small.", "vi": "Em bé nhỏ xíu." }],
-      "tip_vi": "Phụ âm + y → -ies: babies.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v13", "lemma": "child", "pos": "noun", "article": "a", "plural": "children", "plural_sound": "irregular",
-      "irregular": true, "ipa": { "us": "/tʃaɪld/", "us_plural": "/ˈtʃɪldrən/" }, "meaning_vi": "đứa trẻ", "collocations": ["two children"],
-      "examples": [{ "en": "I have two children.", "vi": "Tôi có hai đứa con." }],
-      "tip_vi": "Bất quy tắc: child → children (không phải \"childs\").", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v14", "lemma": "person", "pos": "noun", "article": "a", "plural": "people", "plural_sound": "irregular",
-      "irregular": true, "ipa": { "us": "/ˈpɝsən/", "us_plural": "/ˈpipəl/" }, "meaning_vi": "người", "collocations": ["ten people"],
-      "examples": [{ "en": "This person is my friend. These people are tourists.", "vi": "Người này là bạn tôi. Những người này là khách du lịch." }],
-      "tip_vi": "Số nhiều thường dùng là people.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v15", "lemma": "man", "pos": "noun", "article": "a", "plural": "men", "plural_sound": "irregular",
-      "irregular": true, "ipa": { "us": "/mæn/", "us_plural": "/mɛn/" }, "meaning_vi": "người đàn ông", "collocations": ["a tall man"],
-      "examples": [{ "en": "That man is my father.", "vi": "Người đàn ông kia là bố tôi." }],
-      "tip_vi": "man /æ/ (miệng mở rộng) khác men /ɛ/.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v16", "lemma": "woman", "pos": "noun", "article": "a", "plural": "women", "plural_sound": "irregular",
-      "irregular": true, "ipa": { "us": "/ˈwʊmən/", "us_plural": "/ˈwɪmɪn/" }, "meaning_vi": "người phụ nữ", "collocations": ["a young woman"],
-      "examples": [{ "en": "This woman is a tour guide.", "vi": "Người phụ nữ này là hướng dẫn viên du lịch." }],
-      "tip_vi": "women đọc /ˈwɪmɪn/: chữ o đọc như \"i\"!", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v17", "lemma": "knife", "pos": "noun", "article": "a", "plural": "knives", "plural_sound": "irregular",
-      "irregular": true, "ipa": { "us": "/naɪf/", "us_plural": "/naɪvz/" }, "meaning_vi": "con dao", "collocations": ["a sharp knife"],
-      "examples": [{ "en": "Two knives, please.", "vi": "Cho tôi hai con dao." }],
-      "tip_vi": "k câm. -fe → -ves: knife → knives.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v18", "lemma": "egg", "pos": "noun", "article": "an", "plural": "eggs", "plural_sound": "z",
-      "ipa": { "us": "/ɛɡ/" }, "meaning_vi": "quả trứng", "collocations": ["a boiled egg"],
-      "examples": [{ "en": "I have an egg.", "vi": "Tôi có một quả trứng." }],
-      "tip_vi": "Âm đầu là nguyên âm → an egg.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v19", "lemma": "hour", "pos": "noun", "article": "an", "plural": "hours", "plural_sound": "z",
-      "ipa": { "us": "/aʊɚ/" }, "meaning_vi": "giờ (khoảng 60 phút)", "collocations": ["an hour"],
-      "examples": [{ "en": "The tour is one hour.", "vi": "Tour kéo dài một tiếng." }],
-      "tip_vi": "h câm! Đọc bắt đầu bằng nguyên âm /aʊ/ → AN hour.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v20", "lemma": "university", "pos": "noun", "article": "a", "plural": "universities", "plural_sound": "z",
-      "ipa": { "us": "/junɪˈvɝsəti/" }, "meaning_vi": "trường đại học", "collocations": ["a big university"],
-      "examples": [{ "en": "It is a university.", "vi": "Đó là một trường đại học." }],
-      "tip_vi": "Chữ u nhưng đọc /ju/ (phụ âm) → A university.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v21", "lemma": "photo", "pos": "noun", "article": "a", "plural": "photos", "plural_sound": "z",
-      "ipa": { "us": "/ˈfoʊtoʊ/" }, "meaning_vi": "tấm ảnh", "collocations": ["take a photo"],
-      "examples": [{ "en": "Can I take a photo?", "vi": "Tôi chụp một tấm ảnh được không?" }],
-      "tip_vi": "Cụm rất hay dùng khi dẫn tour: take a photo. Số nhiều: photos (không có e).", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] },
-    { "id": "en-a1-u04-v22", "lemma": "tomato", "pos": "noun", "article": "a", "plural": "tomatoes", "plural_sound": "z",
-      "ipa": { "us": "/təˈmeɪtoʊ/" }, "meaning_vi": "quả cà chua", "collocations": ["two tomatoes"],
-      "examples": [{ "en": "I have three tomatoes.", "vi": "Tôi có ba quả cà chua." }],
-      "tip_vi": "tomato → tomatoes (có e), nhưng photo → photos. Phải học thuộc.", "cognate_group": null,
-      "status": "verified", "refs": ["en.wiktionary"] }
+  "table": {
+   "head": [
+    "",
+    "một cái",
+    "nhiều cái"
+   ],
+   "rows": [
+    [
+     "gần",
+     "This is a book.",
+     "These are books."
+    ],
+    [
+     "xa",
+     "That is an apple.",
+     "Those are apples."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không đổi danh từ khi nhiều (\"hai quyển sách\"), nên người Việt rất hay quên -s, và nhất là hay KHÔNG ĐỌC âm cuối. Trong tiếng Anh, thiếu âm cuối có thể làm người nghe hiểu sai: \"two book\" nghe như lỗi ngữ pháp. Tiếng Việt cũng không có a/an: phải tập chọn theo âm.",
+  "correct": [
+   "I have two books.",
+   "This is an umbrella.",
+   "It is a university.",
+   "These are my keys."
   ],
-  "grammar": {
-    "id": "en-g-nouns-a-an-plural",
-    "title_vi": "a / an · số nhiều -s, -es · this, these, that, those",
-    "explain_vi": [
-      "a và an đều là \"một\". Chọn theo ÂM ĐỌC đầu tiên, không theo chữ viết: âm nguyên âm → an (an apple, an hour); âm phụ âm → a (a bag, a university /ju/).",
-      "Số nhiều thường thêm -s: book → books. Sau s, ss, x, ch, sh thêm -es: box → boxes, watch → watches. Phụ âm + y → -ies: city → cities. Một số từ -f/-fe → -ves: knife → knives.",
-      "Có từ bất quy tắc phải học thuộc: child → children, man → men, woman → women, person → people.",
-      "Đọc đuôi số nhiều: /s/ sau âm vô thanh như /k/ /p/ /t/ /f/ (books); /ɪz/ sau âm xì như /s/ /z/ /ʃ/ /tʃ/ /dʒ/ (boxes, watches); /z/ ở các trường hợp còn lại (bags, keys).",
-      "Gần mình: this (1 cái), these (nhiều cái). Xa mình: that (1 cái), those (nhiều cái). Số nhiều thì động từ là are: These are my keys."
+  "wrong": [
+   {
+    "text": "I have two book.",
+    "fix": "I have two books.",
+    "why_vi": "Hai cái → thêm -s, và đọc rõ /s/."
+   },
+   {
+    "text": "This is a umbrella.",
+    "fix": "This is an umbrella.",
+    "why_vi": "umbrella bắt đầu bằng âm nguyên âm → an."
+   },
+   {
+    "text": "It is an university.",
+    "fix": "It is a university.",
+    "why_vi": "university đọc /ju/, là âm phụ âm → a."
+   },
+   {
+    "text": "These is my keys.",
+    "fix": "These are my keys.",
+    "why_vi": "These (số nhiều) → are."
+   },
+   {
+    "text": "I have three childs.",
+    "fix": "I have three children.",
+    "why_vi": "child là từ bất quy tắc → children."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở quầy lễ tân khách sạn: đồ bỏ quên",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning! Is this your umbrella?",
+    "vi": "Chào buổi sáng! Đây có phải ô của anh không?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "Oh yes! That is my umbrella. Thank you!",
+    "vi": "Ồ đúng rồi! Đó là ô của tôi. Cảm ơn!"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "And are these your keys?",
+    "vi": "Còn đây có phải chìa khóa của anh không?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "No, those are not my keys. My keys are in my bag.",
+    "vi": "Không, đó không phải chìa khóa của tôi. Chìa khóa của tôi ở trong túi."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "OK. Is this your phone?",
+    "vi": "Vâng. Đây có phải điện thoại của anh không?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "Yes, it is! Thank you very much.",
+    "vi": "Đúng rồi! Cảm ơn nhiều."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You're welcome. And this is a photo. Is it your photo?",
+    "vi": "Không có gì. Còn đây là một tấm ảnh. Ảnh của anh à?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "No, it isn't.",
+    "vi": "Không phải."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Cái ô có phải của khách không?",
+    "options": [
+     "Có",
+     "Không"
     ],
-    "table": {
-      "head": ["", "một cái", "nhiều cái"],
-      "rows": [
-        ["gần", "This is a book.", "These are books."],
-        ["xa", "That is an apple.", "Those are apples."]
-      ]
+    "answer": 0
+   },
+   {
+    "q_vi": "Chìa khóa trên quầy có phải của khách không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Chìa khóa của khách ở đâu?",
+    "options": [
+     "in the bus",
+     "in my bag",
+     "in the box"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Khách lấy lại những gì?",
+    "options": [
+     "the umbrella and the phone",
+     "the keys and the photo",
+     "the phone and the photo"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Trong túi của Linh có gì?",
+  "text": "This is my bag. It is a big bag. In my bag, I have a book, a phone, two keys and an apple. I have a photo too. It is a photo of my family: my mother, my father and two children. The children are my brother and me!",
+  "vi": "Đây là túi của tôi. Đó là một cái túi to. Trong túi, tôi có một quyển sách, một điện thoại, hai chìa khóa và một quả táo. Tôi còn có một tấm ảnh. Đó là ảnh gia đình tôi: mẹ, bố và hai đứa trẻ. Hai đứa trẻ là anh trai tôi và tôi!",
+  "questions": [
+   {
+    "q_vi": "Có mấy chìa khóa?",
+    "options": [
+     "one",
+     "two",
+     "three"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Trong túi có loại quả nào?",
+    "options": [
+     "an apple",
+     "a tomato",
+     "an egg"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Tấm ảnh chụp ai?",
+    "options": [
+     "bạn bè",
+     "gia đình",
+     "khách du lịch"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "\"two children\" trong ảnh là ai?",
+    "options": [
+     "anh trai và người viết",
+     "hai em bé lạ",
+     "bố và mẹ"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "This is an umbrella.",
+    "vi": "Đây là một cái ô."
+   },
+   {
+    "text": "These are my keys.",
+    "vi": "Đây là chìa khóa của tôi."
+   },
+   {
+    "text": "I have two books.",
+    "vi": "Tôi có hai quyển sách. (đọc rõ /s/ cuối)"
+   },
+   {
+    "text": "Three boxes, please.",
+    "vi": "Cho tôi ba cái hộp. (boxes có 2 âm tiết)"
+   },
+   {
+    "text": "Can I take a photo?",
+    "vi": "Tôi chụp một tấm ảnh được không?"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "These are my keys.",
+    "vi": "Đây là chìa khóa của tôi."
+   },
+   {
+    "answer": "This is an apple.",
+    "vi": "Đây là một quả táo."
+   },
+   {
+    "answer": "I have two books.",
+    "vi": "Tôi có hai quyển sách."
+   },
+   {
+    "answer": "Those are my bags.",
+    "vi": "Kia là những cái túi của tôi."
+   },
+   {
+    "answer": "Is this your phone?",
+    "vi": "Đây có phải điện thoại của bạn không?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "This is ___ umbrella.",
+    "vi": "Đây là một cái ô.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": "an",
+    "hint_vi": "umbrella bắt đầu bằng âm nguyên âm"
+   },
+   {
+    "text": "I have two ___.",
+    "vi": "Tôi có hai cái hộp. (box)",
+    "answer": "boxes",
+    "hint_vi": "-x → -es"
+   },
+   {
+    "text": "___ are my keys.",
+    "vi": "Đây là chìa khóa của tôi.",
+    "options": [
+     "This",
+     "These"
+    ],
+    "answer": "These",
+    "hint_vi": "nhiều cái, ở gần"
+   },
+   {
+    "text": "I have three ___.",
+    "vi": "Tôi có ba đứa con. (child)",
+    "answer": "children",
+    "hint_vi": "bất quy tắc"
+   },
+   {
+    "text": "The tour is ___ hour.",
+    "vi": "Tour kéo dài một tiếng.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": "an",
+    "hint_vi": "h câm"
+   },
+   {
+    "text": "It is ___ university.",
+    "vi": "Đó là một trường đại học.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": "a",
+    "hint_vi": "university đọc /ju/"
+   },
+   {
+    "text": "Hanoi and Hue are ___.",
+    "vi": "Hà Nội và Huế là những thành phố. (city)",
+    "answer": "cities",
+    "hint_vi": "phụ âm + y → -ies"
+   },
+   {
+    "text": "___ is my bag, over there.",
+    "vi": "Kia là túi của tôi, ở đằng kia.",
+    "options": [
+     "That",
+     "Those"
+    ],
+    "answer": "That",
+    "hint_vi": "một cái, ở xa"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "This is my phone.",
+    "vi": "Đây là điện thoại của tôi."
+   },
+   {
+    "text": "These are my keys.",
+    "vi": "Đây là chìa khóa của tôi."
+   },
+   {
+    "text": "I have an apple.",
+    "vi": "Tôi có một quả táo."
+   },
+   {
+    "text": "I have two bags.",
+    "vi": "Tôi có hai cái túi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách bỏ quên đồ trên xe tour",
+   "scene_vi": "Mày là hướng dẫn viên. Một khách du lịch quay lại xe buýt tìm đồ.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "Excuse me! My bag is on the bus.",
+     "vi": "Xin lỗi! Túi của tôi ở trên xe buýt."
     },
-    "compare_vi": "Tiếng Việt không đổi danh từ khi nhiều (\"hai quyển sách\"), nên người Việt rất hay quên -s, và nhất là hay KHÔNG ĐỌC âm cuối. Trong tiếng Anh, thiếu âm cuối có thể làm người nghe hiểu sai: \"two book\" nghe như lỗi ngữ pháp. Tiếng Việt cũng không có a/an: phải tập chọn theo âm.",
-    "correct": ["I have two books.", "This is an umbrella.", "It is a university.", "These are my keys."],
-    "wrong": [
-      { "text": "I have two book.", "fix": "I have two books.", "why_vi": "Hai cái → thêm -s, và đọc rõ /s/." },
-      { "text": "This is a umbrella.", "fix": "This is an umbrella.", "why_vi": "umbrella bắt đầu bằng âm nguyên âm → an." },
-      { "text": "It is an university.", "fix": "It is a university.", "why_vi": "university đọc /ju/, là âm phụ âm → a." },
-      { "text": "These is my keys.", "fix": "These are my keys.", "why_vi": "These (số nhiều) → are." },
-      { "text": "I have three childs.", "fix": "I have three children.", "why_vi": "child là từ bất quy tắc → children." }
-    ]
-  },
-  "listening": {
-    "title_vi": "Ở quầy lễ tân khách sạn: đồ bỏ quên",
-    "lines": [
-      { "speaker": "Receptionist", "text": "Good morning! Is this your umbrella?", "vi": "Chào buổi sáng! Đây có phải ô của anh không?" },
-      { "speaker": "Guest", "text": "Oh yes! That is my umbrella. Thank you!", "vi": "Ồ đúng rồi! Đó là ô của tôi. Cảm ơn!" },
-      { "speaker": "Receptionist", "text": "And are these your keys?", "vi": "Còn đây có phải chìa khóa của anh không?" },
-      { "speaker": "Guest", "text": "No, those are not my keys. My keys are in my bag.", "vi": "Không, đó không phải chìa khóa của tôi. Chìa khóa của tôi ở trong túi." },
-      { "speaker": "Receptionist", "text": "OK. Is this your phone?", "vi": "Vâng. Đây có phải điện thoại của anh không?" },
-      { "speaker": "Guest", "text": "Yes, it is! Thank you very much.", "vi": "Đúng rồi! Cảm ơn nhiều." },
-      { "speaker": "Receptionist", "text": "You're welcome. And this is a photo. Is it your photo?", "vi": "Không có gì. Còn đây là một tấm ảnh. Ảnh của anh à?" },
-      { "speaker": "Guest", "text": "No, it isn't.", "vi": "Không phải." }
-    ],
-    "questions": [
-      { "q_vi": "Cái ô có phải của khách không?", "options": ["Có", "Không"], "answer": 0 },
-      { "q_vi": "Chìa khóa trên quầy có phải của khách không?", "options": ["Có", "Không"], "answer": 1 },
-      { "q_vi": "Chìa khóa của khách ở đâu?", "options": ["in the bus", "in my bag", "in the box"], "answer": 1 },
-      { "q_vi": "Khách lấy lại những gì?", "options": ["the umbrella and the phone", "the keys and the photo", "the phone and the photo"], "answer": 0 }
-    ]
-  },
-  "reading": {
-    "title_vi": "Trong túi của Linh có gì?",
-    "text": "This is my bag. It is a big bag. In my bag, I have a book, a phone, two keys and an apple. I have a photo too. It is a photo of my family: my mother, my father and two children. The children are my brother and me!",
-    "vi": "Đây là túi của tôi. Đó là một cái túi to. Trong túi, tôi có một quyển sách, một điện thoại, hai chìa khóa và một quả táo. Tôi còn có một tấm ảnh. Đó là ảnh gia đình tôi: mẹ, bố và hai đứa trẻ. Hai đứa trẻ là anh trai tôi và tôi!",
-    "questions": [
-      { "q_vi": "Có mấy chìa khóa?", "options": ["one", "two", "three"], "answer": 1 },
-      { "q_vi": "Trong túi có loại quả nào?", "options": ["an apple", "a tomato", "an egg"], "answer": 0 },
-      { "q_vi": "Tấm ảnh chụp ai?", "options": ["bạn bè", "gia đình", "khách du lịch"], "answer": 1 },
-      { "q_vi": "\"two children\" trong ảnh là ai?", "options": ["anh trai và người viết", "hai em bé lạ", "bố và mẹ"], "answer": 0 }
-    ]
-  },
-  "speaking": {
-    "sentences": [
-      { "text": "This is an umbrella.", "vi": "Đây là một cái ô." },
-      { "text": "These are my keys.", "vi": "Đây là chìa khóa của tôi." },
-      { "text": "I have two books.", "vi": "Tôi có hai quyển sách. (đọc rõ /s/ cuối)" },
-      { "text": "Three boxes, please.", "vi": "Cho tôi ba cái hộp. (boxes có 2 âm tiết)" },
-      { "text": "Can I take a photo?", "vi": "Tôi chụp một tấm ảnh được không?" }
-    ]
-  },
-  "practice": {
-    "build": [
-      { "answer": "These are my keys.", "vi": "Đây là chìa khóa của tôi." },
-      { "answer": "This is an apple.", "vi": "Đây là một quả táo." },
-      { "answer": "I have two books.", "vi": "Tôi có hai quyển sách." },
-      { "answer": "Those are my bags.", "vi": "Kia là những cái túi của tôi." },
-      { "answer": "Is this your phone?", "vi": "Đây có phải điện thoại của bạn không?" }
-    ],
-    "gap": [
-      { "text": "This is ___ umbrella.", "vi": "Đây là một cái ô.", "options": ["a", "an"], "answer": "an", "hint_vi": "umbrella bắt đầu bằng âm nguyên âm" },
-      { "text": "I have two ___.", "vi": "Tôi có hai cái hộp. (box)", "answer": "boxes", "hint_vi": "-x → -es" },
-      { "text": "___ are my keys.", "vi": "Đây là chìa khóa của tôi.", "options": ["This", "These"], "answer": "These", "hint_vi": "nhiều cái, ở gần" },
-      { "text": "I have three ___.", "vi": "Tôi có ba đứa con. (child)", "answer": "children", "hint_vi": "bất quy tắc" },
-      { "text": "The tour is ___ hour.", "vi": "Tour kéo dài một tiếng.", "options": ["a", "an"], "answer": "an", "hint_vi": "h câm" },
-      { "text": "It is ___ university.", "vi": "Đó là một trường đại học.", "options": ["a", "an"], "answer": "a", "hint_vi": "university đọc /ju/" },
-      { "text": "Hanoi and Hue are ___.", "vi": "Hà Nội và Huế là những thành phố. (city)", "answer": "cities", "hint_vi": "phụ âm + y → -ies" },
-      { "text": "___ is my bag, over there.", "vi": "Kia là túi của tôi, ở đằng kia.", "options": ["That", "Those"], "answer": "That", "hint_vi": "một cái, ở xa" }
-    ],
-    "dictation": [
-      { "text": "This is my phone.", "vi": "Đây là điện thoại của tôi." },
-      { "text": "These are my keys.", "vi": "Đây là chìa khóa của tôi." },
-      { "text": "I have an apple.", "vi": "Tôi có một quả táo." },
-      { "text": "I have two bags.", "vi": "Tôi có hai cái túi." }
-    ],
-    "dialogue": {
-      "title_vi": "Khách bỏ quên đồ trên xe tour",
-      "scene_vi": "Mày là hướng dẫn viên. Một khách du lịch quay lại xe buýt tìm đồ.",
-      "turns": [
-        { "speaker": "Tourist", "text": "Excuse me! My bag is on the bus.", "vi": "Xin lỗi! Túi của tôi ở trên xe buýt." },
-        { "choose": [
-          { "text": "OK. Is this your bag?", "ok": true, "why_vi": "Đúng: một cái túi, ở gần → this." },
-          { "text": "OK. Are this your bag?", "ok": false, "why_vi": "this (số ít) → is, không phải are." },
-          { "text": "OK. Is this your bags?", "ok": false, "why_vi": "Một cái túi → bag, không có -s." }
-        ] },
-        { "speaker": "Tourist", "text": "No, it isn't. That is my bag, there!", "vi": "Không phải. Cái kia mới là túi của tôi, ở đằng kia!" },
-        { "choose": [
-          { "text": "Here you are.", "ok": true, "why_vi": "\"Của anh/chị đây\": câu đưa đồ rất hay dùng." },
-          { "text": "Those is your bag.", "ok": false, "why_vi": "Một cái túi → That is, không phải Those is." },
-          { "text": "Here you are, an bag.", "ok": false, "why_vi": "bag bắt đầu bằng âm phụ âm → a bag." }
-        ] },
-        { "speaker": "Tourist", "text": "Thank you! Oh, and my phone? Where is my phone?", "vi": "Cảm ơn! À, còn điện thoại? Điện thoại của tôi đâu?" },
-        { "choose": [
-          { "text": "Is this your phone?", "ok": true, "why_vi": "Đúng." },
-          { "text": "Is these your phone?", "ok": false, "why_vi": "these là số nhiều, ở đây chỉ một cái điện thoại." },
-          { "text": "Is this you phone?", "ok": false, "why_vi": "\"của bạn\" là your, không phải you." }
-        ] },
-        { "speaker": "Tourist", "text": "Yes! Thank you very much!", "vi": "Đúng rồi! Cảm ơn nhiều!" },
-        { "choose": [
-          { "text": "You're welcome!", "ok": true, "why_vi": "Đáp lại lời cảm ơn: \"Không có gì!\"" },
-          { "text": "Yes, I am.", "ok": false, "why_vi": "Câu này không đáp lại lời cảm ơn." }
-        ] }
-      ]
+    {
+     "choose": [
+      {
+       "text": "OK. Is this your bag?",
+       "ok": true,
+       "why_vi": "Đúng: một cái túi, ở gần → this."
+      },
+      {
+       "text": "OK. Are this your bag?",
+       "ok": false,
+       "why_vi": "this (số ít) → is, không phải are."
+      },
+      {
+       "text": "OK. Is this your bags?",
+       "ok": false,
+       "why_vi": "Một cái túi → bag, không có -s."
+      }
+     ]
     },
-    "fix": [
-      { "words": ["I", "have", "two", "book."], "wrong": 3, "fix": "books.", "why_vi": "Hai cái → -s." },
-      { "words": ["This", "is", "a", "umbrella."], "wrong": 2, "fix": "an", "why_vi": "Âm nguyên âm → an." },
-      { "words": ["These", "is", "my", "keys."], "wrong": 1, "fix": "are", "why_vi": "These → are." },
-      { "words": ["I", "have", "three", "childs."], "wrong": 3, "fix": "children.", "why_vi": "Bất quy tắc: children." },
-      { "words": ["It", "is", "an", "university."], "wrong": 2, "fix": "a", "why_vi": "university đọc /ju/ → a." }
+    {
+     "speaker": "Tourist",
+     "text": "No, it isn't. That is my bag, there!",
+     "vi": "Không phải. Cái kia mới là túi của tôi, ở đằng kia!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Here you are.",
+       "ok": true,
+       "why_vi": "\"Của anh/chị đây\": câu đưa đồ rất hay dùng."
+      },
+      {
+       "text": "Those is your bag.",
+       "ok": false,
+       "why_vi": "Một cái túi → That is, không phải Those is."
+      },
+      {
+       "text": "Here you are, an bag.",
+       "ok": false,
+       "why_vi": "bag bắt đầu bằng âm phụ âm → a bag."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Thank you! Oh, and my phone? Where is my phone?",
+     "vi": "Cảm ơn! À, còn điện thoại? Điện thoại của tôi đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Is this your phone?",
+       "ok": true,
+       "why_vi": "Đúng."
+      },
+      {
+       "text": "Is these your phone?",
+       "ok": false,
+       "why_vi": "these là số nhiều, ở đây chỉ một cái điện thoại."
+      },
+      {
+       "text": "Is this you phone?",
+       "ok": false,
+       "why_vi": "\"của bạn\" là your, không phải you."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Yes! Thank you very much!",
+     "vi": "Đúng rồi! Cảm ơn nhiều!"
+    },
+    {
+     "choose": [
+      {
+       "text": "You're welcome!",
+       "ok": true,
+       "why_vi": "Đáp lại lời cảm ơn: \"Không có gì!\""
+      },
+      {
+       "text": "Yes, I am.",
+       "ok": false,
+       "why_vi": "Câu này không đáp lại lời cảm ơn."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "have",
+     "two",
+     "book."
     ],
-    "aanthe": [
-      { "word": "umbrella", "answer": "an", "why_vi": "âm /ʌ/ là nguyên âm" },
-      { "word": "apple", "answer": "an", "why_vi": "âm /æ/ là nguyên âm" },
-      { "word": "egg", "answer": "an", "why_vi": "âm /ɛ/ là nguyên âm" },
-      { "word": "hour", "answer": "an", "why_vi": "h câm, đọc /aʊ/" },
-      { "word": "university", "answer": "a", "why_vi": "đọc /ju/, là phụ âm" },
-      { "word": "bag", "answer": "a", "why_vi": "/b/ là phụ âm" },
-      { "word": "phone", "answer": "a", "why_vi": "/f/ là phụ âm" },
-      { "word": "book", "answer": "a", "why_vi": "/b/ là phụ âm" },
-      { "word": "box", "answer": "a", "why_vi": "/b/ là phụ âm" },
-      { "word": "key", "answer": "a", "why_vi": "/k/ là phụ âm" },
-      { "word": "old bag", "answer": "an", "why_vi": "chọn theo từ đứng ngay sau: old bắt đầu bằng nguyên âm" },
-      { "word": "photo", "answer": "a", "why_vi": "/f/ là phụ âm" }
+    "wrong": 3,
+    "fix": "books.",
+    "why_vi": "Hai cái → -s."
+   },
+   {
+    "words": [
+     "This",
+     "is",
+     "a",
+     "umbrella."
+    ],
+    "wrong": 2,
+    "fix": "an",
+    "why_vi": "Âm nguyên âm → an."
+   },
+   {
+    "words": [
+     "These",
+     "is",
+     "my",
+     "keys."
+    ],
+    "wrong": 1,
+    "fix": "are",
+    "why_vi": "These → are."
+   },
+   {
+    "words": [
+     "I",
+     "have",
+     "three",
+     "childs."
+    ],
+    "wrong": 3,
+    "fix": "children.",
+    "why_vi": "Bất quy tắc: children."
+   },
+   {
+    "words": [
+     "It",
+     "is",
+     "an",
+     "university."
+    ],
+    "wrong": 2,
+    "fix": "a",
+    "why_vi": "university đọc /ju/ → a."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "umbrella",
+    "answer": "an",
+    "why_vi": "âm /ʌ/ là nguyên âm"
+   },
+   {
+    "word": "apple",
+    "answer": "an",
+    "why_vi": "âm /æ/ là nguyên âm"
+   },
+   {
+    "word": "egg",
+    "answer": "an",
+    "why_vi": "âm /ɛ/ là nguyên âm"
+   },
+   {
+    "word": "hour",
+    "answer": "an",
+    "why_vi": "h câm, đọc /aʊ/"
+   },
+   {
+    "word": "university",
+    "answer": "a",
+    "why_vi": "đọc /ju/, là phụ âm"
+   },
+   {
+    "word": "bag",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "phone",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "book",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "box",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "key",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "old bag",
+    "answer": "an",
+    "why_vi": "chọn theo từ đứng ngay sau: old bắt đầu bằng nguyên âm"
+   },
+   {
+    "word": "photo",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"umbrella\" nghĩa là gì?",
+    "options": [
+     "cái ô",
+     "cái túi",
+     "cái hộp",
+     "chìa khóa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"trường đại học\" tiếng Anh là gì?",
+    "options": [
+     "city",
+     "university",
+     "hour",
+     "bus"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn đúng: ___ hour",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn đúng: ___ university",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn đúng: ___ egg",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"box\"",
+    "answer": [
+     "boxes"
     ]
-  },
-  "test": {
-    "pass": 0.8,
-    "items": [
-      { "type": "mc", "skill": "vocab", "q_vi": "\"umbrella\" nghĩa là gì?", "options": ["cái ô", "cái túi", "cái hộp", "chìa khóa"], "answer": 0 },
-      { "type": "mc", "skill": "vocab", "q_vi": "\"trường đại học\" tiếng Anh là gì?", "options": ["city", "university", "hour", "bus"], "answer": 1 },
-      { "type": "mc", "skill": "grammar", "q_vi": "Chọn đúng: ___ hour", "options": ["a", "an"], "answer": 1 },
-      { "type": "mc", "skill": "grammar", "q_vi": "Chọn đúng: ___ university", "options": ["a", "an"], "answer": 0 },
-      { "type": "mc", "skill": "grammar", "q_vi": "Chọn đúng: ___ egg", "options": ["a", "an"], "answer": 1 },
-      { "type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"box\"", "answer": ["boxes"] },
-      { "type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"city\"", "answer": ["cities"] },
-      { "type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"woman\"", "answer": ["women"] },
-      { "type": "mc", "skill": "grammar", "q_vi": "___ are my keys. (ở gần)", "options": ["This", "These", "That"], "answer": 1 },
-      { "type": "mc", "skill": "grammar", "q_vi": "Câu nào đúng?", "options": ["I have two book.", "I have two books.", "I have two bookes."], "answer": 1 },
-      { "type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"con dao\"", "answer": ["knife", "a knife"] },
-      { "type": "listen", "skill": "listening", "audio": "These are my keys.", "q_vi": "Nghe và chọn câu đúng", "options": ["This is my key.", "These are my keys.", "Those are my keys."], "answer": 1 },
-      { "type": "listen", "skill": "listening", "audio": "I have three boxes.", "q_vi": "Nghe: có mấy cái hộp?", "options": ["2", "3", "4"], "answer": 1 },
-      { "type": "mc", "skill": "reading", "passage": "In my bag, I have a book, a phone and two keys.", "q_vi": "Trong túi có mấy chìa khóa?", "options": ["1", "2", "3"], "answer": 1 },
-      { "type": "mc", "skill": "vocab", "q_vi": "Số nhiều của \"person\" thường dùng là?", "options": ["persons", "peoples", "people"], "answer": 2 }
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"city\"",
+    "answer": [
+     "cities"
     ]
-  },
-  "review_from": []
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"woman\"",
+    "answer": [
+     "women"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ are my keys. (ở gần)",
+    "options": [
+     "This",
+     "These",
+     "That"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "I have two book.",
+     "I have two books.",
+     "I have two bookes."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"con dao\"",
+    "answer": [
+     "knife",
+     "a knife"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "These are my keys.",
+    "q_vi": "Nghe và chọn câu đúng",
+    "options": [
+     "This is my key.",
+     "These are my keys.",
+     "Those are my keys."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I have three boxes.",
+    "q_vi": "Nghe: có mấy cái hộp?",
+    "options": [
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "In my bag, I have a book, a phone and two keys.",
+    "q_vi": "Trong túi có mấy chìa khóa?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "Số nhiều của \"person\" thường dùng là?",
+    "options": [
+     "persons",
+     "peoples",
+     "people"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "review_from": []
 }

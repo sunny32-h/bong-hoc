@@ -11,28 +11,32 @@
      "order": 0,
      "title": "Aussprache",
      "title_vi": "Phát âm và chữ cái",
-     "grammar_vi": "Chữ cái, ä ö ü ß, ei/ie, ch, r, nguyên âm dài/ngắn"
+     "grammar_vi": "Chữ cái, ä ö ü ß, ei/ie, ch, r, nguyên âm dài/ngắn",
+     "file": "a1/u00.json"
     },
     {
      "id": "de-a1-u01",
      "order": 1,
      "title": "Hallo!",
      "title_vi": "Chào hỏi",
-     "grammar_vi": "sein, heißen, kommen aus; câu hỏi W-; du và Sie"
+     "grammar_vi": "sein, heißen, kommen aus; câu hỏi W-; du và Sie",
+     "file": "a1/u01.json"
     },
     {
      "id": "de-a1-u02",
      "order": 2,
      "title": "Zahlen & Kontakt",
      "title_vi": "Số và thông tin liên lạc",
-     "grammar_vi": "Số 0–100; haben; Präsens; câu hỏi Có/Không"
+     "grammar_vi": "Số 0–100; haben; Präsens; câu hỏi Có/Không",
+     "file": "a1/u02.json"
     },
     {
      "id": "de-a1-u03",
      "order": 3,
      "title": "Familie",
      "title_vi": "Gia đình",
-     "grammar_vi": "mein/dein/sein/ihr"
+     "grammar_vi": "mein/dein/sein/ihr",
+     "file": "a1/u03.json"
     },
     {
      "id": "de-a1-u04",

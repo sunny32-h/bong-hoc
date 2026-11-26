@@ -1,5 +1,5 @@
 import { group, test, assert, eq } from './harness.js';
-import { validateUnit, crossLanguageLeaks } from '../tools/validate.js';
+import { validateUnit, crossLanguageLeaks, crossUnitDuplicates } from '../tools/validate.js';
 import { flatUnits } from '../app/core/content.js';
 import { GAMES, gamesFor } from '../app/games/index.js';
 import { LANGS } from '../app/lang/index.js';
@@ -40,10 +40,17 @@ group('Nội dung khóa học', () => {
       }
       assert(!errs.length, errs.join('\n'));
     });
+    test(`${c}: không có từ trùng giữa các unit`, async () => {
+      const cj = await json(`courses/${c}/course.json`);
+      const units = [];
+      for (const m of flatUnits(cj).filter((u) => u.available)) units.push(await json(`courses/${c}/${m.file}`));
+      const d = crossUnitDuplicates(units);
+      assert(!d.length, d.join('\n'));
+    });
   }
   test('mỗi khóa có đủ 7 dạng game chung + ít nhất 1 game riêng', () => {
     for (const L of Object.values(LANGS)) {
-      const g = gamesFor(L);
+      const g = gamesFor(L);  // không truyền unit: liệt kê mọi game của khóa
       for (const k of ['match', 'build', 'gap', 'dictation', 'dialogue', 'fix', 'boss']) assert(g.includes(k), `${L.code} thiếu ${k}`);
       assert(g.some((k) => GAMES[k].only === L.code), `${L.code} thiếu game riêng`);
     }

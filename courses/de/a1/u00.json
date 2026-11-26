@@ -1,0 +1,861 @@
+{
+ "id": "de-a1-u00",
+ "course": "de",
+ "level": "A1",
+ "order": 0,
+ "title": "Aussprache",
+ "title_vi": "Phát âm và chữ cái",
+ "can_do_vi": [
+  "Tôi có thể đọc đúng các chữ đặc biệt ä ö ü ß và các cụm ei, ie, ch, sch.",
+  "Tôi có thể đánh vần tên mình bằng chữ cái tiếng Đức.",
+  "Tôi có thể chào, cảm ơn và tạm biệt."
+ ],
+ "vocab": [
+  {
+   "id": "de-a1-u00-v01",
+   "lemma": "ja",
+   "pos": "particle",
+   "meaning_vi": "vâng, có",
+   "examples": [
+    {
+     "de": "Ja, das ist gut.",
+     "vi": "Vâng, cái đó tốt."
+    }
+   ],
+   "tip_vi": "j đọc như \"i\" nhẹ: ja ≈ \"ia\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v02",
+   "lemma": "nein",
+   "pos": "particle",
+   "meaning_vi": "không",
+   "examples": [
+    {
+     "de": "Nein, danke.",
+     "vi": "Không, cảm ơn."
+    }
+   ],
+   "tip_vi": "ei đọc là \"ai\": nein ≈ \"nain\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v03",
+   "lemma": "danke",
+   "pos": "particle",
+   "meaning_vi": "cảm ơn",
+   "examples": [
+    {
+     "de": "Danke!",
+     "vi": "Cảm ơn!"
+    }
+   ],
+   "tip_vi": "e ở cuối từ vẫn đọc, nhẹ như \"ơ\": dan-kơ.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v04",
+   "lemma": "bitte",
+   "pos": "particle",
+   "meaning_vi": "làm ơn; không có gì; mời",
+   "examples": [
+    {
+     "de": "Ein Brot, bitte.",
+     "vi": "Cho tôi một ổ bánh mì, làm ơn."
+    }
+   ],
+   "tip_vi": "Một chữ ba nghĩa: xin cái gì (làm ơn), đáp lời cảm ơn (không có gì), đưa cái gì (mời).",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v05",
+   "lemma": "gut",
+   "pos": "adj",
+   "meaning_vi": "tốt, ngon",
+   "examples": [
+    {
+     "de": "Der Fisch ist gut.",
+     "vi": "Món cá ngon."
+    }
+   ],
+   "tip_vi": "u đọc dài: guut.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v06",
+   "lemma": "hallo",
+   "pos": "interj",
+   "meaning_vi": "xin chào (thân mật)",
+   "examples": [
+    {
+     "de": "Hallo, Anna!",
+     "vi": "Chào Anna!"
+    }
+   ],
+   "tip_vi": "Dùng với bạn bè, người quen.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v07",
+   "lemma": "tschüss",
+   "pos": "interj",
+   "meaning_vi": "tạm biệt (thân mật)",
+   "examples": [
+    {
+     "de": "Tschüss, Tom!",
+     "vi": "Tạm biệt Tom!"
+    }
+   ],
+   "tip_vi": "tsch đọc như \"tr\" uốn lưỡi + sh. ü môi tròn, lưỡi như nói \"i\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v08",
+   "lemma": "Ei",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Eier",
+   "meaning_vi": "quả trứng",
+   "examples": [
+    {
+     "de": "Das ist ein Ei.",
+     "vi": "Đây là một quả trứng."
+    }
+   ],
+   "tip_vi": "Ei ≈ \"ai\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v09",
+   "lemma": "Brot",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Brote",
+   "meaning_vi": "bánh mì (ổ)",
+   "examples": [
+    {
+     "de": "Das Brot ist gut.",
+     "vi": "Bánh mì ngon."
+    }
+   ],
+   "tip_vi": "t cuối phải bật rõ, không nuốt như tiếng Việt.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v10",
+   "lemma": "Apfel",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Äpfel",
+   "meaning_vi": "quả táo",
+   "examples": [
+    {
+     "de": "Das ist ein Apfel.",
+     "vi": "Đây là một quả táo."
+    }
+   ],
+   "tip_vi": "pf đọc liền: môi mím \"p\" rồi bật ra \"f\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v11",
+   "lemma": "Straße",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Straßen",
+   "meaning_vi": "con đường, phố",
+   "examples": [
+    {
+     "de": "Die Straße ist lang.",
+     "vi": "Con đường dài."
+    }
+   ],
+   "tip_vi": "st đầu từ đọc \"scht\". ß = s kéo dài sau nguyên âm dài.",
+   "rule": "e",
+   "forms": [
+    "Straße"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v12",
+   "lemma": "Zug",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Züge",
+   "meaning_vi": "tàu hỏa",
+   "examples": [
+    {
+     "de": "Der Zug ist da.",
+     "vi": "Tàu đến rồi."
+    }
+   ],
+   "tip_vi": "z đọc \"ts\". g cuối từ đọc như k: Zug ≈ \"tsuuk\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v13",
+   "lemma": "Fisch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Fische",
+   "meaning_vi": "con cá, món cá",
+   "examples": [
+    {
+     "de": "Der Fisch ist gut.",
+     "vi": "Món cá ngon."
+    }
+   ],
+   "tip_vi": "sch đọc như \"s\" uốn lưỡi (giống sh tiếng Anh).",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v14",
+   "lemma": "Sonne",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Sonnen",
+   "meaning_vi": "mặt trời",
+   "examples": [
+    {
+     "de": "Die Sonne ist da.",
+     "vi": "Mặt trời ló ra rồi."
+    }
+   ],
+   "tip_vi": "s đầu từ, trước nguyên âm, đọc như \"z\": Sonne ≈ \"zon-nơ\".",
+   "rule": "e",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u00-v15",
+   "lemma": "Land",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Länder",
+   "meaning_vi": "đất nước; vùng quê",
+   "examples": [
+    {
+     "de": "Vietnam ist ein Land.",
+     "vi": "Việt Nam là một đất nước."
+    }
+   ],
+   "tip_vi": "d cuối đọc như t: Land ≈ \"lant\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "grammar": {
+  "id": "de-g-aussprache",
+  "title_vi": "Chữ cái và cách đọc",
+  "explain_vi": [
+   "Tiếng Đức có 26 chữ cái như tiếng Anh, thêm ä, ö, ü và ß. Đa số chữ đọc gần đúng như viết, nên học quy tắc là đọc được.",
+   "Nguyên âm đôi: ei đọc \"ai\" (nein), ie đọc \"i\" dài (die), eu và äu đọc \"oi\" (neu, Häuser), au đọc \"ao\" (Haus).",
+   "ch sau a, o, u đọc khàn như \"kh\" (Buch); sau e, i, ä, ö, ü đọc nhẹ như tiếng xì (ich). sch đọc như \"s\" uốn lưỡi.",
+   "z đọc \"ts\" (Zug). w đọc như \"v\" tiếng Việt (wie). v thường đọc như \"f\" (Vater). j đọc như \"i\" (ja).",
+   "s đầu từ trước nguyên âm đọc như \"z\" (Sonne). sp, st đầu từ đọc \"schp\", \"scht\" (Straße).",
+   "b, d, g ở cuối từ đọc thành p, t, k (Land ≈ \"lant\", Zug ≈ \"tsuuk\").",
+   "Nguyên âm dài khi viết đôi hoặc có h phía sau (Boot, Uhr); thường ngắn khi đứng trước hai phụ âm (Bett).",
+   "Tên chữ cái khi đánh vần (viết theo cách người Đức gọi): A a, B be, C tse, D de, E e, F ef, G ge, H ha, I i, J jot, K ka, L el, M em, N en, O o, P pe, Q ku, R er, S es, T te, U u, V fau, W ve, X iks, Y ypsilon, Z tset; ß gọi là eszett."
+  ],
+  "table": {
+   "head": [
+    "chữ viết",
+    "đọc gần giống",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "ei",
+     "ai",
+     "nein, Ei"
+    ],
+    [
+     "ie",
+     "i dài",
+     "die, Sie"
+    ],
+    [
+     "eu / äu",
+     "oi",
+     "neu, Häuser"
+    ],
+    [
+     "ch (sau a, o, u)",
+     "kh",
+     "Buch"
+    ],
+    [
+     "ch (sau e, i)",
+     "tiếng xì nhẹ",
+     "ich"
+    ],
+    [
+     "sch",
+     "s uốn lưỡi",
+     "Fisch"
+    ],
+    [
+     "z",
+     "ts",
+     "Zug"
+    ],
+    [
+     "w",
+     "v",
+     "wie"
+    ],
+    [
+     "v",
+     "f",
+     "Vater"
+    ],
+    [
+     "ß",
+     "s dài",
+     "Straße"
+    ],
+    [
+     "ä / ö / ü",
+     "e / ơ tròn môi / u-i tròn môi",
+     "Äpfel, schön, Züge"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có 6 thanh điệu, tiếng Đức không có thanh điệu nhưng có trọng âm, thường rơi vào âm tiết đầu (DAN-ke). Phụ âm cuối trong tiếng Việt thường không bật hơi (\"cát\" nuốt chữ t), còn tiếng Đức phải bật rõ: Brot, gut. Đừng thêm thanh dấu khi đọc tiếng Đức.",
+  "correct": [
+   "Das ist ein Brot.",
+   "Nein, danke.",
+   "Der Zug ist da."
+  ],
+  "wrong": [
+   {
+    "text": "das brot",
+    "fix": "das Brot",
+    "why_vi": "Danh từ luôn viết hoa."
+   },
+   {
+    "text": "Nain, danke.",
+    "fix": "Nein, danke.",
+    "why_vi": "Âm \"ai\" được viết là ei."
+   },
+   {
+    "text": "Der Sug",
+    "fix": "Der Zug",
+    "why_vi": "Âm \"ts\" viết là z."
+   },
+   {
+    "text": "das Brod",
+    "fix": "das Brot",
+    "why_vi": "Nghe giống t nhưng phải nhớ chữ viết: Brot."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở tiệm bánh",
+  "lines": [
+   {
+    "speaker": "Kundin",
+    "text": "Hallo!",
+    "vi": "Chào chị!"
+   },
+   {
+    "speaker": "Verkäufer",
+    "text": "Hallo! Bitte?",
+    "vi": "Chào chị! Chị cần gì ạ?"
+   },
+   {
+    "speaker": "Kundin",
+    "text": "Ein Brot, bitte.",
+    "vi": "Cho tôi một ổ bánh mì."
+   },
+   {
+    "speaker": "Verkäufer",
+    "text": "Und ein Ei?",
+    "vi": "Thêm một quả trứng không?"
+   },
+   {
+    "speaker": "Kundin",
+    "text": "Nein, danke.",
+    "vi": "Không, cảm ơn."
+   },
+   {
+    "speaker": "Verkäufer",
+    "text": "Bitte schön.",
+    "vi": "Của chị đây."
+   },
+   {
+    "speaker": "Kundin",
+    "text": "Danke! Tschüss!",
+    "vi": "Cảm ơn! Tạm biệt!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Người khách mua gì?",
+    "options": [
+     "ein Brot",
+     "ein Ei",
+     "einen Fisch"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Khách có lấy trứng không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Câu cuối khách nói là gì?",
+    "options": [
+     "Hallo!",
+     "Danke! Tschüss!",
+     "Bitte?"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thẻ hình của bé Mia",
+  "text": "Hallo! Das ist ein Brot. Das Brot ist gut. Das ist ein Fisch. Der Fisch ist gut. Und das? Das ist die Sonne. Tschüss!",
+  "vi": "Xin chào! Đây là một ổ bánh mì. Bánh mì ngon. Đây là một con cá. Cá ngon. Còn đây? Đây là mặt trời. Tạm biệt!",
+  "questions": [
+   {
+    "q_vi": "Những gì \"gut\"?",
+    "options": [
+     "Brot và Fisch",
+     "Sonne",
+     "Zug"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Hình cuối là gì?",
+    "options": [
+     "ein Apfel",
+     "die Sonne",
+     "ein Ei"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "\"Tschüss\" nghĩa là gì?",
+    "options": [
+     "Xin chào",
+     "Tạm biệt",
+     "Cảm ơn"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Hallo!",
+    "vi": "Xin chào!"
+   },
+   {
+    "text": "Nein, danke.",
+    "vi": "Không, cảm ơn. (ei = ai)"
+   },
+   {
+    "text": "Das ist ein Apfel.",
+    "vi": "Đây là một quả táo. (pf)"
+   },
+   {
+    "text": "Der Zug ist da.",
+    "vi": "Tàu đến rồi. (z = ts)"
+   },
+   {
+    "text": "Tschüss!",
+    "vi": "Tạm biệt! (ü)"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Das ist ein Brot.",
+    "vi": "Đây là một ổ bánh mì."
+   },
+   {
+    "answer": "Nein, danke.",
+    "vi": "Không, cảm ơn."
+   },
+   {
+    "answer": "Der Fisch ist gut.",
+    "vi": "Món cá ngon."
+   },
+   {
+    "answer": "Ein Brot, bitte.",
+    "vi": "Cho tôi một ổ bánh mì."
+   }
+  ],
+  "gap": [
+   {
+    "text": "N___n, danke.",
+    "vi": "Không, cảm ơn.",
+    "options": [
+     "ei",
+     "ie"
+    ],
+    "answer": "ei",
+    "hint_vi": "Âm \"ai\" viết là ei."
+   },
+   {
+    "text": "Der ___ug ist da.",
+    "vi": "Tàu đến rồi.",
+    "options": [
+     "Z",
+     "S"
+    ],
+    "answer": "Z",
+    "hint_vi": "Âm \"ts\" viết là z."
+   },
+   {
+    "text": "Der Fi___ ist gut.",
+    "vi": "Món cá ngon.",
+    "options": [
+     "sch",
+     "ch"
+    ],
+    "answer": "sch",
+    "hint_vi": "Âm \"s uốn lưỡi\" viết là sch."
+   },
+   {
+    "text": "Die Stra___e ist lang.",
+    "vi": "Con đường dài.",
+    "options": [
+     "ß",
+     "z"
+    ],
+    "answer": "ß",
+    "hint_vi": "Âm \"s dài\" sau nguyên âm dài viết là ß."
+   },
+   {
+    "text": "Tsch___ss!",
+    "vi": "Tạm biệt!",
+    "options": [
+     "ü",
+     "u"
+    ],
+    "answer": "ü",
+    "hint_vi": "tschüss có ü."
+   },
+   {
+    "text": "Das Bro___ ist gut.",
+    "vi": "Bánh mì ngon.",
+    "options": [
+     "t",
+     "d"
+    ],
+    "answer": "t",
+    "hint_vi": "Brot viết với t."
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Hallo!",
+    "vi": "Xin chào!"
+   },
+   {
+    "text": "Nein, danke.",
+    "vi": "Không, cảm ơn."
+   },
+   {
+    "text": "Das ist ein Ei.",
+    "vi": "Đây là một quả trứng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Mua bánh mì",
+   "scene_vi": "Mày vào một tiệm bánh ở Đức.",
+   "turns": [
+    {
+     "speaker": "Verkäuferin",
+     "text": "Hallo!",
+     "vi": "Xin chào!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Hallo!",
+       "ok": true,
+       "why_vi": "Chào lại: đúng."
+      },
+      {
+       "text": "Tschüss!",
+       "ok": false,
+       "why_vi": "Tschüss là tạm biệt, vừa vào mà đã chào về rồi!"
+      }
+     ]
+    },
+    {
+     "speaker": "Verkäuferin",
+     "text": "Bitte?",
+     "vi": "Bạn cần gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ein Brot, bitte.",
+       "ok": true,
+       "why_vi": "Xin một ổ bánh mì, lịch sự."
+      },
+      {
+       "text": "Danke, Brot.",
+       "ok": false,
+       "why_vi": "Xin cái gì thì dùng bitte, chưa nhận gì thì chưa danke."
+      },
+      {
+       "text": "Nein, danke.",
+       "ok": false,
+       "why_vi": "Câu này nghĩa là \"không, cảm ơn\", tức là không mua gì."
+      }
+     ]
+    },
+    {
+     "speaker": "Verkäuferin",
+     "text": "Bitte schön.",
+     "vi": "Của bạn đây."
+    },
+    {
+     "choose": [
+      {
+       "text": "Danke! Tschüss!",
+       "ok": true,
+       "why_vi": "Cảm ơn và tạm biệt."
+      },
+      {
+       "text": "Hallo!",
+       "ok": false,
+       "why_vi": "Chào nhau rồi, giờ là lúc cảm ơn."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Das",
+     "ist",
+     "ein",
+     "fisch."
+    ],
+    "wrong": 3,
+    "fix": "Fisch.",
+    "why_vi": "Danh từ viết hoa."
+   },
+   {
+    "words": [
+     "Nain,",
+     "danke."
+    ],
+    "wrong": 0,
+    "fix": "Nein,",
+    "why_vi": "\"ai\" viết là ei."
+   },
+   {
+    "words": [
+     "Der",
+     "Sug",
+     "ist",
+     "da."
+    ],
+    "wrong": 1,
+    "fix": "Zug",
+    "why_vi": "\"ts\" viết là z."
+   },
+   {
+    "words": [
+     "Das",
+     "Brod",
+     "ist",
+     "gut."
+    ],
+    "wrong": 1,
+    "fix": "Brot",
+    "why_vi": "Brot viết với t."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "nein",
+    "q_vi": "Nghe và chọn từ đúng",
+    "options": [
+     "nein",
+     "neun",
+     "nie"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "der Fisch",
+    "q_vi": "Nghe và chọn từ đúng",
+    "options": [
+     "der Tisch",
+     "der Fisch"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "der Zug",
+    "q_vi": "Nghe và chọn từ đúng",
+    "options": [
+     "der Zug",
+     "der Sohn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Âm \"ai\" trong tiếng Đức thường viết là gì?",
+    "options": [
+     "ei",
+     "ie",
+     "eu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "ie đọc như thế nào?",
+    "options": [
+     "i dài",
+     "i-ê",
+     "ai"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chữ z đọc gần giống âm nào?",
+    "options": [
+     "ts",
+     "d",
+     "z tiếng Việt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chữ w trong tiếng Đức đọc gần giống?",
+    "options": [
+     "v",
+     "u-ơ",
+     "qu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Cách viết nào đúng?",
+    "options": [
+     "das brot",
+     "das Brot",
+     "Das brot"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"danke\" nghĩa là gì?",
+    "options": [
+     "cảm ơn",
+     "làm ơn",
+     "tạm biệt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Zug\" nghĩa là gì?",
+    "options": [
+     "tàu hỏa",
+     "con đường",
+     "đất nước"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"quả táo\"",
+    "answer": [
+     "der Apfel"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Das Brot ist gut.",
+    "q_vi": "Cái gì ngon?",
+    "options": [
+     "bánh mì",
+     "cá",
+     "trứng"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

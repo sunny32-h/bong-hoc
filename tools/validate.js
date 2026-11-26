@@ -30,7 +30,8 @@ export function validateUnit(unit) {
     if ((v.refs || []).length < 2) warnings.push(w(`mới có ${(v.refs || []).length} nguồn kiểm chứng (cần 2): ${(v.refs || []).join(', ') || 'không có'}`));
 
     // Ví dụ phải chứa từ đích (hoặc dạng số nhiều)
-    const forms = [v.lemma, v.plural?.replace(/^die /, '')].filter(Boolean).map((x) => x.toLowerCase());
+    const forms = [v.lemma, v.plural?.replace(/^die /, ''), v.praesens_3sg, v.perfekt?.split(' ').pop(), v.s3, v.past, ...(v.forms || [])]
+      .filter(Boolean).map((x) => x.toLowerCase());
     for (const ex of v.examples || []) {
       const text = ex[unit.course];
       if (!text) { errors.push(w(`ví dụ thiếu câu ${unit.course}`)); continue; }
@@ -39,15 +40,17 @@ export function validateUnit(unit) {
       if (!forms.some((f) => ws.includes(f) || text.toLowerCase().includes(f))) errors.push(w(`ví dụ "${text}" không chứa từ đích`));
     }
 
+    if (unit.course === 'de' && v.pos === 'verb' && (!v.praesens_3sg || !v.perfekt)) errors.push(w('động từ thiếu dạng ngôi 3 số ít hoặc Perfekt'));
     if (unit.course === 'de' && v.pos === 'noun') {
       if (!ARTICLES[v.gender]) errors.push(w('danh từ thiếu giống (gender m/f/n)'));
       if (v.article !== ARTICLES[v.gender]) errors.push(w(`mạo từ "${v.article}" không khớp giống "${v.gender}"`));
-      if (!v.plural || !v.plural.startsWith('die ')) errors.push(w('danh từ thiếu số nhiều dạng "die …"'));
+      if (!v.no_plural && (!v.plural || !v.plural.startsWith('die '))) errors.push(w('danh từ thiếu số nhiều dạng "die …" (hoặc ghi no_plural)'));
       if (v.lemma[0] !== v.lemma[0].toUpperCase()) errors.push(w('danh từ tiếng Đức phải viết hoa'));
     }
     if (unit.course === 'en') {
       if (!v.pos) errors.push(w('từ tiếng Anh thiếu từ loại'));
-      if (v.pos === 'noun' && !['a', 'an'].includes(v.article)) errors.push(w('danh từ thiếu a/an'));
+      if (v.pos === 'noun' && !v.no_plural && !['a', 'an'].includes(v.article)) errors.push(w('danh từ thiếu a/an'));
+      if (v.pos === 'verb' && !v.s3) errors.push(w('động từ thiếu dạng ngôi 3 số ít'));
       if (!v.ipa?.us) warnings.push(w('thiếu IPA giọng Mỹ'));
     }
   }
@@ -75,8 +78,8 @@ export function validateUnit(unit) {
     if (it.words[it.wrong] === it.fix) errors.push(where(`bắt lỗi "${it.words.join(' ')}": từ sửa giống từ sai`));
   }
   for (const t of p.dialogue?.turns || []) if (t.choose && t.choose.filter((c) => c.ok).length !== 1) errors.push(where('hội thoại: mỗi lượt chọn phải có đúng 1 câu đúng'));
-  if (unit.course === 'en' && !p.aanthe?.length) errors.push(where('thiếu dữ liệu game A/An Rush'));
-  if (unit.course === 'de' && unit.vocab.filter((v) => v.pos === 'noun').length < 8) errors.push(where('cần ≥ 8 danh từ cho game Der-Die-Das'));
+  // Game riêng không bắt buộc ở mọi unit (ví dụ unit phát âm): thiếu dữ liệu thì game tự ẩn.
+  if (p.aanthe) for (const x of p.aanthe) if (!['a', 'an'].includes(x.answer)) errors.push(where(`A/An: "${x.word}" đáp án lạ`));
 
   // Bài kiểm tra
   if (unit.test.pass !== 0.8) errors.push(where('ngưỡng qua phải là 0.8'));
@@ -104,4 +107,15 @@ export function crossLanguageLeaks(unit) {
     if (unit.course === 'de' && enMark.test(t) && !deMark.test(t)) leaks.push(t);
   }
   return leaks;
+}
+
+// Không để cùng một từ (cùng từ loại) xuất hiện ở hai unit của một khóa: thẻ ôn sẽ bị trùng.
+export function crossUnitDuplicates(units) {
+  const seen = new Map(), dups = [];
+  for (const u of units) for (const v of u.vocab) {
+    const k = `${v.lemma.toLowerCase()}|${v.pos}`;
+    if (seen.has(k)) dups.push(`${v.lemma} (${v.pos}): ${seen.get(k)} và ${u.id}`);
+    else seen.set(k, u.id);
+  }
+  return dups;
 }

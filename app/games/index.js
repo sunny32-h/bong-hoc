@@ -17,6 +17,14 @@ export const GAMES = {
 
 export const COMMON = ['match', 'build', 'gap', 'dictation', 'dialogue', 'fix'];
 
-export function gamesFor(lang) {
-  return [...COMMON, ...lang.extraGames, 'boss'];
+// Game hiện cho một unit. Game riêng chỉ hiện khi unit có đủ dữ liệu.
+export function gamesFor(lang, unit) {
+  const extra = lang.extraGames.filter((g) => {
+    if (!unit) return true;
+    if (g === 'derdiedas') return unit.vocab.filter((v) => v.pos === 'noun').length >= 6;
+    if (g === 'aanthe') return (unit.practice?.aanthe || []).length >= 6;
+    return true;
+  });
+  const common = COMMON.filter((g) => !unit || (g === 'match' ? unit.vocab.length >= 6 : g === 'dialogue' ? !!unit.practice?.dialogue : (unit.practice?.[g] || []).length));
+  return [...common, ...extra, 'boss'];
 }

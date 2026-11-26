@@ -1,0 +1,879 @@
+{
+ "id": "de-a1-u02",
+ "course": "de",
+ "level": "A1",
+ "order": 2,
+ "title": "Zahlen & Kontakt",
+ "title_vi": "Số và thông tin liên lạc",
+ "can_do_vi": [
+  "Tôi có thể đếm từ 0 đến 100.",
+  "Tôi có thể nói tuổi, nơi ở, số điện thoại.",
+  "Tôi có thể hỏi câu hỏi Có/Không."
+ ],
+ "vocab": [
+  {
+   "id": "de-a1-u02-v01",
+   "lemma": "haben",
+   "pos": "verb",
+   "praesens_3sg": "hat",
+   "perfekt": "hat gehabt",
+   "meaning_vi": "có",
+   "examples": [
+    {
+     "de": "Ich habe ein Telefon.",
+     "vi": "Tôi có một cái điện thoại."
+    }
+   ],
+   "tip_vi": "Bất quy tắc: ich habe, du hast, er hat.",
+   "forms": [
+    "habe"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v02",
+   "lemma": "wohnen",
+   "pos": "verb",
+   "praesens_3sg": "wohnt",
+   "perfekt": "hat gewohnt",
+   "meaning_vi": "sống, ở",
+   "examples": [
+    {
+     "de": "Ich wohne in Hanoi.",
+     "vi": "Tôi sống ở Hà Nội."
+    }
+   ],
+   "tip_vi": "wohnen in + tên thành phố.",
+   "forms": [
+    "wohne"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v03",
+   "lemma": "lernen",
+   "pos": "verb",
+   "praesens_3sg": "lernt",
+   "perfekt": "hat gelernt",
+   "meaning_vi": "học",
+   "examples": [
+    {
+     "de": "Wir lernen Deutsch.",
+     "vi": "Chúng tôi học tiếng Đức."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v04",
+   "lemma": "Zahl",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Zahlen",
+   "meaning_vi": "con số",
+   "examples": [
+    {
+     "de": "Die Zahl ist sieben.",
+     "vi": "Con số là bảy."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v05",
+   "lemma": "Telefonnummer",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Telefonnummern",
+   "meaning_vi": "số điện thoại",
+   "examples": [
+    {
+     "de": "Wie ist deine Telefonnummer?",
+     "vi": "Số điện thoại của bạn là gì?"
+    }
+   ],
+   "tip_vi": "das Telefon + die Nummer → theo từ cuối: die Telefonnummer.",
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v06",
+   "lemma": "Adresse",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Adressen",
+   "meaning_vi": "địa chỉ",
+   "examples": [
+    {
+     "de": "Wie ist Ihre Adresse?",
+     "vi": "Địa chỉ của ông/bà là gì?"
+    }
+   ],
+   "tip_vi": "Hai chữ d, hai chữ s: Adresse.",
+   "rule": "e",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v07",
+   "lemma": "E-Mail",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die E-Mails",
+   "meaning_vi": "thư điện tử, email",
+   "examples": [
+    {
+     "de": "Ich schreibe eine E-Mail.",
+     "vi": "Tôi viết một email."
+    }
+   ],
+   "tip_vi": "Viết có gạch nối: E-Mail.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v08",
+   "lemma": "Telefon",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Telefone",
+   "meaning_vi": "điện thoại",
+   "examples": [
+    {
+     "de": "Das Telefon ist neu.",
+     "vi": "Điện thoại mới."
+    }
+   ],
+   "tip_vi": "Trọng âm cuối: te-le-FON.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v09",
+   "lemma": "Jahr",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Jahre",
+   "meaning_vi": "năm",
+   "examples": [
+    {
+     "de": "Ich bin zwanzig Jahre alt.",
+     "vi": "Tôi hai mươi tuổi."
+    }
+   ],
+   "tip_vi": "Nói tuổi dùng sein: Ich bin … Jahre alt (không dùng haben).",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v10",
+   "lemma": "eins",
+   "pos": "num",
+   "meaning_vi": "một (số 1)",
+   "examples": [
+    {
+     "de": "Eins, zwei, drei!",
+     "vi": "Một, hai, ba!"
+    }
+   ],
+   "tip_vi": "Khi đếm là eins; trong số ghép là ein-: einundzwanzig.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v11",
+   "lemma": "zwei",
+   "pos": "num",
+   "meaning_vi": "hai",
+   "examples": [
+    {
+     "de": "Das sind zwei Telefone.",
+     "vi": "Đây là hai cái điện thoại."
+    }
+   ],
+   "tip_vi": "Qua điện thoại người Đức hay nói zwo thay cho zwei để khỏi nhầm với drei.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v12",
+   "lemma": "drei",
+   "pos": "num",
+   "meaning_vi": "ba",
+   "examples": [
+    {
+     "de": "Ich habe drei Zahlen.",
+     "vi": "Tôi có ba con số."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v13",
+   "lemma": "zehn",
+   "pos": "num",
+   "meaning_vi": "mười",
+   "examples": [
+    {
+     "de": "Es ist zehn Uhr.",
+     "vi": "Bây giờ là mười giờ."
+    }
+   ],
+   "tip_vi": "z = ts: zehn ≈ \"tsên\".",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v14",
+   "lemma": "zwölf",
+   "pos": "num",
+   "meaning_vi": "mười hai",
+   "examples": [
+    {
+     "de": "Zwölf Monate sind ein Jahr.",
+     "vi": "Mười hai tháng là một năm."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v15",
+   "lemma": "zwanzig",
+   "pos": "num",
+   "meaning_vi": "hai mươi",
+   "examples": [
+    {
+     "de": "Ich bin zwanzig.",
+     "vi": "Tôi hai mươi tuổi."
+    }
+   ],
+   "tip_vi": "Hàng chục tận cùng -zig, riêng 30 là dreißig.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-a1-u02-v16",
+   "lemma": "hundert",
+   "pos": "num",
+   "meaning_vi": "một trăm",
+   "examples": [
+    {
+     "de": "Das sind hundert Euro.",
+     "vi": "Đây là một trăm euro."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "grammar": {
+  "id": "de-g-praesens-janein",
+  "title_vi": "Chia động từ ở hiện tại · haben · câu hỏi Có/Không · số đếm",
+  "explain_vi": [
+   "Động từ có quy tắc: bỏ -en lấy gốc (wohn-), rồi thêm đuôi: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "haben bất quy tắc ở du và er: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "Câu hỏi Có/Không: đưa động từ lên ĐẦU câu: Du wohnst in Hanoi. → Wohnst du in Hanoi? Trả lời Ja / Nein.",
+   "Số 13–19: số đơn vị + zehn (dreizehn). Hàng chục: -zig (zwanzig, vierzig…), riêng dreißig. Số 21–99: ĐƠN VỊ + und + CHỤC: einundzwanzig (21), fünfundvierzig (45).",
+   "Nói tuổi: Ich bin 20 Jahre alt. Hỏi: Wie alt bist du? / Wie alt sind Sie?"
+  ],
+  "table": {
+   "head": [
+    "số",
+    "tiếng Đức",
+    "số",
+    "tiếng Đức"
+   ],
+   "rows": [
+    [
+     "0",
+     "null",
+     "11",
+     "elf"
+    ],
+    [
+     "1",
+     "eins",
+     "12",
+     "zwölf"
+    ],
+    [
+     "2",
+     "zwei",
+     "13",
+     "dreizehn"
+    ],
+    [
+     "3",
+     "drei",
+     "16",
+     "sechzehn"
+    ],
+    [
+     "4",
+     "vier",
+     "17",
+     "siebzehn"
+    ],
+    [
+     "5",
+     "fünf",
+     "20",
+     "zwanzig"
+    ],
+    [
+     "6",
+     "sechs",
+     "21",
+     "einundzwanzig"
+    ],
+    [
+     "7",
+     "sieben",
+     "30",
+     "dreißig"
+    ],
+    [
+     "8",
+     "acht",
+     "45",
+     "fünfundvierzig"
+    ],
+    [
+     "9",
+     "neun",
+     "99",
+     "neunundneunzig"
+    ],
+    [
+     "10",
+     "zehn",
+     "100",
+     "hundert"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nói chục trước: \"hai mươi mốt\". Tiếng Đức nói đơn vị trước: einundzwanzig = \"một và hai mươi\". Khi nghe số điện thoại hay giá tiền phải chờ nghe hết. Câu hỏi Có/Không tiếng Việt thêm \"không\" ở cuối, tiếng Đức đổi chỗ động từ lên đầu.",
+  "correct": [
+   "Wohnst du in Hanoi?",
+   "Ich bin einundzwanzig Jahre alt.",
+   "Er hat ein Telefon.",
+   "Wir lernen Deutsch."
+  ],
+  "wrong": [
+   {
+    "text": "Du wohnen in Hanoi.",
+    "fix": "Du wohnst in Hanoi.",
+    "why_vi": "du → đuôi -st."
+   },
+   {
+    "text": "Ich habe zwanzig Jahre.",
+    "fix": "Ich bin zwanzig Jahre alt.",
+    "why_vi": "Nói tuổi dùng sein … alt."
+   },
+   {
+    "text": "zwanzigeins",
+    "fix": "einundzwanzig",
+    "why_vi": "Đơn vị đứng trước, có und."
+   },
+   {
+    "text": "Er hast ein Telefon.",
+    "fix": "Er hat ein Telefon.",
+    "why_vi": "er → hat."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Xin số điện thoại bạn mới",
+  "lines": [
+   {
+    "speaker": "Jonas",
+    "text": "Wie alt bist du, Lan?",
+    "vi": "Lan bao nhiêu tuổi?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ich bin einundzwanzig. Und du?",
+    "vi": "Mình hai mươi mốt. Còn cậu?"
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Ich bin dreiundzwanzig. Wo wohnst du?",
+    "vi": "Mình hai mươi ba. Cậu sống ở đâu?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ich wohne in Köln.",
+    "vi": "Mình sống ở Köln."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Wie ist deine Telefonnummer?",
+    "vi": "Số điện thoại của cậu là gì?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Null, eins, sieben, sechs, dreiundzwanzig, fünfundvierzig, neunundachtzig.",
+    "vi": "0176 23 45 89."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Lan bao nhiêu tuổi?",
+    "options": [
+     "21",
+     "23",
+     "12"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lan sống ở đâu?",
+    "options": [
+     "Berlin",
+     "Köln",
+     "Hanoi"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Số điện thoại kết thúc bằng số mấy?",
+    "options": [
+     "98",
+     "89",
+     "45"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thẻ thông tin học viên",
+  "text": "Das ist Lan. Sie ist einundzwanzig Jahre alt. Sie wohnt in Köln und lernt Deutsch. Ihre Telefonnummer ist null eins sieben sechs, zwei drei vier fünf acht neun. Ihre E-Mail-Adresse ist lan@beispiel.de.",
+  "vi": "Đây là Lan. Cô ấy 21 tuổi. Cô ấy sống ở Köln và học tiếng Đức. Số điện thoại của cô ấy là 0176 234589. Địa chỉ email của cô ấy là lan@beispiel.de.",
+  "questions": [
+   {
+    "q_vi": "Lan học gì?",
+    "options": [
+     "Englisch",
+     "Deutsch"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Lan bao nhiêu tuổi?",
+    "options": [
+     "20",
+     "21",
+     "31"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Email của Lan là gì?",
+    "options": [
+     "lan@beispiel.de",
+     "koeln@beispiel.de"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "vi": "Tôi hai mươi tuổi."
+   },
+   {
+    "text": "Ich wohne in Hanoi.",
+    "vi": "Tôi sống ở Hà Nội."
+   },
+   {
+    "text": "Wie ist Ihre Telefonnummer?",
+    "vi": "Số điện thoại của ông/bà là gì?"
+   },
+   {
+    "text": "Hast du eine E-Mail-Adresse?",
+    "vi": "Bạn có địa chỉ email không?"
+   },
+   {
+    "text": "einundzwanzig, zweiunddreißig, fünfundvierzig",
+    "vi": "21, 32, 45"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich wohne in Hanoi.",
+    "vi": "Tôi sống ở Hà Nội."
+   },
+   {
+    "answer": "Wo wohnst du?",
+    "vi": "Bạn sống ở đâu?"
+   },
+   {
+    "answer": "Ich bin zwanzig Jahre alt.",
+    "vi": "Tôi hai mươi tuổi."
+   },
+   {
+    "answer": "Hast du ein Telefon?",
+    "vi": "Bạn có điện thoại không?"
+   },
+   {
+    "answer": "Wir lernen Deutsch.",
+    "vi": "Chúng tôi học tiếng Đức."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Du ___ in Berlin.",
+    "vi": "Bạn sống ở Berlin.",
+    "options": [
+     "wohnst",
+     "wohnt",
+     "wohne"
+    ],
+    "answer": "wohnst",
+    "hint_vi": "du → -st"
+   },
+   {
+    "text": "Er ___ Deutsch.",
+    "vi": "Anh ấy học tiếng Đức.",
+    "options": [
+     "lernt",
+     "lernst",
+     "lerne"
+    ],
+    "answer": "lernt",
+    "hint_vi": "er → -t"
+   },
+   {
+    "text": "Ich ___ ein Telefon.",
+    "vi": "Tôi có một cái điện thoại.",
+    "options": [
+     "habe",
+     "hast",
+     "hat"
+    ],
+    "answer": "habe",
+    "hint_vi": "ich → habe"
+   },
+   {
+    "text": "___ du eine E-Mail-Adresse?",
+    "vi": "Bạn có địa chỉ email không?",
+    "options": [
+     "Hast",
+     "Hat",
+     "Habe"
+    ],
+    "answer": "Hast",
+    "hint_vi": "du → hast, động từ lên đầu"
+   },
+   {
+    "text": "21 = ___",
+    "vi": "Viết số 21 bằng chữ",
+    "answer": "einundzwanzig",
+    "hint_vi": "đơn vị + und + chục"
+   },
+   {
+    "text": "Ich bin zwanzig Jahre ___.",
+    "vi": "Tôi hai mươi tuổi.",
+    "options": [
+     "alt",
+     "neu"
+    ],
+    "answer": "alt",
+    "hint_vi": "nói tuổi: … Jahre alt"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich wohne in Köln.",
+    "vi": "Tôi sống ở Köln."
+   },
+   {
+    "text": "Wie alt bist du?",
+    "vi": "Bạn bao nhiêu tuổi?"
+   },
+   {
+    "text": "Ich bin zweiundzwanzig.",
+    "vi": "Tôi hai mươi hai tuổi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Đăng ký ở trường ngôn ngữ",
+   "scene_vi": "Mày đăng ký khóa học. Cô thư ký hỏi thông tin (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Sekretärin",
+     "text": "Guten Tag! Wie ist Ihr Name?",
+     "vi": "Xin chào! Tên bạn là gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Mein Name ist Lan Nguyen.",
+       "ok": true,
+       "why_vi": "Đúng và lịch sự."
+      },
+      {
+       "text": "Ich habe Lan.",
+       "ok": false,
+       "why_vi": "Câu này nghĩa là \"Tôi có Lan\"."
+      }
+     ]
+    },
+    {
+     "speaker": "Sekretärin",
+     "text": "Wie alt sind Sie?",
+     "vi": "Bạn bao nhiêu tuổi?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich bin einundzwanzig Jahre alt.",
+       "ok": true,
+       "why_vi": "Nói tuổi bằng sein … alt."
+      },
+      {
+       "text": "Ich habe einundzwanzig Jahre.",
+       "ok": false,
+       "why_vi": "Tiếng Đức không dùng haben để nói tuổi."
+      },
+      {
+       "text": "Ich bin zwanzigeins.",
+       "ok": false,
+       "why_vi": "21 là einundzwanzig."
+      }
+     ]
+    },
+    {
+     "speaker": "Sekretärin",
+     "text": "Und Ihre Telefonnummer?",
+     "vi": "Còn số điện thoại?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Null, eins, sieben, sechs, zwei, drei, vier, fünf.",
+       "ok": true,
+       "why_vi": "Đọc từng số: rõ ràng."
+      },
+      {
+       "text": "Ja, ich habe.",
+       "ok": false,
+       "why_vi": "Cô ấy hỏi số, không hỏi có hay không."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Du",
+     "wohnen",
+     "in",
+     "Hanoi."
+    ],
+    "wrong": 1,
+    "fix": "wohnst",
+    "why_vi": "du → wohnst."
+   },
+   {
+    "words": [
+     "Er",
+     "hast",
+     "ein",
+     "Telefon."
+    ],
+    "wrong": 1,
+    "fix": "hat",
+    "why_vi": "er → hat."
+   },
+   {
+    "words": [
+     "Wir",
+     "lernt",
+     "Deutsch."
+    ],
+    "wrong": 1,
+    "fix": "lernen",
+    "why_vi": "wir → lernen."
+   },
+   {
+    "words": [
+     "Wohnst",
+     "du",
+     "auf",
+     "Hanoi?"
+    ],
+    "wrong": 2,
+    "fix": "in",
+    "why_vi": "Sống ở thành phố: wohnen in."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Du ___ in Hanoi.",
+    "options": [
+     "wohnst",
+     "wohne",
+     "wohnen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Sie (cô ấy) ___ zwei Telefone.",
+    "options": [
+     "hat",
+     "hast",
+     "haben"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu hỏi Có/Không nào đúng?",
+    "options": [
+     "Du lernst Deutsch?",
+     "Lernst du Deutsch?",
+     "Lernen du Deutsch?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Nói \"Tôi 30 tuổi\":",
+    "options": [
+     "Ich habe dreißig Jahre.",
+     "Ich bin dreißig Jahre alt."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "45 bằng tiếng Đức là?",
+    "options": [
+     "vierzigfünf",
+     "fünfundvierzig",
+     "fünfvierzig"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Adresse\" nghĩa là gì?",
+    "options": [
+     "địa chỉ",
+     "con số",
+     "điện thoại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ số 12 bằng chữ",
+    "answer": [
+     "zwölf",
+     "zwoelf"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"năm\" (365 ngày)",
+    "answer": [
+     "das Jahr"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Chia động từ: ihr ___ (wohnen)",
+    "answer": [
+     "wohnt"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "dreiundsechzig",
+    "q_vi": "Nghe và chọn số",
+    "options": [
+     "36",
+     "63",
+     "33"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich wohne in Köln.",
+    "q_vi": "Người nói sống ở đâu?",
+    "options": [
+     "Köln",
+     "Berlin",
+     "Hanoi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Lan ist einundzwanzig Jahre alt und lernt Deutsch.",
+    "q_vi": "Lan bao nhiêu tuổi?",
+    "options": [
+     "12",
+     "21",
+     "20"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "review_from": []
+}

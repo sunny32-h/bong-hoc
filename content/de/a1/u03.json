@@ -1,0 +1,146 @@
+{
+ "id": "de-a1-u03", "level": "A1", "order": 3,
+ "title": "Familie", "title_vi": "Gia đình",
+ "can_do_vi": ["Tôi có thể giới thiệu các thành viên trong gia đình.", "Tôi có thể dùng mein, dein, sein, ihr, Ihr cho đúng.", "Tôi có thể hỏi về gia đình của khách một cách lịch sự."],
+ "vocab": [
+  {"noun": "Familie", "g": "f", "pl": "Familien", "vi": "gia đình", "ex": "Das ist meine Familie.", "exvi": "Đây là gia đình tôi.", "rule": "e", "tip": "Đọc fa-MI-li-ơ."},
+  {"noun": "Mutter", "g": "f", "pl": "Mütter", "vi": "mẹ", "ex": "Meine Mutter heißt Hoa.", "exvi": "Mẹ tôi tên là Hoa."},
+  {"noun": "Vater", "g": "m", "pl": "Väter", "vi": "bố", "ex": "Mein Vater ist fünfzig Jahre alt.", "exvi": "Bố tôi năm mươi tuổi.", "tip": "v đọc như f: Vater ≈ \"fa-tơ\"."},
+  {"noun": "Bruder", "g": "m", "pl": "Brüder", "vi": "anh trai, em trai", "ex": "Mein Bruder wohnt in Hanoi.", "exvi": "Anh trai tôi sống ở Hà Nội.", "tip": "Tiếng Đức không phân biệt anh hay em. Muốn rõ: älterer Bruder (anh), jüngerer Bruder (em)."},
+  {"noun": "Schwester", "g": "f", "pl": "Schwestern", "vi": "chị gái, em gái", "ex": "Meine Schwester lernt Englisch.", "exvi": "Chị gái tôi học tiếng Anh."},
+  {"noun": "Sohn", "g": "m", "pl": "Söhne", "vi": "con trai", "ex": "Sein Sohn heißt Paul.", "exvi": "Con trai anh ấy tên là Paul.", "tip": "h sau nguyên âm không đọc, chỉ làm o dài: Sohn ≈ \"zôôn\"."},
+  {"noun": "Tochter", "g": "f", "pl": "Töchter", "vi": "con gái", "ex": "Ihre Tochter heißt Mai.", "exvi": "Con gái chị ấy tên là Mai.", "tip": "ch sau o đọc khàn: Tochter."},
+  {"noun": "Kind", "g": "n", "pl": "Kinder", "vi": "đứa trẻ, con", "ex": "Das Kind ist drei Jahre alt.", "exvi": "Đứa bé ba tuổi."},
+  {"noun": "Mann", "g": "m", "pl": "Männer", "vi": "người đàn ông; chồng", "ex": "Das ist mein Mann.", "exvi": "Đây là chồng tôi.", "tip": "mein Mann = chồng tôi; meine Frau = vợ tôi."},
+  {"noun": "Großmutter", "g": "f", "pl": "Großmütter", "vi": "bà", "ex": "Meine Großmutter ist achtzig.", "exvi": "Bà tôi tám mươi tuổi.", "rule": "compound", "tip": "Nói thân mật: Oma."},
+  {"noun": "Großvater", "g": "m", "pl": "Großväter", "vi": "ông", "ex": "Mein Großvater wohnt in Da Nang.", "exvi": "Ông tôi sống ở Đà Nẵng.", "rule": "compound", "tip": "Nói thân mật: Opa."},
+  {"noun": "Freund", "g": "m", "pl": "Freunde", "vi": "bạn (nam); bạn trai", "ex": "Das ist mein Freund Tom.", "exvi": "Đây là bạn tôi, Tom.", "tip": "mein Freund thường hiểu là \"bạn trai\". Bạn bình thường: ein Freund von mir."},
+  {"noun": "Freundin", "g": "f", "pl": "Freundinnen", "vi": "bạn (nữ); bạn gái", "ex": "Meine Freundin kommt aus Berlin.", "exvi": "Bạn gái tôi đến từ Berlin.", "rule": "in", "tip": "Đuôi -in chỉ người nữ, luôn là die. Số nhiều gấp đôi n: Freundinnen."},
+  {"word": "verheiratet", "pos": "adj", "vi": "đã kết hôn", "ex": "Ich bin verheiratet.", "exvi": "Tôi đã kết hôn."},
+  {"word": "ledig", "pos": "adj", "vi": "độc thân", "ex": "Mein Bruder ist ledig.", "exvi": "Anh trai tôi độc thân.", "tip": "Hay gặp trong tờ khai: Familienstand: ledig / verheiratet."}
+ ],
+ "grammar": {
+  "id": "de-g-possessiv-nom",
+  "title_vi": "Từ sở hữu: mein, dein, sein, ihr, Ihr",
+  "explain_vi": [
+   "\"Của tôi, của bạn…\" đứng TRƯỚC danh từ: mein Vater (bố tôi).",
+   "Đuôi giống như ein/eine: với der và das không thêm gì (mein Vater, mein Kind); với die và số nhiều thêm -e (meine Mutter, meine Kinder).",
+   "mein (của tôi), dein (của bạn, thân mật), sein (của anh ấy, của nó), ihr (của cô ấy; của họ), unser (của chúng tôi), euer (của các bạn), Ihr viết hoa (của ông/bà/quý khách, lịch sự).",
+   "Chọn sein hay ihr theo NGƯỜI SỞ HỮU, không theo đồ vật: Das ist Tom. Seine Mutter… Das ist Anna. Ihr Vater…",
+   "Lưu ý: sein (của anh ấy) viết giống sein (là), nhìn vị trí trong câu để phân biệt."
+  ],
+  "table": {
+   "head": ["", "der / das", "die / số nhiều"],
+   "rows": [
+    ["ich", "mein Vater", "meine Mutter"], ["du", "dein Vater", "deine Mutter"], ["er", "sein Vater", "seine Mutter"],
+    ["sie (cô ấy)", "ihr Vater", "ihre Mutter"], ["wir", "unser Vater", "unsere Mutter"], ["Sie (lịch sự)", "Ihr Vater", "Ihre Mutter"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt \"của tôi\" SAU danh từ và không đổi: \"mẹ tôi\", \"bố tôi\". Tiếng Đức đặt TRƯỚC và đổi đuôi theo giống: meine Mutter, mein Vater. Tiếng Việt gọi anh/chị/em theo tuổi, tiếng Đức chỉ có Bruder (anh/em trai) và Schwester (chị/em gái).",
+  "correct": ["Das ist meine Familie.", "Ist das Ihr Mann?", "Das ist Anna. Ihr Vater heißt Peter.", "Unsere Kinder heißen Lena und Max."],
+  "wrong": [
+   {"text": "Das ist mein Mutter.", "fix": "Das ist meine Mutter.", "why_vi": "die Mutter → meine."},
+   {"text": "Das ist Anna. Sein Vater heißt Peter.", "fix": "Das ist Anna. Ihr Vater heißt Peter.", "why_vi": "Người sở hữu là Anna (nữ) → ihr."},
+   {"text": "Frau Klein, ist das dein Mann?", "fix": "Frau Klein, ist das Ihr Mann?", "why_vi": "Với Frau Klein (dùng Sie) → Ihr."},
+   {"text": "Meine Bruder ist ledig.", "fix": "Mein Bruder ist ledig.", "why_vi": "der Bruder → mein."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Lan cho Paul xem ảnh gia đình",
+  "lines": [
+   {"speaker": "Paul", "text": "Ist das deine Familie?", "vi": "Đây là gia đình cậu à?"},
+   {"speaker": "Lan", "text": "Ja. Das ist mein Vater. Er heißt Minh.", "vi": "Ừ. Đây là bố mình. Bố tên Minh."},
+   {"speaker": "Paul", "text": "Und das ist deine Mutter?", "vi": "Còn đây là mẹ cậu?"},
+   {"speaker": "Lan", "text": "Ja, meine Mutter heißt Hoa. Und das ist mein Bruder Nam. Er ist ledig und wohnt in Da Nang.", "vi": "Ừ, mẹ mình tên Hoa. Còn đây là anh trai mình, Nam. Anh ấy độc thân và sống ở Đà Nẵng."},
+   {"speaker": "Paul", "text": "Und die Frau hier?", "vi": "Còn người phụ nữ này?"},
+   {"speaker": "Lan", "text": "Das ist meine Schwester. Sie ist verheiratet. Ihr Mann heißt Tuan. Sie haben eine Tochter.", "vi": "Đó là chị gái mình. Chị ấy đã có gia đình. Chồng chị ấy tên Tuấn. Họ có một con gái."}
+  ],
+  "questions": [
+   {"q_vi": "Bố của Lan tên là gì?", "options": ["Minh", "Nam", "Tuan"], "answer": 0},
+   {"q_vi": "Anh trai Lan sống ở đâu?", "options": ["Hanoi", "Da Nang", "Berlin"], "answer": 1},
+   {"q_vi": "Chị gái Lan đã kết hôn chưa?", "options": ["Rồi", "Chưa"], "answer": 0},
+   {"q_vi": "Chị gái Lan có con gì?", "options": ["một con trai", "một con gái", "hai con"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Paul viết về gia đình mình",
+  "text": "Ich heiße Paul. Ich bin dreißig Jahre alt und verheiratet. Meine Frau heißt Julia. Wir haben zwei Kinder. Unser Sohn heißt Max, er ist sechs. Unsere Tochter heißt Emma, sie ist drei. Meine Eltern wohnen in München.",
+  "vi": "Tôi tên Paul. Tôi ba mươi tuổi và đã kết hôn. Vợ tôi tên Julia. Chúng tôi có hai con. Con trai tên Max, sáu tuổi. Con gái tên Emma, ba tuổi. Bố mẹ tôi sống ở München.",
+  "questions": [
+   {"q_vi": "Paul đã kết hôn chưa?", "options": ["Rồi", "Chưa"], "answer": 0},
+   {"q_vi": "Con trai Paul tên gì?", "options": ["Max", "Emma", "Julia"], "answer": 0},
+   {"q_vi": "Emma mấy tuổi?", "options": ["3", "6", "30"], "answer": 0},
+   {"q_vi": "Bố mẹ Paul sống ở đâu?", "options": ["Berlin", "München", "Köln"], "answer": 1}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Das ist meine Familie.", "vi": "Đây là gia đình tôi."},
+  {"text": "Mein Vater heißt Minh.", "vi": "Bố tôi tên Minh."},
+  {"text": "Meine Schwester ist verheiratet.", "vi": "Chị gái tôi đã kết hôn."},
+  {"text": "Ist das Ihr Sohn?", "vi": "Đây là con trai của ông/bà phải không?"},
+  {"text": "Ich bin ledig.", "vi": "Tôi độc thân."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das ist meine Familie.", "vi": "Đây là gia đình tôi."},
+   {"answer": "Mein Bruder wohnt in Hanoi.", "vi": "Anh trai tôi sống ở Hà Nội."},
+   {"answer": "Ist das deine Mutter?", "vi": "Đây là mẹ bạn à?"},
+   {"answer": "Meine Schwester ist verheiratet.", "vi": "Chị gái tôi đã kết hôn."},
+   {"answer": "Sein Sohn heißt Paul.", "vi": "Con trai anh ấy tên Paul."}
+  ],
+  "gap": [
+   {"text": "Das ist ___ Vater.", "vi": "Đây là bố tôi.", "options": ["mein", "meine"], "answer": "mein", "hint_vi": "der Vater → mein"},
+   {"text": "Das ist ___ Mutter.", "vi": "Đây là mẹ tôi.", "options": ["mein", "meine"], "answer": "meine", "hint_vi": "die Mutter → meine"},
+   {"text": "Ist das ___ Bruder?", "vi": "Đây là anh trai bạn à? (du)", "options": ["dein", "deine"], "answer": "dein", "hint_vi": "der Bruder → dein"},
+   {"text": "Das ist Anna. ___ Mann heißt Tom.", "vi": "Đây là Anna. Chồng cô ấy tên Tom.", "options": ["Ihr", "Sein"], "answer": "Ihr", "hint_vi": "Người sở hữu là Anna → ihr"},
+   {"text": "Das ist Tom. ___ Tochter heißt Mia.", "vi": "Đây là Tom. Con gái anh ấy tên Mia.", "options": ["Seine", "Ihre"], "answer": "Seine", "hint_vi": "Người sở hữu là Tom → sein, die Tochter → seine"},
+   {"text": "Das sind meine ___.", "vi": "Đây là các con tôi. (Kind)", "answer": "Kinder", "hint_vi": "Số nhiều của Kind"}
+  ],
+  "dictation": [
+   {"text": "Das ist meine Mutter.", "vi": "Đây là mẹ tôi."},
+   {"text": "Mein Bruder ist ledig.", "vi": "Anh trai tôi độc thân."},
+   {"text": "Wir haben zwei Kinder.", "vi": "Chúng tôi có hai con."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách du lịch khoe ảnh gia đình", "scene_vi": "Mày dẫn tour. Bà Klein, một vị khách người Đức, cho mày xem ảnh (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Klein", "text": "Schauen Sie, das ist meine Familie.", "vi": "Cô xem này, đây là gia đình tôi."},
+    {"choose": [
+     {"text": "Oh, schön! Ist das Ihr Mann?", "ok": true, "why_vi": "Khen và hỏi lịch sự với Ihr."},
+     {"text": "Oh, schön! Ist das dein Mann?", "ok": false, "why_vi": "Với khách (Sie) phải dùng Ihr, không dùng dein."},
+     {"text": "Oh, schön! Ist das Ihre Mann?", "ok": false, "why_vi": "der Mann → Ihr, không thêm -e."}
+    ]},
+    {"speaker": "Frau Klein", "text": "Ja, und das sind unsere Kinder.", "vi": "Đúng, còn đây là các con của chúng tôi."},
+    {"choose": [
+     {"text": "Wie heißen die Kinder?", "ok": true, "why_vi": "die Kinder là số nhiều → heißen."},
+     {"text": "Wie heißt die Kinder?", "ok": false, "why_vi": "Số nhiều phải dùng heißen."}
+    ]},
+    {"speaker": "Frau Klein", "text": "Lena und Max. Haben Sie Kinder?", "vi": "Lena và Max. Cô có con chưa?"},
+    {"choose": [
+     {"text": "Nein, ich bin ledig.", "ok": true, "why_vi": "Chưa, tôi độc thân."},
+     {"text": "Nein, ich bin Kinder.", "ok": false, "why_vi": "Câu này nghĩa là \"tôi là những đứa trẻ\"."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Das", "ist", "mein", "Mutter."], "wrong": 2, "fix": "meine", "why_vi": "die Mutter → meine."},
+   {"words": ["Meine", "Bruder", "ist", "ledig."], "wrong": 0, "fix": "Mein", "why_vi": "der Bruder → mein."},
+   {"words": ["Anna", "und", "sein", "Mann", "wohnen", "in", "Köln."], "wrong": 2, "fix": "ihr", "why_vi": "Chồng của Anna → ihr Mann."},
+   {"words": ["Mein", "Vater", "sind", "fünfzig."], "wrong": 2, "fix": "ist", "why_vi": "Một người → ist."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Das ist ___ Schwester. (của tôi)", "options": ["mein", "meine"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das ist Peter. ___ Frau heißt Eva.", "options": ["Seine", "Ihre", "Sein"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das ist Eva. ___ Mann heißt Peter.", "options": ["Sein", "Ihr", "Ihre"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Hỏi khách lịch sự: \"Đây là con gái của bà phải không?\"", "options": ["Ist das deine Tochter?", "Ist das Ihre Tochter?", "Ist das Ihr Tochter?"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Großmutter\" nghĩa là gì?", "options": ["bà", "mẹ", "chị gái"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"ledig\" nghĩa là gì?", "options": ["độc thân", "đã kết hôn", "trẻ con"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"con trai\"", "answer": ["der Sohn"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"die Tochter\" (gõ cả mạo từ)", "answer": ["die Töchter"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"der Bruder\" (gõ cả mạo từ)", "answer": ["die Brüder"]},
+  {"type": "listen", "skill": "listening", "audio": "Meine Schwester ist verheiratet.", "q_vi": "Ai đã kết hôn?", "options": ["chị/em gái", "anh/em trai", "mẹ"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Wir haben drei Kinder.", "q_vi": "Họ có mấy con?", "options": ["2", "3", "13"], "answer": 1},
+  {"type": "mc", "skill": "reading", "passage": "Unser Sohn heißt Max, er ist sechs.", "q_vi": "Max là ai?", "options": ["con trai", "bố", "anh trai"], "answer": 0}
+ ]}
+}
