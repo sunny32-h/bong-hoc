@@ -110,4 +110,4 @@ SOURCES.md, CHANGELOG.md
 ## 6. Ghi chú
 
 - Nội dung được viết dựa trên nguồn tham khảo (ghi trong `SOURCES.md`). Chỗ chưa kiểm chứng đủ 2 nguồn sẽ hiện ở mục "Cảnh báo nội dung" trên trang kiểm thử.
-- Font chữ (Baloo 2, Nunito) tải từ Google Fonts lần đầu, sau đó được lưu để dùng offline. Không có mạng ở lần đầu thì app dùng font hệ thống.
+- Font chữ (Baloo 2, Nunito) được lưu sẵn trong `assets/fonts/` (giấy phép SIL Open Font License), app không gọi tới Google Fonts.

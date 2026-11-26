@@ -1,11 +1,13 @@
 // Service worker: giữ bản sao app để dùng offline sau lần mở đầu.
 // Đổi VERSION mỗi khi cập nhật app để máy tải bản mới.
-const VERSION = 'v1-giai-doan-1';
+const VERSION = 'v1.1-font-noi-bo';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
 const SHELL_FILES = [
-  './', 'index.html', 'manifest.webmanifest', 'assets/css/app.css',
+  './', 'index.html', 'manifest.webmanifest', 'assets/css/app.css', 'assets/fonts/fonts.css',
+  'assets/fonts/baloo2-latin.woff2', 'assets/fonts/baloo2-latin-ext.woff2', 'assets/fonts/baloo2-vietnamese.woff2',
+  'assets/fonts/nunito-latin.woff2', 'assets/fonts/nunito-latin-ext.woff2', 'assets/fonts/nunito-vietnamese.woff2',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/apple-touch-icon.png',
   'app/main.js', 'app/store.js',
   'app/core/dates.js', 'app/core/srs.js', 'app/core/grading.js', 'app/core/state.js', 'app/core/storage.js',
@@ -52,8 +54,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  const isFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
-  if (url.origin !== location.origin && !isFont) return;
+  if (url.origin !== location.origin) return;
 
   // Nội dung unit (courses/…): lấy bản mới nếu có mạng, không có mạng thì dùng bản đã lưu
   if (url.pathname.includes('/courses/')) {
