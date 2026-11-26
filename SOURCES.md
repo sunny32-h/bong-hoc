@@ -30,7 +30,8 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Cambridge B1 Preliminary vocabulary list](https://www.cambridgeenglish.org/Images/506887-b1-preliminary-2020-vocabulary-list.pdf) | Từ vựng B1 |
 | [British Council LearnEnglish: Grammar](https://learnenglish.britishcouncil.org/category/resource-skill/grammar) | Chia ngữ pháp theo A1–A2 / B1–B2 / C1 |
 | [Cambridge A2 Key format](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) · [B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/) · [B2 First](https://www.cambridgeenglish.org/exams-and-tests/first/exam-format) | Mô phỏng đề cuối cấp |
-| [IELTS test format (British Council)](https://takeielts.britishcouncil.org/take-ielts/prepare/test-format) | Mô-đun luyện thi |
+| [IELTS test format (British Council)](https://takeielts.britishcouncil.org/take-ielts/prepare/test-format) | Nhánh IELTS: cấu trúc đề |
+| [IELTS and the CEFR (ielts.org)](https://ielts.org/about-ielts/ielts-in-cefr-scale) | IELTS 5.5–6.5 ≈ B2, và không khớp hoàn toàn với các mốc CEFR |
 | [ETS: TOEIC Listening & Reading](https://www.ets.org/toeic/test-takers/about/listening-reading.html) | Mô-đun luyện thi |
 | [Nguyen 2019, IJOLTE (DOAJ)](https://doaj.org/article/fff6af75bae94ce79e6a3ea50269962a) · [Can Tho University Journal of Science](https://ctujs.ctu.edu.vn/index.php/ctujs/article/view/448) · [Languages 2024 (MDPI)](https://mdpi.com/2226-471X/9/10/327) · [Rogers 2017, TeachingEnglish](https://www.teachingenglish.org.uk/sites/teacheng/files/mda2017_lancaster_university_gary_rogers.pdf) | Lỗi phát âm của người Việt (âm cuối, cụm phụ âm, /s z/ cuối) |
 

@@ -8,12 +8,14 @@
 
 | Câu hỏi | Mày chọn | Tao suy ra (giả định) |
 |---|---|---|
-| Trình độ tiếng Anh | A1–A2 | Kiểm tra đầu vào tiếng Anh sẽ xếp lớp. Dự kiến mày vào **cuối A1 hoặc đầu A2**, bỏ qua được vài unit A1. |
-| Mục tiêu tiếng Anh | Cả giao tiếp và thi | Giao tiếp + tiếng Anh du lịch là chính. Mô-đun luyện thi làm ở giai đoạn 4, **chưa chốt IELTS hay TOEIC** (xem mục 9). |
-| Thời gian mỗi ngày | Trên 60 phút | Mặc định **75 phút**: Đức 40 phút, nghỉ 5 phút, Anh 30 phút. Chỉnh được. |
+| Trình độ tiếng Anh | A1–A2, **đã có Aptis B1**, nhưng muốn học từ đầu | Khóa Anh **bắt đầu từ A1 Unit 0**. Unit A1–A2 có chế độ **"Đi nhanh"** (mục 5.0): làm bài kiểm tra unit trước, đạt ≥ 80% thì unit đó xong và từ của nó vào hàng ôn với khoảng cách dài hơn. Tắt được nếu mày muốn học kỹ từng bài. |
+| Mục tiêu tiếng Anh | Giao tiếp + du lịch, và **IELTS 6.5** | Theo ielts.org, IELTS 5.5–6.5 tương đương **B2**. 6.5 nằm ở **đầu trên của B2**, nên phải làm chắc B2, không chỉ "chạm" B2. Thêm nhánh IELTS chạy song song từ B1 (mục 10). |
+| Thời gian mỗi ngày | Trên 60 phút | **Đã chốt:** 75 phút, gồm Đức 40 phút, nghỉ 5 phút, Anh 30 phút. Chỉnh được. |
+| Giọng Anh | US | **Đã chốt:** mặc định `en-US`, IPA theo US. Vẫn đổi sang UK được. |
+| Mascot | gấu Bông | **Đã chốt.** |
 
-**Giả định tao tự đặt (mày sửa nếu sai):**
-- Tiếng Đức mày **bắt đầu từ số 0**. Vẫn có kiểm tra đầu vào để nhảy cóc nếu mày biết chút ít.
+**Đã xác nhận:**
+- Tiếng Đức **bắt đầu từ số 0**: khóa Đức mở từ A1 Unit 0 (phát âm). Kiểm tra đầu vào tiếng Đức vẫn có, nhưng mặc định bỏ qua.
 - Tiếng Đức được nhiều phút hơn vì bắt đầu thấp hơn. Mục tiêu là hai khóa tiến cùng nhịp về sau.
 - **Vì sao nhắm B2 là hợp lý:** theo Thông tư 04/2024/TT-BVHTTDL (sửa Thông tư 06/2017), để xin **thẻ hướng dẫn viên du lịch quốc tế** cần ngoại ngữ từ **bậc 4 khung 6 bậc Việt Nam, tương đương B2 CEFR** trở lên, hoặc chứng chỉ trong Phụ lục I của thông tư. ⚠️ *Cần kiểm lại:* tao chưa đọc được Phụ lục I (mức điểm IELTS/TOEIC/Goethe cụ thể), và thông tư này đã được sửa tiếp bởi Thông tư 21/2025. Phải tra bản hợp nhất trước khi mày dùng thông tin này để quyết việc thi.
 
@@ -276,7 +278,15 @@ giống và mạo từ · các cách (Kasus) · vị trí động từ (thứ 2 
 Nguồn đối chiếu: English Vocabulary Profile (Cambridge, xếp từng nghĩa của từ theo cấp), Oxford 3000 (A1–B2) và Oxford 5000 (thêm B2–C1), British Council LearnEnglish (chia ngữ pháp A1–A2 / B1–B2 / C1).
 ⚠️ **Cần kiểm lại:** ngữ pháp từng unit sẽ đối chiếu với *English Grammar Profile* (Cambridge) ở giai đoạn 2–3.
 
-### Anh A1 — 1 unit âm + 12 unit (kiểm tra đầu vào có thể cho mày bỏ qua phần lớn)
+### 5.0. Chế độ "Đi nhanh" cho A1–A2 (vì mày đã có Aptis B1)
+
+- Vào unit, app hỏi: **"Học đầy đủ"** hay **"Kiểm tra trước"**.
+- Chọn "Kiểm tra trước": làm luôn bài kiểm tra cuối unit. Đạt ≥ 80% thì unit xong. Từ vựng vào hàng ôn nhưng bắt đầu ở khoảng cách 4 ngày, không phải 1 phút, để mày không ôn lại cái đã biết quá nhiều.
+- Câu nào sai trong bài kiểm tra thì tự vào **Sổ lỗi**, và phần ngữ pháp liên quan được đánh dấu "nên xem lại".
+- **Unit phát âm (Unit 0) và các bài lỗi người Việt (âm cuối, -s/-ed, a/the) không cho đi nhanh**, vì đây là chỗ người đã có B1 vẫn hay sai và ảnh hưởng thẳng tới điểm Speaking IELTS.
+- Từ B1 trở đi tắt "Đi nhanh", học đầy đủ.
+
+### Anh A1 — 1 unit âm + 12 unit (có "Đi nhanh")
 
 | # | Chủ đề | Ngữ pháp / trọng tâm |
 |---|---|---|
@@ -472,8 +482,27 @@ Mini game mở từ trong unit hoặc từ thẻ "Nhiệm vụ hôm nay". Cài �
 | Cuối unit | Trộn từ vựng, ngữ pháp, nghe, đọc. **Đạt ≥ 80%** để mở unit sau. Làm lại không giới hạn. |
 | Cuối cấp Đức | Mô phỏng Goethe: A1 *Start Deutsch 1* (Hören ~20′, Lesen ~25′, Schreiben, Sprechen theo nhóm) · A2 (Lesen, Hören ~30′, Schreiben, Sprechen theo cặp ~15′) · B1 (4 mô-đun: Lesen 65′, Hören ~40′, Schreiben 60′, Sprechen ~15′) · B2 (4 mô-đun). ⚠️ Các trang goethe.de ghi thời lượng không thống nhất ở vài phần. Giai đoạn 2 tao lấy theo đề mẫu chính thức. |
 | Cuối cấp Anh | Mô phỏng Cambridge theo cấp: A2 Key, B1 Preliminary, B2 First. Lý do: mỗi đề gắn với một cấp CEFR. IELTS và TOEIC là một đề cho mọi cấp, không hợp để kiểm tra từng cấp. |
-| Luyện thi (giai đoạn 4) | IELTS (Listening 30′, Reading 60′, Writing 60′, Speaking 11–14′) **hoặc** TOEIC Listening & Reading (200 câu, 7 phần, chỉ trắc nghiệm). |
+| Luyện thi | **Đã chốt: IELTS, mục tiêu 6.5.** Bỏ TOEIC. Xem nhánh IELTS ngay dưới bảng. |
 | Chấm | Nghe/đọc chấm tự động. Viết chấm theo checklist tự đánh giá. Nói luyện theo kịch bản + thu âm tự nghe lại. |
+
+### 10.1. Nhánh IELTS (mục tiêu 6.5)
+
+Đề IELTS: Listening 30′, Reading 60′, Writing 60′ (Task 1 khoảng 20′, Task 2 khoảng 40′), Speaking 11–14′. Speaking và Listening giống nhau ở bản Academic và General Training. Reading và Writing khác nhau.
+
+Nhánh IELTS là một **nhánh phụ chạy song song**, không thay khóa chính:
+
+| Khi nào mở | Nội dung |
+|---|---|
+| Xong B1 Unit 5 | **Làm quen đề:** dạng câu hỏi từng phần, cách chấm theo 4 tiêu chí, Speaking Part 1 (câu hỏi đời thường). |
+| Trong B1 | Speaking Part 2 (nói 1–2 phút theo thẻ đề), Writing Task 2 dạng ngắn, các dạng Reading như True/False/Not Given. |
+| Trong B2 | Writing Task 1, Writing Task 2 đầy đủ, Speaking Part 3, Listening đủ 4 phần, Reading đủ dài. |
+| Cuối B2 | **Đề mô phỏng đầy đủ**, có bấm giờ. Nghe/đọc quy ra band. Viết/nói tự chấm theo checklist dựa trên bảng mô tả band công khai của IELTS. |
+
+**Nói thẳng về giới hạn:** app chấm tự động được Listening và Reading. **Writing và Speaking thì app không chấm ra band chính xác được.** Checklist tự chấm giúp mày tiến bộ, nhưng muốn biết thật mình đang 6.0 hay 6.5 thì nên nhờ giáo viên chấm vài bài trước khi đi thi.
+
+Thời gian: nhánh IELTS lấy **10 trong 30 phút tiếng Anh mỗi ngày**, chỉ từ khi nó mở. Gần ngày thi thì chuyển sang chế độ (c) "Tập trung một khóa" cho tiếng Anh.
+
+⚠️ *Cần kiểm lại:* ielts.org nói rõ band IELTS **không khớp hoàn toàn** với các mốc CEFR, nên "xong B2 của app = 6.5" chỉ là ước lượng.
 
 ---
 
@@ -488,7 +517,7 @@ Mini game mở từ trong unit hoặc từ thẻ "Nhiệm vụ hôm nay". Cài �
 
 ## 12. Kế hoạch giai đoạn 1 (sau khi mày duyệt)
 
-Khung app + giao diện + bộ máy chung + **1 unit hoàn chỉnh mỗi khóa**: **Đức A1 Unit 4 "Dinge & Wohnung"** (thể hiện được Der-Die-Das, số nhiều, kein) và **Anh A2 Unit 1 "Last weekend"** (thể hiện được -ed, past simple). Đủ 7 dạng game chung + mỗi khóa ít nhất 1 game riêng, ôn thẻ, kiểm tra cuối unit, dashboard, lịch, chuyển khóa, xuất/nhập sao lưu, offline, README tiếng Việt.
+Khung app + giao diện + bộ máy chung + **1 unit hoàn chỉnh mỗi khóa**: **Đức A1 Unit 4 "Dinge & Wohnung"** (thể hiện được Der-Die-Das, số nhiều, kein) và **Anh A1 Unit 4 "Things"** (a/an, số nhiều -s/-es/-ies, this/that; thể hiện được game A/An/The Rush và chế độ "Đi nhanh"). Tao chọn unit A1 vì khóa Anh giờ bắt đầu từ A1, nên unit này dùng tiếp được ở giai đoạn 2. Đủ 7 dạng game chung + mỗi khóa ít nhất 1 game riêng, ôn thẻ, kiểm tra cuối unit, dashboard, lịch, chuyển khóa, xuất/nhập sao lưu, offline, README tiếng Việt.
 
 ⚠️ **Chưa có ở giai đoạn 1** (đã ghi để không bị quên): kiểm tra đầu vào đầy đủ (chỉ có bản rút gọn), toàn bộ unit khác, Cầu nối Anh–Đức, chuyên đề du lịch, luyện thi, nhận dạng giọng nói.
 
@@ -505,10 +534,9 @@ Khung app + giao diện + bộ máy chung + **1 unit hoàn chỉnh mỗi khóa**
 
 ## 14. Việc mày cần quyết
 
-1. **Duyệt** kiến trúc (JS thuần, không build, test chạy trong trình duyệt) và lộ trình trên?
-2. **Thời gian mặc định:** Đức 40 / nghỉ 5 / Anh 30 có ổn không?
-3. **Giọng Anh mặc định:** US hay UK?
-4. **Thi tiếng Anh:** để giai đoạn 4 mới chọn IELTS hay TOEIC (tao khuyên vậy, kèm kiểm Phụ lục I trước) hay chốt luôn?
-5. **Tiếng Đức** đúng là bắt đầu từ số 0?
-6. **Mascot** tên Bông, gấu caramel sữa, có ưng không?
-7. **Thư mục dự án:** hiện tài liệu nằm trong thư mục tạm của phiên này. Trước giai đoạn 1 nên chuyển sang một thư mục thật (và tạo repo GitHub) để commit từng giai đoạn.
+**Đã chốt (2026-11-27):** thời gian 40 / 5 / 30 · giọng US · IELTS 6.5 · Đức từ số 0 · gấu Bông · tiếng Anh học từ A1, có "Đi nhanh".
+
+**Còn lại:**
+1. **Duyệt** kiến trúc (JS thuần, không build, test chạy trong trình duyệt) và lộ trình, để sang giai đoạn 1.
+2. **IELTS Academic hay General Training:** chưa gấp, quyết trước khi làm Reading/Writing của nhánh IELTS. Đi du học hoặc học lên thường cần Academic. Đi làm hoặc định cư thường dùng General. Nếu chưa rõ thì tao mặc định Academic, vì nó được chấp nhận rộng hơn.
+3. **Thư mục dự án:** hiện tài liệu nằm trong thư mục tạm của phiên này. Trước giai đoạn 1 nên chuyển sang một thư mục thật (và tạo repo GitHub) để commit từng giai đoạn.
