@@ -1,0 +1,49 @@
+# Nguồn tham khảo
+
+Nguồn chỉ dùng làm **tham chiếu** để chọn từ và điểm ngữ pháp. Nghĩa, câu ví dụ, bài nghe/đọc và bài tập đều tự viết, không chép nguyên văn.
+Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 0 (2026-11-27).
+
+## Tiếng Đức
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Goethe-Institut: Start Deutsch 1, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzsd1/inf.html) | Cấu trúc đề A1 (Hören, Lesen, Schreiben, Sprechen) |
+| [Goethe: A1 SD1 Wortliste](https://www.goethe.de/pro/relaunch/prf/ca/A1_SD1_Wortliste_02.pdf) | Chọn từ A1, nhóm chủ đề |
+| [Goethe: Prüfungsziele/Testbeschreibung A1 SD1](https://goethe.de/pro/relaunch/prf/et/Pruefungsziele_Testbeschreibung_A1_SD1.pdf) | Mục tiêu đề A1 (đọc kỹ ở giai đoạn 2) |
+| [Goethe: Prüfungsziele/Testbeschreibung A2 SD2](https://goethe.de/resources/files/pdf29/Pruefungsziele_Testbeschreibung_A2_SD2.pdf) | Mục tiêu đề A2 |
+| [Goethe-Zertifikat A2, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzsd2/inf.html) | Cấu trúc đề A2 |
+| [Goethe-Zertifikat B1, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb1/inf.html) | Cấu trúc đề B1 (4 mô-đun) |
+| [Goethe: B1 Wortliste](https://www.goethe.de/pro/relaunch/prf/da/Goethe-Zertifikat_B1_Wortliste.pdf) | Chọn từ B1 |
+| [Goethe-Zertifikat B2, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb2/wi9.html) · [Durchführungsbestimmungen B2](https://www.goethe.de/resources/files/pdf325/durchfuehrungsbestimmungen_b2.pdf) | Cấu trúc đề B2 |
+| [Deutsche Welle: Nicos Weg (qua LingoClub)](https://www.lingoclub.com/nicos-weg) | Thứ tự chủ đề A1–B1 tham khảo |
+| [Duden: Rat](https://www.duden.de/rechtschreibung/Rat) · [Wahrig Synonym: Rat](https://www.wissen.de/synonym/rat) | Từ dễ nhầm *Rat* |
+| [Wahrig Herkunftswörterbuch: Gift](https://www.wissen.de/wortherkunft/Gift) · [Duden: Mitgift](https://www.duden.de/rechtschreibung/Mitgift) | Từ dễ nhầm *Gift* |
+| [Transparent Language: German false friends](https://blogs.transparent.com/german/?p=3844) · [Dummies: German false cognates](https://www.dummies.com/article/german-false-cognates-163082) · [Studyflix](https://studyflix.de/englisch/false-friends-3943) | bekommen, also, Chef, Gift (cần tra lại Duden/DWDS) |
+| [FluentU: German–English false friends](https://fluentu.com/blog/german/false-friends-english-german) · [Migaku](https://migaku.com/blog/language-fun/german-false-friends) | Handy (cần tra lại Duden/DWDS) |
+
+## Tiếng Anh
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Oxford 3000 và 5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) · [Danh sách theo CEFR](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr) | Chọn từ theo cấp (3000: A1–B2; 5000: thêm B2–C1) |
+| [English Vocabulary Profile (Cambridge Core)](https://www.cambridge.org/core/product/418955FC7ED2455E98A499BC40C2C816) · [Text Inspector: EVP](https://textinspector.com/help/lexis-evp/) | Cấp CEFR của từng nghĩa |
+| [Cambridge B1 Preliminary vocabulary list](https://www.cambridgeenglish.org/Images/506887-b1-preliminary-2020-vocabulary-list.pdf) | Từ vựng B1 |
+| [British Council LearnEnglish: Grammar](https://learnenglish.britishcouncil.org/category/resource-skill/grammar) | Chia ngữ pháp theo A1–A2 / B1–B2 / C1 |
+| [Cambridge A2 Key format](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) · [B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/) · [B2 First](https://www.cambridgeenglish.org/exams-and-tests/first/exam-format) | Mô phỏng đề cuối cấp |
+| [IELTS test format (British Council)](https://takeielts.britishcouncil.org/take-ielts/prepare/test-format) | Mô-đun luyện thi |
+| [ETS: TOEIC Listening & Reading](https://www.ets.org/toeic/test-takers/about/listening-reading.html) | Mô-đun luyện thi |
+| [Nguyen 2019, IJOLTE (DOAJ)](https://doaj.org/article/fff6af75bae94ce79e6a3ea50269962a) · [Can Tho University Journal of Science](https://ctujs.ctu.edu.vn/index.php/ctujs/article/view/448) · [Languages 2024 (MDPI)](https://mdpi.com/2226-471X/9/10/327) · [Rogers 2017, TeachingEnglish](https://www.teachingenglish.org.uk/sites/teacheng/files/mda2017_lancaster_university_gary_rogers.pdf) | Lỗi phát âm của người Việt (âm cuối, cụm phụ âm, /s z/ cuối) |
+
+## Quy định Việt Nam
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Thông tư 04/2024/TT-BVHTTDL (Thư viện Pháp luật)](https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Circular-04-2024-TT-BVHTTDL-amendments-Circular-06-2017-TT-BVHTTDL-elaborating-Law-Tourism-615871.aspx) · [Thủ tục cấp thẻ HDV quốc tế (Hải Phòng)](https://cdn.haiphong.gov.vn/gov-hpg/6307/tintuc/2026/6/3.thu-tuc-cap-the-huong-dan-vien-du-lich-quoc-te639165167914746462.docx) · [Văn bản hợp nhất (chinhphu.vn)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/20-vbhn-bvhttdl.signed.pdf) | Chuẩn ngoại ngữ B2 cho thẻ HDV quốc tế (cần đọc Phụ lục I) |
+
+## Kỹ thuật
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Readium: SpeechSynthesis in browsers and OSes](https://readium.org/speech/docs/WebSpeech.html) · [Apple Developer Forums: thiếu giọng từ iOS 18](https://developer.apple.com/forums/thread/764438) · [caniuse: getVoices](https://caniuse.com/mdn-api_speechsynthesis_getvoices) | Giọng đọc trên điện thoại |
+| [WebKit blog: MediaRecorder API](https://webkit.org/blog/11353/mediarecorder-api/) · [caniuse: MediaRecorder](https://caniuse.com/mediarecorder) · [WebKit bug 299164](https://bugs.webkit.org/show_bug.cgi?id=299164) | Thu âm trên iPhone |
+| [Anki FAQ: thuật toán ôn tập](https://faqs.ankiweb.net/what-spaced-repetition-algorithm) · [RemNote: FSRS](https://help.remnote.com/en/articles/9124137-the-fsrs-spaced-repetition-algorithm) | Chọn SM-2, giữ đường lên FSRS |
