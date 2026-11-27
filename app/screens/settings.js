@@ -62,6 +62,7 @@ export async function settingsScreen(view) {
     h('label', { class: 'row', style: { minHeight: '44px' } },
       h('input', { type: 'checkbox', checked: st.ielts !== false, onchange: (e) => { st.ielts = e.target.checked; save(); } }),
       h('span', {}, 'Nhánh luyện thi IELTS')),
+    seg([['undecided', 'Chưa chọn'], ['academic', 'Academic'], ['general', 'General Training']], st.ieltsType || 'undecided', (v) => { st.ieltsType = v; save(); }, 'Loại IELTS'),
     h('p', { class: 'small muted' }, 'Cầu nối Anh–Đức không có công tắc: nó tự mở khi đủ điều kiện và không chiếm thời gian học hằng ngày.')));
 
   // Giọng đọc

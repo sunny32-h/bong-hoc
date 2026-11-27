@@ -143,6 +143,8 @@ group('Nội dung khóa học', () => {
     eq(d.criteria.writing.length, 4); eq(d.criteria.speaking.length, 4);
     for (const it of d.reading_tfng.items) assert(['TRUE', 'FALSE', 'NOT GIVEN'].includes(it.answer), it.statement);
     assert(d.speaking1.length && d.speaking2.length && d.writing2.outline.length === 4);
+    assert(d.choose?.academic_vi && d.choose?.general_vi, 'thiếu phần Academic hay General');
+    eq(d.format_gt.length, 2);
   });
 });
 

@@ -74,6 +74,7 @@ export async function ieltsScreen(view, { args, onCleanup }) {
     const ex = s.extras?.ielts || {};
     fill(area, h('div', { class: 'card' }, h('p', {}, data.intro_vi), h('p', { class: 'small muted' }, data.version_vi)),
       ...[
+        ['choose', 'info', 'Academic hay General Training?', typeLabel(s.settings.ieltsType)],
         ['format', 'list', 'Cấu trúc đề', '4 kỹ năng, thời gian, số câu'],
         ['criteria', 'target', 'Tiêu chí chấm', 'Writing và Speaking, mỗi phần 4 tiêu chí'],
         ['speaking1', 'mic', 'Speaking Part 1', 'Câu hỏi đời thường'],
@@ -86,9 +87,23 @@ export async function ieltsScreen(view, { args, onCleanup }) {
     return;
   }
 
+  if (section === 'choose') {
+    const c = data.choose;
+    fill(area, h('div', { class: 'card' }, h('h2', {}, c.title_vi),
+      h('p', {}, h('b', {}, 'Đang chọn: '), typeLabel(s.settings.ieltsType), ' · ', h('a', { href: '#/settings' }, 'đổi trong Cài đặt')),
+      h('p', {}, c.academic_vi), h('p', {}, c.general_vi), h('p', {}, c.shared_vi),
+      h('div', { class: 'banner' }, icon('info'), h('div', { class: 'small' }, c.aptis_vi)),
+      h('p', { class: 'small muted' }, c.sources_vi)));
+    return;
+  }
+
   if (section === 'format') {
-    fill(area, h('div', { class: 'card' }, h('h2', {}, 'Cấu trúc đề IELTS'), h('p', { class: 'small' }, data.version_vi)),
-      ...data.format.map((f) => h('section', { class: 'card' }, h('h3', { lang: 'en' }, f.skill, h('span', { class: 'muted small' }, ` · ${f.skill_vi}`)),
+    const type = s.settings.ieltsType || 'undecided';
+    const gt = type === 'academic' ? [] : data.format_gt;
+    // Chưa chọn: hiện cả hai; General: thay Reading/Writing Academic bằng bản General
+    const fmt = type === 'general' ? data.format.map((f) => (/Academic/.test(f.skill) ? { ...f, replaced: true } : f)) : data.format;
+    fill(area, h('div', { class: 'card' }, h('h2', {}, 'Cấu trúc đề IELTS'), h('p', { class: 'small' }, data.version_vi), h('p', { class: 'small' }, h('b', {}, 'Đang chọn: '), typeLabel(type))),
+      ...fmt.flatMap((f) => [...(f.replaced ? [] : [f]), ...gt.filter((g) => g.skill.split(' ')[0] === f.skill.split(' ')[0])]).map((f) => h('section', { class: 'card' }, h('h3', { lang: 'en' }, f.skill, h('span', { class: 'muted small' }, ` · ${f.skill_vi}`)),
         h('p', {}, h('b', {}, 'Thời gian: '), f.time_vi), h('p', {}, h('b', {}, 'Gồm: '), f.parts_vi), h('p', { class: 'small muted' }, f.note_vi))),
       h('div', { class: 'banner' }, icon('info'), h('div', { class: 'small' }, data.delivery_vi)),
       h('p', { class: 'small muted' }, data.sources_vi));
@@ -163,7 +178,7 @@ export async function ieltsScreen(view, { args, onCleanup }) {
       } }, o));
       fill(qbox, h('p', { class: 'muted small' }, `Câu ${i + 1}/${items.length}`), h('p', { lang: 'en', style: { fontWeight: 800 } }, it.statement), opts, fb);
     };
-    fill(area, h('div', { class: 'card' }, h('h3', {}, r.title_vi), h('p', { class: 'small' }, r.explain_vi)),
+    fill(area, h('div', { class: 'card' }, h('h3', {}, r.title_vi), h('p', { class: 'small' }, r.explain_vi), r.note_vi ? h('p', { class: 'small muted' }, r.note_vi) : null),
       h('div', { class: 'card soft' }, h('p', { lang: 'en' }, r.passage)), qbox);
     show();
     return;
@@ -174,7 +189,7 @@ export async function ieltsScreen(view, { args, onCleanup }) {
     const ta = h('textarea', { class: 'input', rows: 8, lang: 'en', 'aria-label': 'Dàn ý của mày', placeholder: 'Viết dàn ý 4 đoạn bằng tiếng Anh: ý chính + ví dụ…', style: { minHeight: '180px' } });
     const words = h('span', { class: 'small muted' }, '0 từ');
     ta.addEventListener('input', () => { words.textContent = `${ta.value.trim().split(/\s+/).filter(Boolean).length} từ`; });
-    fill(area, h('div', { class: 'card' }, h('h3', {}, w.title_vi), h('p', { class: 'small' }, w.explain_vi)),
+    fill(area, h('div', { class: 'card' }, h('h3', {}, w.title_vi), h('p', { class: 'small' }, w.explain_vi), w.note_vi ? h('p', { class: 'small muted' }, w.note_vi) : null),
       h('div', { class: 'card soft' }, h('b', {}, 'Đề: '), h('span', { lang: 'en' }, w.prompt)),
       h('div', { class: 'card' }, h('p', {}, 'Lập dàn ý của mày trước (khoảng 5 phút), rồi mới xem dàn ý mẫu.'), ta, words,
         h('details', {}, h('summary', { class: 'small' }, 'Xem dàn ý mẫu'),
@@ -184,6 +199,8 @@ export async function ieltsScreen(view, { args, onCleanup }) {
   }
   throw new Error('Không tìm thấy mục này.');
 }
+
+export const typeLabel = (t) => ({ academic: 'Academic', general: 'General Training' })[t] || 'Chưa chọn (hiện cả hai loại)';
 
 function checklistCard(list, key) {
   const boxes = list.map(() => h('input', { type: 'checkbox' }));

@@ -352,6 +352,7 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!ieltsUnlocked(st, units));
     st.courses.en.units['en-a2-u00'] = { passed: true };
     assert(ieltsUnlocked(st, units));
+    eq(defaultState().settings.ieltsType, 'undecided');
   });
   test('thứ tự unit dùng để mở bài luyện', () => {
     assert(unitRank('de-a2-u03') > unitRank('de-a1-u14'));

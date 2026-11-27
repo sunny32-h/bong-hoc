@@ -38,6 +38,7 @@ export function defaultState() {
       ttsRate: 1,
       travel: true,                  // chuyên đề Tiếng Anh du lịch (mở từ A2)
       ielts: true,                   // nhánh IELTS
+      ieltsType: 'undecided',        // undecided | academic | general
     },
     courses,
     cards: {},           // cardId → thẻ SRS. cardId bắt đầu bằng mã khóa: "de-…" / "en-…"

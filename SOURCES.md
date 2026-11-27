@@ -74,7 +74,8 @@ Thứ tự điểm ngữ pháp A2 của cả hai khóa theo lộ trình đã duy
 | [de.wiktionary](https://de.wiktionary.org) — phần Bedeutungen | Từ dễ nhầm: nghĩa tiếng Đức (nguồn 2) |
 | [Wikipedia: High German consonant shift](https://en.wikipedia.org/wiki/High_German_consonant_shift) · [Wikipedia: Zweite Lautverschiebung](https://de.wikipedia.org/wiki/Zweite_Lautverschiebung) | Các quy luật đổi âm p→pf/f, t→z/ss, k→ch, d→t; th→d là thay đổi riêng (cả hai trang) |
 | [ielts.org: các trang Test format (Academic)](https://ielts.org/take-a-test/test-types/ielts-academic-test) · [ielts.org: Updates to IELTS test delivery (05/03/2026)](https://ielts.org/news-and-insights/updates-to-ielts-test-delivery) | IELTS: thời gian, số phần, số câu, độ dài bài viết, tên tiêu chí chấm; chuyển sang thi trên máy từ giữa 2026 |
-| [Cambridge English: IELTS test format](https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format) | IELTS: nguồn thứ 2 cho cấu trúc đề và tiêu chí chấm |
+| [Cambridge English: IELTS test format](https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format) | IELTS: nguồn thứ 2 cho cấu trúc đề và tiêu chí chấm; đối tượng Academic / General Training; chi tiết Reading/Writing General Training (**cần kiểm lại**: mới có nguồn này) |
+| [ielts.org: IELTS General Training](https://ielts.org/take-a-test/test-types/ielts-general-training-test) | Đối tượng General Training; Listening/Speaking dùng chung; Reading và Writing General Training đều 60 phút |
 | [Wikipedia: List of emergency telephone numbers](https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers) · [GOV.UK: Vietnam — Getting help](https://www.gov.uk/foreign-travel-advice/vietnam/getting-help) | Số khẩn cấp Việt Nam: công an 113, cứu hỏa 114, cấp cứu 115; tổng đài chỉ nói tiếng Việt (GOV.UK) |
 | [GitHub Docs: GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) | Tài khoản miễn phí chỉ bật Pages cho repo công khai |
 
