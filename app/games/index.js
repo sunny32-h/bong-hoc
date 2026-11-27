@@ -2,7 +2,7 @@
 import { match, gap, build, dictation } from './basic.js';
 import { dialogue, fix, boss } from './story.js';
 import { derdiedas, aanthe } from './rush.js';
-import { kasus, verbpos, minpairs, tenses, reached, KASUS_FROM } from './drills.js';
+import { kasus, verbpos, minpairs, tenses, collocations, reached, KASUS_FROM, COLLOC_FROM } from './drills.js';
 
 export const GAMES = {
   match: { run: match, title: 'Ghép cặp', desc: 'Từ ↔ nghĩa', icon: 'cards' },
@@ -17,6 +17,7 @@ export const GAMES = {
   verbpos: { run: verbpos, title: 'Vị trí động từ', desc: 'Đặt động từ vào đúng chỗ', icon: 'list', only: 'de' },
   minpairs: { run: minpairs, title: 'Cặp âm tối thiểu', desc: 'Nghe ship hay sheep?', icon: 'headphones', only: 'en' },
   tenses: { run: tenses, title: 'Dòng thời gian các thì', desc: 'Chọn thì, xem trên trục thời gian', icon: 'calendar', only: 'en' },
+  collocations: { run: collocations, title: 'Ghép collocation', desc: 'Từ nào đi với từ nào?', icon: 'cards', only: 'en' },
   boss: { run: boss, title: 'Boss cuối unit', desc: 'Trộn tất cả, có thanh máu', icon: 'swords' },
 };
 
@@ -32,6 +33,7 @@ export function gamesFor(lang, unit) {
     if (g === 'kasus') return reached(unit.id, KASUS_FROM.akk) && unit.vocab.filter((v) => v.pos === 'noun').length >= 6;
     if (g === 'verbpos') return reached(unit.id, 'de-a1-u06');
     if (g === 'tenses') return reached(unit.id, 'en-a1-u11');
+    if (g === 'collocations') return reached(unit.id, COLLOC_FROM);
     return true;
   });
   const common = COMMON.filter((g) => !unit || (g === 'match' ? unit.vocab.length >= 6 : g === 'dialogue' ? !!unit.practice?.dialogue : (unit.practice?.[g] || []).length));

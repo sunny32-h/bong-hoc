@@ -1,0 +1,153 @@
+{
+ "id": "de-b2-u10", "level": "B2", "order": 10,
+ "title": "Berufsleben", "title_vi": "Đời sống công việc",
+ "can_do": ["Ich kann Stellenanzeigen genau verstehen.", "Ich kann ein formelles Anschreiben für eine Bewerbung schreiben.", "Ich kann den Infinitiv mit zu auch in der Vergangenheit und im Passiv verwenden."],
+ "can_do_vi": ["Tôi hiểu chính xác tin tuyển dụng.", "Tôi viết được thư xin việc trang trọng.", "Tôi dùng được nguyên mẫu với zu cả ở quá khứ và bị động."],
+ "vocab": [
+  {"noun": "Stellenanzeige", "g": "f", "pl": "Stellenanzeigen", "vi": "tin tuyển dụng", "ex": "Ich habe Ihre Stellenanzeige im Internet gelesen.", "exvi": "Tôi đã đọc tin tuyển dụng của quý công ty trên mạng.", "rule": "compound"},
+  {"noun": "Anschreiben", "g": "n", "pl": "Anschreiben", "vi": "thư xin việc (thư kèm hồ sơ)", "ex": "Das Anschreiben sollte nicht länger als eine Seite sein.", "exvi": "Thư xin việc không nên dài quá một trang."},
+  {"noun": "Fähigkeit", "g": "f", "pl": "Fähigkeiten", "vi": "năng lực, khả năng", "ex": "Zu meinen Fähigkeiten gehört die Arbeit im Team.", "exvi": "Làm việc nhóm là một trong những năng lực của tôi.", "rule": "keit"},
+  {"noun": "Voraussetzung", "g": "f", "pl": "Voraussetzungen", "vi": "điều kiện tiên quyết", "ex": "Gute Englischkenntnisse sind eine Voraussetzung.", "exvi": "Tiếng Anh tốt là điều kiện bắt buộc.", "rule": "ung"},
+  {"noun": "Arbeitgeber", "g": "m", "pl": "Arbeitgeber", "vi": "nhà tuyển dụng, chủ lao động", "ex": "Mein Arbeitgeber bezahlt den Deutschkurs.", "exvi": "Chủ của tôi trả tiền khóa tiếng Đức.", "rule": "er"},
+  {"noun": "Bewerber", "g": "m", "pl": "Bewerber", "vi": "người ứng tuyển", "ex": "Es gibt viele Bewerber für die Stelle.", "exvi": "Có nhiều người ứng tuyển vị trí này.", "rule": "er"},
+  {"noun": "Berufserfahrung", "g": "f", "pl": "Berufserfahrungen", "vi": "kinh nghiệm làm việc", "ex": "Ich habe zwei Jahre Berufserfahrung als Reiseleiterin.", "exvi": "Tôi có hai năm kinh nghiệm làm hướng dẫn viên.", "rule": "ung"},
+  {"noun": "Vollzeit", "g": "f", "nopl": true, "vi": "toàn thời gian", "ex": "Die Stelle ist in Vollzeit.", "exvi": "Vị trí làm toàn thời gian."},
+  {"verb": "bewerben", "refl": true, "p3": "bewirbt", "pf": "hat beworben", "vi": "ứng tuyển (sich bewerben um / als)", "ex": "Ich bewerbe mich um die Stelle als Reiseleiterin.", "exvi": "Tôi ứng tuyển vị trí hướng dẫn viên.", "forms": ["bewerbe"]},
+  {"verb": "verfügen", "p3": "verfügt", "pf": "hat verfügt", "vi": "có (verfügen über + Akk, trang trọng)", "ex": "Ich verfüge über gute Deutschkenntnisse.", "exvi": "Tôi có vốn tiếng Đức tốt.", "forms": ["verfüge"]},
+  {"verb": "einstellen", "sep": true, "p3": "stellt ein", "pf": "hat eingestellt", "vi": "tuyển dụng", "ex": "Das Hotel stellt drei neue Mitarbeiter ein.", "exvi": "Khách sạn tuyển ba nhân viên mới.", "forms": ["stellt"]},
+  {"verb": "beherrschen", "p3": "beherrscht", "pf": "hat beherrscht", "vi": "thành thạo", "ex": "Sie beherrscht drei Sprachen.", "exvi": "Cô ấy thành thạo ba ngôn ngữ."},
+  {"verb": "vereinbaren", "p3": "vereinbart", "pf": "hat vereinbart", "vi": "thỏa thuận, hẹn", "ex": "Wir möchten einen Termin vereinbaren.", "exvi": "Chúng tôi muốn hẹn một buổi gặp."},
+  {"word": "belastbar", "pos": "adj", "vi": "chịu được áp lực", "ex": "Wir suchen eine belastbare Person.", "exvi": "Chúng tôi tìm người chịu được áp lực.", "forms": ["belastbare"]},
+  {"word": "selbstständig", "pos": "adj", "vi": "tự lập, độc lập", "ex": "Ich arbeite gern selbstständig.", "exvi": "Tôi thích làm việc độc lập."},
+  {"word": "teamfähig", "pos": "adj", "vi": "có khả năng làm việc nhóm", "ex": "Sie sind teamfähig und freundlich.", "exvi": "Anh/chị biết làm việc nhóm và thân thiện."}
+ ],
+ "grammar": {
+  "id": "de-g-infinitiv-zu-b2",
+  "title": "Infinitiv mit zu: Gegenwart, Vergangenheit, Passiv",
+  "title_vi": "Nguyên mẫu với zu: hiện tại, quá khứ, bị động",
+  "explain": [
+   "Nach vielen Verben und Ausdrücken folgt ein Infinitiv mit zu, wenn das Subjekt gleich ist: Ich hoffe, Sie bald kennenzulernen.",
+   "Gleichzeitig oder später: zu + Infinitiv. Ich freue mich, Ihnen meine Bewerbung zu schicken.",
+   "Vorher (Vergangenheit): Partizip II + zu haben / zu sein. Ich freue mich, Sie kennengelernt zu haben. Ich bin froh, nach Deutschland gekommen zu sein.",
+   "Passiv: Partizip II + zu werden. Ich würde mich freuen, zu einem Vorstellungsgespräch eingeladen zu werden.",
+   "Bei trennbaren Verben steht zu in der Mitte: kennenzulernen, einzuladen. In Anschreiben sind diese Formen sehr typisch."
+  ],
+  "explain_vi": [
+   "Sau nhiều động từ và cụm từ, dùng nguyên mẫu với zu khi chủ ngữ giống nhau: Ich hoffe, Sie bald kennenzulernen (tôi mong sớm được làm quen với ông/bà).",
+   "Cùng lúc hoặc sau đó: zu + nguyên mẫu. Ich freue mich, Ihnen meine Bewerbung zu schicken.",
+   "Xảy ra trước (quá khứ): Partizip II + zu haben / zu sein. Ich freue mich, Sie kennengelernt zu haben (tôi vui vì đã được gặp ông/bà).",
+   "Bị động: Partizip II + zu werden. Ich würde mich freuen, zu einem Vorstellungsgespräch eingeladen zu werden (tôi rất vui nếu được mời phỏng vấn).",
+   "Động từ tách: zu chen giữa: kennenzulernen, einzuladen. Thư xin việc dùng các dạng này rất nhiều."
+  ],
+  "table": {
+   "head": ["Zeit / Form", "Infinitiv mit zu", "Beispiel"],
+   "rows": [
+    ["Gegenwart / Zukunft", "zu schicken", "Ich freue mich, Ihnen meine Unterlagen zu schicken."], ["Vergangenheit (haben)", "kennengelernt zu haben", "Ich freue mich, Sie kennengelernt zu haben."],
+    ["Vergangenheit (sein)", "gekommen zu sein", "Ich bin froh, nach Berlin gekommen zu sein."], ["Passiv", "eingeladen zu werden", "Ich hoffe, eingeladen zu werden."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ cần \"vui vì đã…\", \"mong được…\". Tiếng Đức phải chọn đúng dạng: đã xảy ra → zu haben / zu sein; được người khác làm cho → zu werden. Lỗi hay gặp: \"Ich hoffe, eingeladen werden\" (thiếu zu), \"Ich freue mich, Sie kennenzulernen haben\" (lẫn hai dạng), và đặt zu sai ở động từ tách (zu einladen → einzuladen).",
+  "correct": ["Ich freue mich, Ihnen meine Bewerbung zu schicken.", "Ich hoffe, zu einem Gespräch eingeladen zu werden.", "Ich bin froh, diese Erfahrung gemacht zu haben.", "Es war schön, Sie kennengelernt zu haben."],
+  "wrong": [
+   {"text": "Ich hoffe, eingeladen werden.", "fix": "Ich hoffe, eingeladen zu werden.", "why_vi": "Thiếu zu."},
+   {"text": "Ich freue mich, Sie kennenzulernen haben.", "fix": "Ich freue mich, Sie kennengelernt zu haben.", "why_vi": "Quá khứ: Partizip II + zu haben."},
+   {"text": "Ich bin froh, nach Berlin gekommen zu haben.", "fix": "Ich bin froh, nach Berlin gekommen zu sein.", "why_vi": "kommen → sein."},
+   {"text": "Ich bewerbe mich für die Stelle.", "fix": "Ich bewerbe mich um die Stelle.", "why_vi": "sich bewerben um eine Stelle."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi điện hỏi về vị trí tuyển dụng",
+  "lines": [
+   {"speaker": "Lan", "text": "Guten Tag, mein Name ist Lan Tran. Ich interessiere mich für Ihre Stellenanzeige als Reiseleiterin.", "vi": "Xin chào, tôi là Trần Lan. Tôi quan tâm tin tuyển hướng dẫn viên của quý công ty."},
+   {"speaker": "Frau Kühn", "text": "Schön. Die Stelle ist in Vollzeit, ab Mai. Haben Sie schon Berufserfahrung?", "vi": "Tốt quá. Vị trí toàn thời gian, từ tháng Năm. Chị đã có kinh nghiệm chưa?"},
+   {"speaker": "Lan", "text": "Ja, zwei Jahre in Hanoi. Ich beherrsche Deutsch und Englisch.", "vi": "Có, hai năm ở Hà Nội. Tôi thành thạo tiếng Đức và tiếng Anh."},
+   {"speaker": "Frau Kühn", "text": "Sehr gut. Eine Voraussetzung ist der Führerschein. Haben Sie einen?", "vi": "Rất tốt. Một điều kiện là bằng lái xe. Chị có không?"},
+   {"speaker": "Lan", "text": "Leider noch nicht, aber ich mache ihn gerade.", "vi": "Tiếc là chưa, nhưng tôi đang học thi."},
+   {"speaker": "Frau Kühn", "text": "Dann schicken Sie uns bitte Ihre Unterlagen bis Ende März.", "vi": "Vậy chị gửi hồ sơ cho chúng tôi trước cuối tháng Ba nhé."}
+  ],
+  "questions": [
+   {"q_vi": "Ab wann ist die Stelle?", "options": ["ab Mai", "ab März", "sofort"], "answer": 0},
+   {"q_vi": "Was ist eine Voraussetzung?", "options": ["der Führerschein", "ein Studium in Deutschland", "Französisch"], "answer": 0},
+   {"q_vi": "Bis wann soll Lan die Unterlagen schicken?", "options": ["bis Ende März", "bis Mai", "bis morgen"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư xin việc",
+  "text": "Bewerbung um die Stelle als Reiseleiterin (Vollzeit)\nSehr geehrte Frau Kühn,\nvielen Dank für das freundliche Telefongespräch. Mit großem Interesse habe ich Ihre Stellenanzeige gelesen und möchte mich hiermit um die Stelle bewerben.\nIch habe Tourismus studiert und verfüge über zwei Jahre Berufserfahrung als Reiseleiterin in Hanoi. Dabei habe ich gelernt, auch in stressigen Situationen ruhig zu bleiben. Ich bin teamfähig, belastbar und arbeite gern selbstständig. Ich beherrsche Deutsch und Englisch sehr gut.\nÜber die Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\nMit freundlichen Grüßen\nLan Tran",
+  "vi": "Ứng tuyển vị trí hướng dẫn viên (toàn thời gian)\nKính gửi bà Kühn,\ncảm ơn bà về cuộc điện thoại thân thiện. Tôi đã đọc tin tuyển dụng với nhiều quan tâm và xin ứng tuyển vị trí này.\nTôi đã học ngành du lịch và có hai năm kinh nghiệm làm hướng dẫn viên ở Hà Nội. Qua đó tôi học được cách giữ bình tĩnh cả trong tình huống căng thẳng. Tôi biết làm việc nhóm, chịu được áp lực và thích làm việc độc lập. Tôi thành thạo tiếng Đức và tiếng Anh.\nTôi rất vui nếu được mời đến buổi phỏng vấn trực tiếp.\nTrân trọng,\nTrần Lan",
+  "questions": [
+   {"q_vi": "Was hat Lan studiert?", "options": ["Tourismus", "Germanistik", "Wirtschaft"], "answer": 0},
+   {"q_vi": "Was hat sie bei der Arbeit gelernt?", "options": ["in stressigen Situationen ruhig zu bleiben", "Auto zu fahren", "zu kochen"], "answer": 0},
+   {"q_vi": "Worüber würde sie sich freuen?", "options": ["über eine Einladung zum Gespräch", "über mehr Gehalt", "über einen Anruf am Wochenende"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich bewerbe mich um die Stelle als Reiseleiterin.", "vi": "Tôi ứng tuyển vị trí hướng dẫn viên."},
+  {"text": "Ich verfüge über zwei Jahre Berufserfahrung.", "vi": "Tôi có hai năm kinh nghiệm."},
+  {"text": "Ich würde mich freuen, eingeladen zu werden.", "vi": "Tôi sẽ rất vui nếu được mời."},
+  {"text": "Es war schön, Sie kennengelernt zu haben.", "vi": "Rất vui vì đã được gặp ông/bà."},
+  {"text": "Wir möchten einen Termin vereinbaren.", "vi": "Chúng tôi muốn hẹn lịch."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich bewerbe mich um die Stelle.", "vi": "Tôi ứng tuyển vị trí này."},
+   {"answer": "Sie beherrscht drei Sprachen.", "vi": "Cô ấy thành thạo ba thứ tiếng."},
+   {"answer": "Ich hoffe, eingeladen zu werden.", "vi": "Tôi mong được mời."},
+   {"answer": "Die Stelle ist in Vollzeit.", "vi": "Vị trí toàn thời gian."},
+   {"answer": "Ich arbeite gern selbstständig.", "vi": "Tôi thích làm việc độc lập."}
+  ],
+  "gap": [
+   {"text": "Ich freue mich, Sie gestern kennengelernt zu ___.", "vi": "Tôi vui vì hôm qua đã được gặp ông/bà.", "options": ["haben", "sein", "werden"], "answer": "haben", "hint_vi": "kennenlernen → haben"},
+   {"text": "Ich bin froh, nach Deutschland gekommen zu ___.", "vi": "Tôi vui vì đã đến Đức.", "options": ["sein", "haben", "werden"], "answer": "sein", "hint_vi": "kommen → sein"},
+   {"text": "Ich hoffe, zu einem Gespräch eingeladen zu ___.", "vi": "Tôi mong được mời phỏng vấn.", "options": ["werden", "haben", "sein"], "answer": "werden", "hint_vi": "được mời (bị động) → zu werden"},
+   {"text": "Ich bewerbe mich ___ die Stelle als Rezeptionistin.", "vi": "Tôi ứng tuyển vị trí lễ tân.", "options": ["um", "für", "auf"], "answer": "um", "hint_vi": "sich bewerben um"},
+   {"text": "Ich verfüge ___ gute Englischkenntnisse.", "vi": "Tôi có vốn tiếng Anh tốt.", "options": ["über", "um", "mit"], "answer": "über", "hint_vi": "verfügen über"},
+   {"text": "Gute Deutschkenntnisse sind eine ___.", "vi": "Tiếng Đức tốt là điều kiện bắt buộc.", "options": ["Voraussetzung", "Fähigkeit", "Vollzeit"], "answer": "Voraussetzung", "hint_vi": "điều kiện tiên quyết"}
+  ],
+  "dictation": [
+   {"text": "Die Stelle ist in Vollzeit.", "vi": "Vị trí toàn thời gian."},
+   {"text": "Ich bin teamfähig.", "vi": "Tôi biết làm việc nhóm."},
+   {"text": "Wir stellen neue Mitarbeiter ein.", "vi": "Chúng tôi tuyển nhân viên mới."}
+  ],
+  "dialogue": {
+   "title_vi": "Phỏng vấn xin việc", "scene_vi": "Mày phỏng vấn vị trí lễ tân ở khách sạn tại München; ông Wolf là quản lý.",
+   "turns": [
+    {"speaker": "Herr Wolf", "text": "Warum haben Sie sich bei uns beworben?", "vi": "Vì sao anh/chị ứng tuyển ở chỗ chúng tôi?"},
+    {"choose": [
+     {"text": "Ihr Hotel hat einen sehr guten Ruf, und ich möchte in einem internationalen Team arbeiten.", "ok": true, "why_vi": "Lý do rõ ràng, tích cực."},
+     {"text": "Ich habe mich, weil ich Geld brauche, beworben.", "ok": false, "why_vi": "Trật tự rối và lý do không chuyên nghiệp."}
+    ]},
+    {"speaker": "Herr Wolf", "text": "Was sind Ihre Stärken?", "vi": "Điểm mạnh của anh/chị là gì?"},
+    {"choose": [
+     {"text": "Ich bin belastbar und bleibe auch bei vielen Gästen freundlich.", "ok": true, "why_vi": "Dùng từ vựng phù hợp, có ví dụ."},
+     {"text": "Ich bin belastbar und bleibe bei vielen Gästen freundlich zu bleiben.", "ok": false, "why_vi": "Lặp động từ, sai cấu trúc zu."}
+    ]},
+    {"speaker": "Herr Wolf", "text": "Haben Sie noch Fragen an uns?", "vi": "Anh/chị còn câu hỏi nào không?"},
+    {"choose": [
+     {"text": "Ja: Wann könnte ich mit einer Antwort rechnen? Ich freue mich, heute hier gewesen zu sein.", "ok": true, "why_vi": "Hỏi lịch sự; gewesen zu sein đúng (sein → sein)."},
+     {"text": "Ja: Wann könnte ich mit einer Antwort rechnen? Ich freue mich, heute hier gewesen zu haben.", "ok": false, "why_vi": "sein chia với sein → gewesen zu sein."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "hoffe,", "eingeladen", "zu", "sein."], "wrong": 4, "fix": "werden.", "why_vi": "Được mời (quá trình) → zu werden."},
+   {"words": ["Ich", "bewerbe", "mich", "für", "die", "Stelle."], "wrong": 3, "fix": "um", "why_vi": "sich bewerben um."},
+   {"words": ["Ich", "verfüge", "mit", "gute", "Kenntnisse."], "wrong": 2, "fix": "über", "why_vi": "verfügen über + Akk."},
+   {"words": ["Ich", "bin", "froh,", "gekommen", "zu", "haben."], "wrong": 5, "fix": "sein.", "why_vi": "kommen → sein."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich freue mich, Sie ___.", "options": ["kennengelernt zu haben", "kennenlernen zu haben", "zu kennengelernt haben"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich hoffe, bald ___.", "options": ["eingestellt zu werden", "eingestellt werden", "einzustellen werden"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie ist froh, nach Wien ___.", "options": ["gezogen zu sein", "gezogen zu haben", "zu ziehen haben"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich bewerbe mich ___ die Stelle.", "options": ["um", "für", "über"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Infinitiv mit zu von \"einladen\":", "options": ["einzuladen", "zu einladen", "einladen zu"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"belastbar\" bedeutet:", "options": ["chịu được áp lực", "độc lập", "đúng giờ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"einstellen\" (im Beruf) bedeutet:", "options": ["tuyển dụng", "sa thải", "ứng tuyển"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tin tuyển dụng\"", "answer": ["die Stellenanzeige"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Ergänze: Ich hoffe, eingeladen zu ___. (được mời)", "answer": ["werden"]},
+  {"type": "listen", "skill": "listening", "audio": "Die Stelle ist in Vollzeit, ab Mai.", "q_vi": "Vị trí làm thế nào?", "options": ["toàn thời gian, từ tháng Năm", "bán thời gian", "từ tháng Ba"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Eine Voraussetzung ist der Führerschein.", "q_vi": "Điều kiện là gì?", "options": ["bằng lái xe", "bằng đại học", "tiếng Pháp"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Ich bin teamfähig, belastbar und arbeite gern selbstständig.", "q_vi": "Wie arbeitet Lan gern?", "options": ["selbstständig", "nur allein in der Nacht"], "answer": 0}
+ ]}
+}

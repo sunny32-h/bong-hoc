@@ -1,0 +1,159 @@
+{
+ "id": "en-b2-u09", "level": "B2", "order": 9,
+ "title": "Natural English", "title_vi": "Tiếng Anh tự nhiên",
+ "can_do": ["I can use common collocations (word partners) to sound more natural.", "I can choose the right verb with nouns: make, do, take, pay, have.", "I can understand and use some everyday idioms."],
+ "can_do_vi": ["Tôi dùng các cụm từ cố định (từ hay đi cùng nhau) để nói tự nhiên hơn.", "Tôi chọn đúng động từ đi với danh từ: make, do, take, pay, have.", "Tôi hiểu và dùng được một số thành ngữ thông dụng."],
+ "vocab": [
+  {"word": "heavy", "pos": "adj", "vi": "nặng; (mưa, giao thông) dày đặc", "ex": "We got stuck in heavy traffic.", "exvi": "Chúng tôi bị kẹt xe nặng."},
+  {"word": "strong", "pos": "adj", "vi": "mạnh; (cà phê) đậm", "ex": "I'd like a strong coffee, please.", "exvi": "Cho tôi một ly cà phê đậm."},
+  {"word": "highly", "pos": "adv", "vi": "rất, hết sức (highly recommend)", "ex": "I highly recommend this restaurant.", "exvi": "Tôi rất khuyên nhà hàng này."},
+  {"word": "deeply", "pos": "adv", "vi": "sâu sắc", "ex": "We were deeply moved by the story.", "exvi": "Chúng tôi xúc động sâu sắc trước câu chuyện."},
+  {"noun": "attention", "nopl": true, "vi": "sự chú ý (pay attention)", "ex": "Please pay attention to the safety rules.", "exvi": "Xin chú ý quy tắc an toàn."},
+  {"noun": "effort", "art": "an", "pl": "efforts", "ps": "s", "vi": "nỗ lực (make an effort)", "ex": "She made an effort to learn some Vietnamese.", "exvi": "Cô ấy cố gắng học ít tiếng Việt."},
+  {"noun": "progress", "nopl": true, "vi": "sự tiến bộ (make progress)", "ex": "You've made great progress this year.", "exvi": "Năm nay bạn tiến bộ nhiều."},
+  {"noun": "impression", "art": "an", "pl": "impressions", "ps": "z", "vi": "ấn tượng (make an impression)", "ex": "Hoi An made a strong impression on me.", "exvi": "Hội An để lại ấn tượng mạnh với tôi."},
+  {"noun": "risk", "art": "a", "pl": "risks", "ps": "s", "vi": "rủi ro (take a risk)", "ex": "Don't take any risks when you swim in the sea.", "exvi": "Đừng mạo hiểm khi bơi ở biển."},
+  {"noun": "idiom", "art": "an", "pl": "idioms", "ps": "z", "vi": "thành ngữ", "ex": "\"A piece of cake\" is an idiom that means very easy.", "exvi": "\"A piece of cake\" là thành ngữ nghĩa là rất dễ."},
+  {"noun": "piece", "art": "a", "pl": "pieces", "ps": "iz", "vi": "mẩu, miếng", "ex": "The test was a piece of cake.", "exvi": "Bài kiểm tra dễ như ăn kẹo."},
+  {"noun": "cake", "art": "a", "pl": "cakes", "ps": "s", "vi": "bánh ngọt", "ex": "She bought a birthday cake for her mother.", "exvi": "Cô ấy mua bánh sinh nhật cho mẹ."},
+  {"noun": "bargain", "art": "a", "pl": "bargains", "ps": "z", "vi": "món hời", "ex": "This silk scarf was a real bargain.", "exvi": "Chiếc khăn lụa này đúng là món hời."},
+  {"noun": "rush", "art": "a", "pl": "rushes", "ps": "iz", "vi": "sự vội vã (in a rush)", "ex": "Sorry, I'm in a rush. Can we talk later?", "exvi": "Xin lỗi, tôi đang vội. Nói chuyện sau nhé?"},
+  {"verb": "raise", "s3": "raises", "past": "raised", "vi": "nâng lên; nêu (vấn đề); quyên (tiền)", "ex": "The students raised money for the flood victims.", "exvi": "Sinh viên quyên tiền cho nạn nhân lũ lụt."},
+  {"verb": "gain", "s3": "gains", "past": "gained", "vi": "thu được, đạt được (gain experience)", "ex": "I gained a lot of experience during my internship.", "exvi": "Tôi thu được nhiều kinh nghiệm khi thực tập."}
+ ],
+ "grammar": {
+  "id": "en-g-collocations",
+  "title": "Collocations and idioms",
+  "title_vi": "Cụm từ cố định và thành ngữ",
+  "explain": [
+   "A collocation is a group of words that native speakers often use together. They are not grammar rules; you just have to learn them: heavy rain (not strong rain), strong coffee (not heavy coffee).",
+   "Verb + noun: make a mistake, make progress, make an effort, make a decision; do homework, do research, do business; take a risk, take a photo, take a break; pay attention, pay a visit; have a look, have fun.",
+   "Adverb + adjective / verb: highly recommend, deeply moved, fully booked, bitterly cold.",
+   "Idioms have a meaning that is different from the single words: a piece of cake (very easy), break the ice (start a conversation), cost an arm and a leg (very expensive), under the weather (a bit ill), once in a blue moon (very rarely).",
+   "Tip: learn new words with their partners. Write \"make a decision\", not just \"decision\"."
+  ],
+  "explain_vi": [
+   "Collocation là nhóm từ người bản xứ hay dùng cùng nhau. Không phải quy tắc ngữ pháp; phải học thuộc: heavy rain (mưa to, không nói strong rain), strong coffee (cà phê đậm).",
+   "Động từ + danh từ: make a mistake / progress / an effort / a decision; do homework / research / business; take a risk / a photo / a break; pay attention / a visit; have a look / fun.",
+   "Trạng từ + tính từ/động từ: highly recommend, deeply moved, fully booked, bitterly cold.",
+   "Thành ngữ có nghĩa khác nghĩa từng chữ: a piece of cake (rất dễ), break the ice (phá băng, bắt chuyện), cost an arm and a leg (rất đắt), under the weather (hơi mệt), once in a blue moon (rất hiếm khi).",
+   "Mẹo: học từ mới kèm \"bạn đồng hành\" của nó. Ghi \"make a decision\", đừng chỉ ghi \"decision\"."
+  ],
+  "table": {
+   "head": ["make", "do", "take", "pay"],
+   "rows": [
+    ["a mistake", "homework", "a risk", "attention"], ["a decision", "research", "a photo", "a visit"], ["progress", "business", "a break", "a compliment"], ["an effort", "the dishes", "notes", "the bill"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt và tiếng Anh ghép từ khác nhau: ta nói \"mưa to\" nhưng tiếng Anh là heavy rain (mưa nặng); \"đưa ra quyết định\" là make a decision, không phải give a decision; \"chụp ảnh\" là take a photo, không phải shoot/make a photo. Dịch từng chữ là nguồn lỗi lớn nhất ở trình độ B2.",
+  "correct": ["We had heavy rain all afternoon.", "I made a lot of mistakes in my first week.", "Let's take a short break.", "I highly recommend the night market."],
+  "wrong": [
+   {"text": "There was strong rain last night.", "fix": "There was heavy rain last night.", "why_vi": "Mưa to → heavy rain."},
+   {"text": "I did a mistake.", "fix": "I made a mistake.", "why_vi": "make a mistake."},
+   {"text": "Can you make a photo of us?", "fix": "Can you take a photo of us?", "why_vi": "take a photo."},
+   {"text": "Please give attention.", "fix": "Please pay attention.", "why_vi": "pay attention."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Trò chuyện sau chuyến đi",
+  "lines": [
+   {"speaker": "Sam", "text": "How was your trip to Sa Pa?", "vi": "Chuyến đi Sa Pa thế nào?"},
+   {"speaker": "Hoa", "text": "Amazing, but we had heavy rain on the first day, so we took a break at a little cafe.", "vi": "Tuyệt, nhưng ngày đầu mưa to nên chúng tôi nghỉ ở một quán cà phê nhỏ."},
+   {"speaker": "Sam", "text": "Did you do the long trek?", "vi": "Bạn có đi chặng trek dài không?"},
+   {"speaker": "Hoa", "text": "Yes! It wasn't a piece of cake, but our guide made it fun. I highly recommend her.", "vi": "Có! Không dễ chút nào, nhưng hướng dẫn viên làm nó vui. Tôi rất khuyên chị ấy."},
+   {"speaker": "Hoa", "text": "And I bought a handmade bag at the market. It was a real bargain.", "vi": "Và tôi mua một cái túi thủ công ở chợ. Đúng là món hời."}
+  ],
+  "questions": [
+   {"q_vi": "What was the weather like on the first day?", "options": ["heavy rain", "strong sun", "snow"], "answer": 0},
+   {"q_vi": "Was the trek easy?", "options": ["No, it wasn't a piece of cake.", "Yes, very easy.", "They didn't do it."], "answer": 0},
+   {"q_vi": "What was a real bargain?", "options": ["a handmade bag", "the hotel", "the guide"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo học collocation",
+  "text": "Sound more natural: learn word partners\nMany learners know thousands of words but still sound unnatural. Why? Because they don't know which words go together. For example, English speakers say \"make a decision\" but \"do homework\", \"take a risk\" but \"pay attention\". Learning these collocations takes effort, but it helps you make faster progress. Here are three tips. First, when you read, notice which words appear together and write down the whole phrase. Second, learn idioms carefully: \"It costs an arm and a leg\" is fine with friends but not in a business email. Third, use new phrases as soon as possible. Once you've used a phrase five or six times, it will start to feel natural.",
+  "vi": "Nói tự nhiên hơn: học các \"cặp từ\"\nNhiều người học biết hàng nghìn từ nhưng vẫn nói không tự nhiên. Vì sao? Vì họ không biết từ nào đi với nhau. Ví dụ, người Anh nói \"make a decision\" nhưng \"do homework\", \"take a risk\" nhưng \"pay attention\". Học collocation tốn công nhưng giúp tiến bộ nhanh hơn. Đây là ba mẹo. Thứ nhất, khi đọc, để ý từ nào xuất hiện cùng nhau và ghi lại cả cụm. Thứ hai, học thành ngữ cẩn thận: \"It costs an arm and a leg\" ổn khi nói với bạn bè nhưng không hợp trong email công việc. Thứ ba, dùng cụm mới càng sớm càng tốt. Dùng năm, sáu lần là nó sẽ bắt đầu tự nhiên.",
+  "questions": [
+   {"q_vi": "Why do some learners sound unnatural?", "options": ["They don't know which words go together.", "They know too few words.", "They speak too fast."], "answer": 0},
+   {"q_vi": "Where is \"It costs an arm and a leg\" not a good idea?", "options": ["in a business email", "with friends", "in a chat"], "answer": 0},
+   {"q_vi": "What happens after using a phrase five or six times?", "options": ["It starts to feel natural.", "You forget it.", "It becomes formal."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I highly recommend the night market.", "vi": "Tôi rất khuyên đi chợ đêm."},
+  {"text": "Let's take a short break.", "vi": "Nghỉ một chút nhé."},
+  {"text": "I made a lot of mistakes at first.", "vi": "Lúc đầu tôi mắc nhiều lỗi."},
+  {"text": "The exam was a piece of cake.", "vi": "Bài thi dễ như ăn kẹo."},
+  {"text": "Sorry, I'm in a rush.", "vi": "Xin lỗi, tôi đang vội."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Please pay attention.", "vi": "Xin hãy chú ý."},
+   {"answer": "She made a good impression.", "vi": "Cô ấy gây ấn tượng tốt."},
+   {"answer": "Don't take any risks.", "vi": "Đừng mạo hiểm."},
+   {"answer": "We had heavy rain.", "vi": "Trời mưa to."},
+   {"answer": "You've made great progress.", "vi": "Bạn tiến bộ nhiều."}
+  ],
+  "gap": [
+   {"text": "I ___ a mistake in my email.", "vi": "Tôi mắc lỗi trong email.", "options": ["made", "did", "took"], "answer": "made", "hint_vi": "make a mistake"},
+   {"text": "Can you ___ a photo of us?", "vi": "Bạn chụp giúp chúng tôi một tấm ảnh?", "options": ["take", "make", "do"], "answer": "take", "hint_vi": "take a photo"},
+   {"text": "I need to ___ my homework tonight.", "vi": "Tối nay tôi cần làm bài tập.", "options": ["do", "make", "take"], "answer": "do", "hint_vi": "do homework"},
+   {"text": "There's ___ traffic in the city center.", "vi": "Trung tâm thành phố kẹt xe nặng.", "options": ["heavy", "strong", "big"], "answer": "heavy", "hint_vi": "heavy traffic"},
+   {"text": "I ___ recommend this hotel.", "vi": "Tôi rất khuyên khách sạn này.", "options": ["highly", "heavily", "deeply"], "answer": "highly", "hint_vi": "highly recommend"},
+   {"text": "Speaking to locals is a great way to break the ___.", "vi": "Nói chuyện với người địa phương là cách hay để phá băng.", "options": ["ice", "cake", "rush"], "answer": "ice", "hint_vi": "break the ice"}
+  ],
+  "dictation": [
+   {"text": "Pay attention, please.", "vi": "Xin hãy chú ý."},
+   {"text": "It was a real bargain.", "vi": "Đúng là món hời."},
+   {"text": "I'm in a rush.", "vi": "Tôi đang vội."}
+  ],
+  "dialogue": {
+   "title_vi": "Tán gẫu với khách trên xe", "scene_vi": "Mày nói chuyện với cô Rose trên đường từ sân bay về khách sạn.",
+   "turns": [
+    {"speaker": "Ms. Rose", "text": "Wow, the traffic is crazy here!", "vi": "Ôi, giao thông ở đây kinh khủng!"},
+    {"choose": [
+     {"text": "Yes, there's always heavy traffic at this time of day.", "ok": true, "why_vi": "heavy traffic: đúng collocation."},
+     {"text": "Yes, there's always strong traffic at this time of day.", "ok": false, "why_vi": "Không nói strong traffic."}
+    ]},
+    {"speaker": "Ms. Rose", "text": "Any tips for my first evening?", "vi": "Có gợi ý gì cho tối đầu tiên không?"},
+    {"choose": [
+     {"text": "I highly recommend the street food tour. And take a walk around the lake.", "ok": true, "why_vi": "highly recommend; take a walk."},
+     {"text": "I strongly recommend do the food tour. And make a walk.", "ok": false, "why_vi": "make a walk sai (take a walk), recommend do sai."}
+    ]},
+    {"speaker": "Ms. Rose", "text": "Is it expensive?", "vi": "Có đắt không?"},
+    {"choose": [
+     {"text": "Not at all. It doesn't cost an arm and a leg.", "ok": true, "why_vi": "Thành ngữ đúng, hợp ngữ cảnh thân mật."},
+     {"text": "Not at all. It costs an arm and a leg.", "ok": false, "why_vi": "Ngược nghĩa: thành ngữ này = rất đắt."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "did", "a", "big", "mistake."], "wrong": 1, "fix": "made", "why_vi": "make a mistake."},
+   {"words": ["There", "was", "strong", "rain", "all", "night."], "wrong": 2, "fix": "heavy", "why_vi": "heavy rain."},
+   {"words": ["Please", "give", "attention", "to", "the", "guide."], "wrong": 1, "fix": "pay", "why_vi": "pay attention."},
+   {"words": ["Let's", "make", "a", "short", "break."], "wrong": 1, "fix": "take", "why_vi": "take a break."}
+  ],
+  "aanthe": [
+   {"word": "idiom", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "impression", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "huge effort", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "effort", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "risk", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "unusual bargain", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "vocab", "q_vi": "___ a decision", "options": ["make", "do", "take"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "___ research", "options": ["do", "make", "pay"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "___ a risk", "options": ["take", "do", "pay"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "___ coffee (cà phê đậm)", "options": ["strong", "heavy", "hard"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"under the weather\" nghĩa là:", "options": ["hơi mệt, ốm nhẹ", "dưới mưa", "rất vui"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"a bargain\" nghĩa là gì?", "options": ["món hời", "thành ngữ", "sự vội vã"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["I'm feeling a bit under the weather today.", "I'm feeling a bit below the weather today.", "I'm feeling a bit on the weather today."], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "pay ___ (chú ý)", "answer": ["attention"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Thành ngữ \"rất dễ\": a piece of ___", "answer": ["cake"]},
+  {"type": "listen", "skill": "listening", "audio": "We had heavy rain on the first day, so we took a break at a little cafe.", "q_vi": "Vì sao họ nghỉ ở quán cà phê?", "options": ["mưa to", "nắng gắt", "mệt"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "It wasn't a piece of cake, but our guide made it fun.", "q_vi": "Chặng trek thế nào?", "options": ["không dễ nhưng vui", "rất dễ", "nhàm chán"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "English speakers say \"make a decision\" but \"do homework\".", "q_vi": "Which is correct?", "options": ["do homework", "make homework"], "answer": 0}
+ ]}
+}

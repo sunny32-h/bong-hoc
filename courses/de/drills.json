@@ -438,6 +438,84 @@
    "verb": "war,",
    "slot": 4,
    "why_vi": "Câu phụ obwohl: động từ chia ở cuối (heiß war)."
+  },
+  {
+   "from": "de-b2-u01",
+   "words": [
+    "Wenn",
+    "ich",
+    "das",
+    "gewusst",
+    "wäre",
+    "ich",
+    "früher",
+    "gekommen."
+   ],
+   "verb": "hätte,",
+   "slot": 4,
+   "why_vi": "Câu phụ wenn: hätte ở cuối câu phụ (gewusst hätte)."
+  },
+  {
+   "from": "de-b2-u06",
+   "words": [
+    "Je",
+    "früher",
+    "man",
+    "bucht,",
+    "desto",
+    "billiger",
+    "das",
+    "Ticket."
+   ],
+   "verb": "ist",
+   "slot": 6,
+   "why_vi": "desto + so sánh hơn + động từ ngay sau."
+  },
+  {
+   "from": "de-b2-u06",
+   "words": [
+    "Man",
+    "spart",
+    "Wasser,",
+    "indem",
+    "man",
+    "das",
+    "Handtuch",
+    "nochmal"
+   ],
+   "verb": "benutzt.",
+   "slot": 8,
+   "why_vi": "indem mở câu phụ: động từ cuối."
+  },
+  {
+   "from": "de-b2-u00",
+   "words": [
+    "Der",
+    "Sprecher",
+    "sagt,",
+    "dass",
+    "die",
+    "Straße",
+    "gesperrt"
+   ],
+   "verb": "sei.",
+   "slot": 7,
+   "why_vi": "dass + Konjunktiv I: động từ cuối."
+  },
+  {
+   "from": "de-b2-u09",
+   "words": [
+    "Morgen",
+    "wir",
+    "mit",
+    "dem",
+    "Boot",
+    "zur",
+    "Höhle."
+   ],
+   "verb": "fahren",
+   "slot": 1,
+   "why_vi": "Morgen (vị trí 1) → động từ vị trí 2, rồi chủ ngữ."
   }
  ]
 }

@@ -1,0 +1,972 @@
+{
+ "id": "en-b2-u07",
+ "course": "en",
+ "level": "B2",
+ "order": 7,
+ "title": "By 2030…",
+ "title_vi": "Đến năm 2030…",
+ "can_do_vi": [
+  "Tôi nói chi tiết về kế hoạch và dự đoán tương lai.",
+  "Tôi dùng tương lai tiếp diễn (will be doing) và tương lai hoàn thành (will have done).",
+  "Tôi nói được điều gì sẽ xong trước một thời điểm."
+ ],
+ "vocab": [
+  {
+   "id": "en-b2-u07-v01",
+   "lemma": "promotion",
+   "pos": "noun",
+   "article": "a",
+   "plural": "promotions",
+   "plural_sound": "z",
+   "meaning_vi": "sự thăng chức",
+   "examples": [
+    {
+     "en": "By next year, she will have got a promotion.",
+     "vi": "Đến năm sau, cô ấy sẽ được thăng chức."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prəˈmoʊʃn̩/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v02",
+   "lemma": "robot",
+   "pos": "noun",
+   "article": "a",
+   "plural": "robots",
+   "plural_sound": "s",
+   "meaning_vi": "người máy",
+   "examples": [
+    {
+     "en": "Robots will be cleaning many hotel rooms in the future.",
+     "vi": "Trong tương lai người máy sẽ dọn nhiều phòng khách sạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈroʊbɑt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v03",
+   "lemma": "prediction",
+   "pos": "noun",
+   "article": "a",
+   "plural": "predictions",
+   "plural_sound": "z",
+   "meaning_vi": "dự đoán",
+   "examples": [
+    {
+     "en": "My prediction is that more people will work from home.",
+     "vi": "Dự đoán của tôi là nhiều người sẽ làm việc tại nhà hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prɪˈdɪkʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v04",
+   "lemma": "generation",
+   "pos": "noun",
+   "article": "a",
+   "plural": "generations",
+   "plural_sound": "z",
+   "meaning_vi": "thế hệ",
+   "examples": [
+    {
+     "en": "The next generation will be traveling in very different ways.",
+     "vi": "Thế hệ sau sẽ du lịch theo cách rất khác."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌdʒɛnəˈreɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v05",
+   "lemma": "population",
+   "pos": "noun",
+   "article": "a",
+   "plural": "populations",
+   "plural_sound": "z",
+   "meaning_vi": "dân số",
+   "examples": [
+    {
+     "en": "The population of the city is growing fast.",
+     "vi": "Dân số thành phố đang tăng nhanh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌpɑpjəˈleɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v06",
+   "lemma": "decade",
+   "pos": "noun",
+   "article": "a",
+   "plural": "decades",
+   "plural_sound": "z",
+   "meaning_vi": "thập kỷ",
+   "examples": [
+    {
+     "en": "In a decade, I will have been working for ten years.",
+     "vi": "Trong một thập kỷ nữa, tôi sẽ đi làm được mười năm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdɛkeɪd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v07",
+   "lemma": "technology",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "công nghệ",
+   "examples": [
+    {
+     "en": "Technology is changing the way we travel.",
+     "vi": "Công nghệ đang thay đổi cách chúng ta du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tɛkˈnɑlədʒi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v08",
+   "lemma": "expand",
+   "pos": "verb",
+   "s3": "expands",
+   "past": "expanded",
+   "meaning_vi": "mở rộng",
+   "examples": [
+    {
+     "en": "By 2030, the airport will have expanded.",
+     "vi": "Đến 2030, sân bay sẽ được mở rộng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪkˈspænd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v09",
+   "lemma": "replace",
+   "pos": "verb",
+   "s3": "replaces",
+   "past": "replaced",
+   "meaning_vi": "thay thế",
+   "examples": [
+    {
+     "en": "Will machines replace tour guides?",
+     "vi": "Máy móc có thay thế hướng dẫn viên không?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈpleɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v10",
+   "lemma": "settle",
+   "pos": "verb",
+   "s3": "settles",
+   "past": "settled",
+   "meaning_vi": "ổn định, định cư",
+   "examples": [
+    {
+     "en": "I hope I will have settled in Da Nang by then.",
+     "vi": "Tôi hy vọng đến lúc đó đã ổn định ở Đà Nẵng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɛtəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v11",
+   "lemma": "earn",
+   "pos": "verb",
+   "s3": "earns",
+   "past": "earned",
+   "meaning_vi": "kiếm (tiền)",
+   "examples": [
+    {
+     "en": "By thirty, I'll have earned enough to buy a car.",
+     "vi": "Đến ba mươi tuổi, tôi sẽ kiếm đủ để mua xe."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɝn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v12",
+   "lemma": "fluent",
+   "pos": "adj",
+   "meaning_vi": "trôi chảy",
+   "examples": [
+    {
+     "en": "By the end of the year, I'll be fluent in English.",
+     "vi": "Đến cuối năm, tôi sẽ nói tiếng Anh trôi chảy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfluənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v13",
+   "lemma": "independent",
+   "pos": "adj",
+   "meaning_vi": "tự lập",
+   "examples": [
+    {
+     "en": "She wants to be financially independent.",
+     "vi": "Cô ấy muốn tự lập về tài chính."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌɪndɪˈpɛndənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v14",
+   "lemma": "elderly",
+   "pos": "adj",
+   "meaning_vi": "cao tuổi",
+   "examples": [
+    {
+     "en": "More elderly people will be traveling abroad.",
+     "vi": "Sẽ có nhiều người cao tuổi đi du lịch nước ngoài hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɛldɚli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v15",
+   "lemma": "hopefully",
+   "pos": "adv",
+   "meaning_vi": "hy vọng là",
+   "examples": [
+    {
+     "en": "Hopefully, I'll have finished my degree by then.",
+     "vi": "Hy vọng đến lúc đó tôi đã tốt nghiệp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhoʊpfəli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u07-v16",
+   "lemma": "definitely",
+   "pos": "adv",
+   "meaning_vi": "chắc chắn",
+   "examples": [
+    {
+     "en": "I'll definitely be living in a bigger flat.",
+     "vi": "Chắc chắn tôi sẽ sống ở căn hộ lớn hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdɛfɪnɪtli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can talk about my plans and predictions for the future in detail.",
+  "I can use the future continuous (will be doing) and the future perfect (will have done).",
+  "I can say what will be finished by a certain time."
+ ],
+ "grammar": {
+  "id": "en-g-future-continuous-perfect",
+  "title": "Future continuous and future perfect",
+  "title_vi": "Tương lai tiếp diễn và tương lai hoàn thành",
+  "explain": [
+   "Future continuous: will be + -ing. An action in progress at a time in the future: This time tomorrow, I'll be flying to Bangkok.",
+   "We also use it for polite questions about plans: Will you be using the car tonight?",
+   "Future perfect: will have + past participle. An action finished before a time in the future: By 2030, I will have graduated.",
+   "by + time = not later than: by Friday, by the end of the year, by the time you arrive.",
+   "Future perfect continuous: will have been + -ing, for duration up to a future point: In June, I'll have been working here for two years.",
+   "After when / by the time / before, use the present simple, not will: By the time you arrive, we'll have eaten."
+  ],
+  "explain_vi": [
+   "Tương lai tiếp diễn: will be + V-ing. Việc đang diễn ra tại một thời điểm tương lai: This time tomorrow, I'll be flying to Bangkok (giờ này ngày mai tôi đang bay đi Bangkok).",
+   "Cũng dùng để hỏi kế hoạch lịch sự: Will you be using the car tonight?",
+   "Tương lai hoàn thành: will have + V3. Việc sẽ XONG trước một thời điểm tương lai: By 2030, I will have graduated (đến 2030 tôi sẽ tốt nghiệp xong).",
+   "by + thời gian = không muộn hơn, trước: by Friday, by the end of the year, by the time you arrive.",
+   "Tương lai hoàn thành tiếp diễn: will have been + V-ing, nói khoảng thời gian tính đến một mốc tương lai: In June, I'll have been working here for two years.",
+   "Sau when / by the time / before dùng hiện tại đơn, không dùng will: By the time you arrive, we'll have eaten."
+  ],
+  "table": {
+   "head": [
+    "form",
+    "use",
+    "example"
+   ],
+   "rows": [
+    [
+     "will be + -ing",
+     "in progress at a future time",
+     "At 8 p.m. I'll be working."
+    ],
+    [
+     "will have + V3",
+     "finished before a future time",
+     "By 8 p.m. I'll have finished."
+    ],
+    [
+     "will have been + -ing",
+     "duration up to a future time",
+     "By June I'll have been living here for a year."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"sẽ đang …\" và \"sẽ … xong\"/\"đến lúc đó đã …\". Tiếng Anh tách hai thì rõ ràng. Lỗi hay gặp: \"By 2030 I will graduate\" (khi muốn nói đã xong → will have graduated), \"By the time you will arrive\" (sau by the time dùng hiện tại đơn), và \"will be work\" (thiếu -ing).",
+  "correct": [
+   "This time next week, I'll be lying on a beach.",
+   "By 2030, I will have graduated from university.",
+   "By the time you arrive, we'll have finished dinner.",
+   "Next year, I'll have been learning English for ten years."
+  ],
+  "wrong": [
+   {
+    "text": "This time tomorrow I will fly to Bangkok.",
+    "fix": "This time tomorrow I will be flying to Bangkok.",
+    "why_vi": "Đang diễn ra lúc đó → will be + V-ing."
+   },
+   {
+    "text": "By Friday I will finish the report.",
+    "fix": "By Friday I will have finished the report.",
+    "why_vi": "Xong trước mốc → will have + V3."
+   },
+   {
+    "text": "By the time you will arrive, we'll have left.",
+    "fix": "By the time you arrive, we'll have left.",
+    "why_vi": "Sau by the time → hiện tại đơn."
+   },
+   {
+    "text": "I'll be work at 8 p.m.",
+    "fix": "I'll be working at 8 p.m.",
+    "why_vi": "will be + V-ing."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Kế hoạch mười năm tới",
+  "lines": [
+   {
+    "speaker": "Interviewer",
+    "text": "Where do you see yourself in ten years?",
+    "vi": "Bạn thấy mình ở đâu trong mười năm tới?"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Hopefully, I'll have finished my master's degree by then, and I'll be working as a hotel manager.",
+    "vi": "Hy vọng đến lúc đó tôi đã học xong thạc sĩ và đang làm quản lý khách sạn."
+   },
+   {
+    "speaker": "Interviewer",
+    "text": "Do you think robots will replace hotel staff?",
+    "vi": "Bạn có nghĩ người máy sẽ thay thế nhân viên khách sạn?"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Robots will probably be doing some cleaning jobs. But guests will still want a real smile at reception.",
+    "vi": "Người máy có lẽ sẽ làm một số việc dọn dẹp. Nhưng khách vẫn muốn một nụ cười thật ở lễ tân."
+   },
+   {
+    "speaker": "Mai",
+    "text": "And by then, I'll have been working in tourism for over twelve years.",
+    "vi": "Và đến lúc đó, tôi sẽ làm trong ngành du lịch hơn mười hai năm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What will Mai have finished in ten years?",
+    "options": [
+     "her master's degree",
+     "her first job",
+     "a book"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What will robots probably be doing?",
+    "options": [
+     "some cleaning jobs",
+     "working at reception",
+     "managing hotels"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How long will Mai have been working in tourism?",
+    "options": [
+     "over twelve years",
+     "two years",
+     "ten months"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Du lịch năm 2040 (bài dự đoán)",
+  "text": "Travel in 2040: some predictions\nNobody knows exactly what the future holds, but experts make predictions. By 2040, many airports will have expanded, and new high-speed trains will probably have replaced some short flights. Travelers will be using their phones for almost everything: checking in, opening hotel doors and translating menus. The population of many countries is getting older, so more elderly people will be traveling, and hotels will need to be more accessible. Some people worry that technology will replace human guides. However, a good guide does more than give information: they tell stories and help visitors feel at home. That is something machines will not have learned to do, at least not by 2040.",
+  "vi": "Du lịch năm 2040: vài dự đoán\nKhông ai biết chính xác tương lai, nhưng các chuyên gia đưa ra dự đoán. Đến 2040, nhiều sân bay sẽ được mở rộng, và tàu cao tốc mới có lẽ đã thay thế một số chuyến bay ngắn. Du khách sẽ dùng điện thoại cho gần như mọi thứ: làm thủ tục, mở cửa phòng và dịch thực đơn. Dân số nhiều nước đang già đi, nên nhiều người cao tuổi hơn sẽ đi du lịch, và khách sạn cần dễ tiếp cận hơn. Một số người lo công nghệ sẽ thay thế hướng dẫn viên. Tuy nhiên, hướng dẫn viên giỏi làm nhiều hơn là cung cấp thông tin: họ kể chuyện và giúp khách thấy như ở nhà. Đó là điều máy móc chưa học được, ít nhất là trước 2040.",
+  "questions": [
+   {
+    "q_vi": "What may have replaced some short flights?",
+    "options": [
+     "high-speed trains",
+     "buses",
+     "robots"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why will hotels need to be more accessible?",
+    "options": [
+     "More elderly people will be traveling.",
+     "There will be more children.",
+     "Hotels will be smaller."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What does a good guide do, according to the text?",
+    "options": [
+     "tells stories and helps visitors feel at home",
+     "only gives information",
+     "cleans rooms"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "This time tomorrow, I'll be flying to Bangkok.",
+    "vi": "Giờ này ngày mai tôi đang bay đi Bangkok."
+   },
+   {
+    "text": "By 2030, I will have graduated.",
+    "vi": "Đến 2030, tôi sẽ tốt nghiệp xong."
+   },
+   {
+    "text": "By the time you arrive, we'll have finished dinner.",
+    "vi": "Lúc bạn đến, chúng tôi đã ăn tối xong."
+   },
+   {
+    "text": "Will you be using the car tonight?",
+    "vi": "Tối nay bạn có dùng xe không?"
+   },
+   {
+    "text": "Hopefully, I'll be fluent in English by then.",
+    "vi": "Hy vọng đến lúc đó tôi nói tiếng Anh trôi chảy."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I'll be working at eight.",
+    "vi": "Lúc tám giờ tôi đang làm việc."
+   },
+   {
+    "answer": "By Friday I'll have finished.",
+    "vi": "Đến thứ Sáu tôi sẽ làm xong."
+   },
+   {
+    "answer": "Robots will replace some jobs.",
+    "vi": "Người máy sẽ thay thế một số việc."
+   },
+   {
+    "answer": "The airport will have expanded.",
+    "vi": "Sân bay sẽ được mở rộng xong."
+   },
+   {
+    "answer": "I'd like to be independent.",
+    "vi": "Tôi muốn được tự lập."
+   }
+  ],
+  "gap": [
+   {
+    "text": "At ten tomorrow, I ___ my exam.",
+    "vi": "Mười giờ ngày mai tôi đang làm bài thi.",
+    "options": [
+     "will be taking",
+     "will have taken",
+     "take"
+    ],
+    "answer": "will be taking",
+    "hint_vi": "đang diễn ra lúc đó → will be + V-ing"
+   },
+   {
+    "text": "By the end of May, we ___ the project.",
+    "vi": "Đến cuối tháng Năm chúng tôi sẽ làm xong dự án.",
+    "options": [
+     "will have finished",
+     "will be finishing",
+     "finish"
+    ],
+    "answer": "will have finished",
+    "hint_vi": "xong trước mốc → will have + V3"
+   },
+   {
+    "text": "By the time you ___, the film will have started.",
+    "vi": "Lúc bạn đến, phim đã bắt đầu.",
+    "options": [
+     "arrive",
+     "will arrive",
+     "arrived"
+    ],
+    "answer": "arrive",
+    "hint_vi": "by the time + hiện tại đơn"
+   },
+   {
+    "text": "Next month, I'll have been ___ here for five years.",
+    "vi": "Tháng sau tôi sẽ sống ở đây được năm năm.",
+    "options": [
+     "living",
+     "lived",
+     "live"
+    ],
+    "answer": "living",
+    "hint_vi": "will have been + V-ing"
+   },
+   {
+    "text": "___ you be using the laptop this afternoon?",
+    "vi": "Chiều nay bạn có dùng laptop không?",
+    "options": [
+     "Will",
+     "Do",
+     "Have"
+    ],
+    "answer": "Will",
+    "hint_vi": "hỏi kế hoạch lịch sự → Will … be + V-ing"
+   },
+   {
+    "text": "By thirty, I hope to have ___ enough money.",
+    "vi": "Đến ba mươi tuổi tôi mong kiếm đủ tiền.",
+    "options": [
+     "earned",
+     "earn",
+     "earning"
+    ],
+    "answer": "earned",
+    "hint_vi": "to have + V3"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I'll be working late.",
+    "vi": "Tôi sẽ đang làm muộn."
+   },
+   {
+    "text": "By then, I'll have left.",
+    "vi": "Đến lúc đó tôi đã đi rồi."
+   },
+   {
+    "text": "Hopefully, it will be sunny.",
+    "vi": "Hy vọng trời sẽ nắng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hẹn đón khách",
+   "scene_vi": "Ông Wilson hỏi mày về lịch đón ở sân bay.",
+   "turns": [
+    {
+     "speaker": "Mr. Wilson",
+     "text": "My flight lands at nine. Will you be waiting at the airport?",
+     "vi": "Chuyến bay của tôi hạ cánh lúc chín giờ. Anh/chị sẽ chờ ở sân bay chứ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, I'll be waiting at the exit with a sign with your name.",
+       "ok": true,
+       "why_vi": "will be + V-ing: đang chờ lúc đó."
+      },
+      {
+       "text": "Yes, I'll have waited at the exit with a sign.",
+       "ok": false,
+       "why_vi": "will have waited = sẽ chờ xong, sai nghĩa."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Wilson",
+     "text": "What if my flight is late?",
+     "vi": "Nếu chuyến bay trễ thì sao?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Don't worry. I'll check the arrival time before I leave.",
+       "ok": true,
+       "why_vi": "before + hiện tại đơn."
+      },
+      {
+       "text": "Don't worry. I'll check before I will leave.",
+       "ok": false,
+       "why_vi": "Sau before không dùng will."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Wilson",
+     "text": "And when can I check in at the hotel?",
+     "vi": "Khi nào tôi nhận phòng được?"
+    },
+    {
+     "choose": [
+      {
+       "text": "By the time we get there, they'll have prepared your room.",
+       "ok": true,
+       "why_vi": "By the time + hiện tại; will have + V3."
+      },
+      {
+       "text": "By the time we will get there, they prepare your room.",
+       "ok": false,
+       "why_vi": "Sai cả hai vế."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "By",
+     "Friday",
+     "I",
+     "will",
+     "have",
+     "finish",
+     "the",
+     "report."
+    ],
+    "wrong": 4,
+    "fix": "finished",
+    "why_vi": "will have + V3."
+   },
+   {
+    "words": [
+     "I'll",
+     "be",
+     "work",
+     "at",
+     "eight."
+    ],
+    "wrong": 2,
+    "fix": "working",
+    "why_vi": "will be + V-ing."
+   },
+   {
+    "words": [
+     "By",
+     "the",
+     "time",
+     "you",
+     "will",
+     "arrive,",
+     "we'll",
+     "have",
+     "left."
+    ],
+    "wrong": 4,
+    "fix": "–",
+    "why_vi": "Bỏ will (gõ –): by the time + hiện tại đơn."
+   },
+   {
+    "words": [
+     "Next",
+     "year",
+     "I'll",
+     "have",
+     "been",
+     "live",
+     "here",
+     "for",
+     "ten",
+     "years."
+    ],
+    "wrong": 5,
+    "fix": "living",
+    "why_vi": "will have been + V-ing."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "promotion",
+    "answer": "a",
+    "why_vi": "/p/ là phụ âm"
+   },
+   {
+    "word": "elderly traveler",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "independent woman",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "university degree",
+    "answer": "a",
+    "why_vi": "university đọc /j/"
+   },
+   {
+    "word": "hour from now",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "robot",
+    "answer": "a",
+    "why_vi": "/r/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Don't call at 9. I ___ dinner.",
+    "options": [
+     "will be having",
+     "will have had",
+     "have"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "By 2030, they ___ the new bridge.",
+    "options": [
+     "will have built",
+     "will be building",
+     "build"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "By the time she ___, we'll have left.",
+    "options": [
+     "arrives",
+     "will arrive",
+     "arrived"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "In May, I ___ here for a year.",
+    "options": [
+     "will have been working",
+     "will be work",
+     "have worked"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "This time next week, we'll be skiing.",
+     "This time next week, we'll have ski.",
+     "This time next week, we skiing."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"decade\" nghĩa là gì?",
+    "options": [
+     "thập kỷ",
+     "thế hệ",
+     "dân số"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"replace\" nghĩa là gì?",
+    "options": [
+     "thay thế",
+     "mở rộng",
+     "kiếm tiền"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"sự thăng chức\"",
+    "answer": [
+     "promotion",
+     "a promotion"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "By 2030 I will have ___ (graduate).",
+    "answer": [
+     "graduated"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Hopefully, I'll have finished my master's degree by then.",
+    "q_vi": "Mai sẽ hoàn thành gì?",
+    "options": [
+     "bằng thạc sĩ",
+     "khóa tiếng Anh",
+     "công việc đầu tiên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Robots will probably be doing some cleaning jobs.",
+    "q_vi": "Người máy có lẽ sẽ làm gì?",
+    "options": [
+     "một số việc dọn dẹp",
+     "lễ tân",
+     "quản lý"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "New high-speed trains will probably have replaced some short flights.",
+    "q_vi": "Is the writer completely sure?",
+    "options": [
+     "No (probably).",
+     "Yes, 100%."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

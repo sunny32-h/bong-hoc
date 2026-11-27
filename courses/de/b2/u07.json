@@ -1,0 +1,916 @@
+{
+ "id": "de-b2-u07",
+ "course": "de",
+ "level": "B2",
+ "order": 7,
+ "title": "Feste Wendungen",
+ "title_vi": "Cụm từ cố định",
+ "can_do_vi": [
+  "Tôi hiểu và dùng được các cụm danh từ + động từ thông dụng.",
+  "Tôi dùng cụm từ cố định phù hợp trong hội thoại và email trang trọng.",
+  "Tôi thay được cụm danh từ + động từ bằng một động từ đơn và ngược lại."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u07-v01",
+   "lemma": "Verfügung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Verfügungen",
+   "meaning_vi": "sự sẵn có (zur Verfügung stehen/stellen)",
+   "examples": [
+    {
+     "de": "Der Bus steht Ihnen den ganzen Tag zur Verfügung.",
+     "vi": "Xe buýt phục vụ quý vị cả ngày."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v02",
+   "lemma": "Verantwortung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Verantwortungen",
+   "meaning_vi": "trách nhiệm",
+   "examples": [
+    {
+     "de": "Der Reiseleiter übernimmt die Verantwortung für die Gruppe.",
+     "vi": "Trưởng đoàn chịu trách nhiệm cho cả nhóm."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v03",
+   "lemma": "Vorschlag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Vorschläge",
+   "meaning_vi": "đề xuất",
+   "examples": [
+    {
+     "de": "Darf ich einen Vorschlag machen?",
+     "vi": "Tôi xin đưa ra một đề xuất được không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v04",
+   "lemma": "Kritik",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Kritiken",
+   "meaning_vi": "lời phê bình",
+   "examples": [
+    {
+     "de": "Die Gäste haben Kritik am Essen geübt.",
+     "vi": "Khách đã phê bình đồ ăn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v05",
+   "lemma": "Abschied",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Abschiede",
+   "meaning_vi": "sự chia tay",
+   "examples": [
+    {
+     "de": "Am letzten Abend nehmen wir Abschied von der Gruppe.",
+     "vi": "Tối cuối cùng chúng tôi chia tay đoàn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v06",
+   "lemma": "Bescheid",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Bescheide",
+   "meaning_vi": "tin báo; quyết định (Bescheid sagen/geben)",
+   "examples": [
+    {
+     "de": "Sagen Sie mir bitte Bescheid, wenn Sie fertig sind.",
+     "vi": "Xong thì báo tôi nhé."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v07",
+   "lemma": "Rolle",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Rollen",
+   "meaning_vi": "vai trò",
+   "examples": [
+    {
+     "de": "Das Wetter spielt eine große Rolle.",
+     "vi": "Thời tiết đóng vai trò lớn."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v08",
+   "lemma": "Anspruch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ansprüche",
+   "meaning_vi": "quyền đòi hỏi; yêu cầu",
+   "examples": [
+    {
+     "de": "Sie haben Anspruch auf eine Erstattung.",
+     "vi": "Quý vị có quyền được hoàn tiền."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v09",
+   "lemma": "Ausdruck",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ausdrücke",
+   "meaning_vi": "sự biểu đạt; thành ngữ",
+   "examples": [
+    {
+     "de": "Ich möchte meinen Dank zum Ausdruck bringen.",
+     "vi": "Tôi muốn bày tỏ lòng biết ơn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v10",
+   "lemma": "Eindruck",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Eindrücke",
+   "meaning_vi": "ấn tượng",
+   "examples": [
+    {
+     "de": "Die Altstadt hat einen tiefen Eindruck auf mich gemacht.",
+     "vi": "Phố cổ gây ấn tượng sâu sắc với tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v11",
+   "lemma": "Auskunft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Auskünfte",
+   "meaning_vi": "thông tin (giải đáp)",
+   "examples": [
+    {
+     "de": "Die Rezeption erteilt gern Auskunft.",
+     "vi": "Lễ tân sẵn lòng giải đáp."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v12",
+   "lemma": "Gespräch",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Gespräche",
+   "meaning_vi": "cuộc trò chuyện",
+   "examples": [
+    {
+     "de": "Wir haben ein langes Gespräch geführt.",
+     "vi": "Chúng tôi đã trò chuyện lâu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v13",
+   "lemma": "Wert",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Werte",
+   "meaning_vi": "giá trị (Wert legen auf)",
+   "examples": [
+    {
+     "de": "Wir legen großen Wert auf Pünktlichkeit.",
+     "vi": "Chúng tôi rất coi trọng sự đúng giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v14",
+   "lemma": "leisten",
+   "pos": "verb",
+   "praesens_3sg": "leistet",
+   "perfekt": "hat geleistet",
+   "meaning_vi": "thực hiện, đóng góp (Hilfe leisten, einen Beitrag leisten)",
+   "examples": [
+    {
+     "de": "Die Helfer leisten wichtige Arbeit.",
+     "vi": "Những người hỗ trợ đang làm công việc quan trọng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v15",
+   "lemma": "erteilen",
+   "pos": "verb",
+   "praesens_3sg": "erteilt",
+   "perfekt": "hat erteilt",
+   "meaning_vi": "cấp, đưa ra (trang trọng)",
+   "examples": [
+    {
+     "de": "Die Behörde hat die Genehmigung erteilt.",
+     "vi": "Cơ quan chức năng đã cấp phép."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u07-v16",
+   "lemma": "führen",
+   "pos": "verb",
+   "praesens_3sg": "führt",
+   "perfekt": "hat geführt",
+   "meaning_vi": "dẫn; tiến hành (Gespräch führen)",
+   "examples": [
+    {
+     "de": "Ich führe die Gruppe durch die Altstadt.",
+     "vi": "Tôi dẫn đoàn đi qua phố cổ."
+    }
+   ],
+   "forms": [
+    "führe"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann häufige Nomen-Verb-Verbindungen verstehen und verwenden.",
+  "Ich kann in formellen Gesprächen und E-Mails passende feste Wendungen benutzen.",
+  "Ich kann eine Nomen-Verb-Verbindung durch ein einfaches Verb ersetzen und umgekehrt."
+ ],
+ "grammar": {
+  "id": "de-g-nomen-verb-verbindungen",
+  "title": "Nomen-Verb-Verbindungen",
+  "title_vi": "Cụm danh từ + động từ (Nomen-Verb-Verbindungen)",
+  "explain": [
+   "Eine Nomen-Verb-Verbindung besteht aus einem Nomen (oft mit Präposition) und einem Verb, das seine eigene Bedeutung fast verliert: eine Entscheidung treffen = entscheiden.",
+   "Sie sind typisch für formelle Sprache, Behörden, Nachrichten und Geschäftsbriefe. Man muss sie als Ganzes lernen, denn das Verb kann man nicht frei wählen: Man trifft eine Entscheidung, man macht sie nicht.",
+   "Häufige Beispiele: einen Vorschlag machen (vorschlagen), Kritik üben (kritisieren), zur Verfügung stehen (verfügbar sein), Verantwortung übernehmen, Bescheid sagen (informieren), eine Rolle spielen (wichtig sein), in Anspruch nehmen (benutzen).",
+   "Im Satz steht das Verb an Position 2, das Nomen meist am Ende: Wir stellen Ihnen ein Zimmer zur Verfügung."
+  ],
+  "explain_vi": [
+   "Cụm danh từ + động từ gồm một danh từ (thường kèm giới từ) và một động từ gần như mất nghĩa riêng: eine Entscheidung treffen = entscheiden (quyết định).",
+   "Chúng đặc trưng cho văn trang trọng, công văn, tin tức, thư thương mại. Phải học cả cụm vì không chọn động từ tùy ý được: người Đức \"treffen\" (gặp) một quyết định chứ không \"machen\".",
+   "Ví dụ hay gặp: einen Vorschlag machen (đề xuất), Kritik üben (phê bình), zur Verfügung stehen (sẵn có để dùng), Verantwortung übernehmen (nhận trách nhiệm), Bescheid sagen (báo cho biết), eine Rolle spielen (quan trọng), in Anspruch nehmen (sử dụng dịch vụ).",
+   "Trong câu: động từ ở vị trí 2, danh từ thường ở cuối: Wir stellen Ihnen ein Zimmer zur Verfügung."
+  ],
+  "table": {
+   "head": [
+    "Nomen-Verb-Verbindung",
+    "einfaches Verb",
+    "Nghĩa"
+   ],
+   "rows": [
+    [
+     "eine Entscheidung treffen",
+     "entscheiden",
+     "quyết định"
+    ],
+    [
+     "einen Vorschlag machen",
+     "vorschlagen",
+     "đề xuất"
+    ],
+    [
+     "Kritik üben an",
+     "kritisieren",
+     "phê bình"
+    ],
+    [
+     "zur Verfügung stehen",
+     "verfügbar sein",
+     "sẵn có"
+    ],
+    [
+     "Bescheid sagen / geben",
+     "informieren",
+     "báo tin"
+    ],
+    [
+     "Abschied nehmen von",
+     "sich verabschieden",
+     "chia tay"
+    ],
+    [
+     "zum Ausdruck bringen",
+     "ausdrücken",
+     "bày tỏ"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng có \"đưa ra quyết định\", \"đưa ra đề xuất\", nhưng tiếng Đức mỗi danh từ đi với một động từ RIÊNG. Dịch từng chữ từ tiếng Việt hay sai: \"eine Entscheidung machen\" (sai) → treffen; \"eine Frage fragen\" (sai) → eine Frage stellen; \"Verantwortung nehmen\" (sai) → übernehmen.",
+  "correct": [
+   "Wir müssen bald eine Entscheidung treffen.",
+   "Darf ich einen Vorschlag machen?",
+   "Der Bus steht Ihnen zur Verfügung.",
+   "Sagen Sie mir bitte Bescheid."
+  ],
+  "wrong": [
+   {
+    "text": "Wir müssen eine Entscheidung machen.",
+    "fix": "Wir müssen eine Entscheidung treffen.",
+    "why_vi": "Entscheidung đi với treffen."
+   },
+   {
+    "text": "Darf ich eine Frage fragen?",
+    "fix": "Darf ich eine Frage stellen?",
+    "why_vi": "eine Frage stellen."
+   },
+   {
+    "text": "Der Guide nimmt die Verantwortung.",
+    "fix": "Der Guide übernimmt die Verantwortung.",
+    "why_vi": "Verantwortung übernehmen."
+   },
+   {
+    "text": "Das Zimmer steht Ihnen auf Verfügung.",
+    "fix": "Das Zimmer steht Ihnen zur Verfügung.",
+    "why_vi": "zur Verfügung (zu der)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Lời chào của hướng dẫn viên",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Liebe Gäste, herzlich willkommen in Hanoi! Ich heiße Lan und übernehme in den nächsten zehn Tagen die Reiseleitung.",
+    "vi": "Kính chào quý khách đến Hà Nội! Tôi là Lan và sẽ phụ trách dẫn đoàn trong mười ngày tới."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Unser Bus steht Ihnen jeden Tag von acht bis achtzehn Uhr zur Verfügung.",
+    "vi": "Xe buýt phục vụ quý vị mỗi ngày từ tám đến mười tám giờ."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Wir legen großen Wert auf Pünktlichkeit. Falls Sie später kommen, sagen Sie mir bitte rechtzeitig Bescheid.",
+    "vi": "Chúng tôi rất coi trọng đúng giờ. Nếu quý vị đến muộn, xin báo tôi kịp thời."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Wenn Sie Kritik oder einen Vorschlag haben, sprechen Sie mich gern an.",
+    "vi": "Nếu quý vị có góp ý hay đề xuất, cứ nói với tôi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie lange übernimmt Lan die Reiseleitung?",
+    "options": [
+     "zehn Tage",
+     "einen Tag",
+     "zwei Wochen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann steht der Bus zur Verfügung?",
+    "options": [
+     "von acht bis achtzehn Uhr",
+     "rund um die Uhr",
+     "nur am Vormittag"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Worauf legt Lan großen Wert?",
+    "options": [
+     "auf Pünktlichkeit",
+     "auf Fotos",
+     "auf Trinkgeld"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư cảm ơn sau tour",
+  "text": "Liebe Frau Lan,\nnach unserer Rückkehr möchten wir Ihnen unseren herzlichen Dank zum Ausdruck bringen. Die Reise hat einen tiefen Eindruck auf uns gemacht. Besonders das Gespräch mit dem alten Lehrer in Hue werden wir nie vergessen. Sie haben immer Rücksicht auf unsere Wünsche genommen und jede Frage geduldig beantwortet. Nur einen kleinen Vorschlag möchten wir machen: Etwas mehr Freizeit in Hoi An wäre schön gewesen. Der Abschied am Flughafen ist uns sehr schwergefallen.\nHerzliche Grüße\nFamilie Bauer",
+  "vi": "Chị Lan thân mến,\nsau khi về nước, chúng tôi muốn bày tỏ lời cảm ơn chân thành đến chị. Chuyến đi để lại ấn tượng sâu sắc với chúng tôi. Đặc biệt cuộc trò chuyện với thầy giáo già ở Huế chúng tôi sẽ không bao giờ quên. Chị luôn để ý đến mong muốn của chúng tôi và kiên nhẫn trả lời mọi câu hỏi. Chúng tôi chỉ muốn góp một đề xuất nhỏ: có thêm chút thời gian tự do ở Hội An thì đã tuyệt hơn. Lúc chia tay ở sân bay, chúng tôi thấy rất khó.\nThân ái,\nGia đình Bauer",
+  "questions": [
+   {
+    "q_vi": "Was möchte Familie Bauer zum Ausdruck bringen?",
+    "options": [
+     "ihren Dank",
+     "ihre Kritik am Hotel",
+     "ihre Enttäuschung"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was werden sie nie vergessen?",
+    "options": [
+     "das Gespräch mit dem alten Lehrer",
+     "den Flug",
+     "das Essen im Hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Welchen Vorschlag machen sie?",
+    "options": [
+     "mehr Freizeit in Hoi An",
+     "ein besseres Hotel",
+     "weniger Busfahrten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Wir müssen bald eine Entscheidung treffen.",
+    "vi": "Chúng ta phải sớm quyết định."
+   },
+   {
+    "text": "Darf ich einen Vorschlag machen?",
+    "vi": "Tôi xin đề xuất được không?"
+   },
+   {
+    "text": "Der Bus steht Ihnen zur Verfügung.",
+    "vi": "Xe buýt luôn sẵn sàng phục vụ quý vị."
+   },
+   {
+    "text": "Sagen Sie mir bitte rechtzeitig Bescheid.",
+    "vi": "Xin báo tôi kịp thời."
+   },
+   {
+    "text": "Das Wetter spielt eine große Rolle.",
+    "vi": "Thời tiết đóng vai trò lớn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Wir treffen eine Entscheidung.",
+    "vi": "Chúng tôi đưa ra quyết định."
+   },
+   {
+    "answer": "Ich stelle eine Frage.",
+    "vi": "Tôi đặt một câu hỏi."
+   },
+   {
+    "answer": "Das spielt keine Rolle.",
+    "vi": "Điều đó không quan trọng."
+   },
+   {
+    "answer": "Wer übernimmt die Kosten?",
+    "vi": "Ai chịu chi phí?"
+   },
+   {
+    "answer": "Sagen Sie mir Bescheid.",
+    "vi": "Báo tôi nhé."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wir müssen heute eine Entscheidung ___.",
+    "vi": "Hôm nay chúng ta phải quyết định.",
+    "options": [
+     "treffen",
+     "machen",
+     "stellen"
+    ],
+    "answer": "treffen",
+    "hint_vi": "Entscheidung + treffen"
+   },
+   {
+    "text": "Darf ich eine Frage ___?",
+    "vi": "Tôi hỏi một câu được không?",
+    "options": [
+     "stellen",
+     "fragen",
+     "treffen"
+    ],
+    "answer": "stellen",
+    "hint_vi": "Frage + stellen"
+   },
+   {
+    "text": "Das Auto steht Ihnen zur ___.",
+    "vi": "Chiếc xe sẵn sàng cho quý vị dùng.",
+    "options": [
+     "Verfügung",
+     "Rolle",
+     "Auskunft"
+    ],
+    "answer": "Verfügung",
+    "hint_vi": "zur Verfügung stehen"
+   },
+   {
+    "text": "Der Preis spielt keine ___.",
+    "vi": "Giá không quan trọng.",
+    "options": [
+     "Rolle",
+     "Wert",
+     "Kritik"
+    ],
+    "answer": "Rolle",
+    "hint_vi": "eine Rolle spielen"
+   },
+   {
+    "text": "Wir legen großen ___ auf Qualität.",
+    "vi": "Chúng tôi rất coi trọng chất lượng.",
+    "options": [
+     "Wert",
+     "Eindruck",
+     "Anspruch"
+    ],
+    "answer": "Wert",
+    "hint_vi": "Wert legen auf"
+   },
+   {
+    "text": "Sie haben ___ auf eine Erstattung.",
+    "vi": "Quý vị có quyền được hoàn tiền.",
+    "options": [
+     "Anspruch",
+     "Ausdruck",
+     "Bescheid"
+    ],
+    "answer": "Anspruch",
+    "hint_vi": "Anspruch haben auf"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Das spielt keine Rolle.",
+    "vi": "Điều đó không quan trọng."
+   },
+   {
+    "text": "Sagen Sie mir Bescheid.",
+    "vi": "Báo tôi nhé."
+   },
+   {
+    "text": "Ich habe einen Vorschlag.",
+    "vi": "Tôi có một đề xuất."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Họp với đối tác về chương trình tour",
+   "scene_vi": "Ông Richter (đối tác Đức) bàn chương trình; mày dùng cụm từ trang trọng.",
+   "turns": [
+    {
+     "speaker": "Herr Richter",
+     "text": "Wir haben noch keinen Plan für den letzten Tag.",
+     "vi": "Chúng ta chưa có kế hoạch cho ngày cuối."
+    },
+    {
+     "choose": [
+      {
+       "text": "Darf ich einen Vorschlag machen? Eine Kochschule wäre schön.",
+       "ok": true,
+       "why_vi": "einen Vorschlag machen."
+      },
+      {
+       "text": "Darf ich einen Vorschlag treffen? Eine Kochschule wäre schön.",
+       "ok": false,
+       "why_vi": "Vorschlag đi với machen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Richter",
+     "text": "Gute Idee. Aber wer kümmert sich um die Gäste mit Allergien?",
+     "vi": "Ý hay. Nhưng ai lo cho khách bị dị ứng?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Dafür übernehme ich die Verantwortung. Ich spreche vorher mit der Köchin.",
+       "ok": true,
+       "why_vi": "Verantwortung übernehmen."
+      },
+      {
+       "text": "Dafür nehme ich die Verantwortung.",
+       "ok": false,
+       "why_vi": "Đúng là übernehmen, không phải nehmen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Richter",
+     "text": "Prima. Wann wissen Sie, ob die Schule frei ist?",
+     "vi": "Tốt. Khi nào anh/chị biết trường nấu ăn còn chỗ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Bis Freitag. Ich sage Ihnen sofort Bescheid.",
+       "ok": true,
+       "why_vi": "Bescheid sagen."
+      },
+      {
+       "text": "Bis Freitag. Ich stelle Ihnen sofort Bescheid.",
+       "ok": false,
+       "why_vi": "Bescheid đi với sagen/geben."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Wir",
+     "müssen",
+     "eine",
+     "Entscheidung",
+     "machen."
+    ],
+    "wrong": 4,
+    "fix": "treffen.",
+    "why_vi": "Entscheidung treffen."
+   },
+   {
+    "words": [
+     "Darf",
+     "ich",
+     "eine",
+     "Frage",
+     "fragen?"
+    ],
+    "wrong": 4,
+    "fix": "stellen?",
+    "why_vi": "Frage stellen."
+   },
+   {
+    "words": [
+     "Das",
+     "Zimmer",
+     "steht",
+     "Ihnen",
+     "zum",
+     "Verfügung."
+    ],
+    "wrong": 4,
+    "fix": "zur",
+    "why_vi": "die Verfügung → zur."
+   },
+   {
+    "words": [
+     "Wir",
+     "legen",
+     "großen",
+     "Rolle",
+     "auf",
+     "Qualität."
+    ],
+    "wrong": 3,
+    "fix": "Wert",
+    "why_vi": "Wert legen auf."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "eine Entscheidung ___",
+    "options": [
+     "treffen",
+     "machen",
+     "stellen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "Kritik ___ (kritisieren)",
+    "options": [
+     "üben",
+     "treffen",
+     "legen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"einen Vorschlag machen\" = ",
+    "options": [
+     "vorschlagen",
+     "versprechen",
+     "verzichten"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Bescheid sagen\" = ",
+    "options": [
+     "informieren",
+     "entscheiden",
+     "kritisieren"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Wir stellen Ihnen einen Bus zur Verfügung.",
+     "Wir stellen Ihnen einen Bus auf Verfügung.",
+     "Wir treffen Ihnen einen Bus zur Verfügung."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Eindruck\" bedeutet:",
+    "options": [
+     "ấn tượng",
+     "sự biểu đạt",
+     "vai trò"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Auskunft\" bedeutet:",
+    "options": [
+     "thông tin giải đáp",
+     "trách nhiệm",
+     "sự chia tay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"trách nhiệm\"",
+    "answer": [
+     "die Verantwortung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ergänze: eine Frage ___ (đặt câu hỏi)",
+    "answer": [
+     "stellen"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Unser Bus steht Ihnen jeden Tag von acht bis achtzehn Uhr zur Verfügung.",
+    "q_vi": "Xe buýt phục vụ khi nào?",
+    "options": [
+     "8 giờ đến 18 giờ",
+     "cả ngày đêm",
+     "chỉ buổi sáng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wir legen großen Wert auf Pünktlichkeit.",
+    "q_vi": "Hướng dẫn viên coi trọng điều gì?",
+    "options": [
+     "đúng giờ",
+     "ảnh đẹp",
+     "tiền boa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Die Reise hat einen tiefen Eindruck auf uns gemacht.",
+    "q_vi": "Wie fanden sie die Reise?",
+    "options": [
+     "sehr beeindruckend",
+     "langweilig"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

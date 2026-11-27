@@ -1,0 +1,162 @@
+{
+ "id": "en-b2-u03", "level": "B2", "order": 3,
+ "title": "Never have I…", "title_vi": "Chưa bao giờ tôi…",
+ "can_do": ["I can describe amazing places and experiences in a dramatic, formal style.", "I can use inversion after negative adverbs (never, rarely, not only, no sooner, hardly).", "I can use inverted conditionals (had I known, should you need)."],
+ "can_do_vi": ["Tôi miêu tả nơi chốn và trải nghiệm tuyệt vời theo lối trang trọng, giàu cảm xúc.", "Tôi dùng đảo ngữ sau trạng từ phủ định (never, rarely, not only, no sooner, hardly).", "Tôi dùng câu điều kiện đảo ngữ (had I known, should you need)."],
+ "vocab": [
+  {"word": "breathtaking", "pos": "adj", "vi": "đẹp ngoạn mục", "ex": "Never have I seen such a breathtaking view.", "exvi": "Chưa bao giờ tôi thấy cảnh đẹp ngoạn mục như vậy."},
+  {"word": "spectacular", "pos": "adj", "vi": "hùng vĩ, ngoạn mục", "ex": "The fireworks were spectacular.", "exvi": "Pháo hoa thật ngoạn mục."},
+  {"word": "magnificent", "pos": "adj", "vi": "tráng lệ", "ex": "Not only is the palace magnificent, but it is also free to visit.", "exvi": "Cung điện không chỉ tráng lệ mà còn được vào miễn phí."},
+  {"word": "stunning", "pos": "adj", "vi": "đẹp đến sững sờ", "ex": "Rarely do you see such stunning colors.", "exvi": "Hiếm khi bạn thấy màu sắc đẹp đến thế."},
+  {"noun": "scenery", "nopl": true, "vi": "phong cảnh", "ex": "The scenery in the north is amazing.", "exvi": "Phong cảnh miền Bắc thật tuyệt."},
+  {"noun": "sunset", "art": "a", "pl": "sunsets", "ps": "s", "vi": "hoàng hôn", "ex": "Hardly had we arrived when the sunset began.", "exvi": "Chúng tôi vừa đến thì hoàng hôn bắt đầu."},
+  {"noun": "waterfall", "art": "a", "pl": "waterfalls", "ps": "z", "vi": "thác nước", "ex": "We swam under a waterfall.", "exvi": "Chúng tôi bơi dưới một thác nước."},
+  {"noun": "terrace", "art": "a", "pl": "terraces", "ps": "iz", "vi": "ruộng bậc thang; sân hiên", "ex": "The rice terraces turn golden in autumn.", "exvi": "Ruộng bậc thang chuyển vàng vào mùa thu."},
+  {"noun": "valley", "art": "a", "pl": "valleys", "ps": "z", "vi": "thung lũng", "ex": "Our hotel overlooks a green valley.", "exvi": "Khách sạn nhìn xuống một thung lũng xanh."},
+  {"noun": "peak", "art": "a", "pl": "peaks", "ps": "s", "vi": "đỉnh núi", "ex": "No sooner had we reached the peak than it started to rain.", "exvi": "Vừa lên đến đỉnh thì trời bắt đầu mưa."},
+  {"verb": "witness", "s3": "witnesses", "past": "witnessed", "vi": "chứng kiến", "ex": "Seldom have I witnessed such kindness.", "exvi": "Hiếm khi tôi chứng kiến lòng tốt như vậy."},
+  {"verb": "overlook", "s3": "overlooks", "past": "overlooked", "vi": "nhìn ra, nhìn xuống", "ex": "The balcony overlooks the river.", "exvi": "Ban công nhìn ra sông."},
+  {"verb": "reach", "s3": "reaches", "past": "reached", "vi": "đến được, chạm tới", "ex": "We reached the village at noon.", "exvi": "Chúng tôi đến làng vào buổi trưa."},
+  {"word": "hardly", "pos": "adv", "vi": "hầu như không; vừa mới (hardly … when)", "ex": "I could hardly believe my eyes.", "exvi": "Tôi gần như không tin vào mắt mình."},
+  {"word": "seldom", "pos": "adv", "vi": "hiếm khi", "ex": "Seldom do tourists visit this valley.", "exvi": "Hiếm khi du khách đến thung lũng này."},
+  {"word": "nowhere", "pos": "adv", "vi": "không nơi nào", "ex": "Nowhere else will you find such fresh seafood.", "exvi": "Không nơi nào khác bạn tìm được hải sản tươi như vậy."}
+ ],
+ "grammar": {
+  "id": "en-g-inversion",
+  "title": "Inversion after negative adverbs",
+  "title_vi": "Đảo ngữ sau trạng từ phủ định",
+  "explain": [
+   "In formal or dramatic English, we can put a negative or limiting adverb at the start of the sentence. Then the auxiliary verb comes before the subject, like in a question.",
+   "Never / Rarely / Seldom + auxiliary + subject: Never have I seen such a view. Rarely do tourists come here.",
+   "If there is no auxiliary, add do / does / did: Rarely does it snow. Not only did we see the cave, but we also swam in it.",
+   "No sooner had … than / Hardly had … when = one thing happened immediately after another: No sooner had we arrived than it started raining.",
+   "Little did I know … = I didn't know at all: Little did I know that the trip would change my life. Only then did I realize …",
+   "Inverted conditionals (formal): Had I known (= If I had known), Should you need help (= If you need help), Were I you (= If I were you)."
+  ],
+  "explain_vi": [
+   "Trong văn trang trọng hoặc khi muốn kịch tính, ta đưa trạng từ phủ định/hạn chế lên đầu câu. Khi đó trợ động từ đứng TRƯỚC chủ ngữ, giống câu hỏi.",
+   "Never / Rarely / Seldom + trợ động từ + chủ ngữ: Never have I seen such a view (chưa bao giờ tôi thấy cảnh như vậy).",
+   "Không có trợ động từ thì thêm do / does / did: Rarely does it snow. Not only did we see the cave, but we also swam in it.",
+   "No sooner had … than / Hardly had … when = vừa … thì …: No sooner had we arrived than it started raining.",
+   "Little did I know … = tôi hoàn toàn không biết: Little did I know that … Only then did I realize … (đến lúc đó tôi mới nhận ra …).",
+   "Điều kiện đảo ngữ (trang trọng): Had I known = If I had known; Should you need help = If you need help; Were I you = If I were you."
+  ],
+  "table": {
+   "head": ["normal", "inversion"],
+   "rows": [
+    ["I have never seen such a view.", "Never have I seen such a view."], ["Tourists rarely come here.", "Rarely do tourists come here."],
+    ["We had just arrived when it rained.", "Hardly had we arrived when it rained."], ["If you need help, call me.", "Should you need help, call me."], ["If I had known, I would have come.", "Had I known, I would have come."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không đảo trật tự (\"chưa bao giờ tôi thấy…\" giữ nguyên chủ ngữ – động từ). Tiếng Anh đảo trợ động từ lên trước chủ ngữ. Lỗi hay gặp: \"Never I have seen\" (quên đảo), \"Rarely tourists come\" (quên thêm do), và \"No sooner had we arrived when\" (đúng: than; hardly đi với when).",
+  "correct": ["Never have I seen such a beautiful sunset.", "Rarely do tourists visit this village.", "Not only did we hike to the peak, but we also camped there.", "Should you need anything, please call reception."],
+  "wrong": [
+   {"text": "Never I have seen such a view.", "fix": "Never have I seen such a view.", "why_vi": "Trợ động từ trước chủ ngữ."},
+   {"text": "Rarely tourists come here.", "fix": "Rarely do tourists come here.", "why_vi": "Không có trợ động từ → thêm do."},
+   {"text": "No sooner had we arrived when it rained.", "fix": "No sooner had we arrived than it rained.", "why_vi": "No sooner … than."},
+   {"text": "Had I know, I would have come.", "fix": "Had I known, I would have come.", "why_vi": "Had + V3: known."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể về chuyến leo núi",
+  "lines": [
+   {"speaker": "Huy", "text": "How was the trek in the mountains?", "vi": "Chuyến đi bộ trên núi thế nào?"},
+   {"speaker": "Anna", "text": "Unforgettable! Never have I been so tired and so happy at the same time.", "vi": "Không thể quên! Chưa bao giờ tôi vừa mệt vừa vui đến thế."},
+   {"speaker": "Anna", "text": "No sooner had we reached the peak than the clouds disappeared, and we could see the whole valley.", "vi": "Vừa lên tới đỉnh thì mây tan, và chúng tôi nhìn thấy cả thung lũng."},
+   {"speaker": "Huy", "text": "Did you stay in a homestay?", "vi": "Bạn có ở homestay không?"},
+   {"speaker": "Anna", "text": "Yes. Not only did the family cook for us, but they also taught us a local song. Little did I know I would cry when we left!", "vi": "Có. Gia đình không chỉ nấu cho chúng tôi mà còn dạy một bài hát địa phương. Tôi đâu ngờ mình lại khóc lúc chia tay!"}
+  ],
+  "questions": [
+   {"q_vi": "How did Anna feel during the trek?", "options": ["very tired and very happy", "bored", "scared"], "answer": 0},
+   {"q_vi": "What happened when they reached the peak?", "options": ["The clouds disappeared.", "It started to snow.", "They got lost."], "answer": 0},
+   {"q_vi": "What did the family teach them?", "options": ["a local song", "how to cook", "a dance"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài blog du lịch",
+  "text": "A morning I'll never forget\nRarely do I get up at four in the morning, but that day I did. Our guide had promised us the most stunning sunrise in the region, and he was right. Hardly had we climbed onto the rock when the sky turned orange and pink. Below us, the rice terraces looked like giant green stairs going down into the valley. Not only was the scenery breathtaking, but it was also completely silent. Only then did I understand why people travel so far for this. Should you ever visit, bring a warm jacket: it is surprisingly cold before dawn.",
+  "vi": "Một buổi sáng tôi sẽ không bao giờ quên\nHiếm khi tôi dậy lúc bốn giờ sáng, nhưng hôm đó tôi đã dậy. Hướng dẫn viên hứa cho chúng tôi xem bình minh đẹp nhất vùng, và anh ấy nói đúng. Chúng tôi vừa trèo lên tảng đá thì bầu trời chuyển cam và hồng. Bên dưới, ruộng bậc thang như những bậc thang xanh khổng lồ dẫn xuống thung lũng. Phong cảnh không chỉ ngoạn mục mà còn hoàn toàn tĩnh lặng. Đến lúc đó tôi mới hiểu vì sao người ta đi xa đến vậy. Nếu có dịp đến, hãy mang áo ấm: trước bình minh lạnh đến bất ngờ.",
+  "questions": [
+   {"q_vi": "Does the writer usually get up at four?", "options": ["No, rarely.", "Yes, every day.", "Only on weekends."], "answer": 0},
+   {"q_vi": "What did the rice terraces look like?", "options": ["giant green stairs", "a lake", "a forest"], "answer": 0},
+   {"q_vi": "What advice does the writer give?", "options": ["Bring a warm jacket.", "Go in the afternoon.", "Don't go with a guide."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Never have I seen such a beautiful sunset.", "vi": "Chưa bao giờ tôi thấy hoàng hôn đẹp như vậy."},
+  {"text": "Rarely do tourists visit this village.", "vi": "Hiếm khi du khách đến làng này."},
+  {"text": "Not only is it cheap, but it is also delicious.", "vi": "Nó không chỉ rẻ mà còn ngon."},
+  {"text": "Should you need anything, please call reception.", "vi": "Nếu cần gì, xin gọi lễ tân."},
+  {"text": "Had I known, I would have come earlier.", "vi": "Nếu biết thì tôi đã đến sớm hơn."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Never have I seen such a view.", "vi": "Chưa bao giờ tôi thấy cảnh như vậy."},
+   {"answer": "Rarely does it snow here.", "vi": "Ở đây hiếm khi có tuyết."},
+   {"answer": "Little did I know the truth.", "vi": "Tôi đâu biết sự thật."},
+   {"answer": "Had I known, I would have called.", "vi": "Nếu biết, tôi đã gọi."},
+   {"answer": "The hotel overlooks the valley.", "vi": "Khách sạn nhìn xuống thung lũng."}
+  ],
+  "gap": [
+   {"text": "Never ___ I eaten such fresh seafood.", "vi": "Chưa bao giờ tôi ăn hải sản tươi như vậy.", "options": ["have", "I have", "did"], "answer": "have", "hint_vi": "Never + have + I + V3"},
+   {"text": "Rarely ___ tourists come to this beach.", "vi": "Hiếm khi du khách đến bãi biển này.", "options": ["do", "are", "have"], "answer": "do", "hint_vi": "hiện tại đơn, không trợ động từ → do"},
+   {"text": "No sooner had we sat down ___ the waiter came.", "vi": "Vừa ngồi xuống thì người phục vụ đến.", "options": ["than", "when", "then"], "answer": "than", "hint_vi": "No sooner … than"},
+   {"text": "Not only ___ we visit the cave, but we also swam in the lake.", "vi": "Chúng tôi không chỉ thăm hang mà còn bơi ở hồ.", "options": ["did", "we did", "have"], "answer": "did", "hint_vi": "quá khứ đơn → did"},
+   {"text": "___ you need help, please call me.", "vi": "Nếu bạn cần giúp, cứ gọi tôi.", "options": ["Should", "Had", "Were"], "answer": "Should", "hint_vi": "If you need → Should you need"},
+   {"text": "Our room ___ the river.", "vi": "Phòng chúng tôi nhìn ra sông.", "options": ["overlooks", "reaches", "witnesses"], "answer": "overlooks", "hint_vi": "nhìn ra → overlook"}
+  ],
+  "dictation": [
+   {"text": "Never have I seen this.", "vi": "Chưa bao giờ tôi thấy điều này."},
+   {"text": "The scenery is stunning.", "vi": "Phong cảnh đẹp sững sờ."},
+   {"text": "Rarely does it rain here.", "vi": "Ở đây hiếm khi mưa."}
+  ],
+  "dialogue": {
+   "title_vi": "Lời chào trang trọng trong thư gửi khách", "scene_vi": "Chị Green (quản lý) nhờ mày sửa lời nhắn cho khách VIP thật trang trọng.",
+   "turns": [
+    {"speaker": "Ms. Green", "text": "How can we say \"If you need anything, call us\" more formally?", "vi": "Làm sao nói \"Nếu cần gì, xin gọi chúng tôi\" trang trọng hơn?"},
+    {"choose": [
+     {"text": "Should you need anything, please do not hesitate to call us.", "ok": true, "why_vi": "Should you need: điều kiện đảo ngữ."},
+     {"text": "Should you needed anything, please call us.", "ok": false, "why_vi": "Sau should là nguyên mẫu: need."}
+    ]},
+    {"speaker": "Ms. Green", "text": "Good. And \"Our guests have never been so happy.\"", "vi": "Tốt. Còn câu \"Khách chưa bao giờ vui như vậy\"?"},
+    {"choose": [
+     {"text": "Never have our guests been so happy.", "ok": true, "why_vi": "Never + have + chủ ngữ."},
+     {"text": "Never our guests have been so happy.", "ok": false, "why_vi": "Phải đảo: have our guests."}
+    ]},
+    {"speaker": "Ms. Green", "text": "Perfect. One more: \"The view is beautiful, and it's also very quiet.\"", "vi": "Hoàn hảo. Câu nữa: \"Cảnh đẹp, mà còn rất yên tĩnh.\""},
+    {"choose": [
+     {"text": "Not only is the view beautiful, but it is also very quiet.", "ok": true, "why_vi": "Not only + is + chủ ngữ."},
+     {"text": "Not only the view is beautiful, but it is also quiet.", "ok": false, "why_vi": "Phải đảo: is the view."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Never", "has", "I", "seen", "such", "a", "view."], "wrong": 1, "fix": "have", "why_vi": "Chủ ngữ I → have."},
+   {"words": ["Rarely", "does", "tourists", "come", "here."], "wrong": 1, "fix": "do", "why_vi": "tourists số nhiều → do."},
+   {"words": ["No", "sooner", "had", "we", "arrived", "when", "it", "rained."], "wrong": 5, "fix": "than", "why_vi": "No sooner … than."},
+   {"words": ["Had", "I", "know,", "I", "would", "have", "come."], "wrong": 2, "fix": "known,", "why_vi": "Had + V3."}
+  ],
+  "aanthe": [
+   {"word": "stunning sunset", "answer": "a", "why_vi": "/s/ là phụ âm"},
+   {"word": "unforgettable trip", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "hour-long trek", "answer": "an", "why_vi": "h câm"},
+   {"word": "ancient valley", "answer": "an", "why_vi": "/eɪ/ là nguyên âm"},
+   {"word": "waterfall", "answer": "a", "why_vi": "/w/ là phụ âm"},
+   {"word": "unique view", "answer": "a", "why_vi": "unique đọc /j/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Never ___ such a beautiful place.", "options": ["have I visited", "I have visited", "I visited"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Rarely ___ late.", "options": ["does he arrive", "he arrives", "he does arrive"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Hardly had I closed my eyes ___ the phone rang.", "options": ["when", "than", "then"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "If I had known = ___", "options": ["Had I known", "Should I know", "Were I known"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["Little did she know what was waiting for her.", "Little she knew what was waiting for her.", "Little did she knew what was waiting for her."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"breathtaking\" nghĩa là gì?", "options": ["đẹp ngoạn mục", "đáng sợ", "nhàm chán"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"seldom\" nghĩa là gì?", "options": ["hiếm khi", "luôn luôn", "thường xuyên"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thác nước\"", "answer": ["waterfall", "a waterfall"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Rarely ___ it snow in Hanoi. (trợ động từ)", "answer": ["does"]},
+  {"type": "listen", "skill": "listening", "audio": "No sooner had we reached the peak than the clouds disappeared.", "q_vi": "Chuyện gì xảy ra ngay khi lên đỉnh?", "options": ["mây tan", "trời mưa", "họ bị lạc"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Never have I been so tired and so happy at the same time.", "q_vi": "Anna cảm thấy thế nào?", "options": ["vừa mệt vừa vui", "chỉ mệt", "buồn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Rarely do I get up at four in the morning, but that day I did.", "q_vi": "Did the writer get up at four that day?", "options": ["Yes.", "No."], "answer": 0}
+ ]}
+}

@@ -1,0 +1,162 @@
+{
+ "id": "en-b2-u10", "level": "B2", "order": 10,
+ "title": "What I mean is…", "title_vi": "Ý tôi là…",
+ "can_do": ["I can emphasize the most important part of what I say.", "I can use cleft sentences: What I need is…, It was … that…, All I want is…", "I can clarify a misunderstanding in a conversation."],
+ "can_do_vi": ["Tôi nhấn mạnh được phần quan trọng nhất trong lời mình nói.", "Tôi dùng câu chẻ: What I need is…, It was … that…, All I want is…", "Tôi làm rõ được một hiểu lầm khi trò chuyện."],
+ "vocab": [
+  {"verb": "stress", "s3": "stresses", "past": "stressed", "vi": "nhấn mạnh", "ex": "I want to stress that safety comes first.", "exvi": "Tôi muốn nhấn mạnh an toàn là trên hết."},
+  {"verb": "clarify", "s3": "clarifies", "past": "clarified", "vi": "làm rõ", "ex": "Could you clarify what you mean?", "exvi": "Bạn làm rõ ý mình được không?"},
+  {"verb": "mean", "s3": "means", "past": "meant", "irr": true, "vi": "có ý, nghĩa là", "ex": "What I mean is that the price is too high.", "exvi": "Ý tôi là giá quá cao."},
+  {"noun": "aspect", "art": "an", "pl": "aspects", "ps": "s", "vi": "khía cạnh", "ex": "The aspect I liked most was the food.", "exvi": "Khía cạnh tôi thích nhất là đồ ăn."},
+  {"noun": "issue", "art": "an", "pl": "issues", "ps": "z", "vi": "vấn đề", "ex": "The main issue is the lack of parking.", "exvi": "Vấn đề chính là thiếu chỗ đỗ xe."},
+  {"noun": "purpose", "art": "a", "pl": "purposes", "ps": "iz", "vi": "mục đích", "ex": "The purpose of this meeting is to plan the tour.", "exvi": "Mục đích cuộc họp là lên kế hoạch tour."},
+  {"noun": "feature", "art": "a", "pl": "features", "ps": "z", "vi": "đặc điểm", "ex": "What makes the hotel special is one feature: the rooftop garden.", "exvi": "Điều làm khách sạn đặc biệt là một đặc điểm: vườn trên sân thượng."},
+  {"noun": "atmosphere", "art": "an", "pl": "atmospheres", "ps": "z", "vi": "bầu không khí", "ex": "It was the atmosphere that I loved.", "exvi": "Chính bầu không khí là điều tôi yêu thích."},
+  {"noun": "staff", "nopl": true, "vi": "nhân viên (tập thể)", "ex": "It was the staff who made our stay perfect.", "exvi": "Chính đội ngũ nhân viên đã làm kỳ nghỉ hoàn hảo."},
+  {"noun": "service", "art": "a", "pl": "services", "ps": "iz", "vi": "dịch vụ", "ex": "What impressed me was the fast service.", "exvi": "Điều gây ấn tượng với tôi là dịch vụ nhanh."},
+  {"noun": "hospitality", "nopl": true, "vi": "lòng hiếu khách", "ex": "Vietnamese hospitality is something visitors often mention.", "exvi": "Lòng hiếu khách của người Việt là điều du khách hay nhắc đến."},
+  {"word": "sincere", "pos": "adj", "vi": "chân thành", "ex": "What we noticed was how sincere everyone was.", "exvi": "Điều chúng tôi nhận thấy là mọi người chân thành thế nào."},
+  {"word": "crucial", "pos": "adj", "vi": "cực kỳ quan trọng", "ex": "Good timing is crucial for a tour.", "exvi": "Canh giờ tốt cực kỳ quan trọng với một tour."},
+  {"word": "essential", "pos": "adj", "vi": "thiết yếu", "ex": "All you need is a few essential items.", "exvi": "Bạn chỉ cần vài món đồ thiết yếu."},
+  {"word": "particularly", "pos": "adv", "vi": "đặc biệt là", "ex": "I particularly enjoyed the cooking class.", "exvi": "Tôi đặc biệt thích lớp học nấu ăn."},
+  {"word": "especially", "pos": "adv", "vi": "nhất là", "ex": "It's hot here, especially in June.", "exvi": "Ở đây nóng, nhất là tháng Sáu."}
+ ],
+ "grammar": {
+  "id": "en-g-cleft-sentences",
+  "title": "Cleft sentences for emphasis",
+  "title_vi": "Câu chẻ để nhấn mạnh",
+  "explain": [
+   "A cleft sentence splits one idea into two parts to put focus on the important information.",
+   "What-clefts: What + clause + be + focus. I need a rest. → What I need is a rest. What I loved was the food. With an action, use do: What we did was (to) call the police.",
+   "It-clefts: It + be + focus + that / who + rest. Lan found the key. → It was Lan who found the key. It was in Hue that we met.",
+   "All-clefts (= the only thing): All I want is a cup of coffee. All we did was walk around.",
+   "Other useful patterns: The thing (that) I like most is … / The reason (why) I came is that … / What happened was (that) …",
+   "The verb be agrees with the focus in it-clefts (It was the guides who…), but What-clefts usually use is/was: What we need is more guides."
+  ],
+  "explain_vi": [
+   "Câu chẻ tách một ý thành hai phần để dồn trọng tâm vào thông tin quan trọng.",
+   "Kiểu What: What + mệnh đề + be + trọng tâm. What I need is a rest (thứ tôi cần là nghỉ ngơi). Với hành động thì dùng do: What we did was (to) call the police.",
+   "Kiểu It: It + be + trọng tâm + that / who + phần còn lại. It was Lan who found the key (chính Lan là người tìm ra chìa khóa).",
+   "Kiểu All (= thứ duy nhất): All I want is a cup of coffee (tôi chỉ muốn một ly cà phê).",
+   "Mẫu khác: The thing I like most is … / The reason why I came is that … / What happened was that …",
+   "Câu What thường dùng is/was: What we need is more guides."
+  ],
+  "table": {
+   "head": ["normal", "cleft"],
+   "rows": [
+    ["I need a holiday.", "What I need is a holiday."], ["The staff made our stay special.", "It was the staff who made our stay special."],
+    ["We met in Hue.", "It was in Hue that we met."], ["I only want some sleep.", "All I want is some sleep."], ["We called a taxi.", "What we did was call a taxi."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nhấn mạnh bằng \"chính …\", \"điều … là …\", \"thứ tôi cần là …\". Tiếng Anh dùng câu chẻ. Lỗi hay gặp: \"What I need it is a rest\" (thừa it), \"It was Lan which found the key\" (người → who/that), và \"All what I want\" (đúng: All I want / All that I want).",
+  "correct": ["What I loved most was the atmosphere.", "It was the guide who saved our trip.", "All I want is a quiet room.", "The reason why I'm calling is that my flight was cancelled."],
+  "wrong": [
+   {"text": "What I need it is a rest.", "fix": "What I need is a rest.", "why_vi": "Thừa it."},
+   {"text": "It was Lan which found the key.", "fix": "It was Lan who found the key.", "why_vi": "Người → who/that."},
+   {"text": "All what I want is sleep.", "fix": "All I want is sleep.", "why_vi": "Không dùng All what."},
+   {"text": "The reason why I came is because I love it.", "fix": "The reason why I came is that I love it.", "why_vi": "The reason … is that (tránh lặp because)."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Làm rõ hiểu lầm khi đặt tour",
+  "lines": [
+   {"speaker": "Agent", "text": "So you'd like the full-day tour to Ninh Binh?", "vi": "Vậy anh muốn tour cả ngày đi Ninh Bình?"},
+   {"speaker": "Guest", "text": "Not exactly. What I'm looking for is a half-day tour. My flight leaves at six.", "vi": "Không hẳn. Thứ tôi tìm là tour nửa ngày. Chuyến bay của tôi lúc sáu giờ."},
+   {"speaker": "Agent", "text": "I see. And would you like the boat trip?", "vi": "Tôi hiểu. Anh có muốn đi thuyền không?"},
+   {"speaker": "Guest", "text": "Yes. It's the boat trip that I really want to do. All I need is to be back by two.", "vi": "Có. Chính chuyến thuyền là điều tôi thực sự muốn. Tôi chỉ cần về trước hai giờ."},
+   {"speaker": "Agent", "text": "Perfect. The morning tour returns at one thirty.", "vi": "Hoàn hảo. Tour buổi sáng về lúc một giờ ba mươi."}
+  ],
+  "questions": [
+   {"q_vi": "What kind of tour does the guest want?", "options": ["a half-day tour", "a full-day tour", "a two-day tour"], "answer": 0},
+   {"q_vi": "What does he really want to do?", "options": ["the boat trip", "a bike ride", "a cooking class"], "answer": 0},
+   {"q_vi": "When does the morning tour return?", "options": ["at one thirty", "at two", "at six"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Đánh giá khách sạn trên mạng",
+  "text": "★★★★★ \"It was the people who made it special\"\nWe stayed at a small family hotel in Hue for four nights. The room was simple, but that's not what this review is about. What we will remember is the hospitality. The owner met us at the station, and it was his daughter who drew us a map of the best places to eat. What impressed us particularly was how genuine everyone was. When my husband felt ill, what the staff did was call a doctor and bring him rice soup. All I can say is: thank you! The only issue was the noise from the street in the morning, especially at weekends, so bring earplugs.",
+  "vi": "★★★★★ \"Chính con người làm nên điều đặc biệt\"\nChúng tôi ở một khách sạn gia đình nhỏ ở Huế bốn đêm. Phòng đơn giản, nhưng bài đánh giá này không nói về điều đó. Điều chúng tôi sẽ nhớ là lòng hiếu khách. Chủ nhà đón chúng tôi ở ga, và chính con gái ông vẽ cho chúng tôi bản đồ các quán ăn ngon nhất. Điều đặc biệt gây ấn tượng là mọi người đều chân thành. Khi chồng tôi bị ốm, nhân viên đã gọi bác sĩ và mang cháo cho anh ấy. Tôi chỉ biết nói: cảm ơn! Vấn đề duy nhất là tiếng ồn ngoài đường buổi sáng, nhất là cuối tuần, nên hãy mang nút tai.",
+  "questions": [
+   {"q_vi": "What will the writer remember?", "options": ["the hospitality", "the room", "the price"], "answer": 0},
+   {"q_vi": "Who drew a map?", "options": ["the owner's daughter", "the owner", "the doctor"], "answer": 0},
+   {"q_vi": "What was the only issue?", "options": ["noise from the street", "the food", "the bed"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "What I need is a quiet room.", "vi": "Thứ tôi cần là một phòng yên tĩnh."},
+  {"text": "It was the guide who saved our trip.", "vi": "Chính hướng dẫn viên đã cứu chuyến đi."},
+  {"text": "All I want is a cup of coffee.", "vi": "Tôi chỉ muốn một ly cà phê."},
+  {"text": "What I mean is that it's too expensive.", "vi": "Ý tôi là nó quá đắt."},
+  {"text": "Could you clarify what you mean?", "vi": "Bạn làm rõ ý mình được không?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "What I loved was the food.", "vi": "Điều tôi yêu thích là đồ ăn."},
+   {"answer": "It was Lan who called.", "vi": "Chính Lan đã gọi."},
+   {"answer": "All I need is sleep.", "vi": "Tôi chỉ cần ngủ."},
+   {"answer": "The main issue is the price.", "vi": "Vấn đề chính là giá."},
+   {"answer": "I particularly liked the market.", "vi": "Tôi đặc biệt thích khu chợ."}
+  ],
+  "gap": [
+   {"text": "___ I need is more time.", "vi": "Thứ tôi cần là thêm thời gian.", "options": ["What", "That", "Which"], "answer": "What", "hint_vi": "What-cleft"},
+   {"text": "It was my brother ___ booked the tickets.", "vi": "Chính anh tôi đã đặt vé.", "options": ["who", "which", "what"], "answer": "who", "hint_vi": "người → who"},
+   {"text": "It was in 2019 ___ I first visited Hanoi.", "vi": "Chính năm 2019 tôi lần đầu đến Hà Nội.", "options": ["that", "what", "who"], "answer": "that", "hint_vi": "It was + thời gian + that"},
+   {"text": "___ I want is a hot shower.", "vi": "Tôi chỉ muốn tắm nước nóng.", "options": ["All", "All what", "That"], "answer": "All", "hint_vi": "All I want is …"},
+   {"text": "What we did ___ call a taxi.", "vi": "Việc chúng tôi làm là gọi taxi.", "options": ["was", "did", "it was"], "answer": "was", "hint_vi": "What we did was + V"},
+   {"text": "The ___ of this email is to confirm your booking.", "vi": "Mục đích email này là xác nhận đặt chỗ.", "options": ["purpose", "feature", "aspect"], "answer": "purpose", "hint_vi": "mục đích → purpose"}
+  ],
+  "dictation": [
+   {"text": "What I need is a rest.", "vi": "Thứ tôi cần là nghỉ ngơi."},
+   {"text": "It was Lan who found it.", "vi": "Chính Lan tìm ra nó."},
+   {"text": "All I want is coffee.", "vi": "Tôi chỉ muốn cà phê."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách muốn đổi phòng", "scene_vi": "Ông King gọi lễ tân; mày cần hiểu đúng ông muốn gì.",
+   "turns": [
+    {"speaker": "Mr. King", "text": "The room is fine, but I'd like to change it.", "vi": "Phòng ổn, nhưng tôi muốn đổi."},
+    {"choose": [
+     {"text": "Of course. Could you clarify what the problem is?", "ok": true, "why_vi": "Hỏi làm rõ lịch sự."},
+     {"text": "Of course. What is it the problem?", "ok": false, "why_vi": "Sai trật tự câu hỏi."}
+    ]},
+    {"speaker": "Mr. King", "text": "What bothers me is the noise from the bar next door.", "vi": "Điều làm tôi khó chịu là tiếng ồn từ quán bar bên cạnh."},
+    {"choose": [
+     {"text": "I'm sorry. So what you need is a quieter room, away from the street?", "ok": true, "why_vi": "Dùng câu chẻ để xác nhận lại."},
+     {"text": "I'm sorry. So what you need it is a quieter room?", "ok": false, "why_vi": "Thừa it."}
+    ]},
+    {"speaker": "Mr. King", "text": "Exactly. All I want is a good night's sleep.", "vi": "Chính xác. Tôi chỉ muốn một đêm ngủ ngon."},
+    {"choose": [
+     {"text": "We have a room on the fifth floor at the back. I'll send someone to help with your bags.", "ok": true, "why_vi": "Giải pháp cụ thể."},
+     {"text": "All what I can do is give you earplugs.", "ok": false, "why_vi": "All what sai và không giúp khách."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["What", "I", "need", "it", "is", "a", "rest."], "wrong": 3, "fix": "–", "why_vi": "Bỏ it (gõ –)."},
+   {"words": ["It", "was", "Lan", "which", "found", "the", "key."], "wrong": 3, "fix": "who", "why_vi": "Người → who."},
+   {"words": ["All", "what", "I", "want", "is", "sleep."], "wrong": 1, "fix": "–", "why_vi": "Bỏ what (gõ –): All I want."},
+   {"words": ["What", "we", "did", "were", "call", "a", "taxi."], "wrong": 3, "fix": "was", "why_vi": "What … was."}
+  ],
+  "aanthe": [
+   {"word": "issue", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "aspect", "answer": "an", "why_vi": "/æ/ là nguyên âm"},
+   {"word": "genuine smile", "answer": "a", "why_vi": "/dʒ/ là phụ âm"},
+   {"word": "unusual feature", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "hotel with character", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "essential item", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "I want a holiday. = ___ I want is a holiday.", "options": ["What", "That", "It"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "It was the manager ___ apologized.", "options": ["who", "what", "which"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["All I need is a map.", "All what I need is a map.", "All I need it is a map."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "We met in Da Nang. = It was in Da Nang ___ we met.", "options": ["that", "what", "where it"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "What we did ___ to leave early.", "options": ["was", "did", "were"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"clarify\" nghĩa là gì?", "options": ["làm rõ", "nhấn mạnh", "phàn nàn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"hospitality\" nghĩa là gì?", "options": ["lòng hiếu khách", "bệnh viện", "bầu không khí"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"mục đích\"", "answer": ["purpose", "a purpose"]},
+  {"type": "type", "skill": "grammar", "q_vi": "___ I mean is that it's too late. (từ mở đầu câu chẻ)", "answer": ["What"]},
+  {"type": "listen", "skill": "listening", "audio": "What I'm looking for is a half-day tour.", "q_vi": "Khách tìm tour gì?", "options": ["nửa ngày", "cả ngày", "hai ngày"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "All I need is to be back by two.", "q_vi": "Khách chỉ cần gì?", "options": ["về trước hai giờ", "ăn trưa", "đi thuyền hai lần"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "It was his daughter who drew us a map.", "q_vi": "Who drew the map?", "options": ["the daughter", "the owner"], "answer": 0}
+ ]}
+}

@@ -1,0 +1,67 @@
+{
+ "id": "en-b2-level",
+ "course": "en",
+ "level": "B2",
+ "title_vi": "Thi thử cuối cấp B2 (kiểu B2 First)",
+ "note_vi": "Mô phỏng cấu trúc Cambridge B2 First theo trang cambridgeenglish.org (đọc tháng 11/2026): Reading and Use of English 1 giờ 15 phút (7 phần, 52 câu), Writing 1 giờ 20 phút (Part 1 bài luận bắt buộc 140–190 từ; Part 2 chọn một trong: bài báo, email/thư, bài review, báo cáo, 140–190 từ), Listening khoảng 40 phút (4 phần, 30 câu, mỗi bài nghe 2 lần), Speaking 14 phút thi theo cặp (4 phần). Bài này rút gọn, câu hỏi do app tự viết; phần ảnh được thay bằng mô tả bằng chữ.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "listening", "title": "Listening (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe đoạn hội thoại, thông báo và phỏng vấn (nghe tối đa 2 lần như đề thật) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Woman: How was the conference? Man: Useful, although the hotel was a long way from the venue. If I'd known, I would have booked somewhere closer.", "q_vi": "What does the man regret?", "options": ["booking a hotel far from the venue", "going to the conference", "arriving late"], "answer": 0},
+    {"audio": "Attention, please. Due to strong winds, all boat trips to the islands have been cancelled this afternoon. Passengers may request a full refund at the ticket office.", "q_vi": "Why have the boat trips been cancelled?", "options": ["because of strong winds", "because of a strike", "because the boats are full"], "answer": 0},
+    {"audio": "Interviewer: What do you enjoy most about guiding? Guide: What I love most is seeing visitors' faces when they try street food for the first time. It's never the same twice.", "q_vi": "What does the guide enjoy most?", "options": ["seeing visitors try street food", "visiting museums", "earning tips"], "answer": 0},
+    {"audio": "Man: You must have been exhausted after the trek. Woman: Not really. It was hard, but the views were so breathtaking that I hardly noticed the time.", "q_vi": "How did the woman feel during the trek?", "options": ["She was too amazed by the views to notice the time.", "She was exhausted.", "She was bored."], "answer": 0},
+    {"audio": "By the time you arrive on Friday, we'll have moved into our new flat, so come straight there. I'll send you the address.", "q_vi": "Where should the visitor go on Friday?", "options": ["to the new flat", "to the old flat", "to the station"], "answer": 0},
+    {"audio": "Woman: I wish the museum were open in the evening. Man: Actually, it is on Thursdays. It stays open until nine.", "q_vi": "When is the museum open in the evening?", "options": ["on Thursdays", "every day", "never"], "answer": 0},
+    {"audio": "According to a survey of our guests, the majority were satisfied with the rooms. However, a significant number complained about slow service at breakfast.", "q_vi": "What did many guests complain about?", "options": ["slow service at breakfast", "the rooms", "the price"], "answer": 0},
+    {"audio": "The bridge, which was built at the beginning of the twentieth century, is said to be one of the oldest steel bridges in the country.", "q_vi": "What is said about the bridge?", "options": ["It is one of the oldest steel bridges in the country.", "It was built last year.", "It is closed to the public."], "answer": 0}
+   ]
+  },
+  {
+   "id": "reading", "title": "Reading and Use of English (Đọc và dùng tiếng Anh)", "skill": "reading",
+   "intro_vi": "Đọc đoạn văn rồi chọn đáp án; các câu điền từ giống phần Use of English (chọn từ, dạng từ, viết lại câu).",
+   "items": [
+    {"passage": "Many travelers now prefer homestays to hotels. Although homestays often lack luxury, they offer something hotels rarely do: genuine contact with local families. Nevertheless, some guests find the lack of privacy difficult.", "q_vi": "What do homestays offer, according to the text?", "options": ["genuine contact with local families", "more luxury", "more privacy"], "answer": 0},
+    {"passage": "Many travelers now prefer homestays to hotels. Nevertheless, some guests find the lack of privacy difficult.", "q_vi": "What do some guests find difficult?", "options": ["the lack of privacy", "the food", "the price"], "answer": 0},
+    {"passage": "We got stuck in ___ traffic on the way to the airport.", "q_vi": "Chọn từ điền vào chỗ trống (collocation):", "options": ["heavy", "strong", "big"], "answer": 0},
+    {"passage": "___ the bad weather, the festival went ahead as planned.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["Despite", "Although", "However"], "answer": 0},
+    {"passage": "Never ___ such a beautiful sunset.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["have I seen", "I have seen", "I saw"], "answer": 0},
+    {"passage": "The hotel was renovated last year, which resulted in a significant ___ in bookings. (INCREASE)", "q_vi": "Chọn dạng đúng của từ:", "options": ["increase", "increasing", "increasingly"], "answer": 0},
+    {"passage": "\"People say the house is haunted.\" → The house ___ haunted.", "q_vi": "Chọn cách viết lại đúng:", "options": ["is said to be", "is said that", "says to be"], "answer": 0},
+    {"passage": "\"I didn't bring a jacket, and now I'm cold.\" → I wish I ___ a jacket.", "q_vi": "Chọn cách viết lại đúng:", "options": ["had brought", "brought", "would bring"], "answer": 0}
+   ]
+  },
+  {
+   "id": "writing", "title": "Writing (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết giống Part 1 và Part 2 của B2 First. Đề thật cho chọn dạng ở Part 2; ở đây app chọn bài review. Viết xong mới mở bài mẫu, rồi tự chấm.",
+   "tasks": [
+    {
+     "title_vi": "Part 1: Bài luận (140–190 từ)",
+     "prompt_vi": "Giáo viên giao đề: \"Some people say that tourism does more harm than good to historic towns. Do you agree?\" Ghi chú gợi ý: 1. local jobs and income, 2. crowds and pollution, 3. ý của riêng mày.",
+     "checklist_vi": ["Nêu quan điểm rõ ở mở bài", "Bàn đủ 2 ý trong ghi chú + 1 ý riêng", "Có nhượng bộ và đối lập (While it is true that …, However …)", "Có từ nối đa dạng (Furthermore, Consequently, In conclusion)", "Văn phong trung tính, không rút gọn", "Kết luận không đưa ý mới", "140–190 từ"],
+     "sample": "Tourism has changed many historic towns, and people disagree about whether this is positive. In my view, tourism does more good than harm, as long as it is well managed.\nFirstly, tourism creates jobs. In towns such as Hoi An, many families earn a living from hotels, restaurants and craft shops. Without visitors, young people might have to move to big cities to find work.\nWhile it is true that crowds and pollution are serious problems, they can be reduced. For example, some towns close their old streets to motorbikes in the evening, which makes them quieter and cleaner.\nFurthermore, tourism can help to preserve heritage. Money from entrance tickets can be used to restore old buildings that might otherwise fall down.\nIn conclusion, although tourism brings some problems, I strongly believe that its benefits outweigh its drawbacks, provided that local authorities plan carefully."
+    },
+    {
+     "title_vi": "Part 2: Bài review (140–190 từ)",
+     "prompt_vi": "Một trang web du lịch mời bạn đọc viết review: \"Tell us about a tour or day trip you have taken. What did you do? What was good and what could be improved? Would you recommend it?\"",
+     "checklist_vi": ["Có tiêu đề hấp dẫn", "Kể ngắn chuyến đi (đi đâu, làm gì)", "Nêu điểm tốt và điều cần cải thiện", "Có lời khuyên/đề xuất rõ (I highly recommend … / I wouldn't recommend …)", "Dùng tính từ mạnh và collocation (breathtaking views, highly recommend)", "Giọng văn thân thiện, hấp dẫn người đọc", "140–190 từ"],
+     "sample": "A Day on the Perfume River\nIf you are visiting Hue, a boat trip on the Perfume River is a great way to spend a day. Our tour started early in the morning, and the views of the river in the mist were simply breathtaking.\nThe boat stopped at a pagoda and two royal tombs, and our guide explained the history of each place clearly and with humor. What I liked most was lunch on the boat: fresh fish, rice and herbs, cooked by the boat owner's family.\nHowever, the trip was not perfect. We spent too little time at the second tomb, and the boat was rather crowded, so it was hard to take photos. Having a smaller group would definitely improve the experience.\nOverall, I would highly recommend this tour, especially to visitors who are interested in history. Just make sure you bring a hat and plenty of water, as it can get very hot in the afternoon."
+    }
+   ]
+  },
+  {
+   "id": "speaking", "title": "Speaking (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp với hai giám khảo, 14 phút. Ở đây mày tự luyện: đọc câu hỏi, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Part 1: Phỏng vấn (khoảng 2 phút)", "prompt": "What do you enjoy most about where you live? How do you usually spend your free time? What would you like to be doing in five years?", "prompt_vi": "Trả lời mỗi câu 2–3 câu, có lý do; câu cuối dùng tương lai tiếp diễn / hoàn thành.", "sample": "What I enjoy most about Hanoi is the food. There's always somewhere new to try. In my free time, I usually meet friends in a cafe or practice English online. In five years, I'll hopefully have finished my degree, and I'd like to be working as a guide for international groups."},
+    {"title_vi": "Part 2: So sánh hai bức ảnh (1 phút, mô tả bằng chữ)", "prompt": "Photo A: a family having a picnic in a quiet park. Photo B: a group of friends at a crowded music festival. Compare the photos and say why the people might have chosen these ways to spend their weekend.", "prompt_vi": "So sánh (whereas, while, both), phỏng đoán (might, must, seem to). Đừng tả từng chi tiết; tập trung so sánh và trả lời câu hỏi.", "sample": "Both photos show people relaxing at the weekend, but in very different ways. In the first photo, a family is having a picnic in a quiet park, whereas in the second, a group of friends is enjoying a crowded festival. The family might have chosen the park because it's peaceful and good for children. The friends, on the other hand, seem to want excitement and live music. They must be having a great time, although it looks very noisy."},
+    {"title_vi": "Part 3: Thảo luận cặp (2 phút + 1 phút chốt)", "prompt": "Your town wants to attract more young tourists. Ideas: a night market, free walking tours, cheaper hostels, music events, bike rental. Talk together about how each idea could help. Then decide which idea would be the most effective.", "prompt_vi": "Đề xuất, đồng ý/phản bác lịch sự, hỏi ý bạn, rồi chốt một ý (Shall we go for …? / I think we both agree that …).", "sample": "Shall we start with the night market? I think young people love street food, so it could be really popular. That's a valid point, but don't you think free walking tours would be cheaper for the town? I see what you mean. However, a night market brings money to local people. So, which one should we choose? I think we both agree that the night market would be the most effective."},
+    {"title_vi": "Part 4: Câu hỏi mở rộng (khoảng 4 phút)", "prompt": "Do you think tourism always benefits local people? Is it better to travel in your own country or abroad? Why?", "prompt_vi": "Trả lời sâu: ý kiến + lý do + ví dụ + rào đón (It seems that …, In my view …).", "sample": "In my view, tourism doesn't always benefit local people. It seems that hotel owners gain the most, while some residents only get more traffic. As for traveling, I think it's better to start in your own country. Not only is it cheaper, but you also learn to appreciate your own culture before comparing it with others."}
+   ],
+   "checklist_vi": ["Trả lời đủ ý, có lý do và ví dụ", "So sánh ảnh bằng whereas/while và phỏng đoán bằng might/must/seem", "Ở Part 3: đề xuất, hỏi ý bạn, phản bác lịch sự, chốt quyết định", "Dùng cấu trúc B2: câu điều kiện, câu chẻ, đảo ngữ, collocation", "Phát âm rõ âm cuối, nối âm tự nhiên"]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "de-b2-u02", "level": "B2", "order": 2,
+ "title": "Beschreiben", "title_vi": "Miêu tả",
+ "can_do": ["Ich kann Gegenstände, Kunsthandwerk und Orte genau beschreiben.", "Ich kann Partizip I und Partizip II als Adjektive verwenden.", "Ich kann lange Partizipialattribute verstehen und in Relativsätze umformen."],
+ "can_do_vi": ["Tôi miêu tả chính xác đồ vật, đồ thủ công và địa điểm.", "Tôi dùng Partizip I và Partizip II như tính từ.", "Tôi hiểu được cụm phân từ dài đứng trước danh từ và đổi được sang câu quan hệ."],
+ "vocab": [
+  {"noun": "Gegenstand", "g": "m", "pl": "Gegenstände", "vi": "đồ vật", "ex": "Im Museum sieht man viele alte Gegenstände.", "exvi": "Trong bảo tàng có nhiều đồ vật cổ."},
+  {"noun": "Oberfläche", "g": "f", "pl": "Oberflächen", "vi": "bề mặt", "ex": "Die glänzende Oberfläche ist aus Lack.", "exvi": "Bề mặt bóng loáng làm bằng sơn mài.", "rule": "e"},
+  {"noun": "Holz", "g": "n", "pl": "Hölzer", "vi": "gỗ", "ex": "Die Figur ist aus Holz geschnitzt.", "exvi": "Bức tượng được chạm từ gỗ."},
+  {"noun": "Stoff", "g": "m", "pl": "Stoffe", "vi": "vải; chất liệu", "ex": "Der Stoff fühlt sich weich an.", "exvi": "Vải sờ thấy mềm."},
+  {"noun": "Muster", "g": "n", "pl": "Muster", "vi": "hoa văn; mẫu", "ex": "Die Vase hat ein blaues Muster.", "exvi": "Chiếc bình có hoa văn xanh."},
+  {"noun": "Form", "g": "f", "pl": "Formen", "vi": "hình dáng", "ex": "Die Laterne hat die Form einer Kugel.", "exvi": "Chiếc đèn lồng có hình quả cầu."},
+  {"noun": "Zustand", "g": "m", "pl": "Zustände", "vi": "tình trạng", "ex": "Das Haus ist in einem guten Zustand.", "exvi": "Ngôi nhà ở trong tình trạng tốt."},
+  {"noun": "Handwerk", "g": "n", "pl": "Handwerke", "vi": "nghề thủ công", "ex": "Das Dorf ist für sein traditionelles Handwerk bekannt.", "exvi": "Ngôi làng nổi tiếng với nghề thủ công truyền thống."},
+  {"verb": "schnitzen", "p3": "schnitzt", "pf": "hat geschnitzt", "vi": "chạm, khắc (gỗ)", "ex": "Der Künstler schnitzt Figuren aus Holz.", "exvi": "Nghệ nhân chạm tượng từ gỗ."},
+  {"verb": "verzieren", "p3": "verziert", "pf": "hat verziert", "vi": "trang trí, tô điểm", "ex": "Die Tür ist mit Drachen verziert.", "exvi": "Cánh cửa được trang trí hình rồng."},
+  {"verb": "bemalen", "p3": "bemalt", "pf": "hat bemalt", "vi": "vẽ lên, tô màu", "ex": "Die Schüler bemalen die Laternen selbst.", "exvi": "Học sinh tự vẽ lên đèn lồng."},
+  {"verb": "glänzen", "p3": "glänzt", "pf": "hat geglänzt", "vi": "sáng bóng, lấp lánh", "ex": "Das Gold glänzt in der Sonne.", "exvi": "Vàng lấp lánh dưới nắng.", "forms": ["glänzende"]},
+  {"word": "wertvoll", "pos": "adj", "vi": "quý giá", "ex": "Das ist eine sehr wertvolle Vase.", "exvi": "Đây là chiếc bình rất quý.", "forms": ["wertvolle"]},
+  {"word": "zerbrechlich", "pos": "adj", "vi": "dễ vỡ", "ex": "Vorsicht, das Paket ist zerbrechlich!", "exvi": "Cẩn thận, gói hàng dễ vỡ!"},
+  {"word": "rund", "pos": "adj", "vi": "tròn", "ex": "Der Tisch ist rund.", "exvi": "Cái bàn hình tròn."},
+  {"word": "weich", "pos": "adj", "vi": "mềm", "ex": "Seide ist ein weicher Stoff.", "exvi": "Lụa là loại vải mềm.", "forms": ["weicher"]}
+ ],
+ "grammar": {
+  "id": "de-g-partizipialattribute",
+  "title": "Partizipien als Adjektive",
+  "title_vi": "Phân từ dùng như tính từ (Partizipialattribute)",
+  "explain": [
+   "Partizip I = Infinitiv + d: singend, lachend, steigend. Es ist aktiv und gleichzeitig: das singende Kind = das Kind, das singt.",
+   "Partizip II: gebaut, bemalt, geschnitzt. Es ist meist passiv oder abgeschlossen: die bemalte Laterne = die Laterne, die bemalt wurde.",
+   "Vor einem Nomen bekommen beide Partizipien normale Adjektivendungen: ein lachendes Kind, mit der geschnitzten Figur.",
+   "In Sachtexten steht vor dem Partizip oft eine lange Erweiterung: der 1070 gegründete Literaturtempel = der Literaturtempel, der 1070 gegründet wurde.",
+   "Lesetipp: Bei einem langen Attribut zuerst Artikel und Nomen suchen (der … Literaturtempel), dann das Partizip direkt vor dem Nomen (gegründete), dann den Rest (1070)."
+  ],
+  "explain_vi": [
+   "Partizip I = nguyên mẫu + d: singend (đang hát), lachend (đang cười). Nghĩa chủ động, đang diễn ra: das singende Kind = đứa trẻ đang hát.",
+   "Partizip II: gebaut, bemalt, geschnitzt. Thường mang nghĩa bị động hoặc đã xong: die bemalte Laterne = chiếc đèn lồng đã được vẽ.",
+   "Đứng trước danh từ thì cả hai đều thêm đuôi tính từ như thường: ein lachendes Kind, mit der geschnitzten Figur.",
+   "Trong văn bản thông tin, trước phân từ hay có cả cụm dài: der 1070 gegründete Literaturtempel = Văn Miếu được lập năm 1070.",
+   "Mẹo đọc: tìm mạo từ và danh từ trước (der … Literaturtempel), rồi phân từ ngay trước danh từ (gegründete), cuối cùng phần còn lại (1070)."
+  ],
+  "table": {
+   "head": ["Relativsatz", "Partizipialattribut", "Partizip"],
+   "rows": [
+    ["das Kind, das lacht", "das lachende Kind", "Partizip I (aktiv)"], ["die Preise, die steigen", "die steigenden Preise", "Partizip I (aktiv)"],
+    ["die Vase, die bemalt wurde", "die bemalte Vase", "Partizip II (passiv)"], ["der Tempel, der 1070 gegründet wurde", "der 1070 gegründete Tempel", "Partizip II + Erweiterung"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt phần miêu tả SAU danh từ (ngôi đền được xây năm 1070). Tiếng Đức viết trang trọng lại đặt cả cụm TRƯỚC danh từ, kẹp giữa mạo từ và danh từ: der 1070 gegründete Tempel. Lỗi hay gặp: quên đuôi tính từ (die bemalt Vase), và nhầm Partizip I/II (die steigende Preise ≠ đã tăng; giá đang tăng là die steigenden Preise).",
+  "correct": ["Das lachende Kind hält eine bemalte Laterne.", "Die steigenden Preise sind ein Problem.", "Der 1070 gegründete Literaturtempel ist sehr bekannt.", "Wir kaufen eine aus Holz geschnitzte Figur."],
+  "wrong": [
+   {"text": "die bemalt Laterne", "fix": "die bemalte Laterne", "why_vi": "Phân từ trước danh từ cần đuôi tính từ."},
+   {"text": "ein singendes Kind, das singt", "fix": "ein singendes Kind", "why_vi": "Đã có Partizip thì bỏ câu quan hệ (lặp ý)."},
+   {"text": "das gelachte Kind", "fix": "das lachende Kind", "why_vi": "Đứa trẻ đang cười (chủ động) → Partizip I."},
+   {"text": "der gegründete 1070 Tempel", "fix": "der 1070 gegründete Tempel", "why_vi": "Phần mở rộng đứng TRƯỚC phân từ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở làng nghề sơn mài",
+  "lines": [
+   {"speaker": "Guide", "text": "Hier sehen Sie einen Lackmeister bei der Arbeit. Die glänzende Oberfläche entsteht durch viele Schichten Lack.", "vi": "Ở đây quý vị thấy một nghệ nhân sơn mài đang làm việc. Bề mặt bóng loáng có được nhờ nhiều lớp sơn."},
+   {"speaker": "Gast", "text": "Wie lange dauert das?", "vi": "Mất bao lâu ạ?"},
+   {"speaker": "Guide", "text": "Für ein großes Bild braucht man mehrere Monate. Jede Schicht muss trocknen und wird dann geschliffen.", "vi": "Một bức lớn cần mấy tháng. Mỗi lớp phải khô rồi được mài."},
+   {"speaker": "Gast", "text": "Und die mit Eierschalen verzierten Bilder dort?", "vi": "Còn những bức được trang trí bằng vỏ trứng kia?"},
+   {"speaker": "Guide", "text": "Die sind besonders wertvoll. Aber Vorsicht beim Transport: Die Bilder sind ziemlich zerbrechlich.", "vi": "Những bức đó đặc biệt quý. Nhưng cẩn thận khi vận chuyển: tranh khá dễ vỡ."}
+  ],
+  "questions": [
+   {"q_vi": "Wie entsteht die glänzende Oberfläche?", "options": ["durch viele Schichten Lack", "durch Gold", "durch Seide"], "answer": 0},
+   {"q_vi": "Wie lange braucht man für ein großes Bild?", "options": ["mehrere Monate", "einen Tag", "eine Woche"], "answer": 0},
+   {"q_vi": "Womit sind manche Bilder verziert?", "options": ["mit Eierschalen", "mit Holz", "mit Steinen"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Giới thiệu sản phẩm thủ công",
+  "text": "Handgemachte Laternen aus Hoi An\nUnsere Laternen werden von erfahrenen Handwerkern hergestellt. Der aus Bambus gebaute Rahmen ist leicht und stabil. Darüber wird ein farbiger Seidenstoff gespannt. Die meisten Laternen haben eine runde Form, aber es gibt auch Modelle in Form von Sternen oder Fischen. Jede Laterne ist ein einzigartiger, mit Liebe gemachter Gegenstand. Hinweis: Die zusammenklappbaren Modelle passen problemlos in jeden Koffer.",
+  "vi": "Đèn lồng làm tay từ Hội An\nĐèn lồng của chúng tôi do những thợ thủ công giàu kinh nghiệm làm ra. Khung làm bằng tre nhẹ và chắc. Bên trên căng một lớp vải lụa màu. Phần lớn đèn có hình tròn, nhưng cũng có mẫu hình ngôi sao hoặc hình cá. Mỗi chiếc đèn là một món đồ độc nhất, được làm bằng cả tấm lòng. Lưu ý: các mẫu gấp được vừa vặn trong mọi va li.",
+  "questions": [
+   {"q_vi": "Woraus ist der Rahmen?", "options": ["aus Bambus", "aus Metall", "aus Papier"], "answer": 0},
+   {"q_vi": "Welche Form haben die meisten Laternen?", "options": ["eine runde Form", "die Form eines Fisches", "die Form eines Sterns"], "answer": 0},
+   {"q_vi": "Was bedeutet \"der aus Bambus gebaute Rahmen\"?", "options": ["der Rahmen, der aus Bambus gebaut wurde", "der Rahmen, der Bambus baut", "der Bambus, der einen Rahmen hat"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Die glänzende Oberfläche ist aus Lack.", "vi": "Bề mặt bóng loáng làm bằng sơn mài."},
+  {"text": "Das ist eine aus Holz geschnitzte Figur.", "vi": "Đây là bức tượng chạm từ gỗ."},
+  {"text": "Die steigenden Preise sind ein Problem.", "vi": "Giá đang tăng là một vấn đề."},
+  {"text": "Vorsicht, das Paket ist zerbrechlich!", "vi": "Cẩn thận, gói hàng dễ vỡ!"},
+  {"text": "Die Tür ist mit Drachen verziert.", "vi": "Cánh cửa được trang trí hình rồng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das lachende Kind spielt.", "vi": "Đứa trẻ đang cười đang chơi."},
+   {"answer": "Ich kaufe eine bemalte Laterne.", "vi": "Tôi mua một chiếc đèn lồng đã được vẽ."},
+   {"answer": "Der Tisch ist aus Holz.", "vi": "Cái bàn làm bằng gỗ."},
+   {"answer": "Die Vase hat ein blaues Muster.", "vi": "Chiếc bình có hoa văn xanh."},
+   {"answer": "Das Haus ist in gutem Zustand.", "vi": "Ngôi nhà ở tình trạng tốt."}
+  ],
+  "gap": [
+   {"text": "das ___ Kind (das Kind, das schläft)", "vi": "đứa trẻ đang ngủ", "options": ["schlafende", "geschlafene", "schlafend"], "answer": "schlafende", "hint_vi": "đang ngủ (chủ động) → Partizip I + đuôi -e"},
+   {"text": "die ___ Figur (die Figur, die geschnitzt wurde)", "vi": "bức tượng đã được chạm", "options": ["geschnitzte", "schnitzende", "geschnitzt"], "answer": "geschnitzte", "hint_vi": "bị động, đã xong → Partizip II + đuôi -e"},
+   {"text": "mit einem ___ Stoff (weich)", "vi": "với một loại vải mềm", "options": ["weichen", "weiche", "weich"], "answer": "weichen", "hint_vi": "Dativ, mit einem → -en"},
+   {"text": "Wegen der ___ Preise reisen weniger Leute.", "vi": "Vì giá đang tăng nên ít người đi du lịch hơn.", "options": ["steigenden", "gestiegene", "steigend"], "answer": "steigenden", "hint_vi": "Genitiv số nhiều → -en"},
+   {"text": "der 1070 ___ Literaturtempel", "vi": "Văn Miếu được lập năm 1070", "options": ["gegründete", "gründende", "gegründet"], "answer": "gegründete", "hint_vi": "được lập (bị động) → Partizip II + -e"},
+   {"text": "Vorsicht, die Vase ist sehr ___!", "vi": "Cẩn thận, chiếc bình rất dễ vỡ!", "options": ["zerbrechlich", "rund", "weich"], "answer": "zerbrechlich", "hint_vi": "dễ vỡ"}
+  ],
+  "dictation": [
+   {"text": "Die Figur ist aus Holz.", "vi": "Bức tượng làm bằng gỗ."},
+   {"text": "Das lachende Kind spielt.", "vi": "Đứa trẻ đang cười đang chơi."},
+   {"text": "Die Vase ist sehr wertvoll.", "vi": "Chiếc bình rất quý."}
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn quà lưu niệm", "scene_vi": "Bà Hoffmann muốn mua quà mang về Đức; mày giới thiệu ở cửa hàng thủ công (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Hoffmann", "text": "Ich suche ein Geschenk für meine Mutter. Was empfehlen Sie?", "vi": "Tôi tìm quà cho mẹ tôi. Anh/chị gợi ý gì?"},
+    {"choose": [
+     {"text": "Wie wäre es mit diesem bemalten Teller? Er ist handgemacht.", "ok": true, "why_vi": "diesem bemalten Teller: Dativ, đuôi -en đúng."},
+     {"text": "Wie wäre es mit diesem bemalt Teller?", "ok": false, "why_vi": "Thiếu đuôi tính từ: bemalten."}
+    ]},
+    {"speaker": "Frau Hoffmann", "text": "Schön. Aber geht der nicht kaputt im Koffer?", "vi": "Đẹp đấy. Nhưng nó có vỡ trong va li không?"},
+    {"choose": [
+     {"text": "Er ist leider etwas zerbrechlich. Wir verpacken ihn aber sehr gut.", "ok": true, "why_vi": "Trung thực và đưa giải pháp."},
+     {"text": "Er ist leider sehr weich.", "ok": false, "why_vi": "Sai nghĩa: weich = mềm, không phải dễ vỡ."}
+    ]},
+    {"speaker": "Frau Hoffmann", "text": "Haben Sie auch etwas Leichteres?", "vi": "Có món nào nhẹ hơn không?"},
+    {"choose": [
+     {"text": "Ja, hier sind aus Holz geschnitzte Figuren. Die sind leicht und stabil.", "ok": true, "why_vi": "aus Holz geschnitzte Figuren: phần mở rộng trước phân từ."},
+     {"text": "Ja, hier sind geschnitzte aus Holz Figuren.", "ok": false, "why_vi": "Phần mở rộng (aus Holz) phải đứng trước phân từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "kaufe", "eine", "bemalt", "Laterne."], "wrong": 3, "fix": "bemalte", "why_vi": "Thiếu đuôi tính từ."},
+   {"words": ["Das", "gelachte", "Kind", "spielt."], "wrong": 1, "fix": "lachende", "why_vi": "Đang cười → Partizip I."},
+   {"words": ["Die", "Figur", "ist", "aus", "Stoff", "geschnitzt."], "wrong": 4, "fix": "Holz", "why_vi": "Chạm khắc thì từ gỗ: aus Holz."},
+   {"words": ["Wegen", "der", "steigende", "Preise", "…"], "wrong": 2, "fix": "steigenden", "why_vi": "Genitiv số nhiều → -en."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "das Kind, das weint = das ___ Kind", "options": ["weinende", "geweinte", "weinte"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "die Tür, die verziert wurde = die ___ Tür", "options": ["verzierte", "verzierende", "verziert"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle die richtige Wortstellung:", "options": ["der im Dorf hergestellte Lack", "der hergestellte im Dorf Lack", "der Lack hergestellte im Dorf"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"die steigenden Preise\" bedeutet:", "options": ["die Preise, die steigen", "die Preise, die gestiegen sind und jetzt fallen", "die Preise, die man steigt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "die Brücke, die 1902 fertiggestellt wurde = die 1902 ___ Brücke", "options": ["fertiggestellte", "fertigstellende", "fertiggestellt"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"zerbrechlich\" bedeutet:", "options": ["dễ vỡ", "quý giá", "mềm"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"das Muster\" bedeutet:", "options": ["hoa văn", "bề mặt", "hình dáng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"đồ vật\"", "answer": ["der Gegenstand"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Partizip I von \"lachen\":", "answer": ["lachend"]},
+  {"type": "listen", "skill": "listening", "audio": "Die glänzende Oberfläche entsteht durch viele Schichten Lack.", "q_vi": "Bề mặt bóng có được nhờ gì?", "options": ["nhiều lớp sơn", "vàng", "lụa"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Die Bilder sind ziemlich zerbrechlich.", "q_vi": "Tranh thế nào?", "options": ["khá dễ vỡ", "rất nặng", "rất rẻ"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Der aus Bambus gebaute Rahmen ist leicht und stabil.", "q_vi": "Wie ist der Rahmen?", "options": ["leicht und stabil", "schwer und teuer"], "answer": 0}
+ ]}
+}

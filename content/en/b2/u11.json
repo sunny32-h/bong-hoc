@@ -1,0 +1,160 @@
+{
+ "id": "en-b2-u11", "level": "B2", "order": 11,
+ "title": "Complaints", "title_vi": "Khiếu nại",
+ "can_do": ["I can write a clear, formal letter or email of complaint.", "I can make polite requests with I would be grateful if you could… and I would appreciate it if…", "I can reply professionally to a customer's complaint."],
+ "can_do_vi": ["Tôi viết được thư/email khiếu nại trang trọng, rõ ràng.", "Tôi đưa yêu cầu lịch sự với I would be grateful if you could… và I would appreciate it if…", "Tôi trả lời khiếu nại của khách một cách chuyên nghiệp."],
+ "vocab": [
+  {"noun": "complaint", "art": "a", "pl": "complaints", "ps": "s", "vi": "lời khiếu nại", "ex": "I am writing to make a complaint about my stay.", "exvi": "Tôi viết thư này để khiếu nại về kỳ lưu trú."},
+  {"noun": "compensation", "nopl": true, "vi": "tiền bồi thường", "ex": "We would like some compensation for the cancelled tour.", "exvi": "Chúng tôi muốn được bồi thường cho tour bị hủy."},
+  {"noun": "inconvenience", "art": "an", "pl": "inconveniences", "ps": "iz", "vi": "sự bất tiện", "ex": "We apologize for the inconvenience.", "exvi": "Chúng tôi xin lỗi vì sự bất tiện."},
+  {"noun": "satisfaction", "nopl": true, "vi": "sự hài lòng", "ex": "Customer satisfaction is our main goal.", "exvi": "Sự hài lòng của khách là mục tiêu chính của chúng tôi."},
+  {"noun": "standard", "art": "a", "pl": "standards", "ps": "z", "vi": "tiêu chuẩn", "ex": "The room was not of the standard we expected.", "exvi": "Phòng không đạt tiêu chuẩn chúng tôi mong đợi."},
+  {"noun": "reference", "art": "a", "pl": "references", "ps": "iz", "vi": "mã tham chiếu; thư giới thiệu", "ex": "My booking reference is BK2045.", "exvi": "Mã đặt chỗ của tôi là BK2045."},
+  {"noun": "manager", "art": "a", "pl": "managers", "ps": "z", "vi": "quản lý", "ex": "I would like to speak to the manager.", "exvi": "Tôi muốn nói chuyện với quản lý."},
+  {"word": "faulty", "pos": "adj", "vi": "bị lỗi, hỏng", "ex": "The air conditioning in our room was faulty.", "exvi": "Điều hòa trong phòng bị hỏng."},
+  {"word": "unacceptable", "pos": "adj", "vi": "không thể chấp nhận", "ex": "A two-hour wait is unacceptable.", "exvi": "Chờ hai tiếng là không thể chấp nhận."},
+  {"word": "prompt", "pos": "adj", "vi": "nhanh chóng, kịp thời", "ex": "Thank you for your prompt reply.", "exvi": "Cảm ơn vì đã trả lời nhanh chóng."},
+  {"word": "damaged", "pos": "adj", "vi": "bị hư hại", "ex": "My suitcase arrived damaged.", "exvi": "Va li của tôi đến nơi bị hư hại."},
+  {"word": "terrible", "pos": "adj", "vi": "tệ hại", "ex": "The breakfast was terrible: cold eggs and no coffee.", "exvi": "Bữa sáng tệ hại: trứng nguội và không có cà phê."},
+  {"verb": "resolve", "s3": "resolves", "past": "resolved", "vi": "giải quyết", "ex": "I hope this matter can be resolved quickly.", "exvi": "Tôi mong việc này được giải quyết nhanh."},
+  {"verb": "assure", "s3": "assures", "past": "assured", "vi": "cam đoan", "ex": "I assure you that this will not happen again.", "exvi": "Tôi cam đoan chuyện này sẽ không lặp lại."},
+  {"verb": "investigate", "s3": "investigates", "past": "investigated", "vi": "điều tra, xem xét", "ex": "We will investigate the matter immediately.", "exvi": "Chúng tôi sẽ xem xét vấn đề ngay."},
+  {"verb": "receive", "s3": "receives", "past": "received", "vi": "nhận", "ex": "I look forward to receiving your reply.", "exvi": "Tôi mong nhận được hồi âm.", "forms": ["receiving"]}
+ ],
+ "grammar": {
+  "id": "en-g-formal-complaints",
+  "title": "Formal register in complaints",
+  "title_vi": "Văn phong trang trọng trong thư khiếu nại",
+  "explain": [
+   "Structure: reason for writing → details of the problem → what you want → polite ending. I am writing to complain about … / I would be grateful if you could … / I look forward to hearing from you.",
+   "Polite requests: I would be grateful if you could + base form. I would appreciate it if you could + base form. Could you please …?",
+   "Formal words instead of everyday words: get → receive / obtain, ask for → request, give back → refund, tell → inform, fix → resolve, wrong → incorrect.",
+   "Use full forms, not contractions: I am, I would, it was not. Avoid emotional words; describe facts: The room was not cleaned for three days (not: The room was disgusting!).",
+   "Replies to complaints often use the passive to sound polite and neutral: Your complaint has been passed to the manager. A refund will be sent within seven days."
+  ],
+  "explain_vi": [
+   "Bố cục: lý do viết → chi tiết vấn đề → điều mình muốn → lời kết lịch sự. I am writing to complain about … / I would be grateful if you could … / I look forward to hearing from you.",
+   "Yêu cầu lịch sự: I would be grateful if you could + nguyên mẫu (tôi rất biết ơn nếu …). I would appreciate it if you could … Could you please …?",
+   "Từ trang trọng thay từ thường: get → receive, ask for → request, give back → refund, tell → inform, fix → resolve, wrong → incorrect.",
+   "Viết đầy đủ, không rút gọn: I am, I would. Tránh từ cảm xúc; mô tả sự việc: The room was not cleaned for three days (không viết: The room was disgusting!).",
+   "Thư trả lời khiếu nại hay dùng bị động cho lịch sự, trung lập: Your complaint has been passed to the manager. A refund will be sent within seven days."
+  ],
+  "table": {
+   "head": ["informal", "formal"],
+   "rows": [
+    ["I want my money back.", "I would like to request a full refund."], ["Can you fix it?", "I would be grateful if you could resolve this matter."],
+    ["Write back soon.", "I look forward to hearing from you."], ["It was awful!", "It was not of an acceptable standard."], ["Tell me when …", "Please inform me when …"]
+   ]
+  },
+  "compare_vi": "Thư tiếng Việt trang trọng có \"Kính gửi\", \"Trân trọng\". Tiếng Anh: Dear Sir or Madam (không biết tên) → Yours faithfully; Dear Mr. Lee (biết tên) → Yours sincerely. (Đây là quy ước kiểu Anh; thư kiểu Mỹ thường kết bằng Sincerely cho cả hai trường hợp.) Lỗi hay gặp: \"I would be grateful if you can\" (đúng: could), \"I look forward to hear from you\" (đúng: hearing), và viết quá cảm xúc hoặc rút gọn (I'm, don't).",
+  "correct": ["I am writing to complain about the service I received.", "I would be grateful if you could refund the cost of the tour.", "I would appreciate it if you could reply within seven days.", "I look forward to hearing from you."],
+  "wrong": [
+   {"text": "I would be grateful if you can help me.", "fix": "I would be grateful if you could help me.", "why_vi": "would … if you could."},
+   {"text": "I look forward to hear from you.", "fix": "I look forward to hearing from you.", "why_vi": "look forward to + V-ing."},
+   {"text": "Dear Sir or Madam, … Yours sincerely,", "fix": "Dear Sir or Madam, … Yours faithfully,", "why_vi": "Không biết tên → Yours faithfully (kiểu Anh)."},
+   {"text": "I want you give me my money back!", "fix": "I would like to request a full refund.", "why_vi": "Trang trọng, không ra lệnh."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Lễ tân xử lý khiếu nại",
+  "lines": [
+   {"speaker": "Guest", "text": "Excuse me. I'd like to make a complaint. The air conditioning in room 305 has been faulty since we arrived.", "vi": "Xin lỗi. Tôi muốn khiếu nại. Điều hòa phòng 305 hỏng từ lúc chúng tôi đến."},
+   {"speaker": "Receptionist", "text": "I'm very sorry for the inconvenience. Did you report it yesterday?", "vi": "Tôi rất xin lỗi vì sự bất tiện. Hôm qua anh có báo không?"},
+   {"speaker": "Guest", "text": "Yes, twice. Nobody came. I think that's unacceptable.", "vi": "Có, hai lần. Không ai đến. Tôi nghĩ thế là không thể chấp nhận."},
+   {"speaker": "Receptionist", "text": "You're absolutely right. I'll ask the manager to investigate. In the meantime, we can move you to a room with a sea view.", "vi": "Anh hoàn toàn đúng. Tôi sẽ nhờ quản lý xem xét. Trong lúc đó, chúng tôi có thể chuyển anh sang phòng nhìn ra biển."},
+   {"speaker": "Guest", "text": "Thank you. That would be great.", "vi": "Cảm ơn. Thế thì tốt quá."}
+  ],
+  "questions": [
+   {"q_vi": "What is the problem?", "options": ["The air conditioning is faulty.", "The room is dirty.", "The shower is broken."], "answer": 0},
+   {"q_vi": "How many times did the guest report it?", "options": ["twice", "once", "never"], "answer": 0},
+   {"q_vi": "What does the receptionist offer?", "options": ["a room with a sea view", "a refund", "a free dinner"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư khiếu nại mẫu",
+  "text": "Dear Sir or Madam,\nI am writing to express my dissatisfaction with the Mekong Delta tour I took with your company on 12 March (booking reference MK3317).\nAccording to your website, the tour included a boat trip to a floating market and lunch at a local farm. However, the boat trip was cancelled without explanation, and the lunch was not of the standard described. In addition, our bus arrived ninety minutes late, which meant that we missed part of the programme.\nI would be grateful if you could refund the cost of the boat trip. I would also appreciate it if you could explain why we were not informed about the changes.\nI look forward to receiving your prompt reply.\nYours faithfully,\nLinh Nguyen",
+  "vi": "Kính gửi Quý công ty,\ntôi viết thư này để bày tỏ sự không hài lòng về tour đồng bằng sông Cửu Long tôi đi cùng công ty ngày 12 tháng 3 (mã đặt chỗ MK3317).\nTheo trang web, tour gồm chuyến thuyền đến chợ nổi và bữa trưa ở một trang trại địa phương. Tuy nhiên, chuyến thuyền bị hủy không lời giải thích, và bữa trưa không đạt tiêu chuẩn như mô tả. Thêm vào đó, xe đến muộn chín mươi phút khiến chúng tôi lỡ một phần chương trình.\nTôi rất biết ơn nếu Quý công ty hoàn lại tiền chuyến thuyền. Tôi cũng mong Quý công ty giải thích vì sao chúng tôi không được thông báo về các thay đổi.\nTôi mong sớm nhận được hồi âm.\nTrân trọng,\nNguyễn Linh",
+  "questions": [
+   {"q_vi": "What was cancelled?", "options": ["the boat trip", "the lunch", "the bus"], "answer": 0},
+   {"q_vi": "How late was the bus?", "options": ["ninety minutes", "nine minutes", "two hours"], "answer": 0},
+   {"q_vi": "What does Linh request?", "options": ["a refund for the boat trip", "a free tour", "a new bus"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I am writing to complain about the service.", "vi": "Tôi viết thư để khiếu nại về dịch vụ."},
+  {"text": "I would be grateful if you could refund the cost.", "vi": "Tôi rất biết ơn nếu được hoàn tiền."},
+  {"text": "We apologize for the inconvenience.", "vi": "Chúng tôi xin lỗi vì sự bất tiện."},
+  {"text": "I assure you that this will not happen again.", "vi": "Tôi cam đoan chuyện này sẽ không lặp lại."},
+  {"text": "I look forward to hearing from you.", "vi": "Tôi mong nhận được hồi âm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "My suitcase arrived damaged.", "vi": "Va li của tôi bị hư."},
+   {"answer": "Thank you for your prompt reply.", "vi": "Cảm ơn vì trả lời nhanh."},
+   {"answer": "The service was disappointing.", "vi": "Dịch vụ đáng thất vọng."},
+   {"answer": "We will investigate the matter.", "vi": "Chúng tôi sẽ xem xét vấn đề."},
+   {"answer": "I would like to speak to the manager.", "vi": "Tôi muốn gặp quản lý."}
+  ],
+  "gap": [
+   {"text": "I would be grateful if you ___ send me a refund.", "vi": "Tôi rất biết ơn nếu quý vị gửi tiền hoàn.", "options": ["could", "can", "will"], "answer": "could", "hint_vi": "would … if you could"},
+   {"text": "I look forward to ___ from you.", "vi": "Tôi mong nhận được hồi âm.", "options": ["hearing", "hear", "heard"], "answer": "hearing", "hint_vi": "look forward to + V-ing"},
+   {"text": "I am writing to ___ about my stay.", "vi": "Tôi viết để khiếu nại về kỳ lưu trú.", "options": ["complain", "complaint", "complaining"], "answer": "complain", "hint_vi": "to + động từ"},
+   {"text": "We apologize for any ___.", "vi": "Chúng tôi xin lỗi vì mọi bất tiện.", "options": ["inconvenience", "compensation", "reference"], "answer": "inconvenience", "hint_vi": "bất tiện"},
+   {"text": "Dear Sir or Madam, … Yours ___,", "vi": "Kính gửi (không biết tên) … Trân trọng,", "options": ["faithfully", "sincerely", "lovely"], "answer": "faithfully", "hint_vi": "không biết tên → faithfully (quy ước kiểu Anh)"},
+   {"text": "Your complaint ___ passed to the manager.", "vi": "Khiếu nại của quý vị đã được chuyển cho quản lý.", "options": ["has been", "has", "is being been"], "answer": "has been", "hint_vi": "bị động hiện tại hoàn thành"}
+  ],
+  "dictation": [
+   {"text": "I would like a refund.", "vi": "Tôi muốn được hoàn tiền."},
+   {"text": "This is unacceptable.", "vi": "Điều này không thể chấp nhận."},
+   {"text": "Thank you for your prompt reply.", "vi": "Cảm ơn vì trả lời nhanh."}
+  ],
+  "dialogue": {
+   "title_vi": "Trả lời khách phàn nàn qua điện thoại", "scene_vi": "Bà Scott gọi đến công ty du lịch: tour hôm qua bị đón muộn.",
+   "turns": [
+    {"speaker": "Mrs. Scott", "text": "Our pickup was an hour late yesterday. We missed the start of the tour.", "vi": "Hôm qua xe đón muộn một tiếng. Chúng tôi lỡ phần đầu tour."},
+    {"choose": [
+     {"text": "I'm very sorry to hear that, Mrs. Scott. Could I have your booking reference, please?", "ok": true, "why_vi": "Xin lỗi + hỏi thông tin lịch sự."},
+     {"text": "That's not our fault. Traffic is always bad.", "ok": false, "why_vi": "Đổ lỗi, thiếu chuyên nghiệp."}
+    ]},
+    {"speaker": "Mrs. Scott", "text": "It's HN2290. I'd like some compensation.", "vi": "HN2290. Tôi muốn được bồi thường."},
+    {"choose": [
+     {"text": "Thank you. I'll pass your complaint to our manager, and we'll contact you by tomorrow.", "ok": true, "why_vi": "Hứa cụ thể, có thời hạn."},
+     {"text": "Thank you. I would be grateful if you can wait.", "ok": false, "why_vi": "Sai cấu trúc (could) và không giải quyết gì."}
+    ]},
+    {"speaker": "Mrs. Scott", "text": "Fine. I hope it can be resolved quickly.", "vi": "Được. Tôi mong việc này được giải quyết nhanh."},
+    {"choose": [
+     {"text": "I assure you we will do our best. Thank you for your patience.", "ok": true, "why_vi": "assure + cảm ơn sự kiên nhẫn."},
+     {"text": "I assure you it never happens again never.", "ok": false, "why_vi": "Lặp never, sai thì."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "would", "be", "grateful", "if", "you", "can", "help."], "wrong": 6, "fix": "could", "why_vi": "would … if you could."},
+   {"words": ["I", "look", "forward", "to", "hear", "from", "you."], "wrong": 4, "fix": "hearing", "why_vi": "look forward to + V-ing."},
+   {"words": ["We", "apologize", "for", "the", "inconvenient."], "wrong": 4, "fix": "inconvenience.", "why_vi": "Cần danh từ: inconvenience."},
+   {"words": ["My", "suitcase", "arrived", "damage."], "wrong": 3, "fix": "damaged.", "why_vi": "Tính từ: damaged."}
+  ],
+  "aanthe": [
+   {"word": "inconvenience", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "unacceptable delay", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "faulty air conditioner", "answer": "a", "why_vi": "/f/ là phụ âm"},
+   {"word": "honest answer", "answer": "an", "why_vi": "h câm"},
+   {"word": "prompt reply", "answer": "a", "why_vi": "/p/ là phụ âm"},
+   {"word": "email of complaint", "answer": "an", "why_vi": "/i/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "I would appreciate it if you ___ reply soon.", "options": ["could", "can", "will"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Formal ending:", "options": ["I look forward to hearing from you.", "Write back soon!", "See ya!"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Formal version of \"I want my money back\":", "options": ["I would like to request a full refund.", "Give me my money!", "I want money back now."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Dear Mr. Lee, … ___", "options": ["Yours sincerely", "Yours faithfully", "Love"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct reply sentence:", "options": ["A refund will be sent within seven days.", "A refund will send within seven days.", "A refund sends within seven days."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"compensation\" nghĩa là gì?", "options": ["tiền bồi thường", "sự bất tiện", "tiêu chuẩn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"faulty\" nghĩa là gì?", "options": ["bị lỗi, hỏng", "nhanh chóng", "đáng thất vọng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"lời khiếu nại\"", "answer": ["complaint", "a complaint"]},
+  {"type": "type", "skill": "grammar", "q_vi": "I look forward to ___ (hear) from you.", "answer": ["hearing"]},
+  {"type": "listen", "skill": "listening", "audio": "The air conditioning in room 305 has been faulty since we arrived.", "q_vi": "Phòng nào bị hỏng điều hòa?", "options": ["305", "350", "503"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "In the meantime, we can move you to a room with a sea view.", "q_vi": "Lễ tân đề nghị gì?", "options": ["chuyển phòng nhìn ra biển", "hoàn tiền", "bữa tối miễn phí"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "I would be grateful if you could refund the cost of the boat trip.", "q_vi": "Is this a polite request?", "options": ["Yes.", "No, it's rude."], "answer": 0}
+ ]}
+}

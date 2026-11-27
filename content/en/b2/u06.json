@@ -1,0 +1,161 @@
+{
+ "id": "en-b2-u06", "level": "B2", "order": 6,
+ "title": "Being careful", "title_vi": "Nói thận trọng",
+ "can_do": ["I can express ideas carefully without sounding too certain.", "I can use hedging language: seem, appear, tend to, it is likely that, may, approximately.", "I can describe survey results cautiously."],
+ "can_do_vi": ["Tôi trình bày ý một cách thận trọng, không quá khẳng định.", "Tôi dùng ngôn ngữ rào đón: seem, appear, tend to, it is likely that, may, approximately.", "Tôi mô tả kết quả khảo sát một cách thận trọng."],
+ "vocab": [
+  {"verb": "seem", "s3": "seems", "past": "seemed", "vi": "có vẻ", "ex": "It seems that young people prefer online booking.", "exvi": "Có vẻ người trẻ thích đặt chỗ trực tuyến hơn."},
+  {"verb": "appear", "s3": "appears", "past": "appeared", "vi": "dường như; xuất hiện", "ex": "The problem appears to be getting worse.", "exvi": "Vấn đề dường như ngày càng tệ hơn."},
+  {"verb": "tend", "s3": "tends", "past": "tended", "vi": "có xu hướng (tend to)", "ex": "Tourists tend to visit the beach in summer.", "exvi": "Du khách có xu hướng đi biển vào mùa hè."},
+  {"verb": "indicate", "s3": "indicates", "past": "indicated", "vi": "cho thấy", "ex": "The results indicate that most guests were satisfied.", "exvi": "Kết quả cho thấy phần lớn khách hài lòng."},
+  {"verb": "assume", "s3": "assumes", "past": "assumed", "vi": "giả định, cho rằng", "ex": "We can assume that prices will rise.", "exvi": "Có thể cho rằng giá sẽ tăng."},
+  {"noun": "tendency", "art": "a", "pl": "tendencies", "ps": "z", "vi": "xu hướng", "ex": "There is a tendency to book trips at the last minute.", "exvi": "Có xu hướng đặt chuyến đi vào phút chót."},
+  {"noun": "survey", "art": "a", "pl": "surveys", "ps": "z", "vi": "cuộc khảo sát", "ex": "We did a survey of two hundred students.", "exvi": "Chúng tôi khảo sát hai trăm sinh viên."},
+  {"noun": "majority", "art": "a", "pl": "majorities", "ps": "z", "vi": "đa số", "ex": "The majority of guests came from Asia.", "exvi": "Đa số khách đến từ châu Á."},
+  {"noun": "minority", "art": "a", "pl": "minorities", "ps": "z", "vi": "thiểu số", "ex": "Only a small minority complained.", "exvi": "Chỉ một số ít phàn nàn."},
+  {"noun": "data", "nopl": true, "vi": "dữ liệu", "ex": "The data suggests a small increase.", "exvi": "Dữ liệu gợi ý mức tăng nhỏ."},
+  {"word": "likely", "pos": "adj", "vi": "có khả năng", "ex": "It is likely that the tour will be full.", "exvi": "Có khả năng tour sẽ kín chỗ."},
+  {"word": "unlikely", "pos": "adj", "vi": "không chắc xảy ra", "ex": "It's unlikely to rain tomorrow.", "exvi": "Ngày mai khó có khả năng mưa."},
+  {"word": "possibly", "pos": "adv", "vi": "có thể", "ex": "This is possibly the best pho in town.", "exvi": "Đây có thể là quán phở ngon nhất phố."},
+  {"word": "approximately", "pos": "adv", "vi": "xấp xỉ, khoảng", "ex": "Approximately half of the students work part-time.", "exvi": "Khoảng một nửa sinh viên làm thêm."},
+  {"word": "relatively", "pos": "adv", "vi": "tương đối", "ex": "The hotel is relatively cheap.", "exvi": "Khách sạn tương đối rẻ."},
+  {"word": "slightly", "pos": "adv", "vi": "hơi, một chút", "ex": "Prices increased slightly last year.", "exvi": "Năm ngoái giá tăng nhẹ."}
+ ],
+ "grammar": {
+  "id": "en-g-hedging",
+  "title": "Hedging: sounding careful",
+  "title_vi": "Rào đón: nói thận trọng",
+  "explain": [
+   "In academic writing, reports and polite conversation, we often avoid sounding 100% certain. This is called hedging.",
+   "Verbs: seem / appear (+ to-infinitive or that-clause): It seems that… / Prices appear to be rising. tend to = usually: People tend to eat late in the south.",
+   "Modals: may, might, could: This may be the reason. It could take longer.",
+   "Adjective phrases: It is likely / unlikely that … / X is likely to … : The bus is likely to be late.",
+   "Adverbs: possibly, probably, approximately, relatively, slightly, generally. Approximately 60% of guests …",
+   "Quantity words instead of all / none: the majority of, many, some, a small minority. The majority of students agreed. (not: All students agreed.)"
+  ],
+  "explain_vi": [
+   "Trong văn học thuật, báo cáo và hội thoại lịch sự, người ta tránh nói chắc 100%. Gọi là rào đón (hedging).",
+   "Động từ: seem / appear (+ to + V hoặc that…): It seems that … (có vẻ …). tend to = thường có xu hướng.",
+   "Modal: may, might, could: This may be the reason (đây có thể là lý do).",
+   "Cụm tính từ: It is likely / unlikely that … / X is likely to … (có khả năng …).",
+   "Trạng từ: possibly, probably, approximately (khoảng), relatively (tương đối), slightly (hơi), generally (nhìn chung).",
+   "Dùng từ chỉ lượng thay vì all / none: the majority of (đa số), many, some, a small minority (một số ít)."
+  ],
+  "table": {
+   "head": ["too certain", "hedged"],
+   "rows": [
+    ["Students prefer apps.", "Students seem to prefer apps."], ["This is the reason.", "This may be the reason."],
+    ["All guests were happy.", "The majority of guests appeared to be satisfied."], ["Prices will rise.", "Prices are likely to rise slightly."], ["60% of people …", "Approximately 60% of people …"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"có vẻ\", \"dường như\", \"có lẽ\", \"khoảng\", \"phần lớn\". Bài thi viết B2/IELTS đánh giá cao việc rào đón khi đưa nhận định. Lỗi hay gặp: \"It seems to that…\" (chọn seems to + V hoặc seems that), \"likely\" dùng như trạng từ (He will likely… vẫn gặp trong Anh–Mỹ, nhưng an toàn hơn là He is likely to…), và \"the majority of student\" (phải students).",
+  "correct": ["It seems that most students prefer studying online.", "Prices are likely to rise slightly next year.", "The majority of guests appeared to be satisfied.", "This may be one of the reasons for the decline."],
+  "wrong": [
+   {"text": "It seems to that people are happier.", "fix": "It seems that people are happier.", "why_vi": "seems that + mệnh đề (bỏ to)."},
+   {"text": "Tourists are tend to visit in summer.", "fix": "Tourists tend to visit in summer.", "why_vi": "tend là động từ, không cần are."},
+   {"text": "The majority of student agreed.", "fix": "The majority of students agreed.", "why_vi": "of + danh từ số nhiều."},
+   {"text": "It is likely the bus to be late.", "fix": "The bus is likely to be late.", "why_vi": "X is likely to … hoặc It is likely that …"}
+  ]
+ },
+ "listening": {
+  "title_vi": "Trình bày kết quả khảo sát (số liệu ví dụ)",
+  "lines": [
+   {"speaker": "Student", "text": "These are the results of our class survey. Please note that the numbers are only from our group.", "vi": "Đây là kết quả khảo sát của lớp. Lưu ý số liệu chỉ từ nhóm chúng tôi."},
+   {"speaker": "Student", "text": "Approximately seventy percent of students said they use social media to plan trips.", "vi": "Khoảng bảy mươi phần trăm sinh viên nói họ dùng mạng xã hội để lên kế hoạch du lịch."},
+   {"speaker": "Student", "text": "It seems that younger students tend to travel with friends, whereas older students prefer traveling alone.", "vi": "Có vẻ sinh viên trẻ hơn thường đi cùng bạn, còn sinh viên lớn hơn thích đi một mình."},
+   {"speaker": "Student", "text": "Only a small minority book through travel agencies. This may be because online prices are slightly lower.", "vi": "Chỉ một số ít đặt qua đại lý du lịch. Có thể vì giá trực tuyến hơi thấp hơn."}
+  ],
+  "questions": [
+   {"q_vi": "How many students use social media to plan trips?", "options": ["approximately seventy percent", "all of them", "a small minority"], "answer": 0},
+   {"q_vi": "Who tends to travel with friends?", "options": ["younger students", "older students", "teachers"], "answer": 0},
+   {"q_vi": "What may be the reason for not using travel agencies?", "options": ["Online prices are slightly lower.", "Agencies are closed.", "Students don't like travel."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Đoạn báo cáo học thuật ngắn",
+  "text": "Does tourism help local communities?\nTourism appears to bring clear economic benefits to many small towns. Data from several regions indicates that local incomes tend to rise when visitor numbers increase. However, it is unlikely that all residents benefit equally. Hotel owners and restaurant staff are likely to gain the most, whereas farmers may see relatively few changes. There also seems to be a tendency for rents to go up in popular areas, which could make life more difficult for some families. It can therefore be assumed that tourism needs careful planning if it is to help the majority of local people.",
+  "vi": "Du lịch có giúp cộng đồng địa phương?\nDu lịch dường như mang lại lợi ích kinh tế rõ ràng cho nhiều thị trấn nhỏ. Dữ liệu từ nhiều vùng cho thấy thu nhập địa phương có xu hướng tăng khi lượng khách tăng. Tuy nhiên, khó có chuyện mọi cư dân được hưởng lợi như nhau. Chủ khách sạn và nhân viên nhà hàng có khả năng được lợi nhiều nhất, trong khi nông dân có thể thấy tương đối ít thay đổi. Cũng có vẻ có xu hướng giá thuê nhà tăng ở khu nổi tiếng, có thể khiến cuộc sống một số gia đình khó khăn hơn. Vì vậy có thể cho rằng du lịch cần được quy hoạch cẩn thận nếu muốn giúp phần lớn người dân.",
+  "questions": [
+   {"q_vi": "What does the data indicate?", "options": ["Local incomes tend to rise with more visitors.", "All residents benefit equally.", "Tourism has no effect."], "answer": 0},
+   {"q_vi": "Who is likely to gain the most?", "options": ["hotel owners and restaurant staff", "farmers", "students"], "answer": 0},
+   {"q_vi": "What tendency is mentioned?", "options": ["Rents go up in popular areas.", "Prices go down.", "Fewer tourists come."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "It seems that most students prefer online classes.", "vi": "Có vẻ đa số sinh viên thích học trực tuyến."},
+  {"text": "Prices are likely to rise slightly.", "vi": "Giá có khả năng tăng nhẹ."},
+  {"text": "Tourists tend to visit in summer.", "vi": "Du khách thường đến vào mùa hè."},
+  {"text": "This may be one of the reasons.", "vi": "Đây có thể là một trong các lý do."},
+  {"text": "Approximately half of the guests were from Europe.", "vi": "Khoảng một nửa khách đến từ châu Âu."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "It seems that he is right.", "vi": "Có vẻ anh ấy đúng."},
+   {"answer": "People tend to eat late here.", "vi": "Người ở đây thường ăn muộn."},
+   {"answer": "The data indicates a small increase.", "vi": "Dữ liệu cho thấy mức tăng nhỏ."},
+   {"answer": "It is unlikely to rain.", "vi": "Khó có khả năng mưa."},
+   {"answer": "The hotel is relatively quiet.", "vi": "Khách sạn tương đối yên tĩnh."}
+  ],
+  "gap": [
+   {"text": "Prices appear ___ rising.", "vi": "Giá dường như đang tăng.", "options": ["to be", "that", "being"], "answer": "to be", "hint_vi": "appear + to + V"},
+   {"text": "Young people ___ to use apps for booking.", "vi": "Người trẻ thường dùng ứng dụng để đặt chỗ.", "options": ["tend", "are tend", "tending"], "answer": "tend", "hint_vi": "tend to + V"},
+   {"text": "It is ___ that the museum will open on time.", "vi": "Có khả năng bảo tàng mở cửa đúng giờ.", "options": ["likely", "likelihood", "like"], "answer": "likely", "hint_vi": "It is likely that"},
+   {"text": "The ___ of guests were satisfied.", "vi": "Đa số khách hài lòng.", "options": ["majority", "minority", "tendency"], "answer": "majority", "hint_vi": "đa số → the majority"},
+   {"text": "___ 40% of visitors come from abroad.", "vi": "Khoảng 40% khách đến từ nước ngoài.", "options": ["Approximately", "Slightly", "Relatively"], "answer": "Approximately", "hint_vi": "khoảng → approximately"},
+   {"text": "Sales increased ___ last month.", "vi": "Tháng trước doanh số tăng nhẹ.", "options": ["slightly", "slight", "likely"], "answer": "slightly", "hint_vi": "bổ nghĩa động từ → trạng từ"}
+  ],
+  "dictation": [
+   {"text": "It seems that he is tired.", "vi": "Có vẻ anh ấy mệt."},
+   {"text": "Prices may rise.", "vi": "Giá có thể tăng."},
+   {"text": "The majority agreed.", "vi": "Đa số đồng ý."}
+  ],
+  "dialogue": {
+   "title_vi": "Góp ý bài viết học thuật", "scene_vi": "Thầy Harris sửa bài luận của mày: câu nào quá khẳng định.",
+   "turns": [
+    {"speaker": "Mr. Harris", "text": "You wrote: \"All tourists hate crowded beaches.\" That's too strong.", "vi": "Em viết: \"Mọi du khách ghét bãi biển đông.\" Câu đó quá mạnh."},
+    {"choose": [
+     {"text": "Then maybe: \"Many tourists seem to prefer quieter beaches.\"", "ok": true, "why_vi": "Many + seem to: rào đón hợp lý."},
+     {"text": "Then maybe: \"All tourists seem that hate crowded beaches.\"", "ok": false, "why_vi": "Sai cấu trúc seem và vẫn dùng All."}
+    ]},
+    {"speaker": "Mr. Harris", "text": "Better. And \"Prices will go up next year\"?", "vi": "Tốt hơn. Còn \"Năm sau giá sẽ tăng\"?"},
+    {"choose": [
+     {"text": "Prices are likely to go up slightly next year.", "ok": true, "why_vi": "is likely to + slightly."},
+     {"text": "Prices are likely go up next year.", "ok": false, "why_vi": "Thiếu to: likely to go up."}
+    ]},
+    {"speaker": "Mr. Harris", "text": "Good. Last: \"This is the reason.\"", "vi": "Tốt. Câu cuối: \"Đây là lý do.\""},
+    {"choose": [
+     {"text": "This may be one of the main reasons.", "ok": true, "why_vi": "may + one of: thận trọng."},
+     {"text": "This must is one of the reasons.", "ok": false, "why_vi": "Sau modal là nguyên mẫu, và must quá chắc."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Tourists", "are", "tend", "to", "visit", "in", "summer."], "wrong": 1, "fix": "–", "why_vi": "Bỏ are (gõ –): tend là động từ."},
+   {"words": ["The", "majority", "of", "student", "agreed."], "wrong": 3, "fix": "students", "why_vi": "of + danh từ số nhiều."},
+   {"words": ["Prices", "appear", "to", "rising."], "wrong": 3, "fix": "rise.", "why_vi": "appear to + nguyên mẫu."},
+   {"words": ["Sales", "increased", "slight", "last", "year."], "wrong": 2, "fix": "slightly", "why_vi": "Bổ nghĩa động từ → trạng từ."}
+  ],
+  "aanthe": [
+   {"word": "survey", "answer": "a", "why_vi": "/s/ là phụ âm"},
+   {"word": "unlikely result", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "slight increase", "answer": "a", "why_vi": "/s/ là phụ âm"},
+   {"word": "obvious tendency", "answer": "an", "why_vi": "/ɑ/ là nguyên âm"},
+   {"word": "huge majority", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "online survey", "answer": "an", "why_vi": "/ɔ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Most hedged (thận trọng nhất):", "options": ["It seems that the plan may work.", "The plan will work.", "The plan definitely works."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He appears ___ tired.", "options": ["to be", "be", "that is"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The train is ___ to be late.", "options": ["likely", "probably", "possible"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["People tend to sleep less in summer.", "People are tend to sleep less in summer.", "People tend sleeping less in summer."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Instead of \"All students\", a careful writer says:", "options": ["The majority of students", "Every students", "Totally students"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"approximately\" nghĩa là gì?", "options": ["khoảng, xấp xỉ", "chính xác", "hiếm khi"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"indicate\" nghĩa là gì?", "options": ["cho thấy", "giả định", "có xu hướng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"cuộc khảo sát\"", "answer": ["survey", "a survey"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thiểu số\"", "answer": ["minority", "a minority"]},
+  {"type": "listen", "skill": "listening", "audio": "Approximately seventy percent of students said they use social media to plan trips.", "q_vi": "Bao nhiêu sinh viên dùng mạng xã hội?", "options": ["khoảng 70%", "tất cả", "khoảng 17%"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Only a small minority book through travel agencies.", "q_vi": "Bao nhiêu người đặt qua đại lý?", "options": ["chỉ một số ít", "đa số", "không ai"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "It is unlikely that all residents benefit equally.", "q_vi": "Does everyone benefit equally?", "options": ["Probably not.", "Yes, certainly."], "answer": 0}
+ ]}
+}

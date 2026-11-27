@@ -1,0 +1,901 @@
+{
+ "id": "de-b2-u01",
+ "course": "de",
+ "level": "B2",
+ "order": 1,
+ "title": "Hätte, wäre…",
+ "title_vi": "Giá như…",
+ "can_do_vi": [
+  "Tôi nói được về cơ hội đã lỡ và lỗi lầm trong quá khứ.",
+  "Tôi diễn đạt điều kiện không có thật trong quá khứ với hätte / wäre + Partizip II.",
+  "Tôi trách ai đó một cách lịch sự và phản hồi khi bị trách."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u01-v01",
+   "lemma": "Gelegenheit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Gelegenheiten",
+   "meaning_vi": "dịp, cơ hội",
+   "examples": [
+    {
+     "de": "Ich hätte die Gelegenheit nutzen sollen.",
+     "vi": "Lẽ ra tôi nên tận dụng cơ hội đó."
+    }
+   ],
+   "rule": "heit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v02",
+   "lemma": "Vorwurf",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Vorwürfe",
+   "meaning_vi": "lời trách móc",
+   "examples": [
+    {
+     "de": "Ich mache dir keinen Vorwurf.",
+     "vi": "Tớ không trách cậu đâu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v03",
+   "lemma": "Missverständnis",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Missverständnisse",
+   "meaning_vi": "sự hiểu lầm",
+   "examples": [
+    {
+     "de": "Das war nur ein Missverständnis.",
+     "vi": "Đó chỉ là một sự hiểu lầm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v04",
+   "lemma": "Zufall",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zufälle",
+   "meaning_vi": "sự tình cờ",
+   "examples": [
+    {
+     "de": "Durch Zufall habe ich meinen alten Lehrer getroffen.",
+     "vi": "Tình cờ tôi gặp lại thầy giáo cũ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v05",
+   "lemma": "Glück",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "may mắn; hạnh phúc",
+   "examples": [
+    {
+     "de": "Wir hatten Glück, dass der Zug Verspätung hatte.",
+     "vi": "Chúng tôi may là tàu bị trễ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v06",
+   "lemma": "Pech",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "sự xui xẻo",
+   "examples": [
+    {
+     "de": "So ein Pech! Der Flug ist schon weg.",
+     "vi": "Xui thật! Chuyến bay đi mất rồi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v07",
+   "lemma": "Absicht",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Absichten",
+   "meaning_vi": "ý định, chủ ý",
+   "examples": [
+    {
+     "de": "Das habe ich nicht mit Absicht gemacht.",
+     "vi": "Tôi không cố ý làm thế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v08",
+   "lemma": "Ausrede",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ausreden",
+   "meaning_vi": "lời bào chữa, cớ",
+   "examples": [
+    {
+     "de": "Das ist doch nur eine Ausrede!",
+     "vi": "Đó chỉ là cái cớ thôi!"
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v09",
+   "lemma": "bereuen",
+   "pos": "verb",
+   "praesens_3sg": "bereut",
+   "perfekt": "hat bereut",
+   "meaning_vi": "hối hận",
+   "examples": [
+    {
+     "de": "Ich bereue, dass ich nicht mitgekommen bin.",
+     "vi": "Tôi hối hận vì đã không đi cùng."
+    }
+   ],
+   "forms": [
+    "bereue"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v10",
+   "lemma": "ändern",
+   "pos": "verb",
+   "praesens_3sg": "ändert",
+   "perfekt": "hat geändert",
+   "meaning_vi": "thay đổi (cái gì)",
+   "examples": [
+    {
+     "de": "Das hätte nichts geändert.",
+     "vi": "Điều đó cũng chẳng thay đổi được gì."
+    }
+   ],
+   "forms": [
+    "geändert"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v11",
+   "lemma": "aufpassen",
+   "pos": "verb",
+   "praesens_3sg": "passt auf",
+   "perfekt": "hat aufgepasst",
+   "separable": true,
+   "meaning_vi": "chú ý, cẩn thận",
+   "examples": [
+    {
+     "de": "Wenn ich besser aufgepasst hätte, wäre das nicht passiert.",
+     "vi": "Nếu tôi chú ý hơn thì chuyện đó đã không xảy ra."
+    }
+   ],
+   "forms": [
+    "aufgepasst"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v12",
+   "lemma": "verzichten",
+   "pos": "verb",
+   "praesens_3sg": "verzichtet",
+   "perfekt": "hat verzichtet",
+   "meaning_vi": "từ bỏ, nhịn (verzichten auf + Akk)",
+   "examples": [
+    {
+     "de": "Ich hätte auf den Nachtisch verzichten sollen.",
+     "vi": "Lẽ ra tôi nên nhịn món tráng miệng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v13",
+   "lemma": "überreden",
+   "pos": "verb",
+   "praesens_3sg": "überredet",
+   "perfekt": "hat überredet",
+   "meaning_vi": "thuyết phục, dụ (ai làm gì)",
+   "examples": [
+    {
+     "de": "Meine Freundin hat mich überredet mitzukommen.",
+     "vi": "Bạn tôi thuyết phục tôi đi cùng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v14",
+   "lemma": "rechtzeitig",
+   "pos": "adj",
+   "meaning_vi": "kịp lúc, đúng lúc",
+   "examples": [
+    {
+     "de": "Wären wir rechtzeitig losgefahren, hätten wir den Zug erreicht.",
+     "vi": "Nếu xuất phát kịp lúc, chúng tôi đã kịp tàu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v15",
+   "lemma": "leichtsinnig",
+   "pos": "adj",
+   "meaning_vi": "khinh suất, bất cẩn",
+   "examples": [
+    {
+     "de": "Es war leichtsinnig, ohne Versicherung zu reisen.",
+     "vi": "Đi du lịch không có bảo hiểm là khinh suất."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u01-v16",
+   "lemma": "beinahe",
+   "pos": "adv",
+   "meaning_vi": "suýt nữa",
+   "examples": [
+    {
+     "de": "Ich hätte beinahe meinen Pass vergessen.",
+     "vi": "Tôi suýt quên hộ chiếu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann über verpasste Gelegenheiten und Fehler in der Vergangenheit sprechen.",
+  "Ich kann irreale Bedingungen in der Vergangenheit mit hätte / wäre + Partizip II ausdrücken.",
+  "Ich kann jemandem einen höflichen Vorwurf machen und auf einen Vorwurf reagieren."
+ ],
+ "grammar": {
+  "id": "de-g-konjunktiv-2-vergangenheit",
+  "title": "Konjunktiv II der Vergangenheit",
+  "title_vi": "Konjunktiv II quá khứ (giá như đã…)",
+  "explain": [
+   "Mit dem Konjunktiv II der Vergangenheit spricht man über Dinge, die nicht passiert sind: verpasste Chancen, Fehler, Vorwürfe.",
+   "Bildung: hätte oder wäre + Partizip II. Verben mit Perfekt-haben nehmen hätte, Verben mit Perfekt-sein nehmen wäre: Ich hätte angerufen. Wir wären gekommen.",
+   "Irreale Bedingung: Wenn ich das gewusst hätte, wäre ich früher gekommen. Ohne wenn steht das Verb am Anfang: Hätte ich das gewusst, wäre ich früher gekommen.",
+   "Mit Modalverb: hätte + Infinitiv + Modalverb im Infinitiv. Ich hätte früher losfahren sollen. Du hättest mich anrufen können.",
+   "Irrealer Wunsch: Wenn ich doch mehr gelernt hätte! / Hätte ich nur mehr gelernt!"
+  ],
+  "explain_vi": [
+   "Konjunktiv II quá khứ dùng cho những việc đã KHÔNG xảy ra: cơ hội lỡ, lỗi lầm, lời trách.",
+   "Cách tạo: hätte hoặc wäre + Partizip II. Động từ Perfekt đi với haben → hätte; đi với sein → wäre: Ich hätte angerufen (lẽ ra tôi đã gọi). Wir wären gekommen (lẽ ra chúng tôi đã đến).",
+   "Điều kiện không có thật: Wenn ich das gewusst hätte, wäre ich früher gekommen. Bỏ wenn thì đưa động từ lên đầu: Hätte ich das gewusst, …",
+   "Với động từ khuyết thiếu: hätte + nguyên mẫu + modal nguyên mẫu. Ich hätte früher losfahren sollen (lẽ ra tôi nên đi sớm hơn).",
+   "Ước gì đã…: Wenn ich doch mehr gelernt hätte! / Hätte ich nur mehr gelernt!"
+  ],
+  "table": {
+   "head": [
+    "Perfekt",
+    "Konjunktiv II Vergangenheit",
+    "Bedeutung"
+   ],
+   "rows": [
+    [
+     "ich habe gelernt",
+     "ich hätte gelernt",
+     "lẽ ra tôi đã học"
+    ],
+    [
+     "wir sind gefahren",
+     "wir wären gefahren",
+     "lẽ ra chúng tôi đã đi"
+    ],
+    [
+     "ich musste gehen",
+     "ich hätte gehen müssen",
+     "lẽ ra tôi phải đi"
+    ],
+    [
+     "du konntest fragen",
+     "du hättest fragen können",
+     "lẽ ra cậu đã có thể hỏi"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"lẽ ra\", \"giá mà\", \"nếu… thì đã…\" và động từ không đổi. Tiếng Đức phải đổi cả hai vế sang hätte/wäre + Partizip II. Lỗi hay gặp: dùng würde cho quá khứ (\"Ich würde gekommen\" – sai), chọn nhầm hätte/wäre (theo Perfekt: ich bin gekommen → ich wäre gekommen), và viết \"hätte sollen losfahren\" thay vì \"hätte losfahren sollen\".",
+  "correct": [
+   "Wenn ich das gewusst hätte, wäre ich gekommen.",
+   "Hätten wir früher gebucht, wäre es billiger gewesen.",
+   "Du hättest mich anrufen können.",
+   "Ich hätte besser aufpassen sollen."
+  ],
+  "wrong": [
+   {
+    "text": "Wenn ich Zeit hätte gehabt, …",
+    "fix": "Wenn ich Zeit gehabt hätte, …",
+    "why_vi": "Trong câu phụ: Partizip II trước, hätte ở cuối."
+   },
+   {
+    "text": "Ich hätte früher gekommen.",
+    "fix": "Ich wäre früher gekommen.",
+    "why_vi": "kommen → Perfekt với sein → wäre."
+   },
+   {
+    "text": "Ich würde das gewusst.",
+    "fix": "Ich hätte das gewusst.",
+    "why_vi": "Quá khứ không dùng würde + Partizip."
+   },
+   {
+    "text": "Du hättest mich anrufen gekonnt.",
+    "fix": "Du hättest mich anrufen können.",
+    "why_vi": "Với modal: dùng hai nguyên mẫu (anrufen können)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Lỡ chuyến tàu đêm",
+  "lines": [
+   {
+    "speaker": "Minh",
+    "text": "So ein Pech! Der Nachtzug nach Sa Pa ist gerade abgefahren.",
+    "vi": "Xui thật! Tàu đêm đi Sa Pa vừa chạy mất."
+   },
+   {
+    "speaker": "Jana",
+    "text": "Wären wir nur zehn Minuten früher losgefahren!",
+    "vi": "Giá mà mình đi sớm hơn mười phút!"
+   },
+   {
+    "speaker": "Minh",
+    "text": "Ich mache dir keinen Vorwurf, aber du hättest nicht so lange im Café bleiben sollen.",
+    "vi": "Tớ không trách cậu, nhưng lẽ ra cậu không nên ngồi quán cà phê lâu thế."
+   },
+   {
+    "speaker": "Jana",
+    "text": "Und du hättest auf die Uhr schauen können! Na gut, das ändert jetzt nichts.",
+    "vi": "Còn cậu thì lẽ ra có thể xem đồng hồ chứ! Thôi được, giờ nói cũng chẳng thay đổi gì."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Stimmt. Ich frage am Schalter, ob es morgen früh einen Bus gibt.",
+    "vi": "Đúng. Tớ ra quầy hỏi xem sáng mai có xe buýt không."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was ist passiert?",
+    "options": [
+     "Sie haben den Zug verpasst.",
+     "Der Zug ist ausgefallen.",
+     "Das Café war geschlossen."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hätte Jana nicht tun sollen?",
+    "options": [
+     "so lange im Café bleiben",
+     "Tickets kaufen",
+     "mit Minh reisen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was macht Minh jetzt?",
+    "options": [
+     "Er fragt nach einem Bus.",
+     "Er kauft ein Flugticket.",
+     "Er geht ins Hotel zurück."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Lá thư gửi chính mình",
+  "text": "Liebes junges Ich,\nwenn ich dir heute einen Rat geben könnte, wäre es dieser: Nutze jede Gelegenheit, Sprachen zu lernen. Ich hätte schon in der Schule mit Deutsch anfangen können, aber ich hatte immer eine Ausrede. Hätte ich damals mehr geübt, wäre mir das Studium in Wien viel leichter gefallen. Ich bereue aber nicht alles. Durch Zufall habe ich in einem Sprachcafé meine beste Freundin kennengelernt. Wäre ich an diesem Abend zu Hause geblieben, hätte ich sie nie getroffen. Also: Sei nicht so streng mit dir!\nDein älteres Ich",
+  "vi": "Gửi tôi của ngày trẻ,\nnếu hôm nay tôi có thể cho bạn một lời khuyên thì đó là: hãy tận dụng mọi cơ hội học ngoại ngữ. Lẽ ra tôi đã có thể bắt đầu học tiếng Đức từ hồi đi học, nhưng tôi luôn có cớ. Giá hồi đó tôi luyện nhiều hơn thì việc học đại học ở Vienna đã dễ hơn nhiều. Nhưng tôi không hối hận mọi thứ. Tình cờ, ở một quán cà phê ngôn ngữ, tôi quen người bạn thân nhất. Nếu tối hôm đó tôi ở nhà thì đã không bao giờ gặp cô ấy. Vậy nên: đừng khắt khe với bản thân quá!\nTôi của tương lai",
+  "questions": [
+   {
+    "q_vi": "Was hätte die Person früher tun können?",
+    "options": [
+     "in der Schule Deutsch lernen",
+     "in Wien arbeiten",
+     "ein Café eröffnen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo hat sie ihre beste Freundin kennengelernt?",
+    "options": [
+     "in einem Sprachcafé",
+     "an der Universität",
+     "in der Schule"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was wäre passiert, wenn sie zu Hause geblieben wäre?",
+    "options": [
+     "Sie hätte die Freundin nie getroffen.",
+     "Sie hätte mehr gelernt.",
+     "Sie wäre nach Wien gefahren."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+    "vi": "Nếu biết thế thì tôi đã đến."
+   },
+   {
+    "text": "Ich hätte früher losfahren sollen.",
+    "vi": "Lẽ ra tôi nên đi sớm hơn."
+   },
+   {
+    "text": "Du hättest mich anrufen können.",
+    "vi": "Lẽ ra cậu đã có thể gọi cho tớ."
+   },
+   {
+    "text": "Das war nur ein Missverständnis.",
+    "vi": "Đó chỉ là một sự hiểu lầm."
+   },
+   {
+    "text": "Ich hätte beinahe meinen Pass vergessen.",
+    "vi": "Tôi suýt quên hộ chiếu."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich hätte mehr lernen sollen.",
+    "vi": "Lẽ ra tôi nên học nhiều hơn."
+   },
+   {
+    "answer": "Wir wären gern gekommen.",
+    "vi": "Lẽ ra chúng tôi rất muốn đến."
+   },
+   {
+    "answer": "Hätte ich nur besser aufgepasst!",
+    "vi": "Giá mà tôi chú ý hơn!"
+   },
+   {
+    "answer": "Das hätte nichts geändert.",
+    "vi": "Điều đó cũng chẳng thay đổi gì."
+   },
+   {
+    "answer": "Du hättest mich fragen können.",
+    "vi": "Lẽ ra cậu có thể hỏi tớ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wenn ich Zeit gehabt ___, hätte ich dir geholfen.",
+    "vi": "Nếu có thời gian, tôi đã giúp cậu.",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "answer": "hätte",
+    "hint_vi": "haben → Perfekt với haben → hätte"
+   },
+   {
+    "text": "Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",
+    "vi": "Nếu đi sớm hơn, chúng tôi đã kịp tàu.",
+    "options": [
+     "wären",
+     "hätten",
+     "würden"
+    ],
+    "answer": "wären",
+    "hint_vi": "losfahren → sein → wären"
+   },
+   {
+    "text": "Ich hätte früher anrufen ___.",
+    "vi": "Lẽ ra tôi nên gọi sớm hơn.",
+    "options": [
+     "sollen",
+     "gesollt",
+     "soll"
+    ],
+    "answer": "sollen",
+    "hint_vi": "hätte + nguyên mẫu + modal nguyên mẫu"
+   },
+   {
+    "text": "Ohne dich ___ ich den Weg nie gefunden.",
+    "vi": "Không có cậu, tớ đã không bao giờ tìm ra đường.",
+    "options": [
+     "hätte",
+     "wäre",
+     "habe"
+    ],
+    "answer": "hätte",
+    "hint_vi": "finden → haben → hätte"
+   },
+   {
+    "text": "Ich habe das nicht mit ___ gemacht.",
+    "vi": "Tôi không cố ý làm thế.",
+    "options": [
+     "Absicht",
+     "Zufall",
+     "Glück"
+    ],
+    "answer": "Absicht",
+    "hint_vi": "cố ý → mit Absicht"
+   },
+   {
+    "text": "Ich ___ beinahe den Bus verpasst.",
+    "vi": "Tôi suýt lỡ xe buýt.",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "answer": "hätte",
+    "hint_vi": "verpassen → haben → hätte"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich hätte früher kommen sollen.",
+    "vi": "Lẽ ra tôi nên đến sớm hơn."
+   },
+   {
+    "text": "So ein Pech!",
+    "vi": "Xui thật!"
+   },
+   {
+    "text": "Das war nur ein Zufall.",
+    "vi": "Đó chỉ là tình cờ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách trách vì không được báo trước",
+   "scene_vi": "Ông Krause đến bảo tàng thì bảo tàng đóng cửa; ông trách mày (hướng dẫn viên).",
+   "turns": [
+    {
+     "speaker": "Herr Krause",
+     "text": "Das Museum ist heute geschlossen! Das hätten Sie uns doch sagen können.",
+     "vi": "Hôm nay bảo tàng đóng cửa! Lẽ ra anh/chị có thể báo cho chúng tôi chứ."
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie haben recht. Ich hätte gestern auf der Website nachschauen sollen. Es tut mir leid.",
+       "ok": true,
+       "why_vi": "Nhận lỗi đúng cấu trúc hätte … nachschauen sollen."
+      },
+      {
+       "text": "Sie haben recht. Ich würde gestern nachgeschaut.",
+       "ok": false,
+       "why_vi": "Quá khứ: hätte … nachgeschaut, không dùng würde."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Und was machen wir jetzt?",
+     "vi": "Thế giờ chúng ta làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir besuchen heute die Pagode und kommen morgen früh zum Museum zurück.",
+       "ok": true,
+       "why_vi": "Đưa phương án thay thế cụ thể."
+      },
+      {
+       "text": "Wenn Sie früher gefragt hätten, wären wir gestern gekommen hätten.",
+       "ok": false,
+       "why_vi": "Đổ lỗi cho khách và câu sai (hai động từ cuối)."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Na gut. Das war wohl ein Missverständnis.",
+     "vi": "Thôi được. Chắc là hiểu lầm thôi."
+    },
+    {
+     "choose": [
+      {
+       "text": "Danke für Ihr Verständnis. Hätte ich das gewusst, hätte ich das Programm geändert.",
+       "ok": true,
+       "why_vi": "Hätte ich das gewusst, hätte ich … geändert: đúng."
+      },
+      {
+       "text": "Danke. Hätte ich das gewusst, ich hätte das Programm geändert.",
+       "ok": false,
+       "why_vi": "Sau vế điều kiện đứng đầu, động từ câu chính phải lên trước chủ ngữ."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "hätte",
+     "früher",
+     "gekommen."
+    ],
+    "wrong": 1,
+    "fix": "wäre",
+    "why_vi": "kommen → sein → wäre."
+   },
+   {
+    "words": [
+     "Wenn",
+     "ich",
+     "das",
+     "gewusst",
+     "wäre,",
+     "…"
+    ],
+    "wrong": 4,
+    "fix": "hätte,",
+    "why_vi": "wissen → haben → hätte."
+   },
+   {
+    "words": [
+     "Du",
+     "hättest",
+     "mich",
+     "fragen",
+     "gekonnt."
+    ],
+    "wrong": 4,
+    "fix": "können.",
+    "why_vi": "hätte + nguyên mẫu + können."
+   },
+   {
+    "words": [
+     "Ich",
+     "würde",
+     "das",
+     "nicht",
+     "gemacht."
+    ],
+    "wrong": 1,
+    "fix": "hätte",
+    "why_vi": "Quá khứ → hätte + Partizip II."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wenn ich mehr Geld gehabt ___, wäre ich mitgefahren.",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wir ___ gern gekommen, aber wir waren krank.",
+    "options": [
+     "wären",
+     "hätten",
+     "würden"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Ich hätte dich anrufen sollen.",
+     "Ich hätte dich sollen anrufen.",
+     "Ich hätte dich anrufen gesollt."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ ich das gewusst, hätte ich nichts gesagt.",
+    "options": [
+     "Hätte",
+     "Wäre",
+     "Würde"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Irrealer Wunsch:",
+    "options": [
+     "Wäre ich nur zu Hause geblieben!",
+     "Ich bleibe nur zu Hause!",
+     "Wenn ich zu Hause bleibe!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"bereuen\" bedeutet:",
+    "options": [
+     "hối hận",
+     "thuyết phục",
+     "từ bỏ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Ausrede\" bedeutet:",
+    "options": [
+     "lời bào chữa, cái cớ",
+     "lời trách",
+     "sự hiểu lầm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sự hiểu lầm\"",
+    "answer": [
+     "das Missverständnis"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ergänze: Ich ___ früher gekommen. (lẽ ra tôi đã đến sớm hơn)",
+    "answer": [
+     "wäre"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wären wir nur zehn Minuten früher losgefahren!",
+    "q_vi": "Jana ước điều gì?",
+    "options": [
+     "đi sớm hơn mười phút",
+     "ở lại quán lâu hơn",
+     "đi máy bay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich mache dir keinen Vorwurf.",
+    "q_vi": "Minh nói gì?",
+    "options": [
+     "Tớ không trách cậu.",
+     "Tớ rất giận cậu.",
+     "Tớ quên mất."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Wäre ich an diesem Abend zu Hause geblieben, hätte ich sie nie getroffen.",
+    "q_vi": "Ist sie an diesem Abend zu Hause geblieben?",
+    "options": [
+     "Nein.",
+     "Ja."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

@@ -49,7 +49,7 @@ export const en = {
   tts: (settings) => (settings?.accent === 'uk' ? 'en-GB' : 'en-US'),
   specialKeys: [],
   gradeOne,
-  extraGames: ['aanthe', 'minpairs', 'tenses'],
+  extraGames: ['aanthe', 'minpairs', 'tenses', 'collocations'],
   cheers: [
     ['Well done!', 'Làm tốt lắm!'],
     ['Keep going!', 'Cứ tiếp tục nhé!'],

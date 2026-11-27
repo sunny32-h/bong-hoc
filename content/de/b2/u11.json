@@ -1,0 +1,154 @@
+{
+ "id": "de-b2-u11", "level": "B2", "order": 11,
+ "title": "Stellung nehmen", "title_vi": "Nêu quan điểm",
+ "can_do": ["Ich kann in einem Forumsbeitrag meine Meinung zu einem gesellschaftlichen Thema äußern und begründen.", "Ich kann Argumente mit zwar … aber, nicht nur … sondern auch und zum einen … zum anderen verbinden.", "Ich kann ein Gegenargument nennen und eine Schlussfolgerung ziehen."],
+ "can_do_vi": ["Tôi viết bài diễn đàn nêu và lý giải quan điểm về một vấn đề xã hội.", "Tôi nối lập luận với zwar … aber, nicht nur … sondern auch, zum einen … zum anderen.", "Tôi nêu được phản biện và rút ra kết luận."],
+ "vocab": [
+  {"noun": "Standpunkt", "g": "m", "pl": "Standpunkte", "vi": "quan điểm", "ex": "Ich vertrete den Standpunkt, dass Bildung kostenlos sein sollte.", "exvi": "Tôi giữ quan điểm rằng giáo dục nên miễn phí."},
+  {"noun": "Gegenargument", "g": "n", "pl": "Gegenargumente", "vi": "lập luận phản bác", "ex": "Ein wichtiges Gegenargument sind die Kosten.", "exvi": "Một lập luận phản bác quan trọng là chi phí.", "rule": "compound"},
+  {"noun": "Beitrag", "g": "m", "pl": "Beiträge", "vi": "bài viết (đóng góp); khoản đóng", "ex": "Ich habe einen Beitrag im Forum geschrieben.", "exvi": "Tôi đã viết một bài trên diễn đàn."},
+  {"noun": "Forum", "g": "n", "pl": "Foren", "vi": "diễn đàn", "ex": "In diesem Forum diskutieren Studierende über Reisen.", "exvi": "Trên diễn đàn này sinh viên thảo luận về du lịch."},
+  {"noun": "Gesichtspunkt", "g": "m", "pl": "Gesichtspunkte", "vi": "khía cạnh", "ex": "Unter diesem Gesichtspunkt ist das sinnvoll.", "exvi": "Xét ở khía cạnh này thì điều đó hợp lý."},
+  {"noun": "Gefahr", "g": "f", "pl": "Gefahren", "vi": "mối nguy", "ex": "Es besteht die Gefahr, dass die Altstadt zu voll wird.", "exvi": "Có nguy cơ phố cổ trở nên quá đông."},
+  {"noun": "Schlussfolgerung", "g": "f", "pl": "Schlussfolgerungen", "vi": "kết luận", "ex": "Daraus ziehe ich folgende Schlussfolgerung.", "exvi": "Từ đó tôi rút ra kết luận sau.", "rule": "ung"},
+  {"noun": "Einfluss", "g": "m", "pl": "Einflüsse", "vi": "ảnh hưởng", "ex": "Soziale Medien haben großen Einfluss auf junge Menschen.", "exvi": "Mạng xã hội có ảnh hưởng lớn đến người trẻ."},
+  {"verb": "begründen", "p3": "begründet", "pf": "hat begründet", "vi": "lý giải, chứng minh", "ex": "Bitte begründen Sie Ihre Meinung.", "exvi": "Hãy lý giải ý kiến của anh/chị."},
+  {"verb": "befürworten", "p3": "befürwortet", "pf": "hat befürwortet", "vi": "ủng hộ", "ex": "Ich befürworte eine Eintrittsgebühr für die Altstadt.", "exvi": "Tôi ủng hộ thu phí vào phố cổ.", "forms": ["befürworte"]},
+  {"verb": "ablehnen", "sep": true, "p3": "lehnt ab", "pf": "hat abgelehnt", "vi": "phản đối, từ chối", "ex": "Viele Anwohner lehnen den Plan ab.", "exvi": "Nhiều cư dân phản đối kế hoạch.", "forms": ["lehnen"]},
+  {"verb": "überwiegen", "p3": "überwiegt", "pf": "hat überwogen", "vi": "chiếm ưu thế, trội hơn", "ex": "Meiner Meinung nach überwiegen die Vorteile.", "exvi": "Theo tôi, ưu điểm trội hơn."},
+  {"word": "zwar", "pos": "adv", "vi": "tuy (zwar … aber)", "ex": "Das ist zwar teuer, aber es lohnt sich.", "exvi": "Cái đó tuy đắt nhưng đáng."},
+  {"word": "keineswegs", "pos": "adv", "vi": "hoàn toàn không", "ex": "Das ist keineswegs ein neues Problem.", "exvi": "Đó hoàn toàn không phải vấn đề mới."},
+  {"word": "zudem", "pos": "adv", "vi": "hơn nữa", "ex": "Zudem schützt die Gebühr die alten Häuser.", "exvi": "Hơn nữa, khoản phí bảo vệ những ngôi nhà cổ."},
+  {"word": "fraglich", "pos": "adj", "vi": "đáng ngờ, chưa chắc", "ex": "Es ist fraglich, ob das Problem so gelöst wird.", "exvi": "Chưa chắc vấn đề được giải quyết như vậy."}
+ ],
+ "grammar": {
+  "id": "de-g-argumente-verknuepfen",
+  "title": "Argumente verknüpfen",
+  "title_vi": "Nối các lập luận",
+  "explain": [
+   "In einer Stellungnahme braucht man Wörter, die Argumente ordnen und verbinden.",
+   "zwar … aber: Man gibt einen Punkt zu und widerspricht dann. Die Gebühr ist zwar hoch, aber sie schützt die Altstadt.",
+   "nicht nur … sondern auch: Man fügt ein stärkeres Argument hinzu. Die Gebühr hilft nicht nur der Stadt, sondern auch den Anwohnern.",
+   "zum einen … zum anderen: Man nennt zwei Gründe. Zum einen ist es zu voll, zum anderen gibt es zu viel Müll.",
+   "Wichtige Redemittel: Ich vertrete den Standpunkt, dass … / Dafür spricht, dass … / Dagegen spricht, dass … / Hinzu kommt, dass … / Alles in allem bin ich der Meinung, dass …",
+   "Nach dafür spricht, dass … steht das Verb am Ende (Nebensatz). zudem und außerdem stehen oft auf Position 1, dann folgt das Verb."
+  ],
+  "explain_vi": [
+   "Bài nêu quan điểm cần những từ sắp xếp và nối các lập luận.",
+   "zwar … aber: thừa nhận một ý rồi phản bác. Die Gebühr ist zwar hoch, aber … (phí tuy cao nhưng …).",
+   "nicht nur … sondern auch: thêm một lập luận mạnh hơn (không chỉ … mà còn …).",
+   "zum einen … zum anderen: nêu hai lý do (một là … hai là …).",
+   "Mẫu câu quan trọng: Ich vertrete den Standpunkt, dass … (tôi giữ quan điểm …) / Dafür spricht, dass … (điều ủng hộ là …) / Dagegen spricht, dass … / Hinzu kommt, dass … (thêm vào đó …) / Alles in allem … (tóm lại …).",
+   "Sau Dafür spricht, dass … động từ ở cuối (câu phụ). zudem, außerdem hay đứng vị trí 1, động từ theo ngay sau."
+  ],
+  "table": {
+   "head": ["Funktion", "Redemittel", "Beispiel"],
+   "rows": [
+    ["Meinung", "Ich vertrete den Standpunkt, dass …", "… dass Tourismus Regeln braucht."], ["Zugeben + Widersprechen", "zwar …, aber …", "Das ist zwar teuer, aber gut."],
+    ["Ergänzen", "nicht nur …, sondern auch … / Hinzu kommt, dass …", "Hinzu kommt, dass es weniger Müll gibt."], ["Gegenargument", "Dagegen spricht, dass …", "Dagegen spricht, dass arme Familien weniger reisen."],
+    ["Schluss", "Alles in allem … / Daraus folgt, dass …", "Alles in allem überwiegen die Vorteile."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"tuy … nhưng\", \"không chỉ … mà còn\", \"một là … hai là\". Khác biệt lớn: \"zwar\" đứng SAU động từ trong câu chính (Das ist zwar teuer), không đứng đầu như \"tuy\". Lỗi hay gặp: \"Zwar das ist teuer\", quên \"sondern\" (nicht nur …, aber auch → sai), và \"Dafür spricht, dass es ist billig\" (động từ phải ra cuối).",
+  "correct": ["Die Gebühr ist zwar hoch, aber sie schützt die Altstadt.", "Das hilft nicht nur der Stadt, sondern auch den Anwohnern.", "Dagegen spricht, dass viele Studenten wenig Geld haben.", "Alles in allem überwiegen meiner Meinung nach die Vorteile."],
+  "wrong": [
+   {"text": "Zwar das ist teuer, aber es lohnt sich.", "fix": "Das ist zwar teuer, aber es lohnt sich.", "why_vi": "zwar đứng sau động từ."},
+   {"text": "Das ist nicht nur billig, aber auch gut.", "fix": "Das ist nicht nur billig, sondern auch gut.", "why_vi": "nicht nur … sondern auch."},
+   {"text": "Dafür spricht, dass es ist umweltfreundlich.", "fix": "Dafür spricht, dass es umweltfreundlich ist.", "why_vi": "dass → động từ cuối."},
+   {"text": "Zudem die Gebühr schützt die Häuser.", "fix": "Zudem schützt die Gebühr die Häuser.", "why_vi": "zudem ở vị trí 1 → động từ thứ 2."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thảo luận trên radio: thu phí vào phố cổ?",
+  "lines": [
+   {"speaker": "Moderatorin", "text": "Sollen Touristen Eintritt für berühmte Altstädte bezahlen? Was meinen Sie?", "vi": "Du khách có nên trả phí vào các phố cổ nổi tiếng? Quý vị nghĩ sao?"},
+   {"speaker": "Anrufer", "text": "Ich befürworte das. Zum einen sind die Straßen viel zu voll, zum anderen braucht man Geld für die Renovierung.", "vi": "Tôi ủng hộ. Một là đường phố quá đông, hai là cần tiền để trùng tu."},
+   {"speaker": "Anruferin", "text": "Das ist zwar verständlich, aber dann kommen vielleicht weniger Touristen, und die kleinen Geschäfte verdienen weniger.", "vi": "Điều đó tuy dễ hiểu, nhưng như vậy có thể ít khách hơn và các cửa hàng nhỏ kiếm ít hơn."},
+   {"speaker": "Anrufer", "text": "Eine kleine Gebühr schreckt keineswegs alle ab. Sie schützt nicht nur die Häuser, sondern auch die Anwohner vor Lärm.", "vi": "Một khoản phí nhỏ hoàn toàn không làm mọi người sợ. Nó không chỉ bảo vệ nhà cửa mà còn giúp cư dân tránh tiếng ồn."}
+  ],
+  "questions": [
+   {"q_vi": "Warum befürwortet der Anrufer die Gebühr?", "options": ["Die Straßen sind zu voll und man braucht Geld.", "Er möchte weniger Touristen.", "Er hat ein Geschäft."], "answer": 0},
+   {"q_vi": "Was ist das Gegenargument der Anruferin?", "options": ["Die kleinen Geschäfte verdienen weniger.", "Die Gebühr ist zu niedrig.", "Die Häuser sind schon renoviert."], "answer": 0},
+   {"q_vi": "Wen schützt die Gebühr laut dem Anrufer auch?", "options": ["die Anwohner", "die Touristen", "die Polizei"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài diễn đàn mẫu",
+  "text": "Forum: Sollen Altstädte Eintritt kosten?\nBeitrag von Minh_92:\nIch vertrete den Standpunkt, dass eine kleine Eintrittsgebühr sinnvoll ist. Dafür spricht zum einen, dass viele Altstädte in der Hochsaison völlig überfüllt sind. Zum anderen könnte man mit dem Geld alte Häuser renovieren. Hinzu kommt, dass die Anwohner unter dem Lärm leiden.\nZwar besteht die Gefahr, dass Touristen mit wenig Geld wegbleiben, aber man könnte für Studenten und Kinder einen günstigeren Preis anbieten.\nAlles in allem überwiegen meiner Meinung nach die Vorteile. Wichtig ist allerdings, dass das Geld wirklich der Altstadt zugutekommt.",
+  "vi": "Diễn đàn: Phố cổ có nên thu phí vào?\nBài của Minh_92:\nTôi giữ quan điểm rằng một khoản phí vào nhỏ là hợp lý. Điều ủng hộ thứ nhất là nhiều phố cổ quá tải vào mùa cao điểm. Thứ hai, có thể dùng tiền đó để trùng tu nhà cổ. Thêm vào đó, cư dân khổ vì tiếng ồn.\nTuy có nguy cơ du khách ít tiền sẽ không đến, nhưng có thể giảm giá cho sinh viên và trẻ em.\nTóm lại, theo tôi ưu điểm trội hơn. Tuy nhiên điều quan trọng là tiền thực sự được dùng cho phố cổ.",
+  "questions": [
+   {"q_vi": "Welchen Standpunkt vertritt Minh?", "options": ["Eine kleine Gebühr ist sinnvoll.", "Altstädte sollen geschlossen werden.", "Touristen sollen nichts bezahlen."], "answer": 0},
+   {"q_vi": "Welche Lösung schlägt er für das Gegenargument vor?", "options": ["einen günstigeren Preis für Studenten und Kinder", "keine Gebühr in der Hochsaison", "mehr Hotels"], "answer": 0},
+   {"q_vi": "Was ist ihm am Ende wichtig?", "options": ["Das Geld soll der Altstadt zugutekommen.", "Die Gebühr soll hoch sein.", "Es sollen mehr Touristen kommen."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich vertrete den Standpunkt, dass Bildung kostenlos sein sollte.", "vi": "Tôi giữ quan điểm rằng giáo dục nên miễn phí."},
+  {"text": "Das ist zwar teuer, aber es lohnt sich.", "vi": "Cái đó tuy đắt nhưng đáng."},
+  {"text": "Dagegen spricht, dass viele wenig Geld haben.", "vi": "Điều phản bác là nhiều người ít tiền."},
+  {"text": "Hinzu kommt, dass es weniger Müll gibt.", "vi": "Thêm vào đó, sẽ ít rác hơn."},
+  {"text": "Alles in allem überwiegen die Vorteile.", "vi": "Tóm lại, ưu điểm trội hơn."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das ist zwar teuer, aber gut.", "vi": "Cái đó tuy đắt nhưng tốt."},
+   {"answer": "Ich lehne diesen Plan ab.", "vi": "Tôi phản đối kế hoạch này."},
+   {"answer": "Die Vorteile überwiegen.", "vi": "Ưu điểm trội hơn."},
+   {"answer": "Bitte begründen Sie Ihre Meinung.", "vi": "Hãy lý giải ý kiến của bạn."},
+   {"answer": "Das ist keineswegs neu.", "vi": "Đó hoàn toàn không mới."}
+  ],
+  "gap": [
+   {"text": "Das Hotel ist ___ klein, aber sehr gemütlich.", "vi": "Khách sạn tuy nhỏ nhưng rất ấm cúng.", "options": ["zwar", "nicht nur", "zum einen"], "answer": "zwar", "hint_vi": "zwar … aber"},
+   {"text": "Er spricht nicht nur Deutsch, ___ auch Englisch.", "vi": "Anh ấy không chỉ nói tiếng Đức mà còn tiếng Anh.", "options": ["sondern", "aber", "zudem"], "answer": "sondern", "hint_vi": "nicht nur … sondern auch"},
+   {"text": "Dafür spricht, dass das Ticket billig ___.", "vi": "Điều ủng hộ là vé rẻ.", "options": ["ist", "es ist", "sein"], "answer": "ist", "hint_vi": "dass → động từ cuối"},
+   {"text": "Zum einen ist es zu laut, zum ___ ist es zu teuer.", "vi": "Một là quá ồn, hai là quá đắt.", "options": ["anderen", "zweiten einen", "andere"], "answer": "anderen", "hint_vi": "zum einen … zum anderen"},
+   {"text": "___ schützt die Gebühr die Altstadt.", "vi": "Hơn nữa, khoản phí bảo vệ phố cổ.", "options": ["Zudem", "Zwar", "Keineswegs"], "answer": "Zudem", "hint_vi": "hơn nữa → zudem (vị trí 1, động từ theo sau)"},
+   {"text": "Ich ___ den Standpunkt, dass Reisen bildet.", "vi": "Tôi giữ quan điểm rằng du lịch mở mang hiểu biết.", "options": ["vertrete", "befürworte", "überwiege"], "answer": "vertrete", "hint_vi": "einen Standpunkt vertreten"}
+  ],
+  "dictation": [
+   {"text": "Das ist zwar teuer, aber gut.", "vi": "Cái đó tuy đắt nhưng tốt."},
+   {"text": "Die Vorteile überwiegen.", "vi": "Ưu điểm trội hơn."},
+   {"text": "Ich lehne das ab.", "vi": "Tôi phản đối điều đó."}
+  ],
+  "dialogue": {
+   "title_vi": "Luyện viết bài diễn đàn với cô giáo", "scene_vi": "Cô Meier (giáo viên) giúp mày chuẩn bị phần Schreiben Teil 1 của Goethe B2.",
+   "turns": [
+    {"speaker": "Frau Meier", "text": "Wie beginnen Sie Ihren Beitrag?", "vi": "Em mở đầu bài viết thế nào?"},
+    {"choose": [
+     {"text": "Mit meiner Meinung: Ich vertrete den Standpunkt, dass Handys in der Schule verboten sein sollten.", "ok": true, "why_vi": "Nêu quan điểm rõ, đúng mẫu câu."},
+     {"text": "Mit meiner Meinung: Ich vertrete den Standpunkt, dass Handys sollten verboten sein.", "ok": false, "why_vi": "dass → động từ chia ở cuối."}
+    ]},
+    {"speaker": "Frau Meier", "text": "Gut. Und wie bringen Sie ein Gegenargument?", "vi": "Tốt. Thế em đưa phản biện thế nào?"},
+    {"choose": [
+     {"text": "Zwar kann man mit dem Handy schnell Informationen finden, aber viele Schüler lassen sich ablenken.", "ok": true, "why_vi": "Zwar ở vị trí 1 thì động từ theo ngay sau: Zwar kann man …"},
+     {"text": "Zwar man kann mit dem Handy Informationen finden, aber viele lassen sich ablenken.", "ok": false, "why_vi": "Zwar ở vị trí 1 → động từ thứ 2: Zwar kann man."}
+    ]},
+    {"speaker": "Frau Meier", "text": "Sehr schön. Und der Schluss?", "vi": "Rất tốt. Còn phần kết?"},
+    {"choose": [
+     {"text": "Alles in allem überwiegen für mich die Nachteile.", "ok": true, "why_vi": "Kết luận rõ ràng."},
+     {"text": "Alles in allem die Nachteile überwiegen für mich.", "ok": false, "why_vi": "Alles in allem ở vị trí 1 → động từ thứ 2."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Das", "ist", "nicht", "nur", "billig,", "aber", "auch", "gut."], "wrong": 5, "fix": "sondern", "why_vi": "nicht nur … sondern auch."},
+   {"words": ["Das", "ist", "zwar", "teuer,", "sondern", "es", "lohnt", "sich."], "wrong": 4, "fix": "aber", "why_vi": "zwar … aber."},
+   {"words": ["Dafür", "spricht,", "weil", "es", "billig", "ist."], "wrong": 2, "fix": "dass", "why_vi": "Dafür spricht, dass …"},
+   {"words": ["Meiner", "Meinung", "nach", "überwiegen", "die", "Nachteil."], "wrong": 5, "fix": "Nachteile.", "why_vi": "überwiegen (số nhiều) → die Nachteile."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Das Zimmer ist zwar klein, aber sauber.", "Zwar das Zimmer ist klein, aber sauber.", "Das Zimmer ist klein zwar, sondern sauber."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie lernt nicht nur Deutsch, ___ auch Englisch.", "options": ["sondern", "aber", "und"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Dagegen spricht, dass die Tickets zu teuer ___.", "options": ["sind", "sein", "sind sie"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Hinzu kommt, ___ es zu wenig Parkplätze gibt.", "options": ["dass", "weil", "ob"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Redemittel für den Schluss:", "options": ["Alles in allem …", "Zum einen …", "Dagegen spricht …"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"befürworten\" bedeutet:", "options": ["ủng hộ", "phản đối", "lý giải"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"überwiegen\" bedeutet:", "options": ["trội hơn", "phản bác", "giảm xuống"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"quan điểm\"", "answer": ["der Standpunkt"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Ergänze: nicht nur …, ___ auch", "answer": ["sondern"]},
+  {"type": "listen", "skill": "listening", "audio": "Zum einen sind die Straßen viel zu voll, zum anderen braucht man Geld für die Renovierung.", "q_vi": "Người gọi nêu mấy lý do?", "options": ["hai lý do", "một lý do", "ba lý do"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Die kleinen Geschäfte verdienen weniger.", "q_vi": "Lo ngại là gì?", "options": ["cửa hàng nhỏ kiếm ít hơn", "phí quá thấp", "nhà cửa hư hỏng"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Alles in allem überwiegen meiner Meinung nach die Vorteile.", "q_vi": "Ist Minh für oder gegen die Gebühr?", "options": ["dafür", "dagegen"], "answer": 0}
+ ]}
+}

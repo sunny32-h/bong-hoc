@@ -1,0 +1,160 @@
+{
+ "id": "en-b2-u02", "level": "B2", "order": 2,
+ "title": "It is said…", "title_vi": "Người ta nói rằng…",
+ "can_do": ["I can report what people say or believe without saying it is true.", "I can use it is said that… and he is said to… in the present and the past.", "I can talk about services using have / get something done."],
+ "can_do_vi": ["Tôi thuật lại điều người ta nói hoặc tin mà không khẳng định là thật.", "Tôi dùng it is said that… và he is said to… ở hiện tại và quá khứ.", "Tôi nói về dịch vụ bằng have / get something done."],
+ "vocab": [
+  {"verb": "claim", "s3": "claims", "past": "claimed", "vi": "tuyên bố, cho là", "ex": "He claims that he saw a ghost in the old house.", "exvi": "Anh ta cho là đã thấy ma trong ngôi nhà cổ."},
+  {"verb": "estimate", "s3": "estimates", "past": "estimated", "vi": "ước tính", "ex": "It is estimated that the temple is over five hundred years old.", "exvi": "Người ta ước tính ngôi đền hơn năm trăm tuổi."},
+  {"verb": "suspect", "s3": "suspects", "past": "suspected", "vi": "nghi ngờ", "ex": "The cook is suspected of stealing the recipe.", "exvi": "Người đầu bếp bị nghi lấy trộm công thức."},
+  {"verb": "deliver", "s3": "delivers", "past": "delivered", "vi": "giao (hàng)", "ex": "I had the suit delivered to my hotel.", "exvi": "Tôi cho giao bộ vest đến khách sạn."},
+  {"verb": "install", "s3": "installs", "past": "installed", "vi": "lắp đặt", "ex": "We're having air conditioning installed next week.", "exvi": "Tuần sau chúng tôi sẽ cho lắp điều hòa."},
+  {"noun": "haircut", "art": "a", "pl": "haircuts", "ps": "s", "vi": "kiểu tóc; việc cắt tóc", "ex": "I need to get a haircut before the wedding.", "exvi": "Tôi cần đi cắt tóc trước đám cưới."},
+  {"noun": "tailor", "art": "a", "pl": "tailors", "ps": "z", "vi": "thợ may", "ex": "Hoi An is famous for its tailors.", "exvi": "Hội An nổi tiếng với thợ may."},
+  {"noun": "suit", "art": "a", "pl": "suits", "ps": "s", "vi": "bộ com-lê, vest", "ex": "I had a suit made in two days.", "exvi": "Tôi đặt may một bộ vest trong hai ngày."},
+  {"noun": "legend", "art": "a", "pl": "legends", "ps": "z", "vi": "truyền thuyết", "ex": "According to legend, a turtle took the sword back.", "exvi": "Theo truyền thuyết, một con rùa đã lấy lại thanh gươm."},
+  {"noun": "treasure", "art": "a", "pl": "treasures", "ps": "z", "vi": "kho báu", "ex": "The treasure is said to be hidden in a cave.", "exvi": "Người ta nói kho báu được giấu trong một hang động."},
+  {"noun": "ghost", "art": "a", "pl": "ghosts", "ps": "s", "vi": "con ma", "ex": "The hotel is said to have a friendly ghost.", "exvi": "Người ta nói khách sạn có một hồn ma thân thiện."},
+  {"word": "haunted", "pos": "adj", "vi": "bị ma ám", "ex": "Locals believe the old house is haunted.", "exvi": "Người dân tin ngôi nhà cũ bị ma ám."},
+  {"word": "ancient", "pos": "adj", "vi": "cổ xưa", "ex": "The ancient tower is believed to be a thousand years old.", "exvi": "Người ta tin ngọn tháp cổ đã một nghìn năm tuổi."},
+  {"word": "hidden", "pos": "adj", "vi": "ẩn, giấu kín", "ex": "There's a hidden beach behind the rocks.", "exvi": "Có một bãi biển ẩn sau những tảng đá."},
+  {"word": "wealthy", "pos": "adj", "vi": "giàu có", "ex": "The house belonged to a wealthy merchant.", "exvi": "Ngôi nhà thuộc về một thương nhân giàu có."},
+  {"word": "allegedly", "pos": "adv", "vi": "được cho là (chưa chứng minh)", "ex": "The painting was allegedly stolen in 1990.", "exvi": "Bức tranh được cho là bị trộm năm 1990."}
+ ],
+ "grammar": {
+  "id": "en-g-advanced-passive",
+  "title": "Advanced passive: it is said…, have something done",
+  "title_vi": "Bị động nâng cao: it is said…, have something done",
+  "explain": [
+   "In news, guidebooks and formal writing, we often report beliefs without saying who believes them.",
+   "Pattern 1: It + passive verb + that-clause. It is said that the lake is magic. It was believed that the tower was haunted. Common verbs: say, believe, think, know, report, estimate, expect, claim.",
+   "Pattern 2: Subject + passive verb + to-infinitive. The lake is said to be magic. With an earlier time, use to have + past participle: The temple is believed to have been built in the 11th century. The thief is thought to have left the country.",
+   "have / get something done = someone else does a service for you: I had my hair cut. We're getting the car repaired. Get is a little more informal.",
+   "have something done can also describe something bad that happened to you: She had her bag stolen on the bus."
+  ],
+  "explain_vi": [
+   "Trong tin tức, sách hướng dẫn và văn trang trọng, người ta hay thuật lại niềm tin mà không nói ai tin.",
+   "Mẫu 1: It + động từ bị động + that… It is said that the lake is magic (người ta nói hồ có phép). Động từ hay gặp: say, believe, think, know, report, estimate, expect, claim.",
+   "Mẫu 2: Chủ ngữ + động từ bị động + to + nguyên mẫu. The lake is said to be magic. Việc xảy ra trước: to have + V3. The thief is thought to have left the country (người ta cho rằng tên trộm đã rời khỏi nước).",
+   "have / get something done = người khác làm dịch vụ cho mình: I had my hair cut (tôi đi cắt tóc). We're getting the car repaired. get thân mật hơn một chút.",
+   "have something done còn dùng cho chuyện xui xảy đến với mình: She had her bag stolen on the bus (cô ấy bị lấy cắp túi trên xe buýt)."
+  ],
+  "table": {
+   "head": ["active", "passive (it…)", "passive (subject + to…)"],
+   "rows": [
+    ["People say the lake is magic.", "It is said that the lake is magic.", "The lake is said to be magic."], ["People think he left.", "It is thought that he left.", "He is thought to have left."],
+    ["A tailor made my suit.", "—", "I had my suit made."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"người ta nói rằng…\", \"được cho là…\". Tiếng Anh trang trọng dùng bị động. Lỗi hay gặp: \"He is said that he is rich\" (sai, chọn một mẫu: It is said that he is rich / He is said to be rich), quên to have + V3 khi nói về quá khứ, và \"I cut my hair\" khi thực ra thợ cắt (đúng: I had my hair cut).",
+  "correct": ["It is said that the lake has magic powers.", "The temple is believed to have been built over a thousand years ago.", "I had my suit made in Hoi An.", "She had her phone stolen at the market."],
+  "wrong": [
+   {"text": "He is said that he is very rich.", "fix": "He is said to be very rich.", "why_vi": "Chủ ngữ là người → is said to + nguyên mẫu."},
+   {"text": "The thief is thought to leave the country last week.", "fix": "The thief is thought to have left the country last week.", "why_vi": "Việc đã xảy ra → to have + V3."},
+   {"text": "I had cut my hair yesterday.", "fix": "I had my hair cut yesterday.", "why_vi": "have + tân ngữ + V3."},
+   {"text": "It says that the hotel is haunted.", "fix": "It is said that the hotel is haunted.", "why_vi": "Bị động: It is said that…"}
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể truyền thuyết hồ Hoàn Kiếm",
+  "lines": [
+   {"speaker": "Guide", "text": "This is Hoan Kiem Lake, which means the Lake of the Returned Sword.", "vi": "Đây là hồ Hoàn Kiếm, nghĩa là hồ trả gươm."},
+   {"speaker": "Guide", "text": "According to legend, a king was given a magic sword to fight his enemies.", "vi": "Theo truyền thuyết, một vị vua được trao thanh gươm thần để đánh giặc."},
+   {"speaker": "Guide", "text": "After the war, a golden turtle is said to have taken the sword back to the bottom of the lake.", "vi": "Sau chiến tranh, tương truyền một con rùa vàng đã mang thanh gươm trở về đáy hồ."},
+   {"speaker": "Tourist", "text": "Is it a true story?", "vi": "Đó là chuyện có thật à?"},
+   {"speaker": "Guide", "text": "It's a legend, so nobody knows. But it is believed by many people, and the story is told to every child in Hanoi.", "vi": "Đó là truyền thuyết nên không ai biết. Nhưng nhiều người tin, và câu chuyện được kể cho mọi đứa trẻ ở Hà Nội."}
+  ],
+  "questions": [
+   {"q_vi": "What does Hoan Kiem mean?", "options": ["Lake of the Returned Sword", "Lake of the Golden Turtle", "Lake of the King"], "answer": 0},
+   {"q_vi": "What is the turtle said to have done?", "options": ["taken the sword back", "given the king a crown", "built a temple"], "answer": 0},
+   {"q_vi": "What does the guide say about the story?", "options": ["It is a legend that many people believe.", "It is a proven historical fact.", "Nobody in Hanoi knows it."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Ngôi nhà cổ và lời đồn",
+  "text": "The Merchant's House\nIn the old town, there is a beautiful wooden house that is said to be haunted. It is believed to have belonged to a wealthy merchant who lived there more than a century ago. According to local stories, the merchant hid his treasure somewhere in the house before he died. Several people claim to have heard footsteps at night, and one visitor allegedly saw a man in old clothes on the stairs. Today, the house is a small museum. The owners recently had the roof repaired and the old lanterns cleaned, but no treasure has been found yet. Visitors are welcome to look for it!",
+  "vi": "Ngôi nhà của thương nhân\nỞ phố cổ có một ngôi nhà gỗ đẹp mà người ta nói là bị ma ám. Người ta tin rằng nó từng thuộc về một thương nhân giàu có sống ở đó hơn một thế kỷ trước. Theo chuyện kể địa phương, ông giấu kho báu đâu đó trong nhà trước khi mất. Nhiều người tự nhận đã nghe tiếng bước chân ban đêm, và một vị khách được cho là đã thấy một người đàn ông mặc đồ xưa trên cầu thang. Ngày nay ngôi nhà là một bảo tàng nhỏ. Chủ nhà vừa cho sửa mái và lau chùi những chiếc đèn lồng cũ, nhưng vẫn chưa tìm thấy kho báu. Mời khách đến tìm!",
+  "questions": [
+   {"q_vi": "Who is the house believed to have belonged to?", "options": ["a wealthy merchant", "a king", "a tailor"], "answer": 0},
+   {"q_vi": "What do several people claim?", "options": ["to have heard footsteps at night", "to have found the treasure", "to have met the merchant"], "answer": 0},
+   {"q_vi": "What did the owners have done recently?", "options": ["the roof repaired", "a new house built", "the treasure moved"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "It is said that the lake has magic powers.", "vi": "Người ta nói hồ có phép thần."},
+  {"text": "The house is believed to be haunted.", "vi": "Người ta tin ngôi nhà bị ma ám."},
+  {"text": "He is thought to have left the country.", "vi": "Người ta cho rằng anh ta đã rời khỏi nước."},
+  {"text": "I had my suit made in Hoi An.", "vi": "Tôi đặt may bộ vest ở Hội An."},
+  {"text": "She had her phone stolen at the market.", "vi": "Cô ấy bị lấy cắp điện thoại ở chợ."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "It is said that he is rich.", "vi": "Người ta nói anh ấy giàu."},
+   {"answer": "He is said to be rich.", "vi": "Người ta nói anh ấy giàu."},
+   {"answer": "I had my hair cut.", "vi": "Tôi đi cắt tóc."},
+   {"answer": "The tower is believed to be ancient.", "vi": "Người ta tin ngọn tháp rất cổ."},
+   {"answer": "We're getting the car repaired.", "vi": "Chúng tôi đang cho sửa xe."}
+  ],
+  "gap": [
+   {"text": "It ___ that the hotel is haunted.", "vi": "Người ta nói khách sạn bị ma ám.", "options": ["is said", "says", "is saying"], "answer": "is said", "hint_vi": "bị động: It is said that"},
+   {"text": "The bridge is said ___ the oldest in the city.", "vi": "Người ta nói cây cầu cổ nhất thành phố.", "options": ["to be", "being", "that is"], "answer": "to be", "hint_vi": "is said + to + nguyên mẫu"},
+   {"text": "The thief is believed ___ the money last night.", "vi": "Người ta tin tên trộm đã lấy tiền tối qua.", "options": ["to have taken", "to take", "taking"], "answer": "to have taken", "hint_vi": "việc đã xảy ra → to have + V3"},
+   {"text": "I'm going to have my nails ___.", "vi": "Tôi sẽ đi làm móng.", "options": ["done", "do", "doing"], "answer": "done", "hint_vi": "have + tân ngữ + V3"},
+   {"text": "She had her bag ___ on the bus.", "vi": "Cô ấy bị lấy cắp túi trên xe buýt.", "options": ["stolen", "steal", "stole"], "answer": "stolen", "hint_vi": "have + tân ngữ + V3 (chuyện xui)"},
+   {"text": "It is ___ that two million people visited the museum.", "vi": "Người ta ước tính hai triệu người đã đến bảo tàng.", "options": ["estimated", "estimate", "estimating"], "answer": "estimated", "hint_vi": "It is + V3 + that"}
+  ],
+  "dictation": [
+   {"text": "It is said that he is rich.", "vi": "Người ta nói anh ấy giàu."},
+   {"text": "I had my hair cut.", "vi": "Tôi đã đi cắt tóc."},
+   {"text": "The house is haunted.", "vi": "Ngôi nhà bị ma ám."}
+  ],
+  "dialogue": {
+   "title_vi": "Ở tiệm may Hội An", "scene_vi": "Bà Moore muốn đặt may váy; mày phiên dịch và tư vấn.",
+   "turns": [
+    {"speaker": "Mrs. Moore", "text": "Is this shop good? I want to have a dress made.", "vi": "Tiệm này có tốt không? Tôi muốn đặt may một chiếc váy."},
+    {"choose": [
+     {"text": "Yes, it's said to be one of the best tailors in town.", "ok": true, "why_vi": "is said to be: đúng mẫu."},
+     {"text": "Yes, it's said that to be one of the best tailors in town.", "ok": false, "why_vi": "Không dùng cả that lẫn to: chọn một mẫu."}
+    ]},
+    {"speaker": "Mrs. Moore", "text": "How long does it take?", "vi": "Mất bao lâu?"},
+    {"choose": [
+     {"text": "Usually two days. You can have it delivered to your hotel.", "ok": true, "why_vi": "have it delivered: have + tân ngữ + V3."},
+     {"text": "Usually two days. You can have it deliver to your hotel.", "ok": false, "why_vi": "have + tân ngữ + V3: delivered."}
+    ]},
+    {"speaker": "Mrs. Moore", "text": "Wonderful. My friend had her bag stolen last year here, so I'm a bit nervous.", "vi": "Tuyệt. Năm ngoái bạn tôi bị mất cắp túi ở đây nên tôi hơi lo."},
+    {"choose": [
+     {"text": "I'm sorry to hear that. Keep your bag in front of you in busy places.", "ok": true, "why_vi": "Đồng cảm và khuyên cụ thể."},
+     {"text": "I'm sorry. It is said that she stole it.", "ok": false, "why_vi": "Sai nghĩa và không phù hợp."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["He", "is", "said", "that", "be", "rich."], "wrong": 3, "fix": "to", "why_vi": "is said to be."},
+   {"words": ["I", "had", "my", "hair", "cutting."], "wrong": 4, "fix": "cut.", "why_vi": "have + tân ngữ + V3 (cut)."},
+   {"words": ["The", "thief", "is", "thought", "to", "have", "leave."], "wrong": 6, "fix": "left.", "why_vi": "to have + V3."},
+   {"words": ["It", "is", "say", "that", "the", "tower", "is", "haunted."], "wrong": 2, "fix": "said", "why_vi": "Bị động: is + V3 (said)."}
+  ],
+  "aanthe": [
+   {"word": "ancient legend", "answer": "an", "why_vi": "/eɪ/ là nguyên âm"},
+   {"word": "haunted house", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "honest tailor", "answer": "an", "why_vi": "h câm"},
+   {"word": "unknown treasure", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "European ghost story", "answer": "a", "why_vi": "European đọc /j/"},
+   {"word": "hidden beach", "answer": "a", "why_vi": "/h/ đọc rõ"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "It ___ that the tower is a thousand years old.", "options": ["is believed", "believes", "is believing"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The singer is said ___ very shy.", "options": ["to be", "be", "that she is"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The painting is thought ___ in 1990.", "options": ["to have been stolen", "to steal", "to be stealing"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "A mechanic repaired my bike. → I had my bike ___.", "options": ["repaired", "repair", "repairing"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["He is said to be a millionaire.", "He is said that he is a millionaire.", "It is said him to be a millionaire."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"haunted\" nghĩa là gì?", "options": ["bị ma ám", "cổ xưa", "giàu có"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"allegedly\" nghĩa là gì?", "options": ["được cho là (chưa chứng minh)", "chắc chắn", "may thay"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thợ may\"", "answer": ["tailor", "a tailor"]},
+  {"type": "type", "skill": "grammar", "q_vi": "I had my hair ___. (cut)", "answer": ["cut"]},
+  {"type": "listen", "skill": "listening", "audio": "A golden turtle is said to have taken the sword back to the bottom of the lake.", "q_vi": "Tương truyền rùa vàng đã làm gì?", "options": ["mang gươm về đáy hồ", "trao gươm cho vua", "xây đền"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "It's a legend, so nobody knows. But it is believed by many people.", "q_vi": "Hướng dẫn viên nói gì về câu chuyện?", "options": ["là truyền thuyết nhiều người tin", "là sự thật đã chứng minh", "không ai biết chuyện này"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "The owners recently had the roof repaired.", "q_vi": "Who repaired the roof?", "options": ["someone the owners paid", "the owners themselves"], "answer": 0}
+ ]}
+}

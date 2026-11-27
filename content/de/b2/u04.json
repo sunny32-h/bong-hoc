@@ -1,0 +1,154 @@
+{
+ "id": "de-b2-u04", "level": "B2", "order": 4,
+ "title": "Prozesse", "title_vi": "Quy trình",
+ "can_do": ["Ich kann Abläufe und Anleitungen verstehen und beschreiben.", "Ich kann statt Passiv auch sein + zu, sich lassen, -bar und man verwenden.", "Ich kann zwischen Vorgang (wird geöffnet) und Zustand (ist geöffnet) unterscheiden."],
+ "can_do_vi": ["Tôi hiểu và mô tả được quy trình, hướng dẫn.", "Tôi dùng được sein + zu, sich lassen, -bar và man thay cho bị động.", "Tôi phân biệt được quá trình (wird geöffnet) và trạng thái (ist geöffnet)."],
+ "vocab": [
+  {"noun": "Ablauf", "g": "m", "pl": "Abläufe", "vi": "trình tự, diễn tiến", "ex": "Der Ablauf des Check-ins ist ganz einfach.", "exvi": "Trình tự làm thủ tục nhận phòng rất đơn giản."},
+  {"noun": "Schritt", "g": "m", "pl": "Schritte", "vi": "bước", "ex": "Im ersten Schritt ist das Formular auszufüllen.", "exvi": "Bước đầu tiên phải điền đơn."},
+  {"noun": "Anleitung", "g": "f", "pl": "Anleitungen", "vi": "bản hướng dẫn", "ex": "Die Anleitung ist leider nur auf Englisch.", "exvi": "Tiếc là bản hướng dẫn chỉ có tiếng Anh.", "rule": "ung"},
+  {"noun": "Vorgang", "g": "m", "pl": "Vorgänge", "vi": "quá trình, thao tác", "ex": "Der ganze Vorgang dauert zehn Minuten.", "exvi": "Toàn bộ quá trình mất mười phút."},
+  {"noun": "Gerät", "g": "n", "pl": "Geräte", "vi": "thiết bị, máy", "ex": "Das Gerät lässt sich leicht bedienen.", "exvi": "Thiết bị này dễ sử dụng."},
+  {"noun": "Antrag", "g": "m", "pl": "Anträge", "vi": "đơn xin", "ex": "Der Antrag ist bis Freitag einzureichen.", "exvi": "Đơn phải nộp trước thứ Sáu."},
+  {"noun": "Genehmigung", "g": "f", "pl": "Genehmigungen", "vi": "giấy phép, sự cho phép", "ex": "Für Fotos im Tempel braucht man eine Genehmigung.", "exvi": "Chụp ảnh trong đền cần có sự cho phép.", "rule": "ung"},
+  {"noun": "Mischung", "g": "f", "pl": "Mischungen", "vi": "hỗn hợp", "ex": "Die Mischung aus Kaffee und Milch ist sehr süß.", "exvi": "Hỗn hợp cà phê và sữa rất ngọt.", "rule": "ung"},
+  {"verb": "beachten", "p3": "beachtet", "pf": "hat beachtet", "vi": "lưu ý, tuân theo", "ex": "Bitte beachten Sie die Regeln im Tempel.", "exvi": "Xin lưu ý các quy định trong đền."},
+  {"verb": "einhalten", "sep": true, "p3": "hält ein", "pf": "hat eingehalten", "vi": "giữ đúng (hạn, quy định)", "ex": "Die Frist ist unbedingt einzuhalten.", "exvi": "Phải giữ đúng thời hạn.", "forms": ["einzuhalten"]},
+  {"verb": "mischen", "p3": "mischt", "pf": "hat gemischt", "vi": "trộn", "ex": "Danach wird das Ei mit Zucker gemischt.", "exvi": "Sau đó trứng được trộn với đường."},
+  {"verb": "erfüllen", "p3": "erfüllt", "pf": "hat erfüllt", "vi": "đáp ứng, thực hiện", "ex": "Sie erfüllen alle Bedingungen.", "exvi": "Anh/chị đáp ứng mọi điều kiện."},
+  {"verb": "lösen", "p3": "löst", "pf": "hat gelöst", "vi": "giải quyết; hòa tan", "ex": "Das Problem lässt sich leicht lösen.", "exvi": "Vấn đề này dễ giải quyết."},
+  {"verb": "bedienen", "p3": "bedient", "pf": "hat bedient", "vi": "vận hành (máy); phục vụ", "ex": "Die Kaffeemaschine ist leicht zu bedienen.", "exvi": "Máy pha cà phê dễ dùng."},
+  {"word": "machbar", "pos": "adj", "vi": "khả thi", "ex": "Der Plan ist teuer, aber machbar.", "exvi": "Kế hoạch tốn kém nhưng khả thi."},
+  {"word": "essbar", "pos": "adj", "vi": "ăn được", "ex": "Ist diese Frucht essbar?", "exvi": "Quả này ăn được không?"}
+ ],
+ "grammar": {
+  "id": "de-g-passiversatz",
+  "title": "Passiversatz und Zustandspassiv",
+  "title_vi": "Các cách thay cho bị động và bị động trạng thái",
+  "explain": [
+   "In Anleitungen und Regeln gibt es neben dem Passiv mit werden mehrere Alternativen.",
+   "sein + zu + Infinitiv = muss / kann gemacht werden: Das Formular ist auszufüllen. (= Das Formular muss ausgefüllt werden.) Bei trennbaren Verben steht zu in der Mitte: auszufüllen, einzuhalten.",
+   "sich lassen + Infinitiv = kann gemacht werden: Das Problem lässt sich lösen. (= Das Problem kann gelöst werden.)",
+   "Adjektive auf -bar = kann gemacht werden: lösbar, machbar, essbar. Die Frucht ist essbar. (= Man kann sie essen.)",
+   "man + Aktiv: Man mischt das Ei mit Zucker. Das ist einfach und im Alltag sehr häufig.",
+   "Zustandspassiv = sein + Partizip II. Es beschreibt das Ergebnis: Die Tür wird geöffnet (Vorgang). → Die Tür ist geöffnet (Zustand)."
+  ],
+  "explain_vi": [
+   "Trong hướng dẫn và quy định, ngoài bị động với werden còn nhiều cách thay thế.",
+   "sein + zu + nguyên mẫu = phải / có thể được làm: Das Formular ist auszufüllen (đơn phải được điền). Động từ tách: zu chen giữa: auszufüllen, einzuhalten.",
+   "sich lassen + nguyên mẫu = có thể được làm: Das Problem lässt sich lösen (vấn đề có thể giải quyết được).",
+   "Tính từ đuôi -bar = có thể…được: lösbar, machbar (khả thi), essbar (ăn được).",
+   "man + chủ động: Man mischt das Ei mit Zucker (người ta trộn trứng với đường) – rất hay dùng hằng ngày.",
+   "Bị động trạng thái = sein + Partizip II, chỉ kết quả: Die Tür wird geöffnet (cửa đang được mở – quá trình) → Die Tür ist geöffnet (cửa đang mở – trạng thái)."
+  ],
+  "table": {
+   "head": ["Passiv mit werden", "Alternative", "Bedeutung"],
+   "rows": [
+    ["Der Antrag muss eingereicht werden.", "Der Antrag ist einzureichen.", "phải"], ["Das Problem kann gelöst werden.", "Das Problem lässt sich lösen. / Das Problem ist lösbar.", "có thể"],
+    ["Das Ei wird gemischt.", "Man mischt das Ei.", "người ta"], ["Das Museum wird geöffnet. (Vorgang)", "Das Museum ist geöffnet. (Zustand)", "trạng thái"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"phải\", \"có thể\", \"được\" rất linh hoạt. Tiếng Đức có cấu trúc riêng cho từng nghĩa. Chú ý: \"ist zu machen\" có thể là phải HOẶC có thể (xem ngữ cảnh: quy định → phải). Lỗi hay gặp: viết \"ist zu ausfüllen\" (đúng: auszufüllen), quên sich trong \"lässt sich\", và nhầm \"Das Museum wird geöffnet\" (đang được mở) với \"ist geöffnet\" (đang mở cửa).",
+  "correct": ["Das Formular ist bis Freitag auszufüllen.", "Das Problem lässt sich leicht lösen.", "Diese Frucht ist nicht essbar.", "Das Museum ist von 8 bis 17 Uhr geöffnet."],
+  "wrong": [
+   {"text": "Das Formular ist zu ausfüllen.", "fix": "Das Formular ist auszufüllen.", "why_vi": "Động từ tách: zu chen giữa → auszufüllen."},
+   {"text": "Das Problem lässt leicht lösen.", "fix": "Das Problem lässt sich leicht lösen.", "why_vi": "Cần sich."},
+   {"text": "Das Problem lässt sich leicht gelöst.", "fix": "Das Problem lässt sich leicht lösen.", "why_vi": "Sau lassen là nguyên mẫu."},
+   {"text": "Das Museum wird heute geöffnet. (= Es ist offen.)", "fix": "Das Museum ist heute geöffnet.", "why_vi": "Nói trạng thái mở cửa → ist geöffnet."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Lớp học pha cà phê trứng",
+  "lines": [
+   {"speaker": "Barista", "text": "Willkommen! Heute machen wir Eierkaffee. Der Ablauf ist einfach.", "vi": "Chào mừng! Hôm nay chúng ta làm cà phê trứng. Quy trình đơn giản."},
+   {"speaker": "Barista", "text": "Im ersten Schritt wird das Eigelb mit Zucker und Kondensmilch gemischt.", "vi": "Bước một, lòng đỏ trứng được trộn với đường và sữa đặc."},
+   {"speaker": "Gast", "text": "Wie lange muss man rühren?", "vi": "Phải khuấy bao lâu ạ?"},
+   {"speaker": "Barista", "text": "Ein paar Minuten, bis die Mischung hell und cremig ist. Mit einem Mixer lässt sich das schneller machen.", "vi": "Vài phút, đến khi hỗn hợp sáng màu và sánh mịn. Dùng máy đánh thì nhanh hơn."},
+   {"speaker": "Barista", "text": "Dann ist die Creme auf den heißen Kaffee zu geben. Fertig!", "vi": "Sau đó cho kem lên cà phê nóng. Xong!"}
+  ],
+  "questions": [
+   {"q_vi": "Was wird zuerst gemischt?", "options": ["Eigelb, Zucker und Kondensmilch", "Kaffee und Wasser", "Milch und Tee"], "answer": 0},
+   {"q_vi": "Womit lässt sich das schneller machen?", "options": ["mit einem Mixer", "mit einem Löffel", "mit kaltem Wasser"], "answer": 0},
+   {"q_vi": "Wohin kommt die Creme?", "options": ["auf den heißen Kaffee", "in den Kühlschrank", "in ein Glas Wasser"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Hướng dẫn gia hạn thị thực (ví dụ tự viết)",
+  "text": "Hinweise zur Verlängerung Ihres Aufenthalts\nDer Antrag ist spätestens zwei Wochen vor Ablauf des Visums einzureichen. Folgende Schritte sind zu beachten: Zuerst ist das Online-Formular vollständig auszufüllen. Danach lässt sich ein Termin im Büro buchen. Zum Termin sind der Pass und ein Foto mitzubringen. Fehlende Unterlagen können leider nicht nachgereicht werden. Das Büro ist montags bis freitags von 8 bis 16 Uhr geöffnet.",
+  "vi": "Hướng dẫn gia hạn thời gian lưu trú\nĐơn phải được nộp chậm nhất hai tuần trước khi thị thực hết hạn. Cần lưu ý các bước sau: trước tiên phải điền đầy đủ mẫu đơn trực tuyến. Sau đó có thể đặt lịch hẹn ở văn phòng. Khi đến hẹn phải mang hộ chiếu và một tấm ảnh. Tiếc là không thể nộp bổ sung giấy tờ thiếu. Văn phòng mở cửa từ thứ Hai đến thứ Sáu, 8 giờ đến 16 giờ.",
+  "questions": [
+   {"q_vi": "Wann ist der Antrag einzureichen?", "options": ["spätestens zwei Wochen vor Ablauf", "am letzten Tag", "nach Ablauf des Visums"], "answer": 0},
+   {"q_vi": "Was ist zum Termin mitzubringen?", "options": ["der Pass und ein Foto", "nur das Formular", "Geld in bar"], "answer": 0},
+   {"q_vi": "\"Das Büro ist geöffnet\" beschreibt …", "options": ["einen Zustand", "einen Vorgang"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Das Formular ist bis Freitag auszufüllen.", "vi": "Đơn phải điền xong trước thứ Sáu."},
+  {"text": "Das Problem lässt sich leicht lösen.", "vi": "Vấn đề dễ giải quyết."},
+  {"text": "Die Kaffeemaschine ist leicht zu bedienen.", "vi": "Máy pha cà phê dễ dùng."},
+  {"text": "Das Museum ist heute geöffnet.", "vi": "Bảo tàng hôm nay mở cửa."},
+  {"text": "Bitte beachten Sie die Regeln.", "vi": "Xin lưu ý các quy định."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Der Antrag ist einzureichen.", "vi": "Đơn phải được nộp."},
+   {"answer": "Das lässt sich reparieren.", "vi": "Cái đó sửa được."},
+   {"answer": "Die Frucht ist essbar.", "vi": "Quả này ăn được."},
+   {"answer": "Man mischt das Ei mit Zucker.", "vi": "Người ta trộn trứng với đường."},
+   {"answer": "Die Tür ist geöffnet.", "vi": "Cửa đang mở."}
+  ],
+  "gap": [
+   {"text": "Das Formular ist bis Montag ___. (ausfüllen)", "vi": "Đơn phải điền trước thứ Hai.", "options": ["auszufüllen", "zu ausfüllen", "ausgefüllt zu"], "answer": "auszufüllen", "hint_vi": "động từ tách → aus-zu-füllen"},
+   {"text": "Das Gerät ___ sich leicht bedienen.", "vi": "Thiết bị dễ sử dụng.", "options": ["lässt", "ist", "wird"], "answer": "lässt", "hint_vi": "sich lassen + nguyên mẫu"},
+   {"text": "Der Plan ist teuer, aber ___.", "vi": "Kế hoạch tốn kém nhưng khả thi.", "options": ["machbar", "essbar", "lösen"], "answer": "machbar", "hint_vi": "có thể làm được → machbar"},
+   {"text": "Die Fenster ___ schon geschlossen. (Zustand)", "vi": "Cửa sổ đã đóng rồi.", "options": ["sind", "werden", "lassen"], "answer": "sind", "hint_vi": "trạng thái → sein + Partizip II"},
+   {"text": "Die Frist ist unbedingt ___.", "vi": "Phải giữ đúng thời hạn.", "options": ["einzuhalten", "eingehalten", "einhalten zu"], "answer": "einzuhalten", "hint_vi": "ist + zu + nguyên mẫu, động từ tách"},
+   {"text": "Bitte ___ Sie die Regeln im Tempel.", "vi": "Xin lưu ý quy định trong đền.", "options": ["beachten", "bedienen", "mischen"], "answer": "beachten", "hint_vi": "lưu ý → beachten"}
+  ],
+  "dictation": [
+   {"text": "Das lässt sich lösen.", "vi": "Cái đó giải quyết được."},
+   {"text": "Die Tür ist geöffnet.", "vi": "Cửa đang mở."},
+   {"text": "Der Antrag ist einzureichen.", "vi": "Đơn phải được nộp."}
+  ],
+  "dialogue": {
+   "title_vi": "Hướng dẫn khách dùng két sắt", "scene_vi": "Ông Berger không biết dùng két sắt trong phòng; mày là lễ tân giải thích qua điện thoại.",
+   "turns": [
+    {"speaker": "Herr Berger", "text": "Der Safe in meinem Zimmer funktioniert nicht. Er ist zu.", "vi": "Két sắt trong phòng tôi không hoạt động. Nó bị khóa."},
+    {"choose": [
+     {"text": "Kein Problem, das lässt sich leicht lösen. Zuerst ist die Taste \"Reset\" zu drücken.", "ok": true, "why_vi": "lässt sich lösen; ist … zu drücken."},
+     {"text": "Kein Problem, das lässt sich leicht gelöst.", "ok": false, "why_vi": "Sau lassen là nguyên mẫu: lösen."}
+    ]},
+    {"speaker": "Herr Berger", "text": "Gut, gemacht. Und jetzt?", "vi": "Được, xong rồi. Giờ sao?"},
+    {"choose": [
+     {"text": "Jetzt geben Sie einen neuen Code mit vier Zahlen ein.", "ok": true, "why_vi": "Hướng dẫn trực tiếp, đúng động từ tách eingeben."},
+     {"text": "Jetzt ist einen neuen Code zu eingeben.", "ok": false, "why_vi": "Sai: phải là einzugeben và chủ ngữ ở Nominativ (ein neuer Code)."}
+    ]},
+    {"speaker": "Herr Berger", "text": "Ah, jetzt ist er offen. Danke!", "vi": "À, giờ mở rồi. Cảm ơn!"},
+    {"choose": [
+     {"text": "Gern geschehen. Die Anleitung liegt übrigens auch im Schrank.", "ok": true, "why_vi": "Lịch sự, thêm thông tin hữu ích."},
+     {"text": "Gern geschehen. Die Anleitung ist im Schrank zu liegen.", "ok": false, "why_vi": "Sai nghĩa: sein + zu = phải/có thể bị làm, không hợp với liegen."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Die", "Frist", "ist", "unbedingt", "einhalten."], "wrong": 4, "fix": "einzuhalten.", "why_vi": "ist + zu + nguyên mẫu; động từ tách: zu chen giữa → einzuhalten."},
+   {"words": ["Das", "Problem", "lässt", "sich", "leicht", "gelöst."], "wrong": 5, "fix": "lösen.", "why_vi": "sich lassen + nguyên mẫu."},
+   {"words": ["Das", "Museum", "wird", "von", "8", "bis", "17", "Uhr", "geöffnet."], "wrong": 2, "fix": "ist", "why_vi": "Giờ mở cửa là trạng thái → ist geöffnet."},
+   {"words": ["Ist", "diese", "Frucht", "machbar?"], "wrong": 3, "fix": "essbar?", "why_vi": "ăn được → essbar."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Der Antrag muss eingereicht werden. = Der Antrag ist ___.", "options": ["einzureichen", "zu einreichen", "eingereicht zu"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das Fenster kann geöffnet werden. = Das Fenster lässt sich ___.", "options": ["öffnen", "geöffnet", "zu öffnen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Man kann das Wasser trinken. = Das Wasser ist ___.", "options": ["trinkbar", "essbar", "machbar"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Zustand: Die Rechnung ___ schon bezahlt.", "options": ["ist", "wird", "lässt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Die Regeln sind zu beachten.", "Die Regeln sind beachten zu.", "Die Regeln lassen beachten."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Anleitung\" bedeutet:", "options": ["bản hướng dẫn", "giấy phép", "đơn xin"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"einhalten\" bedeutet:", "options": ["giữ đúng (hạn, quy định)", "trộn", "vận hành"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bước\"", "answer": ["der Schritt"]},
+  {"type": "type", "skill": "grammar", "q_vi": "ist + zu + \"anmelden\": Man ist … (gõ dạng có zu)", "answer": ["anzumelden"]},
+  {"type": "listen", "skill": "listening", "audio": "Mit einem Mixer lässt sich das schneller machen.", "q_vi": "Dùng gì thì nhanh hơn?", "options": ["máy đánh trứng", "thìa", "nước lạnh"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Im ersten Schritt wird das Eigelb mit Zucker gemischt.", "q_vi": "Bước một làm gì?", "options": ["trộn lòng đỏ với đường", "pha cà phê", "đun sữa"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Fehlende Unterlagen können leider nicht nachgereicht werden.", "q_vi": "Kann man fehlende Unterlagen später bringen?", "options": ["Nein.", "Ja."], "answer": 0}
+ ]}
+}

@@ -1,0 +1,162 @@
+{
+ "id": "en-b2-u13", "level": "B2", "order": 13,
+ "title": "Heritage tours", "title_vi": "Thuyết minh di sản",
+ "can_do": ["I can give a short guided commentary about a heritage site in English.", "I can use participle clauses (Built in 1070, …) and non-defining relative clauses to give extra information.", "I can answer visitors' questions about history and rules at a site."],
+ "can_do_vi": ["Tôi thuyết minh ngắn bằng tiếng Anh về một di sản.", "Tôi dùng mệnh đề phân từ (Built in 1070, …) và mệnh đề quan hệ không xác định để thêm thông tin.", "Tôi trả lời câu hỏi của khách về lịch sử và quy định ở điểm tham quan."],
+ "vocab": [
+  {"noun": "dynasty", "art": "a", "pl": "dynasties", "ps": "z", "vi": "triều đại", "ex": "Hue was the capital of the Nguyen dynasty.", "exvi": "Huế là kinh đô của triều Nguyễn."},
+  {"noun": "emperor", "art": "an", "pl": "emperors", "ps": "z", "vi": "hoàng đế", "ex": "The emperors lived inside the citadel.", "exvi": "Các hoàng đế sống trong kinh thành."},
+  {"noun": "citadel", "art": "a", "pl": "citadels", "ps": "z", "vi": "thành, kinh thành", "ex": "The Imperial Citadel of Thang Long became a World Heritage Site in 2010.", "exvi": "Hoàng thành Thăng Long thành di sản thế giới năm 2010."},
+  {"noun": "tomb", "art": "a", "pl": "tombs", "ps": "z", "vi": "lăng mộ", "ex": "Some royal tombs near Hue are surrounded by gardens.", "exvi": "Một số lăng vua gần Huế có vườn bao quanh."},
+  {"noun": "architecture", "nopl": true, "vi": "kiến trúc", "ex": "Hoi An's architecture mixes local and foreign styles.", "exvi": "Kiến trúc Hội An pha trộn phong cách bản địa và nước ngoài."},
+  {"noun": "ruin", "art": "a", "pl": "ruins", "ps": "z", "vi": "phế tích", "ex": "The ruins of My Son lie in a green valley.", "exvi": "Phế tích Mỹ Sơn nằm trong một thung lũng xanh."},
+  {"noun": "pagoda", "art": "a", "pl": "pagodas", "ps": "z", "vi": "chùa", "ex": "The One Pillar Pagoda was first built in 1049.", "exvi": "Chùa Một Cột được xây lần đầu năm 1049."},
+  {"noun": "scholar", "art": "a", "pl": "scholars", "ps": "z", "vi": "học giả, nho sĩ", "ex": "The names of successful scholars were carved on stone.", "exvi": "Tên những người đỗ đạt được khắc trên bia đá."},
+  {"noun": "century", "art": "a", "pl": "centuries", "ps": "z", "vi": "thế kỷ", "ex": "The bridge was built at the end of the nineteenth century.", "exvi": "Cây cầu được xây vào cuối thế kỷ mười chín."},
+  {"verb": "restore", "s3": "restores", "past": "restored", "vi": "trùng tu, khôi phục", "ex": "Destroyed in 1954, the pagoda was later restored.", "exvi": "Bị phá năm 1954, ngôi chùa sau đó được phục dựng."},
+  {"verb": "preserve", "s3": "preserves", "past": "preserved", "vi": "bảo tồn", "ex": "It is important to preserve old houses.", "exvi": "Bảo tồn nhà cổ là điều quan trọng."},
+  {"verb": "dedicate", "s3": "dedicates", "past": "dedicated", "vi": "dâng hiến, thờ (dedicated to)", "ex": "The Temple of Literature is dedicated to Confucius.", "exvi": "Văn Miếu thờ Khổng Tử."},
+  {"verb": "date back", "s3": "dates back", "past": "dated back", "vi": "có từ (thời gian)", "ex": "The temple dates back to 1070.", "exvi": "Ngôi đền có từ năm 1070."},
+  {"word": "original", "pos": "adj", "vi": "nguyên bản, ban đầu", "ex": "Only a few original buildings survive.", "exvi": "Chỉ còn vài công trình nguyên bản."},
+  {"word": "sacred", "pos": "adj", "vi": "linh thiêng", "ex": "Please be quiet. This is a sacred place.", "exvi": "Xin giữ im lặng. Đây là nơi linh thiêng."},
+  {"word": "cultural", "pos": "adj", "vi": "thuộc văn hóa", "ex": "Hoi An has a rich cultural heritage.", "exvi": "Hội An có di sản văn hóa phong phú."}
+ ],
+ "grammar": {
+  "id": "en-g-participle-clauses",
+  "title": "Participle clauses and non-defining relative clauses",
+  "title_vi": "Mệnh đề phân từ và mệnh đề quan hệ không xác định",
+  "explain": [
+   "Guides and guidebooks add a lot of background information to one sentence. Two useful tools are participle clauses and non-defining relative clauses.",
+   "Past participle clause (passive meaning): Built in 1070, the Temple of Literature is one of Hanoi's oldest sites. (= It was built in 1070 and it is …)",
+   "Present participle clause (active meaning): Standing in the middle of a pond, the pagoda looks like a lotus. (= The pagoda stands … and it looks …)",
+   "Having + past participle shows an earlier action: Having visited the citadel, we walked to the river.",
+   "The subject of the participle clause must be the same as the subject of the main clause. Wrong: Built in 1070, we visited the temple. (We weren't built in 1070!)",
+   "Non-defining relative clauses add extra information with commas, using which, who, whose, where or when (never that): Hoi An, which became a World Heritage Site in 1999, is famous for its lanterns."
+  ],
+  "explain_vi": [
+   "Hướng dẫn viên và sách du lịch hay dồn nhiều thông tin nền vào một câu. Hai công cụ hữu ích là mệnh đề phân từ và mệnh đề quan hệ không xác định.",
+   "Phân từ quá khứ (nghĩa bị động): Built in 1070, the Temple of Literature is … (được xây năm 1070, Văn Miếu là …).",
+   "Phân từ hiện tại (nghĩa chủ động): Standing in the middle of a pond, the pagoda looks like a lotus (nằm giữa hồ, ngôi chùa trông như bông sen).",
+   "Having + V3 chỉ hành động xảy ra trước: Having visited the citadel, we walked to the river.",
+   "Chủ ngữ của mệnh đề phân từ phải trùng chủ ngữ câu chính. Sai: Built in 1070, we visited the temple (chúng ta đâu được xây năm 1070!).",
+   "Mệnh đề quan hệ không xác định thêm thông tin phụ, có dấu phẩy, dùng which, who, whose, where, when (không dùng that): Hoi An, which became a World Heritage Site in 1999, is famous for its lanterns."
+  ],
+  "table": {
+   "head": ["full sentences", "participle clause / relative clause"],
+   "rows": [
+    ["The temple was built in 1070. It is very old.", "Built in 1070, the temple is very old."], ["The pagoda stands in a pond. It looks like a lotus.", "Standing in a pond, the pagoda looks like a lotus."],
+    ["We visited the citadel. Then we had lunch.", "Having visited the citadel, we had lunch."], ["Hoi An is famous for lanterns. It became a World Heritage Site in 1999.", "Hoi An, which became a World Heritage Site in 1999, is famous for lanterns."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng có lối \"Được xây năm 1070, Văn Miếu …\" nên dễ dùng. Bẫy lớn: chủ ngữ phải khớp (Built in 1070, the temple …, không phải Built in 1070, we …). Lỗi hay gặp: dùng that trong mệnh đề có dấu phẩy (Hoi An, that is …), quên dấu phẩy, và nhầm Building/Built (chủ động/bị động).",
+  "correct": ["Built in 1070, the Temple of Literature is dedicated to Confucius.", "Standing in the middle of a pond, the One Pillar Pagoda looks like a lotus flower.", "Hoi An, which became a World Heritage Site in 1999, is famous for its lanterns.", "Long Bien Bridge, which was built between 1899 and 1902, crosses the Red River."],
+  "wrong": [
+   {"text": "Built in 1070, we visited the temple.", "fix": "Built in 1070, the temple was the first stop on our tour.", "why_vi": "Chủ ngữ phải là vật được xây."},
+   {"text": "Hoi An, that is in central Vietnam, is beautiful.", "fix": "Hoi An, which is in central Vietnam, is beautiful.", "why_vi": "Có dấu phẩy → which, không dùng that."},
+   {"text": "Building in 1070, the temple is very old.", "fix": "Built in 1070, the temple is very old.", "why_vi": "Nghĩa bị động → V3 (Built)."},
+   {"text": "Having visit the citadel, we had lunch.", "fix": "Having visited the citadel, we had lunch.", "why_vi": "Having + V3."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết minh ở Văn Miếu",
+  "lines": [
+   {"speaker": "Guide", "text": "Welcome to the Temple of Literature. Built in 1070, it is dedicated to Confucius.", "vi": "Chào mừng đến Văn Miếu. Được xây năm 1070, nơi đây thờ Khổng Tử."},
+   {"speaker": "Guide", "text": "In 1076, the Imperial Academy was set up here. It is often called Vietnam's first national university.", "vi": "Năm 1076, Quốc Tử Giám được lập ở đây. Nơi này thường được gọi là trường đại học quốc gia đầu tiên của Việt Nam."},
+   {"speaker": "Tourist", "text": "What are those stone tablets on the turtles?", "vi": "Những tấm bia đá trên lưng rùa là gì vậy?"},
+   {"speaker": "Guide", "text": "They show the names of scholars who passed the royal exams. Please don't touch them; they are very old and sacred to many people.", "vi": "Bia khắc tên những người đỗ các kỳ thi của triều đình. Xin đừng chạm vào; chúng rất cổ và linh thiêng với nhiều người."},
+   {"speaker": "Guide", "text": "Having seen the courtyards, we will now walk to the last building.", "vi": "Xem xong các sân, bây giờ chúng ta đi đến tòa nhà cuối cùng."}
+  ],
+  "questions": [
+   {"q_vi": "When was the Temple of Literature built?", "options": ["in 1070", "in 1076", "in 1049"], "answer": 0},
+   {"q_vi": "What do the stone tablets show?", "options": ["names of scholars who passed exams", "names of emperors", "maps of Hanoi"], "answer": 0},
+   {"q_vi": "What does the guide ask visitors not to do?", "options": ["touch the tablets", "take photos", "speak English"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Lộ trình di sản Hà Nội",
+  "text": "A half-day heritage walk in Hanoi\nStart your morning at the Temple of Literature, which dates back to 1070. Dedicated to Confucius, it later became the home of the Imperial Academy, founded in 1076. Next, take a short taxi ride to the One Pillar Pagoda. First built in 1049, it was destroyed in 1954 and later rebuilt. Standing on a single pillar in a pond, it is designed to look like a lotus flower. Afterwards, visit the Imperial Citadel of Thang Long, which became a UNESCO World Heritage Site in 2010. Finally, end your walk at Long Bien Bridge, built between 1899 and 1902. Crossing the bridge at sunset, you can watch trains rattle past and enjoy views of the Red River.",
+  "vi": "Một buổi sáng đi bộ khám phá di sản Hà Nội\nBắt đầu buổi sáng ở Văn Miếu, có từ năm 1070. Thờ Khổng Tử, nơi đây sau đó trở thành Quốc Tử Giám, lập năm 1076. Tiếp theo, đi taxi một đoạn ngắn đến chùa Một Cột. Được xây lần đầu năm 1049, chùa bị phá năm 1954 và sau đó được dựng lại. Đứng trên một cột duy nhất giữa hồ, chùa được thiết kế giống bông sen. Sau đó, thăm Hoàng thành Thăng Long, được UNESCO công nhận di sản thế giới năm 2010. Cuối cùng, kết thúc ở cầu Long Biên, xây từ 1899 đến 1902. Đi qua cầu lúc hoàng hôn, bạn có thể ngắm tàu chạy qua và ngắm sông Hồng.",
+  "questions": [
+   {"q_vi": "When was the Imperial Academy founded?", "options": ["in 1076", "in 1070", "in 1902"], "answer": 0},
+   {"q_vi": "What happened to the One Pillar Pagoda in 1954?", "options": ["It was destroyed.", "It was first built.", "It became a World Heritage Site."], "answer": 0},
+   {"q_vi": "When did the Imperial Citadel become a World Heritage Site?", "options": ["in 2010", "in 1999", "in 1993"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Built in 1070, the temple is dedicated to Confucius.", "vi": "Được xây năm 1070, ngôi đền thờ Khổng Tử."},
+  {"text": "Hoi An, which became a World Heritage Site in 1999, is famous for its lanterns.", "vi": "Hội An, được công nhận di sản thế giới năm 1999, nổi tiếng với đèn lồng."},
+  {"text": "Please don't touch the tablets. They are very old.", "vi": "Xin đừng chạm vào bia. Chúng rất cổ."},
+  {"text": "Having seen the courtyards, we will walk to the last building.", "vi": "Xem xong các sân, chúng ta đi đến tòa nhà cuối."},
+  {"text": "This is a sacred place, so please be quiet.", "vi": "Đây là nơi linh thiêng, xin giữ im lặng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "The temple dates back to 1070.", "vi": "Ngôi đền có từ năm 1070."},
+   {"answer": "Built in 1049, the pagoda is famous.", "vi": "Được xây năm 1049, ngôi chùa nổi tiếng."},
+   {"answer": "It is important to preserve old houses.", "vi": "Bảo tồn nhà cổ là quan trọng."},
+   {"answer": "The emperors lived in the citadel.", "vi": "Các hoàng đế sống trong kinh thành."},
+   {"answer": "Hoi An has a rich cultural heritage.", "vi": "Hội An có di sản văn hóa phong phú."}
+  ],
+  "gap": [
+   {"text": "___ in 1070, the Temple of Literature is very old.", "vi": "Được xây năm 1070, Văn Miếu rất cổ.", "options": ["Built", "Building", "Having build"], "answer": "Built", "hint_vi": "bị động → V3"},
+   {"text": "___ in a pond, the pagoda looks like a lotus.", "vi": "Nằm giữa hồ, ngôi chùa trông như hoa sen.", "options": ["Standing", "Stood", "Stands"], "answer": "Standing", "hint_vi": "chủ động → V-ing"},
+   {"text": "Hoi An, ___ is in central Vietnam, is very popular.", "vi": "Hội An, ở miền Trung, rất nổi tiếng.", "options": ["which", "that", "who"], "answer": "which", "hint_vi": "có dấu phẩy → which"},
+   {"text": "___ visited the museum, we went for lunch.", "vi": "Thăm bảo tàng xong, chúng tôi đi ăn trưa.", "options": ["Having", "Have", "Had"], "answer": "Having", "hint_vi": "Having + V3"},
+   {"text": "Hoi An became a World Heritage Site in ___.", "vi": "Hội An thành di sản thế giới năm 1999.", "options": ["1999", "2010", "1993"], "answer": "1999", "hint_vi": "theo bài: 1999"},
+   {"text": "The temple is ___ to Confucius.", "vi": "Ngôi đền thờ Khổng Tử.", "options": ["dedicated", "restored", "preserved"], "answer": "dedicated", "hint_vi": "dedicated to"}
+  ],
+  "dictation": [
+   {"text": "The temple dates back to 1070.", "vi": "Ngôi đền có từ năm 1070."},
+   {"text": "This is a sacred place.", "vi": "Đây là nơi linh thiêng."},
+   {"text": "The pagoda was restored.", "vi": "Ngôi chùa đã được phục dựng."}
+  ],
+  "dialogue": {
+   "title_vi": "Trả lời khách ở chùa Một Cột", "scene_vi": "Mày dẫn đoàn khách Úc; bà Parker hỏi về chùa Một Cột.",
+   "turns": [
+    {"speaker": "Mrs. Parker", "text": "Is this the original pagoda from 1049?", "vi": "Đây có phải ngôi chùa nguyên bản từ năm 1049 không?"},
+    {"choose": [
+     {"text": "Not exactly. First built in 1049, it was destroyed in 1954 and then rebuilt.", "ok": true, "why_vi": "Đúng sự kiện; mệnh đề phân từ đúng chủ ngữ."},
+     {"text": "Yes, it has never been changed since 1049.", "ok": false, "why_vi": "Sai sự thật: chùa bị phá năm 1954 và được dựng lại."}
+    ]},
+    {"speaker": "Mrs. Parker", "text": "Why does it look like a flower?", "vi": "Sao nó trông giống bông hoa?"},
+    {"choose": [
+     {"text": "Standing on one pillar in a pond, it is designed to look like a lotus.", "ok": true, "why_vi": "Mệnh đề phân từ chủ động, chủ ngữ là it (ngôi chùa)."},
+     {"text": "Standing on one pillar, we think it looks like a lotus.", "ok": false, "why_vi": "Chủ ngữ sai: chúng ta không đứng trên cột."}
+    ]},
+    {"speaker": "Mrs. Parker", "text": "Can I go up and look inside?", "vi": "Tôi lên xem bên trong được không?"},
+    {"choose": [
+     {"text": "Visitors usually look from the steps. It's a sacred place, so please follow the signs.", "ok": true, "why_vi": "Nhắc quy định lịch sự, không bịa chi tiết."},
+     {"text": "Of course, you can climb wherever you like.", "ok": false, "why_vi": "Không phù hợp với nơi linh thiêng."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Building", "in", "1070,", "the", "temple", "is", "very", "old."], "wrong": 0, "fix": "Built", "why_vi": "Bị động → Built."},
+   {"words": ["Hoi", "An,", "that", "is", "in", "central", "Vietnam,", "is", "lovely."], "wrong": 2, "fix": "which", "why_vi": "Có dấu phẩy → which."},
+   {"words": ["Having", "visit", "the", "citadel,", "we", "had", "lunch."], "wrong": 1, "fix": "visited", "why_vi": "Having + V3."},
+   {"words": ["The", "temple", "dates", "back", "from", "1070."], "wrong": 4, "fix": "to", "why_vi": "date back to."}
+  ],
+  "aanthe": [
+   {"word": "emperor", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "ancient citadel", "answer": "an", "why_vi": "/eɪ/ là nguyên âm"},
+   {"word": "UNESCO site", "answer": "a", "why_vi": "UNESCO đọc /j/"},
+   {"word": "hour-long tour", "answer": "an", "why_vi": "h câm"},
+   {"word": "royal tomb", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "original building", "answer": "an", "why_vi": "/ə/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "___ in 1902, the bridge crosses the Red River.", "options": ["Completed", "Completing", "Having complete"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["Built in 1070, the temple is very old.", "Built in 1070, we visited the temple.", "Building in 1070, the temple is very old."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Hue, ___ was the capital of the Nguyen dynasty, is in central Vietnam.", "options": ["which", "that", "who"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ finished the tour, the guests went back to the hotel.", "options": ["Having", "Have", "Had"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "First built in 1049, it was destroyed in 1954 and later rebuilt.", "q_vi": "Is today's pagoda the original from 1049?", "options": ["No, it was rebuilt.", "Yes."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"preserve\" nghĩa là gì?", "options": ["bảo tồn", "phá hủy", "thờ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sacred\" nghĩa là gì?", "options": ["linh thiêng", "cổ xưa", "nguyên bản"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"triều đại\"", "answer": ["dynasty", "a dynasty"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"hoàng đế\"", "answer": ["emperor", "an emperor"]},
+  {"type": "listen", "skill": "listening", "audio": "Built in 1070, it is dedicated to Confucius.", "q_vi": "Văn Miếu thờ ai?", "options": ["Khổng Tử", "một hoàng đế", "Đức Phật"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "In 1076, the Imperial Academy was set up here.", "q_vi": "Quốc Tử Giám lập năm nào?", "options": ["1076", "1070", "1049"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Visit the Imperial Citadel of Thang Long, which became a UNESCO World Heritage Site in 2010.", "q_vi": "When did Thang Long become a World Heritage Site?", "options": ["2010", "1999"], "answer": 0}
+ ]}
+}

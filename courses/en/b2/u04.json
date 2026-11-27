@@ -1,0 +1,963 @@
+{
+ "id": "en-b2-u04",
+ "course": "en",
+ "level": "B2",
+ "order": 4,
+ "title": "However…",
+ "title_vi": "Tuy nhiên…",
+ "can_do_vi": [
+  "Tôi so sánh hai lựa chọn và thể hiện sự đối lập rõ ràng.",
+  "Tôi dùng đúng although, despite, whereas, however và nevertheless.",
+  "Tôi viết được đoạn văn cân bằng về ưu và nhược điểm."
+ ],
+ "vocab": [
+  {
+   "id": "en-b2-u04-v01",
+   "lemma": "although",
+   "pos": "conj",
+   "meaning_vi": "mặc dù (+ mệnh đề)",
+   "examples": [
+    {
+     "en": "Although the hostel was cheap, it was very clean.",
+     "vi": "Mặc dù nhà nghỉ rẻ, nó rất sạch."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɔlˈðoʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v02",
+   "lemma": "spacious",
+   "pos": "adj",
+   "meaning_vi": "rộng rãi",
+   "examples": [
+    {
+     "en": "The room was spacious, whereas the bathroom was tiny.",
+     "vi": "Phòng rộng rãi, trong khi phòng tắm thì bé xíu."
+    }
+   ],
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "ipa": {
+    "us": "/ˈspeɪʃəs/"
+   }
+  },
+  {
+   "id": "en-b2-u04-v03",
+   "lemma": "whereas",
+   "pos": "conj",
+   "meaning_vi": "trong khi (đối lập)",
+   "examples": [
+    {
+     "en": "Hanoi has four seasons, whereas Saigon is hot all year.",
+     "vi": "Hà Nội có bốn mùa, trong khi Sài Gòn nóng quanh năm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/(h)wɛrˈæz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v04",
+   "lemma": "nevertheless",
+   "pos": "adv",
+   "meaning_vi": "tuy vậy, dù sao",
+   "examples": [
+    {
+     "en": "The flight was delayed. Nevertheless, we arrived in time for dinner.",
+     "vi": "Chuyến bay bị trễ. Tuy vậy, chúng tôi vẫn kịp bữa tối."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌnɛvɚðəˈlɛs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v05",
+   "lemma": "moreover",
+   "pos": "adv",
+   "meaning_vi": "hơn nữa",
+   "examples": [
+    {
+     "en": "The train is cheaper. Moreover, it's more comfortable.",
+     "vi": "Tàu rẻ hơn. Hơn nữa, nó thoải mái hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/morˈoʊvɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v06",
+   "lemma": "overall",
+   "pos": "adv",
+   "meaning_vi": "nhìn chung",
+   "examples": [
+    {
+     "en": "Overall, it was a great trip.",
+     "vi": "Nhìn chung, đó là chuyến đi tuyệt vời."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌoʊvɚˈɔl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v07",
+   "lemma": "contrast",
+   "pos": "noun",
+   "article": "a",
+   "plural": "contrasts",
+   "plural_sound": "s",
+   "meaning_vi": "sự tương phản",
+   "examples": [
+    {
+     "en": "There is a big contrast between the city and the countryside.",
+     "vi": "Có sự tương phản lớn giữa thành phố và nông thôn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɑntræst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v08",
+   "lemma": "drawback",
+   "pos": "noun",
+   "article": "a",
+   "plural": "drawbacks",
+   "plural_sound": "s",
+   "meaning_vi": "nhược điểm",
+   "examples": [
+    {
+     "en": "The only drawback is the long journey.",
+     "vi": "Nhược điểm duy nhất là chặng đường dài."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdrɔˌbæk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v09",
+   "lemma": "budget",
+   "pos": "noun",
+   "article": "a",
+   "plural": "budgets",
+   "plural_sound": "s",
+   "meaning_vi": "ngân sách",
+   "examples": [
+    {
+     "en": "We're traveling on a small budget.",
+     "vi": "Chúng tôi đi du lịch với ngân sách nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbʌdʒɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v10",
+   "lemma": "luxury",
+   "pos": "noun",
+   "article": "a",
+   "plural": "luxuries",
+   "plural_sound": "z",
+   "meaning_vi": "sự xa xỉ; thứ xa xỉ",
+   "examples": [
+    {
+     "en": "A sea view is a luxury I can't afford.",
+     "vi": "Phòng nhìn ra biển là thứ xa xỉ tôi không kham nổi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlʌɡʒəri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v11",
+   "lemma": "comfort",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự thoải mái",
+   "examples": [
+    {
+     "en": "I prefer comfort to speed.",
+     "vi": "Tôi thích thoải mái hơn nhanh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkʌmfɚt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v12",
+   "lemma": "compare",
+   "pos": "verb",
+   "s3": "compares",
+   "past": "compared",
+   "meaning_vi": "so sánh",
+   "examples": [
+    {
+     "en": "Let's compare the two hotels.",
+     "vi": "Hãy so sánh hai khách sạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəmˈpɛɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v13",
+   "lemma": "rate",
+   "pos": "verb",
+   "s3": "rates",
+   "past": "rated",
+   "meaning_vi": "đánh giá, chấm điểm",
+   "examples": [
+    {
+     "en": "Guests rated the hotel highly, although it was old.",
+     "vi": "Khách chấm khách sạn điểm cao dù nó đã cũ."
+    }
+   ],
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "ipa": {
+    "us": "/reɪt/"
+   }
+  },
+  {
+   "id": "en-b2-u04-v14",
+   "lemma": "attract",
+   "pos": "verb",
+   "s3": "attracts",
+   "past": "attracted",
+   "meaning_vi": "thu hút",
+   "examples": [
+    {
+     "en": "The festival attracts thousands of visitors.",
+     "vi": "Lễ hội thu hút hàng nghìn khách."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈtrækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v15",
+   "lemma": "affordable",
+   "pos": "adj",
+   "meaning_vi": "giá phải chăng",
+   "examples": [
+    {
+     "en": "Street food is tasty and affordable.",
+     "vi": "Đồ ăn đường phố ngon và giá phải chăng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈfɔrdəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u04-v16",
+   "lemma": "reliable",
+   "pos": "adj",
+   "meaning_vi": "đáng tin cậy",
+   "examples": [
+    {
+     "en": "The bus is cheap, whereas the train is more reliable.",
+     "vi": "Xe buýt rẻ, trong khi tàu đáng tin cậy hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈlaɪəbl̩/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can compare two options and show contrast clearly.",
+  "I can use although, despite, whereas, however and nevertheless correctly.",
+  "I can write a balanced paragraph about advantages and drawbacks."
+ ],
+ "grammar": {
+  "id": "en-g-contrast-linkers",
+  "title": "Linking contrast: although, despite, whereas, however",
+  "title_vi": "Liên từ chỉ sự đối lập",
+  "explain": [
+   "although / even though + clause (subject + verb): Although it rained, we went out. Even though is stronger.",
+   "despite / in spite of + noun or -ing (no clause!): Despite the rain, we went out. Despite feeling tired, she kept walking. To add a clause, use despite the fact that …",
+   "whereas / while compare two different facts in one sentence: The bus is cheap, whereas the train is fast.",
+   "however / nevertheless start a new sentence (or come after a semicolon) and are followed by a comma: The hotel was old. However, the staff were wonderful.",
+   "Don't use two contrast words for one idea: Although it was cheap, but it was good is wrong."
+  ],
+  "explain_vi": [
+   "although / even though + mệnh đề (chủ ngữ + động từ): Although it rained, we went out. Even though mạnh hơn.",
+   "despite / in spite of + danh từ hoặc V-ing (KHÔNG + mệnh đề): Despite the rain … / Despite feeling tired … Muốn dùng mệnh đề thì: despite the fact that …",
+   "whereas / while so sánh hai sự thật khác nhau trong một câu: The bus is cheap, whereas the train is fast.",
+   "however / nevertheless mở câu mới (hoặc sau dấu chấm phẩy) và có dấu phẩy theo sau: The hotel was old. However, the staff were wonderful.",
+   "Không dùng hai từ đối lập cho một ý: Although it was cheap, but … là sai."
+  ],
+  "table": {
+   "head": [
+    "linker",
+    "followed by",
+    "example"
+   ],
+   "rows": [
+    [
+     "although / even though",
+     "clause",
+     "Although it was late, we stayed."
+    ],
+    [
+     "despite / in spite of",
+     "noun / -ing",
+     "Despite the noise, I slept well."
+    ],
+    [
+     "whereas / while",
+     "clause (comparison)",
+     "I like tea, whereas she likes coffee."
+    ],
+    [
+     "however / nevertheless",
+     "new sentence + comma",
+     "It was expensive. However, it was worth it."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hay nói \"mặc dù … nhưng …\" (hai từ). Tiếng Anh chỉ dùng MỘT: Although …, … (không có but). Lỗi hay gặp: \"Despite it rained\" (despite không + mệnh đề), \"Although it was cheap, but…\", và dùng however như but giữa câu không có dấu câu (It was old however it was nice).",
+  "correct": [
+   "Although the room was small, it was very comfortable.",
+   "Despite the traffic, we arrived on time.",
+   "The north is cool in winter, whereas the south is warm.",
+   "The museum was crowded. Nevertheless, we enjoyed it."
+  ],
+  "wrong": [
+   {
+    "text": "Despite it rained, we went out.",
+    "fix": "Although it rained, we went out.",
+    "why_vi": "despite không + mệnh đề."
+   },
+   {
+    "text": "Although it was cheap, but it was good.",
+    "fix": "Although it was cheap, it was good.",
+    "why_vi": "Bỏ but."
+   },
+   {
+    "text": "In spite of be tired, she continued.",
+    "fix": "In spite of being tired, she continued.",
+    "why_vi": "in spite of + V-ing."
+   },
+   {
+    "text": "It was expensive however it was worth it.",
+    "fix": "It was expensive. However, it was worth it.",
+    "why_vi": "however mở câu mới + dấu phẩy."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chọn tàu hay máy bay",
+  "lines": [
+   {
+    "speaker": "Ken",
+    "text": "Should we fly or take the train to Hue?",
+    "vi": "Mình nên bay hay đi tàu vào Huế?"
+   },
+   {
+    "speaker": "Linh",
+    "text": "Flying takes about an hour, whereas the train takes all night.",
+    "vi": "Bay mất khoảng một tiếng, trong khi tàu mất cả đêm."
+   },
+   {
+    "speaker": "Ken",
+    "text": "But we're on a small budget. Moreover, we save a hotel night on the train.",
+    "vi": "Nhưng mình có ngân sách nhỏ. Hơn nữa, đi tàu tiết kiệm được một đêm khách sạn."
+   },
+   {
+    "speaker": "Linh",
+    "text": "True. Although the train is slower, the views along the coast are beautiful.",
+    "vi": "Đúng. Mặc dù tàu chậm hơn, cảnh dọc bờ biển rất đẹp."
+   },
+   {
+    "speaker": "Ken",
+    "text": "Then let's take the train, despite the long journey.",
+    "vi": "Vậy đi tàu đi, dù chặng đường dài."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "How long does the flight take?",
+    "options": [
+     "about an hour",
+     "all night",
+     "three hours"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is another advantage of the train?",
+    "options": [
+     "They save a hotel night.",
+     "It's faster.",
+     "It has free food."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do they decide?",
+    "options": [
+     "to take the train",
+     "to fly",
+     "to stay at home"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "So sánh hai kiểu chỗ ở",
+  "text": "Hotels or homestays?\nWhen planning a trip, many travelers compare hotels and homestays. Hotels usually offer more comfort and reliable service, whereas homestays give you a real taste of local life. Although homestays are often more affordable, they may not have air conditioning or private bathrooms. Hotels, in contrast, can be expensive in the high season. Nevertheless, a good hotel is a small luxury after a long day of travel. Overall, the choice depends on your budget and what you want from your trip. Some travelers prefer a mix: a few nights in a homestay and one in a hotel.",
+  "vi": "Khách sạn hay homestay?\nKhi lên kế hoạch, nhiều du khách so sánh khách sạn với homestay. Khách sạn thường thoải mái hơn và dịch vụ đáng tin cậy, trong khi homestay cho bạn nếm trải đời sống địa phương thật sự. Mặc dù homestay thường rẻ hơn, có thể không có điều hòa hay phòng tắm riêng. Ngược lại, khách sạn có thể đắt vào mùa cao điểm. Tuy vậy, một khách sạn tốt là một chút xa xỉ sau ngày dài di chuyển. Nhìn chung, lựa chọn tùy vào ngân sách và mong muốn của bạn. Có người thích kết hợp: vài đêm homestay và một đêm khách sạn.",
+  "questions": [
+   {
+    "q_vi": "What do homestays offer?",
+    "options": [
+     "a real taste of local life",
+     "more comfort",
+     "private pools"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What may homestays not have?",
+    "options": [
+     "air conditioning or private bathrooms",
+     "beds",
+     "breakfast"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do some travelers prefer?",
+    "options": [
+     "a mix of both",
+     "only hotels",
+     "only camping"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Although the room was small, it was comfortable.",
+    "vi": "Mặc dù phòng nhỏ, nó thoải mái."
+   },
+   {
+    "text": "Despite the rain, we enjoyed the tour.",
+    "vi": "Dù mưa, chúng tôi vẫn thích chuyến tham quan."
+   },
+   {
+    "text": "The bus is cheap, whereas the train is faster.",
+    "vi": "Xe buýt rẻ, trong khi tàu nhanh hơn."
+   },
+   {
+    "text": "The only drawback is the price.",
+    "vi": "Nhược điểm duy nhất là giá."
+   },
+   {
+    "text": "Overall, it was a great trip.",
+    "vi": "Nhìn chung, đó là chuyến đi tuyệt vời."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Despite the noise, I slept well.",
+    "vi": "Dù ồn, tôi vẫn ngủ ngon."
+   },
+   {
+    "answer": "Although it was late, we stayed.",
+    "vi": "Mặc dù muộn, chúng tôi vẫn ở lại."
+   },
+   {
+    "answer": "We are on a small budget.",
+    "vi": "Chúng tôi có ngân sách nhỏ."
+   },
+   {
+    "answer": "Let's compare the two hotels.",
+    "vi": "Hãy so sánh hai khách sạn."
+   },
+   {
+    "answer": "Street food is very affordable.",
+    "vi": "Đồ ăn đường phố rất rẻ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ the heat, we walked around the old town.",
+    "vi": "Dù nóng, chúng tôi vẫn dạo quanh phố cổ.",
+    "options": [
+     "Despite",
+     "Although",
+     "However"
+    ],
+    "answer": "Despite",
+    "hint_vi": "+ danh từ → despite"
+   },
+   {
+    "text": "___ it was expensive, the meal was worth it.",
+    "vi": "Mặc dù đắt, bữa ăn vẫn đáng.",
+    "options": [
+     "Although",
+     "Despite",
+     "Nevertheless"
+    ],
+    "answer": "Although",
+    "hint_vi": "+ mệnh đề → although"
+   },
+   {
+    "text": "My sister loves the beach, ___ I prefer the mountains.",
+    "vi": "Chị tôi thích biển, trong khi tôi thích núi.",
+    "options": [
+     "whereas",
+     "despite",
+     "however"
+    ],
+    "answer": "whereas",
+    "hint_vi": "so sánh hai sự thật → whereas"
+   },
+   {
+    "text": "The hotel was old. ___, the staff were very friendly.",
+    "vi": "Khách sạn cũ. Tuy vậy, nhân viên rất thân thiện.",
+    "options": [
+     "However",
+     "Although",
+     "Despite"
+    ],
+    "answer": "However",
+    "hint_vi": "câu mới + dấu phẩy → However"
+   },
+   {
+    "text": "In spite of ___ tired, she finished the hike.",
+    "vi": "Dù mệt, cô ấy vẫn đi hết chặng.",
+    "options": [
+     "feeling",
+     "felt",
+     "she felt"
+    ],
+    "answer": "feeling",
+    "hint_vi": "in spite of + V-ing"
+   },
+   {
+    "text": "The only ___ is that it's far from the center.",
+    "vi": "Nhược điểm duy nhất là xa trung tâm.",
+    "options": [
+     "drawback",
+     "luxury",
+     "contrast"
+    ],
+    "answer": "drawback",
+    "hint_vi": "nhược điểm → drawback"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Despite the rain, we went out.",
+    "vi": "Dù mưa, chúng tôi vẫn ra ngoài."
+   },
+   {
+    "text": "Overall, it was great.",
+    "vi": "Nhìn chung, rất tuyệt."
+   },
+   {
+    "text": "I prefer the train.",
+    "vi": "Tôi thích đi tàu hơn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn khách chọn tour",
+   "scene_vi": "Ông và bà Taylor phân vân giữa tour Hạ Long một ngày và tour ngủ đêm trên thuyền.",
+   "turns": [
+    {
+     "speaker": "Mr. Taylor",
+     "text": "What's the difference between the two tours?",
+     "vi": "Hai tour khác nhau thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "The day tour is cheaper, whereas the overnight cruise lets you see the sunrise on the bay.",
+       "ok": true,
+       "why_vi": "whereas so sánh hai lựa chọn."
+      },
+      {
+       "text": "The day tour is cheaper, despite the overnight cruise lets you see the sunrise.",
+       "ok": false,
+       "why_vi": "despite không + mệnh đề."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Is the cruise worth the money?",
+     "vi": "Tour ngủ thuyền có đáng tiền không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It's more expensive. However, most guests say it's the highlight of their trip.",
+       "ok": true,
+       "why_vi": "However mở câu mới + dấu phẩy."
+      },
+      {
+       "text": "Although it's more expensive, but most guests love it.",
+       "ok": false,
+       "why_vi": "Although … không đi với but."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Taylor",
+     "text": "We're a bit worried about seasickness.",
+     "vi": "Chúng tôi hơi lo say sóng."
+    },
+    {
+     "choose": [
+      {
+       "text": "The bay is usually calm. Nevertheless, I can bring you some medicine just in case.",
+       "ok": true,
+       "why_vi": "Nevertheless + giải pháp."
+      },
+      {
+       "text": "Despite the bay is calm, I bring medicine.",
+       "ok": false,
+       "why_vi": "despite + mệnh đề: sai."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Despite",
+     "it",
+     "rained,",
+     "we",
+     "went",
+     "out."
+    ],
+    "wrong": 0,
+    "fix": "Although",
+    "why_vi": "+ mệnh đề → Although."
+   },
+   {
+    "words": [
+     "Although",
+     "it",
+     "was",
+     "cheap,",
+     "but",
+     "it",
+     "was",
+     "good."
+    ],
+    "wrong": 4,
+    "fix": "–",
+    "why_vi": "Bỏ but (gõ –)."
+   },
+   {
+    "words": [
+     "In",
+     "spite",
+     "of",
+     "be",
+     "tired,",
+     "she",
+     "continued."
+    ],
+    "wrong": 3,
+    "fix": "being",
+    "why_vi": "in spite of + V-ing."
+   },
+   {
+    "words": [
+     "I",
+     "like",
+     "tea,",
+     "despite",
+     "she",
+     "likes",
+     "coffee."
+    ],
+    "wrong": 3,
+    "fix": "whereas",
+    "why_vi": "So sánh hai sự thật → whereas."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "affordable hotel",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "drawback",
+    "answer": "a",
+    "why_vi": "/d/ là phụ âm"
+   },
+   {
+    "word": "huge contrast",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   },
+   {
+    "word": "unreliable bus",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "one-night cruise",
+    "answer": "a",
+    "why_vi": "one đọc /w/"
+   },
+   {
+    "word": "overall winner",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ the delay, we caught our connection.",
+    "options": [
+     "Despite",
+     "Although",
+     "However"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ she was tired, she went to the party.",
+    "options": [
+     "Although",
+     "Despite",
+     "In spite of"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I live in the city, ___ my parents live in a village.",
+    "options": [
+     "whereas",
+     "despite",
+     "nevertheless"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "It was cold. However, we swam.",
+     "It was cold however we swam.",
+     "Although it was cold, but we swam."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Despite ___ early, we missed the bus.",
+    "options": [
+     "leaving",
+     "we left",
+     "leave"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"drawback\" nghĩa là gì?",
+    "options": [
+     "nhược điểm",
+     "ưu điểm",
+     "ngân sách"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"affordable\" nghĩa là gì?",
+    "options": [
+     "giá phải chăng",
+     "xa xỉ",
+     "đáng tin cậy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"ngân sách\"",
+    "answer": [
+     "budget",
+     "a budget"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Gõ từ: \"tuy vậy\" (trang trọng, bắt đầu bằng n)",
+    "answer": [
+     "nevertheless"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Flying takes about an hour, whereas the train takes all night.",
+    "q_vi": "Tàu mất bao lâu?",
+    "options": [
+     "cả đêm",
+     "một tiếng",
+     "hai tiếng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Then let's take the train, despite the long journey.",
+    "q_vi": "Họ quyết định gì?",
+    "options": [
+     "đi tàu",
+     "bay",
+     "đi xe buýt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Although homestays are often more affordable, they may not have air conditioning.",
+    "q_vi": "Are homestays usually cheaper?",
+    "options": [
+     "Yes.",
+     "No."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

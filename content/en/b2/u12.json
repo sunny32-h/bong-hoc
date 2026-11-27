@@ -1,0 +1,162 @@
+{
+ "id": "en-b2-u12", "level": "B2", "order": 12,
+ "title": "Debate", "title_vi": "Tranh luận",
+ "can_do": ["I can write a short opinion essay with clear arguments and a conclusion.", "I can introduce opinions, add points, concede and contrast in a formal way.", "I can take part in a debate and respond to the other side politely."],
+ "can_do_vi": ["Tôi viết được bài luận nêu ý kiến ngắn với lập luận rõ ràng và kết luận.", "Tôi giới thiệu ý kiến, bổ sung ý, thừa nhận và đối lập một cách trang trọng.", "Tôi tham gia tranh luận và đáp lời phía bên kia lịch sự."],
+ "vocab": [
+  {"noun": "debate", "art": "a", "pl": "debates", "ps": "s", "vi": "cuộc tranh luận", "ex": "There is a lively debate about tourism in Hoi An.", "exvi": "Có cuộc tranh luận sôi nổi về du lịch ở Hội An."},
+  {"noun": "proposal", "art": "a", "pl": "proposals", "ps": "z", "vi": "đề xuất", "ex": "The city council rejected the proposal.", "exvi": "Hội đồng thành phố bác bỏ đề xuất."},
+  {"noun": "opponent", "art": "an", "pl": "opponents", "ps": "s", "vi": "người phản đối, đối thủ", "ex": "Opponents of the plan say it is too expensive.", "exvi": "Những người phản đối kế hoạch nói nó quá tốn kém."},
+  {"noun": "society", "art": "a", "pl": "societies", "ps": "z", "vi": "xã hội", "ex": "Technology has changed society.", "exvi": "Công nghệ đã thay đổi xã hội."},
+  {"noun": "solution", "art": "a", "pl": "solutions", "ps": "z", "vi": "giải pháp", "ex": "One possible solution is a daily visitor limit.", "exvi": "Một giải pháp có thể là giới hạn lượng khách mỗi ngày."},
+  {"noun": "conclusion", "art": "a", "pl": "conclusions", "ps": "z", "vi": "kết luận", "ex": "In conclusion, the advantages outweigh the disadvantages.", "exvi": "Tóm lại, ưu điểm nhiều hơn nhược điểm."},
+  {"noun": "statement", "art": "a", "pl": "statements", "ps": "s", "vi": "nhận định, tuyên bố", "ex": "Do you agree with this statement?", "exvi": "Bạn có đồng ý với nhận định này không?"},
+  {"noun": "essay", "art": "an", "pl": "essays", "ps": "z", "vi": "bài luận", "ex": "Write an essay of 140 to 190 words.", "exvi": "Viết bài luận từ 140 đến 190 từ."},
+  {"verb": "justify", "s3": "justifies", "past": "justified", "vi": "biện minh, chứng minh là đúng", "ex": "Can you justify your opinion with an example?", "exvi": "Bạn chứng minh ý kiến bằng ví dụ được không?"},
+  {"verb": "oppose", "s3": "opposes", "past": "opposed", "vi": "phản đối", "ex": "Many residents oppose the new hotel.", "exvi": "Nhiều cư dân phản đối khách sạn mới."},
+  {"verb": "support", "s3": "supports", "past": "supported", "vi": "ủng hộ", "ex": "I support the idea of car-free streets.", "exvi": "Tôi ủng hộ ý tưởng phố không ô tô."},
+  {"verb": "convince", "s3": "convinces", "past": "convinced", "vi": "thuyết phục", "ex": "Her argument convinced me.", "exvi": "Lập luận của cô ấy thuyết phục tôi."},
+  {"word": "furthermore", "pos": "adv", "vi": "hơn nữa", "ex": "Furthermore, public transport reduces pollution.", "exvi": "Hơn nữa, giao thông công cộng giảm ô nhiễm."},
+  {"word": "consequently", "pos": "adv", "vi": "do đó", "ex": "Prices rose. Consequently, fewer people traveled.", "exvi": "Giá tăng. Do đó, ít người đi du lịch hơn."},
+  {"word": "valid", "pos": "adj", "vi": "có cơ sở, hợp lệ", "ex": "That is a valid point.", "exvi": "Đó là một ý có cơ sở."},
+  {"word": "controversial", "pos": "adj", "vi": "gây tranh cãi", "ex": "Banning motorbikes is a controversial idea.", "exvi": "Cấm xe máy là ý tưởng gây tranh cãi."}
+ ],
+ "grammar": {
+  "id": "en-g-argumentation",
+  "title": "Language for argument and concession",
+  "title_vi": "Ngôn ngữ lập luận và nhượng bộ",
+  "explain": [
+   "A B2 opinion essay usually has: introduction (the topic + your view), two or three body paragraphs (each with one main idea + example), and a conclusion.",
+   "Giving your opinion: In my view, … / I strongly believe that … / It seems to me that … Avoid I think in every sentence.",
+   "Adding points: Firstly, … / Furthermore, … / In addition, … / Another important point is that …",
+   "Conceding (accepting the other side) then contrasting: While it is true that …, … / Admittedly, … However, … / It could be argued that … Nevertheless, …",
+   "Results and conclusion: Consequently, … / As a result, … / In conclusion, … / On balance, …",
+   "In debate, respond politely: That's a valid point, but … / I see what you mean; however, … / I'm not sure I agree, because …"
+  ],
+  "explain_vi": [
+   "Bài luận nêu ý kiến B2 thường có: mở bài (chủ đề + quan điểm), hai hoặc ba đoạn thân (mỗi đoạn một ý chính + ví dụ), và kết luận.",
+   "Nêu ý kiến: In my view, … / I strongly believe that … / It seems to me that … Đừng câu nào cũng I think.",
+   "Bổ sung ý: Firstly, … / Furthermore, … / In addition, … / Another important point is that …",
+   "Nhượng bộ (thừa nhận phía kia) rồi đối lập: While it is true that …, … / Admittedly, … However, … / It could be argued that … Nevertheless, …",
+   "Kết quả và kết luận: Consequently, … / As a result, … / In conclusion, … / On balance, …",
+   "Khi tranh luận, đáp lịch sự: That's a valid point, but … / I see what you mean; however, … / I'm not sure I agree, because …"
+  ],
+  "table": {
+   "head": ["function", "phrases"],
+   "rows": [
+    ["opinion", "In my view, … / I strongly believe that …"], ["adding", "Furthermore, … / In addition, …"], ["conceding", "While it is true that … / Admittedly, …"],
+    ["contrasting", "However, … / Nevertheless, …"], ["result", "Consequently, … / As a result, …"], ["concluding", "In conclusion, … / On balance, …"]
+   ]
+  },
+  "compare_vi": "Bài luận tiếng Việt hay mở đầu dài và vòng vo; bài B2 First chỉ 140–190 từ nên vào thẳng quan điểm. Lỗi hay gặp: \"In my opinion, I think …\" (lặp), \"Although …, but …\" (thừa but), \"Furthermore\" không có dấu phẩy theo sau, và kết luận đưa ý mới (kết luận chỉ tóm lại).",
+  "correct": ["In my view, cities should invest more in public transport.", "While it is true that cars are convenient, they cause pollution.", "Furthermore, cycling is good for our health.", "In conclusion, the advantages clearly outweigh the disadvantages."],
+  "wrong": [
+   {"text": "In my opinion, I think tourism is good.", "fix": "In my opinion, tourism is good.", "why_vi": "Lặp ý: bỏ I think."},
+   {"text": "While it is true that it is cheap, but it is slow.", "fix": "While it is true that it is cheap, it is slow.", "why_vi": "Bỏ but."},
+   {"text": "Furthermore it is healthy.", "fix": "Furthermore, it is healthy.", "why_vi": "Dấu phẩy sau Furthermore."},
+   {"text": "In conclusion, another reason is that …", "fix": "In conclusion, … (summarize your main points)", "why_vi": "Kết luận không đưa lý do mới."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Tranh luận ở câu lạc bộ sinh viên",
+  "lines": [
+   {"speaker": "Chair", "text": "Today's statement: \"Tourists should pay a fee to enter old towns.\" Minh, you support it?", "vi": "Nhận định hôm nay: \"Du khách nên trả phí vào phố cổ.\" Minh, bạn ủng hộ?"},
+   {"speaker": "Minh", "text": "Yes. In my view, a small fee would help protect old buildings. Furthermore, it could reduce overcrowding.", "vi": "Vâng. Theo tôi, một khoản phí nhỏ giúp bảo vệ công trình cổ. Hơn nữa, nó có thể giảm quá tải."},
+   {"speaker": "Sara", "text": "That's a valid point, but I'm not sure I agree. While it is true that crowds are a problem, a fee may hurt small shops.", "vi": "Đó là ý có cơ sở, nhưng tôi không chắc mình đồng ý. Đúng là đông đúc là vấn đề, nhưng phí có thể làm hại các cửa hàng nhỏ."},
+   {"speaker": "Minh", "text": "I see what you mean. However, the money could be used to support those businesses.", "vi": "Tôi hiểu ý bạn. Tuy nhiên, tiền thu được có thể dùng để hỗ trợ những cửa hàng đó."},
+   {"speaker": "Chair", "text": "Interesting. Let's hear from the audience.", "vi": "Thú vị. Hãy nghe khán giả."}
+  ],
+  "questions": [
+   {"q_vi": "What is the statement about?", "options": ["a fee to enter old towns", "banning tourists", "free museums"], "answer": 0},
+   {"q_vi": "What is Sara worried about?", "options": ["a fee may hurt small shops", "old buildings", "the weather"], "answer": 0},
+   {"q_vi": "How does Minh answer Sara?", "options": ["The money could support those businesses.", "He agrees completely.", "He changes the topic."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài luận mẫu (B2 First, ~180 từ)",
+  "text": "Should young people take a gap year before university?\nMany students in Vietnam go straight from school to university. In my view, however, a gap year can be extremely valuable.\nFirstly, a year of work or travel helps young people become more independent. They learn to manage money and solve problems on their own. Furthermore, they often discover what they really want to study, so they are less likely to change courses later.\nWhile it is true that a gap year can be expensive, there are affordable options, such as volunteering or working part-time. It could also be argued that students may lose the habit of studying. Nevertheless, most return with more motivation, not less.\nIn conclusion, although a gap year is not the right choice for everyone, I strongly believe that its benefits outweigh its drawbacks.",
+  "vi": "Người trẻ có nên nghỉ một năm trước đại học?\nNhiều học sinh Việt Nam học thẳng từ phổ thông lên đại học. Tuy nhiên, theo tôi, một năm nghỉ có thể rất có giá trị.\nThứ nhất, một năm đi làm hoặc đi du lịch giúp người trẻ tự lập hơn. Họ học cách quản lý tiền và tự giải quyết vấn đề. Hơn nữa, họ thường khám phá ra mình thật sự muốn học gì, nên ít đổi ngành về sau.\nĐúng là một năm nghỉ có thể tốn kém, nhưng có những lựa chọn rẻ như làm tình nguyện hay làm thêm. Cũng có thể lập luận rằng sinh viên mất thói quen học. Tuy vậy, đa số trở lại với nhiều động lực hơn chứ không ít đi.\nTóm lại, dù năm nghỉ không phải lựa chọn đúng cho mọi người, tôi tin chắc rằng lợi ích của nó lớn hơn nhược điểm.",
+  "questions": [
+   {"q_vi": "What is the writer's opinion?", "options": ["A gap year can be very valuable.", "Students should never take a gap year.", "University is a waste of time."], "answer": 0},
+   {"q_vi": "Which counterargument does the writer mention?", "options": ["It can be expensive.", "It is boring.", "It is illegal."], "answer": 0},
+   {"q_vi": "How does the writer answer that counterargument?", "options": ["There are affordable options.", "Parents should pay.", "Money is not important."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "In my view, cities need more green spaces.", "vi": "Theo tôi, các thành phố cần thêm không gian xanh."},
+  {"text": "While it is true that cars are convenient, they cause pollution.", "vi": "Đúng là ô tô tiện lợi, nhưng chúng gây ô nhiễm."},
+  {"text": "That's a valid point, but I'm not sure I agree.", "vi": "Đó là ý có cơ sở, nhưng tôi không chắc mình đồng ý."},
+  {"text": "Furthermore, it is good for our health.", "vi": "Hơn nữa, nó tốt cho sức khỏe."},
+  {"text": "In conclusion, the benefits outweigh the drawbacks.", "vi": "Tóm lại, lợi ích lớn hơn nhược điểm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I support this proposal.", "vi": "Tôi ủng hộ đề xuất này."},
+   {"answer": "That is a valid point.", "vi": "Đó là ý có cơ sở."},
+   {"answer": "Her argument convinced me.", "vi": "Lập luận của cô ấy thuyết phục tôi."},
+   {"answer": "This is a controversial topic.", "vi": "Đây là chủ đề gây tranh cãi."},
+   {"answer": "Many residents oppose the plan.", "vi": "Nhiều cư dân phản đối kế hoạch."}
+  ],
+  "gap": [
+   {"text": "___ my view, students should learn to cook.", "vi": "Theo tôi, sinh viên nên học nấu ăn.", "options": ["In", "On", "For"], "answer": "In", "hint_vi": "In my view"},
+   {"text": "___ it is true that flying is fast, it is bad for the environment.", "vi": "Đúng là bay nhanh, nhưng nó hại môi trường.", "options": ["While", "Despite", "Furthermore"], "answer": "While", "hint_vi": "While it is true that …, …"},
+   {"text": "Buses are cheap. ___, they are often full.", "vi": "Xe buýt rẻ. Tuy nhiên, chúng thường đầy.", "options": ["However", "Furthermore", "Consequently"], "answer": "However", "hint_vi": "đối lập → However"},
+   {"text": "The roads were closed. ___, many tourists cancelled their trips.", "vi": "Đường bị đóng. Do đó, nhiều khách hủy chuyến.", "options": ["Consequently", "However", "Admittedly"], "answer": "Consequently", "hint_vi": "kết quả → Consequently"},
+   {"text": "In ___, I believe the plan is a good idea.", "vi": "Tóm lại, tôi tin kế hoạch là ý hay.", "options": ["conclusion", "solution", "statement"], "answer": "conclusion", "hint_vi": "In conclusion"},
+   {"text": "Can you ___ your opinion with an example?", "vi": "Bạn chứng minh ý kiến bằng ví dụ được không?", "options": ["justify", "oppose", "convince"], "answer": "justify", "hint_vi": "chứng minh → justify"}
+  ],
+  "dictation": [
+   {"text": "That is a valid point.", "vi": "Đó là ý có cơ sở."},
+   {"text": "In my view, it is fair.", "vi": "Theo tôi, như vậy là công bằng."},
+   {"text": "I support the proposal.", "vi": "Tôi ủng hộ đề xuất."}
+  ],
+  "dialogue": {
+   "title_vi": "Phần thi nói: thảo luận (Part 4)", "scene_vi": "Giám khảo hỏi: \"Should hotels stop using plastic bottles?\" Bạn thi cùng là Leo.",
+   "turns": [
+    {"speaker": "Leo", "text": "I think hotels should stop using plastic bottles completely.", "vi": "Tôi nghĩ khách sạn nên ngừng hẳn chai nhựa."},
+    {"choose": [
+     {"text": "I see what you mean. However, guests still need safe drinking water.", "ok": true, "why_vi": "Thừa nhận rồi đối lập lịch sự."},
+     {"text": "You're wrong. That's a stupid idea.", "ok": false, "why_vi": "Thô lỗ, không lập luận."}
+    ]},
+    {"speaker": "Leo", "text": "They could put water machines on every floor.", "vi": "Họ có thể đặt máy lọc nước ở mỗi tầng."},
+    {"choose": [
+     {"text": "That's a valid point. Furthermore, it would save money in the long term.", "ok": true, "why_vi": "Đồng ý + bổ sung ý."},
+     {"text": "That's a valid point. Furthermore it save money.", "ok": false, "why_vi": "Thiếu dấu phẩy và sai động từ (would save / saves)."}
+    ]},
+    {"speaker": "Examiner", "text": "So what do you both think in the end?", "vi": "Cuối cùng hai bạn nghĩ sao?"},
+    {"choose": [
+     {"text": "On balance, we agree that hotels should reduce plastic, as long as guests have clean water.", "ok": true, "why_vi": "On balance: kết luận cân bằng."},
+     {"text": "On balance, another reason is that plastic is cheap.", "ok": false, "why_vi": "Kết luận không đưa lý do mới."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Furthermore", "it", "is", "good", "for", "our", "health."], "wrong": 0, "fix": "Furthermore,", "why_vi": "Sau Furthermore cần dấu phẩy."},
+   {"words": ["While", "it", "is", "cheap,", "but", "it", "is", "slow."], "wrong": 4, "fix": "–", "why_vi": "Bỏ but (gõ –)."},
+   {"words": ["Many", "residents", "oppose", "to", "the", "plan."], "wrong": 3, "fix": "–", "why_vi": "oppose + tân ngữ trực tiếp, bỏ to (gõ –)."},
+   {"words": ["That", "is", "a", "valid", "solution", "but", "I", "disagree."], "wrong": 4, "fix": "point,", "why_vi": "a valid point (một ý có cơ sở)."}
+  ],
+  "aanthe": [
+   {"word": "essay", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "opponent", "answer": "an", "why_vi": "/ə/ là nguyên âm"},
+   {"word": "useful solution", "answer": "a", "why_vi": "useful đọc /j/"},
+   {"word": "controversial proposal", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "honest debate", "answer": "an", "why_vi": "h câm"},
+   {"word": "unfair statement", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Best way to concede:", "options": ["While it is true that …, …", "Furthermore, …", "Consequently, …"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["In my view, homework is useful.", "In my view, I think homework is useful.", "In my view I am thinking homework useful."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Linker for adding a point:", "options": ["Furthermore", "However", "Nevertheless"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Linker for a result:", "options": ["Consequently", "Admittedly", "While"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Polite disagreement:", "options": ["I see what you mean; however, …", "No, you're wrong.", "That's stupid."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"controversial\" nghĩa là gì?", "options": ["gây tranh cãi", "có cơ sở", "thuyết phục"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"oppose\" nghĩa là gì?", "options": ["phản đối", "ủng hộ", "chứng minh"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"bài luận\"", "answer": ["essay", "an essay"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"giải pháp\"", "answer": ["solution", "a solution"]},
+  {"type": "listen", "skill": "listening", "audio": "In my view, a small fee would help protect old buildings.", "q_vi": "Minh nghĩ phí giúp gì?", "options": ["bảo vệ công trình cổ", "tăng khách", "giảm giá vé"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "While it is true that crowds are a problem, a fee may hurt small shops.", "q_vi": "Sara lo điều gì?", "options": ["phí làm hại cửa hàng nhỏ", "đông đúc", "công trình cũ"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Nevertheless, most return with more motivation, not less.", "q_vi": "Do most gap-year students lose motivation?", "options": ["No.", "Yes."], "answer": 0}
+ ]}
+}

@@ -1,0 +1,159 @@
+{
+ "id": "en-b2-u05", "level": "B2", "order": 5,
+ "title": "Formal style", "title_vi": "Văn phong trang trọng",
+ "can_do": ["I can understand formal reports and announcements full of nouns.", "I can change verb phrases into noun phrases (nominalization) to sound more formal.", "I can describe causes and results in a short report."],
+ "can_do_vi": ["Tôi hiểu được báo cáo, thông báo trang trọng dày danh từ.", "Tôi đổi cụm động từ thành cụm danh từ (danh từ hóa) để câu trang trọng hơn.", "Tôi mô tả nguyên nhân và kết quả trong một báo cáo ngắn."],
+ "vocab": [
+  {"noun": "renovation", "art": "a", "pl": "renovations", "ps": "z", "vi": "sự cải tạo, sửa sang", "ex": "The renovation of the museum took two years.", "exvi": "Việc cải tạo bảo tàng mất hai năm."},
+  {"noun": "increase", "art": "an", "pl": "increases", "ps": "iz", "vi": "sự gia tăng", "ex": "There has been an increase in the number of visitors.", "exvi": "Số lượng khách đã tăng lên."},
+  {"noun": "decline", "art": "a", "pl": "declines", "ps": "z", "vi": "sự sụt giảm", "ex": "The decline in sales worried the owners.", "exvi": "Doanh số sụt giảm khiến chủ lo lắng."},
+  {"noun": "arrival", "art": "an", "pl": "arrivals", "ps": "z", "vi": "sự đến nơi", "ex": "On arrival, guests receive a welcome drink.", "exvi": "Khi đến nơi, khách được tặng đồ uống chào mừng."},
+  {"noun": "journey", "art": "a", "pl": "journeys", "ps": "z", "vi": "chuyến đi, hành trình", "ex": "The new road resulted in a shorter journey.", "exvi": "Con đường mới giúp hành trình ngắn hơn."},
+  {"noun": "improvement", "art": "an", "pl": "improvements", "ps": "s", "vi": "sự cải thiện", "ex": "Guests noticed a clear improvement in service.", "exvi": "Khách thấy dịch vụ cải thiện rõ rệt."},
+  {"noun": "reduction", "art": "a", "pl": "reductions", "ps": "z", "vi": "sự cắt giảm", "ex": "The hotel aims for a reduction in plastic waste.", "exvi": "Khách sạn đặt mục tiêu giảm rác nhựa."},
+  {"noun": "growth", "nopl": true, "vi": "sự tăng trưởng", "ex": "The growth of tourism has changed the town.", "exvi": "Sự tăng trưởng du lịch đã thay đổi thị trấn."},
+  {"noun": "demand", "nopl": true, "vi": "nhu cầu", "ex": "Demand for rooms is high in summer.", "exvi": "Nhu cầu phòng cao vào mùa hè."},
+  {"verb": "cause", "s3": "causes", "past": "caused", "vi": "gây ra", "ex": "Heavy rain caused the cancellation of the boat trip.", "exvi": "Mưa lớn khiến chuyến đi thuyền bị hủy."},
+  {"verb": "contribute", "s3": "contributes", "past": "contributed", "vi": "góp phần", "ex": "Tourism contributes to the local economy.", "exvi": "Du lịch góp phần vào kinh tế địa phương."},
+  {"verb": "result", "s3": "results", "past": "resulted", "vi": "dẫn đến (result in)", "ex": "The new road resulted in a reduction in travel time.", "exvi": "Con đường mới giúp giảm thời gian đi lại."},
+  {"verb": "occur", "s3": "occurs", "past": "occurred", "vi": "xảy ra", "ex": "The delay occurred because of a technical problem.", "exvi": "Sự chậm trễ xảy ra do lỗi kỹ thuật."},
+  {"word": "significant", "pos": "adj", "vi": "đáng kể", "ex": "There was a significant increase in bookings.", "exvi": "Lượng đặt phòng tăng đáng kể."},
+  {"word": "considerable", "pos": "adj", "vi": "khá lớn, đáng kể", "ex": "The renovation cost a considerable amount of money.", "exvi": "Việc cải tạo tốn một khoản tiền khá lớn."},
+  {"word": "due", "pos": "adj", "vi": "do (due to); đến hạn", "ex": "Due to the storm, all flights are delayed.", "exvi": "Do bão, mọi chuyến bay bị hoãn."}
+ ],
+ "grammar": {
+  "id": "en-g-nominalization",
+  "title": "Nominalization",
+  "title_vi": "Danh từ hóa",
+  "explain": [
+   "Formal English (reports, announcements, academic writing) often uses nouns instead of verbs. This makes the text shorter and more objective.",
+   "Many nouns come from verbs: arrive → arrival, depart → departure, improve → improvement, reduce → reduction, increase → an increase, renovate → renovation.",
+   "The subject or object of the verb often becomes an of-phrase: The museum was renovated. → the renovation of the museum.",
+   "Linking words change too: because → due to / because of + noun; so → resulted in / led to; when → on + noun. Because the weather was bad, … → Due to bad weather, …",
+   "Adverbs often become adjectives: Prices increased significantly. → There was a significant increase in prices."
+  ],
+  "explain_vi": [
+   "Tiếng Anh trang trọng (báo cáo, thông báo, văn học thuật) hay dùng danh từ thay động từ. Câu ngắn và khách quan hơn.",
+   "Nhiều danh từ đi từ động từ: arrive → arrival, depart → departure, improve → improvement, reduce → reduction, increase → an increase, renovate → renovation.",
+   "Chủ ngữ/tân ngữ của động từ thường thành cụm of: The museum was renovated → the renovation of the museum.",
+   "Từ nối cũng đổi: because → due to / because of + danh từ; so → resulted in / led to; when → on + danh từ. Because the weather was bad → Due to bad weather.",
+   "Trạng từ thường thành tính từ: Prices increased significantly → There was a significant increase in prices."
+  ],
+  "table": {
+   "head": ["verb style", "noun style (formal)"],
+   "rows": [
+    ["When you arrive, …", "On arrival, …"], ["Because the weather was bad, …", "Due to bad weather, …"],
+    ["Prices rose sharply.", "There was a sharp rise in prices."], ["They renovated the hotel, so more guests came.", "The renovation of the hotel resulted in more guests."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hành chính cũng có \"việc cải tạo\", \"sự gia tăng\". Tiếng Anh cần chú ý giới từ đi kèm: an increase IN prices (không phải of prices khi nói lĩnh vực tăng), the renovation OF the hotel. Lỗi hay gặp: \"Due to the weather was bad\" (due to + danh từ), và trạng từ không đổi thành tính từ (a significantly increase – sai).",
+  "correct": ["On arrival, guests receive a welcome drink.", "Due to bad weather, the tour was cancelled.", "There was a significant increase in bookings.", "The renovation of the hotel resulted in more guests."],
+  "wrong": [
+   {"text": "Due to the weather was bad, …", "fix": "Due to bad weather, …", "why_vi": "due to + danh từ."},
+   {"text": "There was a significantly increase in prices.", "fix": "There was a significant increase in prices.", "why_vi": "Trước danh từ dùng tính từ."},
+   {"text": "an increase of the number in visitors", "fix": "an increase in the number of visitors", "why_vi": "increase in + the number of."},
+   {"text": "The renovate of the hotel …", "fix": "The renovation of the hotel …", "why_vi": "Cần danh từ: renovation."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thông báo ở sân bay",
+  "lines": [
+   {"speaker": "Announcer", "text": "Attention, please. Due to heavy fog, the departure of flight VN 245 to Da Nang has been delayed.", "vi": "Xin chú ý. Do sương mù dày, chuyến bay VN 245 đi Đà Nẵng bị hoãn giờ khởi hành."},
+   {"speaker": "Announcer", "text": "The new departure time is eleven thirty.", "vi": "Giờ khởi hành mới là mười một giờ ba mươi."},
+   {"speaker": "Announcer", "text": "On arrival at the gate, passengers will receive a meal voucher.", "vi": "Khi đến cửa ra máy bay, hành khách sẽ nhận phiếu ăn."},
+   {"speaker": "Announcer", "text": "We apologize for any inconvenience this delay may cause.", "vi": "Chúng tôi xin lỗi vì mọi bất tiện do việc chậm trễ này."}
+  ],
+  "questions": [
+   {"q_vi": "Why has the flight been delayed?", "options": ["due to heavy fog", "due to a strike", "due to a technical problem"], "answer": 0},
+   {"q_vi": "What is the new departure time?", "options": ["eleven thirty", "ten thirty", "twelve o'clock"], "answer": 0},
+   {"q_vi": "What will passengers receive at the gate?", "options": ["a meal voucher", "a refund", "a new ticket"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Báo cáo ngắn của khách sạn (ví dụ tự viết)",
+  "text": "Annual report: Lotus Hotel (example text)\nThe renovation of the hotel was completed in March. This resulted in a significant improvement in guest reviews. In addition, the introduction of online check-in led to a reduction in waiting times at reception. However, there was a decline in bookings in September due to the rainy season. The rapid growth of tourism in the city means that demand for rooms will probably remain high. A further increase in staff numbers is therefore recommended before the summer.",
+  "vi": "Báo cáo năm: Khách sạn Lotus (bài ví dụ)\nViệc cải tạo khách sạn hoàn tất vào tháng Ba. Điều này giúp đánh giá của khách cải thiện đáng kể. Ngoài ra, việc áp dụng nhận phòng trực tuyến giúp giảm thời gian chờ ở lễ tân. Tuy nhiên, lượng đặt phòng giảm vào tháng Chín do mùa mưa. Du lịch thành phố tăng trưởng nhanh nên nhu cầu phòng có lẽ vẫn cao. Vì vậy nên tăng thêm nhân sự trước mùa hè.",
+  "questions": [
+   {"q_vi": "What did the renovation result in?", "options": ["an improvement in guest reviews", "a decline in bookings", "longer waiting times"], "answer": 0},
+   {"q_vi": "Why was there a decline in September?", "options": ["due to the rainy season", "due to the renovation", "due to online check-in"], "answer": 0},
+   {"q_vi": "What is recommended?", "options": ["an increase in staff numbers", "closing the hotel", "higher prices"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "On arrival, guests receive a welcome drink.", "vi": "Khi đến, khách được tặng đồ uống chào mừng."},
+  {"text": "Due to bad weather, the tour was cancelled.", "vi": "Do thời tiết xấu, tour bị hủy."},
+  {"text": "There was a significant increase in bookings.", "vi": "Lượng đặt phòng tăng đáng kể."},
+  {"text": "Tourism contributes to the local economy.", "vi": "Du lịch góp phần vào kinh tế địa phương."},
+  {"text": "We apologize for any inconvenience.", "vi": "Chúng tôi xin lỗi vì mọi bất tiện."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Due to the storm, flights are delayed.", "vi": "Do bão, các chuyến bay bị hoãn."},
+   {"answer": "Demand for rooms is high.", "vi": "Nhu cầu phòng cao."},
+   {"answer": "The delay occurred this morning.", "vi": "Sự chậm trễ xảy ra sáng nay."},
+   {"answer": "There was a decline in sales.", "vi": "Doanh số đã sụt giảm."},
+   {"answer": "Please check out before departure.", "vi": "Xin trả phòng trước khi khởi hành."}
+  ],
+  "gap": [
+   {"text": "___ arrival, please show your passport.", "vi": "Khi đến nơi, xin xuất trình hộ chiếu.", "options": ["On", "In", "At"], "answer": "On", "hint_vi": "on arrival"},
+   {"text": "___ to the strike, the museum is closed.", "vi": "Do đình công, bảo tàng đóng cửa.", "options": ["Due", "Because", "Despite"], "answer": "Due", "hint_vi": "due to + danh từ"},
+   {"text": "There was a sharp increase ___ prices.", "vi": "Giá tăng mạnh.", "options": ["in", "of", "at"], "answer": "in", "hint_vi": "an increase in"},
+   {"text": "The new road resulted ___ shorter journeys.", "vi": "Con đường mới giúp hành trình ngắn hơn.", "options": ["in", "to", "of"], "answer": "in", "hint_vi": "result in"},
+   {"text": "There was a ___ improvement in service.", "vi": "Dịch vụ cải thiện đáng kể.", "options": ["significant", "significantly", "signify"], "answer": "significant", "hint_vi": "trước danh từ → tính từ"},
+   {"text": "Prices rose. → There was a ___ in prices.", "vi": "Giá tăng.", "options": ["rise", "rose", "rising up"], "answer": "rise", "hint_vi": "danh từ: a rise"}
+  ],
+  "dictation": [
+   {"text": "Due to the rain, we stayed inside.", "vi": "Do mưa, chúng tôi ở trong nhà."},
+   {"text": "On arrival, call me.", "vi": "Khi đến nơi, gọi tôi."},
+   {"text": "Demand is very high.", "vi": "Nhu cầu rất cao."}
+  ],
+  "dialogue": {
+   "title_vi": "Viết lại email cho trang trọng", "scene_vi": "Anh Brown (quản lý người Anh) giúp mày sửa email gửi đoàn khách.",
+   "turns": [
+    {"speaker": "Mr. Brown", "text": "You wrote: \"Because it rained a lot, we cancelled the kayak tour.\" Can you make it more formal?", "vi": "Em viết: \"Vì mưa nhiều nên chúng tôi hủy tour chèo thuyền.\" Viết trang trọng hơn được không?"},
+    {"choose": [
+     {"text": "Due to heavy rain, the kayak tour was cancelled.", "ok": true, "why_vi": "due to + danh từ, bị động."},
+     {"text": "Due to it rained a lot, the kayak tour was cancelled.", "ok": false, "why_vi": "due to không + mệnh đề."}
+    ]},
+    {"speaker": "Mr. Brown", "text": "Good. And \"When you arrive, we will give you a map.\"", "vi": "Tốt. Còn câu \"Khi quý vị đến, chúng tôi sẽ đưa bản đồ.\""},
+    {"choose": [
+     {"text": "On arrival, you will receive a map.", "ok": true, "why_vi": "On arrival: danh từ hóa."},
+     {"text": "On arrive, you will receive a map.", "ok": false, "why_vi": "Cần danh từ: arrival."}
+    ]},
+    {"speaker": "Mr. Brown", "text": "Great. Last one: \"Service has improved a lot.\"", "vi": "Tuyệt. Câu cuối: \"Dịch vụ đã cải thiện nhiều.\""},
+    {"choose": [
+     {"text": "There has been a considerable improvement in service.", "ok": true, "why_vi": "Tính từ + danh từ + in."},
+     {"text": "There has been a considerably improve in service.", "ok": false, "why_vi": "Cần tính từ + danh từ: considerable improvement."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Due", "of", "bad", "weather,", "the", "tour", "was", "cancelled."], "wrong": 1, "fix": "to", "why_vi": "due to + danh từ."},
+   {"words": ["There", "was", "a", "significantly", "increase."], "wrong": 3, "fix": "significant", "why_vi": "Trước danh từ → tính từ."},
+   {"words": ["On", "arrive,", "please", "call", "us."], "wrong": 1, "fix": "arrival,", "why_vi": "on + danh từ."},
+   {"words": ["The", "road", "resulted", "to", "shorter", "journeys."], "wrong": 3, "fix": "in", "why_vi": "result in."}
+  ],
+  "aanthe": [
+   {"word": "increase", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "early departure", "answer": "an", "why_vi": "/ɜ/ là nguyên âm"},
+   {"word": "huge improvement", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "unexpected decline", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "useful renovation", "answer": "a", "why_vi": "useful đọc /j/"},
+   {"word": "arrival", "answer": "an", "why_vi": "/ə/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Because it snowed, … = ___ the snow, …", "options": ["Due to", "Although", "On"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "When you arrive, … = On ___, …", "options": ["arrival", "arrive", "arriving at"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Prices rose sharply. = There was a sharp ___ in prices.", "options": ["rise", "rose", "rising"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["The renovation of the bridge took a year.", "The renovate of the bridge took a year.", "The renovating the bridge took a year."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The new airport resulted ___ more tourists.", "options": ["in", "to", "with"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"decline\" (noun) nghĩa là gì?", "options": ["sự sụt giảm", "sự gia tăng", "sự khởi hành"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"occur\" nghĩa là gì?", "options": ["xảy ra", "góp phần", "gây ra"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Danh từ của \"improve\":", "answer": ["improvement", "an improvement"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Danh từ của \"depart\":", "answer": ["departure", "a departure"]},
+  {"type": "listen", "skill": "listening", "audio": "Due to heavy fog, the departure of flight VN 245 has been delayed.", "q_vi": "Vì sao chuyến bay bị hoãn?", "options": ["sương mù dày", "đình công", "bão"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "On arrival at the gate, passengers will receive a meal voucher.", "q_vi": "Hành khách nhận gì?", "options": ["phiếu ăn", "hoàn tiền", "vé mới"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "The introduction of online check-in led to a reduction in waiting times.", "q_vi": "What happened to waiting times?", "options": ["They got shorter.", "They got longer."], "answer": 0}
+ ]}
+}

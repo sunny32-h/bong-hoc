@@ -94,3 +94,16 @@ Câu mẫu, hội thoại, bài thuyết minh, email mẫu, câu hỏi IELTS và
 | DWDS + de.wiktionary; en.wiktionary + CMUdict | Từ vựng B1 hai khóa (đối chiếu tự động như A1–A2) |
 
 Ghi chú: năm xây Cổng Brandenburg hai nguồn ghi khác nhau (1788–1791 và 1789–1793) nên không đưa vào bài. Câu ví dụ, bài nghe/đọc, email và bài thuyết trình mẫu đều do app tự viết.
+
+## Cấp B2
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Goethe-Institut: Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/gzb2.cfm) | Thi thử Đức B2: Lesen 65′, Hören 40′, Schreiben 75′ (bài nêu ý kiến trên diễn đàn về chủ đề xã hội + tin nhắn trang trọng trong công việc), Sprechen khoảng 15′ (thuyết trình ngắn + trao đổi, rồi thảo luận). **Mới có 1 nguồn** (nguồn chính thức của đơn vị ra đề); số từ của bài viết là gợi ý của app |
+| [Cambridge English: B2 First exam format](https://www.cambridgeenglish.org/exams-and-tests/first/exam-format) | Thi thử Anh B2: Reading and Use of English 1 giờ 15′ (7 phần, 52 câu), Writing 1 giờ 20′ (bài luận bắt buộc 140–190 từ + một bài chọn: bài báo, email/thư, review, báo cáo), Listening khoảng 40′ (4 phần, 30 câu, nghe 2 lần), Speaking 14′ (4 phần). **Mới có 1 nguồn** (nguồn chính thức) |
+| [Wikipedia: List of World Heritage Sites in Vietnam](https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam) · bài riêng từng di sản trên Wikipedia | Năm UNESCO ghi danh: Quần thể di tích Cố đô Huế 1993, vịnh Hạ Long 1994, phố cổ Hội An 1999, Mỹ Sơn 1999, Phong Nha – Kẻ Bàng 2003, Hoàng thành Thăng Long 2010 (danh sách và bài riêng khớp nhau). Trang UNESCO chặn truy cập tự động nên không đọc được |
+| (như cấp B1) | Văn Miếu 1070, Quốc Tử Giám 1076, chùa Một Cột 1049 / bị phá 1954, cầu Long Biên 1899–1902 dùng lại trong Anh B2 U13 |
+| DWDS + de.wiktionary; en.wiktionary + CMUdict | Từ vựng B2 hai khóa (đối chiếu tự động như các cấp trước) |
+
+Ghi chú B2: Tràng An có hai năm khác nhau (bài riêng ghi 2014, danh sách ghi 2016) nên không đưa vào bài. Số đảo của vịnh Hạ Long không nêu. Truyền thuyết hồ Hoàn Kiếm chỉ kể như truyền thuyết. Mọi số liệu thống kê trong Đức B2 U13, Anh B2 U5–U6 là số liệu ví dụ tự đặt và đều ghi rõ trong bài. Các thành ngữ, collocation là kiến thức ngôn ngữ phổ thông, câu ví dụ do app tự viết.
+

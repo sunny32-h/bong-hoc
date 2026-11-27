@@ -1,0 +1,65 @@
+{
+ "id": "de-b2-level",
+ "course": "de",
+ "level": "B2",
+ "title_vi": "Thi thử cuối cấp B2",
+ "note_vi": "Mô phỏng 4 mô-đun của Goethe-Zertifikat B2 theo trang thông tin của Goethe-Institut (đọc tháng 11/2026): Lesen 65 phút, Hören 40 phút, Schreiben 75 phút (bài nêu ý kiến trên diễn đàn về một chủ đề xã hội + một tin nhắn trang trọng trong bối cảnh công việc), Sprechen khoảng 15 phút thi theo cặp (thuyết trình ngắn rồi trao đổi với bạn thi, sau đó thảo luận trao đổi lập luận). Bài này rút gọn, câu hỏi do app tự viết; số từ của bài viết là gợi ý của app, trang Goethe không ghi.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "lesen", "title": "Lesen (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc bài báo, bài diễn đàn, thư và chọn đáp án. Đề thật có nhiều phần và văn bản dài hơn.",
+   "items": [
+    {"passage": "Immer mehr Städte führen eine Gebühr für Tagestouristen ein. Befürworter betonen, die Einnahmen würden für die Renovierung historischer Gebäude genutzt. Kritiker dagegen befürchten, dass vor allem junge Reisende mit wenig Geld wegbleiben.", "q_vi": "Was befürchten die Kritiker?", "options": ["Junge Reisende mit wenig Geld kommen nicht mehr.", "Die Gebäude werden nicht renoviert.", "Es kommen zu viele Touristen."], "answer": 0},
+    {"passage": "Immer mehr Städte führen eine Gebühr für Tagestouristen ein. Befürworter betonen, die Einnahmen würden für die Renovierung historischer Gebäude genutzt.", "q_vi": "Wofür sollen die Einnahmen laut Befürwortern genutzt werden?", "options": ["für die Renovierung historischer Gebäude", "für neue Hotels", "für billigere Tickets"], "answer": 0},
+    {"passage": "Forumsbeitrag von Jana: Ich arbeite seit zwei Jahren im Homeoffice. Zwar spare ich viel Zeit, weil der Arbeitsweg wegfällt, aber mir fehlt der Kontakt zu den Kollegen. Deshalb gehe ich inzwischen zweimal pro Woche ins Büro.", "q_vi": "Warum geht Jana zweimal pro Woche ins Büro?", "options": ["Ihr fehlt der Kontakt zu den Kollegen.", "Ihr Chef verlangt das.", "Sie hat zu Hause kein Internet."], "answer": 0},
+    {"passage": "Sehr geehrte Damen und Herren, aufgrund von Bauarbeiten bleibt unser Büro vom 3. bis 7. Juni geschlossen. In dringenden Fällen erreichen Sie uns per E-Mail. Anträge, die innerhalb dieser Frist eingehen, werden ab dem 10. Juni bearbeitet.", "q_vi": "Ab wann werden die Anträge bearbeitet?", "options": ["ab dem 10. Juni", "ab dem 3. Juni", "ab dem 7. Juni"], "answer": 0},
+    {"passage": "Die 2019 renovierte Stadtbibliothek ist zu einem beliebten Treffpunkt für Studierende geworden.", "q_vi": "Was bedeutet \"die 2019 renovierte Stadtbibliothek\"?", "options": ["die Bibliothek, die 2019 renoviert wurde", "die Bibliothek, die 2019 eröffnet wird", "die Bibliothek, die 2019 renoviert"], "answer": 0},
+    {"passage": "Je früher man sich anmeldet, ___ größer ist die Chance auf einen Platz.", "q_vi": "Wähle das passende Wort:", "options": ["desto", "dass", "sodass"], "answer": 0},
+    {"passage": "Der Minister sagte, die neuen Regeln ___ ab Januar.", "q_vi": "Wähle die passende Form (indirekte Rede):", "options": ["gälten", "gelten haben", "geltet"], "answer": 0},
+    {"passage": "Wir müssen bald eine Entscheidung ___.", "q_vi": "Wähle das passende Verb:", "options": ["treffen", "machen", "stellen"], "answer": 0}
+   ]
+  },
+  {
+   "id": "hoeren", "title": "Hören (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe tin tức, thông báo, phỏng vấn và thảo luận rồi chọn đáp án.",
+   "items": [
+    {"audio": "Und nun zum Verkehr: Aufgrund eines Unfalls ist die Autobahn zwischen Leipzig und Dresden gesperrt. Die Polizei rechnet damit, dass die Strecke gegen Mittag wieder frei ist.", "q_vi": "Warum ist die Autobahn gesperrt?", "options": ["wegen eines Unfalls", "wegen Bauarbeiten", "wegen Schnee"], "answer": 0},
+    {"audio": "Und nun zum Verkehr: Aufgrund eines Unfalls ist die Autobahn gesperrt. Die Polizei rechnet damit, dass die Strecke gegen Mittag wieder frei ist.", "q_vi": "Wann ist die Strecke wahrscheinlich wieder frei?", "options": ["gegen Mittag", "am Abend", "morgen früh"], "answer": 0},
+    {"audio": "Interviewerin: Frau Berger, Sie leiten ein nachhaltiges Hotel. Was machen Sie anders? Frau Berger: Wir verringern den Müll, indem wir kein Plastik mehr benutzen. Außerdem kommt das Gemüse von Bauern aus der Region.", "q_vi": "Wie verringert das Hotel den Müll?", "options": ["Es benutzt kein Plastik mehr.", "Es hat weniger Gäste.", "Es schließt im Winter."], "answer": 0},
+    {"audio": "Interviewerin: Woher kommt Ihr Gemüse? Frau Berger: Das Gemüse kommt von Bauern aus der Region.", "q_vi": "Woher kommt das Gemüse?", "options": ["von Bauern aus der Region", "aus dem Ausland", "aus dem Supermarkt"], "answer": 0},
+    {"audio": "Achtung bitte: Die Führung durch die Altstadt beginnt heute nicht um zehn, sondern erst um halb elf. Treffpunkt ist wie immer der Eingang des Rathauses.", "q_vi": "Wann beginnt die Führung heute?", "options": ["um halb elf", "um zehn", "um elf"], "answer": 0},
+    {"audio": "Mann: Ich finde, Handys sollten in der Schule verboten werden. Frau: Da hast du zwar recht, dass sie ablenken, aber man kann sie auch zum Lernen nutzen.", "q_vi": "Was meint die Frau?", "options": ["Handys können auch beim Lernen helfen.", "Handys sollten verboten werden.", "Handys sind zu teuer."], "answer": 0},
+    {"audio": "Laut einer Umfrage nutzt mehr als die Hälfte der Studierenden täglich eine Lern-App. Vor fünf Jahren waren es nur etwa zwanzig Prozent.", "q_vi": "Wie viele Studierende nutzen heute täglich eine Lern-App?", "options": ["mehr als die Hälfte", "etwa zwanzig Prozent", "fast niemand"], "answer": 0},
+    {"audio": "Wenn ich damals das Stipendium nicht bekommen hätte, hätte ich nie in Deutschland studieren können.", "q_vi": "Was sagt die Person?", "options": ["Ohne Stipendium hätte sie nicht in Deutschland studiert.", "Sie hat kein Stipendium bekommen.", "Sie möchte nicht in Deutschland studieren."], "answer": 0}
+   ]
+  },
+  {
+   "id": "schreiben", "title": "Schreiben (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết giống hai phần của đề Goethe B2. Viết xong mới mở bài mẫu, rồi tự chấm.",
+   "tasks": [
+    {
+     "title_vi": "Teil 1: Bài nêu ý kiến trên diễn đàn (gợi ý khoảng 150 từ)",
+     "prompt_vi": "Trên diễn đàn của một tạp chí có chủ đề: \"Sollten Touristen für den Besuch berühmter Altstädte Eintritt bezahlen?\" Viết bài nêu ý kiến của mày: quan điểm, ít nhất hai lý do, một phản biện và cách mày đáp lại, kết luận.",
+     "checklist_vi": ["Nêu quan điểm rõ ở đầu (Ich vertrete den Standpunkt, dass …)", "Ít nhất hai lý do, có ví dụ", "Nêu một phản biện và đáp lại (Zwar …, aber …)", "Có kết luận (Alles in allem …)", "Có từ nối đa dạng (zum einen … zum anderen, außerdem, hinzu kommt)", "Đúng vị trí động từ trong câu phụ", "Khoảng 150 từ"],
+     "sample": "Ich vertrete den Standpunkt, dass eine kleine Eintrittsgebühr für berühmte Altstädte sinnvoll ist. Zum einen sind viele Altstädte in der Hochsaison völlig überfüllt. Eine Gebühr könnte helfen, die Besucherzahlen besser zu verteilen. Zum anderen braucht man viel Geld, um alte Häuser zu renovieren und zu schützen. Hinzu kommt, dass die Anwohner oft unter Lärm und Müll leiden. Mit den Einnahmen könnte man zum Beispiel mehr Mülleimer aufstellen und die Straßen öfter reinigen. Zwar besteht die Gefahr, dass Studierende und Familien mit wenig Geld wegbleiben, aber für diese Gruppen könnte man günstigere Preise anbieten. Wichtig ist allerdings, dass das Geld wirklich der Altstadt zugutekommt und nicht irgendwo im Haushalt verschwindet. Alles in allem überwiegen meiner Meinung nach die Vorteile, sofern die Gebühr niedrig bleibt."
+    },
+    {
+     "title_vi": "Teil 2: Tin nhắn trang trọng trong công việc (gợi ý khoảng 100 từ)",
+     "prompt_vi": "Mày làm ở công ty du lịch. Sếp mày, bà Wagner, muốn mày tổ chức buổi gặp với đối tác Đức tuần sau, nhưng mày bị ốm và phải nghỉ ba ngày. Viết email cho bà Wagner: xin lỗi, giải thích, đề xuất giải pháp (đồng nghiệp thay hoặc dời lịch), và hỏi bà chọn phương án nào.",
+     "checklist_vi": ["Lời chào trang trọng (Sehr geehrte Frau Wagner,)", "Xin lỗi và giải thích lý do", "Đề xuất ít nhất một giải pháp cụ thể", "Hỏi ý kiến lịch sự (Konjunktiv II: Wäre es möglich, … / Könnten Sie …)", "Dùng Sie, không viết tắt thân mật", "Lời kết (Mit freundlichen Grüßen)", "Khoảng 100 từ"],
+     "sample": "Sehr geehrte Frau Wagner,\nleider muss ich Ihnen mitteilen, dass ich krank bin und laut meinem Arzt bis einschließlich Donnerstag nicht arbeiten darf. Deshalb kann ich das Treffen mit unseren Partnern aus München nicht wie geplant vorbereiten. Das tut mir sehr leid.\nIch hätte zwei Vorschläge: Mein Kollege Herr Tran kennt das Programm gut und könnte die Organisation übernehmen. Ich würde ihm heute noch alle Unterlagen schicken. Alternativ wäre es möglich, das Treffen auf Anfang nächster Woche zu verschieben.\nKönnten Sie mir bitte kurz Bescheid geben, welche Lösung Ihnen lieber ist?\nMit freundlichen Grüßen\nLan Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "sprechen", "title": "Sprechen (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp. Ở đây mày tự luyện: đọc đề, chuẩn bị, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Teil 1: Thuyết trình ngắn (khoảng 3–4 phút)", "prompt": "Thema: \"Sollten Studierende neben dem Studium arbeiten?\" Stellen Sie das Thema vor, beschreiben Sie die Situation in Ihrem Land, nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung.", "prompt_vi": "Bố cục: giới thiệu chủ đề → tình hình ở Việt Nam → ưu và nhược điểm → ý kiến riêng → kết. Sau đó bạn thi sẽ hỏi lại mày, và mày cũng hỏi về bài của bạn.", "sample": "Ich möchte heute über das Thema \"Arbeiten neben dem Studium\" sprechen. In Vietnam arbeiten viele Studierende, zum Beispiel in Cafés oder als Nachhilfelehrer. Ein großer Vorteil ist, dass man eigenes Geld verdient und Berufserfahrung sammelt. Außerdem lernt man, selbstständig zu sein. Ein Nachteil ist allerdings, dass weniger Zeit zum Lernen bleibt. Wer zu viel arbeitet, schläft oft zu wenig und hat schlechtere Noten. Meiner Meinung nach ist ein Nebenjob sinnvoll, sofern man nicht mehr als zehn Stunden pro Woche arbeitet. Vielen Dank fürs Zuhören."},
+    {"title_vi": "Teil 2: Thảo luận (khoảng 5 phút)", "prompt": "Diskussionsthema: \"Sollte das Fliegen teurer werden, um die Umwelt zu schützen?\" Tauschen Sie Argumente aus, reagieren Sie auf Ihren Partner und versuchen Sie, am Ende zu einem Ergebnis zu kommen.", "prompt_vi": "Nêu ý kiến, đáp lại ý của bạn thi (đồng ý một phần, phản bác lịch sự), đưa ví dụ và cố đi đến thỏa hiệp.", "sample": "Ich bin der Meinung, dass Flüge zu billig sind. Wenn Fliegen teurer wäre, würden mehr Menschen den Zug nehmen. – Da hast du zwar recht, aber für viele Familien wäre eine Reise dann kaum noch bezahlbar. – Das kann ich nachvollziehen. Wäre es nicht besser, nur Kurzstreckenflüge teurer zu machen? Für kurze Strecken gibt es ja oft einen Zug. – Das finde ich einen guten Kompromiss."}
+   ],
+   "checklist_vi": ["Bài thuyết trình có bố cục rõ (Einleitung – Hauptteil – Schluss)", "Nêu cả ưu và nhược điểm, có ví dụ", "Phản bác lịch sự (Da hast du zwar recht, aber … / Ich würde das anders sehen)", "Dùng Konjunktiv II để đề xuất (Wäre es nicht besser, …)", "Đi đến kết luận hoặc thỏa hiệp", "Động từ đúng vị trí trong câu phụ"]
+  }
+ ]
+}

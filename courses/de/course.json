@@ -384,100 +384,115 @@
      "order": 0,
      "title": "Nachrichten",
      "title_vi": "Tin tức",
-     "grammar_vi": "Konjunktiv I"
+     "grammar_vi": "Konjunktiv I",
+     "file": "b2/u00.json"
     },
     {
      "id": "de-b2-u01",
      "order": 1,
      "title": "Hätte, wäre…",
      "title_vi": "Giá như…",
-     "grammar_vi": "Konjunktiv II quá khứ"
+     "grammar_vi": "Konjunktiv II quá khứ",
+     "file": "b2/u01.json"
     },
     {
      "id": "de-b2-u02",
      "order": 2,
      "title": "Beschreiben",
      "title_vi": "Miêu tả",
-     "grammar_vi": "Partizipialattribute"
+     "grammar_vi": "Partizipialattribute",
+     "file": "b2/u02.json"
     },
     {
      "id": "de-b2-u03",
      "order": 3,
      "title": "Fachtexte",
      "title_vi": "Văn bản chuyên môn",
-     "grammar_vi": "Danh từ hóa"
+     "grammar_vi": "Danh từ hóa",
+     "file": "b2/u03.json"
     },
     {
      "id": "de-b2-u04",
      "order": 4,
      "title": "Prozesse",
      "title_vi": "Quy trình",
-     "grammar_vi": "Thay thế Passiv"
+     "grammar_vi": "Thay thế Passiv",
+     "file": "b2/u04.json"
     },
     {
      "id": "de-b2-u05",
      "order": 5,
      "title": "Vermutungen",
      "title_vi": "Phỏng đoán",
-     "grammar_vi": "Modalverben chủ quan"
+     "grammar_vi": "Modalverben chủ quan",
+     "file": "b2/u05.json"
     },
     {
      "id": "de-b2-u06",
      "order": 6,
      "title": "Zusammenhänge",
      "title_vi": "Liên hệ",
-     "grammar_vi": "je…desto, falls, indem, sodass"
+     "grammar_vi": "je…desto, falls, indem, sodass",
+     "file": "b2/u06.json"
     },
     {
      "id": "de-b2-u07",
      "order": 7,
      "title": "Feste Wendungen",
      "title_vi": "Cụm cố định",
-     "grammar_vi": "Nomen-Verb-Verbindungen"
+     "grammar_vi": "Nomen-Verb-Verbindungen",
+     "file": "b2/u07.json"
     },
     {
      "id": "de-b2-u08",
      "order": 8,
      "title": "Behördensprache",
      "title_vi": "Ngôn ngữ hành chính",
-     "grammar_vi": "Giới từ + Genitiv"
+     "grammar_vi": "Giới từ + Genitiv",
+     "file": "b2/u08.json"
     },
     {
      "id": "de-b2-u09",
      "order": 9,
      "title": "Tourismus & Kulturerbe",
      "title_vi": "Du lịch và di sản",
-     "grammar_vi": "Dẫn tour"
+     "grammar_vi": "Dẫn tour",
+     "file": "b2/u09.json"
     },
     {
      "id": "de-b2-u10",
      "order": 10,
      "title": "Berufsleben",
      "title_vi": "Đời sống công sở",
-     "grammar_vi": "Thư trang trọng"
+     "grammar_vi": "Thư trang trọng",
+     "file": "b2/u10.json"
     },
     {
      "id": "de-b2-u11",
      "order": 11,
      "title": "Stellung nehmen",
      "title_vi": "Nêu quan điểm",
-     "grammar_vi": "Viết lập luận"
+     "grammar_vi": "Viết lập luận",
+     "file": "b2/u11.json"
     },
     {
      "id": "de-b2-u12",
      "order": 12,
      "title": "Diskussion",
      "title_vi": "Thảo luận",
-     "grammar_vi": "Phản biện lịch sự"
+     "grammar_vi": "Phản biện lịch sự",
+     "file": "b2/u12.json"
     },
     {
      "id": "de-b2-u13",
      "order": 13,
      "title": "Gesellschaft",
      "title_vi": "Xã hội",
-     "grammar_vi": "Mô tả số liệu"
+     "grammar_vi": "Mô tả số liệu",
+     "file": "b2/u13.json"
     }
-   ]
+   ],
+   "levelTest": "b2/level-test.json"
   }
  ]
 }

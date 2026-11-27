@@ -1,0 +1,924 @@
+{
+ "id": "de-b2-u13",
+ "course": "de",
+ "level": "B2",
+ "order": 13,
+ "title": "Gesellschaft",
+ "title_vi": "Xã hội",
+ "can_do_vi": [
+  "Tôi mô tả được biểu đồ và khảo sát về các vấn đề xã hội.",
+  "Tôi diễn đạt chính xác sự thay đổi với steigen um / auf, sinken, zunehmen, sich verdoppeln.",
+  "Tôi nêu số liệu một cách thận trọng (etwa, knapp, mehr als) và so sánh kết quả."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u13-v01",
+   "lemma": "Umfrage",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Umfragen",
+   "meaning_vi": "cuộc thăm dò ý kiến",
+   "examples": [
+    {
+     "de": "Laut einer Umfrage reisen junge Leute gern allein.",
+     "vi": "Theo một cuộc thăm dò, người trẻ thích đi du lịch một mình."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v02",
+   "lemma": "Statistik",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Statistiken",
+   "meaning_vi": "thống kê",
+   "examples": [
+    {
+     "de": "Die Statistik zeigt die Zahl der Touristen.",
+     "vi": "Bảng thống kê cho thấy số du khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v03",
+   "lemma": "Anteil",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Anteile",
+   "meaning_vi": "tỷ lệ, phần",
+   "examples": [
+    {
+     "de": "Der Anteil der Frauen liegt bei etwa sechzig Prozent.",
+     "vi": "Tỷ lệ nữ vào khoảng sáu mươi phần trăm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v04",
+   "lemma": "Prozent",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Prozente",
+   "meaning_vi": "phần trăm",
+   "examples": [
+    {
+     "de": "Zwanzig Prozent der Befragten arbeiten neben dem Studium.",
+     "vi": "Hai mươi phần trăm người được hỏi đi làm thêm khi học."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v05",
+   "lemma": "Hälfte",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Hälften",
+   "meaning_vi": "một nửa",
+   "examples": [
+    {
+     "de": "Mehr als die Hälfte der Teilnehmer nutzt das Handy zum Lernen.",
+     "vi": "Hơn một nửa số người tham gia dùng điện thoại để học."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v06",
+   "lemma": "Drittel",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Drittel",
+   "meaning_vi": "một phần ba",
+   "examples": [
+    {
+     "de": "Ein Drittel der Gäste kommt aus Europa.",
+     "vi": "Một phần ba số khách đến từ châu Âu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v07",
+   "lemma": "Viertel",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Viertel",
+   "meaning_vi": "một phần tư; khu phố",
+   "examples": [
+    {
+     "de": "Knapp ein Viertel der Studierenden wohnt bei den Eltern.",
+     "vi": "Gần một phần tư sinh viên sống với bố mẹ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v08",
+   "lemma": "Durchschnitt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Durchschnitte",
+   "meaning_vi": "mức trung bình",
+   "examples": [
+    {
+     "de": "Im Durchschnitt bleiben die Gäste drei Nächte.",
+     "vi": "Trung bình khách ở ba đêm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v09",
+   "lemma": "Teilnehmer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Teilnehmer",
+   "meaning_vi": "người tham gia",
+   "examples": [
+    {
+     "de": "An der Umfrage nahmen zweihundert Teilnehmer teil.",
+     "vi": "Có hai trăm người tham gia khảo sát."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v10",
+   "lemma": "Grafik",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Grafiken",
+   "meaning_vi": "biểu đồ, đồ họa",
+   "examples": [
+    {
+     "de": "Die Grafik zeigt, wie viel Zeit Studierende online verbringen.",
+     "vi": "Biểu đồ cho thấy sinh viên dành bao nhiêu thời gian trên mạng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v11",
+   "lemma": "verdoppeln",
+   "pos": "verb",
+   "praesens_3sg": "verdoppelt",
+   "perfekt": "hat verdoppelt",
+   "reflexive": true,
+   "meaning_vi": "tăng gấp đôi (sich verdoppeln)",
+   "examples": [
+    {
+     "de": "Die Zahl der Online-Kurse hat sich verdoppelt.",
+     "vi": "Số khóa học trực tuyến đã tăng gấp đôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v12",
+   "lemma": "zunehmen",
+   "pos": "verb",
+   "praesens_3sg": "nimmt zu",
+   "perfekt": "hat zugenommen",
+   "separable": true,
+   "meaning_vi": "tăng lên",
+   "examples": [
+    {
+     "de": "Der Verkehr in der Stadt hat stark zugenommen.",
+     "vi": "Giao thông trong thành phố đã tăng mạnh."
+    }
+   ],
+   "forms": [
+    "zugenommen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v13",
+   "lemma": "abnehmen",
+   "pos": "verb",
+   "praesens_3sg": "nimmt ab",
+   "perfekt": "hat abgenommen",
+   "separable": true,
+   "meaning_vi": "giảm đi",
+   "examples": [
+    {
+     "de": "Die Zahl der Raucher hat abgenommen.",
+     "vi": "Số người hút thuốc đã giảm."
+    }
+   ],
+   "forms": [
+    "abgenommen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v14",
+   "lemma": "betragen",
+   "pos": "verb",
+   "praesens_3sg": "beträgt",
+   "perfekt": "hat betragen",
+   "meaning_vi": "lên tới, là (con số)",
+   "examples": [
+    {
+     "de": "Der Anteil beträgt etwa dreißig Prozent.",
+     "vi": "Tỷ lệ là khoảng ba mươi phần trăm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v15",
+   "lemma": "knapp",
+   "pos": "adj",
+   "meaning_vi": "gần, suýt soát (ít hơn một chút)",
+   "examples": [
+    {
+     "de": "Knapp die Hälfte ist dafür.",
+     "vi": "Gần một nửa ủng hộ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u13-v16",
+   "lemma": "deutlich",
+   "pos": "adj",
+   "meaning_vi": "rõ rệt",
+   "examples": [
+    {
+     "de": "Die Preise sind deutlich gestiegen.",
+     "vi": "Giá đã tăng rõ rệt."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Grafiken und Umfragen zu gesellschaftlichen Themen beschreiben.",
+  "Ich kann Veränderungen mit steigen um / auf, sinken, zunehmen und sich verdoppeln genau ausdrücken.",
+  "Ich kann Zahlen vorsichtig angeben (etwa, knapp, mehr als) und Ergebnisse vergleichen."
+ ],
+ "grammar": {
+  "id": "de-g-statistiken-beschreiben",
+  "title": "Statistiken beschreiben",
+  "title_vi": "Mô tả số liệu thống kê",
+  "explain": [
+   "Einleitung: Die Grafik zeigt … / Die Statistik gibt Auskunft über … / Laut einer Umfrage …",
+   "Veränderung: steigen, zunehmen, sich verdoppeln (mehr) – sinken, abnehmen, zurückgehen (weniger) – gleich bleiben.",
+   "um oder auf? steigen um 10 Prozent = die Differenz (+10). steigen auf 30 Prozent = das neue Ergebnis. Von 20 auf 30 Prozent = vorher und nachher.",
+   "Ungenaue Zahlen: etwa / rund / ungefähr (≈), knapp (etwas weniger), mehr als / über (etwas mehr), fast (beinahe).",
+   "Vergleich: Im Vergleich zu 2020 … / Während Frauen …, sind es bei Männern … / Am höchsten ist der Anteil bei …",
+   "Nach Mengen wie die Hälfte, ein Drittel steht das Verb meist im Singular: Ein Drittel der Gäste kommt aus Europa."
+  ],
+  "explain_vi": [
+   "Mở đầu: Die Grafik zeigt … (biểu đồ cho thấy …) / Die Statistik gibt Auskunft über … / Laut einer Umfrage … (theo một cuộc thăm dò …).",
+   "Thay đổi: steigen, zunehmen, sich verdoppeln (tăng) – sinken, abnehmen, zurückgehen (giảm) – gleich bleiben (giữ nguyên).",
+   "um hay auf? steigen um 10 Prozent = tăng THÊM 10 (chênh lệch). steigen auf 30 Prozent = tăng LÊN 30 (kết quả mới). von 20 auf 30 Prozent = từ 20 lên 30.",
+   "Số ước lượng: etwa / rund / ungefähr (khoảng), knapp (gần, hơi ít hơn), mehr als / über (hơn), fast (gần như).",
+   "So sánh: Im Vergleich zu 2020 … / Während …, … / Am höchsten ist der Anteil bei …",
+   "Sau die Hälfte, ein Drittel … động từ thường chia số ít: Ein Drittel der Gäste kommt aus Europa."
+  ],
+  "table": {
+   "head": [
+    "Ausdruck",
+    "Bedeutung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "steigen um",
+     "tăng thêm (chênh lệch)",
+     "von 20 % um 10 % auf 30 %"
+    ],
+    [
+     "steigen auf",
+     "tăng lên (kết quả)",
+     "Der Anteil stieg auf 30 %."
+    ],
+    [
+     "sich verdoppeln",
+     "tăng gấp đôi",
+     "von 100 auf 200"
+    ],
+    [
+     "knapp",
+     "gần (hơi ít hơn)",
+     "knapp 50 % = 48 %"
+    ],
+    [
+     "mehr als",
+     "hơn",
+     "mehr als 50 % = 53 %"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"tăng 10%\" có thể mơ hồ (thêm 10 hay lên 10?). Tiếng Đức phân biệt rõ: um (thêm) và auf (lên mức). Chú ý: \"knapp 50 Prozent\" là HƠI DƯỚI 50, không phải hơn. Lỗi hay gặp: \"steigen mit 10 Prozent\" (sai giới từ), \"Die Hälfte der Gäste kommen\" (thường dùng số ít: kommt), và nhầm Prozent/Prozentpunkt.",
+  "correct": [
+   "Die Grafik zeigt die Zahl der Touristen von 2019 bis 2024.",
+   "Der Anteil ist von 20 auf 35 Prozent gestiegen.",
+   "Knapp die Hälfte der Befragten reist allein.",
+   "Im Vergleich zum Vorjahr hat der Verkehr deutlich zugenommen."
+  ],
+  "wrong": [
+   {
+    "text": "Die Zahl ist mit 10 Prozent gestiegen.",
+    "fix": "Die Zahl ist um 10 Prozent gestiegen.",
+    "why_vi": "Chênh lệch → um."
+   },
+   {
+    "text": "Der Anteil stieg um 30 Prozent. (vorher 20 %, jetzt 30 %)",
+    "fix": "Der Anteil stieg auf 30 Prozent.",
+    "why_vi": "Mức mới → auf."
+   },
+   {
+    "text": "Knapp 50 Prozent (= 53 %)",
+    "fix": "Mehr als 50 Prozent (= 53 %)",
+    "why_vi": "knapp = hơi dưới; hơn → mehr als."
+   },
+   {
+    "text": "Die Zahl hat sich verdoppelt geworden.",
+    "fix": "Die Zahl hat sich verdoppelt.",
+    "why_vi": "sich verdoppeln: Perfekt với haben, không có geworden."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết trình về một khảo sát (số liệu ví dụ)",
+  "lines": [
+   {
+    "speaker": "Referent",
+    "text": "Ich stelle die Ergebnisse unserer Umfrage vor. Das sind Beispielzahlen aus unserem Kurs, keine offiziellen Daten.",
+    "vi": "Tôi trình bày kết quả khảo sát của chúng tôi. Đây là số liệu ví dụ trong lớp, không phải dữ liệu chính thức."
+   },
+   {
+    "speaker": "Referent",
+    "text": "An der Umfrage nahmen zweihundert Studierende teil.",
+    "vi": "Có hai trăm sinh viên tham gia khảo sát."
+   },
+   {
+    "speaker": "Referent",
+    "text": "Mehr als die Hälfte lernt jeden Tag mit einer App. Vor zwei Jahren waren es nur etwa dreißig Prozent.",
+    "vi": "Hơn một nửa học mỗi ngày bằng ứng dụng. Hai năm trước chỉ khoảng ba mươi phần trăm."
+   },
+   {
+    "speaker": "Referent",
+    "text": "Der Anteil derjenigen, die Bücher benutzen, ist dagegen von sechzig auf vierzig Prozent gesunken.",
+    "vi": "Ngược lại, tỷ lệ người dùng sách giảm từ sáu mươi xuống bốn mươi phần trăm."
+   },
+   {
+    "speaker": "Referent",
+    "text": "Im Durchschnitt lernen die Teilnehmer knapp eine Stunde pro Tag.",
+    "vi": "Trung bình người tham gia học gần một tiếng mỗi ngày."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie viele Studierende nahmen teil?",
+    "options": [
+     "zweihundert",
+     "zwanzig",
+     "zweitausend"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie hat sich der Anteil der Bücher-Nutzer verändert?",
+    "options": [
+     "Er ist von 60 auf 40 Prozent gesunken.",
+     "Er ist um 60 Prozent gestiegen.",
+     "Er ist gleich geblieben."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lange lernen die Teilnehmer im Durchschnitt?",
+    "options": [
+     "knapp eine Stunde pro Tag",
+     "mehr als zwei Stunden",
+     "zehn Minuten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mô tả biểu đồ (số liệu tự đặt để luyện)",
+  "text": "Hinweis: Die Zahlen in diesem Text sind ausgedacht und dienen nur zur Übung.\nDie Grafik zeigt, wie Gäste eines Hotels in Da Nang ihr Zimmer gebucht haben. 2020 buchte rund ein Drittel der Gäste über das Telefon. Bis 2024 ist dieser Anteil deutlich auf etwa zehn Prozent gesunken. Die Online-Buchungen haben dagegen stark zugenommen: Ihr Anteil hat sich von vierzig auf achtzig Prozent verdoppelt. Am niedrigsten ist der Anteil der Buchungen im Reisebüro, er beträgt knapp zehn Prozent. Insgesamt zeigt die Grafik, dass das Internet für Hotels immer wichtiger wird.",
+  "vi": "Lưu ý: số liệu trong bài là tự đặt, chỉ để luyện tập.\nBiểu đồ cho thấy khách của một khách sạn ở Đà Nẵng đã đặt phòng như thế nào. Năm 2020 khoảng một phần ba khách đặt qua điện thoại. Đến 2024 tỷ lệ này giảm rõ rệt xuống khoảng mười phần trăm. Ngược lại, đặt phòng trực tuyến tăng mạnh: tỷ lệ tăng gấp đôi từ bốn mươi lên tám mươi phần trăm. Thấp nhất là tỷ lệ đặt qua đại lý du lịch, gần mười phần trăm. Nhìn chung, biểu đồ cho thấy Internet ngày càng quan trọng với khách sạn.",
+  "questions": [
+   {
+    "q_vi": "Wie viele Gäste buchten 2020 per Telefon?",
+    "options": [
+     "rund ein Drittel",
+     "die Hälfte",
+     "zehn Prozent"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist mit den Online-Buchungen passiert?",
+    "options": [
+     "Sie haben sich verdoppelt.",
+     "Sie sind gesunken.",
+     "Sie sind gleich geblieben."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was zeigt die Grafik insgesamt?",
+    "options": [
+     "Das Internet wird immer wichtiger.",
+     "Reisebüros werden wichtiger.",
+     "Weniger Gäste kommen nach Da Nang."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Die Grafik zeigt die Zahl der Touristen.",
+    "vi": "Biểu đồ cho thấy số du khách."
+   },
+   {
+    "text": "Der Anteil ist von zwanzig auf dreißig Prozent gestiegen.",
+    "vi": "Tỷ lệ tăng từ hai mươi lên ba mươi phần trăm."
+   },
+   {
+    "text": "Knapp die Hälfte der Befragten reist allein.",
+    "vi": "Gần một nửa người được hỏi đi du lịch một mình."
+   },
+   {
+    "text": "Die Zahl hat sich verdoppelt.",
+    "vi": "Con số đã tăng gấp đôi."
+   },
+   {
+    "text": "Im Durchschnitt bleiben die Gäste drei Nächte.",
+    "vi": "Trung bình khách ở ba đêm."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Die Preise sind deutlich gestiegen.",
+    "vi": "Giá đã tăng rõ rệt."
+   },
+   {
+    "answer": "Der Verkehr hat zugenommen.",
+    "vi": "Giao thông đã tăng."
+   },
+   {
+    "answer": "Ein Drittel kommt aus Europa.",
+    "vi": "Một phần ba đến từ châu Âu."
+   },
+   {
+    "answer": "Die Grafik zeigt die Ergebnisse.",
+    "vi": "Biểu đồ cho thấy kết quả."
+   },
+   {
+    "answer": "Der Anteil beträgt zehn Prozent.",
+    "vi": "Tỷ lệ là mười phần trăm."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Die Zahl ist ___ 10 Prozent gestiegen. (+10)",
+    "vi": "Con số tăng thêm 10 phần trăm.",
+    "options": [
+     "um",
+     "auf",
+     "mit"
+    ],
+    "answer": "um",
+    "hint_vi": "chênh lệch → um"
+   },
+   {
+    "text": "Der Anteil ist von 20 ___ 35 Prozent gestiegen.",
+    "vi": "Tỷ lệ tăng từ 20 lên 35 phần trăm.",
+    "options": [
+     "auf",
+     "um",
+     "bis"
+    ],
+    "answer": "auf",
+    "hint_vi": "von … auf …"
+   },
+   {
+    "text": "48 Prozent = ___ die Hälfte",
+    "vi": "48% = gần một nửa",
+    "options": [
+     "knapp",
+     "mehr als",
+     "über"
+    ],
+    "answer": "knapp",
+    "hint_vi": "hơi dưới → knapp"
+   },
+   {
+    "text": "Die Zahl der Gäste hat sich ___. (100 → 200)",
+    "vi": "Số khách tăng gấp đôi.",
+    "options": [
+     "verdoppelt",
+     "abgenommen",
+     "betragen"
+    ],
+    "answer": "verdoppelt",
+    "hint_vi": "gấp đôi → sich verdoppeln"
+   },
+   {
+    "text": "Die Zahl der Raucher hat ___.",
+    "vi": "Số người hút thuốc đã giảm.",
+    "options": [
+     "abgenommen",
+     "zugenommen",
+     "verdoppelt"
+    ],
+    "answer": "abgenommen",
+    "hint_vi": "giảm → abnehmen"
+   },
+   {
+    "text": "Im ___ lernen sie eine Stunde pro Tag.",
+    "vi": "Trung bình họ học một tiếng mỗi ngày.",
+    "options": [
+     "Durchschnitt",
+     "Anteil",
+     "Prozent"
+    ],
+    "answer": "Durchschnitt",
+    "hint_vi": "trung bình → im Durchschnitt"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Zahl hat sich verdoppelt.",
+    "vi": "Con số tăng gấp đôi."
+   },
+   {
+    "text": "Knapp die Hälfte ist dafür.",
+    "vi": "Gần một nửa ủng hộ."
+   },
+   {
+    "text": "Die Grafik zeigt die Ergebnisse.",
+    "vi": "Biểu đồ cho thấy kết quả."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Mô tả biểu đồ ở phần thi nói",
+   "scene_vi": "Giám khảo đưa biểu đồ (số liệu ví dụ): khách quốc tế đến một thành phố, 2019: 2 triệu, 2024: 4 triệu.",
+   "turns": [
+    {
+     "speaker": "Prüferin",
+     "text": "Bitte beschreiben Sie die Grafik.",
+     "vi": "Mời anh/chị mô tả biểu đồ."
+    },
+    {
+     "choose": [
+      {
+       "text": "Die Grafik zeigt die Zahl der internationalen Touristen von 2019 bis 2024.",
+       "ok": true,
+       "why_vi": "Mở đầu đúng mẫu: Die Grafik zeigt …"
+      },
+      {
+       "text": "Die Grafik zeigt, die Zahl der internationalen Touristen ist.",
+       "ok": false,
+       "why_vi": "Câu không trọn nghĩa."
+      }
+     ]
+    },
+    {
+     "speaker": "Prüferin",
+     "text": "Wie hat sich die Zahl verändert?",
+     "vi": "Con số thay đổi thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie hat sich verdoppelt, von zwei auf vier Millionen.",
+       "ok": true,
+       "why_vi": "sich verdoppeln; von … auf …"
+      },
+      {
+       "text": "Sie ist um vier Millionen gestiegen.",
+       "ok": false,
+       "why_vi": "Từ 2 lên 4 triệu là tăng THÊM 2 triệu (um 2) hoặc LÊN 4 triệu (auf 4)."
+      }
+     ]
+    },
+    {
+     "speaker": "Prüferin",
+     "text": "Was könnten die Gründe sein?",
+     "vi": "Nguyên nhân có thể là gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ein Grund dürfte sein, dass es mehr direkte Flüge gibt.",
+       "ok": true,
+       "why_vi": "Phỏng đoán thận trọng (dürfte), đúng trật tự dass."
+      },
+      {
+       "text": "Ein Grund ist sicher, dass es gibt mehr direkte Flüge.",
+       "ok": false,
+       "why_vi": "dass → động từ cuối; và nên thận trọng khi đoán."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Die",
+     "Zahl",
+     "ist",
+     "mit",
+     "10",
+     "Prozent",
+     "gestiegen."
+    ],
+    "wrong": 3,
+    "fix": "um",
+    "why_vi": "steigen um."
+   },
+   {
+    "words": [
+     "Die",
+     "Zahl",
+     "hat",
+     "sich",
+     "verdoppelt",
+     "geworden."
+    ],
+    "wrong": 5,
+    "fix": "–",
+    "why_vi": "Bỏ geworden (gõ –)."
+   },
+   {
+    "words": [
+     "Der",
+     "Anteil",
+     "ist",
+     "von",
+     "20",
+     "um",
+     "35",
+     "Prozent",
+     "gestiegen."
+    ],
+    "wrong": 5,
+    "fix": "auf",
+    "why_vi": "von … auf …"
+   },
+   {
+    "words": [
+     "Der",
+     "Verkehr",
+     "hat",
+     "stark",
+     "abgenommen,",
+     "es",
+     "gibt",
+     "viel",
+     "mehr",
+     "Autos."
+    ],
+    "wrong": 4,
+    "fix": "zugenommen,",
+    "why_vi": "Nhiều xe hơn → zugenommen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Vorher 40 %, jetzt 50 %: Der Anteil ist ___ 10 Prozentpunkte gestiegen.",
+    "options": [
+     "um",
+     "auf",
+     "von"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Vorher 40 %, jetzt 50 %: Der Anteil ist ___ 50 Prozent gestiegen.",
+    "options": [
+     "auf",
+     "um",
+     "mit"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "52 Prozent = ___ die Hälfte",
+    "options": [
+     "mehr als",
+     "knapp",
+     "fast"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Die Zahl hat sich verdoppelt.",
+     "Die Zahl ist sich verdoppelt.",
+     "Die Zahl hat verdoppelt sich."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Einleitung einer Grafikbeschreibung:",
+    "options": [
+     "Die Grafik zeigt …",
+     "Alles in allem …",
+     "Da haben Sie recht …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Anteil\" bedeutet:",
+    "options": [
+     "tỷ lệ, phần",
+     "trung bình",
+     "người tham gia"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"abnehmen\" (Zahl) bedeutet:",
+    "options": [
+     "giảm đi",
+     "tăng lên",
+     "giữ nguyên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cuộc thăm dò ý kiến\"",
+    "answer": [
+     "die Umfrage"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"một nửa\"",
+    "answer": [
+     "die Hälfte"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Mehr als die Hälfte lernt jeden Tag mit einer App.",
+    "q_vi": "Bao nhiêu người học bằng ứng dụng mỗi ngày?",
+    "options": [
+     "hơn một nửa",
+     "gần một nửa",
+     "một phần ba"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Der Anteil ist von sechzig auf vierzig Prozent gesunken.",
+    "q_vi": "Tỷ lệ thay đổi thế nào?",
+    "options": [
+     "giảm từ 60 xuống 40%",
+     "tăng từ 40 lên 60%",
+     "giảm 60%"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ihr Anteil hat sich von vierzig auf achtzig Prozent verdoppelt.",
+    "q_vi": "Wie hoch ist der Anteil jetzt?",
+    "options": [
+     "achtzig Prozent",
+     "vierzig Prozent"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

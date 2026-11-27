@@ -1,0 +1,904 @@
+{
+ "id": "de-b2-u12",
+ "course": "de",
+ "level": "B2",
+ "order": 12,
+ "title": "Diskussion",
+ "title_vi": "Thảo luận",
+ "can_do_vi": [
+  "Tôi phản bác lịch sự và nêu được ý phản đối trong thảo luận.",
+  "Tôi làm mềm câu nói bằng Konjunktiv II và tiểu từ (doch, eigentlich, ja).",
+  "Tôi đề xuất được thỏa hiệp và đi đến thống nhất."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u12-v01",
+   "lemma": "Einwand",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Einwände",
+   "meaning_vi": "ý phản đối",
+   "examples": [
+    {
+     "de": "Ich habe einen kleinen Einwand.",
+     "vi": "Tôi có một ý phản đối nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v02",
+   "lemma": "Kompromiss",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kompromisse",
+   "meaning_vi": "sự thỏa hiệp",
+   "examples": [
+    {
+     "de": "Wir sollten einen Kompromiss finden.",
+     "vi": "Chúng ta nên tìm một thỏa hiệp."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v03",
+   "lemma": "Einigung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Einigungen",
+   "meaning_vi": "sự thống nhất",
+   "examples": [
+    {
+     "de": "Nach langer Diskussion gab es eine Einigung.",
+     "vi": "Sau thảo luận dài, mọi người đã thống nhất."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v04",
+   "lemma": "Zustimmung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Zustimmungen",
+   "meaning_vi": "sự đồng ý",
+   "examples": [
+    {
+     "de": "Der Vorschlag fand viel Zustimmung.",
+     "vi": "Đề xuất được nhiều người đồng ý."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v05",
+   "lemma": "Gesprächspartner",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Gesprächspartner",
+   "meaning_vi": "người cùng trò chuyện",
+   "examples": [
+    {
+     "de": "Hören Sie Ihrem Gesprächspartner gut zu.",
+     "vi": "Hãy lắng nghe người đối thoại."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v06",
+   "lemma": "Ansatz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ansätze",
+   "meaning_vi": "hướng tiếp cận",
+   "examples": [
+    {
+     "de": "Das ist ein interessanter Ansatz.",
+     "vi": "Đó là một hướng tiếp cận thú vị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v07",
+   "lemma": "Punkt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Punkte",
+   "meaning_vi": "điểm, ý",
+   "examples": [
+    {
+     "de": "In diesem Punkt haben Sie recht.",
+     "vi": "Ở điểm này anh/chị đúng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v08",
+   "lemma": "Mehrheit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Mehrheiten",
+   "meaning_vi": "đa số",
+   "examples": [
+    {
+     "de": "Die Mehrheit ist für den Vorschlag.",
+     "vi": "Đa số ủng hộ đề xuất."
+    }
+   ],
+   "rule": "heit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v09",
+   "lemma": "unterbrechen",
+   "pos": "verb",
+   "praesens_3sg": "unterbricht",
+   "perfekt": "hat unterbrochen",
+   "meaning_vi": "ngắt lời",
+   "examples": [
+    {
+     "de": "Entschuldigung, darf ich Sie kurz unterbrechen?",
+     "vi": "Xin lỗi, tôi ngắt lời anh/chị một chút được không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v10",
+   "lemma": "einigen",
+   "pos": "verb",
+   "praesens_3sg": "einigt",
+   "perfekt": "hat geeinigt",
+   "reflexive": true,
+   "meaning_vi": "thống nhất (sich einigen auf)",
+   "examples": [
+    {
+     "de": "Wir haben uns auf einen Termin geeinigt.",
+     "vi": "Chúng tôi đã thống nhất một ngày hẹn."
+    }
+   ],
+   "forms": [
+    "geeinigt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v11",
+   "lemma": "nachvollziehen",
+   "pos": "verb",
+   "praesens_3sg": "vollzieht nach",
+   "perfekt": "hat nachvollzogen",
+   "separable": true,
+   "meaning_vi": "hiểu được (lý lẽ của ai)",
+   "examples": [
+    {
+     "de": "Ich kann Ihre Sorge gut nachvollziehen.",
+     "vi": "Tôi hoàn toàn hiểu nỗi lo của anh/chị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v12",
+   "lemma": "zugeben",
+   "pos": "verb",
+   "praesens_3sg": "gibt zu",
+   "perfekt": "hat zugegeben",
+   "separable": true,
+   "meaning_vi": "thừa nhận",
+   "examples": [
+    {
+     "de": "Ich muss zugeben, dass das Argument gut ist.",
+     "vi": "Tôi phải thừa nhận lập luận đó hay."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v13",
+   "lemma": "berechtigt",
+   "pos": "adj",
+   "meaning_vi": "chính đáng",
+   "examples": [
+    {
+     "de": "Ihr Einwand ist berechtigt.",
+     "vi": "Ý phản đối của anh/chị là chính đáng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v14",
+   "lemma": "sachlich",
+   "pos": "adj",
+   "meaning_vi": "khách quan, đúng trọng tâm",
+   "examples": [
+    {
+     "de": "Bitte bleiben wir sachlich.",
+     "vi": "Xin hãy giữ thái độ khách quan."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v15",
+   "lemma": "übertrieben",
+   "pos": "adj",
+   "meaning_vi": "phóng đại, quá mức",
+   "examples": [
+    {
+     "de": "Das finde ich etwas übertrieben.",
+     "vi": "Tôi thấy điều đó hơi quá."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u12-v16",
+   "lemma": "grundsätzlich",
+   "pos": "adj",
+   "meaning_vi": "về cơ bản",
+   "examples": [
+    {
+     "de": "Grundsätzlich bin ich einverstanden.",
+     "vi": "Về cơ bản tôi đồng ý."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann in einer Diskussion höflich widersprechen und Einwände formulieren.",
+  "Ich kann mit Konjunktiv II und Modalpartikeln (doch, eigentlich, ja) Aussagen weicher machen.",
+  "Ich kann einen Kompromiss vorschlagen und eine Einigung erreichen."
+ ],
+ "grammar": {
+  "id": "de-g-hoeflich-widersprechen",
+  "title": "Höflich widersprechen: Konjunktiv II und Modalpartikeln",
+  "title_vi": "Phản bác lịch sự: Konjunktiv II và tiểu từ tình thái",
+  "explain": [
+   "Direkter Widerspruch (Das ist falsch!) klingt im Deutschen oft unhöflich. Man macht ihn weicher.",
+   "Konjunktiv II: Ich würde das etwas anders sehen. / Wäre es nicht besser, wenn …? / Könnten wir nicht …? / Ich hätte da einen Einwand.",
+   "Zuerst zustimmen, dann widersprechen: Da haben Sie recht, aber … / In diesem Punkt stimme ich Ihnen zu, trotzdem … / Ich kann das nachvollziehen, allerdings …",
+   "Modalpartikeln geben einen Ton: doch (Das ist doch eine gute Idee! – Man sollte das eigentlich wissen), eigentlich (Eigentlich wollte ich etwas anderes sagen. – macht weicher), ja (Das ist ja interessant! – Überraschung oder bekannte Tatsache), mal (Lassen Sie mich mal ausreden. – freundlicher).",
+   "Modalpartikeln stehen im Mittelfeld, meist direkt nach dem Verb oder dem Pronomen, und sind nie auf Position 1."
+  ],
+  "explain_vi": [
+   "Phản bác thẳng (Das ist falsch! – sai rồi!) trong tiếng Đức thường nghe thô. Người ta làm mềm nó.",
+   "Konjunktiv II: Ich würde das etwas anders sehen (tôi thì nhìn hơi khác). / Wäre es nicht besser, wenn …? (chẳng phải sẽ tốt hơn nếu …?) / Ich hätte da einen Einwand (tôi có một ý phản đối).",
+   "Đồng ý trước, phản bác sau: Da haben Sie recht, aber … / In diesem Punkt stimme ich Ihnen zu, trotzdem … / Ich kann das nachvollziehen, allerdings …",
+   "Tiểu từ tình thái tạo sắc thái: doch (nhấn mạnh, \"mà\"), eigentlich (\"thật ra\", làm mềm), ja (ngạc nhiên hoặc điều ai cũng biết), mal (làm câu đề nghị thân thiện hơn).",
+   "Tiểu từ đứng giữa câu, thường ngay sau động từ hoặc đại từ, không bao giờ ở vị trí 1."
+  ],
+  "table": {
+   "head": [
+    "direkt",
+    "höflich",
+    "Mittel"
+   ],
+   "rows": [
+    [
+     "Das ist falsch.",
+     "Ich würde das etwas anders sehen.",
+     "Konjunktiv II"
+    ],
+    [
+     "Machen wir es anders!",
+     "Wäre es nicht besser, wenn wir es anders machen?",
+     "Konjunktiv II + Frage"
+    ],
+    [
+     "Hören Sie zu!",
+     "Lassen Sie mich doch mal ausreden.",
+     "doch, mal"
+    ],
+    [
+     "Ich will etwas anderes.",
+     "Eigentlich hätte ich lieber etwas anderes.",
+     "eigentlich + Konjunktiv II"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt làm mềm bằng \"dạ\", \"em nghĩ là\", \"hay là mình…\", \"thật ra\". Tiếng Đức dùng Konjunktiv II và tiểu từ. Chú ý: \"doch\" và \"ja\" ở đây không có nghĩa \"có\"/\"vâng\"; chúng chỉ tạo giọng điệu. Lỗi hay gặp: đặt tiểu từ lên đầu câu (Doch das ist gut), và nói thẳng \"Sie haben unrecht\" – nghe rất gay gắt.",
+  "correct": [
+   "Ich würde das etwas anders sehen.",
+   "Da haben Sie recht, aber wir sollten auch an die Kosten denken.",
+   "Wäre es nicht besser, wenn wir früher losfahren?",
+   "Lassen Sie mich doch mal ausreden."
+  ],
+  "wrong": [
+   {
+    "text": "Doch das ist eine gute Idee.",
+    "fix": "Das ist doch eine gute Idee.",
+    "why_vi": "Tiểu từ không đứng vị trí 1."
+   },
+   {
+    "text": "Ich werde das anders sehen. (höflich gemeint)",
+    "fix": "Ich würde das anders sehen.",
+    "why_vi": "Lịch sự → Konjunktiv II: würde."
+   },
+   {
+    "text": "Wäre es nicht besser, wenn wir fahren früher?",
+    "fix": "Wäre es nicht besser, wenn wir früher fahren?",
+    "why_vi": "wenn → động từ cuối."
+   },
+   {
+    "text": "Ich kann Ihre Sorge nachvollziehen nicht.",
+    "fix": "Ich kann Ihre Sorge nicht nachvollziehen.",
+    "why_vi": "nicht đứng trước nguyên mẫu ở cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Họp lớp bàn chuyến đi thực tế",
+  "lines": [
+   {
+    "speaker": "Jonas",
+    "text": "Ich schlage vor, dass wir mit dem Flugzeug nach Da Nang fliegen. Das geht am schnellsten.",
+    "vi": "Tớ đề xuất chúng ta bay đến Đà Nẵng. Nhanh nhất."
+   },
+   {
+    "speaker": "Mai",
+    "text": "Da hast du recht, aber das ist für viele zu teuer. Wäre es nicht besser, den Nachtzug zu nehmen?",
+    "vi": "Cậu nói đúng, nhưng với nhiều người thì đắt quá. Chẳng phải đi tàu đêm sẽ tốt hơn sao?"
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Der Zug dauert doch sechzehn Stunden!",
+    "vi": "Tàu mất những mười sáu tiếng mà!"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Ich kann das nachvollziehen. Aber man spart eine Hotelnacht. Ich hätte einen Kompromiss: hin mit dem Zug, zurück mit dem Flugzeug.",
+    "vi": "Tớ hiểu. Nhưng sẽ tiết kiệm một đêm khách sạn. Tớ có một phương án thỏa hiệp: đi bằng tàu, về bằng máy bay."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Hm, das ist eigentlich keine schlechte Idee. Fragen wir die Mehrheit.",
+    "vi": "Hừm, thật ra ý đó không tệ. Hỏi ý kiến số đông xem."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was schlägt Jonas zuerst vor?",
+    "options": [
+     "mit dem Flugzeug zu fliegen",
+     "mit dem Bus zu fahren",
+     "zu Hause zu bleiben"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist Mais Einwand?",
+    "options": [
+     "Das Flugzeug ist zu teuer.",
+     "Der Zug ist zu langsam.",
+     "Da Nang ist zu heiß."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Welchen Kompromiss schlägt Mai vor?",
+    "options": [
+     "hin mit dem Zug, zurück mit dem Flugzeug",
+     "beide Wege mit dem Bus",
+     "nur mit dem Zug"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo thảo luận cho phần Sprechen",
+  "text": "So diskutieren Sie erfolgreich\nIn der mündlichen Prüfung tauschen Sie mit Ihrem Gesprächspartner Argumente aus. Hören Sie gut zu und gehen Sie auf seine Punkte ein. Unterbrechen Sie nicht zu oft; wenn es sein muss, dann höflich: \"Darf ich kurz etwas dazu sagen?\" Wenn Sie anderer Meinung sind, geben Sie zuerst zu, was richtig ist: \"Da haben Sie recht, aber …\". Bleiben Sie sachlich und vermeiden Sie übertriebene Aussagen wie \"Das ist total falsch!\". Am Ende ist es gut, nach einem Kompromiss zu suchen oder die wichtigsten Punkte zusammenzufassen.",
+  "vi": "Cách thảo luận hiệu quả\nTrong phần thi nói, bạn trao đổi lập luận với người cùng thi. Hãy nghe kỹ và phản hồi vào các ý của họ. Đừng ngắt lời quá thường xuyên; nếu cần thì lịch sự: \"Tôi nói thêm một chút được không?\" Khi khác ý kiến, trước hết hãy thừa nhận điều đúng: \"Bạn nói đúng, nhưng …\". Giữ thái độ khách quan và tránh câu nói quá như \"Hoàn toàn sai!\". Cuối cùng nên tìm thỏa hiệp hoặc tóm tắt những ý quan trọng nhất.",
+  "questions": [
+   {
+    "q_vi": "Was macht man in der mündlichen Prüfung?",
+    "options": [
+     "Man tauscht Argumente mit dem Partner aus.",
+     "Man liest einen Text vor.",
+     "Man schreibt einen Brief."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was soll man tun, wenn man anderer Meinung ist?",
+    "options": [
+     "zuerst zugeben, was richtig ist",
+     "laut widersprechen",
+     "das Thema wechseln"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was soll man vermeiden?",
+    "options": [
+     "übertriebene Aussagen",
+     "Kompromisse",
+     "Fragen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich würde das etwas anders sehen.",
+    "vi": "Tôi thì nhìn điều này hơi khác."
+   },
+   {
+    "text": "Da haben Sie recht, aber …",
+    "vi": "Anh/chị nói đúng, nhưng …"
+   },
+   {
+    "text": "Darf ich Sie kurz unterbrechen?",
+    "vi": "Tôi ngắt lời một chút được không?"
+   },
+   {
+    "text": "Ich kann Ihre Sorge gut nachvollziehen.",
+    "vi": "Tôi rất hiểu nỗi lo của anh/chị."
+   },
+   {
+    "text": "Wir sollten einen Kompromiss finden.",
+    "vi": "Chúng ta nên tìm thỏa hiệp."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ihr Einwand ist berechtigt.",
+    "vi": "Ý phản đối của anh/chị chính đáng."
+   },
+   {
+    "answer": "Bleiben wir bitte sachlich.",
+    "vi": "Xin hãy giữ khách quan."
+   },
+   {
+    "answer": "Das ist doch eine gute Idee.",
+    "vi": "Đó là ý hay mà."
+   },
+   {
+    "answer": "Grundsätzlich bin ich einverstanden.",
+    "vi": "Về cơ bản tôi đồng ý."
+   },
+   {
+    "answer": "Wir haben uns geeinigt.",
+    "vi": "Chúng tôi đã thống nhất."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich ___ das etwas anders sehen.",
+    "vi": "Tôi thì nhìn hơi khác.",
+    "options": [
+     "würde",
+     "werde",
+     "wurde"
+    ],
+    "answer": "würde",
+    "hint_vi": "lịch sự → Konjunktiv II"
+   },
+   {
+    "text": "___ es nicht besser, wenn wir warten?",
+    "vi": "Chẳng phải chờ thì tốt hơn sao?",
+    "options": [
+     "Wäre",
+     "Ist",
+     "War"
+    ],
+    "answer": "Wäre",
+    "hint_vi": "Konjunktiv II của sein"
+   },
+   {
+    "text": "Lassen Sie mich ___ mal ausreden.",
+    "vi": "Để tôi nói hết đã nào.",
+    "options": [
+     "doch",
+     "zwar",
+     "sondern"
+    ],
+    "answer": "doch",
+    "hint_vi": "tiểu từ làm mềm yêu cầu"
+   },
+   {
+    "text": "In diesem ___ haben Sie recht.",
+    "vi": "Ở điểm này anh/chị đúng.",
+    "options": [
+     "Punkt",
+     "Ansatz",
+     "Einwand"
+    ],
+    "answer": "Punkt",
+    "hint_vi": "in diesem Punkt"
+   },
+   {
+    "text": "Wir haben uns ___ einen Termin geeinigt.",
+    "vi": "Chúng tôi đã thống nhất một ngày hẹn.",
+    "options": [
+     "auf",
+     "über",
+     "mit"
+    ],
+    "answer": "auf",
+    "hint_vi": "sich einigen auf"
+   },
+   {
+    "text": "Ich muss ___, dass Sie recht haben.",
+    "vi": "Tôi phải thừa nhận anh/chị đúng.",
+    "options": [
+     "zugeben",
+     "unterbrechen",
+     "einigen"
+    ],
+    "answer": "zugeben",
+    "hint_vi": "thừa nhận → zugeben"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Da haben Sie recht.",
+    "vi": "Anh/chị nói đúng."
+   },
+   {
+    "text": "Das ist übertrieben.",
+    "vi": "Thế là quá lời."
+   },
+   {
+    "text": "Wir finden einen Kompromiss.",
+    "vi": "Chúng ta tìm thỏa hiệp."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Thảo luận ở phần thi nói",
+   "scene_vi": "Đề: Có nên cấm xe máy ở phố cổ không? Thí sinh Paul ủng hộ, mày phản bác lịch sự.",
+   "turns": [
+    {
+     "speaker": "Paul",
+     "text": "Ich finde, Motorräder sollten in der Altstadt komplett verboten werden. Sie sind zu laut.",
+     "vi": "Tôi thấy nên cấm hẳn xe máy ở phố cổ. Chúng ồn quá."
+    },
+    {
+     "choose": [
+      {
+       "text": "Da hast du zwar recht, aber viele Anwohner brauchen ihr Motorrad für die Arbeit.",
+       "ok": true,
+       "why_vi": "Thừa nhận rồi phản bác: zwar … aber."
+      },
+      {
+       "text": "Das ist total falsch. Du hast keine Ahnung.",
+       "ok": false,
+       "why_vi": "Quá gay gắt, không lịch sự."
+      }
+     ]
+    },
+    {
+     "speaker": "Paul",
+     "text": "Aber Touristen kommen doch wegen der ruhigen Straßen!",
+     "vi": "Nhưng khách du lịch đến vì phố yên tĩnh mà!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das kann ich gut nachvollziehen. Wäre es nicht besser, Motorräder nur am Abend zu verbieten?",
+       "ok": true,
+       "why_vi": "Đồng cảm + đề xuất bằng Konjunktiv II."
+      },
+      {
+       "text": "Das kann ich gut nachvollziehen. Ist es nicht besser, Motorräder verbieten zu nur abends?",
+       "ok": false,
+       "why_vi": "Sai trật tự nguyên mẫu với zu."
+      }
+     ]
+    },
+    {
+     "speaker": "Paul",
+     "text": "Hm, das wäre eigentlich ein guter Kompromiss.",
+     "vi": "Hừm, thật ra đó là thỏa hiệp tốt."
+    },
+    {
+     "choose": [
+      {
+       "text": "Schön, dass wir uns einigen können.",
+       "ok": true,
+       "why_vi": "sich einigen, kết thúc tích cực."
+      },
+      {
+       "text": "Schön, dass wir einigen uns können.",
+       "ok": false,
+       "why_vi": "dass → động từ cuối: uns einigen können."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Das",
+     "ist",
+     "zwar",
+     "eine",
+     "gute",
+     "Idee!"
+    ],
+    "wrong": 2,
+    "fix": "doch",
+    "why_vi": "Nhấn mạnh điều hiển nhiên → doch; zwar cần đi với aber."
+   },
+   {
+    "words": [
+     "Ich",
+     "werde",
+     "das",
+     "etwas",
+     "anders",
+     "sehen.",
+     "(höflich)"
+    ],
+    "wrong": 1,
+    "fix": "würde",
+    "why_vi": "Lịch sự → würde."
+   },
+   {
+    "words": [
+     "Wir",
+     "haben",
+     "uns",
+     "über",
+     "einen",
+     "Termin",
+     "geeinigt."
+    ],
+    "wrong": 3,
+    "fix": "auf",
+    "why_vi": "sich einigen auf."
+   },
+   {
+    "words": [
+     "Ihr",
+     "Einwand",
+     "ist",
+     "übertrieben.",
+     "Sie",
+     "haben",
+     "recht."
+    ],
+    "wrong": 3,
+    "fix": "berechtigt.",
+    "why_vi": "Anh/chị đúng → ý phản đối chính đáng: berechtigt."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Am höflichsten ist:",
+    "options": [
+     "Ich würde das etwas anders sehen.",
+     "Das ist falsch.",
+     "Sie haben unrecht."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Das ist doch klar.",
+     "Doch das ist klar.",
+     "Das doch ist klar."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ es nicht besser, früher anzufangen?",
+    "options": [
+     "Wäre",
+     "Würde",
+     "Hätte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Zuerst zustimmen, dann widersprechen:",
+    "options": [
+     "Da haben Sie recht, aber …",
+     "Sie haben unrecht, und …",
+     "Nein, weil …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"eigentlich\" macht eine Aussage …",
+    "options": [
+     "weicher",
+     "lauter",
+     "negativ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Einwand\" bedeutet:",
+    "options": [
+     "ý phản đối",
+     "sự thỏa hiệp",
+     "đa số"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"nachvollziehen\" bedeutet:",
+    "options": [
+     "hiểu được lý lẽ",
+     "ngắt lời",
+     "thừa nhận"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sự thỏa hiệp\"",
+    "answer": [
+     "der Kompromiss"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ergänze: Ich ___ das anders sehen. (Konjunktiv II)",
+    "answer": [
+     "würde"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wäre es nicht besser, den Nachtzug zu nehmen?",
+    "q_vi": "Mai đề xuất gì?",
+    "options": [
+     "đi tàu đêm",
+     "đi máy bay",
+     "đi xe buýt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich hätte einen Kompromiss: hin mit dem Zug, zurück mit dem Flugzeug.",
+    "q_vi": "Thỏa hiệp là gì?",
+    "options": [
+     "đi tàu, về máy bay",
+     "đi máy bay, về tàu",
+     "đi xe buýt cả hai chiều"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Unterbrechen Sie nicht zu oft; wenn es sein muss, dann höflich.",
+    "q_vi": "Darf man unterbrechen?",
+    "options": [
+     "Ja, aber selten und höflich.",
+     "Nein, nie."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

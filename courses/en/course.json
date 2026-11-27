@@ -368,100 +368,115 @@
      "order": 0,
      "title": "Regrets",
      "title_vi": "Tiếc nuối",
-     "grammar_vi": "Điều kiện loại 3, hỗn hợp"
+     "grammar_vi": "Điều kiện loại 3, hỗn hợp",
+     "file": "b2/u00.json"
     },
     {
      "id": "en-b2-u01",
      "order": 1,
      "title": "Wishes",
      "title_vi": "Ước muốn",
-     "grammar_vi": "wish / if only"
+     "grammar_vi": "wish / if only",
+     "file": "b2/u01.json"
     },
     {
      "id": "en-b2-u02",
      "order": 2,
      "title": "It is said…",
      "title_vi": "Người ta nói…",
-     "grammar_vi": "Bị động nâng cao"
+     "grammar_vi": "Bị động nâng cao",
+     "file": "b2/u02.json"
     },
     {
      "id": "en-b2-u03",
      "order": 3,
      "title": "Never have I…",
      "title_vi": "Đảo ngữ",
-     "grammar_vi": "Đảo ngữ"
+     "grammar_vi": "Đảo ngữ",
+     "file": "b2/u03.json"
     },
     {
      "id": "en-b2-u04",
      "order": 4,
      "title": "However…",
      "title_vi": "Tuy nhiên…",
-     "grammar_vi": "Liên kết nâng cao"
+     "grammar_vi": "Liên kết nâng cao",
+     "file": "b2/u04.json"
     },
     {
      "id": "en-b2-u05",
      "order": 5,
      "title": "Formal style",
      "title_vi": "Văn phong trang trọng",
-     "grammar_vi": "Danh từ hóa"
+     "grammar_vi": "Danh từ hóa",
+     "file": "b2/u05.json"
     },
     {
      "id": "en-b2-u06",
      "order": 6,
      "title": "Being careful",
      "title_vi": "Nói thận trọng",
-     "grammar_vi": "Hedging"
+     "grammar_vi": "Hedging",
+     "file": "b2/u06.json"
     },
     {
      "id": "en-b2-u07",
      "order": 7,
      "title": "By 2030…",
      "title_vi": "Đến 2030…",
-     "grammar_vi": "Future continuous/perfect"
+     "grammar_vi": "Future continuous/perfect",
+     "file": "b2/u07.json"
     },
     {
      "id": "en-b2-u08",
      "order": 8,
      "title": "Should have…",
      "title_vi": "Lẽ ra…",
-     "grammar_vi": "Modal quá khứ"
+     "grammar_vi": "Modal quá khứ",
+     "file": "b2/u08.json"
     },
     {
      "id": "en-b2-u09",
      "order": 9,
      "title": "Natural English",
      "title_vi": "Tiếng Anh tự nhiên",
-     "grammar_vi": "Collocation, thành ngữ"
+     "grammar_vi": "Collocation, thành ngữ",
+     "file": "b2/u09.json"
     },
     {
      "id": "en-b2-u10",
      "order": 10,
      "title": "What I mean is…",
      "title_vi": "Ý tôi là…",
-     "grammar_vi": "Câu chẻ"
+     "grammar_vi": "Câu chẻ",
+     "file": "b2/u10.json"
     },
     {
      "id": "en-b2-u11",
      "order": 11,
      "title": "Complaints",
      "title_vi": "Phàn nàn",
-     "grammar_vi": "Viết trang trọng"
+     "grammar_vi": "Viết trang trọng",
+     "file": "b2/u11.json"
     },
     {
      "id": "en-b2-u12",
      "order": 12,
      "title": "Debate",
      "title_vi": "Tranh luận",
-     "grammar_vi": "Lập luận"
+     "grammar_vi": "Lập luận",
+     "file": "b2/u12.json"
     },
     {
      "id": "en-b2-u13",
      "order": 13,
      "title": "Heritage tours",
      "title_vi": "Tour di sản",
-     "grammar_vi": "Thuyết minh di sản"
+     "grammar_vi": "Thuyết minh di sản",
+     "file": "b2/u13.json"
     }
-   ]
+   ],
+   "levelTest": "b2/level-test.json"
   }
  ]
 }

@@ -706,6 +706,313 @@
    "answer": "used",
    "tense": "past-simple",
    "why_vi": "used to: thói quen/tình trạng xưa nay không còn."
+  },
+  {
+   "from": "en-b2-u07",
+   "text": "This time tomorrow, I ___ to Bangkok.",
+   "verb": "fly",
+   "options": [
+    "will be flying",
+    "will have flown",
+    "fly"
+   ],
+   "answer": "will be flying",
+   "tense": "future-continuous",
+   "why_vi": "Đang diễn ra tại một thời điểm tương lai → will be + V-ing."
+  },
+  {
+   "from": "en-b2-u07",
+   "text": "Don't call at eight. We ___ dinner.",
+   "verb": "have",
+   "options": [
+    "will be having",
+    "will have had",
+    "have had"
+   ],
+   "answer": "will be having",
+   "tense": "future-continuous",
+   "why_vi": "Lúc tám giờ việc ăn tối đang diễn ra."
+  },
+  {
+   "from": "en-b2-u07",
+   "text": "By 2030, I ___ from university.",
+   "verb": "graduate",
+   "options": [
+    "will have graduated",
+    "will be graduating",
+    "graduate"
+   ],
+   "answer": "will have graduated",
+   "tense": "future-perfect",
+   "why_vi": "By + mốc tương lai, việc đã xong → will have + V3."
+  },
+  {
+   "from": "en-b2-u07",
+   "text": "By the time you arrive, we ___ the report.",
+   "verb": "finish",
+   "options": [
+    "will have finished",
+    "will be finishing",
+    "finished"
+   ],
+   "answer": "will have finished",
+   "tense": "future-perfect",
+   "why_vi": "Xong trước lúc bạn đến → will have + V3."
+  },
+  {
+   "from": "en-b2-u00",
+   "text": "If I ___ about the strike, I would have taken a taxi.",
+   "verb": "know",
+   "options": [
+    "had known",
+    "knew",
+    "would know"
+   ],
+   "answer": "had known",
+   "tense": "past-perfect",
+   "why_vi": "Vế if loại 3 → quá khứ hoàn thành."
+  }
+ ],
+ "collocations": [
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a mistake",
+   "answer": "make",
+   "options": [
+    "make",
+    "do",
+    "take"
+   ],
+   "ex": "I made a mistake in my email.",
+   "vi": "mắc lỗi"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a decision",
+   "answer": "make",
+   "options": [
+    "make",
+    "do",
+    "take"
+   ],
+   "ex": "We need to make a decision today.",
+   "vi": "đưa ra quyết định"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ progress",
+   "answer": "make",
+   "options": [
+    "make",
+    "do",
+    "take"
+   ],
+   "ex": "You've made great progress.",
+   "vi": "tiến bộ"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ an effort",
+   "answer": "make",
+   "options": [
+    "make",
+    "do",
+    "pay"
+   ],
+   "ex": "She made an effort to learn Vietnamese.",
+   "vi": "cố gắng"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ homework",
+   "answer": "do",
+   "options": [
+    "do",
+    "make",
+    "take"
+   ],
+   "ex": "I have to do my homework tonight.",
+   "vi": "làm bài tập"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ research",
+   "answer": "do",
+   "options": [
+    "do",
+    "make",
+    "take"
+   ],
+   "ex": "Students do research before writing an essay.",
+   "vi": "nghiên cứu"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ business",
+   "answer": "do",
+   "options": [
+    "do",
+    "make",
+    "have"
+   ],
+   "ex": "They do business with companies in Japan.",
+   "vi": "làm ăn, kinh doanh"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a risk",
+   "answer": "take",
+   "options": [
+    "take",
+    "do",
+    "make"
+   ],
+   "ex": "Don't take any risks in the sea.",
+   "vi": "mạo hiểm"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a photo",
+   "answer": "take",
+   "options": [
+    "take",
+    "make",
+    "do"
+   ],
+   "ex": "Could you take a photo of us?",
+   "vi": "chụp ảnh"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a break",
+   "answer": "take",
+   "options": [
+    "take",
+    "make",
+    "do"
+   ],
+   "ex": "Let's take a short break.",
+   "vi": "nghỉ giải lao"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ attention",
+   "answer": "pay",
+   "options": [
+    "pay",
+    "make",
+    "give"
+   ],
+   "ex": "Please pay attention to the guide.",
+   "vi": "chú ý"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a visit",
+   "answer": "pay",
+   "options": [
+    "pay",
+    "do",
+    "take"
+   ],
+   "ex": "We paid a visit to my grandparents.",
+   "vi": "ghé thăm"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ a look",
+   "answer": "have",
+   "options": [
+    "have",
+    "do",
+    "make"
+   ],
+   "ex": "Can I have a look at the menu?",
+   "vi": "xem qua"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ fun",
+   "answer": "have",
+   "options": [
+    "have",
+    "do",
+    "make"
+   ],
+   "ex": "We had fun at the festival.",
+   "vi": "vui chơi"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ rain",
+   "answer": "heavy",
+   "options": [
+    "heavy",
+    "strong",
+    "big"
+   ],
+   "ex": "There was heavy rain all night.",
+   "vi": "mưa to"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ traffic",
+   "answer": "heavy",
+   "options": [
+    "heavy",
+    "strong",
+    "big"
+   ],
+   "ex": "We got stuck in heavy traffic.",
+   "vi": "giao thông đông đúc"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ coffee",
+   "answer": "strong",
+   "options": [
+    "strong",
+    "heavy",
+    "hard"
+   ],
+   "ex": "I'd like a strong coffee, please.",
+   "vi": "cà phê đậm"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "___ recommend",
+   "answer": "highly",
+   "options": [
+    "highly",
+    "heavily",
+    "deeply"
+   ],
+   "ex": "I highly recommend this restaurant.",
+   "vi": "rất khuyên"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "fully ___",
+   "answer": "booked",
+   "options": [
+    "booked",
+    "crowded",
+    "busy"
+   ],
+   "ex": "Sorry, the hotel is fully booked.",
+   "vi": "kín phòng"
+  },
+  {
+   "from": "en-b2-u09",
+   "gap": "break the ___",
+   "answer": "ice",
+   "options": [
+    "ice",
+    "cake",
+    "window"
+   ],
+   "ex": "A game is a good way to break the ice.",
+   "vi": "phá băng, bắt chuyện"
   }
  ]
 }

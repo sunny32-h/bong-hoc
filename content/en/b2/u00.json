@@ -1,0 +1,160 @@
+{
+ "id": "en-b2-u00", "level": "B2", "order": 0,
+ "title": "Regrets", "title_vi": "Nuối tiếc",
+ "can_do": ["I can talk about past situations that didn't happen and their imagined results.", "I can use third conditionals and mixed conditionals correctly.", "I can express regret and talk about lucky escapes."],
+ "can_do_vi": ["Tôi nói được về tình huống quá khứ không xảy ra và kết quả tưởng tượng của nó.", "Tôi dùng đúng câu điều kiện loại 3 và câu điều kiện hỗn hợp.", "Tôi bày tỏ được sự nuối tiếc và kể về những lần may mắn thoát nạn."],
+ "vocab": [
+  {"verb": "regret", "s3": "regrets", "past": "regretted", "vi": "hối tiếc", "ex": "I regret not learning to swim when I was a child.", "exvi": "Tôi hối tiếc vì hồi nhỏ không học bơi."},
+  {"noun": "mistake", "art": "a", "pl": "mistakes", "ps": "s", "vi": "lỗi, sai lầm", "ex": "If I hadn't made that mistake, I would have passed.", "exvi": "Nếu tôi không mắc lỗi đó, tôi đã đỗ."},
+  {"noun": "chance", "art": "a", "pl": "chances", "ps": "iz", "vi": "cơ hội; khả năng", "ex": "If I'd had the chance, I would have studied abroad.", "exvi": "Nếu có cơ hội, tôi đã đi du học."},
+  {"noun": "consequence", "art": "a", "pl": "consequences", "ps": "iz", "vi": "hậu quả", "ex": "He didn't think about the consequences.", "exvi": "Anh ấy không nghĩ đến hậu quả."},
+  {"noun": "decision", "art": "a", "pl": "decisions", "ps": "z", "vi": "quyết định", "ex": "Moving to Da Nang was the best decision I've ever made.", "exvi": "Chuyển đến Đà Nẵng là quyết định đúng nhất tôi từng đưa ra."},
+  {"noun": "situation", "art": "a", "pl": "situations", "ps": "z", "vi": "tình huống", "ex": "In that situation, I would have done the same.", "exvi": "Trong tình huống đó, tôi cũng sẽ làm như vậy."},
+  {"noun": "advice", "nopl": true, "vi": "lời khuyên", "ex": "If I had listened to your advice, I wouldn't be so tired now.", "exvi": "Nếu tôi nghe lời khuyên của bạn, giờ tôi đã không mệt thế này."},
+  {"verb": "ignore", "s3": "ignores", "past": "ignored", "vi": "phớt lờ", "ex": "I ignored the warning, and I got lost.", "exvi": "Tôi phớt lờ lời cảnh báo và bị lạc."},
+  {"verb": "panic", "s3": "panics", "past": "panicked", "vi": "hoảng loạn", "ex": "If I hadn't panicked, I would have found my passport.", "exvi": "Nếu tôi không hoảng, tôi đã tìm thấy hộ chiếu."},
+  {"verb": "hurry", "s3": "hurries", "past": "hurried", "vi": "vội, khẩn trương", "ex": "If we had hurried, we would have caught the train.", "exvi": "Nếu chúng tôi khẩn trương, chúng tôi đã kịp tàu."},
+  {"verb": "pass", "s3": "passes", "past": "passed", "vi": "đỗ (kỳ thi); đi qua", "ex": "She would have passed the exam if she had slept more.", "exvi": "Cô ấy đã đỗ nếu ngủ nhiều hơn."},
+  {"word": "lucky", "pos": "adj", "vi": "may mắn", "ex": "We were lucky. If the bus had been on time, we would have missed it.", "exvi": "Chúng tôi may thật. Nếu xe buýt đúng giờ, chúng tôi đã lỡ nó."},
+  {"word": "different", "pos": "adj", "vi": "khác", "ex": "My life would be very different if I hadn't learned English.", "exvi": "Cuộc sống tôi sẽ rất khác nếu tôi không học tiếng Anh."},
+  {"word": "instead", "pos": "adv", "vi": "thay vào đó", "ex": "I should have taken a taxi instead.", "exvi": "Lẽ ra tôi nên đi taxi thay vào đó."},
+  {"word": "properly", "pos": "adv", "vi": "đúng cách, kỹ càng", "ex": "If I had prepared properly, I wouldn't have been so nervous.", "exvi": "Nếu tôi chuẩn bị kỹ, tôi đã không run như vậy."},
+  {"word": "fortunately", "pos": "adv", "vi": "may thay", "ex": "Fortunately, someone found my wallet.", "exvi": "May thay, có người nhặt được ví của tôi."}
+ ],
+ "grammar": {
+  "id": "en-g-third-mixed-conditionals",
+  "title": "Third and mixed conditionals",
+  "title_vi": "Câu điều kiện loại 3 và câu điều kiện hỗn hợp",
+  "explain": [
+   "Third conditional: an imaginary past and its imaginary past result. If + past perfect, would have + past participle. If I had left earlier, I would have caught the bus. (But I didn't leave earlier, so I missed it.)",
+   "You can use could have or might have instead of would have: If you had asked me, I could have helped you.",
+   "Mixed conditional (past → present): If + past perfect, would + base form. If I had studied medicine, I would be a doctor now.",
+   "Mixed conditional (present → past): If + past simple, would have + past participle. If I spoke German, I would have understood the guide yesterday.",
+   "In speaking, had and would are often contracted: If I'd known, I'd have called you. Be careful: 'd can mean had or would."
+  ],
+  "explain_vi": [
+   "Loại 3: giả định một quá khứ không có thật và kết quả cũng ở quá khứ. If + quá khứ hoàn thành, would have + V3. If I had left earlier, I would have caught the bus (nhưng thực tế tôi không đi sớm nên đã lỡ xe).",
+   "Có thể thay would have bằng could have (đã có thể) hoặc might have (có lẽ đã): If you had asked me, I could have helped you.",
+   "Hỗn hợp (quá khứ → hiện tại): If + quá khứ hoàn thành, would + nguyên mẫu. If I had studied medicine, I would be a doctor now (giá hồi đó học y thì giờ tôi đã là bác sĩ).",
+   "Hỗn hợp (hiện tại → quá khứ): If + quá khứ đơn, would have + V3. If I spoke German, I would have understood the guide yesterday (nếu tôi biết tiếng Đức thì hôm qua đã hiểu hướng dẫn viên).",
+   "Khi nói, had và would hay rút gọn: If I'd known, I'd have called you. Cẩn thận: 'd có thể là had hoặc would."
+  ],
+  "table": {
+   "head": ["type", "if-clause", "result"],
+   "rows": [
+    ["third (past → past)", "If I had known,", "I would have come."], ["mixed (past → present)", "If I had taken the job,", "I would live in Hanoi now."],
+    ["mixed (present → past)", "If I weren't so shy,", "I would have spoken to her."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ cần \"nếu … thì đã …\" hoặc \"giá mà …\", động từ không đổi. Tiếng Anh phải lùi thì: quá khứ hoàn thành ở vế if, would have + V3 ở vế kết quả. Lỗi hay gặp: dùng would trong vế if (If I would have known – sai), viết \"would have went\" (đúng: would have gone), và quên rằng thời gian ở hai vế có thể khác nhau (hỗn hợp).",
+  "correct": ["If I had known about the party, I would have come.", "If we'd left earlier, we wouldn't have missed the train.", "If I had studied harder, I would have a better job now.", "If I weren't afraid of flying, I would have visited you last year."],
+  "wrong": [
+   {"text": "If I would have known, I would have come.", "fix": "If I had known, I would have come.", "why_vi": "Vế if dùng quá khứ hoàn thành, không dùng would."},
+   {"text": "If I had known, I would come yesterday.", "fix": "If I had known, I would have come yesterday.", "why_vi": "Kết quả ở quá khứ → would have + V3."},
+   {"text": "She would have went home.", "fix": "She would have gone home.", "why_vi": "would have + quá khứ phân từ (gone)."},
+   {"text": "If I had taken the job, I would have lived in Hanoi now.", "fix": "If I had taken the job, I would live in Hanoi now.", "why_vi": "Kết quả ở hiện tại (now) → would + nguyên mẫu."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Chuyến bay suýt lỡ",
+  "lines": [
+   {"speaker": "Lan", "text": "You won't believe what happened on my trip to Bangkok. I nearly missed my flight!", "vi": "Bạn không tin nổi chuyện trong chuyến đi Bangkok đâu. Tớ suýt lỡ chuyến bay!"},
+   {"speaker": "Tom", "text": "Really? What happened?", "vi": "Thật à? Chuyện gì vậy?"},
+   {"speaker": "Lan", "text": "I ignored my alarm and woke up an hour late. If my roommate hadn't knocked on my door, I would have slept until noon.", "vi": "Tớ tắt báo thức rồi dậy muộn một tiếng. Nếu bạn cùng phòng không gõ cửa, tớ đã ngủ đến trưa."},
+   {"speaker": "Tom", "text": "Lucky you! Did you take a taxi?", "vi": "Bạn may thật! Bạn đi taxi à?"},
+   {"speaker": "Lan", "text": "Yes. If I'd taken the bus, I wouldn't have made it. And now I always set two alarms.", "vi": "Ừ. Nếu đi xe buýt thì tớ đã không kịp. Giờ tớ luôn đặt hai báo thức."}
+  ],
+  "questions": [
+   {"q_vi": "Why did Lan wake up late?", "options": ["She ignored her alarm.", "Her phone was broken.", "She was sick."], "answer": 0},
+   {"q_vi": "What would have happened without her roommate?", "options": ["She would have slept until noon.", "She would have taken the bus.", "She would have called Tom."], "answer": 0},
+   {"q_vi": "What does Lan do now?", "options": ["She sets two alarms.", "She always takes the bus.", "She never flies."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Ngã rẽ cuộc đời",
+  "text": "A decision that changed my life\nSix years ago, I was offered a job in a bank in Hanoi. The salary was good, and my parents wanted me to take it. Instead, I followed my friend's advice and did an internship at a small travel agency in Hoi An. At first, I regretted it: the pay was low and I worked long hours. But if I hadn't gone to Hoi An, I wouldn't have met my business partner. Today we run our own tour company. If I had taken the bank job, I would probably have more money now, but I wouldn't be as happy. Sometimes the riskier path is the right one.",
+  "vi": "Một quyết định thay đổi cuộc đời tôi\nSáu năm trước, tôi được mời làm ở một ngân hàng tại Hà Nội. Lương tốt, và bố mẹ muốn tôi nhận. Thay vào đó, tôi nghe lời khuyên của bạn và đi thực tập ở một công ty du lịch nhỏ ở Hội An. Lúc đầu tôi hối tiếc: lương thấp và làm nhiều giờ. Nhưng nếu không đến Hội An, tôi đã không gặp người cộng sự. Giờ chúng tôi điều hành công ty tour riêng. Nếu nhận việc ở ngân hàng, có lẽ giờ tôi nhiều tiền hơn, nhưng sẽ không hạnh phúc bằng. Đôi khi con đường mạo hiểm hơn lại là con đường đúng.",
+  "questions": [
+   {"q_vi": "What did the writer's parents want?", "options": ["They wanted the writer to take the bank job.", "They wanted the writer to move to Hoi An.", "They wanted the writer to study abroad."], "answer": 0},
+   {"q_vi": "What would not have happened without the internship?", "options": ["meeting the business partner", "working long hours", "earning a good salary"], "answer": 0},
+   {"q_vi": "How does the writer feel now?", "options": ["happier than in a bank job", "regretful", "poor and unhappy"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "If I had known, I would have come.", "vi": "Nếu biết thì tôi đã đến."},
+  {"text": "If we'd left earlier, we wouldn't have missed the train.", "vi": "Nếu đi sớm hơn, chúng tôi đã không lỡ tàu."},
+  {"text": "If I had studied harder, I would have a better job now.", "vi": "Giá hồi đó học chăm hơn, giờ tôi đã có việc tốt hơn."},
+  {"text": "I regret not learning to swim.", "vi": "Tôi tiếc vì đã không học bơi."},
+  {"text": "Fortunately, someone found my wallet.", "vi": "May thay có người nhặt được ví của tôi."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "If I had known, I would have helped.", "vi": "Nếu biết thì tôi đã giúp."},
+   {"answer": "We would have won if we had trained.", "vi": "Chúng tôi đã thắng nếu chịu tập."},
+   {"answer": "I would be rich now if I had invested.", "vi": "Giá hồi đó đầu tư thì giờ tôi đã giàu."},
+   {"answer": "She regretted her decision.", "vi": "Cô ấy hối tiếc quyết định của mình."},
+   {"answer": "I should have listened to your advice.", "vi": "Lẽ ra tôi nên nghe lời khuyên của bạn."}
+  ],
+  "gap": [
+   {"text": "If I ___ the map, I wouldn't have got lost.", "vi": "Nếu tôi xem bản đồ, tôi đã không bị lạc.", "options": ["had checked", "would check", "checked"], "answer": "had checked", "hint_vi": "vế if loại 3 → had + V3"},
+   {"text": "If you had asked me, I ___ you.", "vi": "Nếu bạn hỏi, tôi đã giúp bạn.", "options": ["would have helped", "would help", "had helped"], "answer": "would have helped", "hint_vi": "kết quả ở quá khứ → would have + V3"},
+   {"text": "If she had taken the job, she ___ in Singapore now.", "vi": "Nếu nhận việc đó, giờ cô ấy đang sống ở Singapore.", "options": ["would live", "would have lived", "had lived"], "answer": "would live", "hint_vi": "kết quả ở hiện tại (now) → would + nguyên mẫu"},
+   {"text": "If I ___ so shy, I would have talked to him at the party.", "vi": "Nếu tôi không nhút nhát thế, tôi đã nói chuyện với anh ấy ở bữa tiệc.", "options": ["weren't", "hadn't been being", "won't be"], "answer": "weren't", "hint_vi": "tính cách hiện tại → quá khứ đơn (weren't)"},
+   {"text": "We were ___: the storm started just after we arrived.", "vi": "Chúng tôi may: bão bắt đầu ngay sau khi chúng tôi đến.", "options": ["lucky", "different", "properly"], "answer": "lucky", "hint_vi": "may mắn → lucky"},
+   {"text": "If I hadn't ___, I would have found the key.", "vi": "Nếu tôi không hoảng, tôi đã tìm thấy chìa khóa.", "options": ["panicked", "panic", "panicking"], "answer": "panicked", "hint_vi": "had + V3: panicked (thêm k)"}
+  ],
+  "dictation": [
+   {"text": "If I had known, I would have come.", "vi": "Nếu biết thì tôi đã đến."},
+   {"text": "I regret my decision.", "vi": "Tôi hối tiếc quyết định của mình."},
+   {"text": "We were very lucky.", "vi": "Chúng tôi rất may mắn."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách phàn nàn vì lỡ chuyến thuyền", "scene_vi": "Bà Clark lỡ chuyến thuyền ngắm hoàng hôn vì không ai nhắc giờ; mày (hướng dẫn viên) trả lời.",
+   "turns": [
+    {"speaker": "Mrs. Clark", "text": "We missed the sunset cruise! If someone had told us the time, we would have been there.", "vi": "Chúng tôi lỡ chuyến thuyền hoàng hôn! Nếu có ai báo giờ thì chúng tôi đã có mặt."},
+    {"choose": [
+     {"text": "I'm very sorry. If I had sent a reminder, you wouldn't have missed it.", "ok": true, "why_vi": "Nhận lỗi bằng loại 3 đúng."},
+     {"text": "I'm very sorry. If I would have sent a reminder, you didn't miss it.", "ok": false, "why_vi": "Vế if không dùng would; vế kết quả cần wouldn't have missed."}
+    ]},
+    {"speaker": "Mrs. Clark", "text": "Well, it's too late now. Is there another cruise?", "vi": "Thôi, giờ muộn rồi. Có chuyến khác không?"},
+    {"choose": [
+     {"text": "Yes, there's one tomorrow evening. I'll book it for you free of charge.", "ok": true, "why_vi": "Đưa giải pháp cụ thể."},
+     {"text": "Yes, if you had booked tomorrow, you would have gone.", "ok": false, "why_vi": "Vô nghĩa và đổ lỗi cho khách."}
+    ]},
+    {"speaker": "Mrs. Clark", "text": "That's kind of you. Thank you.", "vi": "Anh/chị tốt quá. Cảm ơn."},
+    {"choose": [
+     {"text": "You're welcome. And I'll text you an hour before, so it won't happen again.", "ok": true, "why_vi": "Cam kết rõ ràng, lịch sự."},
+     {"text": "You're welcome. If it happened again, I would have texted you.", "ok": false, "why_vi": "Trộn thì sai, nghĩa không rõ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["If", "I", "had", "know,", "I", "would", "have", "come."], "wrong": 3, "fix": "known,", "why_vi": "had + V3: known."},
+   {"words": ["She", "would", "have", "went", "home."], "wrong": 3, "fix": "gone", "why_vi": "would have + V3: gone."},
+   {"words": ["If", "I", "had", "taken", "the", "job,", "I", "would", "lives", "there", "now."], "wrong": 8, "fix": "live", "why_vi": "would + nguyên mẫu (live)."},
+   {"words": ["If", "we", "had", "hurried,", "we", "would", "have", "catch", "the", "train."], "wrong": 7, "fix": "caught", "why_vi": "would have + V3: caught."}
+  ],
+  "aanthe": [
+   {"word": "mistake", "answer": "a", "why_vi": "/m/ là phụ âm"},
+   {"word": "unlucky decision", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "honest mistake", "answer": "an", "why_vi": "h câm"},
+   {"word": "unique chance", "answer": "a", "why_vi": "unique đọc /j/ – phụ âm"},
+   {"word": "awful situation", "answer": "an", "why_vi": "/ɔ/ là nguyên âm"},
+   {"word": "hard decision", "answer": "a", "why_vi": "/h/ đọc rõ – phụ âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "If I ___ about the strike, I would have taken a taxi.", "options": ["had known", "would know", "knew"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "If you had told me, I ___ angry.", "options": ["wouldn't have been", "wouldn't be been", "hadn't been"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "If I had learned Chinese at school, I ___ it now.", "options": ["would speak", "would have spoken", "had spoken"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["If she hadn't missed the bus, she would have arrived on time.", "If she wouldn't miss the bus, she would have arrived on time.", "If she hadn't missed the bus, she would arrive on time yesterday."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"If I'd known\" – 'd = ?", "options": ["had", "would", "did"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"regret\" nghĩa là gì?", "options": ["hối tiếc", "phớt lờ", "hoảng loạn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"consequence\" nghĩa là gì?", "options": ["hậu quả", "cơ hội", "tình huống"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"lời khuyên\" (danh từ không đếm được)", "answer": ["advice"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Past participle of \"go\" (would have …):", "answer": ["gone"]},
+  {"type": "listen", "skill": "listening", "audio": "If my roommate hadn't knocked on my door, I would have slept until noon.", "q_vi": "Chuyện gì đã không xảy ra?", "options": ["Lan không ngủ đến trưa", "Lan không gặp bạn cùng phòng", "Lan không bay"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "If I'd taken the bus, I wouldn't have made it.", "q_vi": "Nếu đi xe buýt thì sao?", "options": ["sẽ không kịp", "sẽ kịp sớm hơn", "sẽ rẻ hơn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "If I had taken the bank job, I would probably have more money now, but I wouldn't be as happy.", "q_vi": "Did the writer take the bank job?", "options": ["No.", "Yes."], "answer": 0}
+ ]}
+}

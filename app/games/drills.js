@@ -174,6 +174,8 @@ export const TENSES = {
   'present-continuous': { vi: 'Hiện tại tiếp diễn', pos: 50, span: 8 },
   'going-to': { vi: 'going to (dự định)', pos: 80, span: 0 },
   will: { vi: 'will (quyết ngay, đề nghị, đoán)', pos: 85, span: 0 },
+  'future-continuous': { vi: 'Tương lai tiếp diễn (đang diễn ra lúc đó)', pos: 80, span: 10 },
+  'future-perfect': { vi: 'Tương lai hoàn thành (xong trước mốc tương lai)', pos: 60, span: 0, to: 80 },
 };
 
 function timeline(tense) {
@@ -223,4 +225,35 @@ export function fillSentence(text, answer) {
   let out = text.replace(/___/g, () => parts[k++] ?? '');
   out = out.replace(/ '/g, "'");
   return out.charAt(0).toUpperCase() + out.slice(1);
+}
+
+// ---------------------------------------------------------------- Ghép collocation (Anh, từ B2 U9)
+export const COLLOC_FROM = 'en-b2-u09';
+export async function collocations(ctx) {
+  const { root, unit, course } = ctx;
+  const data = await loadDrills(course);
+  const items = shuffle((data.collocations || []).filter((x) => reached(unit.id, x.from))).slice(0, 10);
+  let i = 0;
+  function show() {
+    if (i >= items.length) return ctx.finish();
+    const it = items[i];
+    const fb = h('div');
+    const opts = h('div', { class: 'choices' });
+    for (const o of shuffle(it.options)) add(opts, h('button', { class: 'choice', lang: 'en', onclick: (e) => {
+      const ok = o === it.answer;
+      for (const b of opts.children) { b.disabled = true; if (b.textContent === it.answer) b.classList.add('right'); }
+      if (!ok) e.currentTarget.classList.add('retry');
+      ctx.report(ok, { prompt: it.gap, answer: o, expected: it.answer, skill: 'vocab' });
+      add(fb, feedback(ok ? 'right' : 'retry', `${ok ? 'Đúng! ' : ''}${it.gap.replace('___', it.answer)} – ${it.vi}`),
+        h('p', { lang: 'en', style: { fontWeight: 700 } }, it.ex),
+        h('button', { class: 'btn secondary pill-shape', onclick: () => say(it.ex, course) }, icon('volume'), 'Nghe câu ví dụ'),
+        nextBtn('Tiếp', () => { i++; show(); }));
+    } }, o));
+    fill(root,
+      h('p', { class: 'muted small' }, `Lượt ${i + 1}/${items.length}`),
+      h('p', {}, 'Chọn từ đi cùng tự nhiên nhất:'),
+      h('p', { lang: 'en', style: { fontSize: '1.4rem', fontWeight: 700, textAlign: 'center' } }, it.gap),
+      opts, fb);
+  }
+  show();
 }

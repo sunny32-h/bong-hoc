@@ -1,0 +1,918 @@
+{
+ "id": "de-b2-u08",
+ "course": "de",
+ "level": "B2",
+ "order": 8,
+ "title": "Behördensprache",
+ "title_vi": "Ngôn ngữ hành chính",
+ "can_do_vi": [
+  "Tôi hiểu được thư và mẫu đơn của cơ quan nhà nước.",
+  "Tôi dùng được giới từ đi với Genitiv như aufgrund, angesichts, innerhalb, bezüglich.",
+  "Tôi hỏi được ở cơ quan về thời hạn, lệ phí và giấy tờ cần có."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u08-v01",
+   "lemma": "Behörde",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Behörden",
+   "meaning_vi": "cơ quan nhà nước",
+   "examples": [
+    {
+     "de": "Die Behörde hat mir einen Brief geschickt.",
+     "vi": "Cơ quan nhà nước đã gửi thư cho tôi."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v02",
+   "lemma": "Bescheinigung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Bescheinigungen",
+   "meaning_vi": "giấy chứng nhận, giấy xác nhận",
+   "examples": [
+    {
+     "de": "Ich brauche eine Bescheinigung der Universität.",
+     "vi": "Tôi cần giấy xác nhận của trường đại học."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v03",
+   "lemma": "Frist",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Fristen",
+   "meaning_vi": "thời hạn",
+   "examples": [
+    {
+     "de": "Die Frist endet innerhalb eines Monats.",
+     "vi": "Thời hạn kết thúc trong vòng một tháng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v04",
+   "lemma": "Gebühr",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Gebühren",
+   "meaning_vi": "lệ phí",
+   "examples": [
+    {
+     "de": "Die Gebühr beträgt fünfzig Euro.",
+     "vi": "Lệ phí là năm mươi euro."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v05",
+   "lemma": "Aufenthalt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Aufenthalte",
+   "meaning_vi": "thời gian lưu trú",
+   "examples": [
+    {
+     "de": "Ich möchte meinen Aufenthalt verlängern.",
+     "vi": "Tôi muốn gia hạn thời gian lưu trú."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v06",
+   "lemma": "Staatsangehörigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Staatsangehörigkeiten",
+   "meaning_vi": "quốc tịch",
+   "examples": [
+    {
+     "de": "Bitte tragen Sie Ihre Staatsangehörigkeit ein.",
+     "vi": "Xin điền quốc tịch của anh/chị."
+    }
+   ],
+   "rule": "keit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v07",
+   "lemma": "Ausweis",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ausweise",
+   "meaning_vi": "giấy tờ tùy thân",
+   "examples": [
+    {
+     "de": "Haben Sie Ihren Ausweis dabei?",
+     "vi": "Anh/chị có mang giấy tờ tùy thân không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v08",
+   "lemma": "Wohnsitz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Wohnsitze",
+   "meaning_vi": "nơi cư trú",
+   "examples": [
+    {
+     "de": "Innerhalb von zwei Wochen muss man den neuen Wohnsitz anmelden.",
+     "vi": "Trong vòng hai tuần phải đăng ký nơi cư trú mới."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v09",
+   "lemma": "beantragen",
+   "pos": "verb",
+   "praesens_3sg": "beantragt",
+   "perfekt": "hat beantragt",
+   "meaning_vi": "nộp đơn xin",
+   "examples": [
+    {
+     "de": "Ich habe ein Visum beantragt.",
+     "vi": "Tôi đã nộp đơn xin thị thực."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v10",
+   "lemma": "einreichen",
+   "pos": "verb",
+   "praesens_3sg": "reicht ein",
+   "perfekt": "hat eingereicht",
+   "separable": true,
+   "meaning_vi": "nộp (hồ sơ)",
+   "examples": [
+    {
+     "de": "Bitte reichen Sie die Unterlagen bis Freitag ein.",
+     "vi": "Xin nộp hồ sơ trước thứ Sáu."
+    }
+   ],
+   "forms": [
+    "reichen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v11",
+   "lemma": "ausstellen",
+   "pos": "verb",
+   "praesens_3sg": "stellt aus",
+   "perfekt": "hat ausgestellt",
+   "separable": true,
+   "meaning_vi": "cấp (giấy tờ)",
+   "examples": [
+    {
+     "de": "Der Pass wurde in Hanoi ausgestellt.",
+     "vi": "Hộ chiếu được cấp ở Hà Nội."
+    }
+   ],
+   "forms": [
+    "ausgestellt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v12",
+   "lemma": "verlängern",
+   "pos": "verb",
+   "praesens_3sg": "verlängert",
+   "perfekt": "hat verlängert",
+   "meaning_vi": "gia hạn, kéo dài",
+   "examples": [
+    {
+     "de": "Kann ich mein Visum verlängern?",
+     "vi": "Tôi có thể gia hạn thị thực không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v13",
+   "lemma": "gültig",
+   "pos": "adj",
+   "meaning_vi": "có hiệu lực",
+   "examples": [
+    {
+     "de": "Ihr Pass ist nur noch drei Monate gültig.",
+     "vi": "Hộ chiếu của anh/chị chỉ còn hiệu lực ba tháng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v14",
+   "lemma": "aufgrund",
+   "pos": "prep",
+   "meaning_vi": "do, vì (+ Genitiv)",
+   "examples": [
+    {
+     "de": "Aufgrund eines technischen Problems ist das Büro geschlossen.",
+     "vi": "Do sự cố kỹ thuật, văn phòng đóng cửa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v15",
+   "lemma": "innerhalb",
+   "pos": "prep",
+   "meaning_vi": "trong vòng, bên trong (+ Genitiv)",
+   "examples": [
+    {
+     "de": "Sie erhalten die Antwort innerhalb einer Woche.",
+     "vi": "Anh/chị sẽ nhận trả lời trong vòng một tuần."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u08-v16",
+   "lemma": "bezüglich",
+   "pos": "prep",
+   "meaning_vi": "liên quan đến (+ Genitiv)",
+   "examples": [
+    {
+     "de": "Bezüglich Ihrer Anfrage teilen wir Ihnen Folgendes mit.",
+     "vi": "Liên quan đến yêu cầu của anh/chị, chúng tôi xin thông báo như sau."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Briefe und Formulare von Behörden verstehen.",
+  "Ich kann Präpositionen mit Genitiv wie aufgrund, angesichts, innerhalb und bezüglich verwenden.",
+  "Ich kann am Amt nach Fristen, Gebühren und nötigen Unterlagen fragen."
+ ],
+ "grammar": {
+  "id": "de-g-praepositionen-genitiv",
+  "title": "Präpositionen mit Genitiv",
+  "title_vi": "Giới từ đi với Genitiv",
+  "explain": [
+   "In Behördenbriefen, Nachrichten und formellen E-Mails stehen viele Präpositionen mit Genitiv.",
+   "Grund: aufgrund, wegen. Aufgrund des starken Regens fällt der Termin aus.",
+   "Gegensatz: trotz. Trotz der hohen Gebühr lohnt sich der Antrag.",
+   "Zeit und Ort: innerhalb, außerhalb, während. Innerhalb eines Monats / außerhalb der Öffnungszeiten.",
+   "Andere: angesichts (wenn man an … denkt), bezüglich (zum Thema …), anlässlich (zu einem Anlass). Angesichts der vielen Anträge dauert es länger.",
+   "Genitiv-Endungen: der → des (+ -s / -es bei maskulin und neutral), die → der, Plural → der. Innerhalb von wird mit Dativ benutzt, wenn kein Artikel da ist: innerhalb von zwei Wochen."
+  ],
+  "explain_vi": [
+   "Thư công vụ, tin tức và email trang trọng dùng nhiều giới từ đi với Genitiv.",
+   "Lý do: aufgrund, wegen (do, vì). Aufgrund des starken Regens …",
+   "Trái ngược: trotz (mặc dù). Trotz der hohen Gebühr …",
+   "Thời gian, nơi chốn: innerhalb (trong vòng), außerhalb (ngoài), während (trong lúc). Innerhalb eines Monats (trong vòng một tháng).",
+   "Khác: angesichts (xét đến, trước tình hình), bezüglich (liên quan đến), anlässlich (nhân dịp).",
+   "Đuôi Genitiv: der/das → des (+ -s/-es), die → der, số nhiều → der. Không có mạo từ thì dùng innerhalb von + Dativ: innerhalb von zwei Wochen."
+  ],
+  "table": {
+   "head": [
+    "Präposition",
+    "Bedeutung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "aufgrund",
+     "do, vì",
+     "aufgrund des Streiks"
+    ],
+    [
+     "angesichts",
+     "xét đến",
+     "angesichts der hohen Kosten"
+    ],
+    [
+     "innerhalb",
+     "trong vòng",
+     "innerhalb eines Jahres"
+    ],
+    [
+     "außerhalb",
+     "ngoài",
+     "außerhalb der Öffnungszeiten"
+    ],
+    [
+     "bezüglich",
+     "liên quan đến",
+     "bezüglich Ihres Antrags"
+    ],
+    [
+     "anlässlich",
+     "nhân dịp",
+     "anlässlich des Jubiläums"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ cần \"do\", \"trong vòng\", \"liên quan đến\" + danh từ, không đổi gì. Tiếng Đức bắt danh từ sau đó ở Genitiv: aufgrund DES Regens, innerhalb EINER Woche. Lỗi hay gặp: dùng Dativ (aufgrund dem Regen), quên -s ở danh từ giống đực/trung (des Antrag → des Antrags), và \"innerhalb zwei Wochen\" (đúng: innerhalb von zwei Wochen).",
+  "correct": [
+   "Aufgrund eines Streiks fallen alle Flüge aus.",
+   "Sie erhalten den Bescheid innerhalb eines Monats.",
+   "Bezüglich Ihres Antrags bitten wir um Geduld.",
+   "Außerhalb der Öffnungszeiten ist das Büro geschlossen."
+  ],
+  "wrong": [
+   {
+    "text": "Aufgrund dem Regen …",
+    "fix": "Aufgrund des Regens …",
+    "why_vi": "aufgrund + Genitiv."
+   },
+   {
+    "text": "Bezüglich Ihres Antrag …",
+    "fix": "Bezüglich Ihres Antrags …",
+    "why_vi": "Danh từ giống đực ở Genitiv thêm -s."
+   },
+   {
+    "text": "innerhalb zwei Wochen",
+    "fix": "innerhalb von zwei Wochen",
+    "why_vi": "Không có mạo từ → innerhalb von + Dativ."
+   },
+   {
+    "text": "Trotz die hohen Kosten …",
+    "fix": "Trotz der hohen Kosten …",
+    "why_vi": "trotz + Genitiv: der."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở phòng quản lý xuất nhập cảnh",
+  "lines": [
+   {
+    "speaker": "Beamtin",
+    "text": "Guten Tag. Wie kann ich Ihnen helfen?",
+    "vi": "Xin chào. Tôi giúp gì được anh/chị?"
+   },
+   {
+    "speaker": "Studentin",
+    "text": "Ich möchte meinen Aufenthalt verlängern. Mein Visum ist nur noch zwei Wochen gültig.",
+    "vi": "Tôi muốn gia hạn lưu trú. Thị thực của tôi chỉ còn hiệu lực hai tuần."
+   },
+   {
+    "speaker": "Beamtin",
+    "text": "Dann müssen Sie den Antrag innerhalb dieser Frist einreichen. Haben Sie eine Bescheinigung der Universität?",
+    "vi": "Vậy chị phải nộp đơn trong thời hạn đó. Chị có giấy xác nhận của trường không?"
+   },
+   {
+    "speaker": "Studentin",
+    "text": "Ja, hier. Wie hoch ist die Gebühr?",
+    "vi": "Có, đây ạ. Lệ phí bao nhiêu ạ?"
+   },
+   {
+    "speaker": "Beamtin",
+    "text": "Neunzig Euro. Aufgrund der vielen Anträge dauert die Bearbeitung etwa vier Wochen.",
+    "vi": "Chín mươi euro. Do có nhiều hồ sơ nên việc xử lý mất khoảng bốn tuần."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was möchte die Studentin?",
+    "options": [
+     "ihren Aufenthalt verlängern",
+     "einen Pass beantragen",
+     "ihren Wohnsitz anmelden"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie hoch ist die Gebühr?",
+    "options": [
+     "neunzig Euro",
+     "neunzehn Euro",
+     "neun Euro"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum dauert die Bearbeitung lange?",
+    "options": [
+     "aufgrund der vielen Anträge",
+     "aufgrund eines Streiks",
+     "wegen Krankheit"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư từ cơ quan (mẫu tự viết)",
+  "text": "Sehr geehrte Frau Nguyen,\nbezüglich Ihres Antrags auf Verlängerung des Aufenthalts vom 3. März teilen wir Ihnen Folgendes mit: Aufgrund fehlender Unterlagen kann Ihr Antrag zurzeit nicht bearbeitet werden. Bitte reichen Sie innerhalb von 14 Tagen eine aktuelle Bescheinigung Ihrer Krankenversicherung ein. Außerhalb unserer Öffnungszeiten können Sie die Unterlagen auch in den Briefkasten am Eingang werfen. Sollten Sie die Frist nicht einhalten, wird der Antrag abgelehnt.\nMit freundlichen Grüßen\nIhre Ausländerbehörde",
+  "vi": "Kính gửi bà Nguyễn,\nliên quan đến đơn xin gia hạn lưu trú ngày 3 tháng 3 của bà, chúng tôi xin thông báo: do thiếu giấy tờ, đơn của bà hiện chưa thể xử lý. Xin nộp trong vòng 14 ngày giấy xác nhận bảo hiểm y tế mới nhất. Ngoài giờ làm việc, bà có thể bỏ giấy tờ vào hộp thư ở lối vào. Nếu không giữ đúng thời hạn, đơn sẽ bị từ chối.\nTrân trọng,\nPhòng quản lý người nước ngoài",
+  "questions": [
+   {
+    "q_vi": "Warum kann der Antrag nicht bearbeitet werden?",
+    "options": [
+     "Es fehlen Unterlagen.",
+     "Die Gebühr wurde nicht bezahlt.",
+     "Der Pass ist ungültig."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was muss Frau Nguyen einreichen?",
+    "options": [
+     "eine Bescheinigung der Krankenversicherung",
+     "einen neuen Pass",
+     "ein Foto"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was passiert, wenn sie die Frist nicht einhält?",
+    "options": [
+     "Der Antrag wird abgelehnt.",
+     "Sie bekommt mehr Zeit.",
+     "Sie muss mehr bezahlen."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich möchte meinen Aufenthalt verlängern.",
+    "vi": "Tôi muốn gia hạn lưu trú."
+   },
+   {
+    "text": "Wie hoch ist die Gebühr?",
+    "vi": "Lệ phí bao nhiêu?"
+   },
+   {
+    "text": "Bis wann muss ich die Unterlagen einreichen?",
+    "vi": "Tôi phải nộp hồ sơ trước khi nào?"
+   },
+   {
+    "text": "Aufgrund eines Streiks fallen alle Flüge aus.",
+    "vi": "Do đình công, mọi chuyến bay bị hủy."
+   },
+   {
+    "text": "Sie erhalten die Antwort innerhalb einer Woche.",
+    "vi": "Anh/chị nhận trả lời trong vòng một tuần."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich habe ein Visum beantragt.",
+    "vi": "Tôi đã xin thị thực."
+   },
+   {
+    "answer": "Der Pass ist noch gültig.",
+    "vi": "Hộ chiếu vẫn còn hiệu lực."
+   },
+   {
+    "answer": "Die Gebühr beträgt zehn Euro.",
+    "vi": "Lệ phí là mười euro."
+   },
+   {
+    "answer": "Aufgrund des Regens bleiben wir hier.",
+    "vi": "Do mưa chúng tôi ở lại đây."
+   },
+   {
+    "answer": "Haben Sie Ihren Ausweis dabei?",
+    "vi": "Anh/chị có mang giấy tờ không?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Aufgrund ___ Streiks fällt der Zug aus.",
+    "vi": "Do đình công, tàu bị hủy.",
+    "options": [
+     "des",
+     "dem",
+     "den"
+    ],
+    "answer": "des",
+    "hint_vi": "der Streik → Genitiv des"
+   },
+   {
+    "text": "Innerhalb ___ Woche bekommen Sie eine Antwort.",
+    "vi": "Trong vòng một tuần anh/chị sẽ được trả lời.",
+    "options": [
+     "einer",
+     "eine",
+     "einem"
+    ],
+    "answer": "einer",
+    "hint_vi": "die Woche → Genitiv einer"
+   },
+   {
+    "text": "Bezüglich Ihres ___ melden wir uns morgen.",
+    "vi": "Về đơn của anh/chị, ngày mai chúng tôi sẽ liên hệ.",
+    "options": [
+     "Antrags",
+     "Antrag",
+     "Anträge"
+    ],
+    "answer": "Antrags",
+    "hint_vi": "der Antrag → des Antrags (+s)"
+   },
+   {
+    "text": "Trotz ___ hohen Gebühr stelle ich den Antrag.",
+    "vi": "Dù lệ phí cao, tôi vẫn nộp đơn.",
+    "options": [
+     "der",
+     "die",
+     "den"
+    ],
+    "answer": "der",
+    "hint_vi": "die Gebühr → Genitiv der"
+   },
+   {
+    "text": "Sie müssen den Antrag innerhalb ___ zwei Wochen einreichen.",
+    "vi": "Anh/chị phải nộp đơn trong vòng hai tuần.",
+    "options": [
+     "von",
+     "der",
+     "zu"
+    ],
+    "answer": "von",
+    "hint_vi": "không mạo từ → innerhalb von"
+   },
+   {
+    "text": "Mein Pass wurde in Hanoi ___.",
+    "vi": "Hộ chiếu của tôi được cấp ở Hà Nội.",
+    "options": [
+     "ausgestellt",
+     "eingereicht",
+     "beantragt"
+    ],
+    "answer": "ausgestellt",
+    "hint_vi": "cấp giấy tờ → ausstellen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Frist endet morgen.",
+    "vi": "Thời hạn hết vào ngày mai."
+   },
+   {
+    "text": "Wie hoch ist die Gebühr?",
+    "vi": "Lệ phí bao nhiêu?"
+   },
+   {
+    "text": "Der Pass ist nicht mehr gültig.",
+    "vi": "Hộ chiếu hết hiệu lực."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Đăng ký cư trú ở Đức",
+   "scene_vi": "Mày vừa chuyển đến Leipzig, đến văn phòng hành chính (Bürgeramt) đăng ký nơi ở.",
+   "turns": [
+    {
+     "speaker": "Beamter",
+     "text": "Guten Morgen. Was kann ich für Sie tun?",
+     "vi": "Chào buổi sáng. Tôi giúp gì được?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Guten Morgen. Ich möchte meinen neuen Wohnsitz anmelden.",
+       "ok": true,
+       "why_vi": "Nêu rõ mục đích."
+      },
+      {
+       "text": "Guten Morgen. Ich möchte meine neue Wohnsitz anmelden.",
+       "ok": false,
+       "why_vi": "der Wohnsitz (giống đực) → meinen."
+      }
+     ]
+    },
+    {
+     "speaker": "Beamter",
+     "text": "Wann sind Sie eingezogen?",
+     "vi": "Anh/chị dọn vào khi nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Vor zehn Tagen. Ist das innerhalb der Frist?",
+       "ok": true,
+       "why_vi": "innerhalb + Genitiv: der Frist."
+      },
+      {
+       "text": "Vor zehn Tagen. Ist das innerhalb die Frist?",
+       "ok": false,
+       "why_vi": "innerhalb + Genitiv: der Frist."
+      }
+     ]
+    },
+    {
+     "speaker": "Beamter",
+     "text": "Ja, Sie haben zwei Wochen Zeit. Ihren Pass und die Bestätigung des Vermieters, bitte.",
+     "vi": "Có, anh/chị có hai tuần. Cho tôi hộ chiếu và giấy xác nhận của chủ nhà."
+    },
+    {
+     "choose": [
+      {
+       "text": "Hier, bitte. Muss ich eine Gebühr bezahlen?",
+       "ok": true,
+       "why_vi": "Hỏi lệ phí lịch sự."
+      },
+      {
+       "text": "Hier, bitte. Muss ich eine Frist bezahlen?",
+       "ok": false,
+       "why_vi": "Trả tiền → Gebühr, không phải Frist (thời hạn)."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Aufgrund",
+     "dem",
+     "starken",
+     "Regens",
+     "bleiben",
+     "wir",
+     "hier."
+    ],
+    "wrong": 1,
+    "fix": "des",
+    "why_vi": "aufgrund + Genitiv: des."
+   },
+   {
+    "words": [
+     "Trotz",
+     "die",
+     "hohen",
+     "Kosten",
+     "…"
+    ],
+    "wrong": 1,
+    "fix": "der",
+    "why_vi": "trotz + Genitiv số nhiều: der."
+   },
+   {
+    "words": [
+     "Bitte",
+     "reichen",
+     "Sie",
+     "die",
+     "Unterlagen",
+     "bis",
+     "Freitag",
+     "aus."
+    ],
+    "wrong": 7,
+    "fix": "ein.",
+    "why_vi": "nộp → einreichen."
+   },
+   {
+    "words": [
+     "Mein",
+     "Pass",
+     "ist",
+     "nicht",
+     "mehr",
+     "gültig",
+     "geworden."
+    ],
+    "wrong": 6,
+    "fix": "–",
+    "why_vi": "Bỏ geworden (gõ –): ist nicht mehr gültig."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ des schlechten Wetters fällt der Flug aus.",
+    "options": [
+     "Aufgrund",
+     "Innerhalb",
+     "Bezüglich"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Sie erhalten eine Antwort innerhalb ___ Monats.",
+    "options": [
+     "eines",
+     "einem",
+     "einen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Bezüglich Ihres Antrags rufen wir Sie an.",
+     "Bezüglich Ihrem Antrag rufen wir Sie an.",
+     "Bezüglich Ihres Antrag rufen wir Sie an."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ der Öffnungszeiten ist niemand im Büro.",
+    "options": [
+     "Außerhalb",
+     "Aufgrund",
+     "Trotz"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"angesichts der hohen Kosten\" bedeutet:",
+    "options": [
+     "xét đến chi phí cao",
+     "mặc dù chi phí cao",
+     "trong vòng chi phí cao"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Frist\" bedeutet:",
+    "options": [
+     "thời hạn",
+     "lệ phí",
+     "giấy chứng nhận"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"beantragen\" bedeutet:",
+    "options": [
+     "nộp đơn xin",
+     "cấp giấy tờ",
+     "gia hạn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"lệ phí\"",
+    "answer": [
+     "die Gebühr"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ergänze den Artikel: aufgrund ___ Unfalls",
+    "answer": [
+     "des",
+     "eines"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Mein Visum ist nur noch zwei Wochen gültig.",
+    "q_vi": "Thị thực còn hiệu lực bao lâu?",
+    "options": [
+     "hai tuần",
+     "hai tháng",
+     "hai ngày"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Aufgrund der vielen Anträge dauert die Bearbeitung etwa vier Wochen.",
+    "q_vi": "Xử lý mất bao lâu?",
+    "options": [
+     "khoảng bốn tuần",
+     "một tuần",
+     "hai ngày"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Bitte reichen Sie innerhalb von 14 Tagen eine aktuelle Bescheinigung ein.",
+    "q_vi": "Bis wann muss die Bescheinigung da sein?",
+    "options": [
+     "innerhalb von 14 Tagen",
+     "innerhalb von 4 Tagen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

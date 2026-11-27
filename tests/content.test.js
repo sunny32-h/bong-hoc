@@ -92,7 +92,7 @@ group('Nội dung khóa học', () => {
       const ids = new Set(flatUnits(cj).map((u) => u.id));
       const d = await json(`courses/${c}/drills.json`);
       const errs = [];
-      const all = [...(d.verbpos || []), ...(d.minpairs || []), ...(d.tenses || [])];
+      const all = [...(d.verbpos || []), ...(d.minpairs || []), ...(d.tenses || []), ...(d.collocations || [])];
       assert(all.length >= 20, 'quá ít câu luyện');
       for (const x of all) if (!ids.has(x.from)) errs.push(`from lạ: ${x.from}`);
       for (const x of d.verbpos || []) {
@@ -105,6 +105,13 @@ group('Nội dung khóa học', () => {
         if (new Set(x.options).size !== x.options.length) errs.push(`lựa chọn trùng: ${x.text}`);
         if (x.text.split('___').length - 1 !== x.answer.split(' … ').length) errs.push(`số chỗ trống không khớp: ${x.text}`);
       }
+      const { TENSES } = await import('../app/games/drills.js');
+      for (const x of d.tenses || []) if (!TENSES[x.tense]) errs.push(`thì lạ: ${x.tense}`);
+      for (const x of d.collocations || []) {
+        if (!x.gap.includes('___') || !x.options.includes(x.answer) || new Set(x.options).size !== x.options.length) errs.push(`collocation lỗi: ${x.gap}`);
+        if (!x.ex || !x.vi) errs.push(`collocation thiếu ví dụ/nghĩa: ${x.gap}`);
+      }
+      if (c === 'en') assert((d.collocations || []).length >= 15, 'quá ít collocation');
       assert(!errs.length, errs.join('\n'));
     });
   }

@@ -1,0 +1,909 @@
+{
+ "id": "de-b2-u03",
+ "course": "de",
+ "level": "B2",
+ "order": 3,
+ "title": "Fachtexte",
+ "title_vi": "Văn bản chuyên môn",
+ "can_do_vi": [
+  "Tôi hiểu được báo cáo ngắn và văn bản chuyên môn dày danh từ.",
+  "Tôi đổi được câu phụ thành cụm danh từ và ngược lại.",
+  "Tôi trình bày khách quan kết quả, nguyên nhân và biện pháp."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u03-v01",
+   "lemma": "Untersuchung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Untersuchungen",
+   "meaning_vi": "cuộc khảo sát, nghiên cứu",
+   "examples": [
+    {
+     "de": "Die Untersuchung dauerte drei Monate.",
+     "vi": "Cuộc khảo sát kéo dài ba tháng."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v02",
+   "lemma": "Ergebnis",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Ergebnisse",
+   "meaning_vi": "kết quả",
+   "examples": [
+    {
+     "de": "Die Ergebnisse zeigen ein klares Bild.",
+     "vi": "Các kết quả cho thấy bức tranh rõ ràng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v03",
+   "lemma": "Ursache",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ursachen",
+   "meaning_vi": "nguyên nhân",
+   "examples": [
+    {
+     "de": "Die Ursache des Problems ist noch unklar.",
+     "vi": "Nguyên nhân của vấn đề vẫn chưa rõ."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v04",
+   "lemma": "Folge",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Folgen",
+   "meaning_vi": "hậu quả",
+   "examples": [
+    {
+     "de": "Der Klimawandel hat schwere Folgen.",
+     "vi": "Biến đổi khí hậu có hậu quả nặng nề."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v05",
+   "lemma": "Maßnahme",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Maßnahmen",
+   "meaning_vi": "biện pháp",
+   "examples": [
+    {
+     "de": "Das Hotel plant neue Maßnahmen zum Energiesparen.",
+     "vi": "Khách sạn lên kế hoạch các biện pháp tiết kiệm năng lượng mới."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v06",
+   "lemma": "Verbesserung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Verbesserungen",
+   "meaning_vi": "sự cải thiện",
+   "examples": [
+    {
+     "de": "Nach der Renovierung gab es eine deutliche Verbesserung.",
+     "vi": "Sau khi sửa sang có sự cải thiện rõ rệt."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v07",
+   "lemma": "Durchführung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Durchführungen",
+   "meaning_vi": "việc thực hiện",
+   "examples": [
+    {
+     "de": "Für die Durchführung ist die Abteilung zuständig.",
+     "vi": "Phòng ban chịu trách nhiệm việc thực hiện."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v08",
+   "lemma": "Anstieg",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Anstiege",
+   "meaning_vi": "sự tăng lên",
+   "examples": [
+    {
+     "de": "Es gab einen Anstieg der Kosten.",
+     "vi": "Chi phí đã tăng lên."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v09",
+   "lemma": "Rückgang",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Rückgänge",
+   "meaning_vi": "sự giảm xuống",
+   "examples": [
+    {
+     "de": "Der Rückgang der Gästezahlen ist ein Problem.",
+     "vi": "Lượng khách giảm là một vấn đề."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v10",
+   "lemma": "Verbrauch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "lượng tiêu thụ",
+   "examples": [
+    {
+     "de": "Der Verbrauch von Wasser ist zu hoch.",
+     "vi": "Lượng nước tiêu thụ quá cao."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v11",
+   "lemma": "Bereich",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Bereiche",
+   "meaning_vi": "lĩnh vực, khu vực",
+   "examples": [
+    {
+     "de": "Im Bereich Tourismus gibt es viele Stellen.",
+     "vi": "Trong lĩnh vực du lịch có nhiều việc làm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v12",
+   "lemma": "durchführen",
+   "pos": "verb",
+   "praesens_3sg": "führt durch",
+   "perfekt": "hat durchgeführt",
+   "separable": true,
+   "meaning_vi": "tiến hành",
+   "examples": [
+    {
+     "de": "Das Hotel hat eine Gästebefragung durchgeführt.",
+     "vi": "Khách sạn đã tiến hành khảo sát khách."
+    }
+   ],
+   "forms": [
+    "durchgeführt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v13",
+   "lemma": "untersuchen",
+   "pos": "verb",
+   "praesens_3sg": "untersucht",
+   "perfekt": "hat untersucht",
+   "meaning_vi": "nghiên cứu, khám xét",
+   "examples": [
+    {
+     "de": "Die Studie untersucht das Verhalten von Touristen.",
+     "vi": "Nghiên cứu tìm hiểu hành vi của du khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v14",
+   "lemma": "verursachen",
+   "pos": "verb",
+   "praesens_3sg": "verursacht",
+   "perfekt": "hat verursacht",
+   "meaning_vi": "gây ra",
+   "examples": [
+    {
+     "de": "Der Verkehr verursacht viel Lärm.",
+     "vi": "Giao thông gây ra nhiều tiếng ồn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v15",
+   "lemma": "erhöhen",
+   "pos": "verb",
+   "praesens_3sg": "erhöht",
+   "perfekt": "hat erhöht",
+   "meaning_vi": "nâng lên, tăng",
+   "examples": [
+    {
+     "de": "Das Hotel hat die Preise erhöht.",
+     "vi": "Khách sạn đã tăng giá."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u03-v16",
+   "lemma": "wirtschaftlich",
+   "pos": "adj",
+   "meaning_vi": "về kinh tế; tiết kiệm",
+   "examples": [
+    {
+     "de": "Der Tourismus ist wirtschaftlich sehr wichtig.",
+     "vi": "Du lịch rất quan trọng về mặt kinh tế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann kurze Berichte und Fachtexte mit vielen Nomen verstehen.",
+  "Ich kann Nebensätze in Nominalgruppen umformen und umgekehrt.",
+  "Ich kann Ergebnisse, Ursachen und Maßnahmen sachlich darstellen."
+ ],
+ "grammar": {
+  "id": "de-g-nominalisierung",
+  "title": "Nominalisierung",
+  "title_vi": "Danh từ hóa (Nominalstil)",
+  "explain": [
+   "In Fachtexten, Berichten und Behördenbriefen benutzt man oft Nomen statt Verben. Der Text wird kürzer und sachlicher.",
+   "Viele Nomen kommen direkt vom Verb: ankommen → die Ankunft, untersuchen → die Untersuchung, steigen → der Anstieg. Jeder Infinitiv kann auch ein Nomen sein: das Ausfüllen, das Lernen.",
+   "Aus dem Subjekt oder Objekt des Verbs wird ein Genitiv: Die Gäste kommen an. → die Ankunft der Gäste. Man füllt das Formular aus. → das Ausfüllen des Formulars.",
+   "Konjunktionen werden zu Präpositionen: wenn/als → bei, nachdem → nach, bevor → vor, weil → wegen, obwohl → trotz, um … zu → zur / zum.",
+   "Beispiel: Weil die Preise gestiegen sind, kommen weniger Gäste. → Wegen des Anstiegs der Preise kommen weniger Gäste."
+  ],
+  "explain_vi": [
+   "Văn bản chuyên môn, báo cáo, thư công vụ hay dùng danh từ thay động từ. Câu ngắn và khách quan hơn.",
+   "Nhiều danh từ đi từ động từ: ankommen → die Ankunft, untersuchen → die Untersuchung, steigen → der Anstieg. Mọi nguyên mẫu cũng có thể thành danh từ: das Ausfüllen (việc điền).",
+   "Chủ ngữ hoặc tân ngữ của động từ chuyển thành Genitiv: Die Gäste kommen an → die Ankunft der Gäste (sự đến nơi của khách).",
+   "Liên từ đổi thành giới từ: wenn/als → bei, nachdem → nach, bevor → vor, weil → wegen, obwohl → trotz, um … zu → zur / zum.",
+   "Ví dụ: Weil die Preise gestiegen sind … → Wegen des Anstiegs der Preise … (vì giá tăng …)."
+  ],
+  "table": {
+   "head": [
+    "Verbalstil (Nebensatz)",
+    "Nominalstil",
+    "Präposition"
+   ],
+   "rows": [
+    [
+     "Wenn man das Formular ausfüllt, …",
+     "Beim Ausfüllen des Formulars …",
+     "bei"
+    ],
+    [
+     "Nachdem die Gäste angekommen sind, …",
+     "Nach der Ankunft der Gäste …",
+     "nach"
+    ],
+    [
+     "Weil es stark regnete, …",
+     "Wegen des starken Regens …",
+     "wegen"
+    ],
+    [
+     "Um Energie zu sparen, …",
+     "Zum Sparen von Energie / Zur Energieeinsparung …",
+     "zum / zur"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng có lối danh từ hóa trong văn hành chính (\"việc thực hiện\", \"sự gia tăng\"). Tiếng Đức thì bắt buộc đổi cả liên từ thành giới từ và thêm Genitiv. Lỗi hay gặp: giữ động từ chia sau giới từ (wegen die Preise steigen), quên Genitiv (die Ankunft die Gäste), và dùng bei/nach sai mạo từ gộp (beim = bei dem, zum = zu dem, zur = zu der).",
+  "correct": [
+   "Nach der Ankunft der Gäste beginnt die Führung.",
+   "Beim Ausfüllen des Formulars hilft Ihnen die Rezeption.",
+   "Wegen des Anstiegs der Kosten erhöht das Hotel die Preise.",
+   "Zur Verbesserung des Service wurde eine Befragung durchgeführt."
+  ],
+  "wrong": [
+   {
+    "text": "Nach der Ankunft die Gäste …",
+    "fix": "Nach der Ankunft der Gäste …",
+    "why_vi": "Chủ thể của danh từ → Genitiv: der Gäste."
+   },
+   {
+    "text": "Wegen die Preise steigen, …",
+    "fix": "Wegen des Anstiegs der Preise …",
+    "why_vi": "Sau giới từ không có động từ chia; wegen + Genitiv."
+   },
+   {
+    "text": "Bei dem Ausfüllen das Formular …",
+    "fix": "Beim Ausfüllen des Formulars …",
+    "why_vi": "beim (gộp) và Genitiv: des Formulars."
+   },
+   {
+    "text": "Zu Verbesserung des Service …",
+    "fix": "Zur Verbesserung des Service …",
+    "why_vi": "Verbesserung giống cái → zur (= zu der)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Báo cáo trong cuộc họp",
+  "lines": [
+   {
+    "speaker": "Managerin",
+    "text": "Ich stelle kurz die Ergebnisse unserer Gästebefragung vor.",
+    "vi": "Tôi trình bày ngắn gọn kết quả khảo sát khách của chúng ta."
+   },
+   {
+    "speaker": "Managerin",
+    "text": "Die Zufriedenheit mit dem Frühstück ist gestiegen. Das ist eine klare Verbesserung.",
+    "vi": "Mức hài lòng với bữa sáng đã tăng. Đó là sự cải thiện rõ rệt."
+   },
+   {
+    "speaker": "Managerin",
+    "text": "Probleme gibt es im Bereich Lärm. Die Ursache ist die Baustelle neben dem Hotel.",
+    "vi": "Có vấn đề ở mảng tiếng ồn. Nguyên nhân là công trường cạnh khách sạn."
+   },
+   {
+    "speaker": "Kollege",
+    "text": "Welche Maßnahmen schlagen Sie vor?",
+    "vi": "Chị đề xuất những biện pháp nào?"
+   },
+   {
+    "speaker": "Managerin",
+    "text": "Bis zum Ende der Bauarbeiten bieten wir den Gästen Zimmer auf der anderen Seite an.",
+    "vi": "Cho đến khi công trình xong, chúng ta mời khách ở phòng phía bên kia."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Womit sind die Gäste zufriedener?",
+    "options": [
+     "mit dem Frühstück",
+     "mit dem Lärm",
+     "mit der Baustelle"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist die Ursache des Lärms?",
+    "options": [
+     "eine Baustelle",
+     "eine Disco",
+     "die Straße"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Welche Maßnahme schlägt die Managerin vor?",
+    "options": [
+     "Zimmer auf der anderen Seite",
+     "niedrigere Preise",
+     "ein neues Hotel"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Báo cáo ngắn của một khách sạn (ví dụ tự viết)",
+  "text": "Bericht: Wasserverbrauch im Hotel Sonne\nIm letzten Jahr wurde eine Untersuchung des Wasserverbrauchs durchgeführt. Ergebnis: Der Verbrauch pro Gast ist deutlich gestiegen. Als Hauptursache wurde das tägliche Wechseln der Handtücher festgestellt. Zur Senkung des Verbrauchs wurden zwei Maßnahmen beschlossen: Erstens werden die Gäste über das Programm \"Handtuch nochmal benutzen\" informiert. Zweitens erfolgt der Austausch alter Duschen bis zum Ende des Jahres. Nach der Durchführung der Maßnahmen wird der Verbrauch erneut geprüft.",
+  "vi": "Báo cáo: Lượng nước tiêu thụ ở khách sạn Sonne\nNăm ngoái đã tiến hành khảo sát lượng nước tiêu thụ. Kết quả: lượng tiêu thụ trên mỗi khách tăng rõ rệt. Nguyên nhân chính được xác định là việc thay khăn tắm hằng ngày. Để giảm lượng tiêu thụ, hai biện pháp đã được quyết định: thứ nhất, khách được thông báo về chương trình \"Dùng lại khăn\". Thứ hai, việc thay vòi sen cũ được thực hiện trước cuối năm. Sau khi thực hiện các biện pháp, lượng tiêu thụ sẽ được kiểm tra lại.",
+  "questions": [
+   {
+    "q_vi": "Was ist die Hauptursache des hohen Verbrauchs?",
+    "options": [
+     "das tägliche Wechseln der Handtücher",
+     "der Swimmingpool",
+     "die Küche"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bedeutet \"Zur Senkung des Verbrauchs\"?",
+    "options": [
+     "Um den Verbrauch zu senken",
+     "Weil der Verbrauch sinkt",
+     "Obwohl der Verbrauch sinkt"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann wird der Verbrauch erneut geprüft?",
+    "options": [
+     "nach der Durchführung der Maßnahmen",
+     "sofort",
+     "nie"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Nach der Ankunft der Gäste beginnt die Führung.",
+    "vi": "Sau khi khách đến, buổi tham quan bắt đầu."
+   },
+   {
+    "text": "Die Ergebnisse zeigen eine klare Verbesserung.",
+    "vi": "Kết quả cho thấy sự cải thiện rõ rệt."
+   },
+   {
+    "text": "Die Ursache des Problems ist noch unklar.",
+    "vi": "Nguyên nhân của vấn đề vẫn chưa rõ."
+   },
+   {
+    "text": "Wegen des Regens fällt die Tour aus.",
+    "vi": "Vì mưa nên tour bị hủy."
+   },
+   {
+    "text": "Welche Maßnahmen schlagen Sie vor?",
+    "vi": "Anh/chị đề xuất biện pháp nào?"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Nach dem Essen machen wir eine Pause.",
+    "vi": "Sau bữa ăn chúng ta nghỉ."
+   },
+   {
+    "answer": "Beim Ausfüllen hilft die Rezeption.",
+    "vi": "Lễ tân giúp điền đơn."
+   },
+   {
+    "answer": "Die Ursache ist noch unklar.",
+    "vi": "Nguyên nhân vẫn chưa rõ."
+   },
+   {
+    "answer": "Das Hotel hat die Preise erhöht.",
+    "vi": "Khách sạn đã tăng giá."
+   },
+   {
+    "answer": "Der Verkehr verursacht viel Lärm.",
+    "vi": "Giao thông gây nhiều tiếng ồn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ der Ankunft der Gäste gibt es ein Getränk. (Nachdem die Gäste angekommen sind)",
+    "vi": "Sau khi khách đến có đồ uống.",
+    "options": [
+     "Nach",
+     "Vor",
+     "Bei"
+    ],
+    "answer": "Nach",
+    "hint_vi": "nachdem → nach"
+   },
+   {
+    "text": "___ des Regens bleiben wir im Hotel. (Weil es regnet)",
+    "vi": "Vì mưa chúng tôi ở lại khách sạn.",
+    "options": [
+     "Wegen",
+     "Trotz",
+     "Nach"
+    ],
+    "answer": "Wegen",
+    "hint_vi": "weil → wegen"
+   },
+   {
+    "text": "___ Ausfüllen des Formulars brauchen Sie Ihren Pass. (Wenn Sie das Formular ausfüllen)",
+    "vi": "Khi điền đơn, anh/chị cần hộ chiếu.",
+    "options": [
+     "Beim",
+     "Bei",
+     "Zum"
+    ],
+    "answer": "Beim",
+    "hint_vi": "wenn → bei; bei + das → beim"
+   },
+   {
+    "text": "Nach der Renovierung ___ Hotels kamen mehr Gäste.",
+    "vi": "Sau khi khách sạn được sửa, nhiều khách đến hơn.",
+    "options": [
+     "des",
+     "das",
+     "dem"
+    ],
+    "answer": "des",
+    "hint_vi": "Genitiv của das Hotel → des Hotels"
+   },
+   {
+    "text": "___ Verbesserung des Service gibt es eine Befragung. (Um den Service zu verbessern)",
+    "vi": "Để cải thiện dịch vụ có một cuộc khảo sát.",
+    "options": [
+     "Zur",
+     "Zum",
+     "Zu"
+    ],
+    "answer": "Zur",
+    "hint_vi": "die Verbesserung → zu der → zur"
+   },
+   {
+    "text": "Es gab einen starken ___ der Kosten.",
+    "vi": "Chi phí tăng mạnh.",
+    "options": [
+     "Anstieg",
+     "Rückgang",
+     "Verbrauch"
+    ],
+    "answer": "Anstieg",
+    "hint_vi": "tăng → der Anstieg"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Ergebnisse sind gut.",
+    "vi": "Kết quả tốt."
+   },
+   {
+    "text": "Wegen des Regens bleiben wir hier.",
+    "vi": "Vì mưa chúng tôi ở lại đây."
+   },
+   {
+    "text": "Die Ursache ist unklar.",
+    "vi": "Nguyên nhân chưa rõ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Viết lại email cho trang trọng",
+   "scene_vi": "Chị Schulz (quản lý) sửa bản nháp email của mày cho đối tác Đức.",
+   "turns": [
+    {
+     "speaker": "Frau Schulz",
+     "text": "Sie schreiben: \"Weil es geregnet hat, mussten wir die Tour absagen.\" Wie klingt das formeller?",
+     "vi": "Em viết: \"Vì trời mưa nên chúng tôi phải hủy tour.\" Viết thế nào cho trang trọng hơn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wegen des starken Regens mussten wir die Tour absagen.",
+       "ok": true,
+       "why_vi": "weil → wegen + Genitiv."
+      },
+      {
+       "text": "Wegen es geregnet hat, mussten wir die Tour absagen.",
+       "ok": false,
+       "why_vi": "wegen là giới từ, không đi với câu."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Schulz",
+     "text": "Gut. Und: \"Nachdem die Gruppe angekommen ist, gibt es ein Abendessen.\"",
+     "vi": "Tốt. Còn câu: \"Sau khi đoàn đến, có bữa tối.\""
+    },
+    {
+     "choose": [
+      {
+       "text": "Nach der Ankunft der Gruppe gibt es ein Abendessen.",
+       "ok": true,
+       "why_vi": "nachdem → nach; Genitiv der Gruppe."
+      },
+      {
+       "text": "Nach der Ankunft die Gruppe gibt es ein Abendessen.",
+       "ok": false,
+       "why_vi": "Thiếu Genitiv: der Gruppe."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Schulz",
+     "text": "Und zum Schluss: \"Um den Service zu verbessern, bitten wir um Ihre Meinung.\"",
+     "vi": "Cuối cùng: \"Để cải thiện dịch vụ, chúng tôi xin ý kiến quý vị.\""
+    },
+    {
+     "choose": [
+      {
+       "text": "Zur Verbesserung unseres Service bitten wir um Ihre Meinung.",
+       "ok": true,
+       "why_vi": "um … zu → zur + Genitiv."
+      },
+      {
+       "text": "Zum Verbesserung unseres Service bitten wir um Ihre Meinung.",
+       "ok": false,
+       "why_vi": "die Verbesserung → zur, không phải zum."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Nach",
+     "der",
+     "Ankunft",
+     "die",
+     "Gäste",
+     "essen",
+     "wir."
+    ],
+    "wrong": 3,
+    "fix": "der",
+    "why_vi": "Genitiv số nhiều: der Gäste."
+   },
+   {
+    "words": [
+     "Wegen",
+     "des",
+     "Regen",
+     "bleiben",
+     "wir",
+     "hier."
+    ],
+    "wrong": 2,
+    "fix": "Regens",
+    "why_vi": "Genitiv giống đực: des Regens (thêm -s)."
+   },
+   {
+    "words": [
+     "Zum",
+     "Verbesserung",
+     "des",
+     "Service",
+     "…"
+    ],
+    "wrong": 0,
+    "fix": "Zur",
+    "why_vi": "die Verbesserung → zur."
+   },
+   {
+    "words": [
+     "Der",
+     "Verkehr",
+     "erhöht",
+     "viel",
+     "Lärm."
+    ],
+    "wrong": 2,
+    "fix": "verursacht",
+    "why_vi": "gây ra tiếng ồn → verursachen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Bevor wir abfahren, … = ___ der Abfahrt …",
+    "options": [
+     "Vor",
+     "Nach",
+     "Bei"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Obwohl es regnete, … = ___ des Regens …",
+    "options": [
+     "Trotz",
+     "Wegen",
+     "Bei"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle die richtige Nominalgruppe für \"Die Preise steigen.\"",
+    "options": [
+     "der Anstieg der Preise",
+     "der Anstieg die Preise",
+     "das Steigen die Preise"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wenn man den Koffer packt, … = ___ Packen des Koffers …",
+    "options": [
+     "Beim",
+     "Zum",
+     "Nach"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Um Kosten zu senken, … = ___ Senkung der Kosten …",
+    "options": [
+     "Zur",
+     "Zum",
+     "Bei"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Ursache\" bedeutet:",
+    "options": [
+     "nguyên nhân",
+     "hậu quả",
+     "biện pháp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Rückgang\" bedeutet:",
+    "options": [
+     "sự giảm xuống",
+     "sự tăng lên",
+     "sự cải thiện"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"biện pháp\"",
+    "answer": [
+     "die Maßnahme"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Nomen zu \"ankommen\" (kèm mạo từ):",
+    "answer": [
+     "die Ankunft"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Ursache ist die Baustelle neben dem Hotel.",
+    "q_vi": "Nguyên nhân là gì?",
+    "options": [
+     "công trường cạnh khách sạn",
+     "đường cao tốc",
+     "quán bar"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Zufriedenheit mit dem Frühstück ist gestiegen.",
+    "q_vi": "Điều gì tăng lên?",
+    "options": [
+     "mức hài lòng với bữa sáng",
+     "giá bữa sáng",
+     "tiếng ồn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Zweitens erfolgt der Austausch alter Duschen bis zum Ende des Jahres.",
+    "q_vi": "Was passiert mit den alten Duschen?",
+    "options": [
+     "Sie werden ausgetauscht.",
+     "Sie werden repariert."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

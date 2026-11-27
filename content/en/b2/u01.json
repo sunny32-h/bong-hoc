@@ -1,0 +1,162 @@
+{
+ "id": "en-b2-u01", "level": "B2", "order": 1,
+ "title": "Wishes", "title_vi": "Ước muốn",
+ "can_do": ["I can talk about things I want to be different in the present and the past.", "I can use wish, if only, I'd rather and it's time correctly.", "I can complain politely about other people's annoying habits."],
+ "can_do_vi": ["Tôi nói được về điều mình muốn khác đi ở hiện tại và quá khứ.", "Tôi dùng đúng wish, if only, I'd rather và it's time.", "Tôi phàn nàn lịch sự về thói quen gây khó chịu của người khác."],
+ "vocab": [
+  {"noun": "patience", "nopl": true, "vi": "sự kiên nhẫn", "ex": "I wish I had more patience with my little brother.", "exvi": "Ước gì tôi kiên nhẫn hơn với em trai."},
+  {"noun": "freedom", "nopl": true, "vi": "sự tự do", "ex": "If only I had more freedom to travel!", "exvi": "Giá mà tôi được tự do đi lại hơn!"},
+  {"noun": "salary", "art": "a", "pl": "salaries", "ps": "z", "vi": "tiền lương", "ex": "I wish my salary were higher.", "exvi": "Ước gì lương tôi cao hơn."},
+  {"noun": "commute", "art": "a", "pl": "commutes", "ps": "s", "vi": "quãng đường đi làm hằng ngày", "ex": "My commute takes over an hour every morning.", "exvi": "Đi làm mỗi sáng mất hơn một tiếng."},
+  {"noun": "roommate", "art": "a", "pl": "roommates", "ps": "s", "vi": "bạn cùng phòng", "ex": "I wish my roommate would wash the dishes.", "exvi": "Ước gì bạn cùng phòng chịu rửa bát."},
+  {"noun": "balcony", "art": "a", "pl": "balconies", "ps": "z", "vi": "ban công", "ex": "I wish our apartment had a balcony.", "exvi": "Ước gì căn hộ của chúng tôi có ban công."},
+  {"verb": "annoy", "s3": "annoys", "past": "annoyed", "vi": "làm phiền, làm bực", "ex": "It really annoys me when people talk in the cinema.", "exvi": "Tôi rất bực khi người ta nói chuyện trong rạp."},
+  {"verb": "behave", "s3": "behaves", "past": "behaved", "vi": "cư xử", "ex": "I wish the children would behave on the bus.", "exvi": "Ước gì bọn trẻ cư xử ngoan trên xe buýt."},
+  {"verb": "interrupt", "s3": "interrupts", "past": "interrupted", "vi": "ngắt lời", "ex": "I wish you wouldn't interrupt me all the time.", "exvi": "Ước gì bạn đừng ngắt lời tôi suốt."},
+  {"verb": "stay up", "s3": "stays up", "past": "stayed up", "vi": "thức khuya", "ex": "I wish I hadn't stayed up so late.", "exvi": "Ước gì tôi đã không thức khuya thế."},
+  {"word": "annoying", "pos": "adj", "vi": "gây khó chịu", "ex": "The noise from the street is really annoying.", "exvi": "Tiếng ồn ngoài đường thật khó chịu."},
+  {"word": "messy", "pos": "adj", "vi": "bừa bộn", "ex": "I'd rather you didn't leave the kitchen so messy.", "exvi": "Tôi mong bạn đừng để bếp bừa bộn thế."},
+  {"word": "selfish", "pos": "adj", "vi": "ích kỷ", "ex": "It was selfish of me to take the last piece.", "exvi": "Tôi thật ích kỷ khi lấy miếng cuối cùng."},
+  {"word": "rude", "pos": "adj", "vi": "thô lỗ", "ex": "I wish I hadn't been so rude to the waiter.", "exvi": "Ước gì tôi đã không thô lỗ với người phục vụ."},
+  {"word": "jealous", "pos": "adj", "vi": "ghen tị", "ex": "I'm a bit jealous of your trip to Japan.", "exvi": "Tôi hơi ghen tị với chuyến đi Nhật của bạn."},
+  {"word": "rather", "pos": "adv", "vi": "thà, thích … hơn (would rather)", "ex": "I'd rather take the train than fly.", "exvi": "Tôi thà đi tàu còn hơn bay."}
+ ],
+ "grammar": {
+  "id": "en-g-wish-if-only",
+  "title": "wish, if only, I'd rather, it's time",
+  "title_vi": "wish, if only, I'd rather, it's time",
+  "explain": [
+   "wish + past simple = I want the present to be different: I wish I lived near the sea. (I don't.) With be, were is common in careful English: I wish I were taller.",
+   "wish + past perfect = regret about the past: I wish I had studied harder. (I didn't.)",
+   "wish + would = you want someone else to change their behavior (often annoyed): I wish you would stop talking. Don't use it about yourself: I wish I would… is wrong.",
+   "If only is a stronger form of I wish: If only I had more time!",
+   "I'd rather + base form = my preference: I'd rather stay at home. I'd rather + someone + past simple = I want someone else to do something: I'd rather you didn't smoke here.",
+   "It's time + someone + past simple = it should happen now: It's time we left. It's time you got a job."
+  ],
+  "explain_vi": [
+   "wish + quá khứ đơn = muốn hiện tại khác đi: I wish I lived near the sea (ước gì tôi sống gần biển – thực tế không). Với be, văn cẩn thận dùng were: I wish I were taller.",
+   "wish + quá khứ hoàn thành = tiếc về quá khứ: I wish I had studied harder (giá mà tôi đã học chăm hơn).",
+   "wish + would = muốn NGƯỜI KHÁC thay đổi hành vi (thường bực mình): I wish you would stop talking. Không dùng cho bản thân (I wish I would… là sai).",
+   "If only = I wish nhưng mạnh hơn: If only I had more time!",
+   "I'd rather + nguyên mẫu = mình thích hơn: I'd rather stay at home. I'd rather + người khác + quá khứ đơn = muốn người khác làm gì: I'd rather you didn't smoke here (tôi mong bạn đừng hút thuốc ở đây).",
+   "It's time + ai đó + quá khứ đơn = đã đến lúc: It's time we left (đến lúc chúng ta đi rồi)."
+  ],
+  "table": {
+   "head": ["structure", "meaning", "example"],
+   "rows": [
+    ["wish + past simple", "present wish", "I wish I had a car."], ["wish + past perfect", "past regret", "I wish I had bought it."],
+    ["wish + would", "others' behavior", "I wish he would call."], ["I'd rather + sb + past", "polite request", "I'd rather you stayed."], ["It's time + sb + past", "should happen now", "It's time we went home."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"ước gì\", \"giá mà\" và động từ không đổi. Tiếng Anh lùi một thì: muốn hiện tại khác → quá khứ đơn; tiếc quá khứ → quá khứ hoàn thành. Lỗi hay gặp: \"I wish I have a car\" (sai, phải had), \"I wish I would be rich\" (không dùng would cho chính mình), và \"I'd rather you don't\" (phải didn't).",
+  "correct": ["I wish I lived closer to work.", "I wish I hadn't eaten so much.", "I wish my roommate would clean the bathroom.", "I'd rather you didn't tell anyone."],
+  "wrong": [
+   {"text": "I wish I have more time.", "fix": "I wish I had more time.", "why_vi": "Ước cho hiện tại → quá khứ đơn."},
+   {"text": "I wish I didn't eat so much yesterday.", "fix": "I wish I hadn't eaten so much yesterday.", "why_vi": "Tiếc quá khứ → quá khứ hoàn thành."},
+   {"text": "I wish I would be taller.", "fix": "I wish I were taller.", "why_vi": "Không dùng would cho chính mình."},
+   {"text": "It's time we go home.", "fix": "It's time we went home.", "why_vi": "It's time + quá khứ đơn."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Than thở về bạn cùng phòng",
+  "lines": [
+   {"speaker": "Mai", "text": "I'm so tired. My roommate stayed up until three playing games again.", "vi": "Tớ mệt quá. Bạn cùng phòng lại thức đến ba giờ chơi game."},
+   {"speaker": "Ben", "text": "That's annoying. Have you talked to her?", "vi": "Bực thật. Cậu nói chuyện với bạn ấy chưa?"},
+   {"speaker": "Mai", "text": "Not yet. I wish she would use headphones. And I wish I hadn't agreed to share a room.", "vi": "Chưa. Ước gì bạn ấy dùng tai nghe. Và ước gì tớ đã không đồng ý ở chung phòng."},
+   {"speaker": "Ben", "text": "Maybe it's time you found your own place.", "vi": "Có lẽ đến lúc cậu tìm chỗ ở riêng rồi."},
+   {"speaker": "Mai", "text": "If only I could afford it! My salary isn't high enough. I'd rather have a calm talk with her first.", "vi": "Giá mà tớ đủ tiền! Lương tớ không đủ cao. Tớ thà nói chuyện nhẹ nhàng với bạn ấy trước."}
+  ],
+  "questions": [
+   {"q_vi": "What does Mai wish her roommate would do?", "options": ["use headphones", "go to bed earlier every day", "pay more rent"], "answer": 0},
+   {"q_vi": "What does Mai regret?", "options": ["agreeing to share a room", "buying a game", "moving to the city"], "answer": 0},
+   {"q_vi": "Why can't Mai get her own place?", "options": ["Her salary isn't high enough.", "There are no apartments.", "Her parents don't allow it."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư gửi chuyên mục tư vấn",
+  "text": "Dear Ask Anna,\nI've been living with my cousin for six months, and I'm starting to lose my patience. She leaves the kitchen messy, she borrows my clothes without asking, and she interrupts me whenever I'm on the phone. I wish she would think about other people sometimes. Part of me wishes I had never suggested living together. I'd rather not have a big argument, because we're family. What should I do?\nFrustrated in Saigon\n\nDear Frustrated,\nIt's time you told her how you feel. Choose a calm moment and use \"I\" sentences: \"I'd rather you asked before borrowing my things.\" Most people don't realize they're being annoying until someone tells them.",
+  "vi": "Gửi chị Anna,\ntôi sống với em họ được sáu tháng và bắt đầu hết kiên nhẫn. Em ấy để bếp bừa bộn, mượn quần áo tôi không hỏi, và ngắt lời mỗi khi tôi nghe điện thoại. Ước gì đôi khi em ấy nghĩ cho người khác. Một phần trong tôi ước gì mình chưa từng đề nghị ở chung. Tôi không muốn cãi to vì là người nhà. Tôi nên làm gì?\nBực bội ở Sài Gòn\n\nGửi bạn,\nđã đến lúc bạn nói ra cảm nhận của mình. Chọn lúc bình tĩnh và dùng câu bắt đầu bằng \"tôi\": \"Chị mong em hỏi trước khi mượn đồ.\" Đa số người ta không nhận ra mình gây khó chịu cho đến khi có ai nói.",
+  "questions": [
+   {"q_vi": "What does the cousin do without asking?", "options": ["borrows clothes", "uses the phone", "cooks dinner"], "answer": 0},
+   {"q_vi": "What does the writer regret?", "options": ["suggesting living together", "moving to Saigon", "buying new clothes"], "answer": 0},
+   {"q_vi": "What is Anna's advice?", "options": ["Tell her how you feel calmly.", "Move out immediately.", "Have a big argument."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I wish I lived closer to work.", "vi": "Ước gì tôi sống gần chỗ làm hơn."},
+  {"text": "I wish I hadn't stayed up so late.", "vi": "Ước gì tôi đã không thức khuya thế."},
+  {"text": "I wish you wouldn't interrupt me.", "vi": "Ước gì bạn đừng ngắt lời tôi."},
+  {"text": "I'd rather you didn't smoke here.", "vi": "Tôi mong bạn đừng hút thuốc ở đây."},
+  {"text": "It's time we went home.", "vi": "Đến lúc chúng ta về nhà rồi."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I wish I had a balcony.", "vi": "Ước gì tôi có ban công."},
+   {"answer": "If only I had more patience!", "vi": "Giá mà tôi kiên nhẫn hơn!"},
+   {"answer": "I'd rather stay at home tonight.", "vi": "Tối nay tôi thà ở nhà."},
+   {"answer": "It's time you got a job.", "vi": "Đến lúc bạn đi làm rồi."},
+   {"answer": "I wish I hadn't been so rude.", "vi": "Ước gì tôi đã không thô lỗ thế."}
+  ],
+  "gap": [
+   {"text": "I wish I ___ speak Japanese.", "vi": "Ước gì tôi nói được tiếng Nhật.", "options": ["could", "can", "would"], "answer": "could", "hint_vi": "hiện tại → lùi thì: can → could"},
+   {"text": "I wish I ___ that expensive phone. Now I have no money.", "vi": "Ước gì tôi đã không mua điện thoại đắt đó.", "options": ["hadn't bought", "didn't buy", "wouldn't buy"], "answer": "hadn't bought", "hint_vi": "tiếc quá khứ → had(n't) + V3"},
+   {"text": "I wish the neighbors ___ so much noise.", "vi": "Ước gì hàng xóm đừng ồn thế.", "options": ["wouldn't make", "don't make", "hadn't make"], "answer": "wouldn't make", "hint_vi": "muốn người khác đổi hành vi → wouldn't"},
+   {"text": "I'd rather you ___ the window. It's cold.", "vi": "Tôi mong bạn đừng mở cửa sổ. Lạnh quá.", "options": ["didn't open", "don't open", "not open"], "answer": "didn't open", "hint_vi": "I'd rather + người khác + quá khứ đơn"},
+   {"text": "It's time we ___. The last bus leaves at ten.", "vi": "Đến lúc chúng ta đi rồi. Chuyến xe cuối lúc mười giờ.", "options": ["left", "leave", "will leave"], "answer": "left", "hint_vi": "It's time + quá khứ đơn"},
+   {"text": "It really ___ me when people are late.", "vi": "Tôi rất bực khi người ta đến muộn.", "options": ["annoys", "annoying", "behaves"], "answer": "annoys", "hint_vi": "it (số ít) → annoys"}
+  ],
+  "dictation": [
+   {"text": "I wish I had more time.", "vi": "Ước gì tôi có nhiều thời gian hơn."},
+   {"text": "It's time we went home.", "vi": "Đến lúc về nhà rồi."},
+   {"text": "I'd rather take the train.", "vi": "Tôi thà đi tàu."}
+  ],
+  "dialogue": {
+   "title_vi": "Nhắc khéo một vị khách", "scene_vi": "Ông Hall hút thuốc trong xe đoàn; mày nhắc lịch sự.",
+   "turns": [
+    {"speaker": "Mr. Hall", "text": "Do you mind if I smoke? It's a long drive.", "vi": "Tôi hút thuốc được không? Đường dài quá."},
+    {"choose": [
+     {"text": "I'm sorry, but I'd rather you didn't smoke in the bus. We can stop in twenty minutes.", "ok": true, "why_vi": "I'd rather + you + quá khứ đơn, kèm giải pháp."},
+     {"text": "I'm sorry, but I'd rather you don't smoke in the bus.", "ok": false, "why_vi": "I'd rather you + quá khứ: didn't."}
+    ]},
+    {"speaker": "Mr. Hall", "text": "Fine. I wish this trip were shorter!", "vi": "Được thôi. Ước gì chuyến đi ngắn hơn!"},
+    {"choose": [
+     {"text": "I understand. If only the new highway were finished!", "ok": true, "why_vi": "If only + quá khứ đơn (were) cho hiện tại."},
+     {"text": "I understand. If only the new highway is finished!", "ok": false, "why_vi": "If only + quá khứ đơn: were."}
+    ]},
+    {"speaker": "Mr. Hall", "text": "Sorry, I was a bit rude just now.", "vi": "Xin lỗi, lúc nãy tôi hơi thô lỗ."},
+    {"choose": [
+     {"text": "Don't worry at all. Long drives are tiring for everyone.", "ok": true, "why_vi": "Đáp lại xin lỗi nhẹ nhàng."},
+     {"text": "Yes, I wish you hadn't been so rude.", "ok": false, "why_vi": "Đúng ngữ pháp nhưng không lịch sự với khách."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "wish", "I", "have", "a", "car."], "wrong": 3, "fix": "had", "why_vi": "wish + quá khứ đơn."},
+   {"words": ["I", "wish", "I", "had", "eat", "less", "last", "night."], "wrong": 3, "fix": "eaten", "why_vi": "Tiếc quá khứ: had + V3 (eaten)."},
+   {"words": ["It's", "time", "we", "go", "home."], "wrong": 3, "fix": "went", "why_vi": "It's time + quá khứ đơn."},
+   {"words": ["I'd", "rather", "you", "don't", "smoke", "here."], "wrong": 3, "fix": "didn't", "why_vi": "I'd rather you + quá khứ đơn."}
+  ],
+  "aanthe": [
+   {"word": "annoying habit", "answer": "an", "why_vi": "/ə/ là nguyên âm"},
+   {"word": "roommate", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "higher salary", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "hour-long commute", "answer": "an", "why_vi": "h câm trong hour"},
+   {"word": "unusual wish", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "useful balcony", "answer": "a", "why_vi": "useful đọc /j/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "I wish I ___ taller.", "options": ["were", "am", "would be"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I wish I ___ to the party. Everyone says it was great.", "options": ["had gone", "went", "would go"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I wish you ___ your phone at dinner.", "options": ["wouldn't use", "don't use", "hadn't using"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "It's time you ___ to bed.", "options": ["went", "go", "going"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["I'd rather you didn't call me so late.", "I'd rather you don't call me so late.", "I'd rather you not called me so late."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"selfish\" nghĩa là gì?", "options": ["ích kỷ", "ghen tị", "bừa bộn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"commute\" nghĩa là gì?", "options": ["quãng đường đi làm hằng ngày", "tiền lương", "ban công"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"sự kiên nhẫn\"", "answer": ["patience"]},
+  {"type": "type", "skill": "grammar", "q_vi": "I wish I ___ a car. (have, hiện tại)", "answer": ["had"]},
+  {"type": "listen", "skill": "listening", "audio": "I wish she would use headphones.", "q_vi": "Mai muốn bạn cùng phòng làm gì?", "options": ["dùng tai nghe", "đi ngủ sớm", "chuyển đi"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Maybe it's time you found your own place.", "q_vi": "Ben khuyên gì?", "options": ["tìm chỗ ở riêng", "mua tai nghe", "đổi việc"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Part of me wishes I had never suggested living together.", "q_vi": "Who suggested living together?", "options": ["the writer", "the cousin"], "answer": 0}
+ ]}
+}

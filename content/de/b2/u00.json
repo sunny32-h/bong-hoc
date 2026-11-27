@@ -1,0 +1,154 @@
+{
+ "id": "de-b2-u00", "level": "B2", "order": 0,
+ "title": "Nachrichten", "title_vi": "Tin tức",
+ "can_do": ["Ich kann Nachrichten und Berichte verstehen, in denen Aussagen anderer wiedergegeben werden.", "Ich kann mit dem Konjunktiv I neutral berichten, was jemand gesagt hat.", "Ich kann erkennen, ob eine Aussage eine Tatsache oder eine Behauptung ist."],
+ "can_do_vi": ["Tôi hiểu được bản tin và bài tường thuật thuật lại lời người khác.", "Tôi dùng Konjunktiv I để thuật lại trung lập lời ai đó nói.", "Tôi nhận ra một câu là sự thật hay chỉ là lời khẳng định của ai đó."],
+ "vocab": [
+  {"noun": "Behauptung", "g": "f", "pl": "Behauptungen", "vi": "lời khẳng định (chưa chắc đúng)", "ex": "Die Behauptung des Ministers wurde später widerlegt.", "exvi": "Lời khẳng định của bộ trưởng sau đó bị bác bỏ.", "rule": "ung"},
+  {"noun": "Aussage", "g": "f", "pl": "Aussagen", "vi": "lời phát biểu, lời khai", "ex": "Nach Aussage der Polizei sei niemand verletzt worden.", "exvi": "Theo lời cảnh sát, không ai bị thương.", "rule": "e"},
+  {"noun": "Sprecher", "g": "m", "pl": "Sprecher", "vi": "người phát ngôn", "ex": "Ein Sprecher der Stadt sagte, die Straße bleibe gesperrt.", "exvi": "Người phát ngôn của thành phố nói con đường vẫn bị chặn.", "rule": "er"},
+  {"noun": "Regierung", "g": "f", "pl": "Regierungen", "vi": "chính phủ", "ex": "Die Regierung plant neue Regeln für den Tourismus.", "exvi": "Chính phủ dự định có quy định mới cho du lịch.", "rule": "ung"},
+  {"noun": "Quelle", "g": "f", "pl": "Quellen", "vi": "nguồn (tin)", "ex": "Journalisten müssen ihre Quellen prüfen.", "exvi": "Nhà báo phải kiểm tra nguồn tin của mình.", "rule": "e"},
+  {"noun": "Ereignis", "g": "n", "pl": "Ereignisse", "vi": "sự kiện", "ex": "Das Ereignis war in allen Zeitungen.", "exvi": "Sự kiện đó có trên mọi tờ báo."},
+  {"noun": "Unfall", "g": "m", "pl": "Unfälle", "vi": "tai nạn", "ex": "Bei dem Unfall wurde niemand verletzt.", "exvi": "Trong vụ tai nạn không ai bị thương."},
+  {"noun": "Zeuge", "g": "m", "pl": "Zeugen", "vi": "nhân chứng", "ex": "Ein Zeuge sagte, das Auto sei zu schnell gefahren.", "exvi": "Một nhân chứng nói chiếc xe chạy quá nhanh.", "tip": "n-Deklination: den Zeugen, dem Zeugen"},
+  {"noun": "Überschwemmung", "g": "f", "pl": "Überschwemmungen", "vi": "lũ lụt", "ex": "Nach den Überschwemmungen ist die Straße gesperrt.", "exvi": "Sau trận lũ, con đường bị chặn.", "rule": "ung"},
+  {"verb": "berichten", "p3": "berichtet", "pf": "hat berichtet", "vi": "tường thuật, đưa tin", "ex": "Die Zeitung berichtet über den Sturm.", "exvi": "Tờ báo đưa tin về cơn bão."},
+  {"verb": "behaupten", "p3": "behauptet", "pf": "hat behauptet", "vi": "khẳng định, cho là", "ex": "Er behauptet, er habe nichts gewusst.", "exvi": "Anh ta khẳng định mình không biết gì."},
+  {"verb": "betonen", "p3": "betont", "pf": "hat betont", "vi": "nhấn mạnh", "ex": "Die Ministerin betonte, die Lage sei sicher.", "exvi": "Bà bộ trưởng nhấn mạnh tình hình an toàn.", "forms": ["betonte"]},
+  {"verb": "verletzen", "p3": "verletzt", "pf": "hat verletzt", "vi": "làm bị thương", "ex": "Zwei Personen wurden leicht verletzt.", "exvi": "Hai người bị thương nhẹ."},
+  {"verb": "sperren", "p3": "sperrt", "pf": "hat gesperrt", "vi": "chặn, phong tỏa", "ex": "Die Polizei hat die Brücke gesperrt.", "exvi": "Cảnh sát đã chặn cây cầu."},
+  {"word": "angeblich", "pos": "adj", "vi": "được cho là, nghe nói (chưa chắc)", "ex": "Der Täter ist angeblich ins Ausland geflohen.", "exvi": "Nghe nói thủ phạm đã trốn ra nước ngoài."},
+  {"noun": "Lage", "g": "f", "pl": "Lagen", "vi": "tình hình; vị trí", "ex": "Die Lage im Hochwassergebiet ist wieder ruhig.", "exvi": "Tình hình ở vùng lũ đã yên trở lại.", "rule": "e"}
+ ],
+ "grammar": {
+  "id": "de-g-konjunktiv-1",
+  "title": "Konjunktiv I – indirekte Rede",
+  "title_vi": "Konjunktiv I – lời nói gián tiếp",
+  "explain": [
+   "In Nachrichten gibt man Aussagen anderer oft mit dem Konjunktiv I wieder. So zeigt der Journalist: Das hat jemand gesagt, ich behaupte es nicht selbst.",
+   "Bildung: Verbstamm + Endung. Wichtig ist vor allem die 3. Person Singular: er komm-e, er hab-e, er könn-e, er wiss-e. Das Verb sein ist unregelmäßig: er sei, sie seien.",
+   "Vergangenheit: habe / sei + Partizip II. Er sagt, er habe nichts gesehen. Sie sagt, sie sei gestern angekommen.",
+   "Zukunft: werde + Infinitiv. Der Sprecher sagt, die Straße werde morgen geöffnet.",
+   "Wenn der Konjunktiv I wie der Indikativ aussieht (vor allem im Plural: sie haben, sie kommen), nimmt man den Konjunktiv II: Die Zeugen sagen, sie hätten nichts gehört.",
+   "Im Alltag benutzt man in der indirekten Rede oft den Indikativ oder würde. Der Konjunktiv I ist typisch für Zeitungen, Radio und formelle Texte."
+  ],
+  "explain_vi": [
+   "Bản tin hay thuật lại lời người khác bằng Konjunktiv I. Nhờ vậy nhà báo cho thấy: đây là lời ai đó nói, không phải tôi khẳng định.",
+   "Cách tạo: gốc động từ + đuôi. Quan trọng nhất là ngôi 3 số ít: er komme, er habe, er könne, er wisse. sein bất quy tắc: er sei, sie seien.",
+   "Quá khứ: habe / sei + Partizip II. Er sagt, er habe nichts gesehen (anh ta nói anh ta không thấy gì).",
+   "Tương lai: werde + nguyên mẫu. Die Straße werde morgen geöffnet (con đường sẽ được mở ngày mai).",
+   "Khi Konjunktiv I trùng với dạng thường (nhất là số nhiều: sie haben, sie kommen) thì dùng Konjunktiv II thay: sie hätten nichts gehört.",
+   "Nói chuyện hằng ngày người Đức thường dùng dạng thường hoặc würde. Konjunktiv I đặc trưng cho báo, đài và văn bản trang trọng – mày cần nhận ra nó khi đọc và nghe tin."
+  ],
+  "table": {
+   "head": ["Indikativ", "Konjunktiv I (er/sie/es)", "Beispiel"],
+   "rows": [
+    ["er ist", "er sei", "Er sagt, er sei krank."], ["er hat", "er habe", "Sie sagt, sie habe keine Zeit."],
+    ["er kommt", "er komme", "Er sagt, er komme später."], ["er kann", "er könne", "Sie sagt, sie könne nicht helfen."],
+    ["er hat gesehen", "er habe gesehen", "Er sagt, er habe nichts gesehen."], ["sie haben (Plural)", "sie hätten (Konj. II)", "Sie sagen, sie hätten Angst."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt thuật lời chỉ cần \"anh ấy nói rằng…\", động từ không đổi. Tiếng Đức trang trọng đổi động từ sang Konjunktiv I để giữ khoảng cách: \"Er sagt, er sei krank\" = anh ấy nói là anh ấy ốm (người viết không xác nhận). Lỗi hay gặp: dùng \"sie haben\" ở số nhiều (trùng dạng thường → phải là \"sie hätten\"), và quên đẩy động từ ra cuối khi có dass (Er sagt, dass er krank sei).",
+  "correct": ["Der Sprecher sagt, die Straße sei gesperrt.", "Ein Zeuge behauptet, er habe den Unfall gesehen.", "Die Ministerin betonte, die Lage werde besser.", "Die Gäste sagen, sie hätten nichts gehört."],
+  "wrong": [
+   {"text": "Er sagt, er ist krank sei.", "fix": "Er sagt, er sei krank.", "why_vi": "Chỉ một động từ: sei thay cho ist."},
+   {"text": "Die Zeugen sagen, sie haben nichts gesehen. (Zeitungsstil)", "fix": "Die Zeugen sagen, sie hätten nichts gesehen.", "why_vi": "Số nhiều: Konjunktiv I trùng dạng thường → dùng hätten."},
+   {"text": "Sie sagt, dass sie sei müde.", "fix": "Sie sagt, dass sie müde sei.", "why_vi": "Sau dass động từ ra cuối."},
+   {"text": "Er sagt, er sei nichts gesehen.", "fix": "Er sagt, er habe nichts gesehen.", "why_vi": "sehen chia với haben → habe gesehen."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Bản tin radio",
+  "lines": [
+   {"speaker": "Sprecherin", "text": "Und nun die Nachrichten. Nach starken Regenfällen gibt es in Mittelvietnam Überschwemmungen.", "vi": "Và bây giờ là bản tin. Sau những trận mưa lớn, miền Trung Việt Nam bị lũ lụt."},
+   {"speaker": "Sprecherin", "text": "Laut Behörden ist die Straße zwischen Hue und Da Nang gesperrt.", "vi": "Theo nhà chức trách, con đường giữa Huế và Đà Nẵng bị chặn."},
+   {"speaker": "Sprecherin", "text": "Ein Sprecher der Provinz sagte, niemand sei verletzt worden. Die Straße werde voraussichtlich morgen wieder geöffnet.", "vi": "Người phát ngôn của tỉnh nói không ai bị thương. Con đường dự kiến sẽ mở lại vào ngày mai."},
+   {"speaker": "Sprecherin", "text": "Reiseveranstalter betonen, die Touren nach Hoi An fänden trotzdem statt. Die Gäste müssten aber mit Verspätungen rechnen.", "vi": "Các công ty du lịch nhấn mạnh các tour đi Hội An vẫn diễn ra. Nhưng khách phải tính đến việc bị trễ."}
+  ],
+  "questions": [
+   {"q_vi": "Was ist passiert?", "options": ["Es gibt Überschwemmungen.", "Es gab einen Unfall.", "Ein Hotel ist geschlossen."], "answer": 0},
+   {"q_vi": "Wann wird die Straße wahrscheinlich geöffnet?", "options": ["morgen", "heute Abend", "nächste Woche"], "answer": 0},
+   {"q_vi": "Was sagen die Reiseveranstalter?", "options": ["Die Touren finden statt.", "Alle Touren fallen aus.", "Die Gäste bekommen Geld zurück."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Tin ngắn trên báo",
+  "text": "Unfall auf der Brücke\nAm Montagmorgen ist auf der Brücke über den Fluss ein Bus mit einem Lastwagen zusammengestoßen. Laut Polizei wurden drei Personen leicht verletzt. Ein Zeuge sagte, der Lastwagen sei viel zu schnell gefahren. Der Fahrer des Lastwagens behauptet dagegen, er habe wegen des Regens nichts sehen können. Die Brücke war vier Stunden lang gesperrt. Ein Sprecher der Stadt betonte, man werde die Ursache genau prüfen.",
+  "vi": "Tai nạn trên cầu\nSáng thứ Hai, trên cây cầu qua sông, một xe buýt va chạm với một xe tải. Theo cảnh sát, ba người bị thương nhẹ. Một nhân chứng nói xe tải chạy quá nhanh. Ngược lại, tài xế xe tải khẳng định anh ta không nhìn thấy gì vì trời mưa. Cây cầu bị chặn bốn tiếng. Người phát ngôn thành phố nhấn mạnh sẽ kiểm tra kỹ nguyên nhân.",
+  "questions": [
+   {"q_vi": "Wie viele Personen wurden verletzt?", "options": ["drei", "keine", "vier"], "answer": 0},
+   {"q_vi": "Was sagt der Zeuge?", "options": ["Der Lastwagen sei zu schnell gefahren.", "Der Bus sei zu schnell gefahren.", "Es habe nicht geregnet."], "answer": 0},
+   {"q_vi": "Was ist eine Behauptung, keine Tatsache?", "options": ["Der Fahrer habe nichts sehen können.", "Die Brücke war vier Stunden gesperrt.", "Der Unfall war am Montag."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Der Sprecher sagt, die Straße sei gesperrt.", "vi": "Người phát ngôn nói con đường bị chặn."},
+  {"text": "Laut Polizei wurde niemand verletzt.", "vi": "Theo cảnh sát, không ai bị thương."},
+  {"text": "Er behauptet, er habe nichts gewusst.", "vi": "Anh ta khẳng định mình không biết gì."},
+  {"text": "Die Zeugen sagen, sie hätten nichts gehört.", "vi": "Các nhân chứng nói họ không nghe thấy gì."},
+  {"text": "Die Ministerin betonte, die Lage werde besser.", "vi": "Bà bộ trưởng nhấn mạnh tình hình sẽ tốt hơn."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Er sagt, er sei krank.", "vi": "Anh ấy nói anh ấy ốm."},
+   {"answer": "Sie sagt, sie habe keine Zeit.", "vi": "Cô ấy nói cô ấy không có thời gian."},
+   {"answer": "Laut Polizei gab es keine Verletzten.", "vi": "Theo cảnh sát, không có người bị thương."},
+   {"answer": "Die Brücke ist gesperrt.", "vi": "Cây cầu bị chặn."},
+   {"answer": "Er behauptet, er habe nichts gesehen.", "vi": "Anh ta khẳng định không thấy gì."}
+  ],
+  "gap": [
+   {"text": "Der Sprecher sagt, die Lage ___ sicher.", "vi": "Người phát ngôn nói tình hình an toàn.", "options": ["sei", "ist sei", "seien"], "answer": "sei", "hint_vi": "die Lage = sie (số ít) → sei"},
+   {"text": "Sie sagt, sie ___ keine Zeit.", "vi": "Cô ấy nói không có thời gian.", "options": ["habe", "hätten", "haben"], "answer": "habe", "hint_vi": "sie (số ít) → habe"},
+   {"text": "Die Gäste sagen, sie ___ nichts gehört.", "vi": "Khách nói họ không nghe thấy gì.", "options": ["hätten", "haben", "habe"], "answer": "hätten", "hint_vi": "số nhiều: haben trùng dạng thường → hätten"},
+   {"text": "Er sagt, er ___ gestern angekommen.", "vi": "Anh ấy nói hôm qua anh ấy đã đến.", "options": ["sei", "habe", "werde"], "answer": "sei", "hint_vi": "ankommen chia với sein → sei angekommen"},
+   {"text": "Der Minister sagt, man ___ das Problem bald lösen.", "vi": "Bộ trưởng nói sẽ sớm giải quyết vấn đề.", "options": ["werde", "wird werde", "würden"], "answer": "werde", "hint_vi": "tương lai, số ít → werde"},
+   {"text": "___ Polizei wurde niemand verletzt.", "vi": "Theo cảnh sát, không ai bị thương.", "options": ["Laut", "Angeblich", "Obwohl"], "answer": "Laut", "hint_vi": "theo nguồn tin → laut"}
+  ],
+  "dictation": [
+   {"text": "Er sagt, er sei krank.", "vi": "Anh ấy nói anh ấy ốm."},
+   {"text": "Die Brücke ist gesperrt.", "vi": "Cây cầu bị chặn."},
+   {"text": "Laut Polizei gab es einen Unfall.", "vi": "Theo cảnh sát có một vụ tai nạn."}
+  ],
+  "dialogue": {
+   "title_vi": "Kể lại tin cho khách", "scene_vi": "Bà Weber chưa nghe radio sáng nay; mày thuật lại tin cho bà (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Weber", "text": "Haben Sie die Nachrichten gehört? Fahren wir heute nach Hoi An?", "vi": "Anh/chị nghe tin chưa? Hôm nay chúng ta có đi Hội An không?"},
+    {"choose": [
+     {"text": "Ja. Im Radio hieß es, die Straße sei bis heute Mittag gesperrt.", "ok": true, "why_vi": "Thuật lại tin: sei gesperrt."},
+     {"text": "Ja. Im Radio hieß es, die Straße sei ist gesperrt.", "ok": false, "why_vi": "Hai động từ chia: bỏ ist."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Und gibt es Verletzte?", "vi": "Có ai bị thương không?"},
+    {"choose": [
+     {"text": "Laut Polizei wurde niemand verletzt.", "ok": true, "why_vi": "laut + nguồn tin, đúng."},
+     {"text": "Angeblich Polizei wurde niemand verletzt.", "ok": false, "why_vi": "angeblich không đi với danh từ như giới từ; phải là laut Polizei."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Was sagt der Reiseveranstalter?", "vi": "Công ty du lịch nói gì?"},
+    {"choose": [
+     {"text": "Der Veranstalter sagt, die Tour finde am Nachmittag statt.", "ok": true, "why_vi": "Konjunktiv I: finde statt."},
+     {"text": "Der Veranstalter sagt, die Tour finde am Nachmittag.", "ok": false, "why_vi": "stattfinden: thiếu statt."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Er", "sagt,", "er", "ist", "sei", "krank."], "wrong": 3, "fix": "–", "why_vi": "Bỏ ist (gõ –): chỉ cần sei."},
+   {"words": ["Die", "Zeugen", "sagen,", "sie", "habe", "nichts", "gesehen."], "wrong": 4, "fix": "hätten", "why_vi": "Số nhiều → hätten."},
+   {"words": ["Sie", "sagt,", "sie", "habe", "gestern", "angekommen."], "wrong": 3, "fix": "sei", "why_vi": "ankommen đi với sein → sei."},
+   {"words": ["Laut", "der", "Polizei", "wurde", "niemand", "verletzen."], "wrong": 5, "fix": "verletzt.", "why_vi": "Passiv: wurde + Partizip II."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Er sagt, er ___ müde.", "options": ["sei", "seien", "habe"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Touristen sagen, sie ___ kein Geld.", "options": ["hätten", "habe", "sei"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie sagt, sie ___ den Film schon gesehen.", "options": ["habe", "sei", "werde"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Er sagt, dass er morgen komme.", "Er sagt, dass er komme morgen.", "Er sagt, dass komme er morgen."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Konjunktiv I von \"er kann\":", "options": ["er könne", "er könnte", "er kann"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Behauptung\" bedeutet:", "options": ["lời khẳng định chưa chắc đúng", "sự thật", "nguồn tin"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sperren\" bedeutet:", "options": ["chặn, phong tỏa", "đưa tin", "nhấn mạnh"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nhân chứng\"", "answer": ["der Zeuge"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Konjunktiv I von \"er ist\": er …", "answer": ["sei", "er sei"]},
+  {"type": "listen", "skill": "listening", "audio": "Ein Sprecher der Provinz sagte, niemand sei verletzt worden.", "q_vi": "Có ai bị thương không?", "options": ["không ai", "ba người", "chưa rõ"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Die Straße werde voraussichtlich morgen wieder geöffnet.", "q_vi": "Khi nào đường mở lại?", "options": ["có lẽ ngày mai", "tối nay", "tuần sau"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Der Fahrer behauptet, er habe wegen des Regens nichts sehen können.", "q_vi": "Ist das sicher wahr?", "options": ["Nein, das ist seine Behauptung.", "Ja, das ist eine Tatsache."], "answer": 0}
+ ]}
+}

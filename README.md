@@ -2,7 +2,7 @@
 
 App web học **tiếng Đức** và **tiếng Anh** song song, từ cơ bản tới B2. Dùng cá nhân: không tài khoản, không server, không quảng cáo, không theo dõi. Chạy trên điện thoại như một app (PWA) và dùng được khi không có mạng sau lần mở đầu.
 
-> Trạng thái: **giai đoạn 4 + cấp B1**. Đủ cấp A1, A2, B1 cho cả hai khóa (Đức 15 + 14 + 15 unit, Anh 13 + 14 + 15 unit), kiểm tra đầu vào, thi thử cuối cấp A1, A2, B1, mô-đun Cầu nối Anh–Đức, chuyên đề Tiếng Anh du lịch, Làm quen đề IELTS, huy hiệu. Cấp B2 hiện "sắp có".
+> Trạng thái: **giai đoạn 4 + cấp B1 + cấp B2**. Đủ cấp A1, A2, B1, B2 cho cả hai khóa (Đức 15 + 14 + 15 + 14 unit, Anh 13 + 14 + 15 + 14 unit), kiểm tra đầu vào, thi thử cuối cấp A1–B2, mô-đun Cầu nối Anh–Đức, chuyên đề Tiếng Anh du lịch, Làm quen đề IELTS, game Ghép collocation, huy hiệu. Cấp C1 chưa làm.
 
 ---
 

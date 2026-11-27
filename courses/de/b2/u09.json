@@ -1,0 +1,915 @@
+{
+ "id": "de-b2-u09",
+ "course": "de",
+ "level": "B2",
+ "order": 9,
+ "title": "Tourismus & Kulturerbe",
+ "title_vi": "Du lịch & di sản văn hóa",
+ "can_do_vi": [
+  "Tôi thuyết minh ngắn bằng tiếng Đức về một di sản.",
+  "Tôi sắp xếp đúng thông tin thời gian, lý do, cách thức, nơi chốn trong câu (TeKaMoLo).",
+  "Tôi nhắc khách về quy định và trả lời câu hỏi về lịch sử."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u09-v01",
+   "lemma": "Welterbe",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "di sản thế giới",
+   "examples": [
+    {
+     "de": "Die Halong-Bucht gehört seit 1994 zum Welterbe der UNESCO.",
+     "vi": "Vịnh Hạ Long là di sản thế giới UNESCO từ năm 1994."
+    }
+   ],
+   "forms": [
+    "welterbes"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v02",
+   "lemma": "Altstadt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Altstädte",
+   "meaning_vi": "phố cổ",
+   "examples": [
+    {
+     "de": "Die Altstadt von Hoi An ist abends besonders schön.",
+     "vi": "Phố cổ Hội An đặc biệt đẹp vào buổi tối."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v03",
+   "lemma": "Höhle",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Höhlen",
+   "meaning_vi": "hang động",
+   "examples": [
+    {
+     "de": "In Phong Nha gibt es riesige Höhlen.",
+     "vi": "Ở Phong Nha có những hang động khổng lồ."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v04",
+   "lemma": "Bucht",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Buchten",
+   "meaning_vi": "vịnh",
+   "examples": [
+    {
+     "de": "In der Bucht liegen sehr viele kleine Inseln.",
+     "vi": "Trong vịnh có rất nhiều hòn đảo nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v05",
+   "lemma": "Ruine",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ruinen",
+   "meaning_vi": "phế tích",
+   "examples": [
+    {
+     "de": "Die Ruinen der Tempel liegen mitten im Wald.",
+     "vi": "Phế tích các đền tháp nằm giữa rừng."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v06",
+   "lemma": "Besucher",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Besucher",
+   "meaning_vi": "khách tham quan",
+   "examples": [
+    {
+     "de": "Jedes Jahr kommen viele Besucher nach Hue.",
+     "vi": "Mỗi năm có nhiều khách đến Huế."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v07",
+   "lemma": "Führung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Führungen",
+   "meaning_vi": "buổi tham quan có hướng dẫn",
+   "examples": [
+    {
+     "de": "Die Führung beginnt um neun Uhr am Eingang.",
+     "vi": "Buổi tham quan bắt đầu lúc chín giờ ở cổng."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v08",
+   "lemma": "Epoche",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Epochen",
+   "meaning_vi": "thời kỳ",
+   "examples": [
+    {
+     "de": "Die Gebäude stammen aus verschiedenen Epochen.",
+     "vi": "Các công trình thuộc nhiều thời kỳ khác nhau."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v09",
+   "lemma": "Bauwerk",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Bauwerke",
+   "meaning_vi": "công trình kiến trúc",
+   "examples": [
+    {
+     "de": "Die Brücke ist ein berühmtes Bauwerk.",
+     "vi": "Cây cầu là một công trình nổi tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v10",
+   "lemma": "Grab",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Gräber",
+   "meaning_vi": "lăng mộ",
+   "examples": [
+    {
+     "de": "In der Nähe von Hue kann man die Gräber der Kaiser besichtigen.",
+     "vi": "Gần Huế có thể tham quan lăng mộ các vua."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v11",
+   "lemma": "aufnehmen",
+   "pos": "verb",
+   "praesens_3sg": "nimmt auf",
+   "perfekt": "hat aufgenommen",
+   "separable": true,
+   "meaning_vi": "đưa vào, ghi nhận",
+   "examples": [
+    {
+     "de": "Hoi An wurde 1999 in die Welterbeliste aufgenommen.",
+     "vi": "Hội An được đưa vào danh sách di sản thế giới năm 1999."
+    }
+   ],
+   "forms": [
+    "aufgenommen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v12",
+   "lemma": "stammen",
+   "pos": "verb",
+   "praesens_3sg": "stammt",
+   "perfekt": "hat gestammt",
+   "meaning_vi": "có nguồn gốc từ",
+   "examples": [
+    {
+     "de": "Die Tempel von My Son stammen aus der Zeit der Cham.",
+     "vi": "Các đền tháp Mỹ Sơn có từ thời người Chăm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v13",
+   "lemma": "bewundern",
+   "pos": "verb",
+   "praesens_3sg": "bewundert",
+   "perfekt": "hat bewundert",
+   "meaning_vi": "chiêm ngưỡng, khâm phục",
+   "examples": [
+    {
+     "de": "Hier können Sie die alten Holzhäuser bewundern.",
+     "vi": "Ở đây quý vị có thể chiêm ngưỡng những ngôi nhà gỗ cổ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v14",
+   "lemma": "einzigartig",
+   "pos": "adj",
+   "meaning_vi": "độc nhất vô nhị",
+   "examples": [
+    {
+     "de": "Die Landschaft ist einzigartig.",
+     "vi": "Phong cảnh độc nhất vô nhị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v15",
+   "lemma": "sehenswert",
+   "pos": "adj",
+   "meaning_vi": "đáng xem",
+   "examples": [
+    {
+     "de": "Das Museum ist wirklich sehenswert.",
+     "vi": "Bảo tàng thật sự đáng xem."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u09-v16",
+   "lemma": "beeindruckend",
+   "pos": "adj",
+   "meaning_vi": "ấn tượng",
+   "examples": [
+    {
+     "de": "Die Größe der Höhle ist beeindruckend.",
+     "vi": "Kích thước của hang thật ấn tượng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann eine kurze Führung zu einem Kulturerbe auf Deutsch halten.",
+  "Ich kann Angaben zu Zeit, Grund, Art und Ort im Satz richtig ordnen (TeKaMoLo).",
+  "Ich kann Besucher auf Regeln hinweisen und Fragen zur Geschichte beantworten."
+ ],
+ "grammar": {
+  "id": "de-g-tekamolo",
+  "title": "Satzstellung im Mittelfeld: TeKaMoLo",
+  "title_vi": "Trật tự trạng ngữ giữa câu: TeKaMoLo",
+  "explain": [
+   "Bei einer Führung gibt man oft viele Informationen in einem Satz: wann, warum, wie und wo.",
+   "Im Mittelfeld (zwischen dem Verb an Position 2 und dem Satzende) gilt oft die Reihenfolge TeKaMoLo: temporal (wann?) – kausal (warum?) – modal (wie?) – lokal (wo? wohin?).",
+   "Beispiel: Wir fahren morgen (Te) wegen des Regens (Ka) mit dem Bus (Mo) zur Höhle (Lo).",
+   "Eine Angabe kann auf Position 1 stehen, um sie zu betonen. Dann folgt das Verb: Im Jahr 1999 wurde Hoi An in die Liste aufgenommen.",
+   "TeKaMoLo ist eine Grundregel, keine feste Pflicht. Was neu oder wichtig ist, steht oft weiter hinten."
+  ],
+  "explain_vi": [
+   "Khi thuyết minh, một câu hay chứa nhiều thông tin: khi nào, vì sao, bằng cách nào, ở đâu.",
+   "Ở giữa câu (giữa động từ vị trí 2 và cuối câu), trật tự thường là TeKaMoLo: thời gian (khi nào?) – lý do (vì sao?) – cách thức (thế nào?) – nơi chốn (ở đâu? đi đâu?).",
+   "Ví dụ: Wir fahren morgen (thời gian) wegen des Regens (lý do) mit dem Bus (cách thức) zur Höhle (nơi chốn).",
+   "Có thể đưa một thông tin lên vị trí 1 để nhấn mạnh; động từ theo ngay sau: Im Jahr 1999 wurde Hoi An … aufgenommen.",
+   "TeKaMoLo là quy tắc cơ bản, không cứng nhắc. Thông tin mới hoặc quan trọng thường đứng về phía sau."
+  ],
+  "table": {
+   "head": [
+    "Te (wann?)",
+    "Ka (warum?)",
+    "Mo (wie?)",
+    "Lo (wo/wohin?)"
+   ],
+   "rows": [
+    [
+     "morgen",
+     "wegen des Regens",
+     "mit dem Boot",
+     "in die Höhle"
+    ],
+    [
+     "heute Abend",
+     "aus Neugier",
+     "zu Fuß",
+     "durch die Altstadt"
+    ],
+    [
+     "um neun Uhr",
+     "wegen der Hitze",
+     "schnell",
+     "zum Eingang"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt thường nói nơi chốn trước, thời gian sau hoặc đầu câu (\"Chúng ta đi thuyền vào hang ngày mai\"). Tiếng Đức giữa câu xếp thời gian TRƯỚC nơi chốn: Wir fahren morgen mit dem Boot in die Höhle. Lỗi hay gặp: \"Wir fahren in die Höhle morgen\", và khi đưa thời gian lên đầu thì quên đảo động từ (Morgen wir fahren …).",
+  "correct": [
+   "Wir fahren morgen mit dem Boot in die Höhle.",
+   "Die Führung beginnt um neun Uhr am Eingang.",
+   "Im Jahr 1993 wurden die Monumente von Hue Welterbe.",
+   "Wir gehen wegen der Hitze früh in die Altstadt."
+  ],
+  "wrong": [
+   {
+    "text": "Wir fahren in die Höhle morgen.",
+    "fix": "Wir fahren morgen in die Höhle.",
+    "why_vi": "Thời gian trước nơi chốn."
+   },
+   {
+    "text": "Morgen wir besuchen die Gräber.",
+    "fix": "Morgen besuchen wir die Gräber.",
+    "why_vi": "Thời gian ở vị trí 1 → động từ thứ 2."
+   },
+   {
+    "text": "Wir gehen zu Fuß heute durch die Altstadt.",
+    "fix": "Wir gehen heute zu Fuß durch die Altstadt.",
+    "why_vi": "Te trước Mo."
+   },
+   {
+    "text": "Hoi An wurde in die Liste 1999 aufgenommen.",
+    "fix": "Hoi An wurde 1999 in die Liste aufgenommen.",
+    "why_vi": "Thời gian trước nơi chốn/đích."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết minh trên thuyền ở vịnh Hạ Long",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Meine Damen und Herren, willkommen in der Halong-Bucht!",
+    "vi": "Kính chào quý vị, chào mừng đến vịnh Hạ Long!"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Die Bucht wurde 1994 in die Liste des UNESCO-Welterbes aufgenommen.",
+    "vi": "Vịnh được đưa vào danh sách di sản thế giới UNESCO năm 1994."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Wir fahren jetzt langsam mit dem Boot zu einer Höhle. Dort machen wir eine kurze Führung.",
+    "vi": "Bây giờ chúng ta đi thuyền chậm đến một hang động. Ở đó sẽ có buổi tham quan ngắn."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Darf man in der Höhle fotografieren?",
+    "vi": "Trong hang có được chụp ảnh không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Ja, gern. Aber bitte berühren Sie die Steine nicht und bleiben Sie wegen der Sicherheit auf dem Weg.",
+    "vi": "Có ạ. Nhưng xin đừng chạm vào đá và vì an toàn, xin đi đúng lối."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Seit wann ist die Bucht Welterbe?",
+    "options": [
+     "seit 1994",
+     "seit 1999",
+     "seit 2010"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wohin fährt das Boot?",
+    "options": [
+     "zu einer Höhle",
+     "zum Hafen",
+     "zu einem Strand"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was darf man in der Höhle nicht?",
+    "options": [
+     "die Steine berühren",
+     "fotografieren",
+     "sprechen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Di sản thế giới ở Việt Nam",
+  "text": "Welterbe in Vietnam – eine Auswahl\nVietnam hat mehrere Stätten auf der Welterbeliste der UNESCO. 1993 wurden die Monumente von Hue aufgenommen, darunter die Zitadelle und die Gräber der Kaiser. Ein Jahr später folgte die Halong-Bucht mit ihren beeindruckenden Kalkfelsen. 1999 kamen gleich zwei Stätten dazu: die Altstadt von Hoi An mit ihren alten Holzhäusern und die Tempelruinen von My Son, die aus der Zeit der Cham stammen. 2003 wurde der Nationalpark Phong Nha-Ke Bang mit seinen riesigen Höhlen aufgenommen, 2010 die Kaiserliche Zitadelle Thang Long in Hanoi. Für Besucher sind alle diese Orte sehenswert – am besten mit einer guten Führung.",
+  "vi": "Di sản thế giới ở Việt Nam – một số ví dụ\nViệt Nam có nhiều địa điểm trong danh sách di sản thế giới UNESCO. Năm 1993 Quần thể di tích Cố đô Huế được ghi danh, trong đó có kinh thành và lăng các vua. Một năm sau là vịnh Hạ Long với những khối đá vôi ấn tượng. Năm 1999 có thêm cùng lúc hai địa điểm: phố cổ Hội An với những ngôi nhà gỗ cổ và khu đền tháp Mỹ Sơn có từ thời người Chăm. Năm 2003 Vườn quốc gia Phong Nha – Kẻ Bàng với những hang động khổng lồ được ghi danh, năm 2010 là Hoàng thành Thăng Long ở Hà Nội. Với du khách, tất cả những nơi này đều đáng xem – tốt nhất là có hướng dẫn viên giỏi.",
+  "questions": [
+   {
+    "q_vi": "Welche Stätte wurde zuerst aufgenommen?",
+    "options": [
+     "die Monumente von Hue",
+     "die Halong-Bucht",
+     "Hoi An"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was wurde 1999 aufgenommen?",
+    "options": [
+     "Hoi An und My Son",
+     "Phong Nha-Ke Bang",
+     "Thang Long"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wofür ist Phong Nha-Ke Bang bekannt?",
+    "options": [
+     "für riesige Höhlen",
+     "für Holzhäuser",
+     "für Kaisergräber"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Die Führung beginnt um neun Uhr am Eingang.",
+    "vi": "Buổi tham quan bắt đầu lúc chín giờ ở cổng."
+   },
+   {
+    "text": "Wir fahren jetzt mit dem Boot zur Höhle.",
+    "vi": "Bây giờ chúng ta đi thuyền đến hang."
+   },
+   {
+    "text": "Hoi An wurde 1999 in die Welterbeliste aufgenommen.",
+    "vi": "Hội An được ghi danh di sản thế giới năm 1999."
+   },
+   {
+    "text": "Bitte berühren Sie die Steine nicht.",
+    "vi": "Xin đừng chạm vào đá."
+   },
+   {
+    "text": "Die Landschaft ist einzigartig.",
+    "vi": "Phong cảnh độc nhất vô nhị."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Wir fahren morgen zur Höhle.",
+    "vi": "Ngày mai chúng ta đi đến hang."
+   },
+   {
+    "answer": "Die Führung beginnt um neun Uhr.",
+    "vi": "Buổi tham quan bắt đầu lúc chín giờ."
+   },
+   {
+    "answer": "Heute gehen wir zu Fuß.",
+    "vi": "Hôm nay chúng ta đi bộ."
+   },
+   {
+    "answer": "Das Museum ist sehr sehenswert.",
+    "vi": "Bảo tàng rất đáng xem."
+   },
+   {
+    "answer": "Die Tempel stammen aus der Zeit der Cham.",
+    "vi": "Các đền có từ thời người Chăm."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wir fahren ___ mit dem Boot in die Höhle.",
+    "vi": "Ngày mai chúng ta đi thuyền vào hang.",
+    "options": [
+     "morgen",
+     "in die Bucht",
+     "schnell"
+    ],
+    "answer": "morgen",
+    "hint_vi": "Te đứng đầu nhóm: thời gian trước"
+   },
+   {
+    "text": "Im Jahr 1999 ___ Hoi An in die Liste aufgenommen.",
+    "vi": "Năm 1999 Hội An được đưa vào danh sách.",
+    "options": [
+     "wurde",
+     "Hoi An wurde",
+     "ist worden"
+    ],
+    "answer": "wurde",
+    "hint_vi": "Thời gian ở vị trí 1 → động từ thứ 2"
+   },
+   {
+    "text": "Die Halong-Bucht ist seit ___ Welterbe.",
+    "vi": "Vịnh Hạ Long là di sản thế giới từ năm 1994.",
+    "options": [
+     "1994",
+     "1993",
+     "2010"
+    ],
+    "answer": "1994",
+    "hint_vi": "theo bài đọc"
+   },
+   {
+    "text": "Hier können Sie die alten Häuser ___.",
+    "vi": "Ở đây quý vị có thể chiêm ngưỡng nhà cổ.",
+    "options": [
+     "bewundern",
+     "stammen",
+     "aufnehmen"
+    ],
+    "answer": "bewundern",
+    "hint_vi": "chiêm ngưỡng → bewundern"
+   },
+   {
+    "text": "Die Tempel ___ aus der Zeit der Cham.",
+    "vi": "Các đền tháp có từ thời người Chăm.",
+    "options": [
+     "stammen",
+     "bewundern",
+     "nehmen"
+    ],
+    "answer": "stammen",
+    "hint_vi": "có nguồn gốc → stammen aus"
+   },
+   {
+    "text": "Wir gehen heute wegen der Hitze früh ___.",
+    "vi": "Hôm nay vì nóng, chúng ta đi sớm vào phố cổ.",
+    "options": [
+     "in die Altstadt",
+     "morgen",
+     "aus Neugier"
+    ],
+    "answer": "in die Altstadt",
+    "hint_vi": "Lo ở cuối"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Führung beginnt um neun.",
+    "vi": "Buổi tham quan bắt đầu lúc chín giờ."
+   },
+   {
+    "text": "Die Höhle ist beeindruckend.",
+    "vi": "Hang động thật ấn tượng."
+   },
+   {
+    "text": "Das ist ein Welterbe.",
+    "vi": "Đây là di sản thế giới."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Dẫn khách ở Đại Nội Huế",
+   "scene_vi": "Mày dẫn một nhóm khách Đức ở Huế; ông Fischer hỏi nhiều.",
+   "turns": [
+    {
+     "speaker": "Herr Fischer",
+     "text": "Seit wann gehört Hue zum Welterbe?",
+     "vi": "Huế là di sản thế giới từ khi nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Die Monumente von Hue wurden 1993 in die Liste aufgenommen.",
+       "ok": true,
+       "why_vi": "Đúng năm (1993) và đúng trật tự."
+      },
+      {
+       "text": "Die Monumente von Hue wurden 2010 in die Liste aufgenommen.",
+       "ok": false,
+       "why_vi": "Sai năm: 2010 là Hoàng thành Thăng Long."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Und was machen wir heute Nachmittag?",
+     "vi": "Chiều nay chúng ta làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Heute Nachmittag fahren wir mit dem Boot zu den Gräbern der Kaiser.",
+       "ok": true,
+       "why_vi": "Te ở vị trí 1, đảo động từ; Mo trước Lo."
+      },
+      {
+       "text": "Heute Nachmittag wir fahren zu den Gräbern mit dem Boot.",
+       "ok": false,
+       "why_vi": "Thiếu đảo động từ; Mo nên trước Lo."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Darf ich hier fotografieren?",
+     "vi": "Ở đây tôi được chụp ảnh không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Draußen ja, aber in diesem Raum ist Fotografieren leider nicht erlaubt.",
+       "ok": true,
+       "why_vi": "Trả lời rõ quy định, lịch sự."
+      },
+      {
+       "text": "Draußen ja, aber in diesem Raum Fotografieren ist nicht erlaubt.",
+       "ok": false,
+       "why_vi": "\"in diesem Raum\" ở vị trí 1 → động từ ist đứng thứ 2."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Heute",
+     "fahren",
+     "wir",
+     "mit",
+     "dem",
+     "Boot",
+     "aus",
+     "den",
+     "Gräbern."
+    ],
+    "wrong": 6,
+    "fix": "zu",
+    "why_vi": "Đi đến đâu → zu den Gräbern."
+   },
+   {
+    "words": [
+     "Die",
+     "Bucht",
+     "wurde",
+     "1994",
+     "in",
+     "die",
+     "Liste",
+     "aufgenommen",
+     "worden."
+    ],
+    "wrong": 8,
+    "fix": "–",
+    "why_vi": "Passiv Präteritum: wurde … aufgenommen (bỏ worden, gõ –)."
+   },
+   {
+    "words": [
+     "Die",
+     "Tempel",
+     "stammen",
+     "von",
+     "der",
+     "Zeit",
+     "der",
+     "Cham."
+    ],
+    "wrong": 3,
+    "fix": "aus",
+    "why_vi": "stammen aus."
+   },
+   {
+    "words": [
+     "Das",
+     "Museum",
+     "ist",
+     "sehr",
+     "sehenwert."
+    ],
+    "wrong": 4,
+    "fix": "sehenswert.",
+    "why_vi": "Chính tả: sehenswert (có s)."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle die richtige Reihenfolge:",
+    "options": [
+     "Wir fahren morgen mit dem Bus nach Hue.",
+     "Wir fahren nach Hue morgen mit dem Bus.",
+     "Wir fahren mit dem Bus nach Hue morgen."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Heute besuchen wir die Altstadt.",
+     "Heute wir besuchen die Altstadt.",
+     "Heute die Altstadt besuchen wir."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "TeKaMoLo: Was steht vor \"wegen des Regens\"?",
+    "options": [
+     "heute",
+     "mit dem Taxi",
+     "ins Hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wir gehen ___ zu Fuß in die Altstadt.",
+    "options": [
+     "heute Abend",
+     "in den Park",
+     "mit dem Rad"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "1999 kamen gleich zwei Stätten dazu: die Altstadt von Hoi An und die Tempelruinen von My Son.",
+    "q_vi": "Wann wurde My Son aufgenommen?",
+    "options": [
+     "1999",
+     "1994",
+     "2003"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Höhle\" bedeutet:",
+    "options": [
+     "hang động",
+     "vịnh",
+     "phế tích"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"sehenswert\" bedeutet:",
+    "options": [
+     "đáng xem",
+     "độc nhất",
+     "dễ vỡ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"phố cổ\"",
+    "answer": [
+     "die Altstadt"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"buổi tham quan có hướng dẫn\"",
+    "answer": [
+     "die Führung"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Bucht wurde 1994 in die Liste des UNESCO-Welterbes aufgenommen.",
+    "q_vi": "Vịnh được ghi danh năm nào?",
+    "options": [
+     "1994",
+     "1993",
+     "1999"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Bitte berühren Sie die Steine nicht.",
+    "q_vi": "Hướng dẫn viên dặn gì?",
+    "options": [
+     "đừng chạm vào đá",
+     "đừng chụp ảnh",
+     "đừng nói to"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "2010 wurde die Kaiserliche Zitadelle Thang Long in Hanoi aufgenommen.",
+    "q_vi": "Wo liegt Thang Long?",
+    "options": [
+     "in Hanoi",
+     "in Hue"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

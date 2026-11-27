@@ -1,0 +1,920 @@
+{
+ "id": "de-b2-u05",
+ "course": "de",
+ "level": "B2",
+ "order": 5,
+ "title": "Vermutungen",
+ "title_vi": "Phỏng đoán",
+ "can_do_vi": [
+  "Tôi nêu được phỏng đoán về hiện tại và quá khứ.",
+  "Tôi dùng động từ khuyết thiếu để nói mức độ chắc chắn (muss, dürfte, könnte).",
+  "Tôi dùng sollen và wollen để thuật lại lời đồn và lời tự nhận."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u05-v01",
+   "lemma": "Vermutung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Vermutungen",
+   "meaning_vi": "sự phỏng đoán",
+   "examples": [
+    {
+     "de": "Das ist nur eine Vermutung.",
+     "vi": "Đó chỉ là phỏng đoán."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v02",
+   "lemma": "Hinweis",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Hinweise",
+   "meaning_vi": "dấu hiệu; lời lưu ý",
+   "examples": [
+    {
+     "de": "Es gibt keinen Hinweis auf einen Diebstahl.",
+     "vi": "Không có dấu hiệu nào của một vụ trộm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v03",
+   "lemma": "Spur",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Spuren",
+   "meaning_vi": "dấu vết",
+   "examples": [
+    {
+     "de": "Von dem Koffer fehlt jede Spur.",
+     "vi": "Chiếc va li biến mất không dấu vết."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v04",
+   "lemma": "Gerücht",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Gerüchte",
+   "meaning_vi": "tin đồn",
+   "examples": [
+    {
+     "de": "Es gibt ein Gerücht, das Hotel soll verkauft werden.",
+     "vi": "Có tin đồn khách sạn sẽ bị bán."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v05",
+   "lemma": "Täter",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Täter",
+   "meaning_vi": "thủ phạm",
+   "examples": [
+    {
+     "de": "Der Täter dürfte das Hotel gut kennen.",
+     "vi": "Thủ phạm có lẽ biết rõ khách sạn."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v06",
+   "lemma": "Erklärung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Erklärungen",
+   "meaning_vi": "lời giải thích",
+   "examples": [
+    {
+     "de": "Dafür muss es eine einfache Erklärung geben.",
+     "vi": "Chắc hẳn phải có lời giải thích đơn giản."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v07",
+   "lemma": "Zweifel",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zweifel",
+   "meaning_vi": "sự nghi ngờ",
+   "examples": [
+    {
+     "de": "Daran gibt es keinen Zweifel.",
+     "vi": "Về điều đó không còn nghi ngờ gì."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v08",
+   "lemma": "Zeitpunkt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zeitpunkte",
+   "meaning_vi": "thời điểm",
+   "examples": [
+    {
+     "de": "Zu diesem Zeitpunkt muss er schon im Zug gewesen sein.",
+     "vi": "Vào thời điểm đó chắc anh ấy đã ở trên tàu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v09",
+   "lemma": "vermissen",
+   "pos": "verb",
+   "praesens_3sg": "vermisst",
+   "perfekt": "hat vermisst",
+   "meaning_vi": "thấy thiếu, tìm không thấy; nhớ",
+   "examples": [
+    {
+     "de": "Seit gestern wird ein Gast vermisst.",
+     "vi": "Từ hôm qua có một vị khách mất tích."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v10",
+   "lemma": "verschwinden",
+   "pos": "verb",
+   "praesens_3sg": "verschwindet",
+   "perfekt": "ist verschwunden",
+   "meaning_vi": "biến mất",
+   "examples": [
+    {
+     "de": "Mein Schlüssel ist verschwunden.",
+     "vi": "Chìa khóa của tôi biến mất rồi."
+    }
+   ],
+   "forms": [
+    "verschwunden"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v11",
+   "lemma": "schätzen",
+   "pos": "verb",
+   "praesens_3sg": "schätzt",
+   "perfekt": "hat geschätzt",
+   "meaning_vi": "ước đoán; quý trọng",
+   "examples": [
+    {
+     "de": "Ich schätze, dass er den Bus verpasst hat.",
+     "vi": "Tôi đoán là anh ấy lỡ xe buýt."
+    }
+   ],
+   "forms": [
+    "schätze"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v12",
+   "lemma": "bezweifeln",
+   "pos": "verb",
+   "praesens_3sg": "bezweifelt",
+   "perfekt": "hat bezweifelt",
+   "meaning_vi": "nghi ngờ (điều gì)",
+   "examples": [
+    {
+     "de": "Ich bezweifle, dass diese Aussage stimmt.",
+     "vi": "Tôi nghi ngờ lời khai này là đúng."
+    }
+   ],
+   "forms": [
+    "bezweifle"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v13",
+   "lemma": "verwechseln",
+   "pos": "verb",
+   "praesens_3sg": "verwechselt",
+   "perfekt": "hat verwechselt",
+   "meaning_vi": "nhầm lẫn",
+   "examples": [
+    {
+     "de": "Er könnte die Koffer verwechselt haben.",
+     "vi": "Có thể anh ấy đã nhầm va li."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v14",
+   "lemma": "offensichtlich",
+   "pos": "adj",
+   "meaning_vi": "rõ ràng, hiển nhiên",
+   "examples": [
+    {
+     "de": "Offensichtlich hat jemand die Tür offen gelassen.",
+     "vi": "Rõ ràng là ai đó đã để cửa mở."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v15",
+   "lemma": "eindeutig",
+   "pos": "adj",
+   "meaning_vi": "rõ ràng, không thể nhầm",
+   "examples": [
+    {
+     "de": "Die Spuren sind eindeutig.",
+     "vi": "Các dấu vết rất rõ ràng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u05-v16",
+   "lemma": "möglicherweise",
+   "pos": "adv",
+   "meaning_vi": "có thể là",
+   "examples": [
+    {
+     "de": "Möglicherweise hat er sich verlaufen.",
+     "vi": "Có thể là anh ấy bị lạc đường."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Vermutungen über Gegenwart und Vergangenheit äußern.",
+  "Ich kann mit Modalverben ausdrücken, wie sicher ich bin (muss, dürfte, könnte).",
+  "Ich kann mit sollen und wollen fremde und eigene Behauptungen wiedergeben."
+ ],
+ "grammar": {
+  "id": "de-g-modalverben-subjektiv",
+  "title": "Modalverben für Vermutungen",
+  "title_vi": "Động từ khuyết thiếu chỉ phỏng đoán (nghĩa chủ quan)",
+  "explain": [
+   "Modalverben zeigen nicht nur Pflicht oder Erlaubnis, sondern auch, wie sicher der Sprecher ist.",
+   "Sicherheit von hoch nach niedrig: muss (fast sicher) – müsste (sehr wahrscheinlich, logisch) – dürfte (wahrscheinlich) – kann / könnte (möglich). Negativ fast sicher: kann nicht.",
+   "Vermutung über die Vergangenheit: Modalverb + Partizip II + haben/sein. Er muss den Bus verpasst haben. Sie dürfte schon angekommen sein.",
+   "sollen = Man sagt das, ich weiß es nicht sicher: Das Hotel soll sehr gut sein. (= Die Leute sagen, das Hotel ist sehr gut.)",
+   "wollen = Die Person behauptet das über sich selbst: Er will den Täter gesehen haben. (= Er sagt, er hat den Täter gesehen. Ich glaube es vielleicht nicht.)"
+  ],
+  "explain_vi": [
+   "Động từ khuyết thiếu không chỉ nói nghĩa vụ hay sự cho phép, mà còn cho thấy người nói chắc chắn đến đâu.",
+   "Từ chắc nhất đến ít chắc nhất: muss (gần như chắc) – müsste (rất có thể, theo lý) – dürfte (có lẽ) – kann / könnte (có thể). Phủ định gần chắc: kann nicht (không thể nào).",
+   "Đoán về quá khứ: modal + Partizip II + haben/sein. Er muss den Bus verpasst haben (chắc chắn anh ấy đã lỡ xe buýt).",
+   "sollen = người ta nói vậy, tôi không chắc: Das Hotel soll sehr gut sein (nghe nói khách sạn rất tốt).",
+   "wollen = chính người đó tự nhận: Er will den Täter gesehen haben (anh ta tự nhận đã thấy thủ phạm – người nói có thể không tin)."
+  ],
+  "table": {
+   "head": [
+    "Modalverb",
+    "Sicherheit",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "muss",
+     "~ 90 %",
+     "Er muss krank sein."
+    ],
+    [
+     "müsste",
+     "~ 80 %",
+     "Der Bus müsste gleich kommen."
+    ],
+    [
+     "dürfte",
+     "~ 75 %",
+     "Das dürfte 20 Euro kosten."
+    ],
+    [
+     "kann / könnte",
+     "~ 50 %",
+     "Sie könnte im Café sein."
+    ],
+    [
+     "kann nicht",
+     "~ 90 % nein",
+     "Das kann nicht stimmen."
+    ],
+    [
+     "soll / will",
+     "fremde / eigene Behauptung",
+     "Er soll reich sein. / Er will reich sein."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"chắc chắn\", \"chắc là\", \"có lẽ\", \"có thể\", \"nghe nói\", \"anh ta tự nhận là\". Tiếng Đức gói hết vào động từ khuyết thiếu. Bẫy lớn: \"Er soll reich sein\" KHÔNG phải \"anh ta nên giàu\" mà là \"nghe nói anh ta giàu\"; \"Er will es gesehen haben\" là \"anh ta khẳng định đã thấy\". Lỗi hay gặp: đoán quá khứ mà quên haben/sein ở cuối (Er muss den Bus verpasst).",
+  "correct": [
+   "Er muss den Bus verpasst haben.",
+   "Das dürfte etwa zwanzig Euro kosten.",
+   "Das Restaurant soll sehr gut sein.",
+   "Sie will den Täter gesehen haben."
+  ],
+  "wrong": [
+   {
+    "text": "Er muss den Bus verpasst.",
+    "fix": "Er muss den Bus verpasst haben.",
+    "why_vi": "Đoán quá khứ: Partizip II + haben."
+   },
+   {
+    "text": "Sie dürfte schon angekommen haben.",
+    "fix": "Sie dürfte schon angekommen sein.",
+    "why_vi": "ankommen đi với sein."
+   },
+   {
+    "text": "Das muss nicht stimmen. (= unmöglich)",
+    "fix": "Das kann nicht stimmen.",
+    "why_vi": "\"không thể nào\" → kann nicht; muss nicht = không nhất thiết."
+   },
+   {
+    "text": "Ich will, das Hotel ist gut. (= Man sagt das.)",
+    "fix": "Das Hotel soll gut sein.",
+    "why_vi": "Nghe người khác nói → sollen."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Vali thất lạc",
+  "lines": [
+   {
+    "speaker": "Gast",
+    "text": "Mein Koffer ist nicht im Zimmer! Er muss gestohlen worden sein.",
+    "vi": "Va li của tôi không có trong phòng! Chắc chắn nó bị trộm rồi."
+   },
+   {
+    "speaker": "Rezeptionist",
+    "text": "Moment, es gibt keinen Hinweis auf einen Diebstahl. Die Tür war geschlossen.",
+    "vi": "Khoan đã, không có dấu hiệu nào của vụ trộm. Cửa vẫn đóng."
+   },
+   {
+    "speaker": "Rezeptionist",
+    "text": "Heute sind zwei Gruppen angekommen. Der Fahrer könnte die Koffer verwechselt haben.",
+    "vi": "Hôm nay có hai đoàn đến. Có thể tài xế đã nhầm va li."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Die andere Gruppe soll in einem Hotel am Strand wohnen.",
+    "vi": "Nghe nói đoàn kia ở một khách sạn ven biển."
+   },
+   {
+    "speaker": "Rezeptionist",
+    "text": "Dann dürfte Ihr Koffer dort sein. Ich rufe sofort an.",
+    "vi": "Vậy có lẽ va li của ông ở đó. Tôi gọi ngay."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was glaubt der Gast zuerst?",
+    "options": [
+     "Der Koffer wurde gestohlen.",
+     "Der Koffer ist im Bus.",
+     "Er hat den Koffer vergessen."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was könnte der Fahrer gemacht haben?",
+    "options": [
+     "die Koffer verwechselt",
+     "den Koffer gestohlen",
+     "den Koffer repariert"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo dürfte der Koffer sein?",
+    "options": [
+     "in einem Hotel am Strand",
+     "am Flughafen",
+     "im Restaurant"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bí ẩn ở khách sạn (truyện ngắn tự viết)",
+  "text": "Seit gestern Abend wird im Hotel Lotus ein Gemälde vermisst. Das Bild soll sehr wertvoll sein. Die Polizei nimmt an, dass der Täter das Hotel gut kennt, denn die Alarmanlage war ausgeschaltet. Ein Gast will um Mitternacht einen Mann mit einem großen Paket gesehen haben. Der Nachtportier zweifelt aber an dieser Aussage: Zu diesem Zeitpunkt könne niemand das Hotel verlassen haben, sagt er, weil er die ganze Zeit an der Tür war. Offensichtlich muss das Bild also noch im Hotel sein.",
+  "vi": "Từ tối qua, khách sạn Lotus mất một bức tranh. Nghe nói bức tranh rất quý. Cảnh sát cho rằng thủ phạm biết rõ khách sạn, vì hệ thống báo động đã bị tắt. Một vị khách tự nhận đã thấy một người đàn ông ôm gói hàng lớn lúc nửa đêm. Nhưng người gác đêm nghi ngờ lời khai này: anh nói vào thời điểm đó không ai có thể rời khách sạn, vì anh đứng ở cửa suốt. Vậy rõ ràng bức tranh hẳn vẫn còn trong khách sạn.",
+  "questions": [
+   {
+    "q_vi": "Was bedeutet \"Das Bild soll sehr wertvoll sein\"?",
+    "options": [
+     "Man sagt, das Bild ist wertvoll.",
+     "Das Bild muss wertvoll werden.",
+     "Der Autor weiß sicher, es ist wertvoll."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum glaubt die Polizei, dass der Täter das Hotel kennt?",
+    "options": [
+     "Die Alarmanlage war ausgeschaltet.",
+     "Ein Gast hat ihn erkannt.",
+     "Er hat einen Schlüssel verloren."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum zweifelt der Nachtportier an der Aussage?",
+    "options": [
+     "Er war die ganze Zeit an der Tür.",
+     "Er hat geschlafen.",
+     "Er kennt den Gast nicht."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Er muss den Bus verpasst haben.",
+    "vi": "Chắc chắn anh ấy đã lỡ xe buýt."
+   },
+   {
+    "text": "Das dürfte etwa zwanzig Euro kosten.",
+    "vi": "Cái đó có lẽ khoảng hai mươi euro."
+   },
+   {
+    "text": "Das Restaurant soll sehr gut sein.",
+    "vi": "Nghe nói nhà hàng rất ngon."
+   },
+   {
+    "text": "Das kann nicht stimmen.",
+    "vi": "Không thể nào đúng được."
+   },
+   {
+    "text": "Dafür muss es eine einfache Erklärung geben.",
+    "vi": "Chắc hẳn phải có lời giải thích đơn giản."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Sie muss krank sein.",
+    "vi": "Chắc chắn cô ấy ốm."
+   },
+   {
+    "answer": "Das Hotel soll sehr teuer sein.",
+    "vi": "Nghe nói khách sạn rất đắt."
+   },
+   {
+    "answer": "Er könnte im Café sein.",
+    "vi": "Có thể anh ấy ở quán cà phê."
+   },
+   {
+    "answer": "Das ist nur eine Vermutung.",
+    "vi": "Đó chỉ là phỏng đoán."
+   },
+   {
+    "answer": "Mein Schlüssel ist verschwunden.",
+    "vi": "Chìa khóa của tôi biến mất."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Er antwortet nicht. Er ___ noch schlafen. (fast sicher)",
+    "vi": "Anh ấy không trả lời. Chắc chắn anh ấy vẫn ngủ.",
+    "options": [
+     "muss",
+     "soll",
+     "will"
+    ],
+    "answer": "muss",
+    "hint_vi": "gần như chắc → muss"
+   },
+   {
+    "text": "Das Museum ___ sehr interessant sein. (Man sagt das.)",
+    "vi": "Nghe nói bảo tàng rất hay.",
+    "options": [
+     "soll",
+     "will",
+     "muss"
+    ],
+    "answer": "soll",
+    "hint_vi": "nghe người khác nói → soll"
+   },
+   {
+    "text": "Er ___ den Präsidenten getroffen haben. (Er behauptet das.)",
+    "vi": "Anh ta tự nhận đã gặp tổng thống.",
+    "options": [
+     "will",
+     "soll",
+     "dürfte"
+    ],
+    "answer": "will",
+    "hint_vi": "tự nhận về bản thân → will"
+   },
+   {
+    "text": "Sie dürfte schon angekommen ___.",
+    "vi": "Có lẽ cô ấy đã đến rồi.",
+    "options": [
+     "sein",
+     "haben",
+     "werden"
+    ],
+    "answer": "sein",
+    "hint_vi": "ankommen → sein"
+   },
+   {
+    "text": "Das ___ nicht stimmen. Er war doch in Hanoi!",
+    "vi": "Không thể nào đúng. Anh ấy ở Hà Nội mà!",
+    "options": [
+     "kann",
+     "muss",
+     "soll"
+    ],
+    "answer": "kann",
+    "hint_vi": "không thể nào → kann nicht"
+   },
+   {
+    "text": "Von dem Täter fehlt jede ___.",
+    "vi": "Thủ phạm biến mất không dấu vết.",
+    "options": [
+     "Spur",
+     "Zweifel",
+     "Vermutung"
+    ],
+    "answer": "Spur",
+    "hint_vi": "dấu vết → die Spur"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Er muss krank sein.",
+    "vi": "Chắc chắn anh ấy ốm."
+   },
+   {
+    "text": "Das kann nicht stimmen.",
+    "vi": "Không thể nào đúng."
+   },
+   {
+    "text": "Das ist nur ein Gerücht.",
+    "vi": "Đó chỉ là tin đồn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách đến muộn",
+   "scene_vi": "Cả đoàn chờ ông Lang ở sảnh; bà Lang hỏi mày (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Lang",
+     "text": "Mein Mann ist seit einer Stunde weg. Wo kann er nur sein?",
+     "vi": "Chồng tôi đi một tiếng rồi. Ông ấy có thể ở đâu được nhỉ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Er könnte noch auf dem Markt sein. Dort verliert man leicht die Zeit.",
+       "ok": true,
+       "why_vi": "Không chắc → könnte."
+      },
+      {
+       "text": "Er will noch auf dem Markt sein.",
+       "ok": false,
+       "why_vi": "wollen = tự nhận, sai nghĩa ở đây."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lang",
+     "text": "Aber er hat kein Handy dabei. Vielleicht hat er sich verlaufen!",
+     "vi": "Nhưng ông ấy không mang điện thoại. Có khi ông ấy lạc mất!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das glaube ich nicht. Der Markt ist sehr klein, er dürfte den Weg schnell finden.",
+       "ok": true,
+       "why_vi": "Có lẽ → dürfte + nguyên mẫu."
+      },
+      {
+       "text": "Das glaube ich nicht. Er dürfte den Weg gefunden.",
+       "ok": false,
+       "why_vi": "Đoán quá khứ cần haben: gefunden haben."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lang",
+     "text": "Oh, da kommt er! Mit drei Taschen!",
+     "vi": "Ồ, ông ấy đến rồi! Với ba cái túi!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Er muss viele Souvenirs gekauft haben!",
+       "ok": true,
+       "why_vi": "Có bằng chứng → muss … gekauft haben."
+      },
+      {
+       "text": "Er soll viele Souvenirs gekauft haben!",
+       "ok": false,
+       "why_vi": "Mình tự thấy, không phải nghe nói → muss."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Er",
+     "muss",
+     "den",
+     "Zug",
+     "verpassen",
+     "haben."
+    ],
+    "wrong": 4,
+    "fix": "verpasst",
+    "why_vi": "Đoán quá khứ: Partizip II + haben."
+   },
+   {
+    "words": [
+     "Sie",
+     "dürfte",
+     "schon",
+     "angekommen",
+     "haben."
+    ],
+    "wrong": 4,
+    "fix": "sein.",
+    "why_vi": "ankommen → sein."
+   },
+   {
+    "words": [
+     "Das",
+     "Hotel",
+     "will",
+     "sehr",
+     "gut",
+     "sein.",
+     "(Man",
+     "sagt",
+     "das.)"
+    ],
+    "wrong": 2,
+    "fix": "soll",
+    "why_vi": "Người ta nói → soll."
+   },
+   {
+    "words": [
+     "Das",
+     "muss",
+     "nicht",
+     "stimmen.",
+     "Er",
+     "war",
+     "doch",
+     "hier!"
+    ],
+    "wrong": 1,
+    "fix": "kann",
+    "why_vi": "Không thể nào → kann nicht."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Er soll reich sein.\" bedeutet:",
+    "options": [
+     "Man sagt, er ist reich.",
+     "Er muss reich werden.",
+     "Er sagt, er ist reich."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Sie will ihn gesehen haben.\" bedeutet:",
+    "options": [
+     "Sie behauptet, sie hat ihn gesehen.",
+     "Sie möchte ihn sehen.",
+     "Man sagt, sie hat ihn gesehen."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er ist nicht da. Er ___ den Bus verpasst haben.",
+    "options": [
+     "muss",
+     "will",
+     "soll"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Sie dürfte schon gegangen sein.",
+     "Sie dürfte schon gegangen haben.",
+     "Sie dürfte schon gehen haben."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Am unsichersten ist:",
+    "options": [
+     "Er könnte krank sein.",
+     "Er muss krank sein.",
+     "Er dürfte krank sein."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Gerücht\" bedeutet:",
+    "options": [
+     "tin đồn",
+     "dấu vết",
+     "thủ phạm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"verwechseln\" bedeutet:",
+    "options": [
+     "nhầm lẫn",
+     "biến mất",
+     "nghi ngờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sự phỏng đoán\"",
+    "answer": [
+     "die Vermutung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Modalverb für \"Man sagt das.\" (er …)",
+    "answer": [
+     "soll",
+     "er soll"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Der Fahrer könnte die Koffer verwechselt haben.",
+    "q_vi": "Tài xế có thể đã làm gì?",
+    "options": [
+     "nhầm va li",
+     "làm mất va li",
+     "lấy trộm va li"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Dann dürfte Ihr Koffer dort sein.",
+    "q_vi": "Lễ tân nghĩ thế nào?",
+    "options": [
+     "có lẽ va li ở đó",
+     "chắc chắn va li bị mất",
+     "va li ở sân bay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ein Gast will um Mitternacht einen Mann mit einem großen Paket gesehen haben.",
+    "q_vi": "Ist es sicher, dass der Gast den Mann gesehen hat?",
+    "options": [
+     "Nein, das behauptet der Gast.",
+     "Ja, das ist sicher."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

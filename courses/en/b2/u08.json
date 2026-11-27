@@ -1,0 +1,978 @@
+{
+ "id": "en-b2-u08",
+ "course": "en",
+ "level": "B2",
+ "order": 8,
+ "title": "Should have…",
+ "title_vi": "Lẽ ra nên…",
+ "can_do_vi": [
+  "Tôi phê bình hành động trong quá khứ và nói về lỗi lầm một cách lịch sự.",
+  "Tôi dùng should have, must have, might have, can't have và needn't have.",
+  "Tôi phỏng đoán được điều đã xảy ra trong quá khứ."
+ ],
+ "vocab": [
+  {
+   "id": "en-b2-u08-v01",
+   "lemma": "blame",
+   "pos": "verb",
+   "s3": "blames",
+   "past": "blamed",
+   "meaning_vi": "đổ lỗi",
+   "examples": [
+    {
+     "en": "Don't blame yourself. It wasn't your fault.",
+     "vi": "Đừng tự trách. Đó không phải lỗi của bạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bleɪm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v02",
+   "lemma": "deserve",
+   "pos": "verb",
+   "s3": "deserves",
+   "past": "deserved",
+   "meaning_vi": "xứng đáng",
+   "examples": [
+    {
+     "en": "You deserved to win.",
+     "vi": "Bạn xứng đáng thắng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dɪˈzɝv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v03",
+   "lemma": "forgive",
+   "pos": "verb",
+   "s3": "forgives",
+   "past": "forgave",
+   "irregular": true,
+   "meaning_vi": "tha thứ",
+   "examples": [
+    {
+     "en": "Please forgive me. I shouldn't have said that.",
+     "vi": "Xin tha lỗi cho tôi. Lẽ ra tôi không nên nói vậy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɚˈɡɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v04",
+   "lemma": "charge",
+   "pos": "verb",
+   "s3": "charges",
+   "past": "charged",
+   "meaning_vi": "tính tiền",
+   "examples": [
+    {
+     "en": "The taxi driver must have charged us too much.",
+     "vi": "Chắc tài xế taxi đã tính quá tiền chúng tôi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtʃɑrdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v05",
+   "lemma": "deny",
+   "pos": "verb",
+   "s3": "denies",
+   "past": "denied",
+   "meaning_vi": "phủ nhận",
+   "examples": [
+    {
+     "en": "He denied it, but he must have taken the last cake.",
+     "vi": "Anh ấy chối, nhưng chắc chắn đã lấy miếng bánh cuối."
+    }
+   ],
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "ipa": {
+    "us": "/dəˈnaɪ/"
+   }
+  },
+  {
+   "id": "en-b2-u08-v06",
+   "lemma": "excuse",
+   "pos": "noun",
+   "article": "an",
+   "plural": "excuses",
+   "plural_sound": "iz",
+   "meaning_vi": "lời bào chữa",
+   "examples": [
+    {
+     "en": "There's no excuse for being so rude.",
+     "vi": "Không có lý do gì để thô lỗ như vậy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪksˈkjuz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v07",
+   "lemma": "argument",
+   "pos": "noun",
+   "article": "an",
+   "plural": "arguments",
+   "plural_sound": "s",
+   "meaning_vi": "cuộc cãi vã; lập luận",
+   "examples": [
+    {
+     "en": "We had an argument about money.",
+     "vi": "Chúng tôi cãi nhau về tiền."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑrɡjʊmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v08",
+   "lemma": "misunderstanding",
+   "pos": "noun",
+   "article": "a",
+   "plural": "misunderstandings",
+   "plural_sound": "z",
+   "meaning_vi": "sự hiểu lầm",
+   "examples": [
+    {
+     "en": "It must have been a misunderstanding.",
+     "vi": "Chắc đó là hiểu lầm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌmɪsʌndɚˈstændɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v09",
+   "lemma": "fault",
+   "pos": "noun",
+   "article": "a",
+   "plural": "faults",
+   "plural_sound": "s",
+   "meaning_vi": "lỗi (trách nhiệm)",
+   "examples": [
+    {
+     "en": "It's my fault. I should have checked the date.",
+     "vi": "Lỗi của tôi. Lẽ ra tôi nên kiểm tra ngày."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɔlt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v10",
+   "lemma": "careless",
+   "pos": "adj",
+   "meaning_vi": "cẩu thả",
+   "examples": [
+    {
+     "en": "It was careless of me to leave my bag there.",
+     "vi": "Tôi thật cẩu thả khi để túi ở đó."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kɛrləs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v11",
+   "lemma": "guilty",
+   "pos": "adj",
+   "meaning_vi": "có lỗi, áy náy",
+   "examples": [
+    {
+     "en": "I feel guilty that I didn't call her.",
+     "vi": "Tôi áy náy vì đã không gọi cho cô ấy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɡɪlti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v12",
+   "lemma": "embarrassed",
+   "pos": "adj",
+   "meaning_vi": "xấu hổ, ngượng",
+   "examples": [
+    {
+     "en": "I was so embarrassed when I called him by the wrong name.",
+     "vi": "Tôi xấu hổ lắm khi gọi nhầm tên anh ấy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪmˈbɛrəst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v13",
+   "lemma": "obvious",
+   "pos": "adj",
+   "meaning_vi": "hiển nhiên",
+   "examples": [
+    {
+     "en": "It's obvious that he didn't read the email.",
+     "vi": "Rõ ràng anh ấy không đọc email."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑbviəs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v14",
+   "lemma": "unnecessary",
+   "pos": "adj",
+   "meaning_vi": "không cần thiết",
+   "examples": [
+    {
+     "en": "Bringing three jackets was unnecessary.",
+     "vi": "Mang ba cái áo khoác là không cần thiết."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʌnˈnɛsəˌsɛri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v15",
+   "lemma": "confused",
+   "pos": "adj",
+   "meaning_vi": "bối rối",
+   "examples": [
+    {
+     "en": "The guests looked confused, so I explained again.",
+     "vi": "Khách trông bối rối nên tôi giải thích lại."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kənˈfjuzd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-b2-u08-v16",
+   "lemma": "honestly",
+   "pos": "adv",
+   "meaning_vi": "thật lòng mà nói",
+   "examples": [
+    {
+     "en": "Honestly, you needn't have bought me a present.",
+     "vi": "Thật lòng, bạn không cần mua quà cho tôi đâu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑnəstli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can criticize past actions and talk about mistakes politely.",
+  "I can use should have, must have, might have, can't have and needn't have.",
+  "I can make guesses about what happened in the past."
+ ],
+ "grammar": {
+  "id": "en-g-past-modals",
+  "title": "Past modals: should have, must have, might have…",
+  "title_vi": "Động từ khuyết thiếu quá khứ",
+  "explain": [
+   "Modal + have + past participle talks about the past.",
+   "Criticism or regret: should have / shouldn't have / ought to have. You should have told me. (You didn't.) I shouldn't have eaten so much. (I did.)",
+   "Deduction (guessing): must have = I'm almost sure it happened. He must have missed the bus. might / may / could have = it's possible. She might have forgotten. can't / couldn't have = I'm almost sure it didn't happen. He can't have seen us; it was dark.",
+   "Unnecessary actions: needn't have + V3 = you did it, but it wasn't necessary: You needn't have cooked; we already ate. didn't need to + base = it wasn't necessary (we often don't know if it was done): I didn't need to wait.",
+   "could have = possible in the past but didn't happen: You could have been hurt!"
+  ],
+  "explain_vi": [
+   "Modal + have + V3 nói về quá khứ.",
+   "Phê bình, hối tiếc: should have / shouldn't have. You should have told me (lẽ ra bạn nên nói với tôi – nhưng không nói). I shouldn't have eaten so much (lẽ ra không nên ăn nhiều thế – nhưng đã ăn).",
+   "Phỏng đoán: must have = chắc chắn đã. might / may / could have = có thể đã. can't / couldn't have = không thể nào đã. He can't have seen us; it was dark.",
+   "Việc không cần thiết: needn't have + V3 = đã làm nhưng không cần: You needn't have cooked. didn't need to + V = không cần (thường không rõ có làm hay không).",
+   "could have = có thể đã xảy ra nhưng không xảy ra: You could have been hurt! (bạn suýt bị thương đấy!)"
+  ],
+  "table": {
+   "head": [
+    "modal + have + V3",
+    "meaning",
+    "example"
+   ],
+   "rows": [
+    [
+     "should have",
+     "lẽ ra nên (nhưng không)",
+     "I should have studied."
+    ],
+    [
+     "shouldn't have",
+     "lẽ ra không nên (nhưng đã)",
+     "You shouldn't have shouted."
+    ],
+    [
+     "must have",
+     "chắc chắn đã",
+     "They must have left."
+    ],
+    [
+     "might / could have",
+     "có thể đã",
+     "He might have got lost."
+    ],
+    [
+     "can't have",
+     "không thể nào đã",
+     "She can't have said that."
+    ],
+    [
+     "needn't have",
+     "đã làm nhưng không cần",
+     "You needn't have paid."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"lẽ ra nên\", \"chắc là đã\", \"có lẽ đã\", \"không thể nào đã\". Tiếng Anh luôn là modal + have + V3. Lỗi hay gặp: \"should had\" / \"must has\" (luôn là have), \"should have went\" (đúng: gone), và dùng mustn't have để nói \"chắc chắn không\" (đúng: can't have). Khi nói nhanh, should have nghe như \"should've\".",
+  "correct": [
+   "You should have told me earlier.",
+   "He must have missed the bus.",
+   "She can't have seen us. It was too dark.",
+   "You needn't have brought a gift."
+  ],
+  "wrong": [
+   {
+    "text": "You should had told me.",
+    "fix": "You should have told me.",
+    "why_vi": "Sau modal luôn là have."
+   },
+   {
+    "text": "He must have went home.",
+    "fix": "He must have gone home.",
+    "why_vi": "have + V3 (gone)."
+   },
+   {
+    "text": "She mustn't have seen us.",
+    "fix": "She can't have seen us.",
+    "why_vi": "Chắc chắn không → can't have."
+   },
+   {
+    "text": "I should have not eaten so much.",
+    "fix": "I shouldn't have eaten so much.",
+    "why_vi": "not đặt sau should."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách bị tính quá tiền",
+  "lines": [
+   {
+    "speaker": "Guest",
+    "text": "The taxi from the airport cost five hundred thousand dong! Is that normal?",
+    "vi": "Taxi từ sân bay mất năm trăm nghìn đồng! Thế có bình thường không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "No, that's too much. He must have charged you double.",
+    "vi": "Không, thế là quá đắt. Chắc ông ấy tính gấp đôi."
+   },
+   {
+    "speaker": "Guest",
+    "text": "I feel so careless. I should have asked the price first.",
+    "vi": "Tôi thấy mình cẩu thả quá. Lẽ ra tôi nên hỏi giá trước."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Don't blame yourself. You couldn't have known. Next time, you can use the app or call me.",
+    "vi": "Đừng tự trách. Ông không thể biết được. Lần sau ông có thể dùng ứng dụng hoặc gọi tôi."
+   },
+   {
+    "speaker": "Guest",
+    "text": "And I changed a lot of money at the airport. I needn't have done that, right?",
+    "vi": "Tôi còn đổi nhiều tiền ở sân bay. Lẽ ra không cần, đúng không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Right. The rate in town is usually better, but it's not a big problem.",
+    "vi": "Đúng. Tỷ giá trong phố thường tốt hơn, nhưng không phải vấn đề lớn."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What does the guide think happened?",
+    "options": [
+     "The driver charged double.",
+     "The driver got lost.",
+     "The meter was broken."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should the guest have done?",
+    "options": [
+     "asked the price first",
+     "taken a bus",
+     "walked"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What didn't the guest need to do?",
+    "options": [
+     "change a lot of money at the airport",
+     "call the guide",
+     "use the app"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Rút kinh nghiệm sau sự cố",
+  "text": "What went wrong?\nLast week, a group of twelve guests arrived at our hotel, but their rooms weren't ready. The reception staff looked confused: according to their system, the group was coming the next day. There must have been a misunderstanding between the travel agency and the hotel. The agency might have sent the wrong date, or someone at the hotel may have typed it incorrectly. Either way, we should have confirmed the booking by phone two days before. The guests were tired and some were angry, which was understandable. Fortunately, we found rooms for everyone within an hour. We gave each guest a free dinner. Honestly, it was embarrassing, but it taught us an important lesson.",
+  "vi": "Điều gì đã sai?\nTuần trước, một đoàn mười hai khách đến khách sạn nhưng phòng chưa sẵn sàng. Nhân viên lễ tân trông bối rối: theo hệ thống, đoàn đến vào ngày hôm sau. Chắc đã có hiểu lầm giữa công ty du lịch và khách sạn. Có thể công ty gửi sai ngày, hoặc ai đó ở khách sạn đã gõ nhầm. Dù sao, lẽ ra chúng tôi nên xác nhận đặt phòng qua điện thoại trước hai ngày. Khách mệt và vài người giận, điều đó dễ hiểu. May thay, chúng tôi tìm được phòng cho mọi người trong vòng một tiếng. Chúng tôi tặng mỗi khách một bữa tối. Thật lòng mà nói, thật xấu hổ, nhưng đó là bài học quan trọng.",
+  "questions": [
+   {
+    "q_vi": "Why weren't the rooms ready?",
+    "options": [
+     "The system had the wrong date.",
+     "The hotel was full.",
+     "The guests were late."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should the hotel have done?",
+    "options": [
+     "confirmed the booking by phone",
+     "cancelled the booking",
+     "sent the guests away"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did each guest receive?",
+    "options": [
+     "a free dinner",
+     "a refund",
+     "a free night"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "You should have told me earlier.",
+    "vi": "Lẽ ra bạn nên nói với tôi sớm hơn."
+   },
+   {
+    "text": "He must have missed the bus.",
+    "vi": "Chắc anh ấy đã lỡ xe buýt."
+   },
+   {
+    "text": "She can't have seen us.",
+    "vi": "Cô ấy không thể đã thấy chúng ta."
+   },
+   {
+    "text": "You needn't have brought a gift.",
+    "vi": "Bạn không cần mang quà đâu."
+   },
+   {
+    "text": "It's my fault. I'm really sorry.",
+    "vi": "Lỗi của tôi. Tôi thật sự xin lỗi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I should have checked the date.",
+    "vi": "Lẽ ra tôi nên kiểm tra ngày."
+   },
+   {
+    "answer": "They must have left early.",
+    "vi": "Chắc họ đã đi sớm."
+   },
+   {
+    "answer": "He might have overslept.",
+    "vi": "Có thể anh ấy ngủ quên."
+   },
+   {
+    "answer": "It wasn't your fault.",
+    "vi": "Đó không phải lỗi của bạn."
+   },
+   {
+    "answer": "I feel a bit guilty.",
+    "vi": "Tôi hơi áy náy."
+   }
+  ],
+  "gap": [
+   {
+    "text": "You ___ have told me! I would have helped.",
+    "vi": "Lẽ ra bạn nên nói với tôi! Tôi đã giúp rồi.",
+    "options": [
+     "should",
+     "must",
+     "can't"
+    ],
+    "answer": "should",
+    "hint_vi": "phê bình → should have"
+   },
+   {
+    "text": "The ground is wet. It ___ have rained last night.",
+    "vi": "Đất ướt. Chắc đêm qua trời mưa.",
+    "options": [
+     "must",
+     "can't",
+     "needn't"
+    ],
+    "answer": "must",
+    "hint_vi": "chắc chắn → must have"
+   },
+   {
+    "text": "He ___ have stolen it. He was with me all day.",
+    "vi": "Anh ấy không thể nào lấy cắp. Cả ngày anh ấy ở với tôi.",
+    "options": [
+     "can't",
+     "must",
+     "should"
+    ],
+    "answer": "can't",
+    "hint_vi": "chắc chắn không → can't have"
+   },
+   {
+    "text": "You needn't have ___. We had plenty of food.",
+    "vi": "Bạn không cần nấu đâu. Chúng ta có nhiều đồ ăn.",
+    "options": [
+     "cooked",
+     "cook",
+     "cooking"
+    ],
+    "answer": "cooked",
+    "hint_vi": "needn't have + V3"
+   },
+   {
+    "text": "I shouldn't have ___ so much coffee.",
+    "vi": "Lẽ ra tôi không nên uống nhiều cà phê thế.",
+    "options": [
+     "drunk",
+     "drank",
+     "drink"
+    ],
+    "answer": "drunk",
+    "hint_vi": "have + V3: drunk"
+   },
+   {
+    "text": "Don't ___ yourself. Anyone could make that mistake.",
+    "vi": "Đừng tự trách. Ai cũng có thể mắc lỗi đó.",
+    "options": [
+     "blame",
+     "charge",
+     "deserve"
+    ],
+    "answer": "blame",
+    "hint_vi": "đổ lỗi → blame"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "You should have told me.",
+    "vi": "Lẽ ra bạn nên nói với tôi."
+   },
+   {
+    "text": "He must have forgotten.",
+    "vi": "Chắc anh ấy đã quên."
+   },
+   {
+    "text": "It's not your fault.",
+    "vi": "Không phải lỗi của bạn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Xin lỗi khách vì nhầm lẫn",
+   "scene_vi": "Bà Evans đặt phòng đôi nhưng nhận phòng đơn; mày là lễ tân.",
+   "turns": [
+    {
+     "speaker": "Mrs. Evans",
+     "text": "I booked a double room, but this is a single!",
+     "vi": "Tôi đặt phòng đôi mà đây là phòng đơn!"
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm very sorry. There must have been a mistake in our system.",
+       "ok": true,
+       "why_vi": "must have been: phỏng đoán quá khứ."
+      },
+      {
+       "text": "I'm very sorry. There must had been a mistake.",
+       "ok": false,
+       "why_vi": "must have, không phải must had."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Evans",
+     "text": "Didn't anyone check?",
+     "vi": "Không ai kiểm tra à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "You're right. We should have checked it before you arrived.",
+       "ok": true,
+       "why_vi": "Nhận lỗi: should have checked."
+      },
+      {
+       "text": "You're right. We should have check it.",
+       "ok": false,
+       "why_vi": "have + V3: checked."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Evans",
+     "text": "Well, is there a double room now?",
+     "vi": "Vậy giờ có phòng đôi không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, and we'd like to upgrade you to a sea view room at no extra charge.",
+       "ok": true,
+       "why_vi": "Giải pháp và bù đắp lịch sự."
+      },
+      {
+       "text": "Yes, but you should have booked earlier.",
+       "ok": false,
+       "why_vi": "Đổ lỗi cho khách."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "You",
+     "should",
+     "had",
+     "told",
+     "me."
+    ],
+    "wrong": 2,
+    "fix": "have",
+    "why_vi": "Sau modal luôn là have."
+   },
+   {
+    "words": [
+     "He",
+     "must",
+     "have",
+     "went",
+     "home."
+    ],
+    "wrong": 3,
+    "fix": "gone",
+    "why_vi": "have + V3."
+   },
+   {
+    "words": [
+     "She",
+     "mustn't",
+     "have",
+     "seen",
+     "us.",
+     "It",
+     "was",
+     "dark."
+    ],
+    "wrong": 1,
+    "fix": "can't",
+    "why_vi": "Chắc chắn không → can't have."
+   },
+   {
+    "words": [
+     "You",
+     "needn't",
+     "have",
+     "bring",
+     "a",
+     "gift."
+    ],
+    "wrong": 3,
+    "fix": "brought",
+    "why_vi": "needn't have + V3."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "excuse",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "obvious mistake",
+    "answer": "an",
+    "why_vi": "/ɑ/ là nguyên âm"
+   },
+   {
+    "word": "unnecessary trip",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "huge misunderstanding",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   },
+   {
+    "word": "honest apology",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "careless error",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I failed the test. I ___ harder.",
+    "options": [
+     "should have studied",
+     "must have studied",
+     "can't have studied"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The lights are off. They ___ to bed.",
+    "options": [
+     "must have gone",
+     "should have gone",
+     "needn't have gone"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ the email. She doesn't have internet.",
+    "options": [
+     "can't have sent",
+     "must have sent",
+     "should have sent"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "You shouldn't have shouted at him.",
+     "You should have not shout at him.",
+     "You shouldn't had shouted at him."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"You needn't have paid\" nghĩa là:",
+    "options": [
+     "Bạn đã trả nhưng không cần.",
+     "Bạn chưa trả.",
+     "Bạn phải trả."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"guilty\" nghĩa là gì?",
+    "options": [
+     "có lỗi, áy náy",
+     "bối rối",
+     "cẩu thả"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"deny\" nghĩa là gì?",
+    "options": [
+     "phủ nhận",
+     "tha thứ",
+     "đổ lỗi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"sự hiểu lầm\"",
+    "answer": [
+     "misunderstanding",
+     "a misunderstanding"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "He must have ___ (forget).",
+    "answer": [
+     "forgotten"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "He must have charged you double.",
+    "q_vi": "Hướng dẫn viên đoán gì?",
+    "options": [
+     "tài xế tính gấp đôi",
+     "tài xế bị lạc",
+     "đồng hồ hỏng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I should have asked the price first.",
+    "q_vi": "Khách tiếc điều gì?",
+    "options": [
+     "không hỏi giá trước",
+     "đi taxi",
+     "đến muộn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "There must have been a misunderstanding between the travel agency and the hotel.",
+    "q_vi": "Is the writer sure who made the mistake?",
+    "options": [
+     "No.",
+     "Yes, the hotel."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

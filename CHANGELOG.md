@@ -1,5 +1,15 @@
 # Nhật ký thay đổi
 
+## Cấp B2 — 2026-11-28
+- **Đức B2 đủ 14 unit** (Nachrichten → Gesellschaft): Konjunktiv I và lời nói gián tiếp, Konjunktiv II quá khứ, Partizipialattribute, danh từ hóa, các cách thay bị động (sein + zu, sich lassen, -bar) và bị động trạng thái, modal phỏng đoán (muss/dürfte/könnte, soll/will), je … desto / falls / sofern / indem / sodass, Nomen-Verb-Verbindungen, giới từ + Genitiv, TeKaMoLo khi thuyết minh, nguyên mẫu với zu (quá khứ, bị động) trong thư xin việc, nối lập luận, phản bác lịch sự, mô tả số liệu.
+- **Anh B2 đủ 14 unit** (Regrets → Heritage tours): câu điều kiện loại 3 và hỗn hợp, wish / if only / I'd rather / it's time, bị động nâng cao và have something done, đảo ngữ, liên từ đối lập, danh từ hóa, rào đón (hedging), tương lai tiếp diễn và hoàn thành, modal quá khứ, collocation và thành ngữ, câu chẻ, thư khiếu nại trang trọng, lập luận và nhượng bộ, mệnh đề phân từ khi thuyết minh di sản.
+- **Thi thử cuối cấp B2:** Đức theo 4 mô-đun Goethe-Zertifikat B2 (Schreiben: bài diễn đàn + tin nhắn công việc trang trọng; Sprechen: thuyết trình + thảo luận), Anh theo cấu trúc Cambridge B2 First (bài luận 140–190 từ + bài review; Speaking 4 phần, ảnh thay bằng mô tả chữ).
+- **Game mới: Ghép collocation** (Anh, mở từ B2 U9, 20 cặp: make/do/take/pay/have, heavy rain, strong coffee…). Game Dòng thời gian các thì thêm tương lai tiếp diễn và tương lai hoàn thành; game Vị trí động từ thêm câu B2.
+- Huy hiệu Đức B2, Anh B2.
+- Năm UNESCO trong bài (Huế 1993, Hạ Long 1994, Hội An và Mỹ Sơn 1999, Phong Nha – Kẻ Bàng 2003, Thăng Long 2010) đối chiếu danh sách và bài riêng trên Wikipedia; Tràng An bị bỏ vì hai nguồn ghi khác năm. Số liệu thống kê trong bài là số ví dụ tự đặt, có ghi rõ.
+- Từ vựng B2 đối chiếu 2 nguồn: 448/448 (toàn bộ A1–B2: 1858/1858). Thay 11 từ chưa khớp đủ nguồn (annehmen → schätzen, zweifeln → bezweifeln, übernehmen → leisten; despite → spacious, prefer → rate, departure → journey, oversleep → deny, emphasize → stress, genuine → sincere, dissatisfaction → satisfaction, disappointing → terrible). Các từ bị thay vẫn được dùng trong câu, chỉ không thành thẻ ôn.
+- Kiểm thử: 88 test qua; quét tự động 234 màn hình B2 không có lỗi JavaScript.
+
 ## Cấp B1 — 2026-11-28
 - **Đức B1 đủ 15 unit** (Lebenswege → Präsentieren & Diskutieren): Präteritum, Plusquamperfekt, Konjunktiv II, câu quan hệ, Passiv hiện tại và quá khứ, Futur I, Genitiv, liên từ hai phần, zu + Infinitiv / um … zu / damit, obwohl / trotzdem, câu phụ thời gian, n-Deklination và đuôi tính từ đầy đủ, email trang trọng, nêu ý kiến và thuyết trình.
 - **Anh B1 đủ 15 unit** (Life so far → Tour talk): present perfect và past simple, present perfect continuous, câu điều kiện 0/1/2, bị động, câu tường thuật, mệnh đề quan hệ, used to, -ing / to + V, phrasal verbs, modal phỏng đoán, câu hỏi gián tiếp và câu hỏi đuôi, email đặt tour, past perfect, nêu ý kiến.

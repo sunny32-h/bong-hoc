@@ -1,0 +1,903 @@
+{
+ "id": "de-b2-u06",
+ "course": "de",
+ "level": "B2",
+ "order": 6,
+ "title": "Zusammenhänge",
+ "title_vi": "Mối liên hệ",
+ "can_do_vi": [
+  "Tôi diễn đạt chính xác quan hệ nguyên nhân, điều kiện, cách thức và kết quả.",
+  "Tôi dùng đúng je … desto, falls, sofern, indem và sodass.",
+  "Tôi nói được về du lịch bền vững và lý giải đề xuất của mình."
+ ],
+ "vocab": [
+  {
+   "id": "de-b2-u06-v01",
+   "lemma": "Verhalten",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "cách cư xử, hành vi",
+   "examples": [
+    {
+     "de": "Unser Verhalten hat Folgen für die Umwelt.",
+     "vi": "Hành vi của chúng ta có hậu quả với môi trường."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v02",
+   "lemma": "Bedingung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Bedingungen",
+   "meaning_vi": "điều kiện",
+   "examples": [
+    {
+     "de": "Unter einer Bedingung komme ich mit.",
+     "vi": "Tôi đi cùng với một điều kiện."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v03",
+   "lemma": "Zusammenhang",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zusammenhänge",
+   "meaning_vi": "mối liên hệ",
+   "examples": [
+    {
+     "de": "Es gibt einen Zusammenhang zwischen Tourismus und Müll.",
+     "vi": "Có mối liên hệ giữa du lịch và rác thải."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v04",
+   "lemma": "Auswirkung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Auswirkungen",
+   "meaning_vi": "tác động",
+   "examples": [
+    {
+     "de": "Der Massentourismus hat negative Auswirkungen.",
+     "vi": "Du lịch đại trà có tác động tiêu cực."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v05",
+   "lemma": "Verkehrsmittel",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Verkehrsmittel",
+   "meaning_vi": "phương tiện giao thông",
+   "examples": [
+    {
+     "de": "Der Zug ist ein umweltfreundliches Verkehrsmittel.",
+     "vi": "Tàu hỏa là phương tiện thân thiện với môi trường."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v06",
+   "lemma": "Aufwand",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "công sức, chi phí bỏ ra",
+   "examples": [
+    {
+     "de": "Der Aufwand lohnt sich.",
+     "vi": "Công sức bỏ ra là đáng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v07",
+   "lemma": "Rücksicht",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự tôn trọng, để ý đến người khác",
+   "examples": [
+    {
+     "de": "Bitte nehmen Sie Rücksicht auf die Anwohner.",
+     "vi": "Xin hãy để ý đến cư dân xung quanh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v08",
+   "lemma": "verringern",
+   "pos": "verb",
+   "praesens_3sg": "verringert",
+   "perfekt": "hat verringert",
+   "meaning_vi": "giảm bớt",
+   "examples": [
+    {
+     "de": "Man kann den Müll verringern, indem man eine eigene Flasche mitnimmt.",
+     "vi": "Có thể giảm rác bằng cách mang theo chai riêng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v09",
+   "lemma": "berücksichtigen",
+   "pos": "verb",
+   "praesens_3sg": "berücksichtigt",
+   "perfekt": "hat berücksichtigt",
+   "meaning_vi": "tính đến, cân nhắc",
+   "examples": [
+    {
+     "de": "Wir berücksichtigen Ihre Wünsche.",
+     "vi": "Chúng tôi sẽ tính đến mong muốn của quý vị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v10",
+   "lemma": "lohnen",
+   "pos": "verb",
+   "praesens_3sg": "lohnt",
+   "perfekt": "hat gelohnt",
+   "reflexive": true,
+   "meaning_vi": "đáng (sich lohnen)",
+   "examples": [
+    {
+     "de": "Je länger man bleibt, desto mehr lohnt sich die Reise.",
+     "vi": "Ở càng lâu thì chuyến đi càng đáng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v11",
+   "lemma": "falls",
+   "pos": "conj",
+   "meaning_vi": "trong trường hợp, nếu",
+   "examples": [
+    {
+     "de": "Falls es regnet, besuchen wir das Museum.",
+     "vi": "Nếu trời mưa, chúng ta đi bảo tàng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v12",
+   "lemma": "sofern",
+   "pos": "conj",
+   "meaning_vi": "miễn là, với điều kiện",
+   "examples": [
+    {
+     "de": "Sofern das Wetter gut ist, fahren wir mit dem Fahrrad.",
+     "vi": "Miễn là trời đẹp, chúng ta đi xe đạp."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v13",
+   "lemma": "indem",
+   "pos": "conj",
+   "meaning_vi": "bằng cách",
+   "examples": [
+    {
+     "de": "Man spart Geld, indem man früh bucht.",
+     "vi": "Người ta tiết kiệm tiền bằng cách đặt sớm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v14",
+   "lemma": "sinnvoll",
+   "pos": "adj",
+   "meaning_vi": "hợp lý, có ý nghĩa",
+   "examples": [
+    {
+     "de": "Es ist sinnvoll, mit dem Zug zu fahren.",
+     "vi": "Đi tàu là hợp lý."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v15",
+   "lemma": "nachhaltig",
+   "pos": "adj",
+   "meaning_vi": "bền vững",
+   "examples": [
+    {
+     "de": "Wir möchten nachhaltig reisen.",
+     "vi": "Chúng tôi muốn đi du lịch bền vững."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-b2-u06-v16",
+   "lemma": "umweltfreundlich",
+   "pos": "adj",
+   "meaning_vi": "thân thiện với môi trường",
+   "examples": [
+    {
+     "de": "Das Fahrrad ist sehr umweltfreundlich.",
+     "vi": "Xe đạp rất thân thiện với môi trường."
+    }
+   ],
+   "forms": [
+    "umweltfreundliches"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Zusammenhänge zwischen Ursache, Bedingung, Mittel und Folge genau ausdrücken.",
+  "Ich kann je … desto, falls, sofern, indem und sodass richtig verwenden.",
+  "Ich kann über nachhaltiges Reisen sprechen und Vorschläge begründen."
+ ],
+ "grammar": {
+  "id": "de-g-konnektoren-b2",
+  "title": "je … desto, falls, sofern, indem, sodass",
+  "title_vi": "Liên từ nâng cao: je … desto, falls, sofern, indem, sodass",
+  "explain": [
+   "je … desto + Komparativ: Je früher man bucht, desto billiger ist das Ticket. Nach je steht das Verb am Ende, nach desto + Komparativ folgt sofort das Verb.",
+   "falls = wenn (für einen möglichen Fall): Falls es regnet, bleiben wir im Hotel. sofern = nur unter dieser Bedingung: Sofern Zimmer frei sind, bleiben wir zwei Nächte.",
+   "indem beantwortet die Frage Wie? / Wodurch?: Man spart Wasser, indem man das Handtuch nochmal benutzt.",
+   "sodass / so …, dass zeigt eine Folge: Es regnete stark, sodass die Tour ausfiel. Es war so heiß, dass niemand wandern wollte.",
+   "Alle diese Konnektoren leiten Nebensätze ein: Das Verb steht am Ende."
+  ],
+  "explain_vi": [
+   "je … desto + so sánh hơn = càng … càng: Je früher man bucht, desto billiger ist das Ticket. Sau je động từ ở cuối; sau desto + so sánh hơn là động từ ngay.",
+   "falls = nếu (một trường hợp có thể xảy ra): Falls es regnet … sofern = miễn là, chỉ với điều kiện đó: Sofern Zimmer frei sind …",
+   "indem trả lời câu hỏi Bằng cách nào?: Man spart Wasser, indem man das Handtuch nochmal benutzt (tiết kiệm nước bằng cách dùng lại khăn).",
+   "sodass / so …, dass chỉ kết quả: Es regnete stark, sodass die Tour ausfiel (mưa to đến mức tour bị hủy).",
+   "Tất cả đều mở câu phụ: động từ ở cuối."
+  ],
+  "table": {
+   "head": [
+    "Konnektor",
+    "Frage",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "je … desto",
+     "Wie verändert sich etwas?",
+     "Je mehr man übt, desto besser spricht man."
+    ],
+    [
+     "falls",
+     "In welchem Fall?",
+     "Falls der Zug ausfällt, nehmen wir den Bus."
+    ],
+    [
+     "sofern",
+     "Unter welcher Bedingung?",
+     "Sofern Sie Zeit haben, zeige ich Ihnen die Altstadt."
+    ],
+    [
+     "indem",
+     "Wie? Wodurch?",
+     "Man lernt Vokabeln, indem man sie oft wiederholt."
+    ],
+    [
+     "sodass",
+     "Mit welcher Folge?",
+     "Es war laut, sodass ich nicht schlafen konnte."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"càng … càng\", \"nếu/trong trường hợp\", \"miễn là\", \"bằng cách\", \"đến nỗi\". Khác biệt: tiếng Đức đổi trật tự từ. Lỗi hay gặp: \"Je früher man bucht, desto das Ticket ist billiger\" (sau desto + so sánh hơn phải là động từ: desto billiger ist das Ticket), và dùng \"mit\" cho \"bằng cách\" (sai: mit früh buchen → đúng: indem man früh bucht).",
+  "correct": [
+   "Je früher man bucht, desto billiger ist das Ticket.",
+   "Falls es regnet, besuchen wir das Museum.",
+   "Man spart Wasser, indem man das Handtuch nochmal benutzt.",
+   "Es regnete stark, sodass die Bootstour ausfiel."
+  ],
+  "wrong": [
+   {
+    "text": "Je früher man bucht, desto das Ticket ist billiger.",
+    "fix": "Je früher man bucht, desto billiger ist das Ticket.",
+    "why_vi": "desto + so sánh hơn + động từ."
+   },
+   {
+    "text": "Je man früher bucht, …",
+    "fix": "Je früher man bucht, …",
+    "why_vi": "je + so sánh hơn đứng liền nhau."
+   },
+   {
+    "text": "Man spart Geld, indem man bucht früh.",
+    "fix": "Man spart Geld, indem man früh bucht.",
+    "why_vi": "indem → động từ cuối."
+   },
+   {
+    "text": "Es war heiß, sodass wir blieben im Hotel.",
+    "fix": "Es war heiß, sodass wir im Hotel blieben.",
+    "why_vi": "sodass → động từ cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hội thảo du lịch bền vững",
+  "lines": [
+   {
+    "speaker": "Referentin",
+    "text": "Wie können Touristen nachhaltiger reisen? Zum Beispiel, indem sie öfter den Zug statt des Flugzeugs nehmen.",
+    "vi": "Du khách có thể đi bền vững hơn thế nào? Ví dụ, bằng cách đi tàu thay vì máy bay thường xuyên hơn."
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Je länger man an einem Ort bleibt, desto kleiner sind die Auswirkungen pro Tag.",
+    "vi": "Ở một nơi càng lâu thì tác động mỗi ngày càng nhỏ."
+   },
+   {
+    "speaker": "Zuhörer",
+    "text": "Und falls es keinen Zug gibt?",
+    "vi": "Thế nếu không có tàu thì sao?"
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Dann ist ein Bus sinnvoll, sofern die Strecke nicht zu lang ist.",
+    "vi": "Thì đi xe buýt là hợp lý, miễn là quãng đường không quá dài."
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Wichtig ist auch Rücksicht auf die Menschen vor Ort.",
+    "vi": "Điều quan trọng nữa là tôn trọng người dân địa phương."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie kann man nachhaltiger reisen?",
+    "options": [
+     "indem man öfter den Zug nimmt",
+     "indem man mehr fliegt",
+     "indem man kürzer bleibt"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Je länger man bleibt, …",
+    "options": [
+     "desto kleiner sind die Auswirkungen pro Tag",
+     "desto teurer ist die Reise",
+     "desto mehr Müll gibt es"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann ist ein Bus sinnvoll?",
+    "options": [
+     "wenn die Strecke nicht zu lang ist",
+     "immer",
+     "nie"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo du lịch xanh ở Việt Nam",
+  "text": "Grün reisen – fünf Tipps\n1. Je weniger Plastik Sie kaufen, desto weniger Müll entsteht. Nehmen Sie eine eigene Flasche mit.\n2. Falls Sie von Hanoi nach Hue fahren, probieren Sie den Nachtzug. So sparen Sie eine Hotelnacht.\n3. Sie unterstützen die Menschen vor Ort, indem Sie in kleinen Familienrestaurants essen.\n4. In vielen Altstädten ist der Verkehr so dicht, dass das Fahrrad oft das schnellste Verkehrsmittel ist.\n5. Sofern es erlaubt ist, fotografieren Sie Menschen nur, nachdem Sie gefragt haben. Das ist eine Frage der Rücksicht.",
+  "vi": "Du lịch xanh – năm mẹo\n1. Bạn càng mua ít đồ nhựa thì càng ít rác. Hãy mang theo chai riêng.\n2. Nếu bạn đi từ Hà Nội vào Huế, hãy thử tàu đêm. Như vậy bạn tiết kiệm được một đêm khách sạn.\n3. Bạn hỗ trợ người dân địa phương bằng cách ăn ở các quán gia đình nhỏ.\n4. Ở nhiều phố cổ, giao thông đông đến mức xe đạp thường là phương tiện nhanh nhất.\n5. Ở nơi được phép chụp, chỉ chụp ảnh người khác sau khi đã hỏi. Đó là chuyện tôn trọng.",
+  "questions": [
+   {
+    "q_vi": "Wie entsteht weniger Müll?",
+    "options": [
+     "Man kauft weniger Plastik.",
+     "Man fährt mit dem Zug.",
+     "Man isst im Hotel."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum ist der Nachtzug praktisch?",
+    "options": [
+     "Man spart eine Hotelnacht.",
+     "Er ist sehr schnell.",
+     "Er ist kostenlos."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie unterstützt man die Menschen vor Ort?",
+    "options": [
+     "indem man in Familienrestaurants isst",
+     "indem man viele Fotos macht",
+     "indem man Taxi fährt"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Je früher man bucht, desto billiger ist es.",
+    "vi": "Đặt càng sớm thì càng rẻ."
+   },
+   {
+    "text": "Falls es regnet, besuchen wir das Museum.",
+    "vi": "Nếu trời mưa, chúng ta đi bảo tàng."
+   },
+   {
+    "text": "Man spart Geld, indem man früh bucht.",
+    "vi": "Tiết kiệm tiền bằng cách đặt sớm."
+   },
+   {
+    "text": "Es war so heiß, dass niemand wandern wollte.",
+    "vi": "Trời nóng đến mức không ai muốn đi bộ đường dài."
+   },
+   {
+    "text": "Der Aufwand lohnt sich.",
+    "vi": "Công sức bỏ ra là đáng."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Je mehr man übt, desto besser wird man.",
+    "vi": "Càng luyện càng giỏi."
+   },
+   {
+    "answer": "Falls der Zug ausfällt, nehmen wir den Bus.",
+    "vi": "Nếu tàu bị hủy, chúng ta đi xe buýt."
+   },
+   {
+    "answer": "Wir sparen Wasser, indem wir duschen.",
+    "vi": "Chúng tôi tiết kiệm nước bằng cách tắm vòi sen."
+   },
+   {
+    "answer": "Das ist sehr sinnvoll.",
+    "vi": "Điều đó rất hợp lý."
+   },
+   {
+    "answer": "Die Reise lohnt sich.",
+    "vi": "Chuyến đi đáng giá."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Je länger ich in Vietnam bin, ___ besser gefällt es mir.",
+    "vi": "Càng ở Việt Nam lâu, tôi càng thích.",
+    "options": [
+     "desto",
+     "dass",
+     "sodass"
+    ],
+    "answer": "desto",
+    "hint_vi": "je … desto"
+   },
+   {
+    "text": "Man lernt Vokabeln, ___ man sie oft wiederholt.",
+    "vi": "Học từ bằng cách ôn thường xuyên.",
+    "options": [
+     "indem",
+     "falls",
+     "sodass"
+    ],
+    "answer": "indem",
+    "hint_vi": "bằng cách → indem"
+   },
+   {
+    "text": "___ Sie Fragen haben, rufen Sie mich an.",
+    "vi": "Nếu anh/chị có câu hỏi, hãy gọi tôi.",
+    "options": [
+     "Falls",
+     "Indem",
+     "Desto"
+    ],
+    "answer": "Falls",
+    "hint_vi": "trong trường hợp → falls"
+   },
+   {
+    "text": "Es regnete stark, ___ die Tour ausfiel.",
+    "vi": "Mưa to đến nỗi tour bị hủy.",
+    "options": [
+     "sodass",
+     "indem",
+     "je"
+    ],
+    "answer": "sodass",
+    "hint_vi": "kết quả → sodass"
+   },
+   {
+    "text": "Je früher wir losfahren, desto weniger Verkehr ___ es.",
+    "vi": "Đi càng sớm, càng ít xe.",
+    "options": [
+     "gibt",
+     "es gibt",
+     "geben"
+    ],
+    "answer": "gibt",
+    "hint_vi": "desto + so sánh hơn + động từ"
+   },
+   {
+    "text": "Der Zug ist ein ___ Verkehrsmittel.",
+    "vi": "Tàu hỏa là phương tiện thân thiện với môi trường.",
+    "options": [
+     "umweltfreundliches",
+     "umweltfreundlich",
+     "umweltfreundliche"
+    ],
+    "answer": "umweltfreundliches",
+    "hint_vi": "ein + das Verkehrsmittel → -es"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Je mehr, desto besser.",
+    "vi": "Càng nhiều càng tốt."
+   },
+   {
+    "text": "Falls es regnet, bleiben wir hier.",
+    "vi": "Nếu mưa, chúng ta ở lại đây."
+   },
+   {
+    "text": "Das lohnt sich.",
+    "vi": "Cái đó đáng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Lên kế hoạch tour xanh",
+   "scene_vi": "Chị Neumann ở công ty du lịch Đức muốn thiết kế tour bền vững; mày góp ý.",
+   "turns": [
+    {
+     "speaker": "Frau Neumann",
+     "text": "Unsere Gäste fliegen von Hanoi nach Hue. Gibt es eine bessere Lösung?",
+     "vi": "Khách của chúng tôi bay từ Hà Nội vào Huế. Có cách nào tốt hơn không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie könnten den Nachtzug nehmen. Sofern die Gäste genug Zeit haben, ist das eine gute Idee.",
+       "ok": true,
+       "why_vi": "sofern + động từ cuối (haben)."
+      },
+      {
+       "text": "Sie könnten den Nachtzug nehmen. Sofern die Gäste haben genug Zeit, ist das gut.",
+       "ok": false,
+       "why_vi": "Sau sofern động từ ra cuối."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Neumann",
+     "text": "Und wie können wir den Plastikmüll verringern?",
+     "vi": "Làm sao để giảm rác nhựa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Indem wir jedem Gast eine Trinkflasche schenken und Wasserstationen im Bus haben.",
+       "ok": true,
+       "why_vi": "Trả lời Wie? bằng indem."
+      },
+      {
+       "text": "Sodass wir jedem Gast eine Trinkflasche schenken.",
+       "ok": false,
+       "why_vi": "sodass là kết quả, không trả lời Bằng cách nào?"
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Neumann",
+     "text": "Ist das nicht teuer?",
+     "vi": "Thế có đắt không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Am Anfang schon. Aber je länger wir das machen, desto billiger wird es.",
+       "ok": true,
+       "why_vi": "je … desto đúng trật tự."
+      },
+      {
+       "text": "Am Anfang schon. Aber je länger wir das machen, desto es wird billiger.",
+       "ok": false,
+       "why_vi": "desto + so sánh hơn + động từ."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Je",
+     "früher",
+     "man",
+     "bucht,",
+     "dass",
+     "billiger",
+     "ist",
+     "das",
+     "Ticket."
+    ],
+    "wrong": 4,
+    "fix": "desto",
+    "why_vi": "je … desto (càng … càng)."
+   },
+   {
+    "words": [
+     "Man",
+     "spart",
+     "Geld,",
+     "sodass",
+     "man",
+     "früh",
+     "bucht."
+    ],
+    "wrong": 3,
+    "fix": "indem",
+    "why_vi": "Bằng cách nào? → indem."
+   },
+   {
+    "words": [
+     "Es",
+     "war",
+     "laut,",
+     "indem",
+     "ich",
+     "nicht",
+     "schlafen",
+     "konnte."
+    ],
+    "wrong": 3,
+    "fix": "sodass",
+    "why_vi": "Kết quả → sodass."
+   },
+   {
+    "words": [
+     "Die",
+     "Reise",
+     "lohnt",
+     "mich."
+    ],
+    "wrong": 3,
+    "fix": "sich.",
+    "why_vi": "sich lohnen: chủ ngữ là die Reise → sich."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Je mehr man liest, ___ man.",
+    "options": [
+     "desto mehr weiß",
+     "desto man weiß mehr",
+     "dass man mehr weiß"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wie hat er so gut Deutsch gelernt? – ___ er jeden Tag Podcasts gehört hat.",
+    "options": [
+     "Indem",
+     "Falls",
+     "Sodass"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es war sehr neblig, ___ der Flug ausfiel.",
+    "options": [
+     "sodass",
+     "indem",
+     "falls"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Falls du Hunger hast, gibt es Suppe.",
+     "Falls du hast Hunger, gibt es Suppe.",
+     "Falls du Hunger hast, es gibt Suppe."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"sofern\" bedeutet:",
+    "options": [
+     "miễn là, với điều kiện",
+     "bằng cách",
+     "đến nỗi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Auswirkung\" bedeutet:",
+    "options": [
+     "tác động",
+     "điều kiện",
+     "công sức"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"nachhaltig\" bedeutet:",
+    "options": [
+     "bền vững",
+     "hợp lý",
+     "đắt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"điều kiện\"",
+    "answer": [
+     "die Bedingung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ergänze: Je älter er wird, ___ ruhiger ist er.",
+    "answer": [
+     "desto",
+     "umso"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Je länger man an einem Ort bleibt, desto kleiner sind die Auswirkungen pro Tag.",
+    "q_vi": "Ở lâu một chỗ thì sao?",
+    "options": [
+     "tác động mỗi ngày nhỏ hơn",
+     "chi phí cao hơn",
+     "rác nhiều hơn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Dann ist ein Bus sinnvoll, sofern die Strecke nicht zu lang ist.",
+    "q_vi": "Khi nào nên đi xe buýt?",
+    "options": [
+     "khi quãng đường không quá dài",
+     "luôn luôn",
+     "khi trời mưa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "In vielen Altstädten ist der Verkehr so dicht, dass das Fahrrad oft das schnellste Verkehrsmittel ist.",
+    "q_vi": "Warum ist das Fahrrad oft am schnellsten?",
+    "options": [
+     "Der Verkehr ist sehr dicht.",
+     "Fahrräder sind billig."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
