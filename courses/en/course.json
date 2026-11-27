@@ -297,21 +297,24 @@
      "order": 7,
      "title": "The old days",
      "title_vi": "Ngày xưa",
-     "grammar_vi": "used to"
+     "grammar_vi": "used to",
+     "file": "b1/u07.json"
     },
     {
      "id": "en-b1-u08",
      "order": 8,
      "title": "Likes & plans",
      "title_vi": "Sở thích, dự định",
-     "grammar_vi": "Gerund vs infinitive"
+     "grammar_vi": "Gerund vs infinitive",
+     "file": "b1/u08.json"
     },
     {
      "id": "en-b1-u09",
      "order": 9,
      "title": "Getting on",
      "title_vi": "Phrasal verbs",
-     "grammar_vi": "Phrasal verbs"
+     "grammar_vi": "Phrasal verbs",
+     "file": "b1/u09.json"
     },
     {
      "id": "en-b1-u10",

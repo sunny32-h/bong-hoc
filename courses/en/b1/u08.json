@@ -1,0 +1,864 @@
+{
+ "id": "en-b1-u08",
+ "course": "en",
+ "level": "B1",
+ "order": 8,
+ "title": "Likes & plans",
+ "title_vi": "Sở thích, dự định",
+ "can_do_vi": [
+  "Tôi nói chi tiết được về sở thích, điều thích và không thích.",
+  "Tôi chọn đúng giữa động từ + -ing và động từ + to + nguyên mẫu.",
+  "Tôi dùng -ing sau giới từ: interested in, good at, keen on."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u08-v01",
+   "lemma": "avoid",
+   "pos": "verb",
+   "s3": "avoids",
+   "past": "avoided",
+   "meaning_vi": "tránh",
+   "examples": [
+    {
+     "en": "I avoid going out when it's very hot.",
+     "vi": "Tôi tránh ra ngoài khi trời quá nóng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v02",
+   "lemma": "mind",
+   "pos": "verb",
+   "s3": "minds",
+   "past": "minded",
+   "meaning_vi": "phiền, ngại",
+   "examples": [
+    {
+     "en": "Do you mind waiting a few minutes?",
+     "vi": "Anh/chị có phiền đợi vài phút không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v03",
+   "lemma": "consider",
+   "pos": "verb",
+   "s3": "considers",
+   "past": "considered",
+   "meaning_vi": "cân nhắc",
+   "examples": [
+    {
+     "en": "We're considering moving to Da Nang.",
+     "vi": "Chúng tôi đang cân nhắc chuyển vào Đà Nẵng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v04",
+   "lemma": "refuse",
+   "pos": "verb",
+   "s3": "refuses",
+   "past": "refused",
+   "meaning_vi": "từ chối",
+   "examples": [
+    {
+     "en": "He refused to pay for the broken glass.",
+     "vi": "Anh ấy từ chối trả tiền cái cốc vỡ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v05",
+   "lemma": "agree",
+   "pos": "verb",
+   "s3": "agrees",
+   "past": "agreed",
+   "meaning_vi": "đồng ý",
+   "examples": [
+    {
+     "en": "They agreed to meet at eight.",
+     "vi": "Họ đồng ý gặp lúc tám giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v06",
+   "lemma": "expect",
+   "pos": "verb",
+   "s3": "expects",
+   "past": "expected",
+   "meaning_vi": "mong đợi, dự kiến",
+   "examples": [
+    {
+     "en": "We expect to arrive at noon.",
+     "vi": "Chúng tôi dự kiến đến lúc trưa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v07",
+   "lemma": "hate",
+   "pos": "verb",
+   "s3": "hates",
+   "past": "hated",
+   "meaning_vi": "ghét",
+   "examples": [
+    {
+     "en": "I hate waiting in long lines.",
+     "vi": "Tôi ghét xếp hàng dài."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v08",
+   "lemma": "keep",
+   "pos": "verb",
+   "s3": "keeps",
+   "past": "kept",
+   "irregular": true,
+   "meaning_vi": "giữ; cứ (keep + -ing)",
+   "examples": [
+    {
+     "en": "She kept talking during the movie.",
+     "vi": "Cô ấy cứ nói suốt bộ phim."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v09",
+   "lemma": "offer",
+   "pos": "verb",
+   "s3": "offers",
+   "past": "offered",
+   "meaning_vi": "đề nghị (giúp, cho)",
+   "examples": [
+    {
+     "en": "The driver offered to carry our bags.",
+     "vi": "Tài xế đề nghị xách túi giúp chúng tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v10",
+   "lemma": "hobby",
+   "pos": "noun",
+   "article": "a",
+   "plural": "hobbies",
+   "plural_sound": "z",
+   "meaning_vi": "sở thích",
+   "examples": [
+    {
+     "en": "My favorite hobby is taking photos.",
+     "vi": "Sở thích yêu thích của tôi là chụp ảnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v11",
+   "lemma": "volunteer",
+   "pos": "noun",
+   "article": "a",
+   "plural": "volunteers",
+   "plural_sound": "z",
+   "meaning_vi": "tình nguyện viên",
+   "examples": [
+    {
+     "en": "I enjoy working as a volunteer at the museum.",
+     "vi": "Tôi thích làm tình nguyện viên ở bảo tàng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v12",
+   "lemma": "photography",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "nhiếp ảnh",
+   "examples": [
+    {
+     "en": "He's very interested in photography.",
+     "vi": "Anh ấy rất thích nhiếp ảnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v13",
+   "lemma": "camping",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "cắm trại",
+   "examples": [
+    {
+     "en": "We go camping in the mountains every summer.",
+     "vi": "Mùa hè nào chúng tôi cũng đi cắm trại trên núi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v14",
+   "lemma": "interested",
+   "pos": "adj",
+   "meaning_vi": "quan tâm, thích (interested in)",
+   "examples": [
+    {
+     "en": "Are you interested in learning Vietnamese cooking?",
+     "vi": "Bạn có muốn học nấu món Việt không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v15",
+   "lemma": "keen",
+   "pos": "adj",
+   "meaning_vi": "say mê (keen on)",
+   "examples": [
+    {
+     "en": "My brother is keen on playing chess.",
+     "vi": "Anh tôi mê chơi cờ vua."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u08-v16",
+   "lemma": "fond",
+   "pos": "adj",
+   "meaning_vi": "thích, quý (fond of)",
+   "examples": [
+    {
+     "en": "She's fond of reading history books.",
+     "vi": "Cô ấy thích đọc sách lịch sử."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can talk about my hobbies, likes and dislikes in detail.",
+  "I can choose between verb + -ing and verb + to-infinitive.",
+  "I can use -ing after prepositions: interested in, good at, keen on."
+ ],
+ "grammar": {
+  "id": "en-g-gerund-infinitive",
+  "title": "Verb + -ing or verb + to-infinitive",
+  "title_vi": "Động từ + -ing hay động từ + to + nguyên mẫu",
+  "explain": [
+   "Some verbs are followed by -ing: enjoy, avoid, mind, consider, finish, keep, suggest, can't stand: I enjoy cooking. Do you mind waiting?",
+   "Some verbs are followed by to + infinitive: want, decide, hope, plan, agree, refuse, expect, offer, learn, need, would like: We decided to stay. He offered to help.",
+   "After prepositions, always use -ing: interested in learning, good at swimming, keen on hiking, before leaving, thank you for coming.",
+   "like, love, hate, start, begin can take both with little difference: I love cooking / I love to cook.",
+   "-ing can be the subject of a sentence: Swimming is good for you."
+  ],
+  "explain_vi": [
+   "Một số động từ + -ing: enjoy, avoid, mind, consider, finish, keep, suggest, can't stand.",
+   "Một số động từ + to + nguyên mẫu: want, decide, hope, plan, agree, refuse, expect, offer, learn, need, would like.",
+   "Sau giới từ LUÔN dùng -ing: interested in learning, good at swimming, thank you for coming.",
+   "like, love, hate, start, begin đi được cả hai, nghĩa gần như không đổi.",
+   "-ing có thể làm chủ ngữ: Swimming is good for you."
+  ],
+  "table": {
+   "head": [
+    "+ -ing",
+    "+ to + infinitive",
+    "both"
+   ],
+   "rows": [
+    [
+     "enjoy, finish",
+     "want, decide",
+     "like, love"
+    ],
+    [
+     "avoid, mind",
+     "hope, plan",
+     "hate, start"
+    ],
+    [
+     "consider, keep",
+     "agree, refuse",
+     "begin, continue"
+    ],
+    [
+     "suggest, can't stand",
+     "offer, expect, learn",
+     "–"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ đặt hai động từ cạnh nhau: \"thích nấu ăn\", \"quyết định ở lại\". Tiếng Anh phải học thuộc động từ nào đi với -ing, động từ nào đi với to + V. Lỗi hay gặp: \"I enjoy to cook\", \"I want going\", \"interested in learn\" (sau giới từ phải là -ing), \"suggest to go\".",
+  "correct": [
+   "I enjoy cooking Vietnamese food.",
+   "We decided to stay at home.",
+   "He's interested in learning German.",
+   "Do you mind waiting a few minutes?"
+  ],
+  "wrong": [
+   {
+    "text": "I enjoy to cook.",
+    "fix": "I enjoy cooking.",
+    "why_vi": "enjoy + -ing."
+   },
+   {
+    "text": "We decided staying at home.",
+    "fix": "We decided to stay at home.",
+    "why_vi": "decide + to + V."
+   },
+   {
+    "text": "She's interested in learn German.",
+    "fix": "She's interested in learning German.",
+    "why_vi": "Sau giới từ → -ing."
+   },
+   {
+    "text": "He suggested to take a taxi.",
+    "fix": "He suggested taking a taxi.",
+    "why_vi": "suggest + -ing."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi sở thích của khách",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "What do you enjoy doing on vacation?",
+    "vi": "Đi nghỉ ông bà thích làm gì?"
+   },
+   {
+    "speaker": "Mr. Lee",
+    "text": "I'm keen on photography, so I love taking pictures of markets.",
+    "vi": "Tôi mê nhiếp ảnh nên rất thích chụp các khu chợ."
+   },
+   {
+    "speaker": "Mrs. Lee",
+    "text": "And I'm interested in learning how to cook local food.",
+    "vi": "Còn tôi thì muốn học nấu món địa phương."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Great! Would you like to join a cooking class tomorrow?",
+    "vi": "Tuyệt! Ngày mai ông bà có muốn tham gia lớp nấu ăn không?"
+   },
+   {
+    "speaker": "Mr. Lee",
+    "text": "Yes, but we'd like to avoid getting up too early.",
+    "vi": "Có, nhưng chúng tôi muốn tránh dậy quá sớm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is Mr. Lee keen on?",
+    "options": [
+     "photography",
+     "cooking",
+     "hiking"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is Mrs. Lee interested in?",
+    "options": [
+     "learning to cook local food",
+     "shopping",
+     "swimming"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do they want to avoid?",
+    "options": [
+     "getting up too early",
+     "eating spicy food",
+     "walking a lot"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hồ sơ tình nguyện viên",
+  "text": "Hi! I'm Trang, and I've been a volunteer at the city museum for a year. I enjoy talking to visitors and I'm good at explaining history in a simple way. Last month, I offered to give tours in English, and the museum agreed to let me try. At first I was nervous, but I kept practicing. Now I can't imagine doing anything else on my weekends. Next year, I'm planning to study for a tour guide license. If you're interested in joining us, just send me a message!",
+  "vi": "Chào! Mình là Trang, mình làm tình nguyện viên ở bảo tàng thành phố được một năm. Mình thích nói chuyện với khách và giỏi giải thích lịch sử một cách đơn giản. Tháng trước mình đề nghị dẫn tour bằng tiếng Anh và bảo tàng đồng ý cho mình thử. Lúc đầu mình hồi hộp nhưng vẫn cứ luyện tập. Giờ mình không thể tưởng tượng cuối tuần làm việc gì khác. Năm sau mình định học lấy thẻ hướng dẫn viên. Nếu bạn muốn tham gia, cứ nhắn mình nhé!",
+  "questions": [
+   {
+    "q_vi": "How long has Trang been a volunteer?",
+    "options": [
+     "for a year",
+     "for a month",
+     "for five years"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did she offer to do?",
+    "options": [
+     "give tours in English",
+     "clean the museum",
+     "sell tickets"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is she planning to do next year?",
+    "options": [
+     "study for a tour guide license",
+     "move abroad",
+     "stop volunteering"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I enjoy cooking Vietnamese food.",
+    "vi": "Tôi thích nấu món Việt."
+   },
+   {
+    "text": "We decided to stay at home.",
+    "vi": "Chúng tôi quyết định ở nhà."
+   },
+   {
+    "text": "Do you mind waiting a few minutes?",
+    "vi": "Anh/chị có phiền đợi vài phút không?"
+   },
+   {
+    "text": "I'm interested in learning German.",
+    "vi": "Tôi muốn học tiếng Đức."
+   },
+   {
+    "text": "The driver offered to carry our bags.",
+    "vi": "Tài xế đề nghị xách túi giúp."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I enjoy taking photos.",
+    "vi": "Tôi thích chụp ảnh."
+   },
+   {
+    "answer": "We decided to rent bikes.",
+    "vi": "Chúng tôi quyết định thuê xe đạp."
+   },
+   {
+    "answer": "She's good at speaking English.",
+    "vi": "Cô ấy giỏi nói tiếng Anh."
+   },
+   {
+    "answer": "Do you mind closing the window?",
+    "vi": "Bạn đóng cửa sổ giúp được không?"
+   },
+   {
+    "answer": "He refused to pay.",
+    "vi": "Anh ấy từ chối trả tiền."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I enjoy ___ new places.",
+    "vi": "Tôi thích khám phá nơi mới.",
+    "options": [
+     "exploring",
+     "to explore",
+     "explore"
+    ],
+    "answer": "exploring",
+    "hint_vi": "enjoy + -ing"
+   },
+   {
+    "text": "We hope ___ Hue next year.",
+    "vi": "Chúng tôi hy vọng năm sau đến Huế.",
+    "options": [
+     "to visit",
+     "visiting",
+     "visit"
+    ],
+    "answer": "to visit",
+    "hint_vi": "hope + to + V"
+   },
+   {
+    "text": "She's interested in ___ photos.",
+    "vi": "Cô ấy thích chụp ảnh.",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": "taking",
+    "hint_vi": "sau giới từ → -ing"
+   },
+   {
+    "text": "Do you mind ___ here?",
+    "vi": "Bạn có phiền đợi ở đây không?",
+    "options": [
+     "waiting",
+     "to wait",
+     "wait"
+    ],
+    "answer": "waiting",
+    "hint_vi": "mind + -ing"
+   },
+   {
+    "text": "He offered ___ us.",
+    "vi": "Anh ấy đề nghị giúp chúng tôi.",
+    "options": [
+     "to help",
+     "helping",
+     "help"
+    ],
+    "answer": "to help",
+    "hint_vi": "offer + to + V"
+   },
+   {
+    "text": "Thank you for ___.",
+    "vi": "Cảm ơn đã đến.",
+    "options": [
+     "coming",
+     "to come",
+     "come"
+    ],
+    "answer": "coming",
+    "hint_vi": "for + -ing"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I enjoy cooking.",
+    "vi": "Tôi thích nấu ăn."
+   },
+   {
+    "text": "We decided to stay.",
+    "vi": "Chúng tôi quyết định ở lại."
+   },
+   {
+    "text": "Thank you for coming.",
+    "vi": "Cảm ơn đã đến."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Gợi ý hoạt động cho khách",
+   "scene_vi": "Bà Evans hỏi nên làm gì ở Đà Lạt.",
+   "turns": [
+    {
+     "speaker": "Mrs. Evans",
+     "text": "What can we do in Da Lat tomorrow?",
+     "vi": "Mai ở Đà Lạt chúng tôi làm gì được?"
+    },
+    {
+     "choose": [
+      {
+       "text": "If you enjoy hiking, you could walk around the lake.",
+       "ok": true,
+       "why_vi": "enjoy + -ing."
+      },
+      {
+       "text": "If you enjoy to hike, you could walk.",
+       "ok": false,
+       "why_vi": "enjoy + -ing: hiking."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Evans",
+     "text": "My husband is keen on coffee.",
+     "vi": "Chồng tôi mê cà phê."
+    },
+    {
+     "choose": [
+      {
+       "text": "Then I suggest visiting a coffee farm.",
+       "ok": true,
+       "why_vi": "suggest + -ing."
+      },
+      {
+       "text": "Then I suggest to visit a coffee farm.",
+       "ok": false,
+       "why_vi": "suggest + -ing, không dùng to."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Evans",
+     "text": "Wonderful. Can you book it for us?",
+     "vi": "Tuyệt. Cô đặt giúp chúng tôi được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Of course. I'll arrange it. Do you mind leaving at nine?",
+       "ok": true,
+       "why_vi": "mind + -ing."
+      },
+      {
+       "text": "Of course. Do you mind to leave at nine?",
+       "ok": false,
+       "why_vi": "mind + -ing: leaving."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "enjoy",
+     "cook."
+    ],
+    "wrong": 2,
+    "fix": "cooking.",
+    "why_vi": "enjoy + -ing."
+   },
+   {
+    "words": [
+     "We",
+     "decided",
+     "staying",
+     "home."
+    ],
+    "wrong": 2,
+    "fix": "to stay",
+    "why_vi": "decide + to + V."
+   },
+   {
+    "words": [
+     "She's",
+     "interested",
+     "in",
+     "learn",
+     "German."
+    ],
+    "wrong": 3,
+    "fix": "learning",
+    "why_vi": "Sau giới từ → -ing."
+   },
+   {
+    "words": [
+     "He",
+     "suggested",
+     "take",
+     "a",
+     "taxi."
+    ],
+    "wrong": 2,
+    "fix": "taking",
+    "why_vi": "suggest + -ing."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "hobby",
+    "answer": "a",
+    "why_vi": "h đọc rõ"
+   },
+   {
+    "word": "interesting hobby",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "volunteer",
+    "answer": "a",
+    "why_vi": "/v/ là phụ âm"
+   },
+   {
+    "word": "outdoor activity",
+    "answer": "an",
+    "why_vi": "/aʊ/ là nguyên âm"
+   },
+   {
+    "word": "unusual plan",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "useful skill",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I can't stand ___ in traffic.",
+    "options": [
+     "sitting",
+     "to sit",
+     "sit"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They agreed ___ the price.",
+    "options": [
+     "to lower",
+     "lowering",
+     "lower"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He's good at ___.",
+    "options": [
+     "singing",
+     "to sing",
+     "sing"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We're considering ___ abroad.",
+    "options": [
+     "studying",
+     "to study",
+     "study"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ is good for your health.",
+    "options": [
+     "Swimming",
+     "Swim",
+     "To swimming"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"refuse\" nghĩa là gì?",
+    "options": [
+     "từ chối",
+     "đồng ý",
+     "tránh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"keen on\" nghĩa là gì?",
+    "options": [
+     "say mê",
+     "sợ",
+     "chán"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"tình nguyện viên\"",
+    "answer": [
+     "volunteer",
+     "a volunteer"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"keep\"",
+    "answer": [
+     "kept"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I'm keen on photography.",
+    "q_vi": "Ông Lee mê gì?",
+    "options": [
+     "nhiếp ảnh",
+     "nấu ăn",
+     "leo núi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "We'd like to avoid getting up too early.",
+    "q_vi": "Họ muốn tránh gì?",
+    "options": [
+     "dậy quá sớm",
+     "đồ ăn cay",
+     "đi bộ nhiều"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Last month, I offered to give tours in English.",
+    "q_vi": "What did Trang offer to do?",
+    "options": [
+     "give tours in English",
+     "sell tickets"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

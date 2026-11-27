@@ -1,0 +1,898 @@
+{
+ "id": "en-b1-u09",
+ "course": "en",
+ "level": "B1",
+ "order": 9,
+ "title": "Getting on",
+ "title_vi": "Phrasal verbs",
+ "can_do_vi": [
+  "Tôi hiểu và dùng được các cụm động từ thông dụng khi đi lại và trong đời sống.",
+  "Tôi biết đặt tân ngữ đúng chỗ với cụm động từ tách được.",
+  "Tôi hướng dẫn khách bằng cụm động từ."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u09-v01",
+   "lemma": "check in",
+   "pos": "verb",
+   "s3": "checks in",
+   "past": "checked in",
+   "meaning_vi": "làm thủ tục nhận phòng / lên máy bay",
+   "examples": [
+    {
+     "en": "You can check in after two o'clock.",
+     "vi": "Quý khách có thể nhận phòng sau hai giờ."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v02",
+   "lemma": "check out",
+   "pos": "verb",
+   "s3": "checks out",
+   "past": "checked out",
+   "meaning_vi": "trả phòng",
+   "examples": [
+    {
+     "en": "We have to check out by noon.",
+     "vi": "Chúng ta phải trả phòng trước trưa."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v03",
+   "lemma": "set off",
+   "pos": "verb",
+   "s3": "sets off",
+   "past": "set off",
+   "irregular": true,
+   "meaning_vi": "khởi hành",
+   "examples": [
+    {
+     "en": "We'll set off at seven tomorrow morning.",
+     "vi": "Bảy giờ sáng mai chúng ta khởi hành."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v04",
+   "lemma": "pick up",
+   "pos": "verb",
+   "s3": "picks up",
+   "past": "picked up",
+   "meaning_vi": "đón (ai); nhặt lên",
+   "examples": [
+    {
+     "en": "The driver will pick you up at the hotel.",
+     "vi": "Tài xế sẽ đón quý khách ở khách sạn."
+    }
+   ],
+   "forms": [
+    "pick"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v05",
+   "lemma": "drop off",
+   "pos": "verb",
+   "s3": "drops off",
+   "past": "dropped off",
+   "meaning_vi": "thả (ai) xuống, đưa đến",
+   "examples": [
+    {
+     "en": "Can you drop me off at the station?",
+     "vi": "Bạn thả tôi ở ga được không?"
+    }
+   ],
+   "forms": [
+    "drop"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v06",
+   "lemma": "get on",
+   "pos": "verb",
+   "s3": "gets on",
+   "past": "got on",
+   "irregular": true,
+   "meaning_vi": "lên (xe buýt, tàu, máy bay)",
+   "examples": [
+    {
+     "en": "Please get on the bus quickly.",
+     "vi": "Mọi người lên xe nhanh nhé."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v07",
+   "lemma": "get off",
+   "pos": "verb",
+   "s3": "gets off",
+   "past": "got off",
+   "irregular": true,
+   "meaning_vi": "xuống (xe, tàu)",
+   "examples": [
+    {
+     "en": "We get off at the next stop.",
+     "vi": "Chúng ta xuống ở bến sau."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v08",
+   "lemma": "look for",
+   "pos": "verb",
+   "s3": "looks for",
+   "past": "looked for",
+   "meaning_vi": "tìm",
+   "examples": [
+    {
+     "en": "I'm looking for my passport.",
+     "vi": "Tôi đang tìm hộ chiếu."
+    }
+   ],
+   "forms": [
+    "looking"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v09",
+   "lemma": "look after",
+   "pos": "verb",
+   "s3": "looks after",
+   "past": "looked after",
+   "meaning_vi": "chăm sóc, trông",
+   "examples": [
+    {
+     "en": "Could you look after my bag for a minute?",
+     "vi": "Bạn trông túi giúp tôi một phút được không?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v10",
+   "lemma": "find out",
+   "pos": "verb",
+   "s3": "finds out",
+   "past": "found out",
+   "irregular": true,
+   "meaning_vi": "tìm hiểu, phát hiện ra",
+   "examples": [
+    {
+     "en": "I'll find out what time the museum opens.",
+     "vi": "Tôi sẽ tìm hiểu mấy giờ bảo tàng mở cửa."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v11",
+   "lemma": "give up",
+   "pos": "verb",
+   "s3": "gives up",
+   "past": "gave up",
+   "irregular": true,
+   "meaning_vi": "từ bỏ",
+   "examples": [
+    {
+     "en": "Don't give up! The top is near.",
+     "vi": "Đừng bỏ cuộc! Sắp đến đỉnh rồi."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v12",
+   "lemma": "turn on",
+   "pos": "verb",
+   "s3": "turns on",
+   "past": "turned on",
+   "meaning_vi": "bật",
+   "examples": [
+    {
+     "en": "Could you turn on the air conditioner?",
+     "vi": "Bạn bật điều hòa giúp được không?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v13",
+   "lemma": "turn off",
+   "pos": "verb",
+   "s3": "turns off",
+   "past": "turned off",
+   "meaning_vi": "tắt",
+   "examples": [
+    {
+     "en": "Please turn off your phones in the temple.",
+     "vi": "Xin tắt điện thoại trong đền."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v14",
+   "lemma": "take off",
+   "pos": "verb",
+   "s3": "takes off",
+   "past": "took off",
+   "irregular": true,
+   "meaning_vi": "cởi ra; (máy bay) cất cánh",
+   "examples": [
+    {
+     "en": "Please take off your shoes here.",
+     "vi": "Xin cởi giày ở đây."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v15",
+   "lemma": "put on",
+   "pos": "verb",
+   "s3": "puts on",
+   "past": "put on",
+   "irregular": true,
+   "meaning_vi": "mặc vào, đội vào",
+   "examples": [
+    {
+     "en": "Put on your helmet before we start.",
+     "vi": "Đội mũ bảo hiểm trước khi đi nhé."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u09-v16",
+   "lemma": "run out",
+   "pos": "verb",
+   "s3": "runs out",
+   "past": "ran out",
+   "irregular": true,
+   "meaning_vi": "hết (run out of)",
+   "examples": [
+    {
+     "en": "We've run out of water. Let's buy some.",
+     "vi": "Chúng ta hết nước rồi. Đi mua thôi."
+    }
+   ],
+   "forms": [
+    "run"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "I can understand and use common phrasal verbs for travel and daily life.",
+  "I know where to put the object with separable phrasal verbs.",
+  "I can give instructions to tourists with phrasal verbs."
+ ],
+ "grammar": {
+  "id": "en-g-phrasal-verbs",
+  "title": "Phrasal verbs",
+  "title_vi": "Cụm động từ (phrasal verbs)",
+  "explain": [
+   "A phrasal verb is a verb + a particle (up, off, on, out, after…). The meaning is often different from the verb alone: give up = stop trying; look after = take care of.",
+   "Separable phrasal verbs: the object can go after the particle or between the verb and the particle: Take off your shoes. / Take your shoes off.",
+   "With a pronoun (it, them, me…), the pronoun MUST go in the middle: Take them off. (not Take off them.) The driver will pick you up.",
+   "Inseparable phrasal verbs: the object always comes after: look for, look after, get on, get off. I'm looking for my key. (not looking my key for)",
+   "In tourism you hear them all the time: check in, check out, set off, pick up, drop off, get on, get off."
+  ],
+  "explain_vi": [
+   "Cụm động từ = động từ + tiểu từ (up, off, on, out, after…). Nghĩa thường khác động từ gốc: give up = bỏ cuộc; look after = chăm sóc.",
+   "Loại tách được: tân ngữ đứng sau tiểu từ hoặc chen giữa: Take off your shoes. / Take your shoes off.",
+   "Nếu tân ngữ là đại từ (it, them, me…) thì BẮT BUỘC chen giữa: Take them off (không nói Take off them).",
+   "Loại không tách: tân ngữ luôn đứng sau: look for, look after, get on, get off.",
+   "Trong du lịch gặp liên tục: check in, check out, set off, pick up, drop off, get on, get off."
+  ],
+  "table": {
+   "head": [
+    "type",
+    "noun object",
+    "pronoun object"
+   ],
+   "rows": [
+    [
+     "separable (pick up)",
+     "pick up the guests / pick the guests up",
+     "pick them up"
+    ],
+    [
+     "separable (turn off)",
+     "turn off the light / turn the light off",
+     "turn it off"
+    ],
+    [
+     "inseparable (look for)",
+     "look for my key",
+     "look for it"
+    ],
+    [
+     "inseparable (get on)",
+     "get on the bus",
+     "get on it"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có động từ ghép như \"bỏ cuộc\", \"trông nom\" nhưng không có tiểu từ đi sau. Phrasal verb tiếng Anh phải học như một từ mới, vì nghĩa thường không đoán được từ động từ gốc. Lỗi hay gặp: \"pick up me\" (phải là pick me up), và dịch từng chữ (give up ≠ \"đưa lên\").",
+  "correct": [
+   "The driver will pick you up at eight.",
+   "Please take your shoes off.",
+   "Turn it off, please.",
+   "I'm looking for my passport."
+  ],
+  "wrong": [
+   {
+    "text": "The driver will pick up you.",
+    "fix": "The driver will pick you up.",
+    "why_vi": "Đại từ chen giữa: pick you up."
+   },
+   {
+    "text": "Please take off them.",
+    "fix": "Please take them off.",
+    "why_vi": "Đại từ chen giữa."
+   },
+   {
+    "text": "I'm looking my key for.",
+    "fix": "I'm looking for my key.",
+    "why_vi": "look for không tách."
+   },
+   {
+    "text": "We have to check up by noon.",
+    "fix": "We have to check out by noon.",
+    "why_vi": "Trả phòng là check out."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Dặn dò lịch trình ngày mai",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Tomorrow we need to check out by seven. Please put your bags outside your door.",
+    "vi": "Mai chúng ta phải trả phòng trước bảy giờ. Mọi người để túi ngoài cửa phòng nhé."
+   },
+   {
+    "speaker": "Guide",
+    "text": "The bus will pick us up at seven fifteen, and we'll set off for Ninh Binh.",
+    "vi": "Bảy giờ mười lăm xe đón và chúng ta khởi hành đi Ninh Bình."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Do we get off the bus for lunch?",
+    "vi": "Có xuống xe ăn trưa không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Yes. And in the pagodas, please take your hats off and turn off your phones.",
+    "vi": "Có. Trong chùa, xin bỏ mũ và tắt điện thoại."
+   },
+   {
+    "speaker": "Guide",
+    "text": "If you can't find something, don't worry. I'll help you look for it.",
+    "vi": "Nếu không tìm thấy gì đó, đừng lo. Tôi sẽ giúp tìm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When do they need to check out?",
+    "options": [
+     "by seven",
+     "by nine",
+     "at noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where will they set off for?",
+    "options": [
+     "Ninh Binh",
+     "Ha Long",
+     "Sa Pa"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should guests do in the pagodas?",
+    "options": [
+     "take their hats off and turn off phones",
+     "take photos with flash",
+     "eat lunch"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hướng dẫn đi xe buýt sân bay",
+  "text": "How to get from Noi Bai Airport to the Old Quarter by bus: After you pick up your luggage, go out of the terminal and look for the bus stop. Get on the bus and pay the driver or the conductor. The trip takes about an hour, depending on traffic. Get off at the last stop, near the lake. From there you can walk to most hotels. Tip: Don't let your phone run out of battery, because you may need the map. If you get lost, ask a local. People are usually happy to help you out.",
+  "vi": "Cách đi từ sân bay Nội Bài về phố cổ bằng xe buýt: lấy hành lý xong, ra khỏi nhà ga và tìm bến xe buýt. Lên xe và trả tiền cho tài xế hoặc phụ xe. Đi mất khoảng một tiếng, tùy giao thông. Xuống ở bến cuối, gần hồ. Từ đó có thể đi bộ đến hầu hết khách sạn. Mẹo: đừng để điện thoại hết pin vì có thể cần bản đồ. Nếu bị lạc, hãy hỏi người địa phương. Người dân thường vui lòng giúp đỡ.",
+  "questions": [
+   {
+    "q_vi": "What should you do first?",
+    "options": [
+     "pick up your luggage",
+     "get on the bus",
+     "call a taxi"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where should you get off?",
+    "options": [
+     "at the last stop, near the lake",
+     "at the first stop",
+     "at the train station"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why shouldn't your phone run out of battery?",
+    "options": [
+     "You may need the map.",
+     "The driver will call you.",
+     "You need to pay with it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "We need to check out by seven.",
+    "vi": "Chúng ta phải trả phòng trước bảy giờ."
+   },
+   {
+    "text": "The bus will pick us up at the hotel.",
+    "vi": "Xe sẽ đón chúng ta ở khách sạn."
+   },
+   {
+    "text": "Please take your shoes off here.",
+    "vi": "Xin cởi giày ở đây."
+   },
+   {
+    "text": "Could you look after my bag for a minute?",
+    "vi": "Bạn trông túi giúp tôi một phút được không?"
+   },
+   {
+    "text": "Don't give up! We're almost there.",
+    "vi": "Đừng bỏ cuộc! Sắp đến rồi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The driver will pick you up.",
+    "vi": "Tài xế sẽ đón bạn."
+   },
+   {
+    "answer": "Please take your shoes off.",
+    "vi": "Xin cởi giày ra."
+   },
+   {
+    "answer": "We get off at the next stop.",
+    "vi": "Chúng ta xuống ở bến sau."
+   },
+   {
+    "answer": "I'm looking for my passport.",
+    "vi": "Tôi đang tìm hộ chiếu."
+   },
+   {
+    "answer": "We've run out of water.",
+    "vi": "Chúng ta hết nước rồi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "You can check ___ after two o'clock.",
+    "vi": "Quý khách có thể nhận phòng sau hai giờ.",
+    "options": [
+     "in",
+     "out",
+     "up"
+    ],
+    "answer": "in",
+    "hint_vi": "nhận phòng → check in"
+   },
+   {
+    "text": "We'll set ___ at seven.",
+    "vi": "Chúng ta khởi hành lúc bảy giờ.",
+    "options": [
+     "off",
+     "on",
+     "up"
+    ],
+    "answer": "off",
+    "hint_vi": "khởi hành → set off"
+   },
+   {
+    "text": "The driver will pick ___ up.",
+    "vi": "Tài xế sẽ đón các bạn.",
+    "options": [
+     "you",
+     "up you",
+     "your"
+    ],
+    "answer": "you",
+    "hint_vi": "đại từ chen giữa: pick you up"
+   },
+   {
+    "text": "Please turn ___ your phones.",
+    "vi": "Xin tắt điện thoại.",
+    "options": [
+     "off",
+     "out",
+     "down"
+    ],
+    "answer": "off",
+    "hint_vi": "tắt → turn off"
+   },
+   {
+    "text": "Could you look ___ my bag?",
+    "vi": "Bạn trông túi giúp tôi được không?",
+    "options": [
+     "after",
+     "for",
+     "at"
+    ],
+    "answer": "after",
+    "hint_vi": "trông nom → look after"
+   },
+   {
+    "text": "Don't ___ up! You can do it.",
+    "vi": "Đừng bỏ cuộc! Bạn làm được mà.",
+    "options": [
+     "give",
+     "take",
+     "get"
+    ],
+    "answer": "give",
+    "hint_vi": "bỏ cuộc → give up"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Please get on the bus.",
+    "vi": "Xin mời lên xe."
+   },
+   {
+    "text": "We check out at noon.",
+    "vi": "Chúng ta trả phòng lúc trưa."
+   },
+   {
+    "text": "Turn it off, please.",
+    "vi": "Làm ơn tắt nó đi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hướng dẫn khách ở sân bay",
+   "scene_vi": "Bà Hall gọi điện vì không biết cách về khách sạn.",
+   "turns": [
+    {
+     "speaker": "Mrs. Hall",
+     "text": "Hi, I've just landed. How do I get to the hotel?",
+     "vi": "Chào, tôi vừa hạ cánh. Làm sao về khách sạn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Don't worry. Our driver will pick you up at Gate 3.",
+       "ok": true,
+       "why_vi": "Đại từ chen giữa: pick you up."
+      },
+      {
+       "text": "Don't worry. Our driver will pick up you at Gate 3.",
+       "ok": false,
+       "why_vi": "Đại từ phải chen giữa."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Hall",
+     "text": "How will I find him?",
+     "vi": "Làm sao tôi tìm được anh ấy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Look for a man with a sign that says Lotus Travel.",
+       "ok": true,
+       "why_vi": "look for + tân ngữ."
+      },
+      {
+       "text": "Look a man with a sign for.",
+       "ok": false,
+       "why_vi": "look for không tách."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Hall",
+     "text": "And can I check in early?",
+     "vi": "Tôi nhận phòng sớm được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I'll find out and call you back.",
+       "ok": true,
+       "why_vi": "find out = tìm hiểu."
+      },
+      {
+       "text": "I'll find it up and call you.",
+       "ok": false,
+       "why_vi": "Cụm đúng là find out."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Please",
+     "turn",
+     "out",
+     "your",
+     "phones."
+    ],
+    "wrong": 2,
+    "fix": "off",
+    "why_vi": "Tắt → turn off."
+   },
+   {
+    "words": [
+     "We",
+     "get",
+     "out",
+     "at",
+     "the",
+     "next",
+     "stop."
+    ],
+    "wrong": 2,
+    "fix": "off",
+    "why_vi": "Xuống xe buýt → get off."
+   },
+   {
+    "words": [
+     "We",
+     "have",
+     "to",
+     "check",
+     "up",
+     "by",
+     "noon."
+    ],
+    "wrong": 4,
+    "fix": "out",
+    "why_vi": "Trả phòng → check out."
+   },
+   {
+    "words": [
+     "Could",
+     "you",
+     "look",
+     "for",
+     "my",
+     "kids",
+     "while",
+     "I",
+     "shop?"
+    ],
+    "wrong": 3,
+    "fix": "after",
+    "why_vi": "Trông nom → look after."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "early check-in",
+    "answer": "an",
+    "why_vi": "/ɜ/ là nguyên âm"
+   },
+   {
+    "word": "hour-long drive",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "bus stop",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "airport pick-up",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "late check-out",
+    "answer": "a",
+    "why_vi": "/l/ là phụ âm"
+   },
+   {
+    "word": "uniform",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Turn it off.",
+     "Turn off it."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We need to ___ by noon. (trả phòng)",
+    "options": [
+     "check out",
+     "check in",
+     "set off"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I'll pick ___ at eight.",
+    "options": [
+     "you up",
+     "up you",
+     "you"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She's ___ her keys.",
+    "options": [
+     "looking for",
+     "looking after",
+     "looking up"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We've ___ of milk.",
+    "options": [
+     "run out",
+     "given up",
+     "set off"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"set off\" nghĩa là gì?",
+    "options": [
+     "khởi hành",
+     "tắt",
+     "cởi ra"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"drop off\" nghĩa là gì?",
+    "options": [
+     "thả ai xuống",
+     "đón ai",
+     "làm rơi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"từ bỏ\"",
+    "answer": [
+     "give up"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"lên (xe buýt)\"",
+    "answer": [
+     "get on"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The bus will pick us up at seven fifteen.",
+    "q_vi": "Xe đón lúc mấy giờ?",
+    "options": [
+     "7:15",
+     "7:50",
+     "6:15"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Please take your hats off and turn off your phones.",
+    "q_vi": "Trong chùa cần làm gì?",
+    "options": [
+     "bỏ mũ, tắt điện thoại",
+     "chụp ảnh",
+     "nói to"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Get off at the last stop, near the lake.",
+    "q_vi": "Where should you get off?",
+    "options": [
+     "at the last stop",
+     "at the first stop"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

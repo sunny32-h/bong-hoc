@@ -27,8 +27,11 @@
    ],
    "rule": "compound",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v02",
@@ -46,8 +49,11 @@
    ],
    "rule": "compound",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v03",
@@ -67,8 +73,11 @@
     "literaturtempel"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v04",
@@ -89,8 +98,11 @@
     "einsäulenpagode"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v05",
@@ -107,8 +119,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v06",
@@ -128,8 +143,11 @@
     "ly-dynastie"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v07",
@@ -146,8 +164,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v08",
@@ -164,8 +185,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v09",
@@ -181,8 +205,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v10",
@@ -198,8 +225,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v11",
@@ -215,8 +245,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v12",
@@ -232,8 +265,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v13",
@@ -249,8 +285,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v14",
@@ -269,8 +308,11 @@
     "besichtigen"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v15",
@@ -287,8 +329,11 @@
     "historisches"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u05-v16",
@@ -302,8 +347,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

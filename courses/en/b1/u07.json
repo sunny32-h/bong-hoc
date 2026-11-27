@@ -1,0 +1,872 @@
+{
+ "id": "en-b1-u07",
+ "course": "en",
+ "level": "B1",
+ "order": 7,
+ "title": "The old days",
+ "title_vi": "Ngày xưa",
+ "can_do_vi": [
+  "Tôi có thể nói về thói quen và tình trạng trong quá khứ nay không còn.",
+  "Tôi dùng đúng used to và didn't use to.",
+  "Tôi so sánh được cuộc sống xưa và nay."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u07-v01",
+   "lemma": "used to",
+   "pos": "phrase",
+   "meaning_vi": "đã từng (thói quen, tình trạng xưa)",
+   "examples": [
+    {
+     "en": "I used to live in a small village.",
+     "vi": "Tôi từng sống ở một ngôi làng nhỏ."
+    }
+   ],
+   "tip_vi": "Phủ định/câu hỏi: didn't use to / Did you use to …? (không có d).",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v02",
+   "lemma": "childhood",
+   "pos": "noun",
+   "article": "a",
+   "plural": "childhoods",
+   "plural_sound": "z",
+   "meaning_vi": "tuổi thơ",
+   "examples": [
+    {
+     "en": "I had a happy childhood in the countryside.",
+     "vi": "Tôi có một tuổi thơ hạnh phúc ở nông thôn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v03",
+   "lemma": "countryside",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "nông thôn, miền quê",
+   "examples": [
+    {
+     "en": "My grandparents still live in the countryside.",
+     "vi": "Ông bà tôi vẫn sống ở quê."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v04",
+   "lemma": "farm",
+   "pos": "noun",
+   "article": "a",
+   "plural": "farms",
+   "plural_sound": "z",
+   "meaning_vi": "trang trại",
+   "examples": [
+    {
+     "en": "My family used to have a small farm.",
+     "vi": "Gia đình tôi từng có một trang trại nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v05",
+   "lemma": "field",
+   "pos": "noun",
+   "article": "a",
+   "plural": "fields",
+   "plural_sound": "z",
+   "meaning_vi": "cánh đồng",
+   "collocations": [
+    "rice field"
+   ],
+   "examples": [
+    {
+     "en": "We used to play football in the rice fields.",
+     "vi": "Chúng tôi hay đá bóng trên cánh đồng lúa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v06",
+   "lemma": "electricity",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "điện",
+   "examples": [
+    {
+     "en": "Our village didn't use to have electricity.",
+     "vi": "Làng tôi ngày xưa không có điện."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v07",
+   "lemma": "candle",
+   "pos": "noun",
+   "article": "a",
+   "plural": "candles",
+   "plural_sound": "z",
+   "meaning_vi": "cây nến",
+   "examples": [
+    {
+     "en": "We used to study by candle light.",
+     "vi": "Chúng tôi từng học dưới ánh nến."
+    }
+   ],
+   "forms": [
+    "candle"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v08",
+   "lemma": "collect",
+   "pos": "verb",
+   "s3": "collects",
+   "past": "collected",
+   "meaning_vi": "sưu tầm, thu gom",
+   "examples": [
+    {
+     "en": "I used to collect stamps.",
+     "vi": "Tôi từng sưu tầm tem."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v09",
+   "lemma": "fetch",
+   "pos": "verb",
+   "s3": "fetches",
+   "past": "fetched",
+   "meaning_vi": "đi lấy (về)",
+   "examples": [
+    {
+     "en": "Children used to fetch water from the well.",
+     "vi": "Trẻ con từng đi lấy nước từ giếng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v10",
+   "lemma": "pick",
+   "pos": "verb",
+   "s3": "picks",
+   "past": "picked",
+   "meaning_vi": "hái; chọn",
+   "examples": [
+    {
+     "en": "We used to pick fruit in my grandmother's garden.",
+     "vi": "Chúng tôi hay hái quả trong vườn bà."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v11",
+   "lemma": "share",
+   "pos": "verb",
+   "s3": "shares",
+   "past": "shared",
+   "meaning_vi": "chia sẻ, dùng chung",
+   "examples": [
+    {
+     "en": "Five of us used to share one bedroom.",
+     "vi": "Năm người chúng tôi từng ngủ chung một phòng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v12",
+   "lemma": "strict",
+   "pos": "adj",
+   "meaning_vi": "nghiêm khắc",
+   "examples": [
+    {
+     "en": "My teachers used to be very strict.",
+     "vi": "Thầy cô tôi ngày xưa rất nghiêm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v13",
+   "lemma": "simple",
+   "pos": "adj",
+   "meaning_vi": "đơn giản",
+   "examples": [
+    {
+     "en": "Life was simple but happy.",
+     "vi": "Cuộc sống đơn giản nhưng vui."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v14",
+   "lemma": "poor",
+   "pos": "adj",
+   "meaning_vi": "nghèo",
+   "examples": [
+    {
+     "en": "We were poor, but we were never hungry.",
+     "vi": "Nhà nghèo nhưng chưa bao giờ đói."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v15",
+   "lemma": "nowadays",
+   "pos": "adv",
+   "meaning_vi": "ngày nay",
+   "examples": [
+    {
+     "en": "Nowadays, most people have a smartphone.",
+     "vi": "Ngày nay hầu hết mọi người có điện thoại thông minh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u07-v16",
+   "lemma": "anymore",
+   "pos": "adv",
+   "meaning_vi": "không còn … nữa",
+   "examples": [
+    {
+     "en": "I don't play the piano anymore.",
+     "vi": "Tôi không còn chơi piano nữa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can talk about past habits and situations that are no longer true.",
+  "I can use used to and didn't use to correctly.",
+  "I can compare life in the past and life today."
+ ],
+ "grammar": {
+  "id": "en-g-used-to",
+  "title": "used to",
+  "title_vi": "used to (đã từng)",
+  "explain": [
+   "used to + infinitive talks about past habits or states that are not true now: I used to live in Hue. (I don't live there now.)",
+   "Negative: didn't use to (no d): We didn't use to have a TV.",
+   "Question: Did you use to …? — Did you use to walk to school?",
+   "We can also use the past simple, but used to makes it clear that the situation has changed.",
+   "Don't use used to for one single event: I went to Hue in 2015 (not I used to go to Hue in 2015).",
+   "Don't confuse it with be used to + -ing (= be familiar with): I'm used to the heat now."
+  ],
+  "explain_vi": [
+   "used to + nguyên mẫu: thói quen hoặc tình trạng trong quá khứ, NAY KHÔNG CÒN: I used to live in Hue.",
+   "Phủ định: didn't use to (không có d).",
+   "Câu hỏi: Did you use to …?",
+   "Có thể dùng quá khứ đơn, nhưng used to nhấn mạnh rằng tình hình đã thay đổi.",
+   "Không dùng used to cho một sự việc xảy ra một lần: I went to Hue in 2015.",
+   "Đừng nhầm với be used to + V-ing (quen với): I'm used to the heat now."
+  ],
+  "table": {
+   "head": [
+    "",
+    "form",
+    "example"
+   ],
+   "rows": [
+    [
+     "positive",
+     "used to + verb",
+     "I used to play football."
+    ],
+    [
+     "negative",
+     "didn't use to + verb",
+     "We didn't use to have a TV."
+    ],
+    [
+     "question",
+     "Did … use to + verb?",
+     "Did you use to walk to school?"
+    ],
+    [
+     "one event",
+     "past simple",
+     "I moved to Hanoi in 2018."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"hồi xưa tôi hay …\", \"ngày trước …\". Tiếng Anh: used to + nguyên mẫu. Lỗi hay gặp: \"I use to live…\" (thiếu d ở câu khẳng định), \"I didn't used to\" (thừa d ở phủ định), và dùng used to cho việc xảy ra một lần.",
+  "correct": [
+   "I used to live in a small village.",
+   "We didn't use to have electricity.",
+   "Did you use to walk to school?",
+   "I don't play the piano anymore."
+  ],
+  "wrong": [
+   {
+    "text": "I use to live in Hue.",
+    "fix": "I used to live in Hue.",
+    "why_vi": "Khẳng định: used to."
+   },
+   {
+    "text": "We didn't used to have a TV.",
+    "fix": "We didn't use to have a TV.",
+    "why_vi": "Sau didn't: use (không có d)."
+   },
+   {
+    "text": "I used to going to the river.",
+    "fix": "I used to go to the river.",
+    "why_vi": "used to + nguyên mẫu."
+   },
+   {
+    "text": "I used to visit Hue in 2015.",
+    "fix": "I visited Hue in 2015.",
+    "why_vi": "Một lần, có mốc → quá khứ đơn."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ông kể chuyện ngày xưa",
+  "lines": [
+   {
+    "speaker": "Grandson",
+    "text": "Grandpa, what was life like when you were young?",
+    "vi": "Ông ơi, hồi ông còn trẻ cuộc sống thế nào ạ?"
+   },
+   {
+    "speaker": "Grandpa",
+    "text": "It was very simple. We didn't use to have electricity, so we studied by candle light.",
+    "vi": "Rất đơn giản. Ngày xưa không có điện nên ông học dưới ánh nến."
+   },
+   {
+    "speaker": "Grandson",
+    "text": "Did you use to go to school by bike?",
+    "vi": "Ông có đi học bằng xe đạp không ạ?"
+   },
+   {
+    "speaker": "Grandpa",
+    "text": "No, we were poor. I used to walk five kilometers every day.",
+    "vi": "Không, nhà nghèo. Ngày nào ông cũng đi bộ năm cây số."
+   },
+   {
+    "speaker": "Grandpa",
+    "text": "But after school, we used to swim in the river and play in the rice fields. I was happy.",
+    "vi": "Nhưng tan học, bọn ông hay bơi ở sông và chơi trên đồng lúa. Ông vui lắm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "How did Grandpa study at night?",
+    "options": [
+     "by candle light",
+     "with an electric lamp",
+     "he didn't study"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How did he go to school?",
+    "options": [
+     "He walked.",
+     "He rode a bike.",
+     "He took a bus."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did he use to do after school?",
+    "options": [
+     "swim and play in the fields",
+     "work in a factory",
+     "watch TV"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Một thành phố thay đổi",
+  "text": "Da Nang used to be a quiet city. Twenty-five years ago, there didn't use to be many hotels by the beach, and most people used to ride bicycles. Fishermen used to sell their fish on the sand every morning. Nowadays, the city looks very different. Tall hotels line the coast, and the Dragon Bridge is a popular attraction. Many tourists come from abroad. Some older residents say they miss the quiet days, but most agree that life is more comfortable now.",
+  "vi": "Đà Nẵng từng là một thành phố yên tĩnh. Hai mươi lăm năm trước, ven biển không có nhiều khách sạn và phần lớn người dân đi xe đạp. Ngư dân bán cá trên bãi cát mỗi sáng. Ngày nay thành phố trông rất khác. Khách sạn cao tầng chạy dọc bờ biển và cầu Rồng là điểm tham quan nổi tiếng. Nhiều du khách nước ngoài đến. Một số cư dân lớn tuổi nói họ nhớ những ngày yên bình, nhưng phần lớn đồng ý rằng cuộc sống bây giờ tiện nghi hơn.",
+  "questions": [
+   {
+    "q_vi": "How did most people use to travel?",
+    "options": [
+     "by bicycle",
+     "by car",
+     "by motorbike"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where did fishermen use to sell fish?",
+    "options": [
+     "on the sand",
+     "at the supermarket",
+     "on the bridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do most residents agree?",
+    "options": [
+     "Life is more comfortable now.",
+     "Life was better before.",
+     "Nothing has changed."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I used to live in a small village.",
+    "vi": "Tôi từng sống ở một ngôi làng nhỏ."
+   },
+   {
+    "text": "We didn't use to have electricity.",
+    "vi": "Ngày xưa chúng tôi không có điện."
+   },
+   {
+    "text": "Did you use to walk to school?",
+    "vi": "Bạn có từng đi bộ đến trường không?"
+   },
+   {
+    "text": "I don't play the piano anymore.",
+    "vi": "Tôi không còn chơi piano nữa."
+   },
+   {
+    "text": "Nowadays, most people have a smartphone.",
+    "vi": "Ngày nay hầu hết mọi người có điện thoại thông minh."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I used to live in Hue.",
+    "vi": "Tôi từng sống ở Huế."
+   },
+   {
+    "answer": "We didn't use to have a TV.",
+    "vi": "Ngày xưa nhà tôi không có tivi."
+   },
+   {
+    "answer": "Did you use to play football?",
+    "vi": "Bạn có từng chơi bóng đá không?"
+   },
+   {
+    "answer": "My teachers used to be very strict.",
+    "vi": "Thầy cô ngày xưa rất nghiêm."
+   },
+   {
+    "answer": "I don't smoke anymore.",
+    "vi": "Tôi không còn hút thuốc nữa."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ to live near the river.",
+    "vi": "Tôi từng sống gần sông.",
+    "options": [
+     "used",
+     "use",
+     "using"
+    ],
+    "answer": "used",
+    "hint_vi": "khẳng định: used to"
+   },
+   {
+    "text": "We didn't ___ to have a car.",
+    "vi": "Ngày xưa nhà tôi không có ô tô.",
+    "options": [
+     "use",
+     "used",
+     "using"
+    ],
+    "answer": "use",
+    "hint_vi": "sau didn't → use"
+   },
+   {
+    "text": "Did you use to ___ to school?",
+    "vi": "Bạn có từng đi bộ đến trường không?",
+    "options": [
+     "walk",
+     "walking",
+     "walked"
+    ],
+    "answer": "walk",
+    "hint_vi": "use to + nguyên mẫu"
+   },
+   {
+    "text": "I ___ to Da Nang in 2019.",
+    "vi": "Tôi đến Đà Nẵng năm 2019.",
+    "options": [
+     "went",
+     "used to go"
+    ],
+    "answer": "went",
+    "hint_vi": "một lần, có mốc → quá khứ đơn"
+   },
+   {
+    "text": "I don't live there ___.",
+    "vi": "Tôi không còn sống ở đó nữa.",
+    "options": [
+     "anymore",
+     "nowadays",
+     "already"
+    ],
+    "answer": "anymore",
+    "hint_vi": "không còn … nữa"
+   },
+   {
+    "text": "___, people use their phones for everything.",
+    "vi": "Ngày nay người ta dùng điện thoại cho mọi việc.",
+    "options": [
+     "Nowadays",
+     "Anymore",
+     "Used to"
+    ],
+    "answer": "Nowadays",
+    "hint_vi": "ngày nay"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I used to live here.",
+    "vi": "Tôi từng sống ở đây."
+   },
+   {
+    "text": "Life was simple.",
+    "vi": "Cuộc sống đơn giản."
+   },
+   {
+    "text": "We didn't use to have a TV.",
+    "vi": "Ngày xưa không có tivi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Kể cho khách nghe Hội An xưa",
+   "scene_vi": "Ông Wright hỏi về Hội An ngày trước.",
+   "turns": [
+    {
+     "speaker": "Mr. Wright",
+     "text": "Was Hoi An always this busy?",
+     "vi": "Hội An lúc nào cũng đông thế này à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "No, it used to be much quieter. There didn't use to be so many shops.",
+       "ok": true,
+       "why_vi": "used to / didn't use to đúng."
+      },
+      {
+       "text": "No, it use to be quieter. There didn't used to be shops.",
+       "ok": false,
+       "why_vi": "used to (khẳng định); didn't use to (phủ định)."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Wright",
+     "text": "What did people use to do here?",
+     "vi": "Ngày xưa người dân ở đây làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Many families used to work as fishermen or tailors.",
+       "ok": true,
+       "why_vi": "used to + nguyên mẫu."
+      },
+      {
+       "text": "Many families used to working as fishermen.",
+       "ok": false,
+       "why_vi": "used to + nguyên mẫu: work."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Wright",
+     "text": "And do they still do that?",
+     "vi": "Thế bây giờ họ còn làm không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Some do, but most of them don't fish anymore. They work in tourism.",
+       "ok": true,
+       "why_vi": "anymore cho việc không còn."
+      },
+      {
+       "text": "Some do, but most don't fish nowadays anymore used to.",
+       "ok": false,
+       "why_vi": "Câu rối, sai cấu trúc."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "use",
+     "to",
+     "live",
+     "in",
+     "Hue."
+    ],
+    "wrong": 1,
+    "fix": "used",
+    "why_vi": "Khẳng định: used to."
+   },
+   {
+    "words": [
+     "We",
+     "didn't",
+     "used",
+     "to",
+     "have",
+     "a",
+     "TV."
+    ],
+    "wrong": 2,
+    "fix": "use",
+    "why_vi": "Sau didn't: use."
+   },
+   {
+    "words": [
+     "I",
+     "used",
+     "to",
+     "playing",
+     "football."
+    ],
+    "wrong": 3,
+    "fix": "play",
+    "why_vi": "used to + nguyên mẫu."
+   },
+   {
+    "words": [
+     "I",
+     "don't",
+     "live",
+     "there",
+     "nowadays",
+     "anymore."
+    ],
+    "wrong": 4,
+    "fix": "–",
+    "why_vi": "Thừa nowadays: bỏ đi (gõ –)."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "old farm",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "happy childhood",
+    "answer": "a",
+    "why_vi": "h đọc rõ"
+   },
+   {
+    "word": "electric light",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "candle",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "empty field",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "one-room house",
+    "answer": "a",
+    "why_vi": "one đọc /w/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ to work in a bank.",
+    "options": [
+     "used",
+     "use",
+     "was use"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They didn't ___ to like vegetables.",
+    "options": [
+     "use",
+     "used",
+     "using"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ you use to play an instrument?",
+    "options": [
+     "Did",
+     "Do",
+     "Were"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "I moved to Hanoi in 2018.",
+     "I used to move to Hanoi in 2018."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I'm ___ the noise now. (quen với)",
+    "options": [
+     "used to",
+     "use to",
+     "using"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"countryside\" nghĩa là gì?",
+    "options": [
+     "nông thôn",
+     "thành phố",
+     "bờ biển"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"strict\" nghĩa là gì?",
+    "options": [
+     "nghiêm khắc",
+     "đơn giản",
+     "nghèo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"điện\"",
+    "answer": [
+     "electricity"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Phủ định của \"used to\": didn't ___ to",
+    "answer": [
+     "use"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I used to walk five kilometers every day.",
+    "q_vi": "Ông đi bộ bao xa mỗi ngày?",
+    "options": [
+     "5 km",
+     "1 km",
+     "10 km"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "We didn't use to have electricity.",
+    "q_vi": "Ngày xưa không có gì?",
+    "options": [
+     "điện",
+     "nước",
+     "trường học"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Fishermen used to sell their fish on the sand every morning.",
+    "q_vi": "Where did fishermen use to sell fish?",
+    "options": [
+     "on the sand",
+     "in the market"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
