@@ -39,3 +39,8 @@ export function bridgeMissing(state, enUnits) {
   if (!anyPassed(state.courses.de)) out.push('Qua ít nhất 1 unit tiếng Đức');
   return out;
 }
+
+// Phần IELTS nâng cao (Writing Task 1, Speaking Part 3, đề thi thử rút gọn): mở khi đã qua hết cấp B1 tiếng Anh.
+export function ieltsB2Unlocked(state, enUnits) {
+  return ieltsUnlocked(state, enUnits) && levelCleared(enUnits, state.courses.en, 'B1');
+}

@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## IELTS phần nâng cao — 2026-11-28
+- Mở khi qua hết cấp B1 tiếng Anh (học xong hoặc qua kiểm tra đầu vào), tắt cùng nhánh IELTS trong Cài đặt.
+- **Writing Task 1:** Academic (tả biểu đồ cột, có bảng số và mẫu câu tả xu hướng; số liệu tự đặt, có ghi rõ) và General Training (viết thư theo tình huống, 3 gạch đầu dòng). Hiện theo loại đề đã chọn; "Chưa chọn" thì hiện cả hai. Có đồng hồ 20 phút, đếm từ, bài mẫu ≥ 150 từ, checklist tự chấm.
+- **Speaking Part 3:** 2 chủ đề nối với thẻ Part 2 (du lịch; học và dạy), cách trả lời 4 bước, mẫu câu thận trọng, thu âm từng câu.
+- **Đề thi thử rút gọn:** Nghe 10 câu (2 phần, mỗi bài chỉ nghe 1 lần), Đọc 10 câu (T/F/NG, trắc nghiệm, điền từ; 15 phút), Viết Task 1 + Task 2 (60 phút), Nói Part 1–3. Nghe và Đọc chấm tự động (sai chính tả tính là sai, như đề thật); app không đổi ra band.
+- Đề General Training (Reading 3 phần/40 câu/2.150–2.375 từ; Writing Task 1 viết thư ≥ 150 từ, Task 2 ≥ 250 từ) nay đã đối chiếu đủ 2 nguồn (trang chi tiết ielts.org + Cambridge English), bỏ nhãn "cần kiểm lại".
+- Kiểm thử: 88 test qua (thêm kiểm tra mở khóa phần nâng cao, dữ liệu đề thi thử, chấm câu tự gõ); chạy thử trọn đề trong trình duyệt không lỗi.
+
 ## Cấp B2 — 2026-11-28
 - **Đức B2 đủ 14 unit** (Nachrichten → Gesellschaft): Konjunktiv I và lời nói gián tiếp, Konjunktiv II quá khứ, Partizipialattribute, danh từ hóa, các cách thay bị động (sein + zu, sich lassen, -bar) và bị động trạng thái, modal phỏng đoán (muss/dürfte/könnte, soll/will), je … desto / falls / sofern / indem / sodass, Nomen-Verb-Verbindungen, giới từ + Genitiv, TeKaMoLo khi thuyết minh, nguyên mẫu với zu (quá khứ, bị động) trong thư xin việc, nối lập luận, phản bác lịch sự, mô tả số liệu.
 - **Anh B2 đủ 14 unit** (Regrets → Heritage tours): câu điều kiện loại 3 và hỗn hợp, wish / if only / I'd rather / it's time, bị động nâng cao và have something done, đảo ngữ, liên từ đối lập, danh từ hóa, rào đón (hedging), tương lai tiếp diễn và hoàn thành, modal quá khứ, collocation và thành ngữ, câu chẻ, thư khiếu nại trang trọng, lập luận và nhượng bộ, mệnh đề phân từ khi thuyết minh di sản.

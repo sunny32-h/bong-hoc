@@ -152,6 +152,23 @@ group('Nội dung khóa học', () => {
     assert(d.speaking1.length && d.speaking2.length && d.writing2.outline.length === 4);
     assert(d.choose?.academic_vi && d.choose?.general_vi, 'thiếu phần Academic hay General');
     eq(d.format_gt.length, 2);
+    assert(!JSON.stringify(d.format_gt).includes('Cần kiểm lại'), 'General Training đã đối chiếu 2 nguồn');
+    const words = (t) => t.trim().split(/\s+/).length;
+    assert(words(d.writing1_ac.sample) >= 150 && words(d.writing1_gt.sample) >= 150, 'bài mẫu Task 1 phải ≥ 150 từ');
+    for (const x of d.writing1_ac.chart.series) eq(x.values.length, d.writing1_ac.chart.years.length);
+    assert(d.speaking3.topics.length >= 2 && d.speaking3.topics.every((t) => t.questions.length >= 3));
+    const m = d.mock;
+    eq(m.listening.parts.flatMap((p) => p.items).length, 10);
+    eq(m.reading.items.length, 10);
+    for (const it of [...m.listening.parts.flatMap((p) => p.items), ...m.reading.items]) {
+      if (it.type === 'type') assert(it.answer?.length, 'thiếu đáp án');
+      else if (it.type === 'tfng') assert(['TRUE', 'FALSE', 'NOT GIVEN'].includes(it.answer));
+      else assert(it.answer >= 0 && it.answer < it.options.length && new Set(it.options).size === it.options.length, 'trắc nghiệm lỗi');
+    }
+    for (const it of m.listening.parts[0].items) assert(it.answer.some((a) => m.listening.parts[0].audio.toLowerCase().includes(a.toLowerCase())), `đáp án "${it.answer[0]}" không có trong bài nghe`);
+    for (const it of m.reading.items.filter((x) => x.type === 'type')) assert(m.reading.passage.includes(it.answer[0]), `"${it.answer[0]}" không có trong bài đọc`);
+    const { mockTypedOk } = await import('../app/screens/ielts.js');
+    assert(mockTypedOk('Central Market', ['central market']) && mockTypedOk('35', ['35']) && !mockTypedOk('Fletch', ['Fletcher']), 'chấm câu tự gõ');
   });
 });
 

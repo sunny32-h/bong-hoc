@@ -289,7 +289,7 @@ import { levelScore } from '../app/screens/leveltest.js';
 import { gamesFor } from '../app/games/index.js';
 import { LANGS } from '../app/lang/index.js';
 import { shuffleChoices } from '../app/ui/dom.js';
-import { levelCleared, bridgeUnlocked, travelUnlocked, ieltsUnlocked } from '../app/core/extras.js';
+import { levelCleared, bridgeUnlocked, travelUnlocked, ieltsUnlocked, ieltsB2Unlocked } from '../app/core/extras.js';
 import { badges } from '../app/core/badges.js';
 import { unitRank, reached, casesFor, kasusPool, ARTICLES, fillSentence, TENSES } from '../app/games/drills.js';
 
@@ -356,6 +356,12 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!ieltsUnlocked(st, withB1), 'có B1 → phải qua B1 Unit 5');
     st.courses.en.units['en-b1-u04'] = { passed: true };
     assert(ieltsUnlocked(st, withB1));
+    const fullB1 = [...withB1, { id: 'en-b1-u05', level: 'B1', available: true }];
+    assert(!ieltsB2Unlocked(st, fullB1), 'phần IELTS nâng cao: phải qua hết B1');
+    st.courses.en.placement.mastered.push('en-b1-u05');
+    assert(ieltsB2Unlocked(st, fullB1));
+    st.settings.ielts = false;
+    assert(!ieltsB2Unlocked(st, fullB1), 'tắt IELTS thì tắt cả phần nâng cao');
     eq(defaultState().settings.ieltsType, 'undecided');
   });
   test('thứ tự unit dùng để mở bài luyện', () => {

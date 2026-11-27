@@ -107,3 +107,12 @@ Ghi chú: năm xây Cổng Brandenburg hai nguồn ghi khác nhau (1788–1791 v
 
 Ghi chú B2: Tràng An có hai năm khác nhau (bài riêng ghi 2014, danh sách ghi 2016) nên không đưa vào bài. Số đảo của vịnh Hạ Long không nêu. Truyền thuyết hồ Hoàn Kiếm chỉ kể như truyền thuyết. Mọi số liệu thống kê trong Đức B2 U13, Anh B2 U5–U6 là số liệu ví dụ tự đặt và đều ghi rõ trong bài. Các thành ngữ, collocation là kiến thức ngôn ngữ phổ thông, câu ví dụ do app tự viết.
 
+## IELTS phần nâng cao
+
+| Nguồn | Dùng cho |
+|---|---|
+| [ielts.org: General Training – Writing](https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-writing) · [Reading](https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-reading) + Cambridge English (đã ghi ở giai đoạn 4) | General Training: Task 1 viết thư ≥ 150 từ khoảng 20 phút, Task 2 ≥ 250 từ khoảng 40 phút, Task 2 tính gấp đôi; Reading 3 phần, 2.150–2.375 từ, 40 câu. Nay đủ 2 nguồn |
+| [ielts.org: Academic – Writing](https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing) + Cambridge English | Academic Task 1: tả biểu đồ/bảng/sơ đồ, ≥ 150 từ, khoảng 20 phút; mọi thông tin nằm trong hình |
+
+Ghi chú: biểu đồ, bài nghe, bài đọc, đề viết và bài mẫu trong phần nâng cao đều do app tự viết; số liệu biểu đồ là số tự đặt. App không đổi điểm 10 câu ra band vì bảng quy đổi chính thức áp dụng cho đề 40 câu.
+

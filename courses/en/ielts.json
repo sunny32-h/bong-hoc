@@ -1,9 +1,9 @@
 {
  "id": "en-ielts",
  "title_vi": "Làm quen đề IELTS",
- "intro_vi": "Nhánh IELTS chạy song song với khóa Anh, không thay khóa chính. Phần này giúp mày hiểu đề trông thế nào, chấm theo tiêu chí gì, và tập trước Speaking Part 1–2, Reading True/False/Not Given, dàn ý Writing Task 2. Mục tiêu của mày: 6.5. App chấm tự động được phần đọc; nói và viết là tự chấm theo checklist, muốn biết band thật nên nhờ giáo viên chấm vài bài.",
+ "intro_vi": "Nhánh IELTS chạy song song với khóa Anh, không thay khóa chính. Phần này giúp mày hiểu đề trông thế nào, chấm theo tiêu chí gì, và tập trước Speaking Part 1–2, Reading True/False/Not Given, dàn ý Writing Task 2. Qua hết B1 thì mở thêm Writing Task 1, Speaking Part 3 và đề thi thử rút gọn có bấm giờ. Mục tiêu của mày: 6.5. App chấm tự động được phần đọc; nói và viết là tự chấm theo checklist, muốn biết band thật nên nhờ giáo viên chấm vài bài.",
  "version_vi": "Listening và Speaking của Academic và General Training giống hệt nhau; chỉ Reading và Writing khác. Chọn loại trong Cài đặt (hiện đang \"Chưa chọn\" thì app hiện cả hai).",
- "sources_vi": "Cấu trúc đề và tên tiêu chí đối chiếu ielts.org và cambridgeenglish.org (tháng 11/2026). Câu hỏi luyện tập, bài đọc và bài mẫu do app tự viết, không phải đề thật.",
+ "sources_vi": "Cấu trúc đề và tên tiêu chí đối chiếu ielts.org và cambridgeenglish.org (tháng 11/2026; phần General Training đọc thêm trang chi tiết của ielts.org ngày 27/11/2026). Câu hỏi luyện tập, bài đọc và bài mẫu do app tự viết, không phải đề thật.",
  "delivery_vi": "Theo ielts.org (thông báo 05/03/2026): từ giữa năm 2026 IELTS không còn thi trên giấy, mọi bài thi làm trên máy tính; một số nơi cho chọn viết phần Writing trên giấy (Writing on Paper). Thời điểm áp dụng khác nhau theo từng nước, nên kiểm tra với nơi đăng ký thi.",
  "format": [
   {
@@ -206,7 +206,7 @@
    "Đúng ít nhất 250 từ khi viết bài đầy đủ",
    "Không viết gạch đầu dòng trong bài thật"
   ],
-  "note_vi": "Task 2 là bài luận, chiếm phần điểm lớn hơn Task 1 ở bản Academic (đã kiểm 2 nguồn). Với General Training, theo Cambridge Task 2 cũng là bài luận — cần kiểm lại."
+  "note_vi": "Task 2 là bài luận và tính điểm gấp đôi Task 1, ở cả Academic và General Training (đã đối chiếu ielts.org và Cambridge English)."
  },
  "choose": {
   "title_vi": "Academic hay General Training?",
@@ -221,15 +221,430 @@
    "skill": "Reading (General Training)",
    "skill_vi": "Đọc",
    "time_vi": "60 phút",
-   "parts_vi": "Cần kiểm lại: theo Cambridge English có 3 phần, 40 câu, văn bản đời thường và nơi làm việc rồi một bài dài (chưa đọc được trang chi tiết của ielts.org)",
-   "note_vi": "Thời gian 60 phút: đã đối chiếu 2 nguồn."
+   "parts_vi": "3 phần khó dần, tổng 2.150–2.375 từ, 40 câu. Phần 1: văn bản đời thường (thông báo, quảng cáo, lịch trình); Phần 2: văn bản công việc (mô tả công việc, hợp đồng, tài liệu đào tạo); Phần 3: một bài dài về chủ đề chung.",
+   "note_vi": "Đối chiếu ielts.org và Cambridge English. Gõ sai chính tả hoặc ngữ pháp trong câu trả lời bị trừ điểm."
   },
   {
    "skill": "Writing (General Training)",
    "skill_vi": "Viết",
    "time_vi": "60 phút",
-   "parts_vi": "Cần kiểm lại: theo Cambridge English, Task 1 là viết thư (thân mật, bán trang trọng hoặc trang trọng), ≥ 150 từ; Task 2 là bài luận, ≥ 250 từ (chưa đọc được trang chi tiết của ielts.org)",
-   "note_vi": "Thời gian 60 phút: đã đối chiếu 2 nguồn."
+   "parts_vi": "Task 1: viết thư theo tình huống (ví dụ hỏi thông tin, giải thích một việc), ≥ 150 từ, khoảng 20 phút · Task 2: bài luận về một quan điểm, lập luận hoặc vấn đề, ≥ 250 từ, khoảng 40 phút",
+   "note_vi": "Đối chiếu ielts.org và Cambridge English. Task 2 tính điểm gấp đôi Task 1; không viết gạch đầu dòng."
   }
- ]
+ ],
+ "b2_intro_vi": "Phần nâng cao (mở khi qua hết cấp B1 tiếng Anh): Writing Task 1, Speaking Part 3 và một đề thi thử rút gọn có bấm giờ. Đề thật dài hơn nhiều (40 câu nghe, 40 câu đọc); bài ở đây do app tự viết để mày quen nhịp và dạng câu, không đổi ra band.",
+ "writing1_ac": {
+  "title_vi": "Writing Task 1 (Academic): tả biểu đồ",
+  "explain_vi": "Đề cho một biểu đồ, bảng hoặc sơ đồ; mày tả lại bằng lời của mình, ít nhất 150 từ, khoảng 20 phút. Mọi thông tin cần dùng đều nằm trong hình, không cần (và không nên) đưa ý kiến cá nhân hay giải thích nguyên nhân. Bố cục dễ dùng: (1) Mở bài: viết lại đề bằng lời khác. (2) Overview: 1–2 câu nêu xu hướng/điểm nổi bật nhất. (3)–(4) Hai đoạn chi tiết có số liệu, có so sánh.",
+  "prompt": "The chart below shows the number of visitors (in thousands) to three attractions in a coastal town between 2019 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data_note_vi": "Số liệu do app tự đặt để luyện tập, không phải số liệu thật.",
+  "chart": {
+   "unit": "thousand visitors",
+   "years": [
+    "2019",
+    "2020",
+    "2022",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "Night market",
+     "values": [
+      120,
+      40,
+      150,
+      210
+     ]
+    },
+    {
+     "name": "History museum",
+     "values": [
+      80,
+      30,
+      70,
+      75
+     ]
+    },
+    {
+     "name": "Island boat tours",
+     "values": [
+      60,
+      10,
+      90,
+      160
+     ]
+    }
+   ]
+  },
+  "language": [
+   {
+    "en": "The chart illustrates / compares …",
+    "vi": "Biểu đồ minh họa / so sánh …"
+   },
+   {
+    "en": "Overall, … while …",
+    "vi": "Nhìn chung, … trong khi …"
+   },
+   {
+    "en": "rose sharply / dropped dramatically / remained stable",
+    "vi": "tăng mạnh / giảm mạnh / giữ ổn định"
+   },
+   {
+    "en": "a sharp rise in … / a slight fall in …",
+    "vi": "sự tăng mạnh của … / sự giảm nhẹ của …"
+   },
+   {
+    "en": "reaching a peak of … / falling to a low of …",
+    "vi": "đạt đỉnh … / rơi xuống mức thấp nhất …"
+   },
+   {
+    "en": "almost tripled / roughly doubled",
+    "vi": "gần gấp ba / khoảng gấp đôi"
+   },
+   {
+    "en": "By contrast, … / Similarly, …",
+    "vi": "Ngược lại, … / Tương tự, …"
+   }
+  ],
+  "sample": "The bar chart compares the number of people who visited three tourist attractions in a coastal town in 2019, 2020, 2022 and 2024.\n\nOverall, visitor numbers at all three attractions fell sharply in 2020 and then recovered. The night market was the most popular attraction throughout the period, while the island boat tours showed the most dramatic growth.\n\nIn 2019, the night market attracted 120,000 visitors, compared with 80,000 at the history museum and 60,000 on the boat tours. In 2020, these figures dropped dramatically to 40,000, 30,000 and only 10,000 respectively.\n\nAfter that, the night market and the boat tours grew rapidly. By 2024, the night market had reached a peak of 210,000 visitors, and the number of people taking boat tours had risen to 160,000, almost triple the 2019 figure. By contrast, the history museum recovered only slightly, with 70,000 visitors in 2022 and 75,000 in 2024, which was still below its 2019 level.",
+  "checklist_vi": [
+   "Mở bài viết lại đề bằng từ khác, không chép nguyên đề",
+   "Có đoạn Overview nêu xu hướng chính (không cần số liệu)",
+   "Số liệu chọn lọc, chính xác, có đơn vị",
+   "Có so sánh (compared with, while, by contrast, respectively)",
+   "Dùng đúng thì (quá khứ cho năm đã qua; had + V3 với by + năm)",
+   "Không đưa ý kiến hay đoán nguyên nhân",
+   "Ít nhất 150 từ"
+  ]
+ },
+ "writing1_gt": {
+  "title_vi": "Writing Task 1 (General Training): viết thư",
+  "explain_vi": "Đề cho một tình huống và 3 gạch đầu dòng; mày viết thư (thân mật, bán trang trọng hoặc trang trọng tùy người nhận), ít nhất 150 từ, khoảng 20 phút. Phải trả lời đủ CẢ BA gạch đầu dòng và giữ giọng văn hợp với người nhận. Mở bằng Dear …, nêu ngay lý do viết thư, mỗi gạch đầu dòng một đoạn, rồi kết thư.",
+  "prompt": "You recently stayed at a hotel, and after you left you realised you had left a personal item in your room. Write a letter to the hotel manager. In your letter: give details of your stay, describe the item you left, and explain what you would like the manager to do.",
+  "language": [
+   {
+    "en": "I am writing to ask whether …",
+    "vi": "Tôi viết thư để hỏi liệu …"
+   },
+   {
+    "en": "I stayed in room … from … to …",
+    "vi": "Tôi ở phòng … từ … đến …"
+   },
+   {
+    "en": "It is a … with … on it.",
+    "vi": "Đó là một … có … trên đó."
+   },
+   {
+    "en": "I would be grateful if you could …",
+    "vi": "Tôi rất biết ơn nếu ông/bà có thể …"
+   },
+   {
+    "en": "I would, of course, be happy to pay for …",
+    "vi": "Tất nhiên tôi sẵn lòng trả phí …"
+   },
+   {
+    "en": "Thank you in advance for your help.",
+    "vi": "Cảm ơn trước sự giúp đỡ của ông/bà."
+   }
+  ],
+  "sample": "Dear Sir or Madam,\n\nI am writing to ask whether you could help me find an item that I left at your hotel last week.\n\nI stayed in room 412 from 3 to 6 May with my family. We enjoyed our stay very much, and your staff were extremely helpful, especially at the reception desk.\n\nUnfortunately, when I arrived home, I realised that I had left my e-reader in the drawer next to the bed. It is a small black device in a dark blue cover with my initials, L.N., on the front. It is quite old, but it has great personal value because it was a gift from my father.\n\nI would be grateful if you could check whether it has been found. If so, could you please send it to the address below by registered post? I would, of course, be happy to pay for the postage.\n\nThank you in advance for your help. I look forward to hearing from you.\n\nYours faithfully,\nLinh Nguyen",
+  "checklist_vi": [
+   "Mở thư đúng kiểu (Dear Sir or Madam / Dear Mr …) và nêu ngay lý do viết",
+   "Trả lời đủ cả 3 gạch đầu dòng, mỗi ý một đoạn",
+   "Giọng văn hợp người nhận (ở đây: trang trọng, không rút gọn)",
+   "Có yêu cầu lịch sự (I would be grateful if you could …)",
+   "Có câu kết và lời chào cuối phù hợp",
+   "Ít nhất 150 từ"
+  ],
+  "note_vi": "Yours faithfully khi không biết tên người nhận, Yours sincerely khi biết tên – đây là quy ước kiểu Anh, thường gặp trong bài mẫu IELTS."
+ },
+ "speaking3": {
+  "title_vi": "Speaking Part 3: thảo luận",
+  "explain_vi": "Part 3 kéo dài 4–5 phút. Giám khảo hỏi những câu trừu tượng hơn, nối với chủ đề Part 2: so sánh, đánh giá, dự đoán, nói về xã hội chứ không chỉ về mày. Cách trả lời 4 bước: (1) trả lời thẳng, (2) giải thích lý do, (3) cho ví dụ, (4) nêu mặt còn lại hoặc kết lại. Dùng ngôn ngữ thận trọng (It depends on …, I'd say …, generally speaking …).",
+  "topics": [
+   {
+    "topic": "Tourism",
+    "topic_vi": "Du lịch",
+    "linked_vi": "Nối với thẻ Part 2 \"a place you would recommend to tourists\"",
+    "questions": [
+     "Why do you think some places become very popular with tourists?",
+     "What problems can tourism cause for local people?",
+     "Do you think tourism will change much in the future? How?"
+    ],
+    "sample": "I'd say there are a few reasons why some places become so popular. The most obvious one is social media: when a photo of a beautiful beach goes viral, thousands of people want to see it for themselves. Good transport also plays a part; for example, when a new airport opens, a quiet town can suddenly become a major destination. On the other hand, popularity isn't always positive, because it can lead to overcrowding and rising prices for local people."
+   },
+   {
+    "topic": "Learning and teaching",
+    "topic_vi": "Học và dạy",
+    "linked_vi": "Nối với thẻ Part 2 \"a person who helped you learn something new\"",
+    "questions": [
+     "What makes someone a good teacher?",
+     "Is it better to learn new skills from a person or from the internet?",
+     "How might education be different in twenty years?"
+    ],
+    "sample": "Generally speaking, I think learning from a person is more effective, at least at the beginning. A teacher can notice your mistakes and explain things in a way that suits you, whereas a video can't answer your questions. Having said that, the internet is incredibly useful for practice. For instance, I learned a lot of pronunciation from online videos. So it probably depends on the skill: for something practical like cooking, a person is best, but for extra practice, online resources are great."
+   }
+  ],
+  "language": [
+   {
+    "en": "It depends on … / I'd say that …",
+    "vi": "Còn tùy vào … / Tôi cho rằng …"
+   },
+   {
+    "en": "Generally speaking, … / On the whole, …",
+    "vi": "Nói chung, …"
+   },
+   {
+    "en": "Having said that, … / On the other hand, …",
+    "vi": "Dù vậy, … / Mặt khác, …"
+   },
+   {
+    "en": "For instance, … / A good example is …",
+    "vi": "Ví dụ, … / Một ví dụ điển hình là …"
+   },
+   {
+    "en": "In the future, it's likely that … / I expect that …",
+    "vi": "Trong tương lai, có khả năng … / Tôi dự đoán …"
+   },
+   {
+    "en": "That's an interesting question. Let me think …",
+    "vi": "Câu hỏi thú vị. Để tôi nghĩ một chút … (câu câu giờ tự nhiên)"
+   }
+  ],
+  "checklist_vi": [
+   "Trả lời thẳng câu hỏi trước",
+   "Có lý do và ví dụ cụ thể",
+   "Nói về xã hội/người nói chung, không chỉ về bản thân",
+   "Có nêu mặt còn lại hoặc so sánh (whereas, on the other hand)",
+   "Dùng ngôn ngữ thận trọng và dự đoán (I'd say, it's likely that)",
+   "Mỗi câu trả lời khoảng 4–6 câu, ít ngập ngừng"
+  ]
+ },
+ "mock": {
+  "title_vi": "Đề thi thử IELTS rút gọn",
+  "intro_vi": "Làm lần lượt 4 phần như thi thật. Nghe: mỗi bài chỉ được nghe MỘT lần. Đọc và Viết có đồng hồ đếm ngược (thời gian rút gọn theo số câu). Điểm Nghe và Đọc chỉ là số câu đúng trên 10; app không đổi ra band vì bảng quy đổi chính thức dành cho đề 40 câu.",
+  "listening": {
+   "time_vi": "khoảng 6 phút",
+   "parts": [
+    {
+     "title_vi": "Part 1: Đặt chỗ lớp nấu ăn (điền thông tin, mỗi chỗ tối đa HAI TỪ và/hoặc một số)",
+     "audio": "Woman: Good morning, Lotus Cooking School. How can I help? Man: Hi, I'd like to book a cooking class for this Saturday. Woman: Certainly. Is that the morning or the afternoon class? Man: The morning one, please. Woman: And how many people? Man: Two, my wife and me. Woman: Can I have your surname? Man: Yes, it's Fletcher. F-L-E-T-C-H-E-R. Woman: Thank you. The morning class starts at nine thirty, and we meet at the central market. Man: Great. And how much is it? Woman: It's thirty-five dollars per person, and that includes lunch. Man: Perfect.",
+     "items": [
+      {
+       "type": "type",
+       "q_vi": "Day of the class: ______",
+       "answer": [
+        "Saturday"
+       ]
+      },
+      {
+       "type": "type",
+       "q_vi": "Number of people: ______",
+       "answer": [
+        "2",
+        "two"
+       ]
+      },
+      {
+       "type": "type",
+       "q_vi": "Surname: ______",
+       "answer": [
+        "Fletcher"
+       ]
+      },
+      {
+       "type": "type",
+       "q_vi": "Meeting place: the ______",
+       "answer": [
+        "central market",
+        "the central market"
+       ]
+      },
+      {
+       "type": "type",
+       "q_vi": "Price per person: $ ______",
+       "answer": [
+        "35",
+        "thirty-five",
+        "thirty five"
+       ]
+      }
+     ]
+    },
+    {
+     "title_vi": "Part 4: Bài giảng ngắn về du lịch bền vững (chọn đáp án)",
+     "audio": "Today I'd like to look at sustainable tourism in small island communities. Traditionally, most income on these islands came from fishing. However, over the last twenty years, tourism has become the main source of jobs. The biggest challenge is water. Islands often have limited fresh water, and hotels use far more of it than local homes. One island I studied introduced a simple rule: every new hotel must collect rainwater. As a result, water shortages in the dry season became much less common. Another issue is waste. Plastic bottles are the main problem, so several hotels now offer free drinking water to guests who bring their own bottles. Finally, researchers suggest that the most successful projects are those in which local people are involved in decisions from the very beginning.",
+     "items": [
+      {
+       "type": "mc",
+       "q_vi": "In the past, most income on the islands came from",
+       "options": [
+        "fishing",
+        "tourism",
+        "farming"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "q_vi": "What is described as the biggest challenge?",
+       "options": [
+        "water",
+        "transport",
+        "noise"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "q_vi": "What must every new hotel on one island do?",
+       "options": [
+        "collect rainwater",
+        "stop using plastic",
+        "employ local people"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "q_vi": "Several hotels offer free drinking water to guests who",
+       "options": [
+        "bring their own bottles",
+        "stay more than a week",
+        "book online"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "q_vi": "According to researchers, the most successful projects",
+       "options": [
+        "involve local people from the start",
+        "are run by large companies",
+        "are the cheapest to start"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "minutes": 15,
+   "title": "The return of the night market",
+   "passage": "For centuries, markets have been at the heart of life in Southeast Asian towns. Night markets in particular, where traders set up stalls after the heat of the day, have long been places where people meet, eat and shop. In recent decades, however, many traditional markets have struggled. Large supermarkets offered air-conditioned shopping and fixed prices, and younger people increasingly preferred to buy online.\n\nYet in the last ten years, night markets have enjoyed a surprising revival. One reason is tourism. Visitors are often keen to experience what they see as authentic local life, and a busy market full of food stalls offers exactly that. Some town councils have responded by closing streets to traffic in the evening and providing lighting, seating and public toilets.\n\nThe revival has not been welcomed by everyone. Residents living near popular markets sometimes complain about noise and rubbish, and some long-established traders say that rents for stalls have risen so much that they can no longer afford them. Critics also argue that certain markets now sell mainly cheap souvenirs rather than local products, and that they have lost the character that made them attractive in the first place.\n\nSupporters reply that well-managed markets can benefit both visitors and locals. In several towns, councils reserve a proportion of stalls for small producers, such as farmers and craftspeople, and charge them lower rents. Others limit the number of stalls selling souvenirs. Whether these measures will be enough to protect the traditional market remains to be seen.",
+   "note_vi": "Bài đọc do app tự viết để luyện tập.",
+   "items": [
+    {
+     "type": "tfng",
+     "statement": "Night markets traditionally opened after the hottest part of the day.",
+     "answer": "TRUE",
+     "why_vi": "\"after the heat of the day\"."
+    },
+    {
+     "type": "tfng",
+     "statement": "Supermarkets were cheaper than traditional markets.",
+     "answer": "NOT GIVEN",
+     "why_vi": "Bài nói supermarkets có điều hòa và giá cố định, không nói rẻ hơn."
+    },
+    {
+     "type": "tfng",
+     "statement": "Night markets have become less popular over the last ten years.",
+     "answer": "FALSE",
+     "why_vi": "Bài nói ngược lại: \"a surprising revival\"."
+    },
+    {
+     "type": "tfng",
+     "statement": "Some councils have closed streets to cars in the evening.",
+     "answer": "TRUE",
+     "why_vi": "\"closing streets to traffic in the evening\"."
+    },
+    {
+     "type": "mc",
+     "q": "According to the passage, why are tourists attracted to night markets?",
+     "options": [
+      "They want to experience authentic local life.",
+      "Prices are lower than in shops.",
+      "They are open all night."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What problem do some long-established traders mention?",
+     "options": [
+      "Rents for stalls have become too high.",
+      "There are not enough customers.",
+      "The markets are too dark."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What do critics say about some markets?",
+     "options": [
+      "They sell mainly cheap souvenirs.",
+      "They are too far from the town centre.",
+      "They do not sell food."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "type",
+     "q": "Complete: Some councils reserve stalls for small producers and charge them lower ______. (ONE WORD)",
+     "answer": [
+      "rents"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Complete: Other councils limit the number of stalls selling ______. (ONE WORD)",
+     "answer": [
+      "souvenirs"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Complete: Younger people increasingly preferred to buy ______. (ONE WORD)",
+     "answer": [
+      "online"
+     ]
+    }
+   ]
+  },
+  "writing": {
+   "minutes": 60,
+   "task2_prompt": "In many cities, old buildings are being replaced by modern ones. Some people think this is necessary for development, while others believe old buildings should be preserved. Discuss both views and give your own opinion.",
+   "task2_checklist_vi": [
+    "Mở bài viết lại đề và nêu quan điểm",
+    "Bàn cả hai quan điểm (discuss both views), mỗi bên một đoạn",
+    "Nêu rõ ý kiến riêng (thường ở mở bài và kết bài)",
+    "Mỗi đoạn có ý chính + giải thích + ví dụ",
+    "Có từ nối đa dạng, không lặp",
+    "Ít nhất 250 từ"
+   ],
+   "note_vi": "Đề thật cho 60 phút cho cả hai bài; nên dành khoảng 20 phút cho Task 1 và 40 phút cho Task 2 (Task 2 tính điểm gấp đôi)."
+  },
+  "speaking": {
+   "part1": [
+    "Do you prefer spending time indoors or outdoors? Why?",
+    "How often do you use public transport?",
+    "What kind of music do you enjoy?"
+   ],
+   "part2": {
+    "card": "Describe a festival or celebration that is important in your country.",
+    "points": [
+     "what the festival is",
+     "when it takes place",
+     "what people do during it",
+     "and explain why it is important"
+    ]
+   },
+   "part3": [
+    "How have festivals changed in your country in recent years?",
+    "Do you think traditional festivals will still be important in the future?",
+    "Should governments spend money on public celebrations?"
+   ]
+  }
+ }
 }
