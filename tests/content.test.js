@@ -86,4 +86,27 @@ group('Nội dung khóa học', () => {
     const e = await json('courses/en/a1/u04.json');
     eq(d.vocab.find((v) => v.lemma === 'Buch').cognate_group, e.vocab.find((v) => v.lemma === 'book').cognate_group);
   });
+  for (const c of ['de', 'en']) {
+    test(`${c}: bài luyện riêng (drills.json) hợp lệ`, async () => {
+      const cj = await json(`courses/${c}/course.json`);
+      const ids = new Set(flatUnits(cj).map((u) => u.id));
+      const d = await json(`courses/${c}/drills.json`);
+      const errs = [];
+      const all = [...(d.verbpos || []), ...(d.minpairs || []), ...(d.tenses || [])];
+      assert(all.length >= 20, 'quá ít câu luyện');
+      for (const x of all) if (!ids.has(x.from)) errs.push(`from lạ: ${x.from}`);
+      for (const x of d.verbpos || []) {
+        if (!(x.slot >= 0 && x.slot <= x.words.length)) errs.push(`vị trí sai: ${x.words.join(' ')}`);
+        if (!x.why_vi) errs.push(`thiếu giải thích: ${x.words.join(' ')}`);
+      }
+      for (const x of d.minpairs || []) if (x.pair.length !== 2 || !x.ipa || x.ipa.some((i) => !i)) errs.push(`cặp âm thiếu IPA: ${x.pair}`);
+      for (const x of d.tenses || []) {
+        if (!x.options.includes(x.answer)) errs.push(`đáp án ngoài lựa chọn: ${x.text}`);
+        if (new Set(x.options).size !== x.options.length) errs.push(`lựa chọn trùng: ${x.text}`);
+        if (x.text.split('___').length - 1 !== x.answer.split(' … ').length) errs.push(`số chỗ trống không khớp: ${x.text}`);
+      }
+      assert(!errs.length, errs.join('\n'));
+    });
+  }
 });
+

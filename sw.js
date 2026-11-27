@@ -25,6 +25,7 @@ const SHELL_FILES = [
 async function unitFiles() {
   const out = [];
   for (const c of ['de', 'en']) {
+    out.push(`courses/${c}/drills.json`);
     try {
       const cj = await (await fetch(`courses/${c}/course.json`)).json();
       for (const lv of cj.levels) {

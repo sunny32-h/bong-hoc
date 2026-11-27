@@ -289,6 +289,7 @@ import { levelScore } from '../app/screens/leveltest.js';
 import { gamesFor } from '../app/games/index.js';
 import { LANGS } from '../app/lang/index.js';
 import { shuffleChoices } from '../app/ui/dom.js';
+import { unitRank, reached, casesFor, kasusPool, ARTICLES, fillSentence, TENSES } from '../app/games/drills.js';
 
 group('Kiểm tra đầu vào và thi cuối cấp', () => {
   const mk = (id) => ({ id, title: id, test: { items: [
@@ -318,6 +319,28 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!gamesFor(LANGS.de, unit).includes('derdiedas'));
     assert(!gamesFor(LANGS.en, unit).includes('aanthe'));
     assert(!gamesFor(LANGS.de, unit).includes('match'), 'ít hơn 6 từ thì ẩn Ghép cặp');
+  });
+  test('thứ tự unit dùng để mở bài luyện', () => {
+    assert(unitRank('de-a2-u03') > unitRank('de-a1-u14'));
+    assert(reached('de-a1-u06', 'de-a1-u06') && !reached('de-a1-u05', 'de-a1-u06'));
+    eq(casesFor('de-a1-u04'), ['nom']);
+    eq(casesFor('de-a1-u10'), ['nom', 'akk']);
+    eq(casesFor('de-a2-u05'), ['nom', 'akk', 'dat']);
+  });
+  test('Kasus: đáp án khớp bảng mạo từ và nằm trong lựa chọn', () => {
+    const unit = { id: 'de-a2-u05', vocab: [
+      { pos: 'noun', gender: 'm', article: 'der', lemma: 'Tisch' }, { pos: 'noun', gender: 'f', article: 'die', lemma: 'Lampe' },
+      { pos: 'noun', gender: 'n', article: 'das', lemma: 'Bett' }] };
+    for (let k = 0; k < 20; k++) for (const q of kasusPool(unit)) {
+      eq(q.answer, ARTICLES[q.kind][q.cs][q.v.gender]);
+      assert(q.options.includes(q.answer) && new Set(q.options).size === q.options.length);
+    }
+    eq(ARTICLES.def.dat.f, 'der'); eq(ARTICLES.indef.akk.m, 'einen');
+  });
+  test('Dòng thời gian: ghép câu đúng chỗ trống', () => {
+    eq(fillSentence('___ you ever ___ durian?', 'Have … tried'), 'Have you ever tried durian?');
+    eq(fillSentence('Your bag looks heavy. I ___ it for you.', "'ll carry"), "Your bag looks heavy. I'll carry it for you.");
+    assert(Object.keys(TENSES).length === 7);
   });
   test('xáo lựa chọn trắc nghiệm vẫn giữ đúng đáp án', () => {
     const q = { q_vi: '?', options: ['đúng', 'sai 1', 'sai 2', 'sai 3'], answer: 0 };

@@ -1,0 +1,607 @@
+{
+ "course": "en",
+ "note_vi": "Bài luyện riêng của khóa Anh. Câu tự viết. Mỗi mục có \"from\": unit đã dạy đủ kiến thức cần thiết; mục chỉ hiện từ unit đó trở đi. IPA cặp âm do tools/check_sources.py đối chiếu (Wiktionary + CMU).",
+ "minpairs": [
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm ngắn /ɪ/ – dài /i/",
+   "pair": [
+    "ship",
+    "sheep"
+   ],
+   "ipa": [
+    "/ʃɪp/",
+    "/ˈʃiːp/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm ngắn /ɪ/ – dài /i/",
+   "pair": [
+    "live",
+    "leave"
+   ],
+   "ipa": [
+    "/ˈlɪv/",
+    "/ˈliːv/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm ngắn /ɪ/ – dài /i/",
+   "pair": [
+    "sit",
+    "seat"
+   ],
+   "ipa": [
+    "/sɪt/",
+    "/siːt/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /ʊ/ – /u/",
+   "pair": [
+    "full",
+    "fool"
+   ],
+   "ipa": [
+    "/fʊl/",
+    "/ful/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /ʊ/ – /u/",
+   "pair": [
+    "pull",
+    "pool"
+   ],
+   "ipa": [
+    "/pʊl/",
+    "/pul/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/θ/ – /s/",
+   "pair": [
+    "think",
+    "sink"
+   ],
+   "ipa": [
+    "/ˈθɪŋk/",
+    "/ˈsɪŋk/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/θ/ – /s/",
+   "pair": [
+    "mouth",
+    "mouse"
+   ],
+   "ipa": [
+    "/maʊθ/",
+    "/maʊs/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/θ/ – /t/",
+   "pair": [
+    "three",
+    "tree"
+   ],
+   "ipa": [
+    "/θriː/",
+    "/triː/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/θ/ – /t/",
+   "pair": [
+    "thank",
+    "tank"
+   ],
+   "ipa": [
+    "/θæŋk/",
+    "/tæŋk/"
+   ],
+   "note_vi": "Người Mỹ thường đọc nguyên âm này gần /eɪ/ trước ng (Wiktionary ghi [θeɪŋk]); từ điển CMU và từ điển cho người học ghi /æ/."
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/ð/ – /d/",
+   "pair": [
+    "they",
+    "day"
+   ],
+   "ipa": [
+    "/ˈðeɪ/",
+    "/deɪ/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/l/ – /r/",
+   "pair": [
+    "light",
+    "right"
+   ],
+   "ipa": [
+    "/laɪt/",
+    "/raɪt/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/l/ – /r/",
+   "pair": [
+    "long",
+    "wrong"
+   ],
+   "ipa": [
+    "/lɔŋ/",
+    "/ˈrɔŋ/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/l/ – /r/",
+   "pair": [
+    "play",
+    "pray"
+   ],
+   "ipa": [
+    "/pleɪ/",
+    "/preɪ/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/l/ – /r/",
+   "pair": [
+    "glass",
+    "grass"
+   ],
+   "ipa": [
+    "/ɡlæs/",
+    "/ɡræs/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "/l/ – /r/",
+   "pair": [
+    "fly",
+    "fry"
+   ],
+   "ipa": [
+    "/flaɪ/",
+    "/fraɪ/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Âm cuối /k/ – /g/",
+   "pair": [
+    "back",
+    "bag"
+   ],
+   "ipa": [
+    "/bæk/",
+    "/bæɡ/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Âm cuối /p/ – /b/",
+   "pair": [
+    "rope",
+    "robe"
+   ],
+   "ipa": [
+    "/roʊp/",
+    "/roʊb/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Âm cuối /s/ – /z/",
+   "pair": [
+    "price",
+    "prize"
+   ],
+   "ipa": [
+    "/ˈpraɪs/",
+    "/ˈpraɪz/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Âm cuối /s/ – /z/",
+   "pair": [
+    "bus",
+    "buzz"
+   ],
+   "ipa": [
+    "/bʌs/",
+    "/bʌz/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Cụm phụ âm cuối /n/ – /nd/",
+   "pair": [
+    "fine",
+    "find"
+   ],
+   "ipa": [
+    "/ˈfaɪn/",
+    "/ˈfaɪnd/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Cụm phụ âm cuối /n/ – /nd/",
+   "pair": [
+    "mine",
+    "mind"
+   ],
+   "ipa": [
+    "/maɪn/",
+    "/maɪnd/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Cụm phụ âm cuối /n/ – /nt/",
+   "pair": [
+    "ten",
+    "tent"
+   ],
+   "ipa": [
+    "/tɛn/",
+    "/tɛnt/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /æ/ – /ɛ/",
+   "pair": [
+    "bad",
+    "bed"
+   ],
+   "ipa": [
+    "/bæd/",
+    "/bɛd/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /æ/ – /ɛ/",
+   "pair": [
+    "man",
+    "men"
+   ],
+   "ipa": [
+    "/ˈmæn/",
+    "/mɛn/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /æ/ – /ʌ/",
+   "pair": [
+    "cap",
+    "cup"
+   ],
+   "ipa": [
+    "/kæp/",
+    "/ˈkʌp/"
+   ]
+  },
+  {
+   "from": "en-a1-u00",
+   "group_vi": "Nguyên âm /æ/ – /ʌ/",
+   "pair": [
+    "cat",
+    "cut"
+   ],
+   "ipa": [
+    "/ˈkæt/",
+    "/kʌt/"
+   ]
+  }
+ ],
+ "tenses": [
+  {
+   "from": "en-a1-u11",
+   "text": "Look! It ___ now.",
+   "verb": "rain",
+   "options": [
+    "is raining",
+    "rains",
+    "rained"
+   ],
+   "answer": "is raining",
+   "tense": "present-continuous",
+   "why_vi": "Look! / now → việc đang diễn ra: hiện tại tiếp diễn."
+  },
+  {
+   "from": "en-a1-u11",
+   "text": "She ___ to work by bus every day.",
+   "verb": "go",
+   "options": [
+    "goes",
+    "is going",
+    "went"
+   ],
+   "answer": "goes",
+   "tense": "present-simple",
+   "why_vi": "every day → thói quen: hiện tại đơn."
+  },
+  {
+   "from": "en-a1-u11",
+   "text": "Listen! The guide ___ about the temple.",
+   "verb": "talk",
+   "options": [
+    "is talking",
+    "talks",
+    "talk"
+   ],
+   "answer": "is talking",
+   "tense": "present-continuous",
+   "why_vi": "Listen! → đang diễn ra."
+  },
+  {
+   "from": "en-a1-u11",
+   "text": "The museum ___ at 5 p.m. on weekdays.",
+   "verb": "close",
+   "options": [
+    "closes",
+    "is closing",
+    "close"
+   ],
+   "answer": "closes",
+   "tense": "present-simple",
+   "why_vi": "Giờ giấc cố định, lịch trình: hiện tại đơn."
+  },
+  {
+   "from": "en-a2-u00",
+   "text": "We ___ at a small hotel last weekend.",
+   "verb": "stay",
+   "options": [
+    "stayed",
+    "stay",
+    "are staying"
+   ],
+   "answer": "stayed",
+   "tense": "past-simple",
+   "why_vi": "last weekend → quá khứ đơn."
+  },
+  {
+   "from": "en-a2-u01",
+   "text": "I ___ a hat in Hoi An two days ago.",
+   "verb": "buy",
+   "options": [
+    "bought",
+    "buy",
+    "have bought"
+   ],
+   "answer": "bought",
+   "tense": "past-simple",
+   "why_vi": "two days ago → quá khứ đơn."
+  },
+  {
+   "from": "en-a2-u01",
+   "text": "___ you ___ the lanterns yesterday?",
+   "verb": "see",
+   "options": [
+    "Did … see",
+    "Do … see",
+    "Did … saw"
+   ],
+   "answer": "Did … see",
+   "tense": "past-simple",
+   "why_vi": "yesterday → Did + nguyên mẫu."
+  },
+  {
+   "from": "en-a2-u02",
+   "text": "We booked the tickets. We ___ Hue next week.",
+   "verb": "visit",
+   "options": [
+    "are going to visit",
+    "visited",
+    "visit"
+   ],
+   "answer": "are going to visit",
+   "tense": "going-to",
+   "why_vi": "Đã lên kế hoạch → going to."
+  },
+  {
+   "from": "en-a2-u02",
+   "text": "Look at those dark clouds! It ___.",
+   "verb": "rain",
+   "options": [
+    "is going to rain",
+    "rained",
+    "rains"
+   ],
+   "answer": "is going to rain",
+   "tense": "going-to",
+   "why_vi": "Thấy dấu hiệu rõ → going to."
+  },
+  {
+   "from": "en-a2-u03",
+   "text": "Your bag looks heavy. I ___ it for you.",
+   "verb": "carry",
+   "options": [
+    "'ll carry",
+    "carried",
+    "carry"
+   ],
+   "answer": "'ll carry",
+   "tense": "will",
+   "why_vi": "Đề nghị ngay lúc nói → will."
+  },
+  {
+   "from": "en-a2-u03",
+   "text": "I think you ___ Hue. It's beautiful.",
+   "verb": "love",
+   "options": [
+    "will love",
+    "loved",
+    "are loving"
+   ],
+   "answer": "will love",
+   "tense": "will",
+   "why_vi": "Đoán theo ý kiến (I think) → will."
+  },
+  {
+   "from": "en-a2-u03",
+   "text": "The phone is ringing. — OK, I ___ it.",
+   "verb": "answer",
+   "options": [
+    "'ll answer",
+    "answered",
+    "'m going to answer"
+   ],
+   "answer": "'ll answer",
+   "tense": "will",
+   "why_vi": "Quyết định ngay lúc nói → will."
+  },
+  {
+   "from": "en-a2-u07",
+   "text": "___ you ever ___ durian?",
+   "verb": "try",
+   "options": [
+    "Have … tried",
+    "Did … try",
+    "Do … try"
+   ],
+   "answer": "Have … tried",
+   "tense": "present-perfect",
+   "why_vi": "Hỏi trải nghiệm (ever), không nói lúc nào → hiện tại hoàn thành."
+  },
+  {
+   "from": "en-a2-u07",
+   "text": "I ___ to Hue twice.",
+   "verb": "be",
+   "options": [
+    "have been",
+    "was",
+    "am"
+   ],
+   "answer": "have been",
+   "tense": "present-perfect",
+   "why_vi": "Số lần trải nghiệm, không có thời điểm → hiện tại hoàn thành."
+  },
+  {
+   "from": "en-a2-u07",
+   "text": "I ___ to Hue in 2023.",
+   "verb": "go",
+   "options": [
+    "went",
+    "have been",
+    "have gone"
+   ],
+   "answer": "went",
+   "tense": "past-simple",
+   "why_vi": "Có thời điểm cụ thể (in 2023) → quá khứ đơn."
+  },
+  {
+   "from": "en-a2-u07",
+   "text": "The bus ___ just ___. We missed it!",
+   "verb": "leave",
+   "options": [
+    "has … left",
+    "did … leave",
+    "is … leaving"
+   ],
+   "answer": "has … left",
+   "tense": "present-perfect",
+   "why_vi": "just (vừa mới) → hiện tại hoàn thành."
+  },
+  {
+   "from": "en-a2-u07",
+   "text": "We ___ dinner yet.",
+   "verb": "not have",
+   "options": [
+    "haven't had",
+    "didn't have",
+    "don't have"
+   ],
+   "answer": "haven't had",
+   "tense": "present-perfect",
+   "why_vi": "yet trong câu phủ định → hiện tại hoàn thành."
+  },
+  {
+   "from": "en-a2-u12",
+   "text": "I ___ when I dropped my phone.",
+   "verb": "walk",
+   "options": [
+    "was walking",
+    "walked",
+    "am walking"
+   ],
+   "answer": "was walking",
+   "tense": "past-continuous",
+   "why_vi": "Hành động đang diễn ra (dài) bị cắt ngang → quá khứ tiếp diễn."
+  },
+  {
+   "from": "en-a2-u12",
+   "text": "We were having dinner when the lights ___ out.",
+   "verb": "go",
+   "options": [
+    "went",
+    "were going",
+    "go"
+   ],
+   "answer": "went",
+   "tense": "past-simple",
+   "why_vi": "Hành động ngắn chen vào → quá khứ đơn."
+  },
+  {
+   "from": "en-a2-u12",
+   "text": "At 8 p.m. yesterday, they ___ TV.",
+   "verb": "watch",
+   "options": [
+    "were watching",
+    "watch",
+    "have watched"
+   ],
+   "answer": "were watching",
+   "tense": "past-continuous",
+   "why_vi": "Đang làm gì tại một thời điểm trong quá khứ → quá khứ tiếp diễn."
+  },
+  {
+   "from": "en-a2-u12",
+   "text": "While I ___, it started to rain.",
+   "verb": "shop",
+   "options": [
+    "was shopping",
+    "shopped",
+    "shop"
+   ],
+   "answer": "was shopping",
+   "tense": "past-continuous",
+   "why_vi": "while + hành động dài → quá khứ tiếp diễn."
+  },
+  {
+   "from": "en-a2-u12",
+   "text": "Every summer my family ___ to the beach.",
+   "verb": "go",
+   "options": [
+    "goes",
+    "is going",
+    "has gone"
+   ],
+   "answer": "goes",
+   "tense": "present-simple",
+   "why_vi": "Every summer → thói quen: hiện tại đơn."
+  }
+ ]
+}

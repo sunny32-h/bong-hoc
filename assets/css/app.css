@@ -389,3 +389,18 @@ select.input { appearance: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* ---------- Game Vị trí động từ ---------- */
+.verbpos { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 1.2rem; font-weight: 700; margin: 12px 0; }
+.verbpos .slot { min-width: 44px; min-height: 44px; border-radius: 12px; border: 2px dashed var(--lav-2); background: transparent; color: var(--lav-text); font: inherit; font-size: 1rem; cursor: pointer; padding: 0 8px; }
+.verbpos .slot:disabled { cursor: default; border-color: transparent; color: transparent; min-width: 8px; padding: 0; }
+.verbpos .slot.placed { border: 2px solid var(--sky); background: var(--sky); color: var(--text); min-width: 44px; padding: 0 8px; }
+.verbpos .slot.wrong { border: 2px solid var(--retry-bg); color: var(--text); min-width: 32px; }
+
+/* ---------- Trục thời gian các thì ---------- */
+.timeline { position: relative; height: 36px; }
+.timeline .tl-line { position: absolute; left: 0; right: 0; top: 17px; height: 2px; background: var(--lav-2); border-radius: 2px; }
+.timeline .tl-now { position: absolute; top: 6px; width: 2px; height: 24px; background: var(--text-2); }
+.timeline .tl-span { position: absolute; top: 12px; height: 12px; border-radius: 6px; background: var(--sky); opacity: .8; }
+.timeline .tl-dot { position: absolute; top: 10px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--lav-3); box-shadow: 0 0 0 3px var(--surface); }
+.choices.two { grid-template-columns: repeat(2, 1fr); }

@@ -41,7 +41,7 @@ export const de = {
   tts: () => 'de-DE',
   specialKeys: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
   gradeOne,
-  extraGames: ['derdiedas'],
+  extraGames: ['derdiedas', 'kasus', 'verbpos'],
   // Gợi ý quy tắc giống cho game Der-Die-Das (khóa "rule" trong từ vựng). Quy tắc nào có ngoại lệ thì ghi rõ.
   genderRules: {
     ung: 'Tận cùng -ung → luôn là die.',

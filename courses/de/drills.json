@@ -1,0 +1,30 @@
+{
+ "course": "de",
+ "note_vi": "Bài luyện riêng của khóa Đức. Câu tự viết. Mỗi câu có \"from\": unit đã dạy đủ ngữ pháp cần thiết; câu chỉ hiện từ unit đó trở đi.",
+ "verbpos": [
+  {"from": "de-a1-u06", "words": ["Ich", "jeden", "Morgen", "Kaffee."], "verb": "trinke", "slot": 1, "why_vi": "Câu kể: động từ chia đứng ở vị trí thứ 2."},
+  {"from": "de-a1-u06", "words": ["Am", "Morgen", "ich", "Kaffee."], "verb": "trinke", "slot": 2, "why_vi": "\"Am Morgen\" đứng đầu chiếm vị trí 1, nên động từ vẫn ở vị trí 2, chủ ngữ ra sau."},
+  {"from": "de-a1-u06", "words": ["Heute", "wir", "fern."], "verb": "sehen", "slot": 1, "why_vi": "Đảo ngữ: Heute (1) – sehen (2) – wir (3)."},
+  {"from": "de-a1-u06", "words": ["Wann", "der", "Zug?"], "verb": "kommt", "slot": 1, "why_vi": "Câu hỏi W-: từ để hỏi, rồi động từ."},
+  {"from": "de-a1-u06", "words": ["Ich", "stehe", "um", "sieben", "Uhr"], "verb": "auf.", "slot": 5, "why_vi": "Động từ tách: tiền tố (auf) ra cuối câu."},
+  {"from": "de-a1-u06", "words": ["Der", "Bus", "fährt", "um", "acht", "Uhr"], "verb": "ab.", "slot": 6, "why_vi": "abfahren tách: fährt ở vị trí 2, ab ở cuối câu."},
+  {"from": "de-a1-u07", "words": ["du", "gern", "Fußball?"], "verb": "Spielst", "slot": 0, "why_vi": "Câu hỏi Có/Không: động từ đứng đầu câu."},
+  {"from": "de-a1-u08", "words": ["Ich", "muss", "heute", "lange"], "verb": "arbeiten.", "slot": 4, "why_vi": "Khung câu: động từ khuyết thiếu ở vị trí 2, động từ nguyên mẫu ở cuối."},
+  {"from": "de-a1-u08", "words": ["Kannst", "du", "mir"], "verb": "helfen?", "slot": 3, "why_vi": "Câu hỏi với können: nguyên mẫu vẫn ra cuối câu."},
+  {"from": "de-a1-u08", "words": ["Morgen", "ich", "nach", "Berlin", "fahren."], "verb": "will", "slot": 1, "why_vi": "Morgen (1) – will (2) – ich – … – fahren (cuối)."},
+  {"from": "de-a1-u14", "words": ["Ich", "lerne", "Deutsch,", "denn", "ich", "in", "Berlin", "studieren."], "verb": "möchte", "slot": 5, "why_vi": "denn không đổi trật tự: sau denn vẫn là chủ ngữ – động từ."},
+  {"from": "de-a1-u14", "words": ["Ich", "bin", "müde,", "aber", "ich", "noch", "arbeiten."], "verb": "muss", "slot": 5, "why_vi": "aber không đổi trật tự: ich muss … arbeiten."},
+  {"from": "de-a2-u00", "words": ["Ich", "habe", "gestern", "Pho"], "verb": "gegessen.", "slot": 4, "why_vi": "Perfekt: haben ở vị trí 2, Partizip II ở cuối câu."},
+  {"from": "de-a2-u00", "words": ["Gestern", "ich", "viele", "Fotos", "gemacht."], "verb": "habe", "slot": 1, "why_vi": "Gestern (1) – habe (2) – ich – … – gemacht (cuối)."},
+  {"from": "de-a2-u01", "words": ["Wir", "sind", "mit", "dem", "Zug", "nach", "Hue"], "verb": "gefahren.", "slot": 7, "why_vi": "Perfekt với sein: Partizip II ở cuối câu."},
+  {"from": "de-a2-u05", "words": ["Ich", "bleibe", "zu", "Hause,", "weil", "ich", "krank"], "verb": "bin.", "slot": 7, "why_vi": "Câu phụ với weil: động từ chia ra cuối câu."},
+  {"from": "de-a2-u05", "words": ["Er", "kommt", "nicht,", "weil", "er", "arbeiten"], "verb": "muss.", "slot": 6, "why_vi": "Câu phụ: động từ khuyết thiếu đứng sau cùng, sau cả nguyên mẫu."},
+  {"from": "de-a2-u05", "words": ["Ich", "bin", "müde,", "deshalb", "ich", "früh", "ins", "Bett."], "verb": "gehe", "slot": 4, "why_vi": "deshalb chiếm vị trí 1 → động từ ngay sau nó, chủ ngữ ra sau."},
+  {"from": "de-a2-u05", "words": ["Weil", "ich", "Zeit", "habe,", "ich", "einen", "Kuchen."], "verb": "kaufe", "slot": 4, "why_vi": "Câu phụ đứng đầu chiếm vị trí 1 → câu chính bắt đầu bằng động từ."},
+  {"from": "de-a2-u06", "words": ["Ich", "glaube,", "dass", "das", "Museum", "heute", "offen"], "verb": "ist.", "slot": 7, "why_vi": "Câu phụ với dass: động từ chia ở cuối."},
+  {"from": "de-a2-u06", "words": ["Sie", "sagt,", "dass", "sie", "morgen"], "verb": "kommt.", "slot": 5, "why_vi": "dass → động từ cuối câu."},
+  {"from": "de-a2-u10", "words": ["Wenn", "es", "regnet,", "wir", "im", "Hotel."], "verb": "bleiben", "slot": 3, "why_vi": "Câu phụ wenn đứng đầu → câu chính bắt đầu bằng động từ."},
+  {"from": "de-a2-u10", "words": ["Wissen", "Sie,", "ob", "der", "Bus", "heute"], "verb": "fährt?", "slot": 6, "why_vi": "Câu hỏi gián tiếp với ob: động từ cuối câu."},
+  {"from": "de-a2-u10", "words": ["Ich", "weiß", "nicht,", "wann", "der", "Zug"], "verb": "ankommt.", "slot": 6, "why_vi": "Câu phụ: động từ tách dính lại và đứng cuối câu."}
+ ]
+}
