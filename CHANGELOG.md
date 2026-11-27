@@ -1,5 +1,11 @@
 # Nhật ký thay đổi
 
+## Ngữ điệu câu — 2026-11-28
+- Thêm chủ đề **Ngữ điệu câu** (tiếng Anh) vào Luyện điểm yếu, mở từ Anh A1 U2: 14 câu luyện chọn ngữ điệu cho câu kể, câu hỏi Wh-, câu hỏi Có/Không, câu hỏi lựa chọn (A hay B?) và đuôi câu hỏi (xuống giọng = xác nhận, lên giọng = hỏi thật; câu đuôi mở từ Anh B1 U11).
+- Mỗi quy tắc đối chiếu 2 nguồn (Wikipedia, sách mở của Đại học Kansas, British Council TeachingEnglish). Quy tắc "liệt kê: lên giọng từng mục, xuống ở mục cuối" mới có 1 nguồn nên chưa đưa vào.
+- Bài không phát giọng mẫu, vì giọng máy đọc ngữ điệu chưa chuẩn: người học tự đọc to rồi chọn.
+- Kiểm thử: 94 test qua; chạy thử cả chủ đề trong trình duyệt không lỗi.
+
 ## Cấp C1 — 2026-11-28
 - **Đề cương C1 mới** (`docs/C1_DE_XUAT.md`), vì kế hoạch giai đoạn 0 chỉ ghi "C1 làm sau": 12 unit mỗi khóa, hướng dẫn bằng ngôn ngữ đích, không có "Đi nhanh".
 - **Đức C1, 12 unit:** Konjunktiv I mọi thì và dẫn nguồn (zufolge/laut/nach), Funktionsverbgefüge mang nghĩa bị động, Partizipialattribute mở rộng và zu + Partizip I, zumal / insofern … als / wohingegen / geschweige denn / es sei denn, bị động với modal ở quá khứ và es gilt zu / bleibt abzuwarten, Vorfeld – Ausklammerung – Thema/Rhema, modal phỏng đoán ở quá khứ, giới từ Genitiv trang trọng (zwecks, mangels, hinsichtlich, ungeachtet), als ob / zu … als dass / ohne dass, cấu tạo từ, văn phong hành chính, mạch văn với từ quy chiếu.

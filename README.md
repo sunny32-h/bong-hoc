@@ -2,7 +2,7 @@
 
 App web học **tiếng Đức** và **tiếng Anh** song song, từ cơ bản tới B2. Dùng cá nhân: không tài khoản, không server, không quảng cáo, không theo dõi. Chạy trên điện thoại như một app (PWA) và dùng được khi không có mạng sau lần mở đầu.
 
-> Trạng thái: **đủ A1 → C1 cho cả hai khóa** (Đức 15 + 14 + 15 + 14 + 12 unit, Anh 13 + 14 + 15 + 14 + 12 unit), kiểm tra đầu vào, thi thử cuối cấp A1–C1, mô-đun Cầu nối Anh–Đức, chuyên đề Tiếng Anh du lịch, Làm quen đề IELTS (kèm phần nâng cao: Writing Task 1, Speaking Part 3, đề thi thử rút gọn), game Ghép collocation, mục Luyện điểm yếu (23 chủ đề lỗi người Việt), huy hiệu. Đề cương C1: `docs/C1_DE_XUAT.md`.
+> Trạng thái: **đủ A1 → C1 cho cả hai khóa** (Đức 15 + 14 + 15 + 14 + 12 unit, Anh 13 + 14 + 15 + 14 + 12 unit), kiểm tra đầu vào, thi thử cuối cấp A1–C1, mô-đun Cầu nối Anh–Đức, chuyên đề Tiếng Anh du lịch, Làm quen đề IELTS (kèm phần nâng cao: Writing Task 1, Speaking Part 3, đề thi thử rút gọn), game Ghép collocation, mục Luyện điểm yếu (24 chủ đề lỗi người Việt, có ngữ điệu câu), huy hiệu. Đề cương C1: `docs/C1_DE_XUAT.md`.
 
 ---
 

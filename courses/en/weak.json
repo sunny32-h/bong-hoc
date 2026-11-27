@@ -244,5 +244,162 @@
    "answer": 0,
    "why_vi": "arrive at + địa điểm nhỏ (arrive in + thành phố/nước); không nói arrive to."
   }
- ]
+ ],
+ "intonation": [
+  {
+   "from": "en-a1-u02",
+   "q": "I'm from Vietnam.",
+   "context_vi": "Câu kể bình thường.",
+   "options": [
+    "↘ xuống giọng ở cuối",
+    "↗ lên giọng ở cuối"
+   ],
+   "answer": "↘ xuống giọng ở cuối",
+   "why_vi": "Câu kể thường xuống giọng ở cuối."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "The museum opens at nine.",
+   "context_vi": "Câu kể bình thường.",
+   "options": [
+    "↘ xuống giọng ở cuối",
+    "↗ lên giọng ở cuối"
+   ],
+   "answer": "↘ xuống giọng ở cuối",
+   "why_vi": "Câu kể thường xuống giọng ở cuối."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Where are you from?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↘ xuống giọng ở cuối",
+    "↗ lên giọng ở cuối"
+   ],
+   "answer": "↘ xuống giọng ở cuối",
+   "why_vi": "Câu hỏi Wh- (what, where, when…) thường xuống giọng ở cuối, giống câu kể. Lên giọng chỉ khi muốn hỏi lại hoặc ngạc nhiên."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "What time does the tour start?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↘ xuống giọng ở cuối",
+    "↗ lên giọng ở cuối"
+   ],
+   "answer": "↘ xuống giọng ở cuối",
+   "why_vi": "Câu hỏi Wh- (what, where, when…) thường xuống giọng ở cuối, giống câu kể. Lên giọng chỉ khi muốn hỏi lại hoặc ngạc nhiên."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "How much is this scarf?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↘ xuống giọng ở cuối",
+    "↗ lên giọng ở cuối"
+   ],
+   "answer": "↘ xuống giọng ở cuối",
+   "why_vi": "Câu hỏi Wh- (what, where, when…) thường xuống giọng ở cuối, giống câu kể. Lên giọng chỉ khi muốn hỏi lại hoặc ngạc nhiên."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Are you a student?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↗ lên giọng ở cuối",
+    "↘ xuống giọng ở cuối"
+   ],
+   "answer": "↗ lên giọng ở cuối",
+   "why_vi": "Câu hỏi Có/Không thường lên giọng ở cuối."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Do you like spicy food?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↗ lên giọng ở cuối",
+    "↘ xuống giọng ở cuối"
+   ],
+   "answer": "↗ lên giọng ở cuối",
+   "why_vi": "Câu hỏi Có/Không thường lên giọng ở cuối."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Is the hotel near the beach?",
+   "context_vi": "Câu hỏi bình thường.",
+   "options": [
+    "↗ lên giọng ở cuối",
+    "↘ xuống giọng ở cuối"
+   ],
+   "answer": "↗ lên giọng ở cuối",
+   "why_vi": "Câu hỏi Có/Không thường lên giọng ở cuối."
+  },
+  {
+   "from": "en-b1-u11",
+   "q": "You're from Germany, aren't you?",
+   "context_vi": "Mày đã thấy hộ chiếu Đức của khách, chỉ muốn xác nhận.",
+   "options": [
+    "↘ xuống giọng ở đuôi",
+    "↗ lên giọng ở đuôi"
+   ],
+   "answer": "↘ xuống giọng ở đuôi",
+   "why_vi": "Đuôi câu hỏi xuống giọng = mình khá chắc, chỉ muốn người kia xác nhận."
+  },
+  {
+   "from": "en-b1-u11",
+   "q": "The bus leaves at eight, doesn't it?",
+   "context_vi": "Mày không nhớ rõ giờ xe, đang hỏi thật.",
+   "options": [
+    "↗ lên giọng ở đuôi",
+    "↘ xuống giọng ở đuôi"
+   ],
+   "answer": "↗ lên giọng ở đuôi",
+   "why_vi": "Đuôi câu hỏi lên giọng = mình không chắc, đang hỏi thật."
+  },
+  {
+   "from": "en-b1-u11",
+   "q": "It's a beautiful day, isn't it?",
+   "context_vi": "Trời đẹp rõ ràng, mày chỉ bắt chuyện.",
+   "options": [
+    "↘ xuống giọng ở đuôi",
+    "↗ lên giọng ở đuôi"
+   ],
+   "answer": "↘ xuống giọng ở đuôi",
+   "why_vi": "Đuôi câu hỏi xuống giọng = mình khá chắc, chỉ muốn người kia xác nhận."
+  },
+  {
+   "from": "en-b1-u11",
+   "q": "You haven't paid yet, have you?",
+   "context_vi": "Mày không chắc khách đã trả tiền chưa.",
+   "options": [
+    "↗ lên giọng ở đuôi",
+    "↘ xuống giọng ở đuôi"
+   ],
+   "answer": "↗ lên giọng ở đuôi",
+   "why_vi": "Đuôi câu hỏi lên giọng = mình không chắc, đang hỏi thật."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Would you like tea or coffee?",
+   "context_vi": "Mày mời khách chọn một trong hai.",
+   "options": [
+    "↗ lên ở vế đầu, ↘ xuống ở vế cuối",
+    "↗ lên ở cả hai vế"
+   ],
+   "answer": "↗ lên ở vế đầu, ↘ xuống ở vế cuối",
+   "why_vi": "Câu hỏi lựa chọn (A hay B?): lên ở vế đầu, xuống ở vế cuối. Nếu lên cả hai vế, câu lại thành câu hỏi Có/Không (\"có muốn cái nào trong hai không?\")."
+  },
+  {
+   "from": "en-a1-u02",
+   "q": "Do you want the window seat or the aisle seat?",
+   "context_vi": "Khách phải chọn một trong hai.",
+   "options": [
+    "↗ lên ở vế đầu, ↘ xuống ở vế cuối",
+    "↗ lên ở cả hai vế"
+   ],
+   "answer": "↗ lên ở vế đầu, ↘ xuống ở vế cuối",
+   "why_vi": "Câu hỏi lựa chọn (A hay B?): lên ở vế đầu, xuống ở vế cuối. Nếu lên cả hai vế, câu lại thành câu hỏi Có/Không (\"có muốn cái nào trong hai không?\")."
+  }
+ ],
+ "intonation_note_vi": "Quy tắc lấy từ Wikipedia (Intonation, Tag question), sách mở A Short Introduction to English Pronunciation (Đại học Kansas) và British Council TeachingEnglish (Tag questions). Đây là xu hướng thường gặp, không phải luật tuyệt đối. Bài không phát giọng mẫu vì giọng máy đọc ngữ điệu chưa chuẩn: mày tự đọc to, thu âm (nếu muốn) rồi so với quy tắc."
 }

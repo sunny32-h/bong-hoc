@@ -136,3 +136,13 @@ Ghi chú: câu về Sie/du, mạo từ và giới từ tiếng Anh do app tự v
 
 Ghi chú C1: các nghiên cứu, số liệu, khách sạn, công ty và bài báo trong bài là ví dụ tự đặt và có ghi rõ. Phố cổ Hội An – di sản thế giới năm 1999 – dùng lại nguồn đã kiểm ở cấp B2. Lời khuyên sức khỏe trong Anh C1 U6 là thông tin chung, có ghi chú "không phải lời khuyên y khoa".
 
+## Ngữ điệu câu (tiếng Anh)
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Wikipedia: Intonation (linguistics)](https://en.wikipedia.org/wiki/Intonation_(linguistics)) · [Wikipedia: Tag question](https://en.wikipedia.org/wiki/Tag_question) | Câu kể xuống giọng, câu hỏi Có/Không lên giọng, câu hỏi Wh- xuống ở cuối, câu hỏi lựa chọn lên rồi xuống (lên cả câu thì thành câu hỏi Có/Không), đuôi câu hỏi lên = hỏi thật, xuống = nhấn mạnh/xác nhận |
+| [A Short Introduction to English Pronunciation, ch. 5 (Đại học Kansas, sách mở)](https://opentext.ku.edu/amenglishpronunciation/chapter/intonation-and-prosody) | Câu kể và câu hỏi Wh- xuống giọng, câu hỏi Có/Không lên giọng, câu hỏi lựa chọn lên ở vế đầu, xuống ở vế cuối; liệt kê lên từng mục, xuống ở mục cuối (mới 1 nguồn, chưa dùng) |
+| [British Council TeachingEnglish: Tag questions](https://www.teachingenglish.org.uk/professional-development/teachers/teaching-knowledge-database/t-w/tag-questions) | Đuôi câu hỏi xuống giọng = xin xác nhận, lên giọng = không chắc, đang hỏi thật |
+
+Ghi chú: các nguồn đều nói đây là xu hướng, không phải luật tuyệt đối; bài ghi rõ điều này. Câu luyện do app tự viết.
+

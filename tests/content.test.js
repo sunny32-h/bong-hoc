@@ -150,6 +150,7 @@ group('Nội dung khóa học', () => {
     // Quy tắc ß/ss phải khớp IPA: trước ß là nguyên âm dài hoặc nguyên âm đôi
     for (const x of de.sz) { const pre = x.ipa.slice(0, x.ipa.indexOf('s')); assert(/ː$|ɪ̯$/.test(pre) === x.word.includes('ß'), `${x.word} ${x.ipa}`); }
     assert(de.siedu.every((x) => ['du', 'Sie'].includes(x.answer)));
+    assert(en.intonation.length >= 10 && en.intonation.every((x) => x.options.includes(x.answer) && x.why_vi && x.from), 'ngữ điệu: dữ liệu lỗi');
     for (const x of [...de.sieduForms, ...en.articles, ...en.prepositions]) assert(x.answer >= 0 && x.answer < x.options.length && x.q.includes('___') && x.why_vi, x.q);
     // Đuôi -s ghi trong bài phải khớp cách tính từ IPA đã kiểm chứng
     const { sEnding } = await import('../app/core/weak.js');

@@ -27,6 +27,7 @@ export const TOPICS = {
     { id: 'vowels', title: 'Nguyên âm dài – ngắn', desc: 'ship – sheep, full – fool, bad – bed.', from: 'en-a1-u00', listen: 'Nguyên âm', kinds: ['minpairs'] },
     { id: 'plural_s', title: 'Đọc đuôi -s / -es', desc: '/s/, /z/ hay /ɪz/? Tùy âm cuối của từ.', from: 'en-a1-u04', kinds: [] },
     { id: 'past_ed', title: 'Đọc đuôi -ed', desc: '/t/, /d/ hay /ɪd/? Tùy âm cuối của động từ.', from: 'en-a2-u00', kinds: [] },
+    { id: 'intonation', title: 'Ngữ điệu câu', desc: 'Câu kể và câu hỏi Wh- xuống giọng, câu hỏi Có/Không lên giọng, đuôi câu hỏi và câu hỏi lựa chọn.', from: 'en-a1-u02', kinds: [] },
     { id: 'stress', title: 'Trọng âm từ', desc: 'Nhấn đúng âm tiết: PHOtograph, phoTOgraphy.', from: 'en-a1-u02', kinds: [] },
     { id: 'tenses', title: 'Thì', desc: 'Chọn thì đúng, xem trên trục thời gian.', from: 'en-a1-u11', game: 'tenses', kinds: ['tenses'] },
     { id: 'articles', title: 'a / an / the / không mạo từ', desc: 'Lần đầu nhắc: a. Đã biết: the. Nói chung: không mạo từ.', from: 'en-a2-u13', kinds: ['aanthe'] },
@@ -152,6 +153,8 @@ export function pool(topic, { course, unit, weak = {}, drills = {}, genderRules 
     case 'en:articles':
       return [...(weak.articles || []).map((x) => ({ kind: 'mc', prompt: x.q, options: x.options, answer: x.options[x.answer], why_vi: x.why_vi })),
         ...(unit.practice?.aanthe || []).map((x) => ({ kind: 'mc', prompt: `___ ${x.word}`, options: ['a', 'an'], answer: x.answer, why_vi: x.why_vi }))];
+    case 'en:intonation':
+      return (weak.intonation || []).filter(okFrom).map((x) => ({ kind: 'mc', prompt: x.q, context: x.context_vi, options: x.options, answer: x.answer, optLang: 'vi', why_vi: x.why_vi, readAloud: true }));
     case 'en:prepositions':
       return (weak.prepositions || []).map((x) => ({ kind: 'mc', prompt: x.q, options: x.options, answer: x.options[x.answer], why_vi: x.why_vi }));
     case 'en:phrasal': {

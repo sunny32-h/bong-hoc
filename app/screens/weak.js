@@ -52,7 +52,6 @@ export async function weakScreen(view, { args, onCleanup }) {
         icon(ready ? (t.listen || ['plural_s', 'past_ed', 'stress', 'sz'].includes(t.id) ? 'headphones' : 'target') : 'lock'),
         h('div', {}, h('b', {}, t.title), h('div', { class: 'small muted' }, ready ? t.desc + (d ? ` · tốt nhất ${Math.round(d.best * 100)}%` : '') : `Mở khi qua ${titleOf(t.from)}`))));
     }
-    if (course === 'en') add(view, h('p', { class: 'small muted' }, 'Ngữ điệu câu (intonation) chưa có bài luyện riêng: cần giọng đọc thật, giọng máy chưa đủ chuẩn để dạy.'));
     return;
   }
 
@@ -60,7 +59,8 @@ export async function weakScreen(view, { args, onCleanup }) {
   if (!topic || !topicReady(topic, ctx)) throw new Error('Không tìm thấy mục này.');
   startTimer(course);
   const area = h('div', { class: 'card' });
-  add(view, backHeader(topic.title, `#/weak/${course}`), h('div', { class: 'card soft' }, h('p', { class: 'small', style: { margin: 0 } }, topic.desc)), area);
+  add(view, backHeader(topic.title, `#/weak/${course}`), h('div', { class: 'card soft' }, h('p', { class: 'small', style: { margin: 0 } }, topic.desc),
+    topic.id === 'intonation' && ctx.weak.intonation_note_vi ? h('p', { class: 'small muted', style: { margin: '6px 0 0' } }, ctx.weak.intonation_note_vi) : null), area);
   let right = 0, total = 0;
   const skillCount = {};
   const run = {
@@ -93,7 +93,7 @@ export async function weakScreen(view, { args, onCleanup }) {
 // Trắc nghiệm chung cho mọi chủ đề không dùng game có sẵn
 function quiz(ctx, items, topic) {
   const { root, course } = ctx;
-  const skillOf = topic.listen || ['plural_s', 'past_ed', 'stress'].includes(topic.id) ? 'listening' : 'grammar';
+  const skillOf = topic.id === 'intonation' ? 'listening' : topic.listen || ['plural_s', 'past_ed', 'stress'].includes(topic.id) ? 'listening' : 'grammar';
   let i = 0;
   function show() {
     if (i >= items.length) return ctx.finish();
@@ -117,6 +117,8 @@ function quiz(ctx, items, topic) {
             h('button', { class: 'btn primary pill-shape', onclick: () => say(it.listen, course) }, icon('volume'), 'Nghe'),
             h('button', { class: 'btn secondary pill-shape', onclick: () => say(it.listen, course, true) }, icon('slow'), 'Nghe chậm')))
         : h('p', { lang: it.promptLang === 'vi' ? undefined : course, style: { fontSize: it.prompt.length > 30 ? '1.05rem' : '1.4rem', fontWeight: 700, textAlign: 'center' } }, it.prompt),
+      it.context ? h('p', { class: 'small muted', style: { textAlign: 'center' } }, it.context) : null,
+      it.readAloud ? h('p', { class: 'small', style: { textAlign: 'center' } }, 'Đọc to câu này trước, rồi chọn ngữ điệu đúng.') : null,
       opts, fb);
     if (it.listen) setTimeout(() => say(it.listen, course), 300);
   }
