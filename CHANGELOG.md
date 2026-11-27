@@ -1,5 +1,15 @@
 # Nhật ký thay đổi
 
+## Giai đoạn 4 — 2026-11-27
+- **Cầu nối Anh–Đức** (mở khi qua A1 tiếng Anh và 1 unit tiếng Đức): 43 cặp từ đồng gốc chia theo quy luật đổi âm (t→z, t→ss, p→pf, p→f, k→ch, d→t, th→d), mỗi cặp đối chiếu 2 nguồn bằng `tools/check_bridge.py` (từ nguyên DWDS + en.wiktionary); 12 từ dễ nhầm (Gift, bekommen, also, Handy, Chef, Rat, bald, Rock, eventuell, aktuell, sensibel, fast); 6 bài so sánh cấu trúc câu; bài luyện trộn.
+- **Tiếng Anh du lịch** (mở từ A2, tắt được): 8 gói — đón khách sân bay, khách sạn, thuyết minh, ăn uống và dị ứng, trễ chuyến, email đặt tour, xử lý phàn nàn, an toàn và khẩn cấp. Mỗi gói: 10 câu mẫu có thu âm nhại giọng, hội thoại chọn câu, bài mẫu, bài tự luyện nói/viết có checklist.
+- **Làm quen đề IELTS** (Academic mặc định; tạm mở khi qua A2 tiếng Anh): cấu trúc đề và tiêu chí chấm (đối chiếu ielts.org + Cambridge English), Speaking Part 1 và Part 2 (đồng hồ 1 phút chuẩn bị / 2 phút nói), Reading True/False/Not Given chấm tự động, dàn ý Writing Task 2.
+- **Game riêng mới:** Kasus và Vị trí động từ (Đức), Cặp âm tối thiểu (26 cặp, IPA đối chiếu 2 nguồn) và Dòng thời gian các thì (Anh). Mỗi câu chỉ hiện từ unit đã dạy đủ ngữ pháp.
+- **Huy hiệu** (13 huy hiệu, tính trực tiếp từ tiến độ thật) ở màn Tiến độ.
+- Server chạy thử có `--lan` để mở trên điện thoại cùng Wi-Fi.
+- Sửa: kiểm lại số khẩn cấp Việt Nam (113/114/115) bằng 2 nguồn; bảng cặp từ hiển thị gọn trên màn hẹp.
+- Kiểm thử: 88 test tự động; quét tự động mọi màn hình và unit không có lỗi.
+
 ## Giai đoạn 3 — 2026-11-27
 - Mở rộng đều hai khóa lên cấp A2: **Đức A2 đủ 14 unit** (U0 Erinnerungen → U13 Natur & Umwelt) và **Anh A2 đủ 14 unit** (U0 Last weekend → U13 Articles deep-dive), mỗi unit 16 từ, đủ 8 phần và các game.
 - Ngữ pháp Đức A2: Perfekt với haben/sein, giới từ hai cách (Wo?/Wohin?), Dativ, giới từ luôn Dativ/Akkusativ, câu phụ weil/dass/wenn/ob, Präteritum của động từ khuyết thiếu, đuôi tính từ (sau der/ein/không mạo từ), so sánh, động từ phản thân, giới từ thời gian, động từ đi với giới từ và da-/wo-.

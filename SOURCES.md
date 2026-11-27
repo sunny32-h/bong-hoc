@@ -1,7 +1,7 @@
 # Nguồn tham khảo
 
 Nguồn chỉ dùng làm **tham chiếu** để chọn từ và điểm ngữ pháp. Nghĩa, câu ví dụ, bài nghe/đọc và bài tập đều tự viết, không chép nguyên văn.
-Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 3 (2026-11-27).
+Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 4 (2026-11-27).
 
 ## Tiếng Đức
 
@@ -64,3 +64,18 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 ## Ghi chú giai đoạn 3: thứ tự ngữ pháp A2
 
 Thứ tự điểm ngữ pháp A2 của cả hai khóa theo lộ trình đã duyệt ở giai đoạn 0 (dựa trên British Council LearnEnglish, Nicos Weg và mô tả cấp độ CEFR). **Chưa đối chiếu được** với danh mục ngữ pháp chính thức A2: file Goethe A2 Testbeschreibung không tải được (404) và handbook Cambridge A2 Key là PDF mã hóa phông chữ, không trích được văn bản. Cần kiểm lại khi đọc được các tài liệu này.
+
+## Giai đoạn 4: mô-đun mở rộng
+
+| Nguồn | Dùng cho |
+|---|---|
+| [DWDS](https://www.dwds.de) — phần Etymologie (theo Pfeifer) của từng từ | Cầu nối: từ đồng gốc (nguồn 1, đối chiếu tự động bằng tools/check_bridge.py; tìm "engl. …"). Từ dễ nhầm: nghĩa tiếng Đức |
+| [en.wiktionary](https://en.wiktionary.org) — phần Etymology (mục English hoặc German) | Cầu nối: từ đồng gốc (nguồn 2). Từ dễ nhầm: nghĩa của từ tiếng Anh |
+| [de.wiktionary](https://de.wiktionary.org) — phần Bedeutungen | Từ dễ nhầm: nghĩa tiếng Đức (nguồn 2) |
+| [Wikipedia: High German consonant shift](https://en.wikipedia.org/wiki/High_German_consonant_shift) · [Wikipedia: Zweite Lautverschiebung](https://de.wikipedia.org/wiki/Zweite_Lautverschiebung) | Các quy luật đổi âm p→pf/f, t→z/ss, k→ch, d→t; th→d là thay đổi riêng (cả hai trang) |
+| [ielts.org: các trang Test format (Academic)](https://ielts.org/take-a-test/test-types/ielts-academic-test) · [ielts.org: Updates to IELTS test delivery (05/03/2026)](https://ielts.org/news-and-insights/updates-to-ielts-test-delivery) | IELTS: thời gian, số phần, số câu, độ dài bài viết, tên tiêu chí chấm; chuyển sang thi trên máy từ giữa 2026 |
+| [Cambridge English: IELTS test format](https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format) | IELTS: nguồn thứ 2 cho cấu trúc đề và tiêu chí chấm |
+| [Wikipedia: List of emergency telephone numbers](https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers) · [GOV.UK: Vietnam — Getting help](https://www.gov.uk/foreign-travel-advice/vietnam/getting-help) | Số khẩn cấp Việt Nam: công an 113, cứu hỏa 114, cấp cứu 115; tổng đài chỉ nói tiếng Việt (GOV.UK) |
+| [GitHub Docs: GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) | Tài khoản miễn phí chỉ bật Pages cho repo công khai |
+
+Câu mẫu, hội thoại, bài thuyết minh, email mẫu, câu hỏi IELTS và bài đọc đều do app tự viết. Truyện hồ Hoàn Kiếm được trình bày rõ là truyền thuyết.

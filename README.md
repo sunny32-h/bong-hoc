@@ -2,7 +2,7 @@
 
 App web học **tiếng Đức** và **tiếng Anh** song song, từ cơ bản tới B2. Dùng cá nhân: không tài khoản, không server, không quảng cáo, không theo dõi. Chạy trên điện thoại như một app (PWA) và dùng được khi không có mạng sau lần mở đầu.
 
-> Trạng thái: **giai đoạn 3**. Đủ cấp A1 và A2 cho cả hai khóa (Đức 15 + 14 unit, Anh 13 + 14 unit), kiểm tra đầu vào, thi thử cuối cấp A1 và A2. Cấp B1–B2 hiện "sắp có".
+> Trạng thái: **giai đoạn 4**. Đủ cấp A1 và A2 cho cả hai khóa (Đức 15 + 14 unit, Anh 13 + 14 unit), kiểm tra đầu vào, thi thử cuối cấp A1 và A2, mô-đun Cầu nối Anh–Đức, chuyên đề Tiếng Anh du lịch, Làm quen đề IELTS, huy hiệu. Cấp B1–B2 hiện "sắp có".
 
 ---
 
@@ -25,11 +25,24 @@ Khi chạy trên máy (localhost), chế độ offline được tắt để mày
 
 ---
 
+### Thử trên điện thoại qua Wi-Fi nhà (không cần GitHub)
+Máy Mac và điện thoại phải dùng **cùng một mạng Wi-Fi**.
+1. Trong Terminal, ở thư mục dự án, chạy:
+```bash
+python3 tools/serve.py --lan
+```
+2. Terminal in ra một dòng `Trên điện thoại (cùng Wi-Fi), mở: http://192.168.…:8765`. Gõ đúng địa chỉ đó vào Safari/Chrome trên điện thoại.
+3. Thử xong thì quay lại Terminal bấm **Ctrl + C** để tắt. Khi server đang chạy, máy khác cùng Wi-Fi cũng mở được thư mục dự án, nên chỉ dùng ở mạng nhà.
+
+Giới hạn của cách này: địa chỉ `http://192.168…` không phải HTTPS, nên điện thoại **không** cho chạy offline, không cho "Thêm vào Màn hình chính" như app thật, và thường không cho thu âm. Giao diện, giọng đọc và game thì thử được. Muốn thử đủ (offline, cài app, thu âm) thì cần GitHub Pages (mục 2).
+
+---
+
 ## 2. Code trên GitHub
 
 Code đã ở repo **riêng tư** `sunny32-h/bong-hoc`. Mỗi giai đoạn, sau khi commit sẽ đẩy lên bằng `git push`.
 
-Lưu ý: GitHub Pages với repo riêng tư cần gói GitHub trả phí, và trang Pages luôn công khai (ai có link đều mở được). Phần dưới đây giữ lại để tham khảo nếu sau này mày muốn bật.
+Lưu ý: theo tài liệu GitHub, tài khoản miễn phí chỉ bật được GitHub Pages cho repo **công khai**. Repo hiện đang riêng tư, nên muốn có địa chỉ để cài app lên điện thoại thì phải chuyển repo sang công khai (Settings → General → Danger Zone → Change visibility) hoặc dùng gói trả phí. App không chứa dữ liệu cá nhân: tiến độ học chỉ nằm trong trình duyệt trên máy mày. Phần dưới đây là các bước khi mày quyết định bật.
 
 ### Đưa lên mạng bằng GitHub Pages
 
@@ -100,14 +113,18 @@ index.html, manifest.webmanifest, sw.js   khung trang, cài như app, chạy off
 assets/css/app.css                        giao diện, bảng màu (biến CSS)
 app/core/      bộ máy chung: ôn lặp lại (srs.js), chấm điểm, mở khóa, chuỗi ngày, cognate guard (session.js)…
 app/lang/      mô-đun ngôn ngữ: de.js, en.js (thêm ngôn ngữ thứ 3: thêm file ở đây)
-app/games/     9 dạng game
+app/games/     13 dạng game (7 chung, Der-Die-Das, Kasus, Vị trí động từ, A/An, Cặp âm tối thiểu, Dòng thời gian các thì) + Boss
 app/screens/   các màn hình
 app/ui/        thành phần giao diện, mascot gấu Bông, icon
-courses/de/, courses/en/   nội dung: course.json (lộ trình) + mỗi unit một file JSON
+courses/de/, courses/en/   nội dung: course.json (lộ trình) + mỗi unit một file JSON + drills.json (bài luyện riêng)
+courses/en/travel.json     8 gói Tiếng Anh du lịch
+courses/en/ielts.json      Làm quen đề IELTS
+bridge/bridge.json         Cầu nối Anh–Đức (từ đồng gốc, từ dễ nhầm, so sánh câu)
 content/de/, content/en/   nội dung viết gọn (nguồn), dựng ra courses/ bằng tools/build_units.py
 tools/check_sources.py     đối chiếu từ vựng với 2 nguồn (cần file cmudict.dict)
+tools/check_bridge.py      đối chiếu cặp từ đồng gốc với 2 nguồn (DWDS + en.wiktionary)
 tools/validate.js          script kiểm tra nội dung
-tools/serve.py             server chạy thử
+tools/serve.py             server chạy thử (thêm --lan để mở trên điện thoại cùng Wi-Fi)
 tests/, tests.html         kiểm thử tự động
 docs/                      tài liệu từng giai đoạn
 SOURCES.md, CHANGELOG.md
