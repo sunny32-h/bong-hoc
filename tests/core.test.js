@@ -351,7 +351,11 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!travelUnlocked(st, units), 'tắt trong Cài đặt');
     assert(!ieltsUnlocked(st, units));
     st.courses.en.units['en-a2-u00'] = { passed: true };
-    assert(ieltsUnlocked(st, units));
+    assert(ieltsUnlocked(st, units), 'khóa chưa có B1 → mốc dự phòng: qua A2');
+    const withB1 = [...units, { id: 'en-b1-u04', level: 'B1', available: true }];
+    assert(!ieltsUnlocked(st, withB1), 'có B1 → phải qua B1 Unit 5');
+    st.courses.en.units['en-b1-u04'] = { passed: true };
+    assert(ieltsUnlocked(st, withB1));
     eq(defaultState().settings.ieltsType, 'undecided');
   });
   test('thứ tự unit dùng để mở bài luyện', () => {

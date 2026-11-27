@@ -1,0 +1,67 @@
+{
+ "id": "en-b1-level",
+ "course": "en",
+ "level": "B1",
+ "title_vi": "Thi thử cuối cấp B1 (kiểu B1 Preliminary)",
+ "note_vi": "Mô phỏng cấu trúc Cambridge B1 Preliminary theo trang cambridgeenglish.org (đọc tháng 11/2026): Reading 45 phút (6 phần, 32 câu), Writing 45 phút (Part 1 email khoảng 100 từ; Part 2 chọn bài báo hoặc truyện khoảng 100 từ), Listening khoảng 30 phút (4 phần, 25 câu, mỗi bài nghe 2 lần), Speaking 4 phần thi theo cặp. Bài này rút gọn, câu hỏi do app tự viết; phần tả ảnh được thay bằng mô tả bằng chữ.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "listening", "title": "Listening (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe đoạn hội thoại, độc thoại và phỏng vấn ngắn (nghe tối đa 2 lần như đề thật) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Woman: Did you buy the tickets? Man: I wanted to get them online, but the website wasn't working, so I bought them at the station this morning.", "q_vi": "Where did the man buy the tickets?", "options": ["at the station", "online", "from a friend"], "answer": 0},
+    {"audio": "Man: How was the cooking class? Woman: The teacher was great, and I've learned so much. But it was more expensive than I'd expected.", "q_vi": "What didn't the woman like?", "options": ["the price", "the teacher", "the food"], "answer": 0},
+    {"audio": "Attention, please. Because of the storm, all boat trips have been canceled this afternoon. Passengers will receive a full refund at the ticket office.", "q_vi": "Why have the boat trips been canceled?", "options": ["because of the storm", "because the boats are broken", "because there are no passengers"], "answer": 0},
+    {"audio": "I've been working as a guide for five years. Before that, I had worked in a hotel, which taught me a lot about customer service.", "q_vi": "What did the speaker do before becoming a guide?", "options": ["She worked in a hotel.", "She was a student.", "She was a teacher."], "answer": 0},
+    {"audio": "Interviewer: What advice would you give young people who want to work in tourism? Guide: Learn languages, of course. But if I were them, I'd also travel as much as possible.", "q_vi": "What else would the guide do?", "options": ["travel as much as possible", "study business", "work in an office"], "answer": 0},
+    {"audio": "Woman: The museum must be closed. There's nobody at the entrance. Man: It can't be. It's only two o'clock, and it closes at five.", "q_vi": "When does the museum close?", "options": ["at five", "at two", "at seven"], "answer": 0},
+    {"audio": "Man: You don't eat meat, do you? Woman: No, I don't. But I eat fish, so the seafood restaurant would be fine.", "q_vi": "Which restaurant would be fine for the woman?", "options": ["the seafood restaurant", "a steak house", "a burger bar"], "answer": 0},
+    {"audio": "The town used to be a small fishing village. Nowadays, it's one of the most popular beach destinations in the country, and most local people work in tourism.", "q_vi": "What do most local people do now?", "options": ["work in tourism", "go fishing", "work in factories"], "answer": 0}
+   ]
+  },
+  {
+   "id": "reading", "title": "Reading (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc thông báo, tin nhắn, đoạn văn và bài điền từ rồi chọn đáp án (giống các phần của B1 Preliminary).",
+   "items": [
+    {"passage": "NOTICE: The swimming pool will be closed for cleaning on Monday morning. It will reopen at 2 p.m. We apologize for any inconvenience.", "q_vi": "When can guests use the pool on Monday?", "options": ["from 2 p.m.", "all day", "only in the morning"], "answer": 0},
+    {"passage": "Hi Ben, I've left the keys with the receptionist because I had to leave early for the airport. Could you water my plants while I'm away? Thanks! Kim", "q_vi": "Why did Kim leave the keys with the receptionist?", "options": ["She had to leave early.", "Ben asked her to.", "She lost them."], "answer": 0},
+    {"passage": "Mai has been learning German for two years. She chose German because she wants to study tourism in Austria. At first she found the grammar very hard, but she kept practicing with a language partner online. Last month she passed her B1 exam, and she's now preparing her university application.", "q_vi": "Why did Mai choose German?", "options": ["She wants to study in Austria.", "Her parents speak German.", "It's easy."], "answer": 0},
+    {"passage": "Mai has been learning German for two years. She chose German because she wants to study tourism in Austria. At first she found the grammar very hard, but she kept practicing with a language partner online. Last month she passed her B1 exam, and she's now preparing her university application.", "q_vi": "What is Mai doing now?", "options": ["preparing her university application", "taking her B1 exam", "working in Austria"], "answer": 0},
+    {"passage": "Hoi An, ___ is in central Vietnam, is famous for its lanterns.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["which", "who", "where"], "answer": 0},
+    {"passage": "If you ___ any questions, please contact our office.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["have", "will have", "had had"], "answer": 0},
+    {"passage": "The bridge ___ built at the beginning of the twentieth century.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["was", "has", "did"], "answer": 0},
+    {"passage": "I'm really looking forward ___ you next week.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["to seeing", "to see", "seeing"], "answer": 0}
+   ]
+  },
+  {
+   "id": "writing", "title": "Writing (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết giống Part 1 và Part 2 của B1 Preliminary. Viết xong mới mở bài mẫu, rồi tự chấm.",
+   "tasks": [
+    {
+     "title_vi": "Part 1: Email (khoảng 100 từ)",
+     "prompt_vi": "Bạn người Anh tên Sam viết: \"I'm coming to Vietnam in December! Which city should I visit, what's the weather like, and can we meet?\" Trả lời email: gợi ý thành phố và lý do, nói về thời tiết tháng 12, hẹn gặp.",
+     "checklist_vi": ["Có lời chào và lời kết thân mật", "Trả lời đủ 3 ý (thành phố + lý do, thời tiết, hẹn gặp)", "Dùng câu điều kiện hoặc lời khuyên (If …, you should …)", "Có từ nối (because, so, however)", "Khoảng 100 từ", "Đúng thì"],
+     "sample": "Hi Sam, That's great news! If you only have a few days, I think you should visit Hoi An, because the old town is beautiful and the food is amazing. In December, the north can be quite cold, so bring a jacket if you come to Hanoi. However, the south is warm and sunny at that time of year. Of course we can meet! I'll be in Hanoi from 15 to 20 December, so let me know when you arrive. I'll show you my favorite cafe. See you soon, Lan"
+    },
+    {
+     "title_vi": "Part 2: Truyện (khoảng 100 từ)",
+     "prompt_vi": "Viết một câu chuyện bắt đầu bằng câu: \"When I opened the door, I couldn't believe my eyes.\"",
+     "checklist_vi": ["Bắt đầu đúng câu cho sẵn", "Có diễn biến và kết thúc rõ ràng", "Dùng quá khứ đơn, quá khứ tiếp diễn và quá khứ hoàn thành", "Có từ nối kể chuyện (suddenly, then, eventually, afterwards)", "Khoảng 100 từ"],
+     "sample": "When I opened the door, I couldn't believe my eyes. All my friends were standing in my living room, and someone had decorated it with balloons. I had completely forgotten that it was my birthday! I had been working so hard all week that I hadn't checked the date. Suddenly, everyone started singing. Then my best friend gave me a cake that she had made herself. Afterwards, we ate, danced and laughed until midnight. Eventually, when everyone had left, I realized it was the best birthday I had ever had."
+    }
+   ]
+  },
+  {
+   "id": "speaking", "title": "Speaking (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp với hai giám khảo. Ở đây mày tự luyện: đọc câu hỏi, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Part 1: Phỏng vấn", "prompt": "Where do you live? What do you do? What did you do last weekend? What are you going to do next summer?", "prompt_vi": "Trả lời mỗi câu 2–3 câu, đúng thì.", "sample": "I live in Hanoi, in a small apartment near West Lake. I'm a tourism student, and I also work part-time as a guide. Last weekend I took a group of tourists to Ninh Binh. Next summer I'm going to do an internship at a hotel in Da Nang."},
+    {"title_vi": "Part 2: Tả ảnh (mô tả bằng chữ)", "prompt": "Imagine a photo: a busy street market in the evening. People are buying fruit, a woman is cooking noodles, and there are motorbikes in the background.", "prompt_vi": "Tả bức ảnh khoảng 1 phút: ai, đang làm gì, ở đâu, không khí thế nào (dùng thì hiện tại tiếp diễn, there is/are, might/must).", "sample": "In this picture, I can see a busy street market in the evening. On the left, there are some people who are buying fruit. In the middle, a woman is cooking noodles. She must be a street vendor. In the background, there are a lot of motorbikes, so it might be in Vietnam. It looks very lively and noisy."},
+    {"title_vi": "Part 3: Thảo luận", "prompt": "A friend is visiting your city for one day. Here are some ideas: a museum, a food tour, a boat trip, shopping, a park. Talk together and decide which is the best idea.", "prompt_vi": "Đưa đề xuất, so sánh ưu nhược, đồng ý/không đồng ý lịch sự, rồi chốt.", "sample": "Shall we start with the food tour? I think it's the best way to see local life. That's a good point, but a museum might be better if it rains. However, one day isn't very long, so I'd choose the food tour and maybe a short walk in the park."},
+    {"title_vi": "Part 4: Câu hỏi mở rộng", "prompt": "Do you prefer traveling alone or with friends? Why? What do tourists in your country usually want to see?", "prompt_vi": "Trả lời có ý kiến, lý do và ví dụ.", "sample": "Personally, I prefer traveling with friends, because it's more fun and cheaper. In my country, tourists usually want to see Ha Long Bay and Hoi An, and of course they want to try the street food."}
+   ],
+   "checklist_vi": ["Trả lời đủ ý, có lý do và ví dụ", "Đúng thì (hiện tại, quá khứ, tương lai)", "Tả ảnh có vị trí (on the left, in the background) và phỏng đoán (might/must)", "Đề xuất, đồng ý, phản đối lịch sự ở Part 3", "Phát âm rõ âm cuối, -ed, -s"]
+  }
+ ]
+}

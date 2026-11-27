@@ -107,7 +107,7 @@ export async function homeScreen(view) {
   const extras = [
     ['bridge', 'sparkle', 'Cầu nối Anh–Đức', 'Từ đồng gốc, từ dễ nhầm, so sánh câu', bridgeUnlocked(s, enUnits), 'Mở khi qua A1 tiếng Anh + 1 unit tiếng Đức'],
     ['travel', 'coffee', 'Tiếng Anh du lịch', '8 tình huống cho hướng dẫn viên', travelUnlocked(s, enUnits), s.settings.travel === false ? 'Đang tắt trong Cài đặt' : 'Mở khi qua A1 tiếng Anh'],
-    ['ielts', 'target', 'Làm quen đề IELTS', 'Cấu trúc đề, Speaking, Reading, Writing', ieltsUnlocked(s, enUnits), s.settings.ielts === false ? 'Đang tắt trong Cài đặt' : 'Mở khi qua A2 tiếng Anh'],
+    ['ielts', 'target', 'Làm quen đề IELTS', 'Cấu trúc đề, Speaking, Reading, Writing', ieltsUnlocked(s, enUnits), s.settings.ielts === false ? 'Đang tắt trong Cài đặt' : 'Mở khi qua Unit 5 của B1 tiếng Anh'],
   ];
   add(view, h('h2', { style: { marginTop: '8px' } }, 'Mở rộng'));
   for (const [id, ic, t, d, open, why] of extras) {

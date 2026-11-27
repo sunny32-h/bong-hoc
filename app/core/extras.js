@@ -22,10 +22,14 @@ export function travelUnlocked(state, enUnits) {
   return state.settings.travel !== false && levelCleared(enUnits, state.courses.en, 'A1');
 }
 
-// Làm quen đề IELTS: theo kế hoạch gốc mở ở B1 U5. Khóa Anh chưa có B1, và người học đã có Aptis B1,
-// nên tạm mở khi đã qua cấp A2 tiếng Anh. Khi có nội dung B1 sẽ chuyển về đúng mốc.
+// Làm quen đề IELTS: theo kế hoạch gốc mở khi xong Unit 5 của B1 (en-b1-u04, đánh số từ 0).
+// Nếu khóa chưa có B1 thì dùng mốc dự phòng: qua hết A2.
+export const IELTS_UNIT = 'en-b1-u04';
 export function ieltsUnlocked(state, enUnits) {
-  return state.settings.ielts !== false && levelCleared(enUnits, state.courses.en, 'A2');
+  if (state.settings.ielts === false) return false;
+  const cs = state.courses.en;
+  if (!enUnits.some((u) => u.id === IELTS_UNIT && u.available)) return levelCleared(enUnits, cs, 'A2');
+  return !!cs?.units?.[IELTS_UNIT]?.passed || (cs?.placement?.mastered || []).includes(IELTS_UNIT);
 }
 
 // Lý do còn khóa, để hiện cho người học

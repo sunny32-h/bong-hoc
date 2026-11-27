@@ -1,0 +1,72 @@
+{
+ "id": "de-b1-level",
+ "course": "de",
+ "level": "B1",
+ "title_vi": "Thi thử cuối cấp B1",
+ "note_vi": "Mô phỏng 4 mô-đun của Goethe-Zertifikat B1 theo trang thông tin của Goethe-Institut (đọc tháng 11/2026): Lesen 65 phút, Hören 40 phút, Schreiben 60 phút (email cá nhân, email trang trọng, bài nêu ý kiến trên diễn đàn), Sprechen khoảng 15 phút thi theo cặp (cùng lên kế hoạch, thuyết trình, trả lời câu hỏi). Đề thật cho thi từng mô-đun riêng. Bài này rút gọn, câu hỏi do app tự viết; số từ của bài viết là gợi ý của app, trang Goethe không ghi.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "lesen", "title": "Lesen (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc bài blog, email, báo, quảng cáo và hướng dẫn rồi chọn đáp án.",
+   "items": [
+    {"passage": "Blog: Letzten Sommer habe ich drei Wochen in Vietnam verbracht. Obwohl es sehr heiß war, hat mir das Land super gefallen. Am besten fand ich die Bootsfahrt durch die Halong-Bucht. Weniger gut war der Verkehr in Hanoi: Ich hatte am Anfang Angst, die Straße zu überqueren.", "q_vi": "Was hat dem Autor am besten gefallen?", "options": ["die Bootsfahrt", "der Verkehr", "die Hitze"], "answer": 0},
+    {"passage": "Blog: Letzten Sommer habe ich drei Wochen in Vietnam verbracht. Obwohl es sehr heiß war, hat mir das Land super gefallen. Am besten fand ich die Bootsfahrt durch die Halong-Bucht. Weniger gut war der Verkehr in Hanoi: Ich hatte am Anfang Angst, die Straße zu überqueren.", "q_vi": "Wovor hatte der Autor Angst?", "options": ["die Straße zu überqueren", "Boot zu fahren", "scharf zu essen"], "answer": 0},
+    {"passage": "Liebe Frau Krüger, leider muss ich meinen Termin am Donnerstag absagen, weil ich krank bin. Könnten wir uns stattdessen nächste Woche treffen? Am Dienstag und am Mittwoch hätte ich Zeit. Mit freundlichen Grüßen, Tran Mai", "q_vi": "Warum sagt Frau Tran den Termin ab?", "options": ["weil sie krank ist", "weil sie keine Zeit hat", "weil sie umzieht"], "answer": 0},
+    {"passage": "Liebe Frau Krüger, leider muss ich meinen Termin am Donnerstag absagen, weil ich krank bin. Könnten wir uns stattdessen nächste Woche treffen? Am Dienstag und am Mittwoch hätte ich Zeit. Mit freundlichen Grüßen, Tran Mai", "q_vi": "Wann hätte Frau Tran Zeit?", "options": ["am Dienstag oder Mittwoch", "am Donnerstag", "am Wochenende"], "answer": 0},
+    {"passage": "Zeitungsartikel: Immer mehr junge Menschen in Deutschland verzichten auf ein eigenes Auto. Stattdessen nutzen sie Carsharing oder fahren Fahrrad. Experten erklären das mit den hohen Kosten und dem wachsenden Interesse am Umweltschutz. Auf dem Land ist ein Auto allerdings oft noch notwendig.", "q_vi": "Warum verzichten viele junge Menschen auf ein Auto?", "options": ["wegen der Kosten und der Umwelt", "weil sie nicht fahren können", "weil Autos verboten sind"], "answer": 0},
+    {"passage": "Zeitungsartikel: Immer mehr junge Menschen in Deutschland verzichten auf ein eigenes Auto. Stattdessen nutzen sie Carsharing oder fahren Fahrrad. Experten erklären das mit den hohen Kosten und dem wachsenden Interesse am Umweltschutz. Auf dem Land ist ein Auto allerdings oft noch notwendig.", "q_vi": "Wo braucht man oft noch ein Auto?", "options": ["auf dem Land", "in der Großstadt", "nirgends"], "answer": 0},
+    {"passage": "Anzeige: Sprachcafé Leipzig – Jeden Freitag ab 18 Uhr treffen sich hier Menschen aus der ganzen Welt, um Deutsch zu sprechen. Der Eintritt ist frei, Getränke müssen selbst bezahlt werden. Eine Anmeldung ist nicht nötig.", "q_vi": "Was muss man bezahlen?", "options": ["die Getränke", "den Eintritt", "die Anmeldung"], "answer": 0},
+    {"passage": "Hausordnung: Bitte trennen Sie den Müll. Papier gehört in die blaue Tonne, Verpackungen aus Plastik in die gelbe Tonne. Glas bringen Sie bitte zum Container an der Ecke. Zwischen 22 und 6 Uhr ist Ruhezeit.", "q_vi": "Wohin bringt man Glas?", "options": ["zum Container an der Ecke", "in die blaue Tonne", "in die gelbe Tonne"], "answer": 0}
+   ]
+  },
+  {
+   "id": "hoeren", "title": "Hören (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe thông báo, bài nói ngắn và hội thoại (nghe lại tối đa 2 lần trong app) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Achtung, eine Durchsage für die Fahrgäste nach Dresden: Der Zug hat heute etwa dreißig Minuten Verspätung und fährt von Gleis acht ab.", "q_vi": "Wie viel Verspätung hat der Zug?", "options": ["etwa dreißig Minuten", "zehn Minuten", "eine Stunde"], "answer": 0},
+    {"audio": "Achtung, eine Durchsage für die Fahrgäste nach Dresden: Der Zug hat heute etwa dreißig Minuten Verspätung und fährt von Gleis acht ab.", "q_vi": "Von welchem Gleis fährt der Zug?", "options": ["acht", "drei", "achtzehn"], "answer": 0},
+    {"audio": "Hallo Jonas, hier ist Linh. Ich wollte fragen, ob du am Samstag mit ins Museum kommst. Wenn du Lust hast, treffen wir uns um zwei vor dem Eingang. Ruf mich bitte zurück!", "q_vi": "Wo wollen sie sich treffen?", "options": ["vor dem Eingang des Museums", "am Bahnhof", "im Café"], "answer": 0},
+    {"audio": "Frau: Hast du schon gehört? Das Restaurant an der Ecke hat zugemacht. Mann: Wirklich? Schade, das Essen war so gut. Frau: Ja, aber die Miete ist zu teuer geworden.", "q_vi": "Warum hat das Restaurant zugemacht?", "options": ["Die Miete war zu teuer.", "Das Essen war schlecht.", "Der Koch ist krank."], "answer": 0},
+    {"audio": "Herzlich willkommen zu unserem Vortrag über Vietnam. Zuerst spreche ich über die Geschichte, danach über das Essen und zum Schluss über praktische Reisetipps.", "q_vi": "Worüber spricht die Person zum Schluss?", "options": ["über praktische Reisetipps", "über die Geschichte", "über das Essen"], "answer": 0},
+    {"audio": "Mann: Ich finde, man sollte im Urlaub das Handy ausmachen. Frau: Das sehe ich anders. Ich brauche es für Karten und Fotos.", "q_vi": "Was ist die Meinung der Frau?", "options": ["Sie braucht das Handy im Urlaub.", "Man sollte das Handy ausmachen.", "Handys sind teuer."], "answer": 0},
+    {"audio": "Radio: In unserer Diskussion heute geht es um Tourismus. Einerseits bringt er Arbeitsplätze, andererseits leiden viele Städte unter zu vielen Besuchern.", "q_vi": "Was ist laut Radio ein Nachteil des Tourismus?", "options": ["zu viele Besucher", "zu wenige Arbeitsplätze", "schlechtes Wetter"], "answer": 0},
+    {"audio": "Frau: Wenn ich mehr Zeit hätte, würde ich einen Kochkurs machen. Mann: Warum machst du keinen Online-Kurs? Das geht auch abends.", "q_vi": "Was schlägt der Mann vor?", "options": ["einen Online-Kurs", "weniger zu arbeiten", "ein Kochbuch zu kaufen"], "answer": 0}
+   ]
+  },
+  {
+   "id": "schreiben", "title": "Schreiben (Viết)", "skill": "writing",
+   "intro_vi": "Ba bài viết giống ba dạng của đề: email cá nhân, bài nêu ý kiến trên diễn đàn, email trang trọng. Viết xong mới mở bài mẫu, rồi tự chấm.",
+   "tasks": [
+    {
+     "title_vi": "Email cá nhân (gợi ý khoảng 80 từ)",
+     "prompt_vi": "Mày vừa chuyển đến một căn hộ mới. Viết email cho bạn Jonas: kể về căn hộ, nói điều mày thích nhất, và mời Jonas đến chơi (đề xuất ngày giờ).",
+     "checklist_vi": ["Lời chào thân mật (Lieber Jonas,)", "Kể về căn hộ (mấy phòng, ở đâu)", "Nói điều thích nhất và lý do (weil …)", "Lời mời có ngày giờ cụ thể", "Lời kết (Viele Grüße)", "Có ít nhất một câu Perfekt và một câu phụ", "Khoảng 80 từ"],
+     "sample": "Lieber Jonas, wie geht es dir? Ich bin letzte Woche endlich umgezogen! Meine neue Wohnung liegt in der Nähe vom Westsee und hat zwei Zimmer, eine kleine Küche und einen Balkon. Am besten gefällt mir der Balkon, weil ich dort morgens Kaffee trinken und auf den See schauen kann. Hast du am Samstag Zeit? Dann könntest du mich besuchen. Wir könnten zusammen kochen und danach spazieren gehen. Schreib mir bitte, ob das passt. Viele Grüße, Lan"
+    },
+    {
+     "title_vi": "Ý kiến trên diễn đàn (gợi ý khoảng 80 từ)",
+     "prompt_vi": "Trên diễn đàn có câu hỏi: \"Sollten Kinder schon in der Grundschule ein eigenes Handy haben?\" Viết ý kiến của mày, có lý do và ví dụ.",
+     "checklist_vi": ["Nêu rõ ý kiến (Meiner Meinung nach … / Ich finde, dass …)", "Có ít nhất hai lý do", "Có một ví dụ", "Có từ nối (außerdem, deshalb, trotzdem, einerseits … andererseits)", "Động từ đúng vị trí sau Meiner Meinung nach và trong câu dass/weil", "Khoảng 80 từ"],
+     "sample": "Meiner Meinung nach brauchen Kinder in der Grundschule noch kein eigenes Handy. Einerseits können Eltern ihre Kinder dann leichter erreichen. Andererseits verbringen viele Kinder schon jetzt zu viel Zeit am Bildschirm. Außerdem sollten sie lieber draußen spielen und mit Freunden sprechen. Mein Neffe zum Beispiel hat mit acht Jahren ein Handy bekommen und spielt seitdem kaum noch Fußball. Deshalb finde ich, dass ein einfaches Telefon für Notfälle reicht."
+    },
+    {
+     "title_vi": "Email trang trọng (gợi ý khoảng 40 từ)",
+     "prompt_vi": "Mày không đến được buổi họp với cô giáo hướng dẫn, Frau Dr. Weber, vào thứ Hai. Viết email trang trọng: xin lỗi, nêu lý do, đề nghị một ngày khác.",
+     "checklist_vi": ["Mở đầu Sehr geehrte Frau Dr. Weber,", "Xin lỗi lịch sự", "Có lý do", "Đề nghị ngày khác (Könnten wir …?)", "Kết Mit freundlichen Grüßen", "Dùng Sie nhất quán"],
+     "sample": "Sehr geehrte Frau Dr. Weber, leider kann ich am Montag nicht zu unserem Termin kommen, weil ich eine Gruppe am Flughafen abholen muss. Es tut mir sehr leid. Könnten wir uns vielleicht am Mittwoch treffen? Mit freundlichen Grüßen, Lan Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "sprechen", "title": "Sprechen (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp. Ở đây mày tự luyện: đọc yêu cầu, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Phần 1: Cùng lên kế hoạch", "prompt": "Ein Kollege hat Geburtstag. Planen Sie zusammen eine Feier: Wann? Wo? Essen? Geschenk? Wer macht was?", "prompt_vi": "Tưởng tượng đang bàn với bạn: đưa đề xuất, phản hồi đề xuất của bạn (đồng ý/không), chốt kế hoạch.", "sample": "Wie wäre es, wenn wir am Freitag nach der Arbeit feiern? Wir könnten in das vietnamesische Restaurant am See gehen. Das finde ich gut, aber vielleicht ist es zu teuer. Dann schlage ich vor, dass jeder etwas mitbringt. Ich kümmere mich um den Kuchen, und du kaufst das Geschenk, einverstanden?"},
+    {"title_vi": "Phần 2: Thuyết trình", "prompt": "Thema: Sollte man im Urlaub lieber reisen oder zu Hause bleiben? Struktur: Thema vorstellen – eigene Erfahrung – Situation im Heimatland – Vor- und Nachteile – eigene Meinung – Abschluss", "prompt_vi": "Thuyết trình khoảng 3 phút theo đúng 6 phần (chia thu âm thành nhiều đoạn).", "sample": "Das Thema meiner Präsentation ist: Reisen oder zu Hause bleiben? Ich selbst reise sehr gern, letztes Jahr war ich zum Beispiel in Hue. In Vietnam reisen viele Familien zum Tet-Fest in ihre Heimat. Ein Vorteil vom Reisen ist, dass man Neues kennenlernt. Ein Nachteil ist, dass es teuer ist. Meiner Meinung nach sollte man beides machen. Vielen Dank für Ihre Aufmerksamkeit."},
+    {"title_vi": "Phần 3: Trả lời câu hỏi và phản hồi", "prompt": "Frage nach der Präsentation: \"Reisen Sie lieber allein oder mit Freunden?\" — Geben Sie auch eine kurze Rückmeldung zur Präsentation Ihres Partners.", "prompt_vi": "Trả lời câu hỏi 2–3 câu, rồi nhận xét ngắn một bài thuyết trình (khen một điểm, hỏi một câu).", "sample": "Ich reise lieber mit Freunden, weil es mehr Spaß macht und günstiger ist. Deine Präsentation hat mir gut gefallen, besonders das Beispiel aus Hue. Ich hätte noch eine Frage: Wie lange warst du dort?"}
+   ],
+   "checklist_vi": ["Đưa và phản hồi đề xuất (Wie wäre es …? / Das finde ich gut, aber …)", "Thuyết trình đủ 6 phần theo thứ tự", "Nêu ý kiến có lý do", "Konjunktiv II lịch sự (könnten, würde)", "Nói trôi chảy, có từ nối"]
+  }
+ ]
+}

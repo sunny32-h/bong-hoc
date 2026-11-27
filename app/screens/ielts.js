@@ -66,7 +66,7 @@ export async function ieltsScreen(view, { args, onCleanup }) {
       h('p', {}, data.intro_vi),
       s.settings.ielts === false
         ? h('p', {}, 'Mày đang tắt nhánh IELTS. Bật lại trong ', h('a', { href: '#/settings' }, 'Cài đặt'), '.')
-        : h('p', {}, levelCleared(enUnits, s.courses.en, 'A2') ? '' : 'Mở khi đã qua hết cấp A2 tiếng Anh (học xong hoặc kiểm tra đầu vào đã nắm). Theo kế hoạch gốc nhánh này mở ở B1; vì khóa Anh chưa có B1 và mày đã có Aptis B1, app tạm mở sớm hơn.')));
+        : h('p', {}, levelCleared(enUnits, s.courses.en, 'A2') ? '' : 'Mở khi đã qua Unit 5 của cấp B1 tiếng Anh ("Made in…"), đúng theo kế hoạch đã duyệt. Có thể làm kiểm tra đầu vào để đi nhanh nếu đã nắm.')));
     return;
   }
 

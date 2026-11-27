@@ -372,7 +372,8 @@
      "grammar_vi": "Nêu ý kiến",
      "file": "b1/u14.json"
     }
-   ]
+   ],
+   "levelTest": "b1/level-test.json"
   },
   {
    "id": "B2",
