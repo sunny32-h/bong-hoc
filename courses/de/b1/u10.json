@@ -1,0 +1,851 @@
+{
+ "id": "de-b1-u10",
+ "course": "de",
+ "level": "B1",
+ "order": 10,
+ "title": "Reiseprobleme",
+ "title_vi": "Sự cố khi đi du lịch",
+ "can_do_vi": [
+  "Tôi có thể kể về sự cố trong chuyến đi.",
+  "Tôi diễn đạt được ý trái ngược với obwohl và trotzdem.",
+  "Tôi viết được thư phàn nàn lịch sự và trả lời một lời phàn nàn."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u10-v01",
+   "lemma": "Beschwerde",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Beschwerden",
+   "meaning_vi": "lời phàn nàn, khiếu nại",
+   "examples": [
+    {
+     "de": "Der Gast hat eine Beschwerde über das Zimmer.",
+     "vi": "Vị khách có khiếu nại về phòng."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v02",
+   "lemma": "Panne",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Pannen",
+   "meaning_vi": "sự cố (xe hỏng)",
+   "examples": [
+    {
+     "de": "Unser Bus hatte eine Panne.",
+     "vi": "Xe buýt của chúng tôi bị hỏng."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v03",
+   "lemma": "Unterkunft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Unterkünfte",
+   "meaning_vi": "chỗ ở",
+   "examples": [
+    {
+     "de": "Die Unterkunft war leider schmutzig.",
+     "vi": "Tiếc là chỗ ở bẩn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v04",
+   "lemma": "Reiseveranstalter",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Reiseveranstalter",
+   "meaning_vi": "công ty tổ chức tour",
+   "examples": [
+    {
+     "de": "Ich schreibe eine E-Mail an den Reiseveranstalter.",
+     "vi": "Tôi viết email cho công ty tổ chức tour."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v05",
+   "lemma": "Erstattung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Erstattungen",
+   "meaning_vi": "sự hoàn tiền",
+   "examples": [
+    {
+     "de": "Ich bitte um eine teilweise Erstattung des Preises.",
+     "vi": "Tôi đề nghị được hoàn lại một phần giá tiền."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v06",
+   "lemma": "Versicherung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Versicherungen",
+   "meaning_vi": "bảo hiểm",
+   "examples": [
+    {
+     "de": "Haben Sie eine Reiseversicherung?",
+     "vi": "Anh/chị có bảo hiểm du lịch không?"
+    }
+   ],
+   "rule": "ung",
+   "forms": [
+    "reiseversicherung"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v07",
+   "lemma": "Schaden",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Schäden",
+   "meaning_vi": "thiệt hại, hư hỏng",
+   "examples": [
+    {
+     "de": "Der Schaden am Koffer ist groß.",
+     "vi": "Va li bị hư hỏng nặng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v08",
+   "lemma": "Ersatz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "sự thay thế, bồi thường",
+   "examples": [
+    {
+     "de": "Wir bekommen einen Ersatzbus.",
+     "vi": "Chúng tôi được xe buýt thay thế."
+    }
+   ],
+   "forms": [
+    "ersatzbus"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v09",
+   "lemma": "beschweren",
+   "pos": "verb",
+   "praesens_3sg": "beschwert",
+   "perfekt": "hat beschwert",
+   "reflexive": true,
+   "meaning_vi": "phàn nàn (sich beschweren über + Akk)",
+   "examples": [
+    {
+     "de": "Die Gäste haben sich über den Lärm beschwert.",
+     "vi": "Khách đã phàn nàn về tiếng ồn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v10",
+   "lemma": "erstatten",
+   "pos": "verb",
+   "praesens_3sg": "erstattet",
+   "perfekt": "hat erstattet",
+   "meaning_vi": "hoàn trả (tiền)",
+   "examples": [
+    {
+     "de": "Die Firma erstattet Ihnen das Geld.",
+     "vi": "Công ty hoàn tiền cho anh/chị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v11",
+   "lemma": "ausfallen",
+   "pos": "verb",
+   "praesens_3sg": "fällt aus",
+   "perfekt": "ist ausgefallen",
+   "separable": true,
+   "meaning_vi": "bị hủy; bị mất (điện)",
+   "examples": [
+    {
+     "de": "Der Flug ist wegen des Sturms ausgefallen.",
+     "vi": "Chuyến bay bị hủy vì bão."
+    }
+   ],
+   "forms": [
+    "ausgefallen"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v12",
+   "lemma": "verpassen",
+   "pos": "verb",
+   "praesens_3sg": "verpasst",
+   "perfekt": "hat verpasst",
+   "meaning_vi": "lỡ (tàu, xe)",
+   "examples": [
+    {
+     "de": "Wir haben den Zug verpasst.",
+     "vi": "Chúng tôi lỡ chuyến tàu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v13",
+   "lemma": "stornieren",
+   "pos": "verb",
+   "praesens_3sg": "storniert",
+   "perfekt": "hat storniert",
+   "meaning_vi": "hủy (đặt chỗ)",
+   "examples": [
+    {
+     "de": "Ich möchte meine Buchung stornieren.",
+     "vi": "Tôi muốn hủy đặt chỗ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v14",
+   "lemma": "obwohl",
+   "pos": "conj",
+   "meaning_vi": "mặc dù (câu phụ)",
+   "examples": [
+    {
+     "de": "Obwohl es regnete, war die Tour schön.",
+     "vi": "Mặc dù trời mưa, tour vẫn rất vui."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v15",
+   "lemma": "trotzdem",
+   "pos": "adv",
+   "meaning_vi": "dù vậy, tuy thế",
+   "examples": [
+    {
+     "de": "Es regnete. Trotzdem war die Tour schön.",
+     "vi": "Trời mưa. Dù vậy tour vẫn vui."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u10-v16",
+   "lemma": "enttäuscht",
+   "pos": "adj",
+   "meaning_vi": "thất vọng",
+   "examples": [
+    {
+     "de": "Wir waren sehr enttäuscht vom Hotel.",
+     "vi": "Chúng tôi rất thất vọng về khách sạn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "Ich kann über Probleme auf Reisen berichten.",
+  "Ich kann Gegensätze mit obwohl und trotzdem ausdrücken.",
+  "Ich kann eine höfliche Beschwerde schreiben und auf eine Beschwerde reagieren."
+ ],
+ "grammar": {
+  "id": "de-g-obwohl-trotzdem",
+  "title": "obwohl und trotzdem",
+  "title_vi": "obwohl (mặc dù) và trotzdem (dù vậy)",
+  "explain": [
+   "Beide drücken einen Gegensatz aus: Etwas passiert, aber man erwartet es nicht.",
+   "obwohl leitet einen Nebensatz ein: Das Verb steht am Ende. Obwohl das Hotel teuer war, war das Zimmer klein.",
+   "trotzdem ist ein Adverb im Hauptsatz und steht oft auf Position 1. Dann folgt das Verb: Das Hotel war teuer. Trotzdem war das Zimmer klein.",
+   "trotzdem kann auch nach dem Verb stehen: Das Zimmer war trotzdem klein.",
+   "Vergleich: weil / deshalb (Grund – Folge) und obwohl / trotzdem (Gegensatz) funktionieren gleich im Satzbau."
+  ],
+  "explain_vi": [
+   "Cả hai đều nói ý trái ngược: một việc xảy ra dù người ta không ngờ.",
+   "obwohl mở câu phụ: động từ ở cuối. Obwohl das Hotel teuer war, war das Zimmer klein (mặc dù khách sạn đắt, phòng vẫn nhỏ).",
+   "trotzdem là trạng từ trong câu chính, hay đứng đầu câu; động từ theo ngay sau: Trotzdem war das Zimmer klein.",
+   "trotzdem cũng có thể đứng sau động từ: Das Zimmer war trotzdem klein.",
+   "Cách đặt câu giống cặp weil / deshalb (lý do – kết quả) đã học ở A2."
+  ],
+  "table": {
+   "head": [
+    "",
+    "Grund / Folge",
+    "Gegensatz"
+   ],
+   "rows": [
+    [
+     "Nebensatz (Verb am Ende)",
+     "…, weil es regnete.",
+     "…, obwohl es regnete."
+    ],
+    [
+     "Hauptsatz (Verb Position 2)",
+     "Deshalb blieben wir im Hotel.",
+     "Trotzdem gingen wir spazieren."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"mặc dù … nhưng …\" dùng cả hai từ trong một câu. Tiếng Đức chỉ dùng MỘT: obwohl (câu phụ) hoặc trotzdem (câu chính). Không nói \"Obwohl …, aber …\". Lỗi hay gặp: để động từ ở giữa câu obwohl, và quên đảo động từ sau trotzdem.",
+  "correct": [
+   "Obwohl es regnete, war die Tour schön.",
+   "Es regnete. Trotzdem war die Tour schön.",
+   "Wir hatten eine Panne. Trotzdem kamen wir pünktlich an.",
+   "Obwohl wir gebucht hatten, war kein Zimmer frei."
+  ],
+  "wrong": [
+   {
+    "text": "Obwohl es regnete, aber die Tour war schön.",
+    "fix": "Obwohl es regnete, war die Tour schön.",
+    "why_vi": "Không dùng aber sau câu obwohl."
+   },
+   {
+    "text": "Obwohl das Hotel war teuer, …",
+    "fix": "Obwohl das Hotel teuer war, …",
+    "why_vi": "obwohl → động từ cuối câu."
+   },
+   {
+    "text": "Es regnete. Trotzdem wir gingen spazieren.",
+    "fix": "Es regnete. Trotzdem gingen wir spazieren.",
+    "why_vi": "trotzdem ở vị trí 1 → động từ thứ 2."
+   },
+   {
+    "text": "Ich beschwere über den Lärm.",
+    "fix": "Ich beschwere mich über den Lärm.",
+    "why_vi": "sich beschweren cần mich."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Xe đoàn bị hỏng",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Liebe Gäste, leider hat unser Bus eine Panne.",
+    "vi": "Thưa quý khách, tiếc là xe của chúng ta bị hỏng."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Oh nein! Und unser Zug nach Hue?",
+    "vi": "Ôi không! Thế chuyến tàu đi Huế của chúng tôi?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Keine Sorge. Ein Ersatzbus kommt in zwanzig Minuten. Obwohl wir etwas später losfahren, erreichen wir den Zug.",
+    "vi": "Đừng lo. Xe thay thế sẽ đến trong hai mươi phút. Dù xuất phát muộn hơn một chút, chúng ta vẫn kịp tàu."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Gut. Aber es ist so heiß hier.",
+    "vi": "Được. Nhưng ở đây nóng quá."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Das stimmt. Deshalb gehen wir in das Café dort drüben. Die Getränke bezahlt unsere Firma.",
+    "vi": "Đúng vậy. Vì thế chúng ta vào quán cà phê đằng kia. Công ty sẽ trả tiền đồ uống."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was ist passiert?",
+    "options": [
+     "Der Bus hat eine Panne.",
+     "Der Zug ist ausgefallen.",
+     "Ein Gast ist krank."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann kommt der Ersatzbus?",
+    "options": [
+     "in zwanzig Minuten",
+     "in zwei Stunden",
+     "morgen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wer bezahlt die Getränke?",
+    "options": [
+     "die Firma",
+     "die Gäste",
+     "der Fahrer"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư khiếu nại",
+  "text": "Sehr geehrte Damen und Herren,\nvom 3. bis 10. Mai war ich mit Ihrer Reise \"Zauber des Nordens\" in Vietnam. Obwohl im Katalog ein Hotel mit Meerblick stand, hatte unser Zimmer nur Blick auf einen Parkplatz. Außerdem ist die Bootsfahrt ausgefallen. Ihre Reiseleiterin war sehr freundlich und hilfsbereit. Trotzdem waren wir von der Organisation enttäuscht. Ich bitte Sie deshalb um eine teilweise Erstattung des Reisepreises.\nMit freundlichen Grüßen\nKarin Vogel",
+  "vi": "Kính gửi Quý công ty,\ntừ ngày 3 đến 10 tháng 5 tôi đi tour \"Huyền diệu miền Bắc\" của Quý công ty ở Việt Nam. Mặc dù catalô ghi khách sạn nhìn ra biển, phòng chúng tôi chỉ nhìn ra bãi đỗ xe. Ngoài ra chuyến đi thuyền bị hủy. Hướng dẫn viên rất thân thiện và nhiệt tình. Dù vậy chúng tôi vẫn thất vọng về khâu tổ chức. Vì thế tôi đề nghị được hoàn lại một phần giá tour.\nTrân trọng,\nKarin Vogel",
+  "questions": [
+   {
+    "q_vi": "Was stand im Katalog?",
+    "options": [
+     "ein Hotel mit Meerblick",
+     "ein Hotel am Parkplatz",
+     "ein Hostel"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie war die Reiseleiterin?",
+    "options": [
+     "freundlich und hilfsbereit",
+     "unfreundlich",
+     "nicht da"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was möchte Frau Vogel?",
+    "options": [
+     "eine teilweise Erstattung",
+     "eine neue Reise",
+     "nichts"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Obwohl es regnete, war die Tour schön.",
+    "vi": "Mặc dù trời mưa, tour vẫn vui."
+   },
+   {
+    "text": "Es regnete. Trotzdem gingen wir spazieren.",
+    "vi": "Trời mưa. Dù vậy chúng tôi vẫn đi dạo."
+   },
+   {
+    "text": "Unser Bus hatte eine Panne.",
+    "vi": "Xe của chúng tôi bị hỏng."
+   },
+   {
+    "text": "Ich möchte mich über den Lärm beschweren.",
+    "vi": "Tôi muốn phàn nàn về tiếng ồn."
+   },
+   {
+    "text": "Wir haben den Zug verpasst.",
+    "vi": "Chúng tôi lỡ chuyến tàu."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Obwohl es regnete, war die Tour schön.",
+    "vi": "Mặc dù mưa, tour vẫn vui."
+   },
+   {
+    "answer": "Trotzdem kamen wir pünktlich an.",
+    "vi": "Dù vậy chúng tôi vẫn đến đúng giờ."
+   },
+   {
+    "answer": "Der Flug ist ausgefallen.",
+    "vi": "Chuyến bay bị hủy."
+   },
+   {
+    "answer": "Ich möchte meine Buchung stornieren.",
+    "vi": "Tôi muốn hủy đặt chỗ."
+   },
+   {
+    "answer": "Wir waren sehr enttäuscht.",
+    "vi": "Chúng tôi rất thất vọng."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ das Hotel teuer war, war das Zimmer klein.",
+    "vi": "Mặc dù khách sạn đắt, phòng vẫn nhỏ.",
+    "options": [
+     "Obwohl",
+     "Trotzdem",
+     "Weil"
+    ],
+    "answer": "Obwohl",
+    "hint_vi": "câu phụ, động từ cuối → obwohl"
+   },
+   {
+    "text": "Es war kalt. ___ sind wir geschwommen.",
+    "vi": "Trời lạnh. Dù vậy chúng tôi vẫn bơi.",
+    "options": [
+     "Trotzdem",
+     "Obwohl",
+     "Deshalb"
+    ],
+    "answer": "Trotzdem",
+    "hint_vi": "câu chính, động từ thứ 2 → trotzdem"
+   },
+   {
+    "text": "Obwohl wir müde ___, haben wir getanzt.",
+    "vi": "Mặc dù mệt, chúng tôi vẫn nhảy.",
+    "options": [
+     "waren",
+     "sind waren",
+     "war"
+    ],
+    "answer": "waren",
+    "hint_vi": "wir → waren, ở cuối"
+   },
+   {
+    "text": "Die Gäste haben sich ___ den Lärm beschwert.",
+    "vi": "Khách phàn nàn về tiếng ồn.",
+    "options": [
+     "über",
+     "auf",
+     "an"
+    ],
+    "answer": "über",
+    "hint_vi": "sich beschweren über"
+   },
+   {
+    "text": "Wir haben den letzten Bus ___.",
+    "vi": "Chúng tôi lỡ chuyến xe buýt cuối.",
+    "options": [
+     "verpasst",
+     "verpassen",
+     "ausgefallen"
+    ],
+    "answer": "verpasst",
+    "hint_vi": "lỡ → verpassen"
+   },
+   {
+    "text": "Der Flug ist wegen des Nebels ___.",
+    "vi": "Chuyến bay bị hủy vì sương mù.",
+    "options": [
+     "ausgefallen",
+     "verpasst",
+     "storniert"
+    ],
+    "answer": "ausgefallen",
+    "hint_vi": "bị hủy (tự nó) → ausfallen, ist ausgefallen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Der Bus hatte eine Panne.",
+    "vi": "Xe buýt bị hỏng."
+   },
+   {
+    "text": "Trotzdem war es schön.",
+    "vi": "Dù vậy vẫn vui."
+   },
+   {
+    "text": "Wir haben den Zug verpasst.",
+    "vi": "Chúng tôi lỡ tàu."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách phàn nàn về phòng",
+   "scene_vi": "Ông Schmitt không hài lòng; mày trả lời lịch sự (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Schmitt",
+     "text": "Ich möchte mich beschweren. Obwohl ich ein Zimmer mit Meerblick gebucht habe, sehe ich nur die Straße.",
+     "vi": "Tôi muốn khiếu nại. Mặc dù tôi đặt phòng nhìn ra biển, tôi chỉ thấy đường phố."
+    },
+    {
+     "choose": [
+      {
+       "text": "Das tut mir sehr leid. Ich spreche sofort mit der Rezeption.",
+       "ok": true,
+       "why_vi": "Xin lỗi và hành động ngay."
+      },
+      {
+       "text": "Obwohl das Zimmer klein ist, aber es ist billig.",
+       "ok": false,
+       "why_vi": "Không gạt đi; và không dùng obwohl … aber."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schmitt",
+     "text": "Gibt es heute noch ein anderes Zimmer?",
+     "vi": "Hôm nay còn phòng khác không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Heute ist das Hotel voll. Trotzdem bekommen Sie morgen früh ein Zimmer mit Meerblick.",
+       "ok": true,
+       "why_vi": "Trotzdem ở vị trí 1 → bekommen Sie."
+      },
+      {
+       "text": "Heute ist das Hotel voll. Trotzdem Sie bekommen morgen ein Zimmer.",
+       "ok": false,
+       "why_vi": "Sau trotzdem: động từ trước chủ ngữ."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schmitt",
+     "text": "Und für heute Nacht?",
+     "vi": "Thế còn đêm nay?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Für heute bekommen Sie das Abendessen kostenlos. Ich hoffe, das ist in Ordnung.",
+       "ok": true,
+       "why_vi": "Đưa phương án bù đắp, lịch sự."
+      },
+      {
+       "text": "Für heute Sie müssen warten.",
+       "ok": false,
+       "why_vi": "Sai vị trí động từ và thiếu giải pháp."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Es",
+     "regnete.",
+     "Obwohl",
+     "gingen",
+     "wir",
+     "spazieren."
+    ],
+    "wrong": 2,
+    "fix": "Trotzdem",
+    "why_vi": "Câu chính, động từ đứng thứ 2 → Trotzdem."
+   },
+   {
+    "words": [
+     "Weil",
+     "es",
+     "kalt",
+     "war,",
+     "sind",
+     "wir",
+     "geschwommen."
+    ],
+    "wrong": 0,
+    "fix": "Obwohl",
+    "why_vi": "Lạnh mà vẫn bơi → ý trái ngược: Obwohl."
+   },
+   {
+    "words": [
+     "Ich",
+     "beschwere",
+     "mir",
+     "über",
+     "den",
+     "Lärm."
+    ],
+    "wrong": 2,
+    "fix": "mich",
+    "why_vi": "sich beschweren: mich."
+   },
+   {
+    "words": [
+     "Wir",
+     "haben",
+     "den",
+     "Zug",
+     "ausgefallen."
+    ],
+    "wrong": 4,
+    "fix": "verpasst.",
+    "why_vi": "lỡ tàu → verpassen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ er krank war, kam er zur Arbeit.",
+    "options": [
+     "Obwohl",
+     "Trotzdem",
+     "Deshalb"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er war krank. ___ kam er zur Arbeit.",
+    "options": [
+     "Trotzdem",
+     "Obwohl",
+     "Weil"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Obwohl es kalt war, sind wir geschwommen.",
+     "Obwohl es war kalt, sind wir geschwommen.",
+     "Obwohl es kalt war, aber wir sind geschwommen."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es war teuer. Trotzdem ___.",
+    "options": [
+     "haben wir es gekauft",
+     "wir haben es gekauft",
+     "wir es gekauft haben"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich beschwere ___ über das Essen.",
+    "options": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"stornieren\" bedeutet:",
+    "options": [
+     "hủy đặt chỗ",
+     "đặt chỗ",
+     "lỡ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Panne\" bedeutet:",
+    "options": [
+     "xe hỏng, sự cố",
+     "bảo hiểm",
+     "chỗ ở"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"lời phàn nàn\"",
+    "answer": [
+     "die Beschwerde"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Gegensatz im Nebensatz (mặc dù):",
+    "answer": [
+     "obwohl"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ein Ersatzbus kommt in zwanzig Minuten.",
+    "q_vi": "Xe thay thế đến khi nào?",
+    "options": [
+     "20 phút nữa",
+     "2 tiếng nữa",
+     "sáng mai"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Getränke bezahlt unsere Firma.",
+    "q_vi": "Ai trả tiền đồ uống?",
+    "options": [
+     "công ty",
+     "khách",
+     "tài xế"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Außerdem ist die Bootsfahrt ausgefallen.",
+    "q_vi": "Was ist mit der Bootsfahrt passiert?",
+    "options": [
+     "Sie ist ausgefallen.",
+     "Sie war sehr schön."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

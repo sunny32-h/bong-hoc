@@ -29,8 +29,8 @@
     "deutschkurs"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v02",
@@ -48,8 +48,8 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v03",
@@ -66,8 +66,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v04",
@@ -85,8 +85,8 @@
    ],
    "rule": "e",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v05",
@@ -103,8 +103,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v06",
@@ -122,8 +122,8 @@
    ],
    "rule": "compound",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v07",
@@ -140,8 +140,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v08",
@@ -158,8 +158,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v09",
@@ -176,8 +176,8 @@
    ],
    "tip_vi": "durchfallen = thi trượt.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v10",
@@ -193,8 +193,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v11",
@@ -213,8 +213,8 @@
     "übe"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v12",
@@ -235,8 +235,8 @@
     "bereite"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v13",
@@ -253,8 +253,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v14",
@@ -271,8 +271,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v15",
@@ -286,8 +286,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "de-b1-u09-v16",
@@ -301,8 +301,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   }
  ],
  "can_do": [

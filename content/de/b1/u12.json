@@ -1,0 +1,153 @@
+{
+ "id": "de-b1-u12", "level": "B1", "order": 12,
+ "title": "Gesundheit & Umwelt", "title_vi": "Sức khỏe, môi trường",
+ "can_do": ["Ich kann über Gesundheit, Lärm und Luftverschmutzung in der Stadt sprechen.", "Ich kann Nomen der n-Deklination richtig benutzen: den Patienten, dem Touristen.", "Ich kann Adjektivendungen auch im Dativ und Genitiv richtig bilden."],
+ "can_do_vi": ["Tôi có thể nói về sức khỏe, tiếng ồn và ô nhiễm không khí ở thành phố.", "Tôi dùng đúng danh từ n-Deklination: den Patienten, dem Touristen.", "Tôi chia đúng đuôi tính từ cả ở Dativ và Genitiv."],
+ "vocab": [
+  {"noun": "Patient", "g": "m", "pl": "Patienten", "vi": "bệnh nhân", "ex": "Die Ärztin hilft dem Patienten.", "exvi": "Bác sĩ giúp bệnh nhân.", "forms": ["patienten"], "tip": "n-Deklination: der Patient, den/dem/des Patienten."},
+  {"noun": "Mensch", "g": "m", "pl": "Menschen", "vi": "con người", "ex": "Viele Menschen leiden unter dem Lärm.", "exvi": "Nhiều người khổ vì tiếng ồn.", "forms": ["menschen"]},
+  {"noun": "Tourist", "g": "m", "pl": "Touristen", "vi": "khách du lịch", "ex": "Ich erkläre dem Touristen den Weg.", "exvi": "Tôi chỉ đường cho vị khách du lịch.", "forms": ["touristen"]},
+  {"noun": "Experte", "g": "m", "pl": "Experten", "vi": "chuyên gia", "ex": "Wir haben einen Experten gefragt.", "exvi": "Chúng tôi đã hỏi một chuyên gia.", "rule": "e_ex", "forms": ["experten"]},
+  {"noun": "Praktikant", "g": "m", "pl": "Praktikanten", "vi": "thực tập sinh", "ex": "Die Firma sucht einen Praktikanten.", "exvi": "Công ty tìm một thực tập sinh.", "forms": ["praktikanten"]},
+  {"noun": "Gesundheit", "g": "f", "nopl": true, "vi": "sức khỏe", "ex": "Rauchen schadet der Gesundheit.", "exvi": "Hút thuốc có hại cho sức khỏe.", "rule": "heit"},
+  {"noun": "Bewegung", "g": "f", "pl": "Bewegungen", "vi": "vận động", "ex": "Regelmäßige Bewegung ist gut für das Herz.", "exvi": "Vận động đều đặn tốt cho tim.", "rule": "ung"},
+  {"noun": "Lärm", "g": "m", "nopl": true, "vi": "tiếng ồn", "ex": "Der Lärm der Motorräder ist sehr laut.", "exvi": "Tiếng ồn của xe máy rất to."},
+  {"noun": "Verkehr", "g": "m", "nopl": true, "vi": "giao thông", "ex": "Im Zentrum gibt es viel Verkehr.", "exvi": "Ở trung tâm giao thông đông."},
+  {"noun": "Klimawandel", "g": "m", "nopl": true, "vi": "biến đổi khí hậu", "ex": "Der Klimawandel ist ein großes Problem.", "exvi": "Biến đổi khí hậu là một vấn đề lớn.", "rule": "compound"},
+  {"verb": "verschmutzen", "p3": "verschmutzt", "pf": "hat verschmutzt", "vi": "làm ô nhiễm", "ex": "Die Abgase verschmutzen die Luft.", "exvi": "Khí thải làm ô nhiễm không khí."},
+  {"verb": "atmen", "p3": "atmet", "pf": "hat geatmet", "vi": "thở", "ex": "In den Bergen kann man frei atmen.", "exvi": "Trên núi có thể thở thoải mái."},
+  {"verb": "behandeln", "p3": "behandelt", "pf": "hat behandelt", "vi": "điều trị; đối xử", "ex": "Der Arzt behandelt den Patienten.", "exvi": "Bác sĩ điều trị cho bệnh nhân."},
+  {"word": "frisch", "pos": "adj", "vi": "tươi, trong lành", "ex": "Am Morgen ist die Luft frisch.", "exvi": "Buổi sáng không khí trong lành."},
+  {"word": "giftig", "pos": "adj", "vi": "độc hại", "ex": "Manche Pflanzen sind giftig.", "exvi": "Một số loài cây có độc."},
+  {"word": "ungesund", "pos": "adj", "vi": "không lành mạnh, có hại", "ex": "Zu viel Zucker ist ungesund.", "exvi": "Quá nhiều đường thì có hại."}
+ ],
+ "grammar": {
+  "id": "de-g-n-deklination-adjektiv",
+  "title": "n-Deklination; Adjektivendungen im Dativ und Genitiv",
+  "title_vi": "n-Deklination; đuôi tính từ ở Dativ và Genitiv",
+  "explain": [
+   "Einige maskuline Nomen bekommen in allen Kasus außer Nominativ Singular die Endung -(e)n: der Patient → den/dem/des Patienten.",
+   "Typisch: Nomen auf -e für Personen und Tiere (der Kollege, der Experte, der Junge, der Affe) und Fremdwörter auf -ent, -ant, -ist, -at (der Student, der Praktikant, der Tourist, der Soldat). Auch: der Mensch, der Herr, der Nachbar.",
+   "Adjektivendungen nach dem bestimmten Artikel: Im Dativ und Genitiv immer -en: mit dem alten Mann, wegen der lauten Straße.",
+   "Nach dem unbestimmten Artikel ebenfalls im Dativ und Genitiv -en: mit einem kleinen Kind, trotz eines starken Regens.",
+   "Ohne Artikel tragen Adjektive die Signalendung: bei schlechtem Wetter (Dativ maskulin/neutral -em), mit frischer Luft (Dativ feminin -er)."
+  ],
+  "explain_vi": [
+   "Một số danh từ giống đực thêm -(e)n ở mọi cách trừ Nominativ số ít: der Patient → den/dem/des Patienten.",
+   "Hay gặp: danh từ chỉ người/vật tận cùng -e (der Kollege, der Experte), từ ngoại lai -ent, -ant, -ist, -at (der Student, der Tourist). Cả der Mensch, der Herr, der Nachbar.",
+   "Đuôi tính từ sau mạo từ xác định: Dativ và Genitiv luôn -en: mit dem alten Mann.",
+   "Sau mạo từ không xác định: Dativ và Genitiv cũng -en: mit einem kleinen Kind.",
+   "Không có mạo từ: tính từ mang đuôi tín hiệu: bei schlechtem Wetter (-em), mit frischer Luft (-er)."
+  ],
+  "table": {
+   "head": ["", "maskulin", "feminin", "neutral", "Plural"],
+   "rows": [
+    ["Dativ (der/ein)", "dem/einem alten Mann", "der/einer lauten Straße", "dem/einem kleinen Kind", "den alten Leuten"],
+    ["Genitiv (der/ein)", "des/eines starken Regens", "der/einer lauten Straße", "des/eines kleinen Kindes", "der alten Leute"],
+    ["Dativ ohne Artikel", "bei schlechtem Wetter", "mit frischer Luft", "mit kaltem Wasser", "mit guten Freunden"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không đổi hình thức từ. Tiếng Đức có nhóm danh từ \"lạ\" thêm -en (dem Touristen, den Kollegen) — người học hay quên, nhất là khi nói chuyện với khách: \"Ich helfe dem Tourist\" (sai). Tin tốt về đuôi tính từ: ở Dativ và Genitiv sau der/ein gần như luôn là -en.",
+  "correct": ["Ich erkläre dem Touristen den Weg.", "Der Arzt behandelt den Patienten.", "Wegen des starken Verkehrs ist die Luft schlecht.", "Bei schlechtem Wetter bleiben wir drinnen."],
+  "wrong": [
+   {"text": "Ich helfe dem Tourist.", "fix": "Ich helfe dem Touristen.", "why_vi": "n-Deklination: dem Touristen."},
+   {"text": "Wir fragen einen Experte.", "fix": "Wir fragen einen Experten.", "why_vi": "Akkusativ: einen Experten."},
+   {"text": "Ich wohne an einer laute Straße.", "fix": "Ich wohne an einer lauten Straße.", "why_vi": "Dativ sau einer → -en."},
+   {"text": "Bei schlechten Wetter bleiben wir hier.", "fix": "Bei schlechtem Wetter bleiben wir hier.", "why_vi": "Không mạo từ, Dativ giống trung → -em."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn chuyên gia về không khí",
+  "lines": [
+   {"speaker": "Reporter", "text": "Ist die Luft in Hanoi wirklich so schlecht?", "vi": "Không khí ở Hà Nội có thật sự tệ thế không?"},
+   {"speaker": "Expertin", "text": "An manchen Tagen ja, besonders im Winter. Der starke Verkehr und die vielen Motorräder verschmutzen die Luft.", "vi": "Có những ngày là vậy, nhất là mùa đông. Giao thông đông và nhiều xe máy làm ô nhiễm không khí."},
+   {"speaker": "Reporter", "text": "Was raten Sie den Touristen?", "vi": "Bà khuyên khách du lịch thế nào?"},
+   {"speaker": "Expertin", "text": "An Tagen mit schlechter Luft sollten sie eine Maske tragen und nicht draußen joggen.", "vi": "Những ngày không khí xấu nên đeo khẩu trang và không chạy bộ ngoài trời."},
+   {"speaker": "Expertin", "text": "Und sie sollten den Patienten mit Asthma besonders gut helfen.", "vi": "Và nên đặc biệt quan tâm giúp những người bị hen."}
+  ],
+  "questions": [
+   {"q_vi": "Wann ist die Luft besonders schlecht?", "options": ["im Winter", "im Sommer", "nie"], "answer": 0},
+   {"q_vi": "Was verschmutzt die Luft?", "options": ["der starke Verkehr und die Motorräder", "die Bäume", "der Regen"], "answer": 0},
+   {"q_vi": "Was sollten Touristen an schlechten Tagen tragen?", "options": ["eine Maske", "eine Mütze", "eine Brille"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Sống khỏe ở thành phố lớn",
+  "text": "Das Leben in einer großen Stadt ist spannend, aber nicht immer gesund. Wegen des starken Verkehrs gibt es viel Lärm und schlechte Luft. Experten empfehlen deshalb: Gehen Sie früh am Morgen spazieren, wenn die Luft noch frisch ist. Suchen Sie sich einen ruhigen Park in der Nähe Ihrer Wohnung. Mit einem guten Freund macht Bewegung mehr Spaß. Und bei schlechtem Wetter können Sie auch zu Hause Gymnastik machen.",
+  "vi": "Cuộc sống ở một thành phố lớn thú vị nhưng không phải lúc nào cũng lành mạnh. Vì giao thông đông đúc nên có nhiều tiếng ồn và không khí xấu. Vì thế các chuyên gia khuyên: hãy đi dạo sáng sớm, khi không khí còn trong lành. Tìm một công viên yên tĩnh gần nhà. Vận động cùng một người bạn tốt sẽ vui hơn. Và khi thời tiết xấu, bạn có thể tập thể dục ở nhà.",
+  "questions": [
+   {"q_vi": "Warum gibt es viel Lärm?", "options": ["wegen des starken Verkehrs", "wegen der Parks", "wegen des Wetters"], "answer": 0},
+   {"q_vi": "Wann sollte man spazieren gehen?", "options": ["früh am Morgen", "am Mittag", "spät in der Nacht"], "answer": 0},
+   {"q_vi": "Was kann man bei schlechtem Wetter machen?", "options": ["zu Hause Gymnastik machen", "joggen gehen", "nichts"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich erkläre dem Touristen den Weg.", "vi": "Tôi chỉ đường cho vị khách."},
+  {"text": "Der Arzt behandelt den Patienten.", "vi": "Bác sĩ điều trị cho bệnh nhân."},
+  {"text": "Bei schlechtem Wetter bleiben wir drinnen.", "vi": "Khi thời tiết xấu chúng ta ở trong nhà."},
+  {"text": "Wegen des starken Verkehrs ist die Luft schlecht.", "vi": "Vì giao thông đông nên không khí xấu."},
+  {"text": "Am Morgen ist die Luft frisch.", "vi": "Buổi sáng không khí trong lành."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich helfe dem Touristen.", "vi": "Tôi giúp vị khách du lịch."},
+   {"answer": "Wir fragen einen Experten.", "vi": "Chúng tôi hỏi một chuyên gia."},
+   {"answer": "Ich wohne an einer lauten Straße.", "vi": "Tôi sống ở một con đường ồn ào."},
+   {"answer": "Bei schlechtem Wetter bleiben wir hier.", "vi": "Thời tiết xấu thì chúng ta ở đây."},
+   {"answer": "Rauchen schadet der Gesundheit.", "vi": "Hút thuốc hại sức khỏe."}
+  ],
+  "gap": [
+   {"text": "Der Arzt spricht mit dem ___.", "vi": "Bác sĩ nói chuyện với bệnh nhân.", "options": ["Patienten", "Patient", "Patiente"], "answer": "Patienten", "hint_vi": "n-Deklination: dem Patienten"},
+   {"text": "Kennst du den neuen ___?", "vi": "Bạn biết anh đồng nghiệp mới không?", "options": ["Kollegen", "Kollege", "Kolleges"], "answer": "Kollegen", "hint_vi": "Akk: den Kollegen"},
+   {"text": "Ich wohne in einem klein___ Haus.", "vi": "Tôi sống trong một ngôi nhà nhỏ.", "options": ["en", "es", "em"], "answer": "en", "hint_vi": "Dativ sau einem → -en"},
+   {"text": "Wegen des stark___ Regens fällt die Tour aus.", "vi": "Vì mưa to, tour bị hủy.", "options": ["en", "e", "es"], "answer": "en", "hint_vi": "Genitiv sau des → -en"},
+   {"text": "Bei gut___ Wetter fahren wir ans Meer.", "vi": "Khi thời tiết đẹp chúng tôi đi biển.", "options": ["em", "en", "es"], "answer": "em", "hint_vi": "không mạo từ, Dativ giống trung → -em"},
+   {"text": "Ich erkläre dem ___ den Weg.", "vi": "Tôi chỉ đường cho vị khách.", "options": ["Touristen", "Tourist", "Touristes"], "answer": "Touristen", "hint_vi": "n-Deklination"}
+  ],
+  "dictation": [
+   {"text": "Ich helfe dem Touristen.", "vi": "Tôi giúp vị khách."},
+   {"text": "Die Luft ist frisch.", "vi": "Không khí trong lành."},
+   {"text": "Zu viel Zucker ist ungesund.", "vi": "Quá nhiều đường thì có hại."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về không khí ở Hà Nội", "scene_vi": "Ông Wagner bị ho nhẹ và hỏi mày (dùng Sie).",
+   "turns": [
+    {"speaker": "Herr Wagner", "text": "Ich huste seit gestern. Liegt das an der Luft?", "vi": "Tôi ho từ hôm qua. Có phải do không khí không?"},
+    {"choose": [
+     {"text": "Vielleicht. Wegen des starken Verkehrs ist die Luft heute schlecht.", "ok": true, "why_vi": "Genitiv sau wegen: des starken Verkehrs."},
+     {"text": "Vielleicht. Wegen des starke Verkehr ist die Luft schlecht.", "ok": false, "why_vi": "Genitiv: des starken Verkehrs."}
+    ]},
+    {"speaker": "Herr Wagner", "text": "Was soll ich tun?", "vi": "Tôi nên làm gì?"},
+    {"choose": [
+     {"text": "Sie sollten eine Maske tragen. Und ich frage einen Arzt, der Touristen behandelt.", "ok": true, "why_vi": "Lời khuyên lịch sự; Touristen (số nhiều)."},
+     {"text": "Ich frage einen Arzt für den Tourist.", "ok": false, "why_vi": "n-Deklination: den Touristen."}
+    ]},
+    {"speaker": "Herr Wagner", "text": "Danke. Gibt es hier einen ruhigen Ort mit frischer Luft?", "vi": "Cảm ơn. Ở đây có chỗ nào yên tĩnh, không khí trong lành không?"},
+    {"choose": [
+     {"text": "Ja, der Park am Westsee. Dort kann man bei gutem Wetter frei atmen.", "ok": true, "why_vi": "bei gutem Wetter: không mạo từ, Dativ → -em."},
+     {"text": "Ja, dort kann man bei guten Wetter atmen.", "ok": false, "why_vi": "bei gutem Wetter (-em)."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "helfe", "dem", "Tourist."], "wrong": 3, "fix": "Touristen.", "why_vi": "n-Deklination."},
+   {"words": ["Wir", "fragen", "einen", "Experte."], "wrong": 3, "fix": "Experten.", "why_vi": "n-Deklination."},
+   {"words": ["Ich", "wohne", "an", "einer", "laute", "Straße."], "wrong": 4, "fix": "lauten", "why_vi": "Dativ sau einer → -en."},
+   {"words": ["Bei", "schlechten", "Wetter", "bleiben", "wir", "hier."], "wrong": 1, "fix": "schlechtem", "why_vi": "Dativ không mạo từ → -em."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich gebe dem ___ das Buch.", "options": ["Studenten", "Student", "Studente"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Kennst du diesen ___?", "options": ["Menschen", "Mensch", "Menschs"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "mit einem alt___ Freund", "options": ["en", "em", "er"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "trotz des schlecht___ Wetters", "options": ["en", "es", "e"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "mit frisch___ Luft (ohne Artikel)", "options": ["er", "en", "em"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der Lärm\" bedeutet:", "options": ["tiếng ồn", "giao thông", "khói"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"behandeln\" (Arzt) bedeutet:", "options": ["điều trị", "thở", "làm ô nhiễm"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sức khỏe\"", "answer": ["die Gesundheit"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Dativ von \"der Tourist\":", "answer": ["dem Touristen"]},
+  {"type": "listen", "skill": "listening", "audio": "Der starke Verkehr und die vielen Motorräder verschmutzen die Luft.", "q_vi": "Điều gì làm ô nhiễm không khí?", "options": ["giao thông và xe máy", "nhà máy", "cây cối"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "An Tagen mit schlechter Luft sollten sie eine Maske tragen.", "q_vi": "Ngày không khí xấu nên làm gì?", "options": ["đeo khẩu trang", "chạy bộ", "đi biển"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Gehen Sie früh am Morgen spazieren, wenn die Luft noch frisch ist.", "q_vi": "Wann ist die Luft frisch?", "options": ["früh am Morgen", "am Abend"], "answer": 0}
+ ]}
+}

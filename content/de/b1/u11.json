@@ -1,0 +1,154 @@
+{
+ "id": "de-b1-u11", "level": "B1", "order": 11,
+ "title": "Kultur & Freizeit", "title_vi": "Văn hóa",
+ "can_do": ["Ich kann über Veranstaltungen, Ausstellungen und Konzerte sprechen.", "Ich kann Zeitpunkte und Reihenfolgen mit als, wenn, nachdem, bevor und während ausdrücken.", "Ich kann eine Veranstaltung empfehlen."],
+ "can_do_vi": ["Tôi có thể nói về sự kiện, triển lãm và buổi hòa nhạc.", "Tôi diễn đạt thời điểm và trình tự với als, wenn, nachdem, bevor, während.", "Tôi có thể giới thiệu một sự kiện."],
+ "vocab": [
+  {"noun": "Ausstellung", "g": "f", "pl": "Ausstellungen", "vi": "triển lãm", "ex": "Die Ausstellung im Kunstmuseum ist sehr interessant.", "exvi": "Triển lãm ở bảo tàng mỹ thuật rất thú vị.", "rule": "ung"},
+  {"noun": "Theater", "g": "n", "pl": "Theater", "vi": "nhà hát; kịch", "ex": "Am Samstag gehen wir ins Theater.", "exvi": "Thứ bảy chúng tôi đi xem kịch."},
+  {"noun": "Konzert", "g": "n", "pl": "Konzerte", "vi": "buổi hòa nhạc", "ex": "Das Konzert beginnt um acht Uhr.", "exvi": "Buổi hòa nhạc bắt đầu lúc tám giờ."},
+  {"noun": "Veranstaltung", "g": "f", "pl": "Veranstaltungen", "vi": "sự kiện", "ex": "Die Veranstaltung findet im Park statt.", "exvi": "Sự kiện diễn ra trong công viên.", "rule": "ung"},
+  {"noun": "Eintritt", "g": "m", "pl": "Eintritte", "vi": "vé vào cửa; việc vào", "ex": "Der Eintritt ist frei.", "exvi": "Vào cửa miễn phí."},
+  {"noun": "Bühne", "g": "f", "pl": "Bühnen", "vi": "sân khấu", "ex": "Die Musiker stehen schon auf der Bühne.", "exvi": "Các nhạc công đã đứng trên sân khấu.", "rule": "e"},
+  {"noun": "Künstler", "g": "m", "pl": "Künstler", "vi": "nghệ sĩ", "ex": "Der Künstler malt seit vierzig Jahren.", "exvi": "Họa sĩ đã vẽ bốn mươi năm."},
+  {"noun": "Publikum", "g": "n", "nopl": true, "vi": "khán giả", "ex": "Das Publikum hat lange geklatscht.", "exvi": "Khán giả vỗ tay rất lâu.", "rule": "um"},
+  {"verb": "stattfinden", "sep": true, "p3": "findet statt", "pf": "hat stattgefunden", "vi": "diễn ra", "ex": "Das Festival findet jedes Jahr im Herbst statt.", "exvi": "Lễ hội diễn ra mỗi năm vào mùa thu.", "forms": ["findet"]},
+  {"verb": "teilnehmen", "sep": true, "p3": "nimmt teil", "pf": "hat teilgenommen", "vi": "tham gia (teilnehmen an + Dat)", "ex": "Ich habe an einem Kochkurs teilgenommen.", "exvi": "Tôi đã tham gia một lớp nấu ăn."},
+  {"verb": "anmelden", "refl": true, "sep": true, "p3": "meldet an", "pf": "hat angemeldet", "vi": "đăng ký (sich anmelden für/zu)", "ex": "Bevor Sie teilnehmen, müssen Sie sich anmelden.", "exvi": "Trước khi tham gia, anh/chị phải đăng ký."},
+  {"verb": "auftreten", "sep": true, "p3": "tritt auf", "pf": "ist aufgetreten", "vi": "biểu diễn, xuất hiện", "ex": "Heute Abend tritt eine Band aus Hue auf.", "exvi": "Tối nay một ban nhạc từ Huế biểu diễn.", "forms": ["tritt"]},
+  {"word": "als", "pos": "conj", "vi": "khi (một lần trong quá khứ)", "ex": "Als ich ein Kind war, gab es hier kein Kino.", "exvi": "Khi tôi còn nhỏ, ở đây chưa có rạp phim."},
+  {"word": "nachdem", "pos": "conj", "vi": "sau khi", "ex": "Nachdem das Konzert zu Ende war, gingen wir essen.", "exvi": "Sau khi buổi hòa nhạc kết thúc, chúng tôi đi ăn."},
+  {"word": "bevor", "pos": "conj", "vi": "trước khi", "ex": "Bevor wir ins Theater gehen, essen wir etwas.", "exvi": "Trước khi đi xem kịch, chúng ta ăn chút gì."},
+  {"word": "während", "pos": "conj", "vi": "trong khi", "ex": "Während die Gäste essen, spielt eine Band.", "exvi": "Trong khi khách ăn, một ban nhạc chơi nhạc."}
+ ],
+ "grammar": {
+  "id": "de-g-temporalsaetze",
+  "title": "Temporalsätze: als, wenn, nachdem, bevor, während, seit, bis",
+  "title_vi": "Câu phụ thời gian",
+  "explain": [
+   "als: ein einmaliges Ereignis in der Vergangenheit: Als ich in Berlin war, habe ich die Mauer gesehen.",
+   "wenn: wiederholt (immer wenn) oder Gegenwart/Zukunft: Wenn ich Zeit habe, gehe ich ins Kino. Immer wenn wir in Hue waren, aßen wir Bun Bo.",
+   "nachdem: zuerst A, dann B. Meist Plusquamperfekt + Präteritum oder Perfekt + Präsens: Nachdem wir gegessen hatten, gingen wir ins Theater.",
+   "bevor: B passiert vor A: Bevor wir losfahren, kaufen wir Wasser.",
+   "während: zwei Dinge zur gleichen Zeit. seit: von einem Zeitpunkt bis jetzt. bis: bis zu einem Zeitpunkt.",
+   "In allen Temporalsätzen steht das Verb am Ende."
+  ],
+  "explain_vi": [
+   "als: MỘT lần trong quá khứ: Als ich in Berlin war, … (khi tôi ở Berlin).",
+   "wenn: lặp lại nhiều lần (immer wenn) hoặc hiện tại/tương lai: Wenn ich Zeit habe, …",
+   "nachdem: A trước, B sau. Thường dùng Plusquamperfekt + Präteritum hoặc Perfekt + Präsens.",
+   "bevor: trước khi. während: trong khi (hai việc cùng lúc). seit: từ … đến nay. bis: cho đến khi.",
+   "Mọi câu phụ thời gian: động từ ở cuối."
+  ],
+  "table": {
+   "head": ["Konjunktion", "Bedeutung", "Beispiel"],
+   "rows": [
+    ["als", "einmal, Vergangenheit", "Als ich 18 war, zog ich nach Hanoi."], ["wenn", "immer / Zukunft", "Wenn es regnet, bleiben wir drinnen."],
+    ["nachdem", "zuerst A, dann B", "Nachdem er gegessen hatte, schlief er."], ["bevor", "vor", "Bevor du gehst, ruf mich an."],
+    ["während", "gleichzeitig", "Während ich koche, hörst du Musik."], ["seit", "von … bis jetzt", "Seit ich hier wohne, bin ich glücklich."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng chung một chữ \"khi\". Tiếng Đức tách als (một lần trong quá khứ) và wenn (lặp lại, hoặc hiện tại/tương lai) — đây là lỗi kinh điển: \"Wenn ich ein Kind war\" (sai) → Als ich ein Kind war. Thêm nữa: nachdem đòi thì xảy ra trước (Plusquamperfekt khi câu chính ở quá khứ).",
+  "correct": ["Als ich ein Kind war, wohnte ich in Hue.", "Immer wenn ich in Hanoi bin, trinke ich Eierkaffee.", "Nachdem wir gegessen hatten, gingen wir ins Theater.", "Bevor das Konzert beginnt, kaufen wir Getränke."],
+  "wrong": [
+   {"text": "Wenn ich ein Kind war, wohnte ich in Hue.", "fix": "Als ich ein Kind war, wohnte ich in Hue.", "why_vi": "Một giai đoạn trong quá khứ → als."},
+   {"text": "Als ich Zeit habe, gehe ich ins Kino.", "fix": "Wenn ich Zeit habe, gehe ich ins Kino.", "why_vi": "Hiện tại/lặp lại → wenn."},
+   {"text": "Nachdem wir essen, gingen wir ins Kino.", "fix": "Nachdem wir gegessen hatten, gingen wir ins Kino.", "why_vi": "nachdem + Plusquamperfekt khi câu chính ở quá khứ."},
+   {"text": "Bevor ich gehe ins Theater, esse ich.", "fix": "Bevor ich ins Theater gehe, esse ich.", "why_vi": "Động từ ở cuối câu phụ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Rủ nhau đi xem múa rối nước",
+  "lines": [
+   {"speaker": "Lisa", "text": "Was können wir heute Abend machen?", "vi": "Tối nay mình làm gì?"},
+   {"speaker": "Minh", "text": "Wie wäre es mit Wasserpuppentheater? Als ich das zum ersten Mal gesehen habe, war ich begeistert.", "vi": "Xem múa rối nước thì sao? Lần đầu xem mình đã rất thích."},
+   {"speaker": "Lisa", "text": "Gute Idee! Wann beginnt die Vorstellung?", "vi": "Ý hay! Mấy giờ diễn?"},
+   {"speaker": "Minh", "text": "Um halb neun. Bevor wir hingehen, können wir noch essen.", "vi": "Tám rưỡi. Trước khi đi, mình còn kịp ăn."},
+   {"speaker": "Minh", "text": "Und nachdem die Vorstellung zu Ende ist, gehen wir um den See spazieren.", "vi": "Và sau khi buổi diễn kết thúc, mình đi dạo quanh hồ."}
+  ],
+  "questions": [
+   {"q_vi": "Was schlägt Minh vor?", "options": ["Wasserpuppentheater", "Kino", "ein Konzert"], "answer": 0},
+   {"q_vi": "Wann beginnt die Vorstellung?", "options": ["um halb neun", "um acht", "um neun"], "answer": 0},
+   {"q_vi": "Was machen sie nach der Vorstellung?", "options": ["Sie gehen um den See spazieren.", "Sie gehen essen.", "Sie fahren nach Hause."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Giới thiệu sự kiện cuối tuần",
+  "text": "Veranstaltungstipps für das Wochenende: Am Samstag findet im Literaturtempel eine Ausstellung über die alte Schrift Vietnams statt. Der Eintritt ist frei, aber Sie müssen sich vorher online anmelden. Am Abend tritt im Opernhaus ein Orchester aus Wien auf. Bevor das Konzert beginnt, gibt es eine kurze Einführung auf Englisch. Wer lieber draußen ist: Am Sonntag gibt es am See ein Straßenfest mit Musik und Essen. Als es letztes Jahr stattfand, kamen über zehntausend Besucher.",
+  "vi": "Gợi ý sự kiện cuối tuần: Thứ bảy, tại Văn Miếu có triển lãm về chữ viết cổ của Việt Nam. Vào cửa miễn phí nhưng phải đăng ký trực tuyến trước. Buổi tối, một dàn nhạc từ Vienna biểu diễn ở Nhà hát Lớn. Trước khi buổi hòa nhạc bắt đầu có phần giới thiệu ngắn bằng tiếng Anh. Ai thích ngoài trời: Chủ nhật có lễ hội đường phố bên hồ với âm nhạc và đồ ăn. Năm ngoái khi tổ chức, có hơn mười nghìn khách.",
+  "questions": [
+   {"q_vi": "Was muss man vor der Ausstellung machen?", "options": ["sich online anmelden", "Eintritt bezahlen", "nichts"], "answer": 0},
+   {"q_vi": "Woher kommt das Orchester?", "options": ["aus Wien", "aus Berlin", "aus Hue"], "answer": 0},
+   {"q_vi": "Wie viele Besucher kamen letztes Jahr zum Straßenfest?", "options": ["über zehntausend", "tausend", "hundert"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Als ich ein Kind war, wohnte ich in Hue.", "vi": "Khi còn nhỏ, tôi sống ở Huế."},
+  {"text": "Wenn ich Zeit habe, gehe ich ins Theater.", "vi": "Khi có thời gian, tôi đi xem kịch."},
+  {"text": "Bevor wir losfahren, kaufen wir Wasser.", "vi": "Trước khi đi, chúng ta mua nước."},
+  {"text": "Nachdem wir gegessen hatten, gingen wir spazieren.", "vi": "Sau khi ăn xong, chúng tôi đi dạo."},
+  {"text": "Der Eintritt ist frei.", "vi": "Vào cửa miễn phí."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Als ich klein war, spielte ich gern.", "vi": "Khi còn nhỏ, tôi thích chơi."},
+   {"answer": "Wenn es regnet, bleiben wir zu Hause.", "vi": "Khi trời mưa, chúng tôi ở nhà."},
+   {"answer": "Bevor das Konzert beginnt, essen wir.", "vi": "Trước khi buổi hòa nhạc bắt đầu, chúng ta ăn."},
+   {"answer": "Das Festival findet im Herbst statt.", "vi": "Lễ hội diễn ra vào mùa thu."},
+   {"answer": "Ich habe an einem Kurs teilgenommen.", "vi": "Tôi đã tham gia một khóa học."}
+  ],
+  "gap": [
+   {"text": "___ ich 2019 in Berlin war, habe ich viele Museen besucht.", "vi": "Khi tôi ở Berlin năm 2019, tôi đã thăm nhiều bảo tàng.", "options": ["Als", "Wenn", "Bevor"], "answer": "Als", "hint_vi": "một lần trong quá khứ → als"},
+   {"text": "Immer ___ ich in Hue bin, esse ich Bun Bo.", "vi": "Mỗi khi ở Huế, tôi ăn bún bò.", "options": ["wenn", "als", "nachdem"], "answer": "wenn", "hint_vi": "lặp lại → wenn"},
+   {"text": "___ du gehst, mach bitte das Licht aus.", "vi": "Trước khi đi, nhớ tắt đèn nhé.", "options": ["Bevor", "Nachdem", "Als"], "answer": "Bevor", "hint_vi": "trước khi → bevor"},
+   {"text": "Nachdem wir gegessen ___, gingen wir ins Kino.", "vi": "Sau khi ăn xong, chúng tôi đi xem phim.", "options": ["hatten", "haben", "waren"], "answer": "hatten", "hint_vi": "nachdem + Plusquamperfekt"},
+   {"text": "___ ich koche, hörst du Musik.", "vi": "Trong khi tôi nấu ăn, bạn nghe nhạc.", "options": ["Während", "Bevor", "Als"], "answer": "Während", "hint_vi": "cùng lúc → während"},
+   {"text": "Ich habe ___ einem Kochkurs teilgenommen.", "vi": "Tôi đã tham gia một lớp nấu ăn.", "options": ["an", "in", "bei"], "answer": "an", "hint_vi": "teilnehmen an"}
+  ],
+  "dictation": [
+   {"text": "Als ich ein Kind war, wohnte ich in Hue.", "vi": "Khi còn nhỏ tôi sống ở Huế."},
+   {"text": "Der Eintritt ist frei.", "vi": "Vào cửa miễn phí."},
+   {"text": "Das Konzert findet heute statt.", "vi": "Buổi hòa nhạc diễn ra hôm nay."}
+  ],
+  "dialogue": {
+   "title_vi": "Giới thiệu chương trình buổi tối", "scene_vi": "Bà Roth hỏi buổi tối nên đi đâu (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Roth", "text": "Was empfehlen Sie für heute Abend?", "vi": "Tối nay cô gợi ý gì?"},
+    {"choose": [
+     {"text": "Das Wasserpuppentheater. Als ich es zum ersten Mal gesehen habe, war ich begeistert.", "ok": true, "why_vi": "Một lần trong quá khứ → als."},
+     {"text": "Das Wasserpuppentheater. Wenn ich es zum ersten Mal gesehen habe, war ich begeistert.", "ok": false, "why_vi": "Một lần trong quá khứ → als, không phải wenn."}
+    ]},
+    {"speaker": "Frau Roth", "text": "Muss man vorher Karten kaufen?", "vi": "Có phải mua vé trước không?"},
+    {"choose": [
+     {"text": "Ja. Bevor wir hingehen, kaufe ich die Karten online.", "ok": true, "why_vi": "bevor + động từ cuối; câu chính bắt đầu bằng động từ."},
+     {"text": "Ja. Bevor wir gehen hin, ich kaufe die Karten.", "ok": false, "why_vi": "Động từ cuối câu phụ (hingehen); câu chính: kaufe ich."}
+    ]},
+    {"speaker": "Frau Roth", "text": "Und danach?", "vi": "Thế sau đó?"},
+    {"choose": [
+     {"text": "Nachdem die Vorstellung zu Ende ist, können wir am See Eis essen.", "ok": true, "why_vi": "nachdem + hiện tại, câu chính hiện tại: đúng."},
+     {"text": "Nachdem die Vorstellung ist zu Ende, essen wir Eis.", "ok": false, "why_vi": "Động từ ist ở cuối câu phụ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Wenn", "ich", "ein", "Kind", "war,", "wohnte", "ich", "in", "Hue."], "wrong": 0, "fix": "Als", "why_vi": "Quá khứ, một giai đoạn → als."},
+   {"words": ["Als", "ich", "Zeit", "habe,", "lese", "ich."], "wrong": 0, "fix": "Wenn", "why_vi": "Hiện tại → wenn."},
+   {"words": ["Nachdem", "wir", "gegessen", "haben,", "gingen", "wir", "spazieren."], "wrong": 3, "fix": "hatten,", "why_vi": "Câu chính quá khứ → Plusquamperfekt: hatten."},
+   {"words": ["Ich", "habe", "bei", "einem", "Kurs", "teilgenommen."], "wrong": 2, "fix": "an", "why_vi": "teilnehmen an."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "___ ich jung war, spielte ich Fußball.", "options": ["Als", "Wenn", "Bevor"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ ich müde bin, trinke ich Kaffee.", "options": ["Wenn", "Als", "Nachdem"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Nachdem er die Arbeit beendet ___, ging er nach Hause.", "options": ["hatte", "hat", "war"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ du schläfst, putze ich das Zimmer.", "options": ["Während", "Als", "Bevor"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Bevor ich ins Bett gehe, lese ich.", "Bevor ich gehe ins Bett, lese ich.", "Bevor ich ins Bett gehe, ich lese."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"stattfinden\" bedeutet:", "options": ["diễn ra", "tham gia", "biểu diễn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Ausstellung\" bedeutet:", "options": ["triển lãm", "buổi hòa nhạc", "sân khấu"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"khán giả\"", "answer": ["das Publikum"]},
+  {"type": "type", "skill": "grammar", "q_vi": "\"trước khi\" auf Deutsch:", "answer": ["bevor"]},
+  {"type": "listen", "skill": "listening", "audio": "Bevor wir hingehen, können wir noch essen.", "q_vi": "Trước khi đi xem họ làm gì?", "options": ["ăn", "mua vé", "đi dạo"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Die Vorstellung beginnt um halb neun.", "q_vi": "Mấy giờ buổi diễn bắt đầu?", "options": ["8:30", "9:30", "8:00"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Der Eintritt ist frei, aber Sie müssen sich vorher online anmelden.", "q_vi": "Kostet die Ausstellung Eintritt?", "options": ["Nein, sie ist kostenlos.", "Ja, sie ist teuer."], "answer": 0}
+ ]}
+}

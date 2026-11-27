@@ -337,35 +337,40 @@
      "order": 10,
      "title": "Reiseprobleme",
      "title_vi": "Sự cố khi đi du lịch",
-     "grammar_vi": "obwohl, trotzdem"
+     "grammar_vi": "obwohl, trotzdem",
+     "file": "b1/u10.json"
     },
     {
      "id": "de-b1-u11",
      "order": 11,
      "title": "Kultur & Freizeit",
      "title_vi": "Văn hóa",
-     "grammar_vi": "Câu phụ thời gian"
+     "grammar_vi": "Câu phụ thời gian",
+     "file": "b1/u11.json"
     },
     {
      "id": "de-b1-u12",
      "order": 12,
      "title": "Gesundheit & Umwelt",
      "title_vi": "Sức khỏe, môi trường",
-     "grammar_vi": "n-Deklination; đuôi tính từ đầy đủ"
+     "grammar_vi": "n-Deklination; đuôi tính từ đầy đủ",
+     "file": "b1/u12.json"
     },
     {
      "id": "de-b1-u13",
      "order": 13,
      "title": "Briefe & E-Mails",
      "title_vi": "Thư và email",
-     "grammar_vi": "Email trang trọng"
+     "grammar_vi": "Email trang trọng",
+     "file": "b1/u13.json"
     },
     {
      "id": "de-b1-u14",
      "order": 14,
      "title": "Präsentieren & Diskutieren",
      "title_vi": "Thuyết trình, thảo luận",
-     "grammar_vi": "Nêu ý kiến"
+     "grammar_vi": "Nêu ý kiến",
+     "file": "b1/u14.json"
     }
    ]
   },

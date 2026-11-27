@@ -1,0 +1,855 @@
+{
+ "id": "de-b1-u13",
+ "course": "de",
+ "level": "B1",
+ "order": 13,
+ "title": "Briefe & E-Mails",
+ "title_vi": "Thư và email",
+ "can_do_vi": [
+  "Tôi viết được email trang trọng và thân mật.",
+  "Tôi có thể hỏi thông tin, xác nhận và xin lỗi qua email.",
+  "Tôi sắp xếp bài viết mạch lạc bằng từ nối."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u13-v01",
+   "lemma": "Anfrage",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Anfragen",
+   "meaning_vi": "yêu cầu thông tin, câu hỏi",
+   "examples": [
+    {
+     "de": "Vielen Dank für Ihre Anfrage.",
+     "vi": "Cảm ơn quý khách đã gửi yêu cầu."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v02",
+   "lemma": "Anlage",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Anlagen",
+   "meaning_vi": "tệp đính kèm",
+   "examples": [
+    {
+     "de": "In der Anlage finden Sie das Programm.",
+     "vi": "Chương trình nằm trong tệp đính kèm."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v03",
+   "lemma": "Betreff",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Betreffe",
+   "meaning_vi": "tiêu đề (thư)",
+   "examples": [
+    {
+     "de": "Im Betreff steht: Buchung Nr. 245.",
+     "vi": "Tiêu đề ghi: Đặt chỗ số 245."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v04",
+   "lemma": "Empfänger",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Empfänger",
+   "meaning_vi": "người nhận",
+   "examples": [
+    {
+     "de": "Der Empfänger hat die E-Mail noch nicht gelesen.",
+     "vi": "Người nhận chưa đọc email."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v05",
+   "lemma": "Absender",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Absender",
+   "meaning_vi": "người gửi",
+   "examples": [
+    {
+     "de": "Der Absender ist eine Reiseagentur.",
+     "vi": "Người gửi là một đại lý du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v06",
+   "lemma": "Antwort",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Antworten",
+   "meaning_vi": "câu trả lời",
+   "examples": [
+    {
+     "de": "Ich freue mich auf Ihre Antwort.",
+     "vi": "Tôi mong nhận được hồi âm của quý vị."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v07",
+   "lemma": "Bitte",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Bitten",
+   "meaning_vi": "lời đề nghị, nhờ",
+   "examples": [
+    {
+     "de": "Ich habe eine Bitte an Sie.",
+     "vi": "Tôi có một việc muốn nhờ ông/bà."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v08",
+   "lemma": "Rückmeldung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Rückmeldungen",
+   "meaning_vi": "phản hồi",
+   "examples": [
+    {
+     "de": "Ich warte auf Ihre Rückmeldung.",
+     "vi": "Tôi chờ phản hồi của ông/bà."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v09",
+   "lemma": "mitteilen",
+   "pos": "verb",
+   "praesens_3sg": "teilt mit",
+   "perfekt": "hat mitgeteilt",
+   "separable": true,
+   "meaning_vi": "thông báo",
+   "examples": [
+    {
+     "de": "Hiermit teile ich Ihnen mit, dass der Termin verschoben wird.",
+     "vi": "Tôi xin thông báo cuộc hẹn sẽ được dời lại."
+    }
+   ],
+   "forms": [
+    "teile"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v10",
+   "lemma": "bestätigen",
+   "pos": "verb",
+   "praesens_3sg": "bestätigt",
+   "perfekt": "hat bestätigt",
+   "meaning_vi": "xác nhận",
+   "examples": [
+    {
+     "de": "Hiermit bestätigen wir Ihre Buchung.",
+     "vi": "Chúng tôi xin xác nhận đặt chỗ của quý khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v11",
+   "lemma": "bedanken",
+   "pos": "verb",
+   "praesens_3sg": "bedankt",
+   "perfekt": "hat bedankt",
+   "reflexive": true,
+   "meaning_vi": "cảm ơn (sich bedanken für)",
+   "examples": [
+    {
+     "de": "Ich möchte mich für Ihre Hilfe bedanken.",
+     "vi": "Tôi muốn cảm ơn ông/bà đã giúp đỡ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v12",
+   "lemma": "beantworten",
+   "pos": "verb",
+   "praesens_3sg": "beantwortet",
+   "perfekt": "hat beantwortet",
+   "meaning_vi": "trả lời (câu hỏi, thư)",
+   "examples": [
+    {
+     "de": "Gern beantworte ich Ihre Fragen.",
+     "vi": "Tôi sẵn lòng trả lời câu hỏi của ông/bà."
+    }
+   ],
+   "tip_vi": "beantworten + Akk (không có auf); antworten auf + Akk.",
+   "forms": [
+    "beantworte"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v13",
+   "lemma": "erhalten",
+   "pos": "verb",
+   "praesens_3sg": "erhält",
+   "perfekt": "hat erhalten",
+   "meaning_vi": "nhận được (trang trọng)",
+   "examples": [
+    {
+     "de": "Ich habe Ihre E-Mail erhalten.",
+     "vi": "Tôi đã nhận được email của ông/bà."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v14",
+   "lemma": "entschuldigen",
+   "pos": "verb",
+   "praesens_3sg": "entschuldigt",
+   "perfekt": "hat entschuldigt",
+   "reflexive": true,
+   "meaning_vi": "xin lỗi (sich entschuldigen für)",
+   "examples": [
+    {
+     "de": "Wir entschuldigen uns für die Verspätung.",
+     "vi": "Chúng tôi xin lỗi vì sự chậm trễ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v15",
+   "lemma": "außerdem",
+   "pos": "adv",
+   "meaning_vi": "ngoài ra",
+   "examples": [
+    {
+     "de": "Außerdem möchte ich wissen, ob das Frühstück inklusive ist.",
+     "vi": "Ngoài ra tôi muốn biết bữa sáng có bao gồm không."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u13-v16",
+   "lemma": "hiermit",
+   "pos": "adv",
+   "meaning_vi": "bằng (thư) này, xin (trang trọng)",
+   "examples": [
+    {
+     "de": "Hiermit lade ich Sie herzlich zu unserem Fest ein.",
+     "vi": "Tôi xin trân trọng mời ông/bà đến dự lễ hội của chúng tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "Ich kann formelle und informelle E-Mails schreiben.",
+  "Ich kann eine Anfrage stellen, etwas bestätigen und mich entschuldigen.",
+  "Ich kann einen Text mit Konnektoren gut gliedern."
+ ],
+ "grammar": {
+  "id": "de-g-briefe",
+  "title": "Formelle und informelle E-Mails",
+  "title_vi": "Email trang trọng và thân mật",
+  "explain": [
+   "Formell (Sie): Anrede Sehr geehrte Frau Weber, / Sehr geehrter Herr Lang, / Sehr geehrte Damen und Herren, — Gruß: Mit freundlichen Grüßen.",
+   "Informell (du): Liebe Mai, / Lieber Jonas, / Hallo Anna, — Gruß: Viele Grüße / Liebe Grüße.",
+   "Nach dem Komma in der Anrede schreibt man klein weiter: Sehr geehrte Frau Weber, vielen Dank für …",
+   "Aufbau: Anrede → Grund des Schreibens → Hauptteil (Punkte nacheinander) → Bitte oder Frage → Schlusssatz → Gruß.",
+   "Konnektoren helfen: zuerst, außerdem, deshalb, trotzdem, zum Schluss. Nützlich: Ich freue mich auf Ihre Antwort. / Ich würde mich über eine Rückmeldung freuen."
+  ],
+  "explain_vi": [
+   "Trang trọng (Sie): mở đầu Sehr geehrte Frau Weber, / Sehr geehrter Herr Lang, / Sehr geehrte Damen und Herren, — kết: Mit freundlichen Grüßen.",
+   "Thân mật (du): Liebe Mai, / Lieber Jonas, / Hallo Anna, — kết: Viele Grüße / Liebe Grüße.",
+   "Sau dấu phẩy ở lời chào, dòng tiếp theo viết thường: Sehr geehrte Frau Weber, vielen Dank für …",
+   "Bố cục: chào → lý do viết → nội dung (từng ý) → đề nghị/câu hỏi → câu kết → lời chào cuối.",
+   "Dùng từ nối: zuerst, außerdem, deshalb, trotzdem, zum Schluss. Câu kết hay dùng: Ich freue mich auf Ihre Antwort."
+  ],
+  "table": {
+   "head": [
+    "",
+    "formell",
+    "informell"
+   ],
+   "rows": [
+    [
+     "Anrede",
+     "Sehr geehrte Frau …, / Sehr geehrter Herr …,",
+     "Liebe …, / Lieber …, / Hallo …,"
+    ],
+    [
+     "Anfang",
+     "vielen Dank für Ihre E-Mail.",
+     "danke für deine Nachricht!"
+    ],
+    [
+     "Bitte",
+     "Könnten Sie mir bitte mitteilen, …?",
+     "Kannst du mir sagen, …?"
+    ],
+    [
+     "Schluss",
+     "Ich freue mich auf Ihre Antwort.",
+     "Ich freue mich auf dich!"
+    ],
+    [
+     "Gruß",
+     "Mit freundlichen Grüßen",
+     "Viele Grüße / Liebe Grüße"
+    ]
+   ]
+  },
+  "compare_vi": "Email tiếng Việt trang trọng mở đầu \"Kính gửi …\", kết \"Trân trọng\". Tiếng Đức có quy ước cố định và rất chặt: geehrte/geehrter đổi theo giới tính (Frau → geehrte, Herr → geehrter), Liebe/Lieber cũng vậy. Sau dấu phẩy ở lời chào thì viết thường. Trong đề thi B1, chọn sai du/Sie hoặc sai lời chào là mất điểm.",
+  "correct": [
+   "Sehr geehrte Frau Weber, vielen Dank für Ihre Anfrage.",
+   "Lieber Jonas, danke für deine Nachricht!",
+   "Hiermit bestätigen wir Ihre Buchung.",
+   "Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen"
+  ],
+  "wrong": [
+   {
+    "text": "Sehr geehrter Frau Weber,",
+    "fix": "Sehr geehrte Frau Weber,",
+    "why_vi": "Frau → geehrte."
+   },
+   {
+    "text": "Liebe Herr Lang,",
+    "fix": "Lieber Herr Lang, (hoặc trang trọng: Sehr geehrter Herr Lang,)",
+    "why_vi": "Herr → Lieber/geehrter."
+   },
+   {
+    "text": "Sehr geehrte Damen und Herren, Vielen Dank …",
+    "fix": "Sehr geehrte Damen und Herren, vielen Dank …",
+    "why_vi": "Sau dấu phẩy viết thường."
+   },
+   {
+    "text": "Ich beantworte auf Ihre Frage.",
+    "fix": "Ich beantworte Ihre Frage. / Ich antworte auf Ihre Frage.",
+    "why_vi": "beantworten + Akk; antworten auf."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Đọc email cho đồng nghiệp nghe",
+  "lines": [
+   {
+    "speaker": "Kollegin",
+    "text": "Wir haben eine Anfrage von Herrn Brandt bekommen. Kannst du antworten?",
+    "vi": "Mình nhận được yêu cầu từ ông Brandt. Cậu trả lời được không?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Klar. Was möchte er wissen?",
+    "vi": "Được. Ông ấy muốn biết gì?"
+   },
+   {
+    "speaker": "Kollegin",
+    "text": "Er fragt, ob die Tour nach Sapa auch im Dezember stattfindet und ob das Hotel warm ist.",
+    "vi": "Ông ấy hỏi tour Sa Pa có chạy vào tháng Mười hai không và khách sạn có ấm không."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Gut. Ich schreibe: Sehr geehrter Herr Brandt, vielen Dank für Ihre Anfrage. Die Tour findet das ganze Jahr statt.",
+    "vi": "Được. Mình viết: Kính gửi ông Brandt, cảm ơn ông đã gửi yêu cầu. Tour chạy quanh năm."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Außerdem haben alle Zimmer eine Heizung. In der Anlage schicke ich das Programm.",
+    "vi": "Ngoài ra phòng nào cũng có máy sưởi. Mình gửi chương trình trong tệp đính kèm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wer hat die Anfrage geschickt?",
+    "options": [
+     "Herr Brandt",
+     "Frau Weber",
+     "eine Schule"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann möchte er nach Sapa fahren?",
+    "options": [
+     "im Dezember",
+     "im Sommer",
+     "im Mai"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was schickt Lan in der Anlage?",
+    "options": [
+     "das Programm",
+     "eine Rechnung",
+     "Fotos"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Email xác nhận đặt tour",
+  "text": "Betreff: Ihre Buchung \"Hue und Hoi An\"\n\nSehr geehrte Frau Krause,\nvielen Dank für Ihre Buchung. Hiermit bestätigen wir Ihre Reise vom 12. bis 18. März für zwei Personen.\nZuerst holen wir Sie am Flughafen Da Nang ab. Außerdem haben wir, wie gewünscht, ein Zimmer mit Balkon reserviert. Leider ist der Kochkurs am 15. März schon ausgebucht. Deshalb schlagen wir Ihnen den 16. März vor.\nIn der Anlage finden Sie das genaue Programm. Für Fragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\nNguyen Thi Lan\nLotus Travel",
+  "vi": "Tiêu đề: Đặt chỗ \"Huế và Hội An\" của quý khách\n\nKính gửi bà Krause,\ncảm ơn bà đã đặt tour. Chúng tôi xin xác nhận chuyến đi từ ngày 12 đến 18 tháng 3 cho hai người.\nĐầu tiên chúng tôi đón bà ở sân bay Đà Nẵng. Ngoài ra, theo yêu cầu, chúng tôi đã đặt phòng có ban công. Tiếc là lớp nấu ăn ngày 15 tháng 3 đã kín chỗ. Vì vậy chúng tôi đề xuất ngày 16 tháng 3.\nChương trình chi tiết trong tệp đính kèm. Nếu có câu hỏi, tôi luôn sẵn lòng hỗ trợ.\n\nTrân trọng,\nNguyễn Thị Lan\nLotus Travel",
+  "questions": [
+   {
+    "q_vi": "Für wie viele Personen ist die Reise?",
+    "options": [
+     "für zwei Personen",
+     "für eine Person",
+     "für eine Gruppe"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist das Problem?",
+    "options": [
+     "Der Kochkurs am 15. März ist ausgebucht.",
+     "Das Hotel ist voll.",
+     "Der Flug fällt aus."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo findet Frau Krause das Programm?",
+    "options": [
+     "in der Anlage",
+     "auf der Webseite",
+     "im Hotel"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Sehr geehrte Damen und Herren,",
+    "vi": "Kính gửi Quý ông bà,"
+   },
+   {
+    "text": "Vielen Dank für Ihre Anfrage.",
+    "vi": "Cảm ơn quý khách đã gửi yêu cầu."
+   },
+   {
+    "text": "Hiermit bestätigen wir Ihre Buchung.",
+    "vi": "Chúng tôi xin xác nhận đặt chỗ của quý khách."
+   },
+   {
+    "text": "In der Anlage finden Sie das Programm.",
+    "vi": "Chương trình nằm trong tệp đính kèm."
+   },
+   {
+    "text": "Ich freue mich auf Ihre Antwort.",
+    "vi": "Tôi mong nhận được hồi âm."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Vielen Dank für Ihre Anfrage.",
+    "vi": "Cảm ơn quý khách đã gửi yêu cầu."
+   },
+   {
+    "answer": "Hiermit bestätigen wir Ihre Buchung.",
+    "vi": "Chúng tôi xin xác nhận đặt chỗ."
+   },
+   {
+    "answer": "Ich freue mich auf Ihre Antwort.",
+    "vi": "Tôi mong nhận được hồi âm."
+   },
+   {
+    "answer": "Wir entschuldigen uns für die Verspätung.",
+    "vi": "Chúng tôi xin lỗi vì sự chậm trễ."
+   },
+   {
+    "answer": "Ich habe Ihre E-Mail erhalten.",
+    "vi": "Tôi đã nhận được email của ông/bà."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Sehr ___ Herr Lang,",
+    "vi": "Kính gửi ông Lang,",
+    "options": [
+     "geehrter",
+     "geehrte",
+     "geehrtes"
+    ],
+    "answer": "geehrter",
+    "hint_vi": "Herr → geehrter"
+   },
+   {
+    "text": "Sehr ___ Frau Mai,",
+    "vi": "Kính gửi bà Mai,",
+    "options": [
+     "geehrte",
+     "geehrter",
+     "liebe"
+    ],
+    "answer": "geehrte",
+    "hint_vi": "Frau → geehrte"
+   },
+   {
+    "text": "___ Jonas, danke für deine Nachricht!",
+    "vi": "Jonas thân mến, cảm ơn tin nhắn của cậu!",
+    "options": [
+     "Lieber",
+     "Liebe",
+     "Sehr geehrter"
+    ],
+    "answer": "Lieber",
+    "hint_vi": "nam, thân mật → Lieber"
+   },
+   {
+    "text": "Mit freundlichen ___",
+    "vi": "Trân trọng,",
+    "options": [
+     "Grüßen",
+     "Grüße",
+     "Gruß"
+    ],
+    "answer": "Grüßen",
+    "hint_vi": "cố định: Mit freundlichen Grüßen"
+   },
+   {
+    "text": "Ich möchte mich ___ Ihre Hilfe bedanken.",
+    "vi": "Tôi muốn cảm ơn ông/bà đã giúp đỡ.",
+    "options": [
+     "für",
+     "über",
+     "an"
+    ],
+    "answer": "für",
+    "hint_vi": "sich bedanken für"
+   },
+   {
+    "text": "In der ___ finden Sie das Programm.",
+    "vi": "Chương trình trong tệp đính kèm.",
+    "options": [
+     "Anlage",
+     "Antwort",
+     "Anfrage"
+    ],
+    "answer": "Anlage",
+    "hint_vi": "tệp đính kèm"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Vielen Dank für Ihre E-Mail.",
+    "vi": "Cảm ơn email của ông/bà."
+   },
+   {
+    "text": "Mit freundlichen Grüßen",
+    "vi": "Trân trọng"
+   },
+   {
+    "text": "Ich freue mich auf Ihre Antwort.",
+    "vi": "Tôi mong nhận được hồi âm."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Chọn câu cho email trả lời khách",
+   "scene_vi": "Ông Brandt viết email hỏi tour; mày chọn câu cho email trả lời.",
+   "turns": [
+    {
+     "speaker": "Herr Brandt (E-Mail)",
+     "text": "Guten Tag, gibt es die Sapa-Tour auch im Dezember?",
+     "vi": "Xin chào, tour Sa Pa có chạy vào tháng Mười hai không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sehr geehrter Herr Brandt, vielen Dank für Ihre Anfrage.",
+       "ok": true,
+       "why_vi": "Herr → geehrter; viết thường sau dấu phẩy."
+      },
+      {
+       "text": "Lieber Brandt, Danke!",
+       "ok": false,
+       "why_vi": "Với khách: Sehr geehrter Herr …; sau dấu phẩy viết thường."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Brandt (E-Mail)",
+     "text": "Ist es im Dezember sehr kalt?",
+     "vi": "Tháng Mười hai có lạnh lắm không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Im Dezember ist es kühl. Außerdem haben alle Zimmer eine Heizung.",
+       "ok": true,
+       "why_vi": "außerdem ở vị trí 1 → haben (động từ thứ 2)."
+      },
+      {
+       "text": "Außerdem alle Zimmer haben eine Heizung.",
+       "ok": false,
+       "why_vi": "Sau außerdem: động từ đứng thứ 2."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Brandt (E-Mail)",
+     "text": "Vielen Dank für die Informationen.",
+     "vi": "Cảm ơn vì thông tin."
+    },
+    {
+     "choose": [
+      {
+       "text": "Für Fragen stehe ich Ihnen gern zur Verfügung. Mit freundlichen Grüßen, Lan",
+       "ok": true,
+       "why_vi": "Câu kết và lời chào trang trọng."
+      },
+      {
+       "text": "Tschüss und liebe Grüße!",
+       "ok": false,
+       "why_vi": "Quá thân mật cho email với khách."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Sehr",
+     "geehrter",
+     "Frau",
+     "Weber,"
+    ],
+    "wrong": 1,
+    "fix": "geehrte",
+    "why_vi": "Frau → geehrte."
+   },
+   {
+    "words": [
+     "Liebe",
+     "Jonas,"
+    ],
+    "wrong": 0,
+    "fix": "Lieber",
+    "why_vi": "nam → Lieber."
+   },
+   {
+    "words": [
+     "Mit",
+     "freundliche",
+     "Grüßen"
+    ],
+    "wrong": 1,
+    "fix": "freundlichen",
+    "why_vi": "Mit freundlichen Grüßen."
+   },
+   {
+    "words": [
+     "Ich",
+     "beantworte",
+     "auf",
+     "Ihre",
+     "Frage."
+    ],
+    "wrong": 2,
+    "fix": "–",
+    "why_vi": "beantworten + Akk: bỏ auf (gõ –)."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Formelle Anrede an Herrn Krause:",
+    "options": [
+     "Sehr geehrter Herr Krause,",
+     "Sehr geehrte Herr Krause,",
+     "Lieber Krause,"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Formeller Gruß am Ende:",
+    "options": [
+     "Mit freundlichen Grüßen",
+     "Tschüss",
+     "Bis bald"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Informelle Anrede an Anna:",
+    "options": [
+     "Liebe Anna,",
+     "Lieber Anna,",
+     "Sehr geehrte Anna,"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Sehr geehrte Damen und Herren, vielen Dank …",
+     "Sehr geehrte Damen und Herren, Vielen Dank …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Außerdem ___ ich eine Frage.",
+    "options": [
+     "habe",
+     "ich habe",
+     "hätte ich habe"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"bestätigen\" bedeutet:",
+    "options": [
+     "xác nhận",
+     "hủy",
+     "trả lời"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Anlage\" (E-Mail) bedeutet:",
+    "options": [
+     "tệp đính kèm",
+     "tiêu đề",
+     "người nhận"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"phản hồi\"",
+    "answer": [
+     "die Rückmeldung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Hoàn thành: Mit freundlichen ___",
+    "answer": [
+     "Grüßen"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Er fragt, ob die Tour nach Sapa auch im Dezember stattfindet.",
+    "q_vi": "Ông Brandt hỏi gì?",
+    "options": [
+     "tour Sa Pa có chạy tháng 12 không",
+     "giá tour",
+     "khách sạn ở đâu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Außerdem haben alle Zimmer eine Heizung.",
+    "q_vi": "Phòng có gì?",
+    "options": [
+     "máy sưởi",
+     "điều hòa",
+     "ban công"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Leider ist der Kochkurs am 15. März schon ausgebucht. Deshalb schlagen wir Ihnen den 16. März vor.",
+    "q_vi": "Welchen Tag schlagen sie vor?",
+    "options": [
+     "den 16. März",
+     "den 15. März"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

@@ -1,0 +1,866 @@
+{
+ "id": "de-b1-u14",
+ "course": "de",
+ "level": "B1",
+ "order": 14,
+ "title": "Präsentieren & Diskutieren",
+ "title_vi": "Thuyết trình, thảo luận",
+ "can_do_vi": [
+  "Tôi có thể nêu và giải thích ý kiến của mình.",
+  "Tôi nêu được ưu, nhược điểm và cân nhắc.",
+  "Tôi trình bày được một bài thuyết trình ngắn và trả lời câu hỏi."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u14-v01",
+   "lemma": "Meinung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Meinungen",
+   "meaning_vi": "ý kiến",
+   "examples": [
+    {
+     "de": "Meiner Meinung nach ist Tourismus wichtig für Vietnam.",
+     "vi": "Theo tôi, du lịch quan trọng đối với Việt Nam."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v02",
+   "lemma": "Ansicht",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ansichten",
+   "meaning_vi": "quan điểm",
+   "examples": [
+    {
+     "de": "Ich bin der Ansicht, dass wir mehr Parks brauchen.",
+     "vi": "Tôi cho rằng chúng ta cần thêm công viên."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v03",
+   "lemma": "Vorteil",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Vorteile",
+   "meaning_vi": "ưu điểm",
+   "examples": [
+    {
+     "de": "Ein Vorteil des Zuges ist der Komfort.",
+     "vi": "Một ưu điểm của tàu là sự thoải mái."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v04",
+   "lemma": "Nachteil",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Nachteile",
+   "meaning_vi": "nhược điểm",
+   "examples": [
+    {
+     "de": "Der Nachteil ist, dass die Fahrt lange dauert.",
+     "vi": "Nhược điểm là chuyến đi kéo dài."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v05",
+   "lemma": "Argument",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Argumente",
+   "meaning_vi": "lập luận, lý lẽ",
+   "examples": [
+    {
+     "de": "Das ist ein gutes Argument.",
+     "vi": "Đó là một lý lẽ hay."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v06",
+   "lemma": "Thema",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Themen",
+   "meaning_vi": "chủ đề",
+   "examples": [
+    {
+     "de": "Das Thema meiner Präsentation ist der Massentourismus.",
+     "vi": "Chủ đề bài thuyết trình của tôi là du lịch đại trà."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v07",
+   "lemma": "Präsentation",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Präsentationen",
+   "meaning_vi": "bài thuyết trình",
+   "examples": [
+    {
+     "de": "Am Ende der Präsentation gibt es Zeit für Fragen.",
+     "vi": "Cuối bài thuyết trình có thời gian hỏi đáp."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v08",
+   "lemma": "Beispiel",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Beispiele",
+   "meaning_vi": "ví dụ",
+   "examples": [
+    {
+     "de": "Ein Beispiel dafür ist Hoi An.",
+     "vi": "Một ví dụ cho điều đó là Hội An."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v09",
+   "lemma": "zustimmen",
+   "pos": "verb",
+   "praesens_3sg": "stimmt zu",
+   "perfekt": "hat zugestimmt",
+   "separable": true,
+   "meaning_vi": "đồng ý (+ Dativ)",
+   "examples": [
+    {
+     "de": "Da stimme ich Ihnen zu.",
+     "vi": "Về điểm đó tôi đồng ý với ông/bà."
+    }
+   ],
+   "forms": [
+    "stimme"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v10",
+   "lemma": "widersprechen",
+   "pos": "verb",
+   "praesens_3sg": "widerspricht",
+   "perfekt": "hat widersprochen",
+   "meaning_vi": "phản đối, nói ngược lại (+ Dativ)",
+   "examples": [
+    {
+     "de": "Da muss ich dir widersprechen.",
+     "vi": "Điểm đó mình phải phản bác bạn."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v11",
+   "lemma": "überzeugen",
+   "pos": "verb",
+   "praesens_3sg": "überzeugt",
+   "perfekt": "hat überzeugt",
+   "meaning_vi": "thuyết phục",
+   "examples": [
+    {
+     "de": "Dein Argument hat mich überzeugt.",
+     "vi": "Lý lẽ của bạn đã thuyết phục mình."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v12",
+   "lemma": "erklären",
+   "pos": "verb",
+   "praesens_3sg": "erklärt",
+   "perfekt": "hat erklärt",
+   "meaning_vi": "giải thích",
+   "examples": [
+    {
+     "de": "Ich erkläre zuerst die Situation in Vietnam.",
+     "vi": "Trước tiên tôi giải thích tình hình ở Việt Nam."
+    }
+   ],
+   "forms": [
+    "erkläre"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v13",
+   "lemma": "einverstanden",
+   "pos": "adj",
+   "meaning_vi": "đồng ý, nhất trí",
+   "examples": [
+    {
+     "de": "Bist du damit einverstanden?",
+     "vi": "Bạn đồng ý với điều đó không?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v14",
+   "lemma": "einerseits",
+   "pos": "adv",
+   "meaning_vi": "một mặt",
+   "examples": [
+    {
+     "de": "Einerseits bringt der Tourismus Geld.",
+     "vi": "Một mặt du lịch mang lại tiền."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v15",
+   "lemma": "andererseits",
+   "pos": "adv",
+   "meaning_vi": "mặt khác",
+   "examples": [
+    {
+     "de": "Andererseits gibt es mehr Müll.",
+     "vi": "Mặt khác có nhiều rác hơn."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u14-v16",
+   "lemma": "Diskussion",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Diskussionen",
+   "meaning_vi": "cuộc thảo luận",
+   "examples": [
+    {
+     "de": "Nach der Präsentation gab es eine lange Diskussion.",
+     "vi": "Sau bài thuyết trình có một cuộc thảo luận dài."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "Ich kann meine Meinung sagen und begründen.",
+  "Ich kann Vor- und Nachteile nennen und abwägen.",
+  "Ich kann eine kurze Präsentation halten und auf Fragen reagieren."
+ ],
+ "grammar": {
+  "id": "de-g-meinung",
+  "title": "Meinungen äußern und diskutieren",
+  "title_vi": "Nêu ý kiến và thảo luận",
+  "explain": [
+   "Meinung sagen: Ich finde / Ich glaube / Ich denke, dass … · Meiner Meinung nach … (Verb danach auf Position 2!) · Ich bin der Ansicht, dass …",
+   "Zustimmen: Da hast du recht. · Da stimme ich dir zu. · Ich bin einverstanden.",
+   "Widersprechen (höflich): Da bin ich anderer Meinung. · Das sehe ich anders. · Da muss ich dir widersprechen, weil …",
+   "Abwägen: Einerseits …, andererseits … · Ein Vorteil ist, dass … · Ein Nachteil ist, dass …",
+   "Präsentation gliedern: Das Thema meiner Präsentation ist … · Zuerst … Dann … Zum Schluss … · Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?"
+  ],
+  "explain_vi": [
+   "Nêu ý kiến: Ich finde / Ich glaube, dass … · Meiner Meinung nach … (sau đó động từ đứng thứ 2!) · Ich bin der Ansicht, dass …",
+   "Đồng ý: Da hast du recht. · Da stimme ich dir zu. · Ich bin einverstanden.",
+   "Phản đối lịch sự: Da bin ich anderer Meinung. · Das sehe ich anders.",
+   "Cân nhắc: Einerseits …, andererseits … (một mặt … mặt khác …) · Ein Vorteil/Nachteil ist, dass …",
+   "Bố cục thuyết trình: chủ đề → Zuerst … Dann … Zum Schluss … → Vielen Dank für Ihre Aufmerksamkeit."
+  ],
+  "table": {
+   "head": [
+    "Funktion",
+    "Redemittel",
+    "Wortstellung"
+   ],
+   "rows": [
+    [
+     "Meinung",
+     "Meiner Meinung nach ist …",
+     "Verb auf Position 2"
+    ],
+    [
+     "Meinung",
+     "Ich finde, dass … ist.",
+     "Verb am Ende"
+    ],
+    [
+     "Zustimmung",
+     "Da stimme ich dir zu.",
+     "zustimmen + Dativ"
+    ],
+    [
+     "Widerspruch",
+     "Das sehe ich anders, weil …",
+     "weil: Verb am Ende"
+    ],
+    [
+     "Abwägen",
+     "Einerseits …, andererseits …",
+     "Verb nach einerseits / andererseits"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"theo tôi\", \"một mặt … mặt khác\", \"tôi đồng ý\". Tiếng Đức cần để ý trật tự từ: sau \"Meiner Meinung nach\", \"Einerseits\", \"Andererseits\" động từ đứng ngay sau; sau \"dass/weil\" động từ ra cuối. Và \"đồng ý với ai\" là zustimmen + Dativ (dir/Ihnen), không phải Akkusativ.",
+  "correct": [
+   "Meiner Meinung nach ist Tourismus wichtig.",
+   "Ich finde, dass die Stadt mehr Parks braucht.",
+   "Einerseits bringt der Tourismus Geld, andererseits gibt es mehr Müll.",
+   "Da stimme ich Ihnen zu."
+  ],
+  "wrong": [
+   {
+    "text": "Meiner Meinung nach Tourismus ist wichtig.",
+    "fix": "Meiner Meinung nach ist Tourismus wichtig.",
+    "why_vi": "Động từ đứng thứ 2."
+   },
+   {
+    "text": "Ich finde, dass die Idee ist gut.",
+    "fix": "Ich finde, dass die Idee gut ist.",
+    "why_vi": "dass → động từ cuối câu."
+   },
+   {
+    "text": "Da stimme ich dich zu.",
+    "fix": "Da stimme ich dir zu.",
+    "why_vi": "zustimmen + Dativ."
+   },
+   {
+    "text": "Einerseits der Zug ist bequem.",
+    "fix": "Einerseits ist der Zug bequem.",
+    "why_vi": "Sau einerseits: động từ đứng thứ 2."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thảo luận: du lịch đại trà ở Hạ Long",
+  "lines": [
+   {
+    "speaker": "Moderator",
+    "text": "Ist der Massentourismus gut für die Halong-Bucht?",
+    "vi": "Du lịch đại trà có tốt cho vịnh Hạ Long không?"
+   },
+   {
+    "speaker": "Frau Le",
+    "text": "Einerseits bringt er Arbeit und Geld. Andererseits gibt es mehr Müll im Wasser.",
+    "vi": "Một mặt nó mang lại việc làm và tiền. Mặt khác có nhiều rác dưới nước hơn."
+   },
+   {
+    "speaker": "Herr Koch",
+    "text": "Meiner Meinung nach sollte man die Zahl der Boote begrenzen.",
+    "vi": "Theo tôi nên giới hạn số tàu."
+   },
+   {
+    "speaker": "Frau Le",
+    "text": "Da stimme ich Ihnen zu. Aber man muss auch an die Familien denken, die davon leben.",
+    "vi": "Tôi đồng ý với ông. Nhưng cũng phải nghĩ đến những gia đình sống nhờ du lịch."
+   },
+   {
+    "speaker": "Herr Koch",
+    "text": "Das ist ein gutes Argument. Vielleicht könnte man die Preise erhöhen.",
+    "vi": "Đó là lý lẽ hay. Có lẽ có thể tăng giá vé."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was ist laut Frau Le ein Vorteil?",
+    "options": [
+     "Arbeit und Geld",
+     "weniger Müll",
+     "weniger Boote"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was schlägt Herr Koch zuerst vor?",
+    "options": [
+     "die Zahl der Boote begrenzen",
+     "mehr Hotels bauen",
+     "nichts ändern"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Woran soll man laut Frau Le auch denken?",
+    "options": [
+     "an die Familien, die davon leben",
+     "an die Preise",
+     "an das Wetter"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài thuyết trình mẫu",
+  "text": "Das Thema meiner Präsentation ist: Sollen Touristen mit dem Motorrad durch Vietnam fahren? Zuerst erkläre ich die Situation. Viele junge Touristen mieten ein Motorrad, weil es billig und flexibel ist. Ein Vorteil ist, dass man auch kleine Dörfer besuchen kann. Ein Nachteil ist, dass der Verkehr gefährlich ist und viele keinen Führerschein haben. Meiner Meinung nach sollten Touristen nur mit Führerschein und Helm fahren. Zum Schluss möchte ich sagen: Sicherheit ist wichtiger als Abenteuer. Vielen Dank für Ihre Aufmerksamkeit.",
+  "vi": "Chủ đề bài thuyết trình của tôi là: Khách du lịch có nên đi xe máy khắp Việt Nam không? Trước tiên tôi giải thích tình hình. Nhiều khách trẻ thuê xe máy vì rẻ và linh hoạt. Một ưu điểm là có thể đến cả những ngôi làng nhỏ. Một nhược điểm là giao thông nguy hiểm và nhiều người không có bằng lái. Theo tôi, khách chỉ nên đi khi có bằng lái và mũ bảo hiểm. Cuối cùng tôi muốn nói: an toàn quan trọng hơn phiêu lưu. Cảm ơn quý vị đã lắng nghe.",
+  "questions": [
+   {
+    "q_vi": "Warum mieten viele Touristen ein Motorrad?",
+    "options": [
+     "weil es billig und flexibel ist",
+     "weil es keine Busse gibt",
+     "weil es Pflicht ist"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist ein Nachteil?",
+    "options": [
+     "Der Verkehr ist gefährlich.",
+     "Man sieht keine Dörfer.",
+     "Es ist zu teuer."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist laut Präsentation wichtiger als Abenteuer?",
+    "options": [
+     "Sicherheit",
+     "Geld",
+     "Zeit"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Meiner Meinung nach ist das eine gute Idee.",
+    "vi": "Theo tôi đó là ý hay."
+   },
+   {
+    "text": "Da stimme ich Ihnen zu.",
+    "vi": "Tôi đồng ý với ông/bà."
+   },
+   {
+    "text": "Das sehe ich anders.",
+    "vi": "Tôi thấy khác."
+   },
+   {
+    "text": "Einerseits ist es billig, andererseits ist es gefährlich.",
+    "vi": "Một mặt thì rẻ, mặt khác lại nguy hiểm."
+   },
+   {
+    "text": "Vielen Dank für Ihre Aufmerksamkeit.",
+    "vi": "Cảm ơn quý vị đã lắng nghe."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Meiner Meinung nach ist das richtig.",
+    "vi": "Theo tôi điều đó đúng."
+   },
+   {
+    "answer": "Ich finde, dass die Idee gut ist.",
+    "vi": "Tôi thấy ý đó hay."
+   },
+   {
+    "answer": "Da stimme ich dir zu.",
+    "vi": "Mình đồng ý với bạn."
+   },
+   {
+    "answer": "Ein Vorteil ist der niedrige Preis.",
+    "vi": "Một ưu điểm là giá thấp."
+   },
+   {
+    "answer": "Das ist ein gutes Argument.",
+    "vi": "Đó là một lý lẽ hay."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Meiner Meinung nach ___ das zu teuer.",
+    "vi": "Theo tôi cái đó quá đắt.",
+    "options": [
+     "ist",
+     "es ist",
+     "sei"
+    ],
+    "answer": "ist",
+    "hint_vi": "động từ ngay sau → ist"
+   },
+   {
+    "text": "Ich finde, dass der Zug bequemer ___.",
+    "vi": "Tôi thấy tàu thoải mái hơn.",
+    "options": [
+     "ist",
+     "sind",
+     "war ist"
+    ],
+    "answer": "ist",
+    "hint_vi": "dass → động từ cuối"
+   },
+   {
+    "text": "Da stimme ich ___ zu.",
+    "vi": "Tôi đồng ý với ông/bà.",
+    "options": [
+     "Ihnen",
+     "Sie",
+     "Ihr"
+    ],
+    "answer": "Ihnen",
+    "hint_vi": "zustimmen + Dativ"
+   },
+   {
+    "text": "___ ist der Bus billig, andererseits ist er langsam.",
+    "vi": "Một mặt xe buýt rẻ, mặt khác lại chậm.",
+    "options": [
+     "Einerseits",
+     "Außerdem",
+     "Trotzdem"
+    ],
+    "answer": "Einerseits",
+    "hint_vi": "einerseits … andererseits"
+   },
+   {
+    "text": "Da muss ich dir ___.",
+    "vi": "Điểm đó mình phải phản bác bạn.",
+    "options": [
+     "widersprechen",
+     "zustimmen",
+     "überzeugen"
+    ],
+    "answer": "widersprechen",
+    "hint_vi": "phản bác"
+   },
+   {
+    "text": "Bist du damit ___?",
+    "vi": "Bạn đồng ý với điều đó không?",
+    "options": [
+     "einverstanden",
+     "überzeugt",
+     "zugestimmt"
+    ],
+    "answer": "einverstanden",
+    "hint_vi": "einverstanden sein"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Meiner Meinung nach ist das gut.",
+    "vi": "Theo tôi điều đó tốt."
+   },
+   {
+    "text": "Das sehe ich anders.",
+    "vi": "Tôi thấy khác."
+   },
+   {
+    "text": "Da stimme ich dir zu.",
+    "vi": "Mình đồng ý với bạn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Bàn với đồng nghiệp chọn hoạt động cho đoàn",
+   "scene_vi": "Mày và Jonas lên kế hoạch ngày tự do cho đoàn (dùng du) — giống phần Sprechen Teil 1 của đề B1.",
+   "turns": [
+    {
+     "speaker": "Jonas",
+     "text": "Ich finde, wir sollten mit der Gruppe eine Fahrradtour machen.",
+     "vi": "Mình nghĩ nên cho đoàn đi xe đạp."
+    },
+    {
+     "choose": [
+      {
+       "text": "Einerseits ist das eine schöne Idee, andererseits ist es heute sehr heiß.",
+       "ok": true,
+       "why_vi": "Cân nhắc: Einerseits ist …, andererseits ist …"
+      },
+      {
+       "text": "Einerseits das ist schön, andererseits es ist heiß.",
+       "ok": false,
+       "why_vi": "Sau einerseits/andererseits: động từ đứng ngay sau."
+      }
+     ]
+    },
+    {
+     "speaker": "Jonas",
+     "text": "Stimmt. Was schlägst du vor?",
+     "vi": "Đúng. Thế cậu đề xuất gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Meiner Meinung nach wäre ein Kochkurs besser, weil er drinnen stattfindet.",
+       "ok": true,
+       "why_vi": "Meiner Meinung nach wäre …; weil → động từ cuối."
+      },
+      {
+       "text": "Meiner Meinung nach ein Kochkurs ist besser.",
+       "ok": false,
+       "why_vi": "Động từ phải đứng thứ 2: … nach ist/wäre …"
+      }
+     ]
+    },
+    {
+     "speaker": "Jonas",
+     "text": "Gute Idee! Und am Abend die Fahrradtour, wenn es kühler ist?",
+     "vi": "Ý hay! Rồi buổi tối đi xe đạp khi trời mát hơn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Da stimme ich dir zu. Dann sind alle zufrieden.",
+       "ok": true,
+       "why_vi": "zustimmen + Dativ: dir."
+      },
+      {
+       "text": "Da stimme ich dich zu.",
+       "ok": false,
+       "why_vi": "zustimmen + Dativ: dir."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "finde,",
+     "weil",
+     "die",
+     "Idee",
+     "gut",
+     "ist."
+    ],
+    "wrong": 2,
+    "fix": "dass",
+    "why_vi": "Ich finde, dass … (nêu ý kiến), không phải weil."
+   },
+   {
+    "words": [
+     "Da",
+     "stimme",
+     "ich",
+     "dich",
+     "zu."
+    ],
+    "wrong": 3,
+    "fix": "dir",
+    "why_vi": "zustimmen + Dativ."
+   },
+   {
+    "words": [
+     "Ein",
+     "Vorteil",
+     "ist,",
+     "weil",
+     "es",
+     "billig",
+     "ist."
+    ],
+    "wrong": 3,
+    "fix": "dass",
+    "why_vi": "Ein Vorteil ist, dass …"
+   },
+   {
+    "words": [
+     "Da",
+     "muss",
+     "ich",
+     "dir",
+     "zustimmen,",
+     "weil",
+     "das",
+     "falsch",
+     "ist."
+    ],
+    "wrong": 4,
+    "fix": "widersprechen,",
+    "why_vi": "Nói ngược lại → widersprechen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Meiner Meinung nach ___ das zu teuer.",
+    "options": [
+     "ist",
+     "es ist",
+     "zu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich glaube, dass er recht ___.",
+    "options": [
+     "hat",
+     "haben",
+     "hat er"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Da stimme ich ___ zu.",
+    "options": [
+     "Ihnen",
+     "Sie",
+     "Ihre"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Einerseits ___ teuer, andererseits sehr schön.",
+    "options": [
+     "ist das Hotel",
+     "das Hotel ist",
+     "das Hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Höflich widersprechen:",
+    "options": [
+     "Das sehe ich anders.",
+     "Das ist dumm.",
+     "Nein, falsch."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Nachteil\" bedeutet:",
+    "options": [
+     "nhược điểm",
+     "ưu điểm",
+     "ví dụ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"überzeugen\" bedeutet:",
+    "options": [
+     "thuyết phục",
+     "giải thích",
+     "đồng ý"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"ý kiến\"",
+    "answer": [
+     "die Meinung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "\"mặt khác\" auf Deutsch:",
+    "answer": [
+     "andererseits"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Andererseits gibt es mehr Müll im Wasser.",
+    "q_vi": "Mặt trái của du lịch đại trà là gì?",
+    "options": [
+     "nhiều rác dưới nước",
+     "ít tiền",
+     "ít việc làm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Meiner Meinung nach sollte man die Zahl der Boote begrenzen.",
+    "q_vi": "Ông Koch đề xuất gì?",
+    "options": [
+     "giới hạn số tàu",
+     "xây thêm khách sạn",
+     "giảm giá"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Zum Schluss möchte ich sagen: Sicherheit ist wichtiger als Abenteuer.",
+    "q_vi": "Was ist wichtiger?",
+    "options": [
+     "Sicherheit",
+     "Abenteuer"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
