@@ -5,6 +5,8 @@ import { mascotEl } from './mascot.js';
 import { speak, hasVoice, ttsSupported } from '../core/tts.js';
 import { store, lang } from '../store.js';
 import { toast } from './fx.js';
+import { sfx } from './sound.js';
+import { burst } from './reward.js';
 
 export function ttsLang(course) {
   return lang(course).tts(store.state.settings);
@@ -72,6 +74,8 @@ export function ipaText(item) {
 
 export function feedback(kind, text) {
   const ic = kind === 'right' ? 'check' : kind === 'retry' ? 'retry' : 'info';
+  if (kind === 'right') { sfx('correct'); burst(document.activeElement); }
+  else if (kind === 'retry') sfx('wrong');
   return h('div', { class: `feedback ${kind}`, role: 'status' }, icon(ic), h('div', {}, text));
 }
 

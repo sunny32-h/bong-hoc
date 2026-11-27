@@ -1,6 +1,8 @@
 // Nhánh IELTS — phần "Làm quen đề": cấu trúc đề, tiêu chí chấm, Speaking Part 1–2, Reading T/F/NG, dàn ý Writing Task 2.
 import { h, fill, add, shuffle } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
+import { gainHoney } from '../ui/reward.js';
+import { sfx } from '../ui/sound.js';
 import { store, courseData, commit, addXp, skill } from '../store.js';
 import { backHeader, feedback, say, speakButtons } from '../ui/widgets.js';
 import { flatUnits } from '../core/content.js';
@@ -389,7 +391,7 @@ function mock(area, data, type, onCleanup) {
       h('button', { class: 'btn primary block', onclick: () => {
         saveExtra({ mock: { listening: result.listening, reading: result.reading, at: Date.now() } });
         skill('en', 'listening', result.listening, 10); skill('en', 'reading', result.reading, 10);
-        addXp('en', 20 + result.listening + result.reading); commit();
+        addXp('en', 20 + result.listening + result.reading); gainHoney(30, box); sfx('win'); commit();
         fill(box, h('div', { class: 'card' }, h('h2', {}, 'Xong đề thi thử!'),
           h('p', {}, `Nghe: ${result.listening}/10 · Đọc: ${result.reading}/10.`),
           h('p', { class: 'small' }, 'App không đổi ra band (bảng quy đổi chính thức dành cho đề 40 câu). Phần Viết và Nói mày đã tự chấm theo checklist; muốn biết band thật nên nhờ giáo viên chấm.'),

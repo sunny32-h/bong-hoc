@@ -11,6 +11,7 @@ import { markStudied, currentStreak, markCourseStudied, currentCourseStreak } fr
 import { buildIcs } from '../app/core/ics.js';
 import { todayBlocks, neglected } from '../app/core/plan.js';
 import { checkItem } from '../app/screens/test.js';
+import { SHOP, defaultRewards, rewardsOf, comboNext, comboMult, comboMilestone, answerHoney, finishHoney, earn, giftStatus, claimGift, buy, toggleWear } from '../app/core/rewards.js';
 
 const D = '2026-11-27';
 
@@ -446,3 +447,47 @@ group('Luyện điểm yếu', () => {
   });
 });
 
+
+group('Phần thưởng mật ong', () => {
+  test('combo tăng khi đúng, về 0 khi sai', () => { eq(comboNext(4, true), 5); eq(comboNext(7, false), 0); });
+  test('hệ số mật ong: ×1, ×2 từ combo 5, ×3 từ combo 10', () => { eq(comboMult(4), 1); eq(comboMult(5), 2); eq(comboMult(10), 3); eq(answerHoney(12), 3); });
+  test('mốc combo khen to: 3, 5, 10, 15', () => { assert(comboMilestone(3) && comboMilestone(5) && comboMilestone(10) && comboMilestone(15)); assert(!comboMilestone(4) && !comboMilestone(11)); });
+  test('thưởng xong lượt: 5, hoàn hảo (≥3 câu) thêm 10, lượt trống 0', () => { eq(finishHoney(3, 4), 5); eq(finishHoney(5, 5), 15); eq(finishHoney(2, 2), 5); eq(finishHoney(0, 0), 0); });
+  test('state cũ không có rewards → tạo mặc định, giữ dữ liệu cũ', () => {
+    const st = { extras: { rewards: { honey: 7 } } };
+    const r = rewardsOf(st);
+    eq(r.honey, 7); eq(r.wear.hat, null); eq(r.gift.streak, 0); assert(Array.isArray(r.owned));
+    const r2 = rewardsOf({}); eq(r2.honey, 0);
+  });
+  test('cộng mật: làm tròn, không âm, cộng cả tổng đã kiếm', () => { const r = defaultRewards(); earn(r, 2.6); earn(r, -5); eq(r.honey, 3); eq(r.earned, 3); });
+  test('quà ngày: 10 → 12 khi mở hai ngày liền, mở lại cùng ngày = 0', () => {
+    const r = defaultRewards();
+    eq(claimGift(r, D), 10); eq(claimGift(r, D), 0);
+    eq(giftStatus(r, D).ready, false);
+    eq(claimGift(r, addDays(D, 1)), 12); eq(r.gift.streak, 2);
+  });
+  test('quà ngày: bỏ một ngày thì về 10; tối đa 30', () => {
+    const r = defaultRewards();
+    r.gift = { day: D, streak: 5 };
+    eq(giftStatus(r, addDays(D, 2)).amount, 10);
+    r.gift = { day: D, streak: 40 };
+    eq(giftStatus(r, addDays(D, 1)).amount, 30);
+  });
+  test('mua đồ: đủ mật thì trừ mật, có đồ, mặc luôn; không mua lại được', () => {
+    const r = defaultRewards(); r.honey = 30;
+    const it = SHOP.find((x) => x.id === 'bow');
+    assert(buy(r, 'bow').ok); eq(r.honey, 30 - it.cost); eq(r.wear.hat, 'bow');
+    assert(!buy(r, 'bow').ok, 'không mua trùng');
+  });
+  test('mua đồ: thiếu mật thì báo, không trừ', () => { const r = defaultRewards(); r.honey = 5; const res = buy(r, 'crown'); assert(!res.ok); eq(r.honey, 5); eq(r.owned.length, 0); });
+  test('mặc / tháo đồ đã có; đồ chưa có thì không mặc được', () => {
+    const r = defaultRewards(); r.owned = ['night'];
+    assert(toggleWear(r, 'night')); eq(r.wear.decor, 'night');
+    toggleWear(r, 'night'); eq(r.wear.decor, null);
+    assert(!toggleWear(r, 'crown'));
+  });
+  test('mọi món trong tiệm có id riêng, giá dương, slot hợp lệ', () => {
+    eq(new Set(SHOP.map((x) => x.id)).size, SHOP.length);
+    assert(SHOP.every((x) => x.cost > 0 && ['hat', 'decor', 'burst'].includes(x.slot)));
+  });
+});

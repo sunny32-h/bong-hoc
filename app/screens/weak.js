@@ -8,6 +8,8 @@ import { loadDrills } from '../games/drills.js';
 import { getLang } from '../lang/index.js';
 import { TOPICS, mergedUnit, pool, topicReady, recommend, MIN_ITEMS } from '../core/weak.js';
 import { confetti } from '../ui/fx.js';
+import { rewardModal, gainHoney } from '../ui/reward.js';
+import { finishHoney } from '../core/rewards.js';
 
 const weakCache = {};
 const loadWeak = (c) => (weakCache[c] ||= fetch(`courses/${c}/weak.json`).then((r) => r.json()));
@@ -76,8 +78,11 @@ export async function weakScreen(view, { args, onCleanup }) {
       saveResult(course, topic.id, score);
       for (const [k, [r, t]] of Object.entries(skillCount)) skill(course, k, r, t);
       const xp = 5 + right * 2;
-      addXp(course, xp); studied(course); commit();
-      if (score >= 0.8) confetti();
+      addXp(course, xp); studied(course);
+      const honey = right + finishHoney(right, total);
+      if (honey) gainHoney(honey, area);
+      commit();
+      rewardModal({ title: score >= 0.8 ? 'Khắc phục ngon lành!' : 'Luyện tiếp là lên!', course, honey, mood: score >= 0.8 ? 'celebrate' : 'cheer', lines: [`${right}/${total} câu đúng · +${xp} XP`] });
       fill(area, mascotSays(course, score >= 0.8 ? 'celebrate' : score >= 0.5 ? 'cheer' : 'sad', score >= 0.5 ? 'cheers' : 'comfort'),
         h('h2', { style: { marginTop: '16px' } }, `${right}/${total} câu đúng`),
         h('div', { class: 'progress', style: { margin: '8px 0 16px' } }, h('span', { style: { width: `${score * 100}%` } })),

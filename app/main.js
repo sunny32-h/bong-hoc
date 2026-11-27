@@ -21,6 +21,9 @@ import { bridgeScreen } from './screens/bridge.js';
 import { travelScreen } from './screens/travel.js';
 import { ieltsScreen } from './screens/ielts.js';
 import { weakScreen } from './screens/weak.js';
+import { shopScreen } from './screens/shop.js';
+import { honeyHud, applyLook } from './ui/reward.js';
+import { sfx } from './ui/sound.js';
 
 const TABS = [
   { id: 'home', label: 'Hôm nay', icon: 'home' },
@@ -34,7 +37,7 @@ const ROUTES = {
   home: homeScreen, path: pathScreen, unit: unitScreen, game: gameScreen, test: testScreen,
   review: reviewScreen, progress: progressScreen, calendar: calendarScreen, settings: settingsScreen, mistakes: mistakesScreen,
   placement: placementScreen, leveltest: leveltestScreen, weak: weakScreen,
-  bridge: bridgeScreen, travel: travelScreen, ielts: ieltsScreen,
+  bridge: bridgeScreen, travel: travelScreen, ielts: ieltsScreen, shop: shopScreen,
 };
 
 let main, tabbar, switcher, cleanup = [];
@@ -104,6 +107,26 @@ async function route() {
   window.scrollTo(0, 0);
 }
 
+// Lớp trang trí nền: lấp lánh trôi nhẹ + đồ trang trí theo nền đã chọn (CSS vẽ theo data-decor)
+function skyLayer() {
+  const sky = h('div', { class: 'sky', 'aria-hidden': 'true' });
+  for (let i = 0; i < 14; i++) {
+    const s = h('i', { class: i % 3 === 0 ? 'big' : '' });
+    s.style.left = ((i * 37) % 100) + Math.random() * 6 + '%';
+    s.style.top = ((i * 53) % 100) + Math.random() * 6 + '%';
+    s.style.animationDelay = (i * 0.7) % 6 + 's';
+    s.style.animationDuration = 3 + (i % 4) + 's';
+    sky.append(s);
+  }
+  for (let i = 0; i < 8; i++) {
+    const d = h('b', { class: `deco d${i}` });
+    d.style.left = (i * 13 + 4) % 96 + '%';
+    d.style.animationDelay = -i * 2.3 + 's';
+    sky.append(d);
+  }
+  return sky;
+}
+
 async function boot() {
   await initStore();
   applyTheme();
@@ -117,12 +140,20 @@ async function boot() {
   const top = h('header', { class: 'topbar' },
     h('div', { class: 'brand' }, 'Bông học'),
     switcher,
-    h('a', { class: 'icon-btn', href: '#/settings', 'aria-label': 'Cài đặt' }, icon('settings')));
+    h('div', { class: 'row', style: { gap: '6px' } }, honeyHud(),
+      h('a', { class: 'icon-btn', href: '#/settings', 'aria-label': 'Cài đặt' }, icon('settings'))));
   main = h('main', { class: 'main', id: 'main', tabindex: '-1' });
   tabbar = h('div', { class: 'tabbar' });
   fill(root, h('a', { class: 'sr-only', href: '#main' }, 'Bỏ qua tới nội dung'), top, main, tabbar);
+  document.body.prepend(skyLayer());
+  applyLook();
 
-  onChange(() => applyTheme());
+  onChange(() => { applyTheme(); applyLook(); });
+  // Tiếng "tách" nhẹ khi bấm nút (trừ nút trả lời, vì nút đó có tiếng đúng/sai riêng)
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest?.('.btn, .tab, .icon-btn, .switch button, .seg-ctrl button, .honey-hud');
+    if (b && !b.closest('.choice, .no-tap') && !b.classList.contains('choice')) sfx('tap');
+  }, true);
   window.addEventListener('hashchange', route);
   loadVoices();
   await route();

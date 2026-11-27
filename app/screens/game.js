@@ -5,6 +5,9 @@ import { store, courseData, findUnit, commit, studied, addXp, skill, mistake, st
 import { backHeader, mascotSays } from '../ui/widgets.js';
 import { GAMES } from '../games/index.js';
 import { confetti, toast } from '../ui/fx.js';
+import { comboMeter, burst, gainHoney, rewardModal } from '../ui/reward.js';
+import { rewardsOf, comboNext, finishHoney } from '../core/rewards.js';
+import { sfx } from '../ui/sound.js';
 
 export async function gameScreen(view, { args, onCleanup }) {
   const [unitId, gameId] = args;
@@ -16,8 +19,10 @@ export async function gameScreen(view, { args, onCleanup }) {
   startTimer(course);
   let right = 0, total = 0;
   const skillCount = {};
-  const area = h('div', { class: 'card' });
-  add(view, backHeader(game.title, `#/unit/${unitId}/practice`), area);
+  const area = h('div', { class: 'card game-card' });
+  const meter = comboMeter();
+  let combo = 0;
+  add(view, backHeader(game.title, `#/unit/${unitId}/practice`), meter.el, area);
 
   const ctx = {
     root: area, unit, course,
@@ -27,6 +32,13 @@ export async function gameScreen(view, { args, onCleanup }) {
       const sk = info.skill || 'vocab';
       (skillCount[sk] ||= [0, 0]);
       skillCount[sk][0] += ok ? 1 : 0; skillCount[sk][1] += 1;
+      combo = comboNext(combo, ok);
+      const r = rewardsOf(store.state);
+      if (combo > r.bestCombo) r.bestCombo = combo;
+      const from = document.activeElement && area.contains(document.activeElement) ? document.activeElement : area;
+      sfx(ok ? 'correct' : 'wrong');
+      if (ok) burst(from);
+      meter.update(combo, ok, from);
       if (!ok && info.expected) mistake({ course, kind: gameId, unit: unitId, prompt: info.prompt || '', answer: info.answer || '', expected: info.expected });
     },
     finish() {
@@ -38,8 +50,17 @@ export async function gameScreen(view, { args, onCleanup }) {
       const xp = 5 + right * 2;
       addXp(course, xp);
       const res = studied(course);
+      const bonus = finishHoney(right, total);
+      if (bonus) gainHoney(bonus, area);
       commit();
-      if (score >= 0.8) confetti();
+      meter.el.remove();
+      const perfect = total >= 3 && right === total;
+      rewardModal({
+        title: perfect ? 'Hoàn hảo!' : score >= 0.8 ? 'Giỏi quá!' : score >= 0.5 ? 'Làm tốt lắm!' : 'Cố lên nào!',
+        course, mood: score >= 0.8 ? 'celebrate' : 'cheer',
+        honey: meter.earned + bonus,
+        lines: [`${right}/${total} câu đúng · +${xp} XP`, perfect ? 'Không sai câu nào, thưởng thêm 10 hũ mật!' : `Combo dài nhất từ trước tới giờ: ${rewardsOf(store.state).bestCombo}`],
+      });
       if (res.earnedFreeze) toast('Chuỗi 7 ngày! Mày được thêm 1 lần đóng băng chuỗi.');
       fill(area, 
         mascotSays(course, score >= 0.8 ? 'celebrate' : score >= 0.5 ? 'cheer' : 'sad', score >= 0.5 ? 'cheers' : 'comfort'),

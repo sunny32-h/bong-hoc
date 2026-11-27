@@ -45,3 +45,19 @@ group('Tương phản màu (WCAG AA)', () => {
     });
   }
 });
+
+// Màu cố định của lớp phần thưởng/trang trí (chế độ sáng) — chữ đặt trên các nền gradient
+const REWARD_PAIRS = [
+  ['#FFFFFF', '#8670D0', 'chữ nút chính / đầu gradient', 3], // chữ đậm ≥ 16px: chuẩn chữ lớn
+  ['#FFFFFF', '#6A55B8', 'chữ nút chính / cuối gradient'],
+  ['#3A3550', '#FFE3EE', 'chữ / thẻ quà hồng'], ['#3A3550', '#FFF0B3', 'chữ / thẻ quà vàng, viên mật'],
+  ['#5E5A75', '#FFE3EE', 'chữ phụ / thẻ quà hồng'], ['#5E5A75', '#FFF0B3', 'chữ phụ / thẻ quà vàng'],
+  ['#B23A6B', '#FFE3EE', 'hệ số combo / nền combo'], ['#B23A6B', '#FFF0B3', 'hệ số combo / nền combo vàng'],
+  ['#C2477A', '#FFFFFF', 'icon hộp quà (cần 3:1)', 3],
+];
+group('Tương phản màu lớp phần thưởng', () => {
+  test('mọi cặp chữ/nền cố định đạt chuẩn', () => {
+    const fails = REWARD_PAIRS.filter(([a, b, , min = 4.5]) => ratio(a, b) < min).map(([a, b, l]) => `${l}: ${ratio(a, b).toFixed(2)}`);
+    assert(!fails.length, fails.join('; '));
+  });
+});

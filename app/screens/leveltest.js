@@ -8,6 +8,8 @@ import { grade } from '../core/grading.js';
 import { recorderSupported, record, MAX_SECONDS } from '../core/recorder.js';
 import { flatUnits } from '../core/content.js';
 import { confetti } from '../ui/fx.js';
+import { rewardModal, gainHoney } from '../ui/reward.js';
+import { sfx } from '../ui/sound.js';
 
 const MAX_PLAYS = 2;
 
@@ -175,7 +177,11 @@ export async function leveltestScreen(view, { args }) {
     addXp(course, passed ? 100 : 20);
     studied(course);
     commit();
-    if (passed) confetti(120);
+    if (passed) {
+      gainHoney(100, area);
+      rewardModal({ title: `Đạt cấp ${levelId}!`, course, honey: 100, lines: ['Bông tự hào về mày quá!', 'Thưởng 100 hũ mật, ghé Tiệm của Bông sắm đồ nhé.'] });
+      setTimeout(() => sfx('levelup'), 700);
+    }
     const pct = (x) => (x === null || x === undefined ? '—' : `${Math.round(x * 100)}%`);
     fill(area,
       mascotSays(course, passed ? 'celebrate' : 'cheer', passed ? 'cheers' : 'comfort'),

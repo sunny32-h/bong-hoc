@@ -1,5 +1,14 @@
 # Nhật ký thay đổi
 
+## Lấp lánh, phần thưởng, âm thanh — 2026-11-28
+- **Mật ong của Bông:** trả lời đúng được mật, đúng liên tiếp có combo (×2 từ combo 5, ×3 từ combo 10), xong lượt +5, không sai câu nào (≥3 câu) +10. Ôn thẻ nhớ được +1/thẻ, qua unit +20, đạt thi cuối cấp +100, Luyện điểm yếu, Cầu nối, Du lịch, đề IELTS thử cũng có thưởng. Hũ mật ở thanh trên cùng, mật bay vào hũ mỗi lần nhận.
+- **Quà mỗi ngày:** 10 hũ, mở ngày liền nhau thì +2 mỗi ngày (tối đa 30), bỏ một ngày quay về 10. Chấm hồng trên hũ mật báo còn quà.
+- **Tiệm của Bông** (`#/shop`): 6 món cho Bông (nơ, vòng hoa, kính, tai nghe, mũ tiệc, vương miện), 4 nền trang trí (mây, vườn hoa, trời sao, kẹo ngọt), 3 hiệu ứng khi trả lời đúng (tim, cánh hoa, bong bóng). Đồ chỉ để trang trí, không ảnh hưởng bài học.
+- **Hiệu ứng:** sao lấp lánh trên nền, ánh sáng lướt qua nút chính và thanh tiến độ, Bông bay lơ lửng ở trang chủ, nổ lấp lánh khi trả lời đúng, chữ "+mật" và "Combo!" bay lên, thanh combo có lửa, hộp thưởng cuối lượt có tia sáng xoay và mật đếm tăng dần.
+- **Âm thanh** tự tạo bằng WebAudio (không file, không mạng): bấm nút, đúng, sai, combo cao dần, lật thẻ, nhận mật, quà, thắng, lên cấp. Cài đặt có công tắc, âm lượng, nút nghe thử; thêm công tắc tắt lấp lánh nền.
+- Máy bật "Giảm chuyển động" thì tắt chuyển động; máy yếu tự tắt lớp lấp lánh. Màu chữ mới đều qua kiểm tương phản WCAG (thêm test).
+- Kiểm thử: 107 test qua (thêm 12 test phần thưởng + 1 test tương phản); quét 22 màn hình trong trình duyệt, cả chế độ tối, không lỗi JavaScript.
+
 ## Ngữ điệu câu — 2026-11-28
 - Thêm chủ đề **Ngữ điệu câu** (tiếng Anh) vào Luyện điểm yếu, mở từ Anh A1 U2: 14 câu luyện chọn ngữ điệu cho câu kể, câu hỏi Wh-, câu hỏi Có/Không, câu hỏi lựa chọn (A hay B?) và đuôi câu hỏi (xuống giọng = xác nhận, lên giọng = hỏi thật; câu đuôi mở từ Anh B1 U11).
 - Mỗi quy tắc đối chiếu 2 nguồn (Wikipedia, sách mở của Đại học Kansas, British Council TeachingEnglish). Quy tắc "liệt kê: lên giọng từng mục, xuống ở mục cuối" mới có 1 nguồn nên chưa đưa vào.

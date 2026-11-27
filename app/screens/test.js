@@ -9,6 +9,7 @@ import { recordTest, PASS_MARK } from '../core/unlock.js';
 import { fastTrackCard } from '../core/srs.js';
 import { cardId, markIntroduced } from '../core/session.js';
 import { confetti } from '../ui/fx.js';
+import { rewardModal, gainHoney } from '../ui/reward.js';
 
 // Chấm một câu kiểm tra (hàm thuần, có test)
 export function checkItem(lang, item, given) {
@@ -94,7 +95,10 @@ export async function testScreen(view, { args, query }) {
     addXp(course, passedNow ? 50 : 10);
     studied(course);
     commit();
-    if (passedNow) confetti(90);
+    if (passedNow) {
+      gainHoney(20, area);
+      rewardModal({ title: 'Qua unit rồi!', course, honey: 20, lines: [`Điểm ${Math.round(score * 100)}% · +50 XP`, 'Unit mới đã mở khóa trên Lộ trình.'] });
+    }
     fill(area, 
       mascotSays(course, passed ? 'celebrate' : 'cheer', passed ? 'cheers' : 'comfort'),
       h('h2', { style: { marginTop: '16px' } }, `${Math.round(score * 100)}%`),

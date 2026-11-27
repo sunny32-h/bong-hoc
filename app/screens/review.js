@@ -9,6 +9,8 @@ import { learnedItems, allItems } from '../core/content.js';
 import { grade, scoreToGrade } from '../core/grading.js';
 import { speakButtons, textInput, wordLabel, ipaText, mascotSays, say } from '../ui/widgets.js';
 import { confetti } from '../ui/fx.js';
+import { sfx } from '../ui/sound.js';
+import { gainHoney, rewardModal } from '../ui/reward.js';
 
 const GRADES = [
   [GRADE.AGAIN, 'Quên', 'lại ngay'], [GRADE.HARD, 'Khó', ''], [GRADE.GOOD, 'Nhớ', ''], [GRADE.EASY, 'Dễ', ''],
@@ -83,6 +85,7 @@ export async function reviewScreen(view, { query, onCleanup }) {
     let suggested = null;
     const reveal = () => {
       flip.classList.add('flipped');
+      sfx('flip');
       inner.querySelector('.back')?.setAttribute('aria-hidden', 'false');
       inner.querySelector('.front')?.setAttribute('aria-hidden', 'true');
       gradesEl.hidden = false;
@@ -126,6 +129,7 @@ export async function reviewScreen(view, { query, onCleanup }) {
     if (dir === 'recog') setTimeout(() => front.focus(), 50);
   }
 
+  const gradesElOf = () => area.querySelector('.grades') || area;
   function rate(q, g) {
     const res = review(s.cards[q.cid], g, t);
     s.cards[q.cid] = res.card;
@@ -133,7 +137,7 @@ export async function reviewScreen(view, { query, onCleanup }) {
     if (s.reviewLog.length > 20000) s.reviewLog.splice(0, s.reviewLog.length - 20000);
     skill(course, 'vocab', g >= GRADE.GOOD ? 1 : 0, 1);
     doneCount++;
-    if (g >= GRADE.GOOD) rightCount++;
+    if (g >= GRADE.GOOD) { rightCount++; sfx('correct'); gainHoney(1, gradesElOf()); } else sfx('pop');
     shown.push(q.cid);
     if (res.requeue && (requeues[q.cid] || 0) < 3) {
       requeues[q.cid] = (requeues[q.cid] || 0) + 1;
@@ -147,7 +151,7 @@ export async function reviewScreen(view, { query, onCleanup }) {
     if (shown.length) {
       s.lastTail = { day: t, course, groups: shown.slice(-5).map(groupOf) };
       studied(course);
-      if (doneCount >= 10) confetti();
+      if (doneCount >= 5) rewardModal({ title: 'Ôn xong rồi!', course, honey: rightCount, mood: doneCount >= 10 ? 'celebrate' : 'cheer', lines: [`${doneCount} lượt ôn · nhớ ngay ${rightCount}`, 'Mỗi thẻ nhớ được = 1 hũ mật.'] });
     } else if (busy) {
       studied(course);
     }

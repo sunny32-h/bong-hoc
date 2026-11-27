@@ -8,6 +8,8 @@ import { travelUnlocked, levelCleared } from '../core/extras.js';
 import { record, recorderSupported, MAX_SECONDS } from '../core/recorder.js';
 import { dialogue } from '../games/story.js';
 import { confetti } from '../ui/fx.js';
+import { gainHoney } from '../ui/reward.js';
+import { sfx } from '../ui/sound.js';
 
 let cached;
 export async function loadTravel() {
@@ -104,7 +106,8 @@ export async function travelScreen(view, { args }) {
         const score = total ? right / total : 1;
         saveProgress(pack.id, { dialogue: Math.max(progressOf(pack.id).dialogue || 0, score) });
         addXp('en', 5 + right * 2);
-        if (score >= 0.8) confetti();
+        if (right) gainHoney(right + 5, root);
+        if (score >= 0.8) { confetti(); sfx('win'); }
         fill(root, h('h2', {}, `Chọn đúng ngay ${right}/${total} lượt`),
           h('a', { class: 'btn primary block', href: `#/travel/${pack.id}/model` }, `Sang ${pack.model.kind_vi.toLowerCase()}`, icon('arrowRight')));
       },

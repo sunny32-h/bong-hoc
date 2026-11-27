@@ -7,6 +7,8 @@ import { backHeader, feedback, say } from '../ui/widgets.js';
 import { flatUnits } from '../core/content.js';
 import { bridgeUnlocked, bridgeMissing } from '../core/extras.js';
 import { confetti } from '../ui/fx.js';
+import { gainHoney } from '../ui/reward.js';
+import { sfx } from '../ui/sound.js';
 
 let cached;
 export async function loadBridge() {
@@ -117,7 +119,8 @@ export async function bridgeScreen(view, { args }) {
         s.extras ||= {};
         s.extras.bridge = { best: Math.max(s.extras.bridge?.best || 0, score), last: score };
         commit();
-        if (score >= 0.8) confetti();
+        if (right) gainHoney(right, card);
+        if (score >= 0.8) { confetti(); sfx('win'); }
         fill(card, h('h2', {}, `${right}/${qs.length} câu đúng`),
           h('p', {}, score >= 0.8 ? 'Giỏi lắm! Mày đã nắm được chỗ giống và khác của hai thứ tiếng.' : 'Đọc lại phần giải thích rồi thử lại nhé.'),
           h('div', { class: 'stack' }, h('button', { class: 'btn primary block', onclick: () => location.reload() }, icon('retry'), 'Làm lại'),

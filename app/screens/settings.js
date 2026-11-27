@@ -7,6 +7,8 @@ import { exportBackup, importBackup, defaultState } from '../core/state.js';
 import { loadVoices, voicesFor, INSTALL_HELP_VI, ttsSupported } from '../core/tts.js';
 import { toast, modal } from '../ui/fx.js';
 import { say } from '../ui/widgets.js';
+import { sfx } from '../ui/sound.js';
+import { applyLook } from '../ui/reward.js';
 
 function seg(options, current, onPick, label) {
   const box = h('div', { class: 'seg-ctrl', role: 'group', 'aria-label': label });
@@ -95,10 +97,28 @@ export async function settingsScreen(view) {
     voiceBox));
   drawVoices();
 
+  // Âm thanh
+  add(view, h('div', { class: 'card' },
+    h('h2', {}, icon('music'), ' Âm thanh hiệu ứng'),
+    h('label', { class: 'row', style: { minHeight: '44px' } },
+      h('input', { type: 'checkbox', checked: st.sound !== false, onchange: (e) => { st.sound = e.target.checked; save(); if (st.sound) sfx('sparkle'); } }),
+      h('span', {}, 'Bật tiếng khi bấm, trả lời đúng/sai, combo, nhận quà')),
+    h('label', { class: 'field' }, h('span', { class: 'lbl' }, 'Âm lượng'),
+      h('input', { type: 'range', min: 0, max: 1, step: 0.1, value: st.soundVolume ?? 0.5, 'aria-label': 'Âm lượng hiệu ứng', class: 'range',
+        onchange: (e) => { st.soundVolume = Number(e.target.value); save(); sfx('correct'); } })),
+    h('div', { class: 'row', style: { flexWrap: 'wrap', gap: '6px' } },
+      [['correct', 'Đúng'], ['wrong', 'Sai'], ['combo', 'Combo'], ['win', 'Thắng'], ['gift', 'Quà']].map(([k, t]) =>
+        h('button', { class: 'btn secondary small-btn no-tap', onclick: () => sfx(k, 6) }, icon('play'), t))),
+    h('p', { class: 'small muted', style: { marginTop: '8px' } }, 'Âm thanh do app tự tạo, không tải gì từ mạng. Giọng đọc từ vựng không bị ảnh hưởng.')));
+
   // Giao diện
   add(view, h('div', { class: 'card' },
     h('h2', {}, 'Giao diện'),
     seg([['system', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Lavender đêm']], st.theme, (v) => { st.theme = v; save(); }, 'Giao diện'),
+    h('label', { class: 'row', style: { minHeight: '44px' } },
+      h('input', { type: 'checkbox', checked: st.sparkle !== false, onchange: (e) => { st.sparkle = e.target.checked; save(); applyLook(); } }),
+      h('span', {}, 'Lấp lánh và đồ trang trí trên nền')),
+    h('a', { class: 'btn secondary', href: '#/shop' }, icon('bag'), 'Đổi nền, đồ cho Bông ở Tiệm của Bông'),
     h('p', { class: 'small muted', style: { marginTop: '8px' } }, 'Cỡ chữ theo cài đặt của điện thoại. Bật "Giảm chuyển động" trong máy để tắt hiệu ứng.')));
 
   // Sao lưu

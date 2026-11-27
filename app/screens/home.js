@@ -11,6 +11,8 @@ import { unitStatuses } from '../core/unlock.js';
 import { currentStreak, currentCourseStreak, daysSince } from '../core/streak.js';
 import { gamesFor, GAMES } from '../games/index.js';
 import { bridgeUnlocked, travelUnlocked, ieltsUnlocked } from '../core/extras.js';
+import { rewardsOf, giftStatus } from '../core/rewards.js';
+import { honeySvg, openGift } from '../ui/reward.js';
 
 function greeting() {
   const hr = new Date().getHours();
@@ -48,8 +50,18 @@ export async function homeScreen(view) {
       h('p', { class: 'small', style: { margin: 0 } }, 'Tiếng Đức và tiếng Anh, mỗi ngày một chút.'),
       h('div', { class: 'row', style: { marginTop: '10px', flexWrap: 'wrap', gap: '6px' } },
         h('span', { class: 'pill' }, icon('flame'), `${currentStreak(s.streak, t)} ngày liền`),
-        s.streak.freezes ? h('span', { class: 'pill' }, icon('snow'), `${s.streak.freezes} đóng băng`) : null)),
-    mascotEl({ mood: sleepy ? 'sleepy' : 'happy', course: active })));
+        s.streak.freezes ? h('span', { class: 'pill' }, icon('snow'), `${s.streak.freezes} đóng băng`) : null,
+        h('a', { class: 'pill honey-pill', href: '#/shop' }, honeySvg(16), `${rewardsOf(s).honey} hũ mật`))),
+    h('div', { class: 'hero-bear' }, mascotEl({ mood: sleepy ? 'sleepy' : 'happy', course: active, bounce: !sleepy }))));
+
+  // Quà mỗi ngày
+  const gift = giftStatus(rewardsOf(s), t);
+  if (gift.ready) {
+    const gcard = h('button', { class: 'card gift-card ready row', style: { width: '100%', gap: '12px', textAlign: 'left' }, onclick: () => { openGift(active); gcard.remove(); } },
+      h('span', { class: 'gift-box', 'aria-hidden': 'true' }, icon('gift')),
+      h('div', {}, h('b', {}, 'Bông có quà cho mày!'), h('div', { class: 'small muted' }, `Bấm để mở: ${gift.amount} hũ mật ong${gift.streak > 1 ? ` · ${gift.streak} ngày liền` : ''}`)));
+    add(view, gcard);
+  }
 
   // Nhắc giờ học (chỉ trong app)
   const [rh, rm] = (s.settings.reminderTime || '19:30').split(':').map(Number);
@@ -117,5 +129,6 @@ export async function homeScreen(view) {
 
   add(view, h('a', { class: 'btn ghost block', href: '#/review?busy=1' }, icon('zap'), 'Hôm nay bận: 5 phút mỗi khóa, vẫn giữ chuỗi'));
   add(view, h('a', { class: 'btn ghost block', href: `#/weak/${active}` }, icon('target'), 'Luyện điểm yếu'));
+  add(view, h('a', { class: 'btn ghost block', href: '#/shop' }, icon('bag'), 'Tiệm của Bông (đổi mật lấy đồ xinh)'));
   add(view, h('a', { class: 'btn ghost block', href: '#/mistakes' }, icon('retry'), `Sổ lỗi (${s.mistakes.filter((m) => !m.fixed && m.course === active).length})`));
 }

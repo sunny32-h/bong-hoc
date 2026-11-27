@@ -115,7 +115,7 @@ app/core/      bộ máy chung: ôn lặp lại (srs.js), chấm điểm, mở k
 app/lang/      mô-đun ngôn ngữ: de.js, en.js (thêm ngôn ngữ thứ 3: thêm file ở đây)
 app/games/     13 dạng game (7 chung, Der-Die-Das, Kasus, Vị trí động từ, A/An, Cặp âm tối thiểu, Dòng thời gian các thì) + Boss
 app/screens/   các màn hình
-app/ui/        thành phần giao diện, mascot gấu Bông, icon
+app/ui/        thành phần giao diện, mascot gấu Bông, icon, âm thanh (sound.js), hiệu ứng phần thưởng (reward.js)
 courses/de/, courses/en/   nội dung: course.json (lộ trình) + mỗi unit một file JSON + drills.json (bài luyện riêng)
 courses/en/travel.json     8 gói Tiếng Anh du lịch
 courses/en/ielts.json      Làm quen đề IELTS
@@ -135,6 +135,8 @@ SOURCES.md, CHANGELOG.md
 ## 6. Ghi chú
 
 - Nội dung được viết dựa trên nguồn tham khảo (ghi trong `SOURCES.md`). Chỗ chưa kiểm chứng đủ 2 nguồn sẽ hiện ở mục "Cảnh báo nội dung" trên trang kiểm thử.
+- Âm thanh hiệu ứng do app tự tạo bằng WebAudio (không có file âm thanh, không tải gì từ mạng). Tắt/chỉnh âm lượng trong Cài đặt.
+- Mật ong của Bông chỉ để vui trong app (đổi đồ cho Bông, nền, hiệu ứng), không mua bằng tiền thật.
 - Font chữ (Baloo 2, Nunito) được lưu sẵn trong `assets/fonts/` (giấy phép SIL Open Font License), app không gọi tới Google Fonts.
 
 ## 7. Thêm hoặc sửa nội dung (cho người viết)
