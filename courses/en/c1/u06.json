@@ -1,0 +1,973 @@
+{
+ "id": "en-c1-u06",
+ "course": "en",
+ "level": "C1",
+ "order": 6,
+ "title": "Health",
+ "title_vi": "Sức khỏe",
+ "can_do_vi": [
+  "Tôi nói chính xác về sức khỏe, bệnh tật và điều trị.",
+  "Tôi diễn đạt các mức khả năng tinh tế với may well, bound to, can't possibly, could hardly.",
+  "Tôi đưa ra và hiểu lời khuyên sức khỏe thận trọng khi đi du lịch."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u06-v01",
+   "lemma": "symptom",
+   "pos": "noun",
+   "article": "a",
+   "plural": "symptoms",
+   "plural_sound": "z",
+   "meaning_vi": "triệu chứng",
+   "examples": [
+    {
+     "en": "The first symptoms may well be mild.",
+     "vi": "Những triệu chứng đầu tiên rất có thể nhẹ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɪm(p)təm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v02",
+   "lemma": "treatment",
+   "pos": "noun",
+   "article": "a",
+   "plural": "treatments",
+   "plural_sound": "s",
+   "meaning_vi": "sự điều trị",
+   "examples": [
+    {
+     "en": "The treatment usually takes two weeks.",
+     "vi": "Việc điều trị thường mất hai tuần."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtriːtmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v03",
+   "lemma": "vaccine",
+   "pos": "noun",
+   "article": "a",
+   "plural": "vaccines",
+   "plural_sound": "z",
+   "meaning_vi": "vắc-xin",
+   "examples": [
+    {
+     "en": "Ask your doctor which vaccines you need before the trip.",
+     "vi": "Hỏi bác sĩ bạn cần tiêm vắc-xin nào trước chuyến đi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/vækˈsin/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v04",
+   "lemma": "infection",
+   "pos": "noun",
+   "article": "an",
+   "plural": "infections",
+   "plural_sound": "z",
+   "meaning_vi": "sự nhiễm trùng",
+   "examples": [
+    {
+     "en": "Clean the cut, or it could well become an infection.",
+     "vi": "Rửa vết đứt đi, nếu không rất có thể bị nhiễm trùng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈfɛkʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v05",
+   "lemma": "allergy",
+   "pos": "noun",
+   "article": "an",
+   "plural": "allergies",
+   "plural_sound": "z",
+   "meaning_vi": "dị ứng",
+   "examples": [
+    {
+     "en": "Please tell the restaurant about your peanut allergy.",
+     "vi": "Hãy báo nhà hàng về dị ứng đậu phộng của bạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈælərdʒi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v06",
+   "lemma": "dehydration",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự mất nước",
+   "examples": [
+    {
+     "en": "In this heat, dehydration is a real risk.",
+     "vi": "Trời nóng thế này, mất nước là nguy cơ thật sự."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dihaɪˈdreɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v07",
+   "lemma": "fatigue",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự mệt mỏi",
+   "examples": [
+    {
+     "en": "Jet lag can cause fatigue for several days.",
+     "vi": "Lệch múi giờ có thể gây mệt mỏi vài ngày."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fəˈtiːɡ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v08",
+   "lemma": "recovery",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự hồi phục",
+   "examples": [
+    {
+     "en": "We wish you a quick recovery.",
+     "vi": "Chúc bạn mau hồi phục."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈkʌvəri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v09",
+   "lemma": "prescribe",
+   "pos": "verb",
+   "s3": "prescribes",
+   "past": "prescribed",
+   "meaning_vi": "kê đơn",
+   "examples": [
+    {
+     "en": "The doctor prescribed antibiotics.",
+     "vi": "Bác sĩ kê kháng sinh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prəˈskraɪb/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v10",
+   "lemma": "recover",
+   "pos": "verb",
+   "s3": "recovers",
+   "past": "recovered",
+   "meaning_vi": "hồi phục",
+   "examples": [
+    {
+     "en": "She's bound to recover quickly; she's very fit.",
+     "vi": "Chắc chắn cô ấy sẽ hồi phục nhanh; cô ấy rất khỏe."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈkʌvɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v11",
+   "lemma": "alleviate",
+   "pos": "verb",
+   "s3": "alleviates",
+   "past": "alleviated",
+   "meaning_vi": "làm dịu, giảm nhẹ",
+   "examples": [
+    {
+     "en": "This medicine should alleviate the pain.",
+     "vi": "Thuốc này hẳn sẽ làm dịu cơn đau."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈlivieɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v12",
+   "lemma": "immune",
+   "pos": "adj",
+   "meaning_vi": "miễn dịch",
+   "examples": [
+    {
+     "en": "Sleep keeps the immune system strong.",
+     "vi": "Giấc ngủ giữ hệ miễn dịch khỏe."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪˈmjuːn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v13",
+   "lemma": "chronic",
+   "pos": "adj",
+   "meaning_vi": "mãn tính",
+   "examples": [
+    {
+     "en": "He has a chronic back problem.",
+     "vi": "Anh ấy bị bệnh lưng mãn tính."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkrɑnɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v14",
+   "lemma": "contagious",
+   "pos": "adj",
+   "meaning_vi": "dễ lây",
+   "examples": [
+    {
+     "en": "The virus is highly contagious.",
+     "vi": "Virus này rất dễ lây."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kənˈteɪdʒəs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v15",
+   "lemma": "severe",
+   "pos": "adj",
+   "meaning_vi": "nghiêm trọng, nặng",
+   "examples": [
+    {
+     "en": "If the pain is severe, go to the hospital immediately.",
+     "vi": "Nếu đau dữ dội, hãy đến bệnh viện ngay."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sɪˈvɪr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u06-v16",
+   "lemma": "bound",
+   "pos": "adj",
+   "meaning_vi": "chắc chắn sẽ (be bound to)",
+   "examples": [
+    {
+     "en": "You're bound to feel tired after such a long flight.",
+     "vi": "Sau chuyến bay dài thế, chắc chắn bạn sẽ mệt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbaʊnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can talk about health, illness and treatment in precise language.",
+  "I can express fine degrees of probability with may well, bound to, can't possibly and could hardly.",
+  "I can give and understand careful health advice while travelling."
+ ],
+ "grammar": {
+  "id": "en-g-modal-nuances",
+  "title": "Modal nuances: may well, bound to, can't possibly",
+  "title_vi": "Sắc thái của động từ khuyết thiếu",
+  "explain": [
+   "At C1 you can show exactly how likely something is.",
+   "may well / might well / could well = quite likely (stronger than may): The symptoms may well disappear in a few days.",
+   "be bound to / be sure to / be certain to = almost certain (often about the future): You're bound to feel tired after the flight.",
+   "can't possibly / couldn't possibly = absolutely impossible: He can't possibly have walked 30 km in one day.",
+   "could hardly / can hardly = almost not: I could hardly breathe in the heat.",
+   "should / ought to for expectation (it is likely if all goes well): The medicine should start working within an hour.",
+   "Past forms: may well have + past participle, can't have + past participle, needn't have + past participle (it wasn't necessary, but you did it)."
+  ],
+  "explain_vi": [
+   "Ở C1, mày cần thể hiện chính xác mức độ khả năng.",
+   "may well / might well / could well = khá có khả năng (mạnh hơn may): The symptoms may well disappear in a few days.",
+   "be bound to / be sure to / be certain to = gần như chắc chắn (thường về tương lai): You're bound to feel tired after the flight.",
+   "can't possibly / couldn't possibly = hoàn toàn không thể: He can't possibly have walked 30 km in one day.",
+   "could hardly / can hardly = gần như không: I could hardly breathe in the heat (tôi gần như không thở nổi).",
+   "should / ought to chỉ điều mong đợi (nếu mọi việc suôn sẻ): The medicine should start working within an hour.",
+   "Quá khứ: may well have + V3, can't have + V3, needn't have + V3 (đã làm nhưng không cần)."
+  ],
+  "table": {
+   "head": [
+    "certainty",
+    "structure",
+    "example"
+   ],
+   "rows": [
+    [
+     "almost certain",
+     "be bound to",
+     "It's bound to rain this afternoon."
+    ],
+    [
+     "quite likely",
+     "may well / could well",
+     "She may well need a doctor."
+    ],
+    [
+     "expected",
+     "should",
+     "The pills should help."
+    ],
+    [
+     "almost not",
+     "could hardly",
+     "I could hardly sleep."
+    ],
+    [
+     "impossible",
+     "can't possibly",
+     "That can't possibly be right."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"chắc chắn sẽ\", \"rất có thể\", \"hẳn là\", \"gần như không\", \"không đời nào\". Lỗi hay gặp: \"bound to\" + V-ing (sai: bound to feeling), \"could hardly not\" (thừa phủ định – hardly đã mang nghĩa phủ định), và dùng may well với nghĩa xin phép (may well chỉ khả năng).",
+  "correct": [
+   "The symptoms may well disappear by tomorrow.",
+   "You're bound to feel tired after such a long flight.",
+   "He can't possibly have eaten all that.",
+   "I could hardly walk after the trek."
+  ],
+  "wrong": [
+   {
+    "text": "You're bound to feeling tired.",
+    "fix": "You're bound to feel tired.",
+    "why_vi": "bound to + nguyên mẫu."
+   },
+   {
+    "text": "I couldn't hardly breathe.",
+    "fix": "I could hardly breathe.",
+    "why_vi": "hardly đã mang nghĩa phủ định."
+   },
+   {
+    "text": "He can't possibly walked so far.",
+    "fix": "He can't possibly have walked so far.",
+    "why_vi": "Quá khứ: can't have + V3."
+   },
+   {
+    "text": "She may well needs a doctor.",
+    "fix": "She may well need a doctor.",
+    "why_vi": "Sau modal là nguyên mẫu."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách bị say nắng",
+  "lines": [
+   {
+    "speaker": "Guest",
+    "text": "I feel dizzy and I could hardly sleep last night.",
+    "vi": "Tôi chóng mặt và đêm qua gần như không ngủ được."
+   },
+   {
+    "speaker": "Guide",
+    "text": "You may well be suffering from dehydration. We walked for hours in the sun yesterday.",
+    "vi": "Rất có thể ông bị mất nước. Hôm qua chúng ta đi dưới nắng hàng giờ."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Could it be something more serious?",
+    "vi": "Có thể là bệnh gì nặng hơn không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "It's unlikely, but if the symptoms are severe, we'll see a doctor. Drink this; it should help within an hour.",
+    "vi": "Ít khả năng, nhưng nếu triệu chứng nặng, mình đi bác sĩ. Ông uống cái này; nó sẽ có tác dụng trong vòng một tiếng."
+   },
+   {
+    "speaker": "Guide",
+    "text": "And don't worry about today's tour. You're bound to feel better after a rest.",
+    "vi": "Và đừng lo về tour hôm nay. Nghỉ ngơi xong chắc chắn ông sẽ thấy khỏe hơn."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What does the guide think the problem is?",
+    "options": [
+     "dehydration",
+     "an allergy",
+     "an infection"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "When will they see a doctor?",
+    "options": [
+     "if the symptoms are severe",
+     "immediately",
+     "never"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is the guide sure about?",
+    "options": [
+     "He will feel better after a rest.",
+     "He must go home.",
+     "The tour is cancelled."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Lời khuyên sức khỏe cho du khách (văn bản tham khảo chung)",
+  "text": "Staying healthy on the road\nNote: this is general information, not medical advice. Always consult a doctor about your own situation.\nLong-haul travel is bound to affect your body in some way. Fatigue and poor sleep are common in the first days, and they may well weaken your immune system. In hot climates, dehydration can develop faster than many people expect, so drink water regularly, even if you are not thirsty. Travellers with chronic conditions should carry enough medication for the whole trip, together with a copy of the prescription. If you have a severe allergy, learn how to explain it in the local language. Finally, minor stomach problems are very common and usually clear up on their own within a day or two; however, if symptoms persist, it would be unwise to wait.",
+  "vi": "Giữ sức khỏe khi đi đường\nLưu ý: đây là thông tin chung, không phải lời khuyên y khoa. Hãy luôn hỏi bác sĩ về tình trạng của riêng mình.\nĐi đường dài chắc chắn ảnh hưởng đến cơ thể theo cách nào đó. Mệt mỏi và ngủ kém thường gặp những ngày đầu, và rất có thể làm suy yếu hệ miễn dịch. Ở vùng khí hậu nóng, mất nước có thể diễn ra nhanh hơn nhiều người nghĩ, nên hãy uống nước đều đặn, kể cả khi không khát. Người có bệnh mãn tính nên mang đủ thuốc cho cả chuyến đi, kèm bản sao đơn thuốc. Nếu bị dị ứng nặng, hãy học cách giải thích bằng tiếng địa phương. Cuối cùng, vấn đề dạ dày nhẹ rất phổ biến và thường tự đỡ trong một hai ngày; tuy nhiên, nếu triệu chứng kéo dài thì không nên chờ.",
+  "questions": [
+   {
+    "q_vi": "What may weaken your immune system?",
+    "options": [
+     "fatigue and poor sleep",
+     "drinking water",
+     "eating local food"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should travelers with chronic conditions carry?",
+    "options": [
+     "enough medication and a copy of the prescription",
+     "a vaccine",
+     "nothing special"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should you do if stomach symptoms persist?",
+    "options": [
+     "not wait",
+     "wait a week",
+     "drink less water"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "You're bound to feel tired after such a long flight.",
+    "vi": "Sau chuyến bay dài thế chắc chắn bạn sẽ mệt."
+   },
+   {
+    "text": "The symptoms may well disappear by tomorrow.",
+    "vi": "Rất có thể triệu chứng sẽ hết vào ngày mai."
+   },
+   {
+    "text": "I could hardly sleep last night.",
+    "vi": "Đêm qua tôi gần như không ngủ được."
+   },
+   {
+    "text": "That can't possibly be right.",
+    "vi": "Điều đó không thể nào đúng."
+   },
+   {
+    "text": "This medicine should alleviate the pain.",
+    "vi": "Thuốc này hẳn sẽ làm dịu cơn đau."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "She may well need a doctor.",
+    "vi": "Rất có thể cô ấy cần bác sĩ."
+   },
+   {
+    "answer": "It's bound to rain later.",
+    "vi": "Lát nữa chắc chắn sẽ mưa."
+   },
+   {
+    "answer": "The virus is highly contagious.",
+    "vi": "Virus rất dễ lây."
+   },
+   {
+    "answer": "The doctor prescribed antibiotics.",
+    "vi": "Bác sĩ kê kháng sinh."
+   },
+   {
+    "answer": "We wish you a quick recovery.",
+    "vi": "Chúc bạn mau hồi phục."
+   }
+  ],
+  "gap": [
+   {
+    "text": "You're bound ___ feel jet-lagged.",
+    "vi": "Chắc chắn bạn sẽ bị lệch múi giờ.",
+    "options": [
+     "to",
+     "for",
+     "on"
+    ],
+    "answer": "to",
+    "hint_vi": "be bound to + V"
+   },
+   {
+    "text": "The pain may ___ get worse tonight.",
+    "vi": "Cơn đau rất có thể nặng hơn tối nay.",
+    "options": [
+     "well",
+     "good",
+     "much"
+    ],
+    "answer": "well",
+    "hint_vi": "may well = rất có thể"
+   },
+   {
+    "text": "I could ___ see anything in the fog.",
+    "vi": "Trong sương mù tôi gần như không thấy gì.",
+    "options": [
+     "hardly",
+     "not hardly",
+     "hard"
+    ],
+    "answer": "hardly",
+    "hint_vi": "hardly = gần như không"
+   },
+   {
+    "text": "He can't possibly ___ the whole cake.",
+    "vi": "Không đời nào anh ấy đã ăn hết cả cái bánh.",
+    "options": [
+     "have eaten",
+     "ate",
+     "eaten"
+    ],
+    "answer": "have eaten",
+    "hint_vi": "quá khứ: can't have + V3"
+   },
+   {
+    "text": "The medicine ___ start working within an hour.",
+    "vi": "Thuốc hẳn sẽ có tác dụng trong vòng một tiếng.",
+    "options": [
+     "should",
+     "must not",
+     "can't"
+    ],
+    "answer": "should",
+    "hint_vi": "mong đợi → should"
+   },
+   {
+    "text": "In this heat, ___ is a real risk.",
+    "vi": "Trời nóng thế này, mất nước là nguy cơ thật.",
+    "options": [
+     "dehydration",
+     "fatigue",
+     "infection"
+    ],
+    "answer": "dehydration",
+    "hint_vi": "mất nước"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "You're bound to feel tired.",
+    "vi": "Chắc chắn bạn sẽ mệt."
+   },
+   {
+    "text": "I could hardly sleep.",
+    "vi": "Tôi gần như không ngủ được."
+   },
+   {
+    "text": "It may well rain.",
+    "vi": "Rất có thể trời mưa."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Gọi điện cho phòng khám giúp khách",
+   "scene_vi": "Bà Fox bị phát ban sau khi ăn hải sản; mày gọi điện mô tả cho phòng khám.",
+   "turns": [
+    {
+     "speaker": "Receptionist",
+     "text": "What are the symptoms?",
+     "vi": "Triệu chứng thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "She has a rash on her arms and says she can hardly swallow.",
+       "ok": true,
+       "why_vi": "can hardly = gần như không: mô tả chính xác."
+      },
+      {
+       "text": "She has a rash and says she can't hardly swallow.",
+       "ok": false,
+       "why_vi": "Thừa phủ định: can hardly."
+      }
+     ]
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Has she eaten anything unusual?",
+     "vi": "Bà ấy có ăn gì lạ không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, shellfish. It may well be an allergy; she's never eaten it before.",
+       "ok": true,
+       "why_vi": "may well + be: phỏng đoán có cơ sở."
+      },
+      {
+       "text": "Yes, shellfish. It must to be an allergy.",
+       "ok": false,
+       "why_vi": "Sau must không có to."
+      }
+     ]
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Bring her in right away, please. A doctor will see her immediately.",
+     "vi": "Xin đưa bà ấy đến ngay. Bác sĩ sẽ khám ngay."
+    },
+    {
+     "choose": [
+      {
+       "text": "Thank you. We're on our way and should be there in ten minutes.",
+       "ok": true,
+       "why_vi": "should = điều mong đợi."
+      },
+      {
+       "text": "Thank you. We're bound to arriving in ten minutes.",
+       "ok": false,
+       "why_vi": "bound to + nguyên mẫu."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "You're",
+     "bound",
+     "to",
+     "feeling",
+     "tired."
+    ],
+    "wrong": 3,
+    "fix": "feel",
+    "why_vi": "bound to + nguyên mẫu."
+   },
+   {
+    "words": [
+     "I",
+     "couldn't",
+     "hardly",
+     "breathe."
+    ],
+    "wrong": 1,
+    "fix": "could",
+    "why_vi": "hardly đã phủ định."
+   },
+   {
+    "words": [
+     "She",
+     "may",
+     "well",
+     "needs",
+     "a",
+     "doctor."
+    ],
+    "wrong": 3,
+    "fix": "need",
+    "why_vi": "Sau modal là nguyên mẫu."
+   },
+   {
+    "words": [
+     "The",
+     "virus",
+     "is",
+     "highly",
+     "chronic,",
+     "so",
+     "wash",
+     "your",
+     "hands."
+    ],
+    "wrong": 4,
+    "fix": "contagious,",
+    "why_vi": "Rửa tay để tránh lây → contagious."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "infection",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "allergy",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "severe symptom",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "hour-long treatment",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "useful vaccine",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   },
+   {
+    "word": "unexpected recovery",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Almost certain: It's ___ to be crowded at the weekend.",
+    "options": [
+     "bound",
+     "may",
+     "hardly"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Quite likely: The museum ___ be closed on Monday.",
+    "options": [
+     "may well",
+     "can't possibly",
+     "could hardly"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "I could hardly hear the guide.",
+     "I couldn't hardly hear the guide.",
+     "I could hardly not hear the guide."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He ___ have finished already. He only started ten minutes ago.",
+    "options": [
+     "can't possibly",
+     "is bound to",
+     "may well"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Expectation: The bus ___ arrive at about six.",
+    "options": [
+     "should",
+     "can't",
+     "mustn't"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"contagious\" nghĩa là gì?",
+    "options": [
+     "dễ lây",
+     "mãn tính",
+     "nghiêm trọng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"alleviate\" nghĩa là gì?",
+    "options": [
+     "làm dịu",
+     "kê đơn",
+     "hồi phục"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"sự mất nước\"",
+    "answer": [
+     "dehydration"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"dị ứng\"",
+    "answer": [
+     "allergy",
+     "an allergy"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "You may well be suffering from dehydration.",
+    "q_vi": "Hướng dẫn viên đoán gì?",
+    "options": [
+     "rất có thể bị mất nước",
+     "chắc chắn dị ứng",
+     "không có gì"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "You're bound to feel better after a rest.",
+    "q_vi": "Hướng dẫn viên chắc chắn điều gì?",
+    "options": [
+     "nghỉ xong sẽ khỏe hơn",
+     "phải về nước",
+     "tour bị hủy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "In hot climates, dehydration can develop faster than many people expect.",
+    "q_vi": "What do many people underestimate?",
+    "options": [
+     "how fast dehydration develops",
+     "how cold it is"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

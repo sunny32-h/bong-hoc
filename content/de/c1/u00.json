@@ -1,0 +1,152 @@
+{
+ "id": "de-c1-u00", "level": "C1", "order": 0,
+ "title": "Medien & Meinung", "title_vi": "Truyền thông & quan điểm",
+ "can_do": ["Ich kann längere Presseberichte verstehen und zwischen Information, Zitat und Kommentar unterscheiden.", "Ich kann Aussagen anderer in allen Zeitformen des Konjunktiv I wiedergeben, auch Fragen und Aufforderungen.", "Ich kann Quellen mit zufolge, laut und nach genau angeben und die Glaubwürdigkeit eines Berichts beurteilen."],
+ "can_do_vi": ["Tôi hiểu được bài báo dài và phân biệt thông tin, trích dẫn và bình luận.", "Tôi thuật lại lời người khác bằng Konjunktiv I ở mọi thì, cả câu hỏi và lời yêu cầu.", "Tôi dẫn nguồn chính xác với zufolge, laut, nach và đánh giá được độ tin cậy của bài báo."],
+ "vocab": [
+  {"noun": "Darstellung", "g": "f", "pl": "Darstellungen", "vi": "cách trình bày, mô tả", "ex": "Die Darstellung der Ereignisse ist sehr einseitig.", "exvi": "Cách mô tả sự việc rất phiến diện.", "rule": "ung"},
+  {"noun": "Schlagzeile", "g": "f", "pl": "Schlagzeilen", "vi": "tít báo", "ex": "Die Schlagzeile verspricht mehr, als der Artikel hält.", "exvi": "Tít báo hứa hẹn nhiều hơn nội dung bài.", "rule": "e"},
+  {"noun": "Glaubwürdigkeit", "g": "f", "nopl": true, "vi": "độ tin cậy", "ex": "Falsche Zahlen schaden der Glaubwürdigkeit einer Zeitung.", "exvi": "Số liệu sai làm hại độ tin cậy của tờ báo.", "rule": "keit"},
+  {"noun": "Leser", "g": "m", "pl": "Leser", "vi": "độc giả", "ex": "Viele Leser haben sich über den Artikel beschwert.", "exvi": "Nhiều độc giả đã phàn nàn về bài báo.", "rule": "er"},
+  {"noun": "Stellungnahme", "g": "f", "pl": "Stellungnahmen", "vi": "ý kiến chính thức, tuyên bố", "ex": "Das Unternehmen hat eine Stellungnahme veröffentlicht.", "exvi": "Công ty đã công bố một tuyên bố chính thức.", "rule": "e"},
+  {"noun": "Veröffentlichung", "g": "f", "pl": "Veröffentlichungen", "vi": "sự công bố; ấn phẩm", "ex": "Nach der Veröffentlichung der Studie gab es heftige Kritik.", "exvi": "Sau khi nghiên cứu được công bố có nhiều chỉ trích gay gắt.", "rule": "ung"},
+  {"noun": "Medium", "g": "n", "pl": "Medien", "vi": "phương tiện truyền thông", "ex": "Soziale Medien verändern die Art, wie wir Nachrichten lesen.", "exvi": "Mạng xã hội thay đổi cách chúng ta đọc tin.", "forms": ["medien"]},
+  {"verb": "veröffentlichen", "p3": "veröffentlicht", "pf": "hat veröffentlicht", "vi": "công bố, đăng", "ex": "Die Zeitung veröffentlicht den Bericht morgen.", "exvi": "Tờ báo sẽ đăng bản tin vào ngày mai."},
+  {"verb": "dementieren", "p3": "dementiert", "pf": "hat dementiert", "vi": "cải chính, bác bỏ (tin)", "ex": "Der Minister hat die Meldung sofort dementiert.", "exvi": "Bộ trưởng đã lập tức cải chính tin đó."},
+  {"verb": "verbreiten", "p3": "verbreitet", "pf": "hat verbreitet", "vi": "lan truyền", "ex": "Falschmeldungen verbreiten sich im Netz sehr schnell.", "exvi": "Tin giả lan truyền trên mạng rất nhanh."},
+  {"verb": "einräumen", "sep": true, "p3": "räumt ein", "pf": "hat eingeräumt", "vi": "thừa nhận (một điểm)", "ex": "Die Sprecherin hat einen Fehler eingeräumt.", "exvi": "Người phát ngôn đã thừa nhận một sai sót.", "forms": ["eingeräumt"]},
+  {"verb": "äußern", "p3": "äußert", "pf": "hat geäußert", "vi": "bày tỏ, phát biểu", "ex": "Viele Experten haben sich kritisch geäußert.", "exvi": "Nhiều chuyên gia đã lên tiếng phê phán.", "forms": ["geäußert"]},
+  {"verb": "zitieren", "p3": "zitiert", "pf": "hat zitiert", "vi": "trích dẫn", "ex": "Der Artikel zitiert einen anonymen Zeugen.", "exvi": "Bài báo trích dẫn một nhân chứng giấu tên."},
+  {"word": "einseitig", "pos": "adj", "vi": "phiến diện, một chiều", "ex": "Der Bericht ist mir zu einseitig.", "exvi": "Tôi thấy bản tin quá một chiều."},
+  {"word": "umstritten", "pos": "adj", "vi": "gây tranh cãi", "ex": "Die neue Regel ist sehr umstritten.", "exvi": "Quy định mới rất gây tranh cãi."},
+  {"word": "zufolge", "pos": "prep", "vi": "theo (đứng sau danh từ, + Dativ)", "ex": "Dem Bericht zufolge sind die Preise gestiegen.", "exvi": "Theo bản tin, giá đã tăng."}
+ ],
+ "grammar": {
+  "id": "de-g-redewiedergabe-c1",
+  "title": "Redewiedergabe vertieft",
+  "title_vi": "Lời gián tiếp nâng cao",
+  "explain": [
+   "Konjunktiv I gibt es in drei Zeitstufen: Gegenwart (er komme), Vergangenheit (er sei gekommen / er habe gesagt) und Zukunft (er werde kommen). Die Zeit hängt von der ursprünglichen Aussage ab, nicht vom einleitenden Verb.",
+   "Fragen werden indirekt mit ob oder einem Fragewort wiedergegeben: Sie fragte, ob die Zahlen stimmten. Er wollte wissen, wann die Studie erscheine.",
+   "Aufforderungen und Bitten gibt man mit sollen (Befehl) oder mögen (höfliche Bitte) wieder: Der Chef sagte, wir sollten pünktlich sein. Sie bat, man möge sie nicht stören.",
+   "Ersatzformen: Wenn Konjunktiv I und Indikativ gleich sind, nimmt man Konjunktiv II (sie hätten, sie kämen) oder würde + Infinitiv.",
+   "Quellenangaben: laut + Dativ oder Genitiv (laut dem Bericht / laut des Berichts), zufolge steht meist NACH dem Nomen und verlangt den Dativ (dem Bericht zufolge), nach + Dativ vor allem bei Meinungen (meiner Ansicht nach)."
+  ],
+  "explain_vi": [
+   "Konjunktiv I có ba mốc thời gian: hiện tại (er komme), quá khứ (er sei gekommen / er habe gesagt) và tương lai (er werde kommen). Thì phụ thuộc vào câu nói gốc, không phụ thuộc động từ dẫn.",
+   "Câu hỏi thuật lại bằng ob hoặc từ để hỏi: Sie fragte, ob die Zahlen stimmten (cô ấy hỏi liệu số liệu có đúng không).",
+   "Lời yêu cầu: sollen (ra lệnh) hoặc mögen (nhờ lịch sự): Der Chef sagte, wir sollten pünktlich sein. Sie bat, man möge sie nicht stören.",
+   "Dạng thay thế: khi Konjunktiv I trùng dạng thường thì dùng Konjunktiv II (sie hätten, sie kämen) hoặc würde + nguyên mẫu.",
+   "Dẫn nguồn: laut + Dativ hoặc Genitiv; zufolge thường đứng SAU danh từ và đi với Dativ (dem Bericht zufolge); nach + Dativ hay dùng cho ý kiến (meiner Ansicht nach)."
+  ],
+  "table": {
+   "head": ["direkte Rede", "indirekte Rede", "Zeitstufe"],
+   "rows": [
+    ["\"Ich bin müde.\"", "Er sagt, er sei müde.", "Gegenwart"], ["\"Ich war krank.\"", "Er sagt, er sei krank gewesen.", "Vergangenheit"],
+    ["\"Ich werde kommen.\"", "Er sagt, er werde kommen.", "Zukunft"], ["\"Kommen Sie mit?\"", "Sie fragt, ob ich mitkomme / mitkäme.", "Frage"], ["\"Seien Sie pünktlich!\"", "Er sagt, wir sollten pünktlich sein.", "Aufforderung"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"nói rằng\", \"hỏi liệu\", \"bảo hãy\". Tiếng Đức phải chọn đúng mốc thời gian của câu gốc và đổi cả câu hỏi, câu mệnh lệnh. Lỗi hay gặp: dùng Präteritum trong Konjunktiv I (er war gekommen sei – sai), quên đổi câu mệnh lệnh sang sollen, và đặt zufolge trước danh từ với Genitiv (zufolge des Berichts – không chuẩn; đúng: dem Bericht zufolge).",
+  "correct": ["Der Sprecher sagte, man habe alle Regeln eingehalten.", "Sie fragte, ob die Studie schon veröffentlicht worden sei.", "Die Polizei bat, man möge den Bereich meiden.", "Dem Bericht zufolge ist die Zahl der Leser gesunken."],
+  "wrong": [
+   {"text": "Er sagt, er war gestern krank.", "fix": "Er sagt, er sei gestern krank gewesen.", "why_vi": "Văn trang trọng: quá khứ trong Konjunktiv I = sei/habe + Partizip II."},
+   {"text": "Sie fragte, ob kommt er mit.", "fix": "Sie fragte, ob er mitkomme.", "why_vi": "ob mở câu phụ: động từ cuối."},
+   {"text": "Der Arzt sagte: ich soll mehr schlafen → Er sagte, schlafen Sie mehr.", "fix": "Er sagte, ich solle mehr schlafen.", "why_vi": "Câu mệnh lệnh gián tiếp → sollen."},
+   {"text": "Zufolge dem Bericht …", "fix": "Dem Bericht zufolge …", "why_vi": "zufolge đứng sau danh từ (Dativ)."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Bình luận về tin giả trên radio",
+  "lines": [
+   {"speaker": "Moderatorin", "text": "Gestern verbreitete sich im Netz die Meldung, das Stadtmuseum werde geschlossen. Was ist da passiert?", "vi": "Hôm qua trên mạng lan truyền tin bảo tàng thành phố sẽ đóng cửa. Chuyện gì đã xảy ra?"},
+   {"speaker": "Journalist", "text": "Ein Blog hatte behauptet, die Stadt habe kein Geld mehr für das Museum. Der Bürgermeister hat das inzwischen dementiert.", "vi": "Một blog khẳng định thành phố không còn tiền cho bảo tàng. Thị trưởng đã cải chính tin đó."},
+   {"speaker": "Journalist", "text": "In einer Stellungnahme hieß es, das Museum werde lediglich für drei Wochen renoviert.", "vi": "Trong tuyên bố chính thức có nói bảo tàng chỉ được sửa sang trong ba tuần."},
+   {"speaker": "Moderatorin", "text": "Warum glauben so viele Leute solche Meldungen?", "vi": "Vì sao nhiều người tin những tin như vậy?"},
+   {"speaker": "Journalist", "text": "Die Schlagzeile war dramatisch, und kaum jemand hat die Quelle geprüft. Experten zufolge teilen viele Menschen Artikel, ohne sie zu lesen.", "vi": "Tít báo giật gân, và hầu như không ai kiểm tra nguồn. Theo các chuyên gia, nhiều người chia sẻ bài mà không đọc."}
+  ],
+  "questions": [
+   {"q_vi": "Was behauptete der Blog?", "options": ["Die Stadt habe kein Geld mehr für das Museum.", "Das Museum werde größer.", "Der Bürgermeister sei zurückgetreten."], "answer": 0},
+   {"q_vi": "Was steht in der Stellungnahme?", "options": ["Das Museum werde nur drei Wochen renoviert.", "Das Museum werde verkauft.", "Das Museum bleibe für immer geschlossen."], "answer": 0},
+   {"q_vi": "Was tun viele Menschen laut Experten?", "options": ["Sie teilen Artikel, ohne sie zu lesen.", "Sie prüfen jede Quelle.", "Sie lesen keine Nachrichten."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài bình luận: Ai kiểm tra người kiểm tra?",
+  "text": "Wer prüft die Prüfer?\nNoch nie war es so leicht, Informationen zu veröffentlichen, und noch nie war es so schwer, ihre Glaubwürdigkeit zu beurteilen. Viele Redaktionen haben deshalb Faktencheck-Teams gegründet. Diese prüfen Zitate, Zahlen und Bilder, bevor sie veröffentlicht werden. Kritiker räumen zwar ein, dass solche Teams nützlich seien, werfen ihnen aber vor, selbst nicht immer neutral zu sein: Wer entscheide eigentlich, welche Meldungen überhaupt geprüft würden? Einer aktuellen Umfrage zufolge vertrauen Leser vor allem Medien, die Fehler offen korrigieren. Glaubwürdigkeit entsteht also weniger dadurch, dass man nie irrt, als vielmehr dadurch, wie man mit Irrtümern umgeht.",
+  "vi": "Ai kiểm tra người kiểm tra?\nChưa bao giờ việc công bố thông tin dễ như bây giờ, và cũng chưa bao giờ việc đánh giá độ tin cậy của nó khó như vậy. Vì thế nhiều tòa soạn đã lập nhóm kiểm chứng. Các nhóm này kiểm tra trích dẫn, số liệu và hình ảnh trước khi đăng. Những người phê bình tuy thừa nhận các nhóm này hữu ích, nhưng trách họ không phải lúc nào cũng trung lập: rốt cuộc ai quyết định tin nào được kiểm tra? Theo một khảo sát gần đây, độc giả tin nhất vào những tờ báo công khai sửa sai. Như vậy, độ tin cậy đến không phải từ việc không bao giờ sai, mà từ cách xử lý sai sót.",
+  "questions": [
+   {"q_vi": "Was prüfen Faktencheck-Teams?", "options": ["Zitate, Zahlen und Bilder", "nur Schlagzeilen", "die Gehälter der Journalisten"], "answer": 0},
+   {"q_vi": "Was werfen Kritiker den Teams vor?", "options": ["Sie seien selbst nicht immer neutral.", "Sie seien zu langsam.", "Sie seien zu teuer."], "answer": 0},
+   {"q_vi": "Wie entsteht laut Text Glaubwürdigkeit?", "options": ["durch den offenen Umgang mit Fehlern", "dadurch, dass man nie irrt", "durch dramatische Schlagzeilen"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Dem Bericht zufolge sind die Preise gestiegen.", "vi": "Theo bản tin, giá đã tăng."},
+  {"text": "Der Sprecher sagte, man habe alle Regeln eingehalten.", "vi": "Người phát ngôn nói đã tuân thủ mọi quy định."},
+  {"text": "Sie fragte, ob die Studie schon veröffentlicht worden sei.", "vi": "Cô ấy hỏi liệu nghiên cứu đã được công bố chưa."},
+  {"text": "Der Minister hat die Meldung dementiert.", "vi": "Bộ trưởng đã cải chính tin đó."},
+  {"text": "Der Bericht ist mir zu einseitig.", "vi": "Tôi thấy bản tin quá một chiều."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Er sagt, er sei krank gewesen.", "vi": "Anh ấy nói đã bị ốm."},
+   {"answer": "Dem Bericht zufolge gab es keine Verletzten.", "vi": "Theo bản tin, không có người bị thương."},
+   {"answer": "Sie fragte, ob er mitkomme.", "vi": "Cô ấy hỏi liệu anh ấy có đi cùng không."},
+   {"answer": "Die Meldung wurde dementiert.", "vi": "Tin đó đã bị cải chính."},
+   {"answer": "Das Thema ist sehr umstritten.", "vi": "Chủ đề này rất gây tranh cãi."}
+  ],
+  "gap": [
+   {"text": "Er sagte, er ___ gestern in Berlin gewesen.", "vi": "Anh ta nói hôm qua đã ở Berlin.", "options": ["sei", "habe", "war"], "answer": "sei", "hint_vi": "gewesen đi với sein → sei"},
+   {"text": "Sie fragte, ___ die Zahlen stimmten.", "vi": "Cô ấy hỏi liệu số liệu có đúng không.", "options": ["ob", "dass", "wenn"], "answer": "ob", "hint_vi": "câu hỏi có/không gián tiếp → ob"},
+   {"text": "Der Lehrer sagte, wir ___ leise sein.", "vi": "Thầy giáo bảo chúng tôi phải giữ trật tự.", "options": ["sollten", "werden", "möge"], "answer": "sollten", "hint_vi": "mệnh lệnh gián tiếp → sollen (số nhiều: sollten)"},
+   {"text": "Dem Bericht ___ ist die Zahl der Leser gesunken.", "vi": "Theo bản tin, lượng độc giả đã giảm.", "options": ["zufolge", "laut", "nach"], "answer": "zufolge", "hint_vi": "đứng sau danh từ (Dativ) → zufolge"},
+   {"text": "Die Firma sagt, sie ___ das Problem nächste Woche lösen.", "vi": "Công ty nói tuần sau sẽ giải quyết vấn đề.", "options": ["werde", "wird", "würde werden"], "answer": "werde", "hint_vi": "tương lai, số ít → werde"},
+   {"text": "Die Sprecherin hat einen Fehler ___.", "vi": "Người phát ngôn đã thừa nhận một sai sót.", "options": ["eingeräumt", "verbreitet", "zitiert"], "answer": "eingeräumt", "hint_vi": "thừa nhận → einräumen"}
+  ],
+  "dictation": [
+   {"text": "Er sagt, er sei krank gewesen.", "vi": "Anh ấy nói đã bị ốm."},
+   {"text": "Die Meldung wurde dementiert.", "vi": "Tin đó đã bị cải chính."},
+   {"text": "Das Thema ist umstritten.", "vi": "Chủ đề này gây tranh cãi."}
+  ],
+  "dialogue": {
+   "title_vi": "Bàn về một bài báo với đồng nghiệp", "scene_vi": "Chị Hartmann (đồng nghiệp ở công ty du lịch) hỏi mày về bài báo nói Hội An đóng cửa phố cổ.",
+   "turns": [
+    {"speaker": "Frau Hartmann", "text": "Haben Sie gelesen? Hier steht, die Altstadt von Hoi An werde für Touristen geschlossen!", "vi": "Anh/chị đọc chưa? Ở đây viết phố cổ Hội An sẽ đóng cửa với du khách!"},
+    {"choose": [
+     {"text": "Das habe ich auch gesehen. Aber aus welcher Quelle stammt die Meldung?", "ok": true, "why_vi": "Hỏi nguồn trước khi tin."},
+     {"text": "Das habe ich gesehen. Zufolge des Blogs ist das wahr.", "ok": false, "why_vi": "zufolge đứng sau danh từ với Dativ: dem Blog zufolge; và chưa kiểm nguồn."}
+    ]},
+    {"speaker": "Frau Hartmann", "text": "Von einem Reiseblog. Die Stadt selbst hat sich noch nicht geäußert.", "vi": "Từ một blog du lịch. Thành phố chưa lên tiếng."},
+    {"choose": [
+     {"text": "Dann sollten wir vorsichtig sein. Ich frage beim Tourismusamt nach, ob das stimmt.", "ok": true, "why_vi": "Đề xuất kiểm chứng; câu ob đúng trật tự."},
+     {"text": "Dann sollten wir vorsichtig sein. Ich frage nach, ob stimmt das.", "ok": false, "why_vi": "ob → động từ cuối: ob das stimmt."}
+    ]},
+    {"speaker": "Frau Hartmann", "text": "Gute Idee. Und was sagen wir unseren Kunden?", "vi": "Ý hay. Thế mình nói gì với khách?"},
+    {"choose": [
+     {"text": "Wir sagen ihnen, es gebe noch keine offizielle Bestätigung und wir meldeten uns, sobald wir mehr wüssten.", "ok": true, "why_vi": "Thuật lại bằng Konjunktiv I/II đúng."},
+     {"text": "Wir sagen ihnen, die Altstadt ist geschlossen.", "ok": false, "why_vi": "Đưa tin chưa kiểm chứng như sự thật."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Er", "sagt,", "er", "sei", "krank", "geworden", "gewesen."], "wrong": 5, "fix": "–", "why_vi": "Bỏ geworden (gõ –): er sei krank gewesen."},
+   {"words": ["Sie", "fragte,", "dass", "er", "mitkomme."], "wrong": 2, "fix": "ob", "why_vi": "Câu hỏi có/không gián tiếp → ob."},
+   {"words": ["Zufolge", "dem", "Bericht", "sind", "die", "Preise", "gestiegen."], "wrong": 0, "fix": "Laut", "why_vi": "zufolge phải đứng sau danh từ; đứng trước thì dùng laut."},
+   {"words": ["Der", "Chef", "sagte,", "wir", "werden", "pünktlich", "sein."], "wrong": 4, "fix": "sollten", "why_vi": "Thuật lại mệnh lệnh → sollen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Ich habe den Brief geschrieben.\" → Sie sagt, sie ___ den Brief geschrieben.", "options": ["habe", "hatte", "sei"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Kommen Sie morgen?\" → Er fragt, ___ ich morgen komme.", "options": ["ob", "dass", "wann ob"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Bitte warten Sie!\" → Sie bat, man ___ warten.", "options": ["möge", "werde", "habe"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle die richtige Quellenangabe:", "options": ["Dem Bericht zufolge …", "Zufolge dem Bericht …", "Zufolge des Berichts …"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Wir haben keine Zeit.\" → Sie sagen, sie ___ keine Zeit.", "options": ["hätten", "haben", "habe"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"dementieren\" bedeutet:", "options": ["cải chính, bác bỏ", "công bố", "trích dẫn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"einseitig\" bedeutet:", "options": ["phiến diện", "gây tranh cãi", "đáng tin"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tít báo\"", "answer": ["die Schlagzeile"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"độ tin cậy\"", "answer": ["die Glaubwürdigkeit"]},
+  {"type": "listen", "skill": "listening", "audio": "Der Bürgermeister hat das inzwischen dementiert.", "q_vi": "Thị trưởng đã làm gì?", "options": ["cải chính tin", "xác nhận tin", "đóng bảo tàng"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Das Museum werde lediglich für drei Wochen renoviert.", "q_vi": "Bảo tàng sẽ thế nào?", "options": ["chỉ sửa sang ba tuần", "đóng cửa vĩnh viễn", "bị bán"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Einer aktuellen Umfrage zufolge vertrauen Leser vor allem Medien, die Fehler offen korrigieren.", "q_vi": "Welchen Medien vertrauen Leser am meisten?", "options": ["Medien, die Fehler offen korrigieren", "Medien ohne Fehler"], "answer": 0}
+ ]}
+}

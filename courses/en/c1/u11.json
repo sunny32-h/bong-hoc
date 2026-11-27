@@ -1,0 +1,970 @@
+{
+ "id": "en-c1-u11",
+ "course": "en",
+ "level": "C1",
+ "order": 11,
+ "title": "Academic skills",
+ "title_vi": "Kỹ năng học thuật",
+ "can_do_vi": [
+  "Tôi diễn đạt lại và tóm tắt văn bản bằng lời của mình.",
+  "Tôi dùng từ nối diễn ngôn để tổ chức bài viết học thuật (in other words, broadly speaking, as far as … is concerned).",
+  "Tôi trích dẫn nguồn đúng cách và tránh đạo văn."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u11-v01",
+   "lemma": "revise",
+   "pos": "verb",
+   "s3": "revises",
+   "past": "revised",
+   "meaning_vi": "chỉnh sửa, ôn lại",
+   "examples": [
+    {
+     "en": "Revise your essay before you submit it.",
+     "vi": "Hãy chỉnh sửa bài luận trước khi nộp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈvaɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v02",
+   "lemma": "summarize",
+   "pos": "verb",
+   "s3": "summarizes",
+   "past": "summarized",
+   "meaning_vi": "tóm tắt",
+   "examples": [
+    {
+     "en": "Summarize the article in about fifty words.",
+     "vi": "Tóm tắt bài báo trong khoảng năm mươi từ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌməˌraɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v03",
+   "lemma": "cite",
+   "pos": "verb",
+   "s3": "cites",
+   "past": "cited",
+   "meaning_vi": "trích dẫn, dẫn nguồn",
+   "examples": [
+    {
+     "en": "Always cite the sources you use.",
+     "vi": "Luôn dẫn nguồn bạn sử dụng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/saɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v04",
+   "lemma": "outline",
+   "pos": "verb",
+   "s3": "outlines",
+   "past": "outlined",
+   "meaning_vi": "phác thảo, trình bày khái quát",
+   "examples": [
+    {
+     "en": "The introduction outlines the structure of the essay.",
+     "vi": "Phần mở đầu trình bày khái quát cấu trúc bài luận."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈaʊtlaɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v05",
+   "lemma": "evaluate",
+   "pos": "verb",
+   "s3": "evaluates",
+   "past": "evaluated",
+   "meaning_vi": "đánh giá",
+   "examples": [
+    {
+     "en": "A good essay evaluates ideas from several sources.",
+     "vi": "Bài luận tốt đánh giá ý từ nhiều nguồn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪˈvæljuˌeɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v06",
+   "lemma": "plagiarism",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "đạo văn",
+   "examples": [
+    {
+     "en": "Copying without citing is plagiarism.",
+     "vi": "Chép mà không dẫn nguồn là đạo văn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈpleɪdʒərɪzəm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v07",
+   "lemma": "abstract",
+   "pos": "noun",
+   "article": "an",
+   "plural": "abstracts",
+   "plural_sound": "s",
+   "meaning_vi": "bản tóm tắt (bài nghiên cứu)",
+   "examples": [
+    {
+     "en": "Read the abstract first to see if the article is relevant.",
+     "vi": "Đọc bản tóm tắt trước để xem bài có liên quan không."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈæbˌstrækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v08",
+   "lemma": "citation",
+   "pos": "noun",
+   "article": "a",
+   "plural": "citations",
+   "plural_sound": "z",
+   "meaning_vi": "trích dẫn (ghi nguồn)",
+   "examples": [
+    {
+     "en": "Each citation must include the author and the year.",
+     "vi": "Mỗi trích dẫn phải có tác giả và năm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌsaɪˈteɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v09",
+   "lemma": "bibliography",
+   "pos": "noun",
+   "article": "a",
+   "plural": "bibliographies",
+   "plural_sound": "z",
+   "meaning_vi": "danh mục tài liệu tham khảo",
+   "examples": [
+    {
+     "en": "List all your sources in the bibliography.",
+     "vi": "Liệt kê mọi nguồn trong danh mục tài liệu tham khảo."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪbliˈɒɡrəfi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v10",
+   "lemma": "paragraph",
+   "pos": "noun",
+   "article": "a",
+   "plural": "paragraphs",
+   "plural_sound": "s",
+   "meaning_vi": "đoạn văn",
+   "examples": [
+    {
+     "en": "Each paragraph should focus on one main idea.",
+     "vi": "Mỗi đoạn nên tập trung vào một ý chính."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈpærəɡræf/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v11",
+   "lemma": "coherent",
+   "pos": "adj",
+   "meaning_vi": "mạch lạc",
+   "examples": [
+    {
+     "en": "Her argument is clear and coherent.",
+     "vi": "Lập luận của cô ấy rõ ràng và mạch lạc."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/koʊˈhɛrənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v12",
+   "lemma": "concise",
+   "pos": "adj",
+   "meaning_vi": "súc tích",
+   "examples": [
+    {
+     "en": "A summary should be concise.",
+     "vi": "Bản tóm tắt nên súc tích."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kənˈsaɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v13",
+   "lemma": "relevant",
+   "pos": "adj",
+   "meaning_vi": "liên quan, phù hợp",
+   "examples": [
+    {
+     "en": "Only include information that is relevant to the question.",
+     "vi": "Chỉ đưa thông tin liên quan đến câu hỏi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈrɛləvənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v14",
+   "lemma": "objective",
+   "pos": "adj",
+   "meaning_vi": "khách quan",
+   "examples": [
+    {
+     "en": "Academic writing should be objective.",
+     "vi": "Văn học thuật nên khách quan."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əbˈdʒɛktɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v15",
+   "lemma": "subsequently",
+   "pos": "adv",
+   "meaning_vi": "sau đó",
+   "examples": [
+    {
+     "en": "The study was published in 2019 and subsequently criticized.",
+     "vi": "Nghiên cứu được công bố năm 2019 và sau đó bị chỉ trích."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌbsɪkwəntli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u11-v16",
+   "lemma": "essentially",
+   "pos": "adv",
+   "meaning_vi": "về cơ bản",
+   "examples": [
+    {
+     "en": "Essentially, the author argues that tourism needs limits.",
+     "vi": "Về cơ bản, tác giả cho rằng du lịch cần giới hạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪˈsɛnʃəli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can paraphrase and summarize texts in my own words.",
+  "I can use discourse markers to organize academic writing (in other words, broadly speaking, as far as … is concerned).",
+  "I can cite sources correctly and avoid plagiarism."
+ ],
+ "grammar": {
+  "id": "en-g-paraphrase-discourse",
+  "title": "Paraphrasing, summarizing and discourse markers",
+  "title_vi": "Diễn đạt lại, tóm tắt và từ nối diễn ngôn",
+  "explain": [
+   "Paraphrasing means expressing the same idea in different words. Change the vocabulary (synonyms), the grammar (active ↔ passive, verb ↔ noun) and the sentence order, but keep the meaning.",
+   "Example: Original: Tourism has increased rapidly in the region. Paraphrase: There has been a rapid rise in the number of visitors to the area.",
+   "Summarizing means keeping only the main ideas: leave out examples, numbers and details, and use your own words.",
+   "Discourse markers guide the reader: to rephrase (in other words, that is to say, to put it another way), to generalize (broadly speaking, on the whole, by and large), to focus (as far as … is concerned, with regard to, in terms of), to conclude (in short, in brief, all in all).",
+   "Reporting sources: According to Nguyen (2021), … / Nguyen (2021) argues that … / As Nguyen points out, … Always cite a source even when you paraphrase it.",
+   "Plagiarism includes copying sentences without quotation marks, and paraphrasing ideas without saying where they come from."
+  ],
+  "explain_vi": [
+   "Diễn đạt lại (paraphrase) là nói cùng một ý bằng từ khác. Đổi từ vựng (từ đồng nghĩa), ngữ pháp (chủ động ↔ bị động, động từ ↔ danh từ) và trật tự câu, nhưng giữ nguyên nghĩa.",
+   "Ví dụ: Gốc: Tourism has increased rapidly in the region. Diễn đạt lại: There has been a rapid rise in the number of visitors to the area.",
+   "Tóm tắt là chỉ giữ ý chính: bỏ ví dụ, con số, chi tiết, và dùng lời của mình.",
+   "Từ nối diễn ngôn dẫn đường cho người đọc: nói lại (in other words, that is to say, to put it another way), khái quát (broadly speaking, on the whole, by and large), tập trung (as far as … is concerned, with regard to, in terms of), kết luận (in short, in brief, all in all).",
+   "Dẫn nguồn: According to Nguyen (2021), … / Nguyen (2021) argues that … / As Nguyen points out, … Luôn dẫn nguồn kể cả khi đã diễn đạt lại.",
+   "Đạo văn gồm chép câu không để trong ngoặc kép, và diễn đạt lại ý mà không nói ý đó từ đâu."
+  ],
+  "table": {
+   "head": [
+    "technique",
+    "original",
+    "paraphrase"
+   ],
+   "rows": [
+    [
+     "synonyms",
+     "The city is very crowded.",
+     "The town is extremely busy."
+    ],
+    [
+     "verb → noun",
+     "Prices increased sharply.",
+     "There was a sharp increase in prices."
+    ],
+    [
+     "active → passive",
+     "Researchers conducted a survey.",
+     "A survey was conducted."
+    ],
+    [
+     "change order",
+     "Because it rained, the tour was cancelled.",
+     "The tour was cancelled due to rain."
+    ]
+   ]
+  },
+  "compare_vi": "Người Việt học thuật hay \"chép lại cho chắc\". Ở các trường nói tiếng Anh, chép mà không dẫn nguồn là đạo văn và bị xử lý nặng. Lỗi hay gặp: chỉ đổi một hai từ (vẫn bị coi là chép), quên dẫn nguồn khi đã diễn đạt lại, và dùng \"in other words\" khi thật ra đưa ý mới.",
+  "correct": [
+   "In other words, the policy has not worked.",
+   "Broadly speaking, most visitors were satisfied.",
+   "As far as transport is concerned, the train is the best option.",
+   "According to Nguyen (2021), tourism has doubled in the region."
+  ],
+  "wrong": [
+   {
+    "text": "Original: \"Tourism has increased rapidly.\" → Tourism has increased very rapidly.",
+    "fix": "There has been a rapid rise in visitor numbers.",
+    "why_vi": "Chỉ thêm một từ chưa phải diễn đạt lại."
+   },
+   {
+    "text": "In other words, the hotel also has a pool. (new idea)",
+    "fix": "In addition, the hotel has a pool.",
+    "why_vi": "in other words là nói lại, không thêm ý mới."
+   },
+   {
+    "text": "As far as transport, the train is best.",
+    "fix": "As far as transport is concerned, the train is best.",
+    "why_vi": "Cụm đầy đủ: as far as … is concerned."
+   },
+   {
+    "text": "Nguyen argues that tourism doubled. (no year, no citation)",
+    "fix": "Nguyen (2021) argues that tourism doubled.",
+    "why_vi": "Dẫn nguồn có năm."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hội thảo viết học thuật",
+  "lines": [
+   {
+    "speaker": "Tutor",
+    "text": "Today we'll look at paraphrasing. In other words, how to express someone else's idea in your own words.",
+    "vi": "Hôm nay ta học diễn đạt lại. Nói cách khác, cách diễn đạt ý của người khác bằng lời của mình."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Changing one or two words isn't enough. You need to change the vocabulary, the grammar and the structure.",
+    "vi": "Đổi một hai từ là chưa đủ. Phải đổi từ vựng, ngữ pháp và cấu trúc."
+   },
+   {
+    "speaker": "Student",
+    "text": "Do we still need to cite the source if we paraphrase?",
+    "vi": "Nếu diễn đạt lại thì có cần dẫn nguồn không ạ?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Absolutely. The idea isn't yours, so you must cite it. Otherwise, it counts as plagiarism.",
+    "vi": "Chắc chắn. Ý đó không phải của em, nên phải dẫn nguồn. Nếu không thì bị tính là đạo văn."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "And when you summarize, be concise: keep the main ideas and leave out examples and numbers.",
+    "vi": "Và khi tóm tắt, hãy súc tích: giữ ý chính, bỏ ví dụ và con số."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is not enough when paraphrasing?",
+    "options": [
+     "changing one or two words",
+     "changing the structure",
+     "using synonyms"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Do you need to cite a source when paraphrasing?",
+    "options": [
+     "Yes, always.",
+     "No, never.",
+     "Only for numbers."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should a summary leave out?",
+    "options": [
+     "examples and numbers",
+     "the main ideas",
+     "the conclusion"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài đọc và bản tóm tắt mẫu",
+  "text": "Original text (example):\nOver the past decade, a growing number of travelers have chosen to stay in homestays rather than hotels. Surveys suggest that many of them are motivated by a desire for authentic contact with local people, while others are attracted by lower prices. However, some homestays have subsequently expanded so much that they now resemble small hotels, which, according to critics, undermines the very authenticity that attracted guests in the first place.\n\nModel summary (about 40 words):\nThe text explains that homestays have become more popular, essentially because travelers want genuine local contact and cheaper accommodation. It adds, however, that some have grown into hotel-like businesses, which critics believe reduces their authenticity.",
+  "vi": "Văn bản gốc (ví dụ):\nTrong mười năm qua, ngày càng nhiều du khách chọn ở homestay thay vì khách sạn. Các khảo sát cho thấy nhiều người muốn tiếp xúc thật sự với người địa phương, số khác bị hút bởi giá rẻ. Tuy nhiên, một số homestay sau đó mở rộng đến mức giống khách sạn nhỏ, điều mà theo giới phê bình làm mất đi chính sự chân thực đã thu hút khách ngay từ đầu.\n\nBản tóm tắt mẫu (khoảng 40 từ):\nBài viết giải thích rằng homestay ngày càng được ưa chuộng, về cơ bản vì du khách muốn tiếp xúc thật với người địa phương và chỗ ở rẻ hơn. Bài cũng nói thêm rằng một số đã phát triển thành mô hình giống khách sạn, điều mà giới phê bình cho là làm giảm tính chân thực.",
+  "questions": [
+   {
+    "q_vi": "Why do travelers choose homestays, according to the text?",
+    "options": [
+     "authentic contact and lower prices",
+     "better swimming pools",
+     "more privacy"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do critics say about some homestays?",
+    "options": [
+     "They have become too much like hotels.",
+     "They are too cheap.",
+     "They are too far away."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What does the summary leave out?",
+    "options": [
+     "the time detail \"over the past decade\"",
+     "the main reasons",
+     "the criticism"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "In other words, the policy has not worked.",
+    "vi": "Nói cách khác, chính sách chưa hiệu quả."
+   },
+   {
+    "text": "Broadly speaking, most visitors were satisfied.",
+    "vi": "Nói chung, phần lớn khách hài lòng."
+   },
+   {
+    "text": "As far as transport is concerned, the train is the best option.",
+    "vi": "Về giao thông, tàu là lựa chọn tốt nhất."
+   },
+   {
+    "text": "Always cite the sources you use.",
+    "vi": "Luôn dẫn nguồn bạn dùng."
+   },
+   {
+    "text": "A summary should be concise.",
+    "vi": "Bản tóm tắt nên súc tích."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Summarize the text in fifty words.",
+    "vi": "Tóm tắt bài trong năm mươi từ."
+   },
+   {
+    "answer": "Each paragraph has one main idea.",
+    "vi": "Mỗi đoạn có một ý chính."
+   },
+   {
+    "answer": "Copying without citing is plagiarism.",
+    "vi": "Chép không dẫn nguồn là đạo văn."
+   },
+   {
+    "answer": "Her argument is very coherent.",
+    "vi": "Lập luận của cô ấy rất mạch lạc."
+   },
+   {
+    "answer": "Essentially, the plan failed.",
+    "vi": "Về cơ bản, kế hoạch đã thất bại."
+   }
+  ],
+  "gap": [
+   {
+    "text": "The museum was closed. In other ___, we wasted our morning.",
+    "vi": "Bảo tàng đóng cửa. Nói cách khác, chúng tôi phí cả buổi sáng.",
+    "options": [
+     "words",
+     "terms",
+     "short"
+    ],
+    "answer": "words",
+    "hint_vi": "in other words"
+   },
+   {
+    "text": "As far as cost is ___, the bus is cheaper.",
+    "vi": "Về chi phí, xe buýt rẻ hơn.",
+    "options": [
+     "concerned",
+     "regarded",
+     "considered"
+    ],
+    "answer": "concerned",
+    "hint_vi": "as far as … is concerned"
+   },
+   {
+    "text": "___ speaking, young travelers prefer hostels.",
+    "vi": "Nói chung, du khách trẻ thích hostel hơn.",
+    "options": [
+     "Broadly",
+     "Widely",
+     "Largely"
+    ],
+    "answer": "Broadly",
+    "hint_vi": "broadly speaking"
+   },
+   {
+    "text": "Prices rose sharply. → There was a sharp ___ in prices.",
+    "vi": "Giá tăng mạnh.",
+    "options": [
+     "increase",
+     "increased",
+     "increasing"
+    ],
+    "answer": "increase",
+    "hint_vi": "động từ → danh từ"
+   },
+   {
+    "text": "Always ___ the sources you use.",
+    "vi": "Luôn dẫn nguồn bạn dùng.",
+    "options": [
+     "cite",
+     "outline",
+     "summarize"
+    ],
+    "answer": "cite",
+    "hint_vi": "dẫn nguồn → cite"
+   },
+   {
+    "text": "Read the ___ first to see if the article is relevant.",
+    "vi": "Đọc bản tóm tắt trước.",
+    "options": [
+     "abstract",
+     "bibliography",
+     "citation"
+    ],
+    "answer": "abstract",
+    "hint_vi": "bản tóm tắt bài nghiên cứu → abstract"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "In other words, it failed.",
+    "vi": "Nói cách khác, nó đã thất bại."
+   },
+   {
+    "text": "A summary should be concise.",
+    "vi": "Bản tóm tắt nên súc tích."
+   },
+   {
+    "text": "Always cite your sources.",
+    "vi": "Luôn dẫn nguồn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi giảng viên về bài luận",
+   "scene_vi": "Mày nhờ cô Hill xem đoạn văn trong bài luận.",
+   "turns": [
+    {
+     "speaker": "Ms. Hill",
+     "text": "This sentence is almost the same as the original article. What's the problem?",
+     "vi": "Câu này gần như giống hệt bài báo gốc. Vấn đề là gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I only changed a few words, so it's too close to the original. I should paraphrase it properly and cite the author.",
+       "ok": true,
+       "why_vi": "Nhận ra vấn đề và cách sửa đúng."
+      },
+      {
+       "text": "It's fine because I changed one word.",
+       "ok": false,
+       "why_vi": "Đổi một từ vẫn bị coi là chép."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Hill",
+     "text": "Right. How would you introduce the author's idea?",
+     "vi": "Đúng. Em sẽ giới thiệu ý tác giả thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "According to Tran (2022), homestays have become more popular among young travelers.",
+       "ok": true,
+       "why_vi": "Dẫn nguồn có tác giả và năm."
+      },
+      {
+       "text": "Homestays have become more popular, everybody knows it.",
+       "ok": false,
+       "why_vi": "Không dẫn nguồn, không khách quan."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Hill",
+     "text": "And your conclusion is a bit long.",
+     "vi": "Và phần kết hơi dài."
+    },
+    {
+     "choose": [
+      {
+       "text": "In short, I'll keep only the main point and leave out the examples.",
+       "ok": true,
+       "why_vi": "Súc tích: giữ ý chính."
+      },
+      {
+       "text": "In other words, I'll add more examples.",
+       "ok": false,
+       "why_vi": "Ngược với lời góp ý; in other words dùng sai."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "As",
+     "far",
+     "as",
+     "cost",
+     "is",
+     "regarded,",
+     "the",
+     "bus",
+     "is",
+     "best."
+    ],
+    "wrong": 5,
+    "fix": "concerned,",
+    "why_vi": "as far as … is concerned."
+   },
+   {
+    "words": [
+     "Widely",
+     "speaking,",
+     "most",
+     "guests",
+     "were",
+     "happy."
+    ],
+    "wrong": 0,
+    "fix": "Broadly",
+    "why_vi": "Broadly speaking."
+   },
+   {
+    "words": [
+     "Copying",
+     "without",
+     "citing",
+     "is",
+     "paraphrase."
+    ],
+    "wrong": 4,
+    "fix": "plagiarism.",
+    "why_vi": "Chép không dẫn nguồn → đạo văn."
+   },
+   {
+    "words": [
+     "A",
+     "summary",
+     "should",
+     "be",
+     "coherent",
+     "and",
+     "long."
+    ],
+    "wrong": 6,
+    "fix": "concise.",
+    "why_vi": "Tóm tắt phải súc tích."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "abstract",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "objective summary",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "coherent paragraph",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "useful citation",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   },
+   {
+    "word": "essay outline",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "relevant source",
+    "answer": "a",
+    "why_vi": "/r/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Best paraphrase of \"The number of tourists grew quickly.\"",
+    "options": [
+     "There was a rapid increase in visitor numbers.",
+     "The number of tourists grew very quickly.",
+     "Tourists grew quickly."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Marker for rephrasing:",
+    "options": [
+     "In other words",
+     "In addition",
+     "However"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Marker for generalizing:",
+    "options": [
+     "Broadly speaking",
+     "For instance",
+     "Therefore"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct phrase:",
+    "options": [
+     "As far as safety is concerned, …",
+     "As far as safety, …",
+     "As far safety is concerned, …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "A summary should usually leave out:",
+    "options": [
+     "examples and small details",
+     "the main ideas",
+     "the topic"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"plagiarism\" nghĩa là gì?",
+    "options": [
+     "đạo văn",
+     "trích dẫn",
+     "tóm tắt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"concise\" nghĩa là gì?",
+    "options": [
+     "súc tích",
+     "mạch lạc",
+     "khách quan"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"đoạn văn\"",
+    "answer": [
+     "paragraph",
+     "a paragraph"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"tóm tắt\" (động từ, kiểu Mỹ)",
+    "answer": [
+     "summarize",
+     "summarise"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Changing one or two words isn't enough.",
+    "q_vi": "Điều gì chưa đủ?",
+    "options": [
+     "đổi một hai từ",
+     "đổi cấu trúc",
+     "dẫn nguồn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The idea isn't yours, so you must cite it.",
+    "q_vi": "Vì sao phải dẫn nguồn?",
+    "options": [
+     "ý đó không phải của mình",
+     "để bài dài hơn",
+     "không cần"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Model summary: The text explains that homestays have become more popular, essentially because travelers want genuine local contact and cheaper accommodation.",
+    "q_vi": "Does the summary use the same words as the original?",
+    "options": [
+     "No, mostly its own words.",
+     "Yes, exactly the same."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

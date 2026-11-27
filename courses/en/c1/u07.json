@@ -1,0 +1,976 @@
+{
+ "id": "en-c1-u07",
+ "course": "en",
+ "level": "C1",
+ "order": 7,
+ "title": "Business",
+ "title_vi": "Kinh doanh",
+ "can_do_vi": [
+  "Tôi hiểu được báo cáo kinh doanh, hợp đồng và thông báo trang trọng.",
+  "Tôi dùng được cấu trúc bị động vô nhân xưng và nâng cao (be deemed, be held responsible, is to be, it has been decided that).",
+  "Tôi tham gia được cuộc họp về ngân sách, hợp đồng và trách nhiệm."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u07-v01",
+   "lemma": "deem",
+   "pos": "verb",
+   "s3": "deems",
+   "past": "deemed",
+   "meaning_vi": "coi là, xem là (trang trọng)",
+   "examples": [
+    {
+     "en": "The project was deemed too risky.",
+     "vi": "Dự án bị coi là quá rủi ro."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dim/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v02",
+   "lemma": "negotiate",
+   "pos": "verb",
+   "s3": "negotiates",
+   "past": "negotiated",
+   "meaning_vi": "đàm phán",
+   "examples": [
+    {
+     "en": "We negotiated a better price with the hotel.",
+     "vi": "Chúng tôi đã đàm phán được giá tốt hơn với khách sạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/nəˈɡoʊʃieɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v03",
+   "lemma": "implement",
+   "pos": "verb",
+   "s3": "implements",
+   "past": "implemented",
+   "meaning_vi": "thực thi, triển khai",
+   "examples": [
+    {
+     "en": "The new booking system will be implemented in May.",
+     "vi": "Hệ thống đặt chỗ mới sẽ được triển khai vào tháng Năm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɪmpləmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v04",
+   "lemma": "allocate",
+   "pos": "verb",
+   "s3": "allocates",
+   "past": "allocated",
+   "meaning_vi": "phân bổ",
+   "examples": [
+    {
+     "en": "Part of the budget has been allocated to staff training.",
+     "vi": "Một phần ngân sách đã được phân bổ cho đào tạo nhân viên."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈæləˌkeɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v05",
+   "lemma": "outsource",
+   "pos": "verb",
+   "s3": "outsources",
+   "past": "outsourced",
+   "meaning_vi": "thuê ngoài",
+   "examples": [
+    {
+     "en": "The company outsources its cleaning services.",
+     "vi": "Công ty thuê ngoài dịch vụ vệ sinh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈaʊtˌsors/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v06",
+   "lemma": "liable",
+   "pos": "adj",
+   "meaning_vi": "chịu trách nhiệm pháp lý",
+   "examples": [
+    {
+     "en": "The agency is not liable for lost luggage.",
+     "vi": "Công ty không chịu trách nhiệm về hành lý thất lạc."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlaɪəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v07",
+   "lemma": "profitable",
+   "pos": "adj",
+   "meaning_vi": "có lãi",
+   "examples": [
+    {
+     "en": "The new route has proved very profitable.",
+     "vi": "Tuyến mới tỏ ra rất có lãi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈprɑfɪtəbl̩/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v08",
+   "lemma": "viable",
+   "pos": "adj",
+   "meaning_vi": "khả thi, có thể tồn tại",
+   "examples": [
+    {
+     "en": "Without more customers, the business is not viable.",
+     "vi": "Không có thêm khách, doanh nghiệp không trụ được."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvaɪəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v09",
+   "lemma": "compliance",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự tuân thủ",
+   "examples": [
+    {
+     "en": "All partners are expected to ensure compliance with safety rules.",
+     "vi": "Mọi đối tác phải đảm bảo tuân thủ quy định an toàn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəmˈplaɪəns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v10",
+   "lemma": "revenue",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "doanh thu",
+   "examples": [
+    {
+     "en": "Tourism generates most of the island's revenue.",
+     "vi": "Du lịch tạo ra phần lớn doanh thu của hòn đảo."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈrɛvənˌju/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v11",
+   "lemma": "stakeholder",
+   "pos": "noun",
+   "article": "a",
+   "plural": "stakeholders",
+   "plural_sound": "z",
+   "meaning_vi": "bên liên quan",
+   "examples": [
+    {
+     "en": "All stakeholders were consulted before the decision.",
+     "vi": "Mọi bên liên quan đều được hỏi ý kiến trước khi quyết định."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsteɪkˌhoʊldɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v12",
+   "lemma": "merger",
+   "pos": "noun",
+   "article": "a",
+   "plural": "mergers",
+   "plural_sound": "z",
+   "meaning_vi": "vụ sáp nhập",
+   "examples": [
+    {
+     "en": "The merger of the two agencies was announced yesterday.",
+     "vi": "Vụ sáp nhập hai công ty được công bố hôm qua."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmɝdʒɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v13",
+   "lemma": "investment",
+   "pos": "noun",
+   "article": "an",
+   "plural": "investments",
+   "plural_sound": "s",
+   "meaning_vi": "khoản đầu tư",
+   "examples": [
+    {
+     "en": "The hotel needs a large investment to modernize.",
+     "vi": "Khách sạn cần khoản đầu tư lớn để hiện đại hóa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈvɛstmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v14",
+   "lemma": "audit",
+   "pos": "noun",
+   "article": "an",
+   "plural": "audits",
+   "plural_sound": "s",
+   "meaning_vi": "cuộc kiểm toán",
+   "examples": [
+    {
+     "en": "An audit revealed several errors in the accounts.",
+     "vi": "Cuộc kiểm toán phát hiện vài sai sót trong sổ sách."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɔdɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v15",
+   "lemma": "expenditure",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "chi tiêu",
+   "examples": [
+    {
+     "en": "Expenditure on marketing has doubled.",
+     "vi": "Chi tiêu cho tiếp thị đã tăng gấp đôi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪkˈspɛndɪtʃɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u07-v16",
+   "lemma": "contract",
+   "pos": "noun",
+   "article": "a",
+   "plural": "contracts",
+   "plural_sound": "s",
+   "meaning_vi": "hợp đồng",
+   "examples": [
+    {
+     "en": "The contract is to be signed by both parties.",
+     "vi": "Hợp đồng phải được hai bên ký."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɑntrækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can understand business reports, contracts and formal announcements.",
+  "I can use impersonal and advanced passive structures (be deemed, be held responsible, is to be, it has been decided that).",
+  "I can take part in a meeting about budgets, contracts and responsibilities."
+ ],
+ "grammar": {
+  "id": "en-g-impersonal-passives",
+  "title": "Impersonal and advanced passives",
+  "title_vi": "Bị động vô nhân xưng và nâng cao",
+  "explain": [
+   "Business and legal English often hides the person who acts, making statements sound objective and official.",
+   "be deemed / be considered / be regarded as + adjective or noun: The proposal was deemed unrealistic. She is regarded as an expert.",
+   "be held responsible / liable (for): The supplier will be held responsible for any delays.",
+   "be + to-infinitive for official plans and instructions: The contract is to be signed on Friday. All staff are to attend the meeting. Negative: Guests are not to enter the kitchen.",
+   "It has been decided / agreed / announced that …: It has been decided that the office will close at 4 p.m.",
+   "be required / expected / obliged to + verb: Partners are required to submit invoices monthly.",
+   "Passive with modal and perfect: The budget should have been approved last week. The decision cannot be reversed."
+  ],
+  "explain_vi": [
+   "Tiếng Anh kinh doanh và pháp lý thường giấu người hành động, khiến câu nghe khách quan và chính thức.",
+   "be deemed / be considered / be regarded as + tính từ / danh từ: The proposal was deemed unrealistic (đề xuất bị coi là phi thực tế).",
+   "be held responsible / liable (for): The supplier will be held responsible for any delays (nhà cung cấp sẽ chịu trách nhiệm về mọi chậm trễ).",
+   "be + to-V cho kế hoạch, chỉ thị chính thức: The contract is to be signed on Friday. All staff are to attend. Phủ định: Guests are not to enter the kitchen.",
+   "It has been decided / agreed / announced that …",
+   "be required / expected / obliged to + V: Partners are required to submit invoices monthly.",
+   "Bị động với modal và hoàn thành: The budget should have been approved last week. The decision cannot be reversed."
+  ],
+  "table": {
+   "head": [
+    "active",
+    "impersonal / passive"
+   ],
+   "rows": [
+    [
+     "The board thinks the plan is too risky.",
+     "The plan is deemed too risky."
+    ],
+    [
+     "We will blame the supplier for delays.",
+     "The supplier will be held responsible for delays."
+    ],
+    [
+     "Both parties must sign the contract.",
+     "The contract is to be signed by both parties."
+    ],
+    [
+     "We have decided to close early.",
+     "It has been decided that the office will close early."
+    ],
+    [
+     "We require partners to send invoices.",
+     "Partners are required to send invoices."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hợp đồng: \"bị coi là\", \"chịu trách nhiệm\", \"phải được ký\", \"đã quyết định rằng\". Lỗi hay gặp: \"was deemed as risky\" (deem không cần as; regard thì cần as), \"is to signed\" (đúng: is to be signed), \"held responsible of\" (đúng: for), và dùng giọng này trong email thân mật.",
+  "correct": [
+   "The project was deemed too risky.",
+   "The supplier will be held responsible for any delays.",
+   "The contract is to be signed on Friday.",
+   "It has been decided that the office will close early."
+  ],
+  "wrong": [
+   {
+    "text": "The plan was deemed as unrealistic.",
+    "fix": "The plan was deemed unrealistic.",
+    "why_vi": "deem không dùng as (regard as thì có)."
+   },
+   {
+    "text": "The contract is to signed tomorrow.",
+    "fix": "The contract is to be signed tomorrow.",
+    "why_vi": "is to be + V3."
+   },
+   {
+    "text": "He was held responsible of the loss.",
+    "fix": "He was held responsible for the loss.",
+    "why_vi": "responsible for."
+   },
+   {
+    "text": "It has decided that we close early.",
+    "fix": "It has been decided that we will close early.",
+    "why_vi": "Bị động: has been decided."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Họp ban giám đốc công ty du lịch",
+  "lines": [
+   {
+    "speaker": "Chair",
+    "text": "Let's move on to the merger. It has been agreed that the two agencies will combine their booking systems.",
+    "vi": "Chuyển sang vụ sáp nhập. Đã thống nhất rằng hai công ty sẽ gộp hệ thống đặt chỗ."
+   },
+   {
+    "speaker": "Finance",
+    "text": "The new system is to be implemented by June. Part of the budget has already been allocated.",
+    "vi": "Hệ thống mới phải được triển khai trước tháng Sáu. Một phần ngân sách đã được phân bổ."
+   },
+   {
+    "speaker": "Chair",
+    "text": "What about the Da Nang office?",
+    "vi": "Còn văn phòng Đà Nẵng?"
+   },
+   {
+    "speaker": "Finance",
+    "text": "After the audit, it was deemed not profitable enough. Its services will be outsourced.",
+    "vi": "Sau kiểm toán, nó bị coi là không đủ lãi. Dịch vụ ở đó sẽ được thuê ngoài."
+   },
+   {
+    "speaker": "Chair",
+    "text": "Fine. And the IT supplier will be held responsible if the system isn't ready on time.",
+    "vi": "Được. Và nhà cung cấp IT sẽ chịu trách nhiệm nếu hệ thống không kịp tiến độ."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What has been agreed?",
+    "options": [
+     "The two agencies will combine their booking systems.",
+     "The agencies will close.",
+     "Prices will rise."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why will the Da Nang office's services be outsourced?",
+    "options": [
+     "It was deemed not profitable enough.",
+     "It was too small.",
+     "The staff left."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who will be held responsible if the system is late?",
+    "options": [
+     "the IT supplier",
+     "the finance team",
+     "the chair"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Trích hợp đồng hợp tác (văn bản ví dụ)",
+  "text": "Extract from a partnership agreement (example text)\n4.1 The hotel is to provide accommodation for all groups booked through the agency, subject to availability.\n4.2 Any booking cancelled less than fourteen days before arrival shall be deemed a late cancellation, and a fee of 30% is to be charged.\n4.3 The agency shall not be held liable for any damage caused by guests; however, it is required to inform the hotel of any special needs in advance.\n4.4 It has been agreed that both parties will review the prices annually. Any changes are to be confirmed in writing.\n4.5 Failure to comply with these terms may result in the contract being terminated by either party.",
+  "vi": "Trích thỏa thuận hợp tác (văn bản ví dụ)\n4.1 Khách sạn cung cấp chỗ ở cho mọi đoàn đặt qua công ty, tùy tình trạng phòng.\n4.2 Mọi đặt chỗ hủy dưới mười bốn ngày trước ngày đến sẽ được coi là hủy muộn, và bị thu phí 30%.\n4.3 Công ty không chịu trách nhiệm pháp lý về thiệt hại do khách gây ra; tuy nhiên, công ty bắt buộc báo trước cho khách sạn mọi nhu cầu đặc biệt.\n4.4 Hai bên thống nhất xem xét giá hằng năm. Mọi thay đổi phải được xác nhận bằng văn bản.\n4.5 Không tuân thủ các điều khoản này có thể dẫn đến việc một trong hai bên chấm dứt hợp đồng.",
+  "questions": [
+   {
+    "q_vi": "What counts as a late cancellation?",
+    "options": [
+     "less than fourteen days before arrival",
+     "less than one day before arrival",
+     "any cancellation"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is the agency required to do?",
+    "options": [
+     "inform the hotel of special needs in advance",
+     "pay for damage",
+     "review prices monthly"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How must price changes be confirmed?",
+    "options": [
+     "in writing",
+     "by phone",
+     "in person"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "The project was deemed too risky.",
+    "vi": "Dự án bị coi là quá rủi ro."
+   },
+   {
+    "text": "The contract is to be signed on Friday.",
+    "vi": "Hợp đồng sẽ được ký vào thứ Sáu."
+   },
+   {
+    "text": "The supplier will be held responsible for any delays.",
+    "vi": "Nhà cung cấp chịu trách nhiệm về mọi chậm trễ."
+   },
+   {
+    "text": "It has been decided that the office will close early.",
+    "vi": "Đã quyết định văn phòng sẽ đóng cửa sớm."
+   },
+   {
+    "text": "Partners are required to submit invoices monthly.",
+    "vi": "Đối tác bắt buộc gửi hóa đơn hằng tháng."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The plan was deemed unrealistic.",
+    "vi": "Kế hoạch bị coi là phi thực tế."
+   },
+   {
+    "answer": "All staff are to attend.",
+    "vi": "Mọi nhân viên phải tham dự."
+   },
+   {
+    "answer": "We negotiated a better price.",
+    "vi": "Chúng tôi đàm phán được giá tốt hơn."
+   },
+   {
+    "answer": "The route is very profitable.",
+    "vi": "Tuyến này rất có lãi."
+   },
+   {
+    "answer": "An audit revealed several errors.",
+    "vi": "Kiểm toán phát hiện vài sai sót."
+   }
+  ],
+  "gap": [
+   {
+    "text": "The proposal was ___ too expensive.",
+    "vi": "Đề xuất bị coi là quá đắt.",
+    "options": [
+     "deemed",
+     "deemed as",
+     "deeming"
+    ],
+    "answer": "deemed",
+    "hint_vi": "be deemed + tính từ"
+   },
+   {
+    "text": "The contract is to ___ signed tomorrow.",
+    "vi": "Hợp đồng sẽ được ký ngày mai.",
+    "options": [
+     "be",
+     "been",
+     "being"
+    ],
+    "answer": "be",
+    "hint_vi": "is to be + V3"
+   },
+   {
+    "text": "The driver was held responsible ___ the accident.",
+    "vi": "Tài xế bị quy trách nhiệm về tai nạn.",
+    "options": [
+     "for",
+     "of",
+     "to"
+    ],
+    "answer": "for",
+    "hint_vi": "responsible for"
+   },
+   {
+    "text": "It ___ been decided that prices will rise.",
+    "vi": "Đã quyết định rằng giá sẽ tăng.",
+    "options": [
+     "has",
+     "is",
+     "have"
+    ],
+    "answer": "has",
+    "hint_vi": "It has been decided that"
+   },
+   {
+    "text": "Part of the budget has been ___ to training.",
+    "vi": "Một phần ngân sách đã được phân bổ cho đào tạo.",
+    "options": [
+     "allocated",
+     "outsourced",
+     "negotiated"
+    ],
+    "answer": "allocated",
+    "hint_vi": "phân bổ → allocate"
+   },
+   {
+    "text": "The agency is not ___ for lost luggage.",
+    "vi": "Công ty không chịu trách nhiệm về hành lý thất lạc.",
+    "options": [
+     "liable",
+     "viable",
+     "profitable"
+    ],
+    "answer": "liable",
+    "hint_vi": "chịu trách nhiệm pháp lý → liable"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "The plan was deemed too risky.",
+    "vi": "Kế hoạch bị coi là quá rủi ro."
+   },
+   {
+    "text": "The contract is to be signed.",
+    "vi": "Hợp đồng sẽ được ký."
+   },
+   {
+    "text": "The business is not viable.",
+    "vi": "Doanh nghiệp không trụ được."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Đàm phán hợp đồng với khách sạn",
+   "scene_vi": "Ông Hart (giám đốc khách sạn) bàn điều khoản; mày đại diện công ty lữ hành.",
+   "turns": [
+    {
+     "speaker": "Mr. Hart",
+     "text": "Who pays if a guest damages the room?",
+     "vi": "Nếu khách làm hỏng phòng thì ai trả?"
+    },
+    {
+     "choose": [
+      {
+       "text": "As agreed, the agency is not to be held liable for damage caused by guests.",
+       "ok": true,
+       "why_vi": "is not to be held liable: trang trọng, đúng cấu trúc."
+      },
+      {
+       "text": "As agreed, the agency is not to held liable for damage.",
+       "ok": false,
+       "why_vi": "Thiếu be: is not to be held."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hart",
+     "text": "And late cancellations?",
+     "vi": "Còn hủy muộn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Any cancellation within fourteen days will be deemed a late cancellation.",
+       "ok": true,
+       "why_vi": "be deemed + danh từ."
+      },
+      {
+       "text": "Any cancellation within fourteen days will be deemed as a late cancellation.",
+       "ok": false,
+       "why_vi": "deem không cần as."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hart",
+     "text": "Fine. When do we sign?",
+     "vi": "Được. Khi nào ký?"
+    },
+    {
+     "choose": [
+      {
+       "text": "The contract is to be signed by both parties at our meeting on Friday.",
+       "ok": true,
+       "why_vi": "is to be + V3 cho kế hoạch chính thức."
+      },
+      {
+       "text": "The contract is signing by both parties on Friday.",
+       "ok": false,
+       "why_vi": "Sai dạng bị động."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "The",
+     "plan",
+     "was",
+     "deemed",
+     "as",
+     "unrealistic."
+    ],
+    "wrong": 4,
+    "fix": "–",
+    "why_vi": "Bỏ as (gõ –)."
+   },
+   {
+    "words": [
+     "The",
+     "contract",
+     "is",
+     "to",
+     "been",
+     "signed",
+     "on",
+     "Friday."
+    ],
+    "wrong": 4,
+    "fix": "be",
+    "why_vi": "is to be + V3."
+   },
+   {
+    "words": [
+     "He",
+     "was",
+     "held",
+     "responsible",
+     "of",
+     "the",
+     "loss."
+    ],
+    "wrong": 4,
+    "fix": "for",
+    "why_vi": "responsible for."
+   },
+   {
+    "words": [
+     "Without",
+     "customers,",
+     "the",
+     "business",
+     "is",
+     "not",
+     "liable."
+    ],
+    "wrong": 6,
+    "fix": "viable.",
+    "why_vi": "Không trụ được → viable."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "audit",
+    "answer": "an",
+    "why_vi": "/ɔ/ là nguyên âm"
+   },
+   {
+    "word": "investment",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "unprofitable route",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "hotel contract",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   },
+   {
+    "word": "one-year contract",
+    "answer": "a",
+    "why_vi": "one đọc /w/"
+   },
+   {
+    "word": "important stakeholder",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The report was ___ confidential.",
+    "options": [
+     "deemed",
+     "deemed as",
+     "regarded"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "All guests ___ to leave their rooms by noon.",
+    "options": [
+     "are",
+     "is being",
+     "will to"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "The company will be held responsible for the delay.",
+     "The company will be held responsible of the delay.",
+     "The company will hold responsible for the delay."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "It ___ that the meeting will be postponed.",
+    "options": [
+     "has been announced",
+     "has announced",
+     "is announcing"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The budget should ___ last week.",
+    "options": [
+     "have been approved",
+     "be approved",
+     "had approved"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"stakeholder\" nghĩa là gì?",
+    "options": [
+     "bên liên quan",
+     "kiểm toán viên",
+     "đối thủ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"outsource\" nghĩa là gì?",
+    "options": [
+     "thuê ngoài",
+     "phân bổ",
+     "đàm phán"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"hợp đồng\"",
+    "answer": [
+     "contract",
+     "a contract"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"vụ sáp nhập\"",
+    "answer": [
+     "merger",
+     "a merger"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The new system is to be implemented by June.",
+    "q_vi": "Hệ thống mới triển khai khi nào?",
+    "options": [
+     "trước tháng Sáu",
+     "tháng Một",
+     "năm sau"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "After the audit, it was deemed not profitable enough.",
+    "q_vi": "Văn phòng Đà Nẵng bị đánh giá thế nào?",
+    "options": [
+     "không đủ lãi",
+     "rất có lãi",
+     "quá đông"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Any changes are to be confirmed in writing.",
+    "q_vi": "Can price changes be agreed by phone only?",
+    "options": [
+     "No.",
+     "Yes."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

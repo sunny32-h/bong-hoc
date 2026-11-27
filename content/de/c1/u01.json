@@ -1,0 +1,155 @@
+{
+ "id": "de-c1-u01", "level": "C1", "order": 1,
+ "title": "Arbeitswelt im Wandel", "title_vi": "Thế giới việc làm thay đổi",
+ "can_do": ["Ich kann anspruchsvolle Texte über Veränderungen in der Arbeitswelt verstehen.", "Ich kann Funktionsverbgefüge mit passiver Bedeutung erkennen und verwenden (zur Diskussion stehen, Anwendung finden).", "Ich kann Sachverhalte im Nominalstil knapp und formell darstellen."],
+ "can_do_vi": ["Tôi hiểu được văn bản khó về những thay đổi trong thế giới việc làm.", "Tôi nhận ra và dùng được cụm danh từ + động từ mang nghĩa bị động (zur Diskussion stehen, Anwendung finden).", "Tôi trình bày sự việc ngắn gọn, trang trọng bằng lối danh từ hóa."],
+ "vocab": [
+  {"noun": "Fachkraft", "g": "f", "pl": "Fachkräfte", "vi": "lao động có chuyên môn", "ex": "In der Pflege fehlen viele Fachkräfte.", "exvi": "Ngành điều dưỡng thiếu nhiều lao động có chuyên môn.", "rule": "compound"},
+  {"noun": "Arbeitnehmer", "g": "m", "pl": "Arbeitnehmer", "vi": "người lao động", "ex": "Viele Arbeitnehmer wünschen sich flexiblere Arbeitszeiten.", "exvi": "Nhiều người lao động mong giờ làm linh hoạt hơn.", "rule": "compound"},
+  {"noun": "Teilzeit", "g": "f", "nopl": true, "vi": "bán thời gian", "ex": "Sie arbeitet in Teilzeit, um sich um ihre Kinder zu kümmern.", "exvi": "Cô ấy làm bán thời gian để chăm con.", "rule": "compound"},
+  {"noun": "Arbeitsmarkt", "g": "m", "pl": "Arbeitsmärkte", "vi": "thị trường lao động", "ex": "Der Arbeitsmarkt verändert sich durch die Digitalisierung schnell.", "exvi": "Thị trường lao động thay đổi nhanh do số hóa.", "rule": "compound"},
+  {"noun": "Arbeitszeit", "g": "f", "pl": "Arbeitszeiten", "vi": "thời gian làm việc", "ex": "Die Arbeitszeit soll auf vier Tage pro Woche verkürzt werden.", "exvi": "Thời gian làm việc dự định rút xuống bốn ngày mỗi tuần.", "rule": "compound"},
+  {"noun": "Arbeitslosigkeit", "g": "f", "nopl": true, "vi": "nạn thất nghiệp", "ex": "Die Arbeitslosigkeit ist im letzten Jahr gesunken.", "exvi": "Tỷ lệ thất nghiệp năm ngoái đã giảm.", "rule": "keit"},
+  {"noun": "Gewerkschaft", "g": "f", "pl": "Gewerkschaften", "vi": "công đoàn", "ex": "Die Gewerkschaft fordert höhere Löhne.", "exvi": "Công đoàn đòi tăng lương.", "rule": "schaft"},
+  {"noun": "Einkommen", "g": "n", "pl": "Einkommen", "vi": "thu nhập", "ex": "Ein sicheres Einkommen ist vielen wichtiger als ein hohes.", "exvi": "Với nhiều người, thu nhập ổn định quan trọng hơn thu nhập cao."},
+  {"noun": "Anforderung", "g": "f", "pl": "Anforderungen", "vi": "yêu cầu (công việc)", "ex": "Die Anforderungen an Berufseinsteiger steigen.", "exvi": "Yêu cầu đối với người mới đi làm ngày càng cao.", "rule": "ung"},
+  {"noun": "Anwendung", "g": "f", "pl": "Anwendungen", "vi": "sự áp dụng; ứng dụng", "ex": "Die neue Software findet bereits in vielen Hotels Anwendung.", "exvi": "Phần mềm mới đã được áp dụng ở nhiều khách sạn.", "rule": "ung"},
+  {"verb": "ersetzen", "p3": "ersetzt", "pf": "hat ersetzt", "vi": "thay thế", "ex": "Maschinen können nicht jeden Menschen ersetzen.", "exvi": "Máy móc không thể thay thế mọi con người."},
+  {"verb": "anpassen", "sep": true, "p3": "passt an", "pf": "hat angepasst", "vi": "điều chỉnh, thích nghi", "ex": "Wir müssen uns an neue Technologien anpassen.", "exvi": "Chúng ta phải thích nghi với công nghệ mới."},
+  {"verb": "fördern", "p3": "fördert", "pf": "hat gefördert", "vi": "hỗ trợ, thúc đẩy", "ex": "Der Staat fördert die Weiterbildung von Arbeitslosen.", "exvi": "Nhà nước hỗ trợ đào tạo cho người thất nghiệp."},
+  {"verb": "entlassen", "p3": "entlässt", "pf": "hat entlassen", "vi": "sa thải", "ex": "Das Unternehmen hat zweihundert Mitarbeiter entlassen.", "exvi": "Công ty đã sa thải hai trăm nhân viên."},
+  {"word": "flexibel", "pos": "adj", "vi": "linh hoạt", "ex": "Junge Arbeitnehmer wollen flexibel arbeiten.", "exvi": "Người lao động trẻ muốn làm việc linh hoạt."},
+  {"word": "unverzichtbar", "pos": "adj", "vi": "không thể thiếu", "ex": "Fremdsprachen sind im Tourismus unverzichtbar.", "exvi": "Ngoại ngữ không thể thiếu trong ngành du lịch."}
+ ],
+ "grammar": {
+  "id": "de-g-funktionsverbgefuege-passiv",
+  "title": "Funktionsverbgefüge mit passiver Bedeutung",
+  "title_vi": "Cụm danh từ + động từ mang nghĩa bị động",
+  "explain": [
+   "Manche Funktionsverbgefüge haben eine passive Bedeutung, obwohl kein Passiv mit werden im Satz steht. Sie sind typisch für Berichte, Protokolle und Fachtexte.",
+   "zur Diskussion stehen = diskutiert werden: Die Vier-Tage-Woche steht zur Diskussion.",
+   "Anwendung finden / zur Anwendung kommen = angewendet werden: Die Methode findet in vielen Firmen Anwendung.",
+   "Unterstützung finden = unterstützt werden; Kritik erfahren = kritisiert werden; zum Abschluss kommen = abgeschlossen werden; in Kraft treten = gültig werden.",
+   "Die aktive Entsprechung hat oft ein anderes Verb: etwas zur Diskussion stellen (= zur Diskussion bringen), etwas zur Anwendung bringen (= anwenden).",
+   "Achtung: Das Nomen steht ohne Artikel oder mit festem Artikel (zur = zu der). Man kann die Teile nicht frei ändern."
+  ],
+  "explain_vi": [
+   "Một số cụm danh từ + động từ mang nghĩa bị động dù trong câu không có Passiv với werden. Chúng đặc trưng cho báo cáo, biên bản, văn bản chuyên môn.",
+   "zur Diskussion stehen = được đem ra thảo luận: Die Vier-Tage-Woche steht zur Diskussion.",
+   "Anwendung finden / zur Anwendung kommen = được áp dụng.",
+   "Unterstützung finden = được ủng hộ; Kritik erfahren = bị phê bình; zum Abschluss kommen = được hoàn tất; in Kraft treten = có hiệu lực.",
+   "Dạng chủ động thường dùng động từ khác: etwas zur Diskussion stellen (đưa ra thảo luận), etwas zur Anwendung bringen (áp dụng).",
+   "Lưu ý: danh từ không có mạo từ hoặc có mạo từ cố định (zur = zu der). Không thay đổi tùy ý các thành phần."
+  ],
+  "table": {
+   "head": ["Funktionsverbgefüge (passiv)", "Passiv mit werden", "aktiv"],
+   "rows": [
+    ["Das Thema steht zur Diskussion.", "Das Thema wird diskutiert.", "Man stellt das Thema zur Diskussion."], ["Die Methode findet Anwendung.", "Die Methode wird angewendet.", "Man bringt die Methode zur Anwendung."],
+    ["Der Plan findet Unterstützung.", "Der Plan wird unterstützt.", "Viele unterstützen den Plan."], ["Das Gesetz tritt in Kraft.", "Das Gesetz wird gültig.", "Man setzt das Gesetz in Kraft."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có \"được đem ra thảo luận\", \"được áp dụng\". Tiếng Đức trang trọng hay dùng cụm cố định thay vì Passiv. Lỗi hay gặp: nhầm chủ động/bị động (Die Firma steht das Thema zur Diskussion – sai; đúng: Die Firma stellt das Thema zur Diskussion), và thêm mạo từ thừa (findet eine Anwendung).",
+  "correct": ["Die Vier-Tage-Woche steht in vielen Firmen zur Diskussion.", "Die neue Methode findet bereits Anwendung.", "Der Vorschlag der Gewerkschaft fand breite Unterstützung.", "Das neue Gesetz tritt im Januar in Kraft."],
+  "wrong": [
+   {"text": "Die Firma steht das Thema zur Diskussion.", "fix": "Die Firma stellt das Thema zur Diskussion.", "why_vi": "Chủ động → stellen; stehen là nghĩa bị động."},
+   {"text": "Die Methode findet eine Anwendung.", "fix": "Die Methode findet Anwendung.", "why_vi": "Cụm cố định không có mạo từ."},
+   {"text": "Das Gesetz tritt im Kraft.", "fix": "Das Gesetz tritt in Kraft.", "why_vi": "in Kraft treten (không có mạo từ)."},
+   {"text": "Der Plan findet Unterstützen.", "fix": "Der Plan findet Unterstützung.", "why_vi": "Cần danh từ: Unterstützung."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thảo luận về tuần làm việc bốn ngày",
+  "lines": [
+   {"speaker": "Moderator", "text": "In vielen Unternehmen steht derzeit die Vier-Tage-Woche zur Diskussion. Frau Keller, Sie haben sie in Ihrem Hotel eingeführt.", "vi": "Ở nhiều công ty, tuần làm bốn ngày đang được đem ra thảo luận. Bà Keller, bà đã áp dụng nó ở khách sạn của mình."},
+   {"speaker": "Frau Keller", "text": "Ja, seit einem Jahr. Wir haben die Arbeitszeit angepasst, aber das Einkommen ist gleich geblieben.", "vi": "Đúng, từ một năm nay. Chúng tôi điều chỉnh giờ làm nhưng thu nhập vẫn giữ nguyên."},
+   {"speaker": "Moderator", "text": "Und wie reagieren die Mitarbeiter?", "vi": "Nhân viên phản ứng thế nào?"},
+   {"speaker": "Frau Keller", "text": "Das Modell findet breite Unterstützung. Seitdem bewerben sich auch mehr Fachkräfte bei uns.", "vi": "Mô hình được ủng hộ rộng rãi. Từ đó có nhiều lao động chuyên môn nộp đơn hơn."},
+   {"speaker": "Moderator", "text": "Gibt es auch Kritik?", "vi": "Có chỉ trích không?"},
+   {"speaker": "Frau Keller", "text": "Natürlich. In der Hochsaison ist die Planung schwieriger. Aber für uns überwiegen die Vorteile.", "vi": "Tất nhiên. Mùa cao điểm việc sắp lịch khó hơn. Nhưng với chúng tôi, ưu điểm nhiều hơn."}
+  ],
+  "questions": [
+   {"q_vi": "Was ist bei Frau Keller gleich geblieben?", "options": ["das Einkommen", "die Arbeitszeit", "die Zahl der Gäste"], "answer": 0},
+   {"q_vi": "Wie reagieren die Mitarbeiter?", "options": ["Das Modell findet breite Unterstützung.", "Sie sind dagegen.", "Sie wollen mehr Geld."], "answer": 0},
+   {"q_vi": "Was ist ein Nachteil?", "options": ["Die Planung in der Hochsaison ist schwieriger.", "Es gibt weniger Bewerber.", "Die Gäste beschweren sich."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài báo: Máy móc có lấy mất việc làm?",
+  "text": "Nehmen uns Maschinen die Arbeit weg?\nDie Frage, ob künstliche Intelligenz Arbeitsplätze ersetzt, steht seit Jahren zur Diskussion. Vor allem einfache, sich wiederholende Tätigkeiten können heute automatisiert werden. Zugleich entstehen neue Berufe, deren Anforderungen sich ständig verändern. Für Arbeitnehmer bedeutet das: Wer sich nicht anpasst, riskiert Arbeitslosigkeit. Weiterbildung wird damit unverzichtbar. Gewerkschaften fordern deshalb, dass Unternehmen die Weiterbildung ihrer Mitarbeiter stärker fördern. Dieser Vorschlag findet in der Politik zunehmend Unterstützung; ein entsprechendes Gesetz soll im kommenden Jahr in Kraft treten. Ob es die erhofften Wirkungen zeigt, bleibt abzuwarten.",
+  "vi": "Máy móc có lấy mất việc làm?\nCâu hỏi liệu trí tuệ nhân tạo có thay thế việc làm hay không đã được tranh luận nhiều năm. Nhất là những công việc đơn giản, lặp lại hiện có thể tự động hóa. Đồng thời xuất hiện những nghề mới với yêu cầu thay đổi liên tục. Với người lao động, điều đó có nghĩa: ai không thích nghi sẽ có nguy cơ thất nghiệp. Vì thế đào tạo nâng cao trở nên không thể thiếu. Các công đoàn đòi doanh nghiệp hỗ trợ đào tạo cho nhân viên nhiều hơn. Đề xuất này ngày càng được giới chính trị ủng hộ; một đạo luật tương ứng dự kiến có hiệu lực vào năm tới. Liệu nó có mang lại hiệu quả như mong đợi hay không thì còn phải chờ xem.",
+  "questions": [
+   {"q_vi": "Welche Tätigkeiten können heute automatisiert werden?", "options": ["einfache, sich wiederholende Tätigkeiten", "alle Tätigkeiten", "nur kreative Tätigkeiten"], "answer": 0},
+   {"q_vi": "Was fordern die Gewerkschaften?", "options": ["mehr Förderung der Weiterbildung", "weniger Maschinen", "kürzere Arbeitszeiten"], "answer": 0},
+   {"q_vi": "Was bedeutet \"Der Vorschlag findet Unterstützung\"?", "options": ["Der Vorschlag wird unterstützt.", "Der Vorschlag sucht Unterstützung.", "Der Vorschlag wird abgelehnt."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Die Vier-Tage-Woche steht zur Diskussion.", "vi": "Tuần làm bốn ngày đang được thảo luận."},
+  {"text": "Die neue Methode findet bereits Anwendung.", "vi": "Phương pháp mới đã được áp dụng."},
+  {"text": "Das Gesetz tritt im Januar in Kraft.", "vi": "Luật có hiệu lực từ tháng Một."},
+  {"text": "Fremdsprachen sind im Tourismus unverzichtbar.", "vi": "Ngoại ngữ không thể thiếu trong du lịch."},
+  {"text": "Wir müssen uns an neue Technologien anpassen.", "vi": "Chúng ta phải thích nghi với công nghệ mới."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das Thema steht zur Diskussion.", "vi": "Chủ đề đang được thảo luận."},
+   {"answer": "Der Plan findet Unterstützung.", "vi": "Kế hoạch được ủng hộ."},
+   {"answer": "Die Firma fördert Weiterbildung.", "vi": "Công ty hỗ trợ đào tạo nâng cao."},
+   {"answer": "Sie arbeitet in Teilzeit.", "vi": "Cô ấy làm bán thời gian."},
+   {"answer": "Viele Fachkräfte fehlen.", "vi": "Thiếu nhiều lao động chuyên môn."}
+  ],
+  "gap": [
+   {"text": "Die Vier-Tage-Woche ___ zur Diskussion. (= wird diskutiert)", "vi": "Tuần làm bốn ngày đang được thảo luận.", "options": ["steht", "stellt", "kommt"], "answer": "steht", "hint_vi": "nghĩa bị động → stehen"},
+   {"text": "Die Firma ___ das Thema zur Diskussion. (aktiv)", "vi": "Công ty đưa chủ đề ra thảo luận.", "options": ["stellt", "steht", "findet"], "answer": "stellt", "hint_vi": "chủ động → stellen"},
+   {"text": "Die Methode findet in vielen Hotels ___.", "vi": "Phương pháp được áp dụng ở nhiều khách sạn.", "options": ["Anwendung", "eine Anwendung", "angewendet"], "answer": "Anwendung", "hint_vi": "Anwendung finden (không mạo từ)"},
+   {"text": "Das Gesetz tritt nächstes Jahr in ___.", "vi": "Luật có hiệu lực năm sau.", "options": ["Kraft", "Anwendung", "Diskussion"], "answer": "Kraft", "hint_vi": "in Kraft treten"},
+   {"text": "Der Vorschlag hat viel ___ erfahren. (= wurde kritisiert)", "vi": "Đề xuất bị phê bình nhiều.", "options": ["Kritik", "Unterstützung", "Anwendung"], "answer": "Kritik", "hint_vi": "Kritik erfahren = bị phê bình"},
+   {"text": "Maschinen können nicht jeden Menschen ___.", "vi": "Máy móc không thể thay thế mọi người.", "options": ["ersetzen", "entlassen", "fördern"], "answer": "ersetzen", "hint_vi": "thay thế → ersetzen"}
+  ],
+  "dictation": [
+   {"text": "Das Thema steht zur Diskussion.", "vi": "Chủ đề đang được thảo luận."},
+   {"text": "Das Gesetz tritt in Kraft.", "vi": "Luật có hiệu lực."},
+   {"text": "Weiterbildung ist unverzichtbar.", "vi": "Đào tạo nâng cao là không thể thiếu."}
+  ],
+  "dialogue": {
+   "title_vi": "Họp nhân sự ở công ty du lịch", "scene_vi": "Ông Brandt (giám đốc) bàn với mày về đề xuất làm việc từ xa.",
+   "turns": [
+    {"speaker": "Herr Brandt", "text": "Einige Mitarbeiter möchten zwei Tage pro Woche von zu Hause arbeiten. Was meinen Sie?", "vi": "Vài nhân viên muốn làm ở nhà hai ngày mỗi tuần. Anh/chị nghĩ sao?"},
+    {"choose": [
+     {"text": "Ich würde das Thema gern in der nächsten Teamsitzung zur Diskussion stellen.", "ok": true, "why_vi": "Chủ động: zur Diskussion stellen."},
+     {"text": "Ich würde das Thema gern in der nächsten Sitzung zur Diskussion stehen.", "ok": false, "why_vi": "Chủ ngữ là ich (chủ động) → stellen."}
+    ]},
+    {"speaker": "Herr Brandt", "text": "Gut. Gibt es dafür schon Beispiele in der Branche?", "vi": "Được. Trong ngành đã có ví dụ chưa?"},
+    {"choose": [
+     {"text": "Ja, in vielen Reisebüros findet das Modell bereits Anwendung.", "ok": true, "why_vi": "Anwendung finden = được áp dụng."},
+     {"text": "Ja, in vielen Reisebüros findet das Modell bereits eine Anwendung gefunden.", "ok": false, "why_vi": "Thừa mạo từ và sai cấu trúc."}
+    ]},
+    {"speaker": "Herr Brandt", "text": "Und was ist mit den Kunden am Telefon?", "vi": "Còn khách gọi điện thì sao?"},
+    {"choose": [
+     {"text": "Wir könnten die Arbeitszeiten so anpassen, dass immer zwei Kollegen im Büro sind.", "ok": true, "why_vi": "Giải pháp cụ thể, đúng cấu trúc sodass."},
+     {"text": "Wir könnten die Arbeitszeiten anpassen, dass immer zwei Kollegen sind im Büro.", "ok": false, "why_vi": "Câu phụ: động từ cuối (im Büro sind)."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Die", "Firma", "steht", "das", "Thema", "zur", "Diskussion."], "wrong": 2, "fix": "stellt", "why_vi": "Chủ động → stellen."},
+   {"words": ["Das", "Gesetz", "tritt", "im", "Januar", "in", "Anwendung."], "wrong": 6, "fix": "Kraft.", "why_vi": "Luật → in Kraft treten."},
+   {"words": ["Der", "Plan", "findet", "breite", "Unterstützen."], "wrong": 4, "fix": "Unterstützung.", "why_vi": "Cần danh từ."},
+   {"words": ["Das", "Unternehmen", "hat", "viele", "Mitarbeiter", "entlasst."], "wrong": 5, "fix": "entlassen.", "why_vi": "Partizip II của entlassen là entlassen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Das Thema wird diskutiert.\" = Das Thema ___ zur Diskussion.", "options": ["steht", "stellt", "bringt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Die Methode wird angewendet.\" = Die Methode findet ___.", "options": ["Anwendung", "eine Anwendung", "angewendet"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Der Vorschlag wurde kritisiert.\" = Der Vorschlag hat Kritik ___.", "options": ["erfahren", "gefunden", "gestellt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Das Gesetz tritt morgen in Kraft.", "Das Gesetz tritt morgen im Kraft.", "Das Gesetz steht morgen in Kraft."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Aktiv: Die Leitung ___ den Plan zur Diskussion.", "options": ["stellt", "steht", "findet"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Gewerkschaft\" bedeutet:", "options": ["công đoàn", "doanh nghiệp", "thu nhập"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"unverzichtbar\" bedeutet:", "options": ["không thể thiếu", "linh hoạt", "thừa thãi"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thu nhập\"", "answer": ["das Einkommen"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thị trường lao động\"", "answer": ["der Arbeitsmarkt"]},
+  {"type": "listen", "skill": "listening", "audio": "Wir haben die Arbeitszeit angepasst, aber das Einkommen ist gleich geblieben.", "q_vi": "Điều gì giữ nguyên?", "options": ["thu nhập", "giờ làm", "số nhân viên"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Das Modell findet breite Unterstützung.", "q_vi": "Mô hình thế nào?", "options": ["được ủng hộ rộng rãi", "bị phản đối", "chưa được áp dụng"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Ob es die erhofften Wirkungen zeigt, bleibt abzuwarten.", "q_vi": "Weiß man schon, ob das Gesetz wirkt?", "options": ["Nein, das muss man abwarten.", "Ja, es wirkt sicher."], "answer": 0}
+ ]}
+}

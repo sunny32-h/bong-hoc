@@ -1,0 +1,920 @@
+{
+ "id": "de-c1-u06",
+ "course": "de",
+ "level": "C1",
+ "order": 6,
+ "title": "Gesundheit",
+ "title_vi": "Sức khỏe",
+ "can_do_vi": [
+  "Tôi hiểu sâu các chủ đề sức khỏe và bài viết y khoa.",
+  "Tôi diễn đạt phỏng đoán và lời đồn về quá khứ bằng động từ khuyết thiếu (soll gewesen sein, dürfte gewusst haben).",
+  "Tôi phân biệt rõ bằng ngôn ngữ giữa sự thật đã chắc chắn và phỏng đoán."
+ ],
+ "vocab": [
+  {
+   "id": "de-c1-u06-v01",
+   "lemma": "Nebenwirkung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Nebenwirkungen",
+   "meaning_vi": "tác dụng phụ",
+   "examples": [
+    {
+     "de": "Das Medikament soll kaum Nebenwirkungen haben.",
+     "vi": "Nghe nói thuốc này hầu như không có tác dụng phụ."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v02",
+   "lemma": "Diagnose",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Diagnosen",
+   "meaning_vi": "chẩn đoán",
+   "examples": [
+    {
+     "de": "Die Diagnose kam für die Familie überraschend.",
+     "vi": "Chẩn đoán đến bất ngờ với gia đình."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v03",
+   "lemma": "Erkrankung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Erkrankungen",
+   "meaning_vi": "bệnh, sự mắc bệnh",
+   "examples": [
+    {
+     "de": "Chronische Erkrankungen nehmen mit dem Alter zu.",
+     "vi": "Bệnh mãn tính tăng theo tuổi tác."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v04",
+   "lemma": "Impfung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Impfungen",
+   "meaning_vi": "sự tiêm phòng",
+   "examples": [
+    {
+     "de": "Vor der Reise sollte man prüfen, welche Impfungen nötig sind.",
+     "vi": "Trước chuyến đi nên kiểm tra cần tiêm phòng những gì."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v05",
+   "lemma": "Vorsorge",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự phòng ngừa, khám định kỳ",
+   "examples": [
+    {
+     "de": "Regelmäßige Vorsorge kann Leben retten.",
+     "vi": "Khám sức khỏe định kỳ có thể cứu mạng."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v06",
+   "lemma": "Immunsystem",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Immunsysteme",
+   "meaning_vi": "hệ miễn dịch",
+   "examples": [
+    {
+     "de": "Schlaf stärkt das Immunsystem.",
+     "vi": "Giấc ngủ giúp tăng cường hệ miễn dịch."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v07",
+   "lemma": "Wohlbefinden",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "cảm giác khỏe khoắn, sự dễ chịu",
+   "examples": [
+    {
+     "de": "Bewegung verbessert das allgemeine Wohlbefinden.",
+     "vi": "Vận động cải thiện cảm giác khỏe khoắn nói chung."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v08",
+   "lemma": "Symptom",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Symptome",
+   "meaning_vi": "triệu chứng",
+   "examples": [
+    {
+     "de": "Die ersten Symptome sind oft harmlos.",
+     "vi": "Những triệu chứng đầu tiên thường vô hại."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v09",
+   "lemma": "verschreiben",
+   "pos": "verb",
+   "praesens_3sg": "verschreibt",
+   "perfekt": "hat verschrieben",
+   "meaning_vi": "kê đơn",
+   "examples": [
+    {
+     "de": "Der Arzt hat ihm ein Antibiotikum verschrieben.",
+     "vi": "Bác sĩ đã kê cho anh ấy thuốc kháng sinh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v10",
+   "lemma": "auslösen",
+   "pos": "verb",
+   "praesens_3sg": "löst aus",
+   "perfekt": "hat ausgelöst",
+   "separable": true,
+   "meaning_vi": "gây ra, kích hoạt",
+   "examples": [
+    {
+     "de": "Stress kann Kopfschmerzen auslösen.",
+     "vi": "Căng thẳng có thể gây đau đầu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v11",
+   "lemma": "vorbeugen",
+   "pos": "verb",
+   "praesens_3sg": "beugt vor",
+   "perfekt": "hat vorgebeugt",
+   "separable": true,
+   "meaning_vi": "phòng ngừa (+ Dativ)",
+   "examples": [
+    {
+     "de": "Mit gesunder Ernährung kann man vielen Krankheiten vorbeugen.",
+     "vi": "Ăn uống lành mạnh giúp phòng nhiều bệnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v12",
+   "lemma": "erholen",
+   "pos": "verb",
+   "praesens_3sg": "erholt",
+   "perfekt": "hat erholt",
+   "reflexive": true,
+   "meaning_vi": "hồi phục (sich erholen)",
+   "examples": [
+    {
+     "de": "Sie hat sich schnell von der Operation erholt.",
+     "vi": "Cô ấy hồi phục nhanh sau ca mổ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v13",
+   "lemma": "chronisch",
+   "pos": "adj",
+   "meaning_vi": "mãn tính",
+   "examples": [
+    {
+     "de": "Er leidet an einer chronischen Krankheit.",
+     "vi": "Anh ấy mắc một bệnh mãn tính."
+    }
+   ],
+   "forms": [
+    "chronischen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v14",
+   "lemma": "ansteckend",
+   "pos": "adj",
+   "meaning_vi": "lây nhiễm",
+   "examples": [
+    {
+     "de": "Die Krankheit ist sehr ansteckend.",
+     "vi": "Bệnh này rất dễ lây."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v15",
+   "lemma": "ärztlich",
+   "pos": "adj",
+   "meaning_vi": "thuộc về bác sĩ, y tế",
+   "examples": [
+    {
+     "de": "Für die Reise brauchen Sie eine ärztliche Bescheinigung.",
+     "vi": "Để đi chuyến này anh/chị cần giấy xác nhận của bác sĩ."
+    }
+   ],
+   "forms": [
+    "ärztliche"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u06-v16",
+   "lemma": "vermutlich",
+   "pos": "adj",
+   "meaning_vi": "có lẽ, chắc là",
+   "examples": [
+    {
+     "de": "Die Ursache ist vermutlich ein Virus.",
+     "vi": "Nguyên nhân có lẽ là một loại virus."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Gesundheitsthemen und medizinische Berichte differenziert verstehen.",
+  "Ich kann Vermutungen und fremde Behauptungen über die Vergangenheit mit Modalverben ausdrücken (soll gewesen sein, dürfte gewusst haben).",
+  "Ich kann zwischen gesicherten Fakten und Vermutungen sprachlich klar unterscheiden."
+ ],
+ "grammar": {
+  "id": "de-g-modalverben-subjektiv-vergangenheit",
+  "title": "Subjektive Modalverben in der Vergangenheit",
+  "title_vi": "Động từ khuyết thiếu chủ quan ở quá khứ",
+  "explain": [
+   "Vermutungen und fremde Behauptungen über die Vergangenheit bildet man mit Modalverb (meist im Präsens) + Partizip II + haben / sein.",
+   "Sicherheit: muss … gewesen sein (fast sicher) – müsste (sehr wahrscheinlich) – dürfte … gewusst haben (wahrscheinlich) – kann / könnte … gegessen haben (möglich) – kann nicht … gewesen sein (fast sicher nicht).",
+   "Fremde Behauptung: Er soll krank gewesen sein. (= Man sagt, er war krank.) Eigene Behauptung: Sie will nichts gewusst haben. (= Sie behauptet, sie hat nichts gewusst.)",
+   "Mit Passiv: Das Medikament soll zu spät verschrieben worden sein. (Partizip II + worden + sein)",
+   "Achtung: Das Modalverb steht in der Gegenwart, weil man JETZT vermutet. Die Vergangenheit steckt im Infinitiv Perfekt (gewesen sein, gewusst haben). Er musste krank sein bedeutet dagegen etwas anderes (= er war gezwungen)."
+  ],
+  "explain_vi": [
+   "Phỏng đoán và lời đồn về quá khứ: modal (thường ở hiện tại) + Partizip II + haben / sein.",
+   "Mức chắc chắn: muss … gewesen sein (gần như chắc) – müsste (rất có thể) – dürfte … gewusst haben (có lẽ) – kann / könnte … gegessen haben (có thể) – kann nicht … gewesen sein (gần như chắc là không).",
+   "Lời người khác: Er soll krank gewesen sein (nghe nói anh ấy đã ốm). Lời tự nhận: Sie will nichts gewusst haben (cô ấy khẳng định mình không biết gì).",
+   "Kết hợp bị động: Das Medikament soll zu spät verschrieben worden sein (nghe nói thuốc đã được kê quá muộn).",
+   "Chú ý: modal ở hiện tại vì việc đoán diễn ra BÂY GIỜ; quá khứ nằm ở nguyên mẫu hoàn thành (gewesen sein). Còn Er musste krank sein lại mang nghĩa khác."
+  ],
+  "table": {
+   "head": [
+    "Bedeutung",
+    "Beispiel",
+    "Nghĩa"
+   ],
+   "rows": [
+    [
+     "fast sicher",
+     "Sie muss die Nachricht gelesen haben.",
+     "chắc chắn cô ấy đã đọc"
+    ],
+    [
+     "wahrscheinlich",
+     "Er dürfte das gewusst haben.",
+     "có lẽ anh ấy đã biết"
+    ],
+    [
+     "möglich",
+     "Es könnte ein Virus gewesen sein.",
+     "có thể đã là virus"
+    ],
+    [
+     "fast sicher nicht",
+     "Das kann nicht die Ursache gewesen sein.",
+     "không thể nào là nguyên nhân"
+    ],
+    [
+     "fremde Behauptung",
+     "Er soll operiert worden sein.",
+     "nghe nói anh ấy đã được mổ"
+    ],
+    [
+     "eigene Behauptung",
+     "Sie will nichts bemerkt haben.",
+     "cô ấy khẳng định không nhận thấy gì"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"chắc là đã\", \"có lẽ đã\", \"nghe nói đã\", \"tự nhận là đã\". Tiếng Đức: modal + nguyên mẫu hoàn thành. Lỗi hay gặp: chia modal ở quá khứ (Er sollte krank gewesen sein – nghĩa khác: lẽ ra phải), chọn nhầm haben/sein (sie dürfte angekommen haben – sai), và quên worden khi bị động (soll verschrieben sein – nghĩa trạng thái, không phải hành động).",
+  "correct": [
+   "Er muss sich im Urlaub angesteckt haben.",
+   "Die Ursache dürfte ein Virus gewesen sein.",
+   "Das Medikament soll schwere Nebenwirkungen ausgelöst haben.",
+   "Der Patient will die Tabletten regelmäßig genommen haben."
+  ],
+  "wrong": [
+   {
+    "text": "Sie dürfte schon angekommen haben.",
+    "fix": "Sie dürfte schon angekommen sein.",
+    "why_vi": "ankommen → sein."
+   },
+   {
+    "text": "Er soll krank gewesen.",
+    "fix": "Er soll krank gewesen sein.",
+    "why_vi": "Thiếu sein ở cuối."
+   },
+   {
+    "text": "Das Medikament soll zu spät verschrieben sein. (Vorgang)",
+    "fix": "Das Medikament soll zu spät verschrieben worden sein.",
+    "why_vi": "Bị động quá trình → verschrieben worden sein."
+   },
+   {
+    "text": "Das muss nicht die Ursache gewesen sein. (= unmöglich)",
+    "fix": "Das kann nicht die Ursache gewesen sein.",
+    "why_vi": "không thể nào → kann nicht; muss nicht = không nhất thiết."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách bị ốm trong tour",
+  "lines": [
+   {
+    "speaker": "Reiseleiterin",
+    "text": "Herr Neumann hat seit heute Morgen Fieber. Er muss sich irgendwo angesteckt haben.",
+    "vi": "Ông Neumann sốt từ sáng nay. Chắc ông ấy bị lây ở đâu đó."
+   },
+   {
+    "speaker": "Kollege",
+    "text": "Gestern hat er Eis von einem Straßenstand gegessen. Das könnte die Ursache gewesen sein.",
+    "vi": "Hôm qua ông ấy ăn kem ở một quầy ven đường. Đó có thể là nguyên nhân."
+   },
+   {
+    "speaker": "Reiseleiterin",
+    "text": "Das kann nicht die Ursache gewesen sein. Seine Frau hat das gleiche Eis gegessen und ist gesund.",
+    "vi": "Không thể là nguyên nhân được. Vợ ông ấy ăn cùng loại kem mà vẫn khỏe."
+   },
+   {
+    "speaker": "Kollege",
+    "text": "Ein anderer Gast soll letzte Woche die gleichen Symptome gehabt haben.",
+    "vi": "Nghe nói tuần trước một vị khách khác cũng có triệu chứng giống vậy."
+   },
+   {
+    "speaker": "Reiseleiterin",
+    "text": "Dann dürfte es ein ansteckender Virus sein. Wir bringen ihn sofort zum Arzt.",
+    "vi": "Vậy có lẽ là virus lây nhiễm. Chúng ta đưa ông ấy đi bác sĩ ngay."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was vermutet die Reiseleiterin zuerst?",
+    "options": [
+     "Er muss sich angesteckt haben.",
+     "Er hat zu wenig getrunken.",
+     "Er ist gestürzt."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum kann das Eis nicht die Ursache gewesen sein?",
+    "options": [
+     "Seine Frau hat es auch gegessen und ist gesund.",
+     "Er hat kein Eis gegessen.",
+     "Das Eis war teuer."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hat man über einen anderen Gast gehört?",
+    "options": [
+     "Er soll die gleichen Symptome gehabt haben.",
+     "Er ist Arzt.",
+     "Er ist abgereist."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài báo: Một phương thuốc gây tranh cãi (ví dụ tự viết)",
+  "text": "Hinweis: Das Mittel in diesem Text ist erfunden.\nEin pflanzliches Mittel gegen Erkältungen sorgt derzeit für Diskussionen. In mehreren Blogs heißt es, es solle das Immunsystem stärken und sogar ansteckenden Krankheiten vorbeugen. Ein Hersteller will in eigenen Tests eine Wirkung festgestellt haben. Unabhängige Studien gibt es jedoch nicht. Ärztinnen und Ärzte sind skeptisch: Die positiven Erfahrungen vieler Nutzer dürften eher daran gelegen haben, dass sich die meisten Erkältungen ohnehin nach einer Woche bessern. Zudem soll das Mittel bei einigen Personen allergische Reaktionen ausgelöst haben. Wer chronisch krank ist, sollte deshalb vor der Einnahme ärztlichen Rat einholen.",
+  "vi": "Lưu ý: phương thuốc trong bài là hư cấu.\nMột phương thuốc thảo dược trị cảm lạnh đang gây tranh luận. Nhiều blog viết rằng nó tăng cường hệ miễn dịch và thậm chí phòng được bệnh lây nhiễm. Một nhà sản xuất khẳng định đã thấy hiệu quả trong thử nghiệm riêng. Nhưng không có nghiên cứu độc lập nào. Các bác sĩ hoài nghi: trải nghiệm tốt của nhiều người dùng có lẽ là do phần lớn ca cảm lạnh vốn tự đỡ sau một tuần. Hơn nữa, nghe nói phương thuốc đã gây dị ứng ở một số người. Vì vậy người bệnh mãn tính nên hỏi ý kiến bác sĩ trước khi dùng.",
+  "questions": [
+   {
+    "q_vi": "Was behauptet der Hersteller?",
+    "options": [
+     "Er will in eigenen Tests eine Wirkung festgestellt haben.",
+     "Es gebe unabhängige Studien.",
+     "Das Mittel habe keine Wirkung."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie erklären Ärzte die positiven Erfahrungen?",
+    "options": [
+     "Erkältungen bessern sich meist ohnehin nach einer Woche.",
+     "Das Mittel wirkt sehr stark.",
+     "Die Nutzer waren nicht krank."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Ist es sicher, dass das Mittel Allergien ausgelöst hat?",
+    "options": [
+     "Nein, es soll so gewesen sein.",
+     "Ja, das ist bewiesen.",
+     "Der Text sagt nichts dazu."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Er muss sich im Urlaub angesteckt haben.",
+    "vi": "Chắc chắn anh ấy bị lây trong kỳ nghỉ."
+   },
+   {
+    "text": "Die Ursache dürfte ein Virus gewesen sein.",
+    "vi": "Nguyên nhân có lẽ là virus."
+   },
+   {
+    "text": "Das kann nicht die Ursache gewesen sein.",
+    "vi": "Đó không thể là nguyên nhân."
+   },
+   {
+    "text": "Das Medikament soll Nebenwirkungen ausgelöst haben.",
+    "vi": "Nghe nói thuốc đã gây tác dụng phụ."
+   },
+   {
+    "text": "Sie hat sich schnell erholt.",
+    "vi": "Cô ấy hồi phục nhanh."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Er soll krank gewesen sein.",
+    "vi": "Nghe nói anh ấy đã ốm."
+   },
+   {
+    "answer": "Sie muss es gewusst haben.",
+    "vi": "Chắc chắn cô ấy đã biết."
+   },
+   {
+    "answer": "Die Krankheit ist ansteckend.",
+    "vi": "Bệnh này lây."
+   },
+   {
+    "answer": "Schlaf stärkt das Immunsystem.",
+    "vi": "Giấc ngủ tăng cường miễn dịch."
+   },
+   {
+    "answer": "Der Arzt hat Tabletten verschrieben.",
+    "vi": "Bác sĩ đã kê thuốc viên."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Er hat Fieber. Er muss sich angesteckt ___.",
+    "vi": "Anh ấy sốt. Chắc chắn đã bị lây.",
+    "options": [
+     "haben",
+     "sein",
+     "werden"
+    ],
+    "answer": "haben",
+    "hint_vi": "sich anstecken → haben"
+   },
+   {
+    "text": "Sie dürfte schon nach Hause gegangen ___.",
+    "vi": "Có lẽ cô ấy đã về nhà rồi.",
+    "options": [
+     "sein",
+     "haben",
+     "worden"
+    ],
+    "answer": "sein",
+    "hint_vi": "gehen → sein"
+   },
+   {
+    "text": "Der Patient ___ die Tabletten genommen haben. (Er behauptet das.)",
+    "vi": "Bệnh nhân khẳng định đã uống thuốc.",
+    "options": [
+     "will",
+     "soll",
+     "muss"
+    ],
+    "answer": "will",
+    "hint_vi": "tự nhận → will"
+   },
+   {
+    "text": "Das Medikament soll zu spät verschrieben ___ sein.",
+    "vi": "Nghe nói thuốc đã được kê quá muộn.",
+    "options": [
+     "worden",
+     "werden",
+     "geworden"
+    ],
+    "answer": "worden",
+    "hint_vi": "bị động quá khứ: verschrieben worden sein"
+   },
+   {
+    "text": "Das ___ nicht die Ursache gewesen sein.",
+    "vi": "Đó không thể là nguyên nhân.",
+    "options": [
+     "kann",
+     "muss",
+     "soll"
+    ],
+    "answer": "kann",
+    "hint_vi": "không thể nào → kann nicht"
+   },
+   {
+    "text": "Mit Sport kann man vielen Krankheiten ___.",
+    "vi": "Thể thao giúp phòng nhiều bệnh.",
+    "options": [
+     "vorbeugen",
+     "auslösen",
+     "verschreiben"
+    ],
+    "answer": "vorbeugen",
+    "hint_vi": "phòng ngừa (+ Dativ) → vorbeugen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Er soll krank gewesen sein.",
+    "vi": "Nghe nói anh ấy đã ốm."
+   },
+   {
+    "text": "Die Krankheit ist ansteckend.",
+    "vi": "Bệnh này lây."
+   },
+   {
+    "text": "Sie hat sich gut erholt.",
+    "vi": "Cô ấy đã hồi phục tốt."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Ở hiệu thuốc với khách",
+   "scene_vi": "Bà Krüger bị đau bụng sau bữa tối; mày đi cùng bà đến hiệu thuốc và nói chuyện.",
+   "turns": [
+    {
+     "speaker": "Frau Krüger",
+     "text": "Mir geht es seit gestern Abend schlecht. Was könnte das sein?",
+     "vi": "Từ tối qua tôi thấy không khỏe. Có thể là gì nhỉ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das könnte am scharfen Essen gelegen haben. Haben Sie Fieber?",
+       "ok": true,
+       "why_vi": "Phỏng đoán quá khứ: könnte … gelegen haben."
+      },
+      {
+       "text": "Das könnte am scharfen Essen liegen gehabt.",
+       "ok": false,
+       "why_vi": "Sai dạng: gelegen haben."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Krüger",
+     "text": "Nein, kein Fieber. Mein Mann hat das Gleiche gegessen und ihm geht es gut.",
+     "vi": "Không sốt. Chồng tôi ăn giống tôi mà ông ấy vẫn khỏe."
+    },
+    {
+     "choose": [
+      {
+       "text": "Dann kann es nicht das Essen gewesen sein. Vielleicht haben Sie zu wenig getrunken.",
+       "ok": true,
+       "why_vi": "kann nicht … gewesen sein: gần như chắc là không."
+      },
+      {
+       "text": "Dann muss es nicht das Essen sein gewesen.",
+       "ok": false,
+       "why_vi": "Sai thứ tự và sai modal."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Krüger",
+     "text": "Die Apothekerin sagt, ich soll viel Wasser trinken und mich ausruhen.",
+     "vi": "Dược sĩ bảo tôi uống nhiều nước và nghỉ ngơi."
+    },
+    {
+     "choose": [
+      {
+       "text": "Gute Idee. Ich sage der Gruppe, dass Sie sich heute Nachmittag erholen.",
+       "ok": true,
+       "why_vi": "sich erholen đúng, lịch sự."
+      },
+      {
+       "text": "Gute Idee. Ich sage der Gruppe, dass Sie heute erholen.",
+       "ok": false,
+       "why_vi": "sich erholen cần sich."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Sie",
+     "dürfte",
+     "schon",
+     "angekommen",
+     "haben."
+    ],
+    "wrong": 4,
+    "fix": "sein.",
+    "why_vi": "ankommen → sein."
+   },
+   {
+    "words": [
+     "Er",
+     "soll",
+     "krank",
+     "gewesen",
+     "haben."
+    ],
+    "wrong": 4,
+    "fix": "sein.",
+    "why_vi": "sein → gewesen sein."
+   },
+   {
+    "words": [
+     "Das",
+     "muss",
+     "nicht",
+     "die",
+     "Ursache",
+     "gewesen",
+     "sein.",
+     "Es",
+     "ist",
+     "unmöglich."
+    ],
+    "wrong": 1,
+    "fix": "kann",
+    "why_vi": "Không thể → kann nicht."
+   },
+   {
+    "words": [
+     "Das",
+     "Medikament",
+     "soll",
+     "zu",
+     "spät",
+     "verschrieben",
+     "werden",
+     "sein."
+    ],
+    "wrong": 6,
+    "fix": "worden",
+    "why_vi": "Bị động quá khứ → worden sein."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Man sagt, er war im Krankenhaus.\" = Er ___ im Krankenhaus gewesen sein.",
+    "options": [
+     "soll",
+     "will",
+     "muss"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Sie behauptet, sie hat nichts gesehen.\" = Sie ___ nichts gesehen haben.",
+    "options": [
+     "will",
+     "soll",
+     "darf"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Er dürfte schon gegangen sein.",
+     "Er dürfte schon gegangen haben.",
+     "Er dürfte schon gehen sein."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Passiv: Der Patient soll gestern ___ sein.",
+    "options": [
+     "operiert worden",
+     "operiert werden",
+     "operieren worden"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Am sichersten ist:",
+    "options": [
+     "Sie muss es vergessen haben.",
+     "Sie könnte es vergessen haben.",
+     "Sie dürfte es vergessen haben."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Nebenwirkung\" bedeutet:",
+    "options": [
+     "tác dụng phụ",
+     "triệu chứng",
+     "chẩn đoán"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"ansteckend\" bedeutet:",
+    "options": [
+     "lây nhiễm",
+     "mãn tính",
+     "vô hại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"triệu chứng\"",
+    "answer": [
+     "das Symptom"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sự tiêm phòng\"",
+    "answer": [
+     "die Impfung"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Das kann nicht die Ursache gewesen sein.",
+    "q_vi": "Hướng dẫn viên nghĩ gì?",
+    "options": [
+     "không thể là nguyên nhân",
+     "chắc chắn là nguyên nhân",
+     "có thể là nguyên nhân"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Dann dürfte es ein ansteckender Virus sein.",
+    "q_vi": "Có lẽ là gì?",
+    "options": [
+     "virus lây nhiễm",
+     "ngộ độc thực phẩm",
+     "say nắng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ein Hersteller will in eigenen Tests eine Wirkung festgestellt haben.",
+    "q_vi": "Ist die Wirkung unabhängig belegt?",
+    "options": [
+     "Nein, das behauptet nur der Hersteller.",
+     "Ja."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

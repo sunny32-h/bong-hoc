@@ -1,0 +1,969 @@
+{
+ "id": "en-c1-u09",
+ "course": "en",
+ "level": "C1",
+ "order": 9,
+ "title": "Register",
+ "title_vi": "Văn phong",
+ "can_do_vi": [
+  "Tôi chuyển được giữa tiếng Anh trang trọng và thân mật tùy người đọc, người nghe.",
+  "Tôi thay từ thường và phrasal verb bằng từ trang trọng tương đương (get → obtain, ask about → inquire).",
+  "Tôi nhận ra thành ngữ và biết nó có hợp hoàn cảnh hay không."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u09-v01",
+   "lemma": "obtain",
+   "pos": "verb",
+   "s3": "obtains",
+   "past": "obtained",
+   "meaning_vi": "có được, lấy được (trang trọng)",
+   "examples": [
+    {
+     "en": "Visitors must obtain a permit before entering the park.",
+     "vi": "Khách phải xin giấy phép trước khi vào khu bảo tồn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əbˈteɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v02",
+   "lemma": "commence",
+   "pos": "verb",
+   "s3": "commences",
+   "past": "commenced",
+   "meaning_vi": "bắt đầu (trang trọng)",
+   "examples": [
+    {
+     "en": "The ceremony will commence at nine o'clock.",
+     "vi": "Buổi lễ sẽ bắt đầu lúc chín giờ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəˈmɛns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v03",
+   "lemma": "notify",
+   "pos": "verb",
+   "s3": "notifies",
+   "past": "notified",
+   "meaning_vi": "thông báo (trang trọng)",
+   "examples": [
+    {
+     "en": "Guests will be notified of any changes by email.",
+     "vi": "Khách sẽ được thông báo mọi thay đổi qua email."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnoʊtɪfaɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v04",
+   "lemma": "inquire",
+   "pos": "verb",
+   "s3": "inquires",
+   "past": "inquired",
+   "meaning_vi": "hỏi thông tin (trang trọng)",
+   "examples": [
+    {
+     "en": "I am writing to inquire about your group rates.",
+     "vi": "Tôi viết thư để hỏi về giá cho đoàn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈkwaɪr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v05",
+   "lemma": "terminate",
+   "pos": "verb",
+   "s3": "terminates",
+   "past": "terminated",
+   "meaning_vi": "chấm dứt",
+   "examples": [
+    {
+     "en": "Either party may terminate the agreement with one month's notice.",
+     "vi": "Mỗi bên có thể chấm dứt thỏa thuận khi báo trước một tháng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtɝmɪneɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v06",
+   "lemma": "purchase",
+   "pos": "verb",
+   "s3": "purchases",
+   "past": "purchased",
+   "meaning_vi": "mua (trang trọng)",
+   "examples": [
+    {
+     "en": "Tickets can be purchased online.",
+     "vi": "Có thể mua vé trực tuyến."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈpɜrtʃəs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v07",
+   "lemma": "facilitate",
+   "pos": "verb",
+   "s3": "facilitates",
+   "past": "facilitated",
+   "meaning_vi": "tạo điều kiện, giúp dễ dàng hơn",
+   "examples": [
+    {
+     "en": "The new app facilitates communication with guests.",
+     "vi": "Ứng dụng mới giúp liên lạc với khách dễ hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fəˈsɪləteɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v08",
+   "lemma": "endeavor",
+   "pos": "verb",
+   "s3": "endeavors",
+   "past": "endeavored",
+   "meaning_vi": "cố gắng (rất trang trọng)",
+   "examples": [
+    {
+     "en": "We endeavor to reply to all emails within 24 hours.",
+     "vi": "Chúng tôi cố gắng trả lời mọi email trong vòng 24 giờ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈdɛvɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v09",
+   "lemma": "colloquial",
+   "pos": "adj",
+   "meaning_vi": "thuộc khẩu ngữ",
+   "examples": [
+    {
+     "en": "\"Gonna\" is colloquial and should not be used in an essay.",
+     "vi": "\"Gonna\" là khẩu ngữ, không nên dùng trong bài luận."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəˈloʊkwiəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v10",
+   "lemma": "courteous",
+   "pos": "adj",
+   "meaning_vi": "nhã nhặn, lịch sự",
+   "examples": [
+    {
+     "en": "The staff were courteous and helpful.",
+     "vi": "Nhân viên nhã nhặn và nhiệt tình."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɝtiəs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v11",
+   "lemma": "blunt",
+   "pos": "adj",
+   "meaning_vi": "thẳng thừng, cộc",
+   "examples": [
+    {
+     "en": "His reply was a bit blunt for a business email.",
+     "vi": "Câu trả lời của anh ấy hơi cộc so với email công việc."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/blʌnt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v12",
+   "lemma": "casual",
+   "pos": "adj",
+   "meaning_vi": "thân mật, xuề xòa",
+   "examples": [
+    {
+     "en": "A casual tone is fine with friends, but not with clients.",
+     "vi": "Giọng thân mật thì được với bạn bè, nhưng không được với khách hàng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkæʒwəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v13",
+   "lemma": "slang",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tiếng lóng",
+   "examples": [
+    {
+     "en": "Young guests sometimes use slang I don't understand.",
+     "vi": "Khách trẻ đôi khi dùng tiếng lóng tôi không hiểu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈslæŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v14",
+   "lemma": "tone",
+   "pos": "noun",
+   "article": "a",
+   "plural": "tones",
+   "plural_sound": "z",
+   "meaning_vi": "giọng điệu",
+   "examples": [
+    {
+     "en": "The tone of the letter was polite but firm.",
+     "vi": "Giọng điệu lá thư lịch sự nhưng cứng rắn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtoʊn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v15",
+   "lemma": "etiquette",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "phép lịch sự, nghi thức",
+   "examples": [
+    {
+     "en": "Email etiquette is different in every culture.",
+     "vi": "Phép lịch sự trong email mỗi nền văn hóa một khác."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɛtɪˌkɛt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u09-v16",
+   "lemma": "nuance",
+   "pos": "noun",
+   "article": "a",
+   "plural": "nuances",
+   "plural_sound": "iz",
+   "meaning_vi": "sắc thái",
+   "examples": [
+    {
+     "en": "Translators must understand every nuance of the text.",
+     "vi": "Người dịch phải hiểu mọi sắc thái của văn bản."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnuːɑns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can switch between formal and informal English depending on the reader or listener.",
+  "I can replace everyday words and phrasal verbs with formal equivalents (get → obtain, ask about → inquire).",
+  "I can recognize idioms and choose whether they suit the situation."
+ ],
+ "grammar": {
+  "id": "en-g-register",
+  "title": "Formal and informal register",
+  "title_vi": "Văn phong trang trọng và thân mật",
+  "explain": [
+   "Register is the level of formality. Choosing the wrong one can make you sound rude (too informal) or cold (too formal).",
+   "Informal English uses contractions (I'm, can't), phrasal verbs (find out, put off, get in touch), everyday words (get, buy, ask, start, help), direct questions and idioms.",
+   "Formal English uses full forms (I am, cannot), single-word verbs often from Latin (discover, postpone, contact, obtain, purchase, inquire, commence, assist), the passive and indirect questions: Could you tell me whether …?",
+   "Typical pairs: find out → discover, put off → postpone, get in touch → contact, ask about → inquire about, start → commence, help → assist, buy → purchase, try → endeavor.",
+   "Idioms (a piece of cake, to be on the same page, to call it a day) make speech lively but are usually avoided in formal writing.",
+   "At C1, match the register to the reader: a complaint to a company, a message to a friend and a talk to tourists all need different choices."
+  ],
+  "explain_vi": [
+   "Register là mức độ trang trọng. Chọn sai có thể khiến mày nghe thô (quá thân mật) hoặc lạnh lùng (quá trang trọng).",
+   "Thân mật: dạng rút gọn (I'm, can't), phrasal verb (find out, put off, get in touch), từ thường (get, buy, ask, start, help), câu hỏi trực tiếp và thành ngữ.",
+   "Trang trọng: dạng đầy đủ (I am, cannot), động từ đơn thường gốc La-tinh (discover, postpone, contact, obtain, purchase, inquire, commence, assist), câu bị động và câu hỏi gián tiếp: Could you tell me whether …?",
+   "Cặp thường gặp: find out → discover, put off → postpone, get in touch → contact, ask about → inquire about, start → commence, help → assist, buy → purchase, try → endeavor.",
+   "Thành ngữ (a piece of cake, on the same page, call it a day) làm lời nói sinh động nhưng thường tránh trong văn viết trang trọng.",
+   "Ở C1, chọn văn phong theo người đọc: thư khiếu nại công ty, tin nhắn bạn bè và lời thuyết minh cho khách cần lựa chọn khác nhau."
+  ],
+  "table": {
+   "head": [
+    "informal",
+    "formal"
+   ],
+   "rows": [
+    [
+     "We need to put off the meeting.",
+     "The meeting will have to be postponed."
+    ],
+    [
+     "Can you help me?",
+     "Could you possibly assist me?"
+    ],
+    [
+     "I want to ask about prices.",
+     "I am writing to inquire about your rates."
+    ],
+    [
+     "You can buy tickets online.",
+     "Tickets may be purchased online."
+    ],
+    [
+     "Get in touch if you have questions.",
+     "Please do not hesitate to contact us should you have any questions."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng có khác biệt \"anh ơi cho em hỏi\" và \"kính đề nghị quý công ty\". Tiếng Anh thể hiện qua từ vựng và cấu trúc. Lỗi hay gặp: trộn văn phong trong một câu (Dear Sir, I wanna inquire…), dùng từ quá trang trọng khi nói với bạn bè (I shall endeavor to purchase pizza – nghe buồn cười), và dùng thành ngữ trong bài luận học thuật.",
+  "correct": [
+   "I am writing to inquire about your group rates.",
+   "The meeting will have to be postponed until next week.",
+   "Tickets may be purchased online or at the entrance.",
+   "Hey, can we put off dinner till Friday?"
+  ],
+  "wrong": [
+   {
+    "text": "Dear Sir or Madam, I wanna ask about your prices.",
+    "fix": "Dear Sir or Madam, I am writing to inquire about your prices.",
+    "why_vi": "Thư trang trọng: bỏ wanna, dùng inquire."
+   },
+   {
+    "text": "Hi Tom! I shall endeavor to purchase some snacks.",
+    "fix": "Hi Tom! I'll try to get some snacks.",
+    "why_vi": "Nhắn bạn bè: quá trang trọng."
+   },
+   {
+    "text": "In conclusion, learning languages is a piece of cake. (academic essay)",
+    "fix": "In conclusion, learning languages is easier than many people believe.",
+    "why_vi": "Tránh thành ngữ trong bài luận học thuật."
+   },
+   {
+    "text": "We will inquire you about the booking.",
+    "fix": "We will contact you about the booking.",
+    "why_vi": "inquire là hỏi thông tin, không dùng với tân ngữ người theo nghĩa liên hệ."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hai cuộc gọi về cùng một chuyện",
+  "lines": [
+   {
+    "speaker": "Minh (to a friend)",
+    "text": "Hey Jake! Bad news, mate. We've got to put off the trip. The boat's broken down.",
+    "vi": "Ê Jake! Tin xấu. Mình phải hoãn chuyến đi. Thuyền hỏng rồi."
+   },
+   {
+    "speaker": "Jake",
+    "text": "No way! Okay, no worries. Just let me know when it's sorted.",
+    "vi": "Trời! Thôi được, không sao. Xong thì báo tớ nhé."
+   },
+   {
+    "speaker": "Minh (to a client)",
+    "text": "Good afternoon, Mrs. Grey. I'm afraid I have to inform you that tomorrow's boat trip has had to be postponed due to a technical problem.",
+    "vi": "Chào bà Grey. Tôi rất tiếc phải thông báo chuyến thuyền ngày mai đã phải hoãn do sự cố kỹ thuật."
+   },
+   {
+    "speaker": "Mrs. Grey",
+    "text": "I see. Will we be offered an alternative?",
+    "vi": "Tôi hiểu. Chúng tôi có được phương án thay thế không?"
+   },
+   {
+    "speaker": "Minh (to a client)",
+    "text": "Certainly. We will endeavor to reschedule it for Thursday, and our staff will be happy to assist you with any other arrangements.",
+    "vi": "Chắc chắn rồi. Chúng tôi sẽ cố gắng dời sang thứ Năm, và nhân viên sẵn lòng hỗ trợ bà các sắp xếp khác."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Why is the trip postponed?",
+    "options": [
+     "The boat has broken down.",
+     "The weather is bad.",
+     "Nobody booked."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Which word does Minh use with the client instead of \"put off\"?",
+    "options": [
+     "postponed",
+     "cancelled",
+     "sorted"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "When will they try to reschedule the trip?",
+    "options": [
+     "for Thursday",
+     "for next month",
+     "for tonight"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết: Văn phong trong email công việc",
+  "text": "Getting the tone right\nMany learners can write grammatically correct emails and still cause offence. The problem is usually register. A message that is too casual may seem disrespectful to a client, while one that is too formal can sound cold to a colleague you see every day. Consider \"Send me the file\" and \"Could you possibly send me the file when you have a moment?\" Both are correct; only one is courteous. Equally, writing \"Further to our conversation, I am writing to inquire whether you would be available\" to a close friend would seem oddly distant. Email etiquette also varies between cultures. In some countries, a blunt request is perfectly normal; in others, it is considered rude. The safest strategy is to mirror the tone of the person you are writing to, and to keep slang and idioms for informal situations.",
+  "vi": "Chọn đúng giọng điệu\nNhiều người học viết email đúng ngữ pháp mà vẫn làm người khác phật lòng. Vấn đề thường nằm ở văn phong. Tin nhắn quá xuề xòa có thể bị khách hàng coi là thiếu tôn trọng, còn tin quá trang trọng có thể nghe lạnh lùng với đồng nghiệp gặp hằng ngày. Hãy so sánh \"Send me the file\" và \"Could you possibly send me the file when you have a moment?\" Cả hai đều đúng; chỉ một câu nhã nhặn. Tương tự, viết \"Further to our conversation, I am writing to inquire whether you would be available\" cho bạn thân sẽ nghe xa cách kỳ lạ. Phép lịch sự trong email cũng khác nhau giữa các nền văn hóa. Ở vài nước, yêu cầu thẳng thừng là bình thường; ở nước khác lại bị coi là thô lỗ. Cách an toàn nhất là bắt chước giọng của người mình viết cho, và để tiếng lóng, thành ngữ cho tình huống thân mật.",
+  "questions": [
+   {
+    "q_vi": "What is usually the problem, according to the text?",
+    "options": [
+     "register",
+     "grammar",
+     "spelling"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How may a too formal message seem to a colleague?",
+    "options": [
+     "cold",
+     "rude",
+     "funny"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is the safest strategy?",
+    "options": [
+     "mirror the tone of the person you write to",
+     "always be very formal",
+     "always use idioms"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I am writing to inquire about your group rates.",
+    "vi": "Tôi viết để hỏi về giá cho đoàn."
+   },
+   {
+    "text": "Our staff will be happy to assist you.",
+    "vi": "Nhân viên chúng tôi sẵn lòng hỗ trợ quý khách."
+   },
+   {
+    "text": "The ceremony will commence at nine o'clock.",
+    "vi": "Buổi lễ sẽ bắt đầu lúc chín giờ."
+   },
+   {
+    "text": "Tickets may be purchased online.",
+    "vi": "Có thể mua vé trực tuyến."
+   },
+   {
+    "text": "The tone of the letter was polite but firm.",
+    "vi": "Giọng lá thư lịch sự nhưng cứng rắn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Visitors must obtain a permit.",
+    "vi": "Khách phải xin giấy phép."
+   },
+   {
+    "answer": "The staff were very courteous.",
+    "vi": "Nhân viên rất nhã nhặn."
+   },
+   {
+    "answer": "His reply was a bit blunt.",
+    "vi": "Câu trả lời của anh ấy hơi cộc."
+   },
+   {
+    "answer": "We endeavor to reply quickly.",
+    "vi": "Chúng tôi cố gắng trả lời nhanh."
+   },
+   {
+    "answer": "Email etiquette differs between cultures.",
+    "vi": "Phép lịch sự email khác nhau giữa các nền văn hóa."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Formal: The meeting has been ___ until Monday. (= put off)",
+    "vi": "Cuộc họp được hoãn đến thứ Hai.",
+    "options": [
+     "postponed",
+     "put",
+     "called"
+    ],
+    "answer": "postponed",
+    "hint_vi": "put off → postpone"
+   },
+   {
+    "text": "Formal: I am writing to ___ about your rates. (= ask)",
+    "vi": "Tôi viết để hỏi về giá.",
+    "options": [
+     "inquire",
+     "wonder",
+     "chat"
+    ],
+    "answer": "inquire",
+    "hint_vi": "ask about → inquire about"
+   },
+   {
+    "text": "Formal: The course will ___ on 3 March. (= start)",
+    "vi": "Khóa học bắt đầu ngày 3 tháng 3.",
+    "options": [
+     "commence",
+     "kick off",
+     "get going"
+    ],
+    "answer": "commence",
+    "hint_vi": "start → commence"
+   },
+   {
+    "text": "Formal: Tickets may be ___ at the entrance. (= bought)",
+    "vi": "Có thể mua vé ở cổng.",
+    "options": [
+     "purchased",
+     "grabbed",
+     "got"
+    ],
+    "answer": "purchased",
+    "hint_vi": "buy → purchase"
+   },
+   {
+    "text": "Informal (to a friend): Let me know when it's ___.",
+    "vi": "Xong thì báo tớ.",
+    "options": [
+     "sorted",
+     "terminated",
+     "facilitated"
+    ],
+    "answer": "sorted",
+    "hint_vi": "thân mật → sorted"
+   },
+   {
+    "text": "\"Gonna\" is ___ and shouldn't appear in an essay.",
+    "vi": "\"Gonna\" là khẩu ngữ, không nên có trong bài luận.",
+    "options": [
+     "colloquial",
+     "courteous",
+     "formal"
+    ],
+    "answer": "colloquial",
+    "hint_vi": "khẩu ngữ → colloquial"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Our staff will assist you.",
+    "vi": "Nhân viên sẽ hỗ trợ quý khách."
+   },
+   {
+    "text": "The ceremony will commence soon.",
+    "vi": "Buổi lễ sắp bắt đầu."
+   },
+   {
+    "text": "His tone was too casual.",
+    "vi": "Giọng anh ấy quá xuề xòa."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Sửa email cho đúng văn phong",
+   "scene_vi": "Chị Price (trưởng nhóm) góp ý email mày gửi cho một khách sạn đối tác.",
+   "turns": [
+    {
+     "speaker": "Ms. Price",
+     "text": "You wrote: \"Hi guys, can you tell me if you've got rooms for 20 people?\" It's a bit casual for a first contact.",
+     "vi": "Em viết: \"Chào mọi người, cho mình hỏi còn phòng cho 20 người không?\" Hơi xuề xòa cho lần liên hệ đầu."
+    },
+    {
+     "choose": [
+      {
+       "text": "Dear Sir or Madam, I am writing to inquire whether you have availability for a group of twenty.",
+       "ok": true,
+       "why_vi": "Mở thư trang trọng, câu hỏi gián tiếp."
+      },
+      {
+       "text": "Dear Sir or Madam, I wanna know if you got rooms for twenty.",
+       "ok": false,
+       "why_vi": "Trộn văn phong: wanna, got."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Price",
+     "text": "Better. And how would you ask for a discount?",
+     "vi": "Tốt hơn. Thế hỏi giảm giá thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We would be grateful if you could let us know whether a group rate is available.",
+       "ok": true,
+       "why_vi": "Lịch sự, gián tiếp."
+      },
+      {
+       "text": "Give us a discount, OK?",
+       "ok": false,
+       "why_vi": "Quá thẳng thừng."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Price",
+     "text": "Perfect. And the ending?",
+     "vi": "Hoàn hảo. Còn phần kết?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Please do not hesitate to contact me should you require any further information.",
+       "ok": true,
+       "why_vi": "Kết thư trang trọng chuẩn."
+      },
+      {
+       "text": "Cheers, catch you later!",
+       "ok": false,
+       "why_vi": "Chỉ dùng với bạn bè."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Dear",
+     "Sir,",
+     "I'm",
+     "writing",
+     "to",
+     "inquire",
+     "about",
+     "your",
+     "rates.",
+     "Cheers!"
+    ],
+    "wrong": 8,
+    "fix": "–",
+    "why_vi": "Kết thư trang trọng không dùng Cheers (gõ –)."
+   },
+   {
+    "words": [
+     "The",
+     "meeting",
+     "has",
+     "been",
+     "putted",
+     "off."
+    ],
+    "wrong": 4,
+    "fix": "put",
+    "why_vi": "put – put – put."
+   },
+   {
+    "words": [
+     "Tickets",
+     "may",
+     "be",
+     "commenced",
+     "online."
+    ],
+    "wrong": 3,
+    "fix": "purchased",
+    "why_vi": "Mua vé → purchased."
+   },
+   {
+    "words": [
+     "The",
+     "staff",
+     "were",
+     "blunt",
+     "and",
+     "very",
+     "helpful."
+    ],
+    "wrong": 3,
+    "fix": "courteous",
+    "why_vi": "Đi cùng helpful → nhã nhặn: courteous."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "informal tone",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "courteous reply",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "unusual nuance",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "honest answer",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "blunt request",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "email etiquette guide",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "Formal equivalent of \"find out\":",
+    "options": [
+     "discover",
+     "get",
+     "look"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "Formal equivalent of \"help\":",
+    "options": [
+     "assist",
+     "sort",
+     "give a hand"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Which sentence suits a letter to a company?",
+    "options": [
+     "I am writing to inquire about your rates.",
+     "Hey, what are your prices?",
+     "Wanna tell me your prices?"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Which sentence suits a text to a friend?",
+    "options": [
+     "Can we put off dinner till Friday?",
+     "Dinner shall be postponed until Friday.",
+     "I endeavor to postpone dinner."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Avoid in an academic essay:",
+    "options": [
+     "It's a piece of cake.",
+     "It is relatively straightforward.",
+     "It is not particularly difficult."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"courteous\" nghĩa là gì?",
+    "options": [
+     "nhã nhặn",
+     "thẳng thừng",
+     "xuề xòa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"nuance\" nghĩa là gì?",
+    "options": [
+     "sắc thái",
+     "tiếng lóng",
+     "giọng điệu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Formal verb for \"buy\":",
+    "answer": [
+     "purchase"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Formal verb for \"start\":",
+    "answer": [
+     "commence",
+     "begin"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Tomorrow's boat trip has had to be postponed due to a technical problem.",
+    "q_vi": "Vì sao chuyến thuyền bị hoãn?",
+    "options": [
+     "sự cố kỹ thuật",
+     "thời tiết xấu",
+     "thiếu khách"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "We will endeavor to reschedule it for Thursday.",
+    "q_vi": "Họ sẽ cố dời sang khi nào?",
+    "options": [
+     "thứ Năm",
+     "thứ Hai",
+     "tuần sau"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "A message that is too casual may seem disrespectful to a client.",
+    "q_vi": "How might a too casual message seem to a client?",
+    "options": [
+     "disrespectful",
+     "friendly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

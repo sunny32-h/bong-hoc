@@ -1,0 +1,162 @@
+{
+ "id": "en-c1-u08", "level": "C1", "order": 8,
+ "title": "Society", "title_vi": "Xã hội",
+ "can_do": ["I can discuss social issues such as inequality, migration and community life.", "I can avoid repetition with ellipsis and substitution (so, not, do so, one/ones, I'd like to).", "I can respond naturally in a discussion without repeating whole sentences."],
+ "can_do_vi": ["Tôi thảo luận được các vấn đề xã hội như bất bình đẳng, di cư và đời sống cộng đồng.", "Tôi tránh lặp từ bằng tỉnh lược và thay thế (so, not, do so, one/ones, I'd like to).", "Tôi đáp lời tự nhiên khi thảo luận mà không lặp lại cả câu."],
+ "vocab": [
+  {"noun": "inequality", "nopl": true, "vi": "sự bất bình đẳng", "ex": "Inequality between cities and rural areas is growing.", "exvi": "Bất bình đẳng giữa thành thị và nông thôn đang tăng."},
+  {"noun": "poverty", "nopl": true, "vi": "sự nghèo đói", "ex": "Tourism has helped many families out of poverty.", "exvi": "Du lịch đã giúp nhiều gia đình thoát nghèo."},
+  {"noun": "welfare", "nopl": true, "vi": "phúc lợi", "ex": "The government spends more on welfare than before.", "exvi": "Chính phủ chi cho phúc lợi nhiều hơn trước."},
+  {"noun": "housing", "nopl": true, "vi": "nhà ở", "ex": "Affordable housing is hard to find in the city center.", "exvi": "Nhà ở giá phải chăng khó tìm ở trung tâm."},
+  {"noun": "migrant", "art": "a", "pl": "migrants", "ps": "s", "vi": "người di cư", "ex": "Many migrants send money home to their families.", "exvi": "Nhiều người di cư gửi tiền về cho gia đình."},
+  {"noun": "community", "art": "a", "pl": "communities", "ps": "z", "vi": "cộng đồng", "ex": "The festival brings the whole community together.", "exvi": "Lễ hội gắn kết cả cộng đồng."},
+  {"noun": "homelessness", "nopl": true, "vi": "tình trạng vô gia cư", "ex": "Rising rents can lead to homelessness.", "exvi": "Giá thuê tăng có thể dẫn đến vô gia cư."},
+  {"noun": "pension", "art": "a", "pl": "pensions", "ps": "z", "vi": "lương hưu", "ex": "Her pension is not enough to live on.", "exvi": "Lương hưu của bà không đủ sống."},
+  {"noun": "unemployment", "nopl": true, "vi": "nạn thất nghiệp", "ex": "Youth unemployment fell last year, or so the report says.", "exvi": "Thất nghiệp ở người trẻ giảm năm ngoái, ít ra báo cáo nói vậy."},
+  {"noun": "wealth", "nopl": true, "vi": "sự giàu có, của cải", "ex": "Wealth is not evenly distributed.", "exvi": "Của cải không được phân bổ đều."},
+  {"noun": "cohesion", "nopl": true, "vi": "sự gắn kết", "ex": "Shared spaces improve social cohesion.", "exvi": "Không gian chung cải thiện gắn kết xã hội."},
+  {"word": "affluent", "pos": "adj", "vi": "giàu có, sung túc", "ex": "Affluent neighborhoods often have better schools.", "exvi": "Khu giàu thường có trường tốt hơn."},
+  {"word": "vulnerable", "pos": "adj", "vi": "dễ bị tổn thương", "ex": "The elderly are particularly vulnerable in a heatwave.", "exvi": "Người già đặc biệt dễ bị tổn thương khi nắng nóng."},
+  {"verb": "tackle", "s3": "tackles", "past": "tackled", "vi": "giải quyết, đối phó", "ex": "The city must tackle the housing crisis, and do so quickly.", "exvi": "Thành phố phải giải quyết khủng hoảng nhà ở, và làm thế nhanh chóng."},
+  {"verb": "integrate", "s3": "integrates", "past": "integrated", "vi": "hòa nhập; tích hợp", "ex": "Language classes help migrants integrate.", "exvi": "Lớp học tiếng giúp người di cư hòa nhập."},
+  {"verb": "exclude", "s3": "excludes", "past": "excluded", "vi": "loại trừ, gạt ra", "ex": "Nobody should be excluded because of their background.", "exvi": "Không ai nên bị gạt ra vì xuất thân."}
+ ],
+ "grammar": {
+  "id": "en-g-ellipsis-substitution",
+  "title": "Ellipsis and substitution",
+  "title_vi": "Tỉnh lược và thay thế",
+  "explain": [
+   "Native speakers avoid repeating words that are already clear from the context. This makes speech and writing more natural and cohesive.",
+   "so / not replace a clause after think, hope, expect, suppose, be afraid, appear, seem: Will prices rise? – I think so. / I hope not. (Negative of think: I don't think so.)",
+   "do so / do the same replace a verb phrase, especially in formal writing: The city promised to build more housing but has not yet done so.",
+   "one / ones replace a countable noun: Which tour? – The cheaper one. These seats are taken, but those ones are free.",
+   "Ellipsis after auxiliaries: I haven't visited Hue, but my sister has. She can't swim, and neither can I. – So do I. / Nor do I.",
+   "Ellipsis after to: I wanted to join, but I wasn't able to. – Would you like to come? – I'd love to."
+  ],
+  "explain_vi": [
+   "Người bản xứ tránh lặp từ đã rõ trong ngữ cảnh, giúp lời nói và bài viết tự nhiên, mạch lạc hơn.",
+   "so / not thay cho cả mệnh đề sau think, hope, expect, suppose, be afraid, appear, seem: Will prices rise? – I think so. / I hope not. (Phủ định của think: I don't think so.)",
+   "do so / do the same thay cụm động từ, nhất là văn trang trọng: The city promised to build more housing but has not yet done so.",
+   "one / ones thay danh từ đếm được: Which tour? – The cheaper one.",
+   "Tỉnh lược sau trợ động từ: I haven't visited Hue, but my sister has. She can't swim, and neither can I. – So do I. / Nor do I.",
+   "Tỉnh lược sau to: I wanted to join, but I wasn't able to. – Would you like to come? – I'd love to."
+  ],
+  "table": {
+   "head": ["full", "with ellipsis / substitution"],
+   "rows": [
+    ["I think prices will rise.", "I think so."], ["I hope it won't rain.", "I hope not."], ["They promised to help, and they helped.", "They promised to help, and did so."],
+    ["I like the red bag more than the blue bag.", "I like the red bag more than the blue one."], ["I haven't been to Hue, but she has been to Hue.", "I haven't been to Hue, but she has."], ["I'd love to come.", "I'd love to."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hay lược chủ ngữ hoặc nói \"tôi cũng vậy\", \"chắc thế\", \"mong là không\". Tiếng Anh cần từ thay thế. Lỗi hay gặp: \"I think it\" / \"I hope no\" (đúng: I think so / I hope not), \"I'd love\" thiếu to (đúng: I'd love to), \"So I do\" (đúng: So do I), và dùng one cho danh từ không đếm được (some cheap water one – sai).",
+  "correct": ["Will the museum be open? – I expect so.", "Is it going to rain? – I hope not.", "The city promised to cut rents but has not yet done so.", "I haven't been to Sa Pa, but my brother has."],
+  "wrong": [
+   {"text": "Will it be crowded? – I think it.", "fix": "I think so.", "why_vi": "Thay cả mệnh đề bằng so."},
+   {"text": "I hope no.", "fix": "I hope not.", "why_vi": "Phủ định thay thế: not."},
+   {"text": "Would you like to come? – I'd love.", "fix": "I'd love to.", "why_vi": "Giữ to khi lược động từ."},
+   {"text": "I like spicy food. – So I do.", "fix": "So do I.", "why_vi": "So + trợ động từ + chủ ngữ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn đường phố về giá nhà",
+  "lines": [
+   {"speaker": "Reporter", "text": "Do you think rents in the city center will keep rising?", "vi": "Bạn có nghĩ giá thuê ở trung tâm sẽ tiếp tục tăng?"},
+   {"speaker": "Resident 1", "text": "I'm afraid so. Many young people can't afford to live here, and I can't either.", "vi": "Tôi e là có. Nhiều người trẻ không đủ tiền sống ở đây, và tôi cũng vậy."},
+   {"speaker": "Resident 2", "text": "I hope not. The government promised to build affordable housing, and it should do so soon.", "vi": "Tôi mong là không. Chính phủ hứa xây nhà giá rẻ, và nên làm điều đó sớm."},
+   {"speaker": "Reporter", "text": "Would you move to the suburbs?", "vi": "Bạn có chuyển ra ngoại ô không?"},
+   {"speaker": "Resident 2", "text": "I'd like to, but the buses aren't very reliable. Maybe the new metro line will be a better one.", "vi": "Tôi muốn lắm, nhưng xe buýt không đáng tin. Có lẽ tuyến metro mới sẽ tốt hơn."}
+  ],
+  "questions": [
+   {"q_vi": "What does Resident 1 think about rents?", "options": ["They will keep rising.", "They will fall.", "They will stay the same."], "answer": 0},
+   {"q_vi": "What should the government do soon?", "options": ["build affordable housing", "raise taxes", "close the metro"], "answer": 0},
+   {"q_vi": "Why hasn't Resident 2 moved to the suburbs?", "options": ["The buses aren't reliable.", "It's too expensive.", "Her family lives in the center."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài luận: Du lịch có làm tăng bất bình đẳng?",
+  "text": "Does tourism increase inequality?\nTourism is often said to reduce poverty, and in many communities it has done so. Families who once relied on fishing now run guesthouses, and their children study at university. Not everyone benefits equally, however. Those who own land near the beach become affluent, while those who do not may find that rents rise faster than wages. Is this inevitable? Many experts think not. Some towns have tackled the problem by requiring hotels to employ local staff, and others have done the same by reserving market stalls for residents. Such measures cannot remove inequality entirely, nor are they meant to. But they show that growth and social cohesion need not be in conflict; it depends on whether local people are included or excluded.",
+  "vi": "Du lịch có làm tăng bất bình đẳng?\nNgười ta thường nói du lịch giúp giảm nghèo, và ở nhiều cộng đồng nó đã làm được điều đó. Những gia đình từng sống nhờ đánh cá nay mở nhà nghỉ, con cái họ học đại học. Tuy nhiên, không phải ai cũng hưởng lợi như nhau. Người có đất gần biển trở nên khá giả, còn người không có đất có thể thấy giá thuê nhà tăng nhanh hơn lương. Điều này có không tránh khỏi không? Nhiều chuyên gia nghĩ là không. Một số thị trấn đã giải quyết vấn đề bằng cách yêu cầu khách sạn tuyển người địa phương, và nơi khác làm điều tương tự bằng cách dành sạp chợ cho cư dân. Những biện pháp này không thể xóa hết bất bình đẳng, và cũng không nhằm mục đích đó. Nhưng chúng cho thấy tăng trưởng và gắn kết xã hội không nhất thiết mâu thuẫn; điều đó phụ thuộc vào việc người dân địa phương được đưa vào hay bị gạt ra.",
+  "questions": [
+   {"q_vi": "What does \"it has done so\" refer to?", "options": ["reducing poverty", "increasing rents", "building universities"], "answer": 0},
+   {"q_vi": "Who becomes affluent?", "options": ["those who own land near the beach", "everyone", "fishermen without land"], "answer": 0},
+   {"q_vi": "What does \"Many experts think not\" mean?", "options": ["They don't think it is inevitable.", "They don't think tourism exists.", "They don't think about it."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Will the museum be open? I expect so.", "vi": "Bảo tàng có mở không? Tôi đoán là có."},
+  {"text": "Is it going to rain? I hope not.", "vi": "Trời sẽ mưa à? Mong là không."},
+  {"text": "I haven't been to Sa Pa, but my brother has.", "vi": "Tôi chưa đi Sa Pa, nhưng anh tôi thì rồi."},
+  {"text": "Would you like to come? I'd love to.", "vi": "Bạn muốn đến không? Rất muốn."},
+  {"text": "The city promised to act but has not yet done so.", "vi": "Thành phố hứa hành động nhưng chưa làm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I'm afraid so.", "vi": "Tôi e là vậy."},
+   {"answer": "I don't think so.", "vi": "Tôi không nghĩ vậy."},
+   {"answer": "Neither can I.", "vi": "Tôi cũng không."},
+   {"answer": "The cheaper one is better.", "vi": "Cái rẻ hơn thì tốt hơn."},
+   {"answer": "Poverty has fallen.", "vi": "Nghèo đói đã giảm."}
+  ],
+  "gap": [
+   {"text": "Will prices go up? – I'm afraid ___.", "vi": "Giá có tăng không? – E là có.", "options": ["so", "it", "yes"], "answer": "so", "hint_vi": "thay mệnh đề → so"},
+   {"text": "Will it be cold? – I hope ___.", "vi": "Trời có lạnh không? – Mong là không.", "options": ["not", "no", "don't"], "answer": "not", "hint_vi": "phủ định thay thế → not"},
+   {"text": "I love street food. – So ___ I.", "vi": "Tôi mê đồ ăn đường phố. – Tôi cũng vậy.", "options": ["do", "am", "have"], "answer": "do", "hint_vi": "love (hiện tại đơn) → So do I"},
+   {"text": "This hostel is full, but the next ___ has rooms.", "vi": "Nhà nghỉ này kín, nhưng nhà kế bên còn phòng.", "options": ["one", "ones", "it"], "answer": "one", "hint_vi": "danh từ đếm được số ít → one"},
+   {"text": "I wanted to go, but I wasn't able ___.", "vi": "Tôi muốn đi nhưng không đi được.", "options": ["to", "it", "so"], "answer": "to", "hint_vi": "giữ to khi lược động từ"},
+   {"text": "The city must ___ the housing crisis.", "vi": "Thành phố phải giải quyết khủng hoảng nhà ở.", "options": ["tackle", "exclude", "integrate"], "answer": "tackle", "hint_vi": "giải quyết → tackle"}
+  ],
+  "dictation": [
+   {"text": "I think so.", "vi": "Tôi nghĩ vậy."},
+   {"text": "I hope not.", "vi": "Mong là không."},
+   {"text": "So do I.", "vi": "Tôi cũng vậy."}
+  ],
+  "dialogue": {
+   "title_vi": "Trò chuyện với khách về cuộc sống ở Việt Nam", "scene_vi": "Bà Bell hỏi mày về thay đổi xã hội ở Hà Nội.",
+   "turns": [
+    {"speaker": "Mrs. Bell", "text": "Has life in Hanoi changed much in the last ten years?", "vi": "Cuộc sống ở Hà Nội thay đổi nhiều trong mười năm qua không?"},
+    {"choose": [
+     {"text": "I think so. Urbanization has been very fast, especially on the edges of the city.", "ok": true, "why_vi": "I think so thay cả câu."},
+     {"text": "I think it. Urbanization has been very fast.", "ok": false, "why_vi": "Đúng là I think so."}
+    ]},
+    {"speaker": "Mrs. Bell", "text": "Is it harder for young people to buy a flat now?", "vi": "Giờ người trẻ mua căn hộ khó hơn không?"},
+    {"choose": [
+     {"text": "I'm afraid it is. My parents bought one in their twenties, but most of my friends can't.", "ok": true, "why_vi": "one thay a flat; can't tỉnh lược."},
+     {"text": "I'm afraid. My parents bought it a flat, but my friends can't buy.", "ok": false, "why_vi": "Thiếu so/it is, dùng sai thay thế."}
+    ]},
+    {"speaker": "Mrs. Bell", "text": "I'd love to see the new metro.", "vi": "Tôi rất muốn xem tuyến metro mới."},
+    {"choose": [
+     {"text": "So would I! We could take it tomorrow if you'd like to.", "ok": true, "why_vi": "So would I; tỉnh lược sau to."},
+     {"text": "So I would! We could take it if you'd like.", "ok": false, "why_vi": "So + trợ động từ + chủ ngữ: So would I."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Will", "it", "rain?", "–", "I", "hope", "no."], "wrong": 6, "fix": "not.", "why_vi": "I hope not."},
+   {"words": ["I", "like", "coffee.", "–", "So", "am", "I."], "wrong": 5, "fix": "do", "why_vi": "like (hiện tại đơn) → So do I."},
+   {"words": ["Would", "you", "like", "to", "come?", "–", "I'd", "love", "it."], "wrong": 8, "fix": "to.", "why_vi": "I'd love to."},
+   {"words": ["She", "can't", "swim,", "and", "neither", "do", "I."], "wrong": 5, "fix": "can", "why_vi": "Trợ động từ theo câu trước (can't) → neither can I."}
+  ],
+  "aanthe": [
+   {"word": "affluent family", "answer": "an", "why_vi": "/æ/ là nguyên âm"},
+   {"word": "pension", "answer": "a", "why_vi": "/p/ là phụ âm"},
+   {"word": "unemployment problem", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "united community", "answer": "a", "why_vi": "united đọc /j/"},
+   {"word": "elderly migrant", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "homeless shelter", "answer": "a", "why_vi": "/h/ đọc rõ"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Is the train on time? – I believe ___.", "options": ["so", "it", "yes"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Will there be a strike? – I hope ___.", "options": ["not", "no", "don't"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I can't drive. – ___ can I.", "options": ["Neither", "So", "Either"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "They promised to reduce taxes but haven't ___ yet.", "options": ["done so", "done it so", "so done"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Which room would you like? – The quiet ___.", "options": ["one", "it", "ones"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"vulnerable\" nghĩa là gì?", "options": ["dễ bị tổn thương", "giàu có", "gắn kết"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"tackle\" nghĩa là gì?", "options": ["giải quyết, đối phó", "loại trừ", "hòa nhập"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"sự nghèo đói\"", "answer": ["poverty"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"lương hưu\"", "answer": ["pension", "a pension"]},
+  {"type": "listen", "skill": "listening", "audio": "I'm afraid so. Many young people can't afford to live here, and I can't either.", "q_vi": "Người thứ nhất nghĩ gì?", "options": ["giá thuê sẽ tiếp tục tăng", "giá sẽ giảm", "không biết"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "I'd like to, but the buses aren't very reliable.", "q_vi": "Vì sao bà ấy chưa chuyển ra ngoại ô?", "options": ["xe buýt không đáng tin", "quá xa trường", "quá đắt"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Tourism is often said to reduce poverty, and in many communities it has done so.", "q_vi": "Has tourism reduced poverty in many communities?", "options": ["Yes.", "No."], "answer": 0}
+ ]}
+}

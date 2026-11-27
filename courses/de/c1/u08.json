@@ -1,0 +1,913 @@
+{
+ "id": "de-c1-u08",
+ "course": "de",
+ "level": "C1",
+ "order": 8,
+ "title": "Zusammenleben",
+ "title_vi": "Chung sống",
+ "can_do_vi": [
+  "Tôi nói được sâu sắc về hội nhập, định kiến và sự gắn kết xã hội.",
+  "Tôi tạo được phép so sánh không thật với als ob, als wenn, als + động từ.",
+  "Tôi diễn đạt được hệ quả không xảy ra với zu … als dass và ohne dass."
+ ],
+ "vocab": [
+  {
+   "id": "de-c1-u08-v01",
+   "lemma": "Integration",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Integrationen",
+   "meaning_vi": "sự hội nhập",
+   "examples": [
+    {
+     "de": "Sprache ist ein Schlüssel zur Integration.",
+     "vi": "Ngôn ngữ là chìa khóa của hội nhập."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v02",
+   "lemma": "Vielfalt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự đa dạng",
+   "examples": [
+    {
+     "de": "Die Vielfalt der Kulturen macht die Stadt lebendig.",
+     "vi": "Sự đa dạng văn hóa làm thành phố sống động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v03",
+   "lemma": "Vorurteil",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Vorurteile",
+   "meaning_vi": "định kiến",
+   "examples": [
+    {
+     "de": "Vorurteile entstehen oft aus Unwissen.",
+     "vi": "Định kiến thường xuất phát từ thiếu hiểu biết."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v04",
+   "lemma": "Zusammenhalt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "sự gắn kết",
+   "examples": [
+    {
+     "de": "Der Zusammenhalt in der Nachbarschaft ist groß.",
+     "vi": "Sự gắn kết trong khu phố rất lớn."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v05",
+   "lemma": "Nachbarschaft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Nachbarschaften",
+   "meaning_vi": "khu phố, tình hàng xóm",
+   "examples": [
+    {
+     "de": "In unserer Nachbarschaft wohnen Menschen aus zwanzig Ländern.",
+     "vi": "Khu phố chúng tôi có người từ hai mươi nước."
+    }
+   ],
+   "rule": "schaft",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v06",
+   "lemma": "Ausgrenzung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ausgrenzungen",
+   "meaning_vi": "sự gạt ra ngoài, kỳ thị",
+   "examples": [
+    {
+     "de": "Viele Kinder erleben in der Schule Ausgrenzung.",
+     "vi": "Nhiều trẻ em bị gạt ra ngoài ở trường."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v07",
+   "lemma": "Einwanderer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Einwanderer",
+   "meaning_vi": "người nhập cư",
+   "examples": [
+    {
+     "de": "Viele Einwanderer gründen eigene Unternehmen.",
+     "vi": "Nhiều người nhập cư lập doanh nghiệp riêng."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v08",
+   "lemma": "Respekt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "sự tôn trọng",
+   "examples": [
+    {
+     "de": "Gegenseitiger Respekt ist die Grundlage des Zusammenlebens.",
+     "vi": "Tôn trọng lẫn nhau là nền tảng của chung sống."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v09",
+   "lemma": "Mitmensch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Mitmenschen",
+   "meaning_vi": "người xung quanh, đồng loại",
+   "examples": [
+    {
+     "de": "Wir sollten unseren Mitmenschen offen begegnen.",
+     "vi": "Chúng ta nên cởi mở với người xung quanh."
+    }
+   ],
+   "tip_vi": "n-Deklination: den Mitmenschen, dem Mitmenschen",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v10",
+   "lemma": "integrieren",
+   "pos": "verb",
+   "praesens_3sg": "integriert",
+   "perfekt": "hat integriert",
+   "meaning_vi": "hội nhập, hòa nhập",
+   "examples": [
+    {
+     "de": "Sie hat sich schnell in die neue Umgebung integriert.",
+     "vi": "Cô ấy hòa nhập nhanh vào môi trường mới."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v11",
+   "lemma": "ausgrenzen",
+   "pos": "verb",
+   "praesens_3sg": "grenzt aus",
+   "perfekt": "hat ausgegrenzt",
+   "separable": true,
+   "meaning_vi": "gạt ra ngoài",
+   "examples": [
+    {
+     "de": "Niemand darf wegen seiner Herkunft ausgegrenzt werden.",
+     "vi": "Không ai được bị gạt ra ngoài vì nguồn gốc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v12",
+   "lemma": "respektieren",
+   "pos": "verb",
+   "praesens_3sg": "respektiert",
+   "perfekt": "hat respektiert",
+   "meaning_vi": "tôn trọng",
+   "examples": [
+    {
+     "de": "Wir respektieren die Traditionen unserer Gäste.",
+     "vi": "Chúng tôi tôn trọng truyền thống của khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v13",
+   "lemma": "engagieren",
+   "pos": "verb",
+   "praesens_3sg": "engagiert",
+   "perfekt": "hat engagiert",
+   "reflexive": true,
+   "meaning_vi": "dấn thân, tham gia tích cực (sich engagieren für)",
+   "examples": [
+    {
+     "de": "Viele Studierende engagieren sich für Geflüchtete.",
+     "vi": "Nhiều sinh viên tích cực giúp người tị nạn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v14",
+   "lemma": "fremd",
+   "pos": "adj",
+   "meaning_vi": "xa lạ",
+   "examples": [
+    {
+     "de": "Am Anfang fühlte ich mich in der Stadt fremd.",
+     "vi": "Lúc đầu tôi thấy xa lạ ở thành phố."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v15",
+   "lemma": "gleichberechtigt",
+   "pos": "adj",
+   "meaning_vi": "bình đẳng (về quyền)",
+   "examples": [
+    {
+     "de": "Alle Bewohner sollen gleichberechtigt mitentscheiden.",
+     "vi": "Mọi cư dân đều được cùng quyết định bình đẳng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u08-v16",
+   "lemma": "tolerant",
+   "pos": "adj",
+   "meaning_vi": "khoan dung, cởi mở",
+   "examples": [
+    {
+     "de": "Die Stadt gilt als sehr tolerant.",
+     "vi": "Thành phố được coi là rất cởi mở."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann über Integration, Vorurteile und Zusammenhalt in der Gesellschaft differenziert sprechen.",
+  "Ich kann irreale Vergleiche mit als ob, als wenn und als + Verb formulieren.",
+  "Ich kann mit zu … als dass und ohne dass Folgen ausdrücken, die nicht eintreten."
+ ],
+ "grammar": {
+  "id": "de-g-konjunktiv-2-c1",
+  "title": "Irreale Vergleiche und irreale Folgen",
+  "title_vi": "So sánh không thật và hệ quả không xảy ra",
+  "explain": [
+   "Irreale Vergleiche beschreiben einen Eindruck, der nicht der Wirklichkeit entspricht. Man benutzt Konjunktiv II (oder im formellen Stil Konjunktiv I).",
+   "als ob / als wenn + Nebensatz (Verb am Ende): Er tut, als ob er nichts wüsste. Sie sprach, als wenn sie hier geboren wäre.",
+   "als + Verb direkt danach (ohne ob): Er tut, als wüsste er nichts. Diese Form ist eleganter und typisch für geschriebene Sprache.",
+   "Vergangenheit: hätte / wäre + Partizip II: Sie lächelte, als hätte sie mich schon immer gekannt.",
+   "zu + Adjektiv + als dass: Die Folge tritt nicht ein. Das Problem ist zu wichtig, als dass man es ignorieren könnte. (= Man kann es nicht ignorieren.)",
+   "ohne dass + Konjunktiv II betont, dass etwas Erwartetes nicht passiert ist: Er ist gegangen, ohne dass es jemand bemerkt hätte. (Auch Indikativ ist möglich: …, ohne dass es jemand bemerkt hat.)"
+  ],
+  "explain_vi": [
+   "So sánh không thật mô tả một ấn tượng không đúng với thực tế. Dùng Konjunktiv II (văn trang trọng có thể dùng Konjunktiv I).",
+   "als ob / als wenn + câu phụ (động từ cuối): Er tut, als ob er nichts wüsste (anh ta làm như thể không biết gì).",
+   "als + động từ ngay sau (không có ob): Er tut, als wüsste er nichts. Dạng này thanh lịch hơn, hay gặp trong văn viết.",
+   "Quá khứ: hätte / wäre + Partizip II: Sie lächelte, als hätte sie mich schon immer gekannt (cô ấy cười như thể đã quen tôi từ lâu).",
+   "zu + tính từ + als dass: hệ quả không xảy ra. Das Problem ist zu wichtig, als dass man es ignorieren könnte (vấn đề quá quan trọng để có thể bỏ qua).",
+   "ohne dass + Konjunktiv II nhấn mạnh điều được chờ đợi đã không xảy ra: Er ist gegangen, ohne dass es jemand bemerkt hätte (anh ta đi mà không ai nhận ra). Dùng dạng thường cũng được."
+  ],
+  "table": {
+   "head": [
+    "Struktur",
+    "Beispiel",
+    "Nghĩa"
+   ],
+   "rows": [
+    [
+     "als ob + … Verb",
+     "Er tut, als ob er krank wäre.",
+     "làm như thể ốm"
+    ],
+    [
+     "als + Verb + …",
+     "Er tut, als wäre er krank.",
+     "làm như thể ốm"
+    ],
+    [
+     "als + Vergangenheit",
+     "Sie tat, als hätte sie nichts gehört.",
+     "làm như thể đã không nghe thấy"
+    ],
+    [
+     "zu … als dass",
+     "Es ist zu kalt, als dass man baden könnte.",
+     "lạnh quá không tắm được"
+    ],
+    [
+     "ohne dass",
+     "Er ging, ohne dass es jemand bemerkt hätte.",
+     "đi mà không ai nhận ra"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"như thể\", \"quá … để có thể\", \"mà không ai …\". Lỗi hay gặp: dùng thì thường sau als ob trong văn viết (als ob er krank ist – nói thì được, viết trang trọng nên dùng wäre), viết \"als ob wäre er\" (lẫn hai dạng: có ob thì động từ cuối, không ob thì động từ ngay sau als), và quên Konjunktiv sau als dass.",
+  "correct": [
+   "Er tut, als ob er nichts wüsste.",
+   "Sie spricht Deutsch, als wäre sie hier aufgewachsen.",
+   "Das Thema ist zu wichtig, als dass man es ignorieren könnte.",
+   "Er hat das Land verlassen, ohne dass seine Familie davon gewusst hätte."
+  ],
+  "wrong": [
+   {
+    "text": "Er tut, als ob wäre er krank.",
+    "fix": "Er tut, als ob er krank wäre. / Er tut, als wäre er krank.",
+    "why_vi": "Có ob → động từ cuối; không có ob → động từ ngay sau als."
+   },
+   {
+    "text": "Sie tut, als hat sie nichts gehört.",
+    "fix": "Sie tut, als hätte sie nichts gehört.",
+    "why_vi": "So sánh không thật → Konjunktiv II: hätte."
+   },
+   {
+    "text": "Es ist zu kalt, dass man baden kann.",
+    "fix": "Es ist zu kalt, als dass man baden könnte.",
+    "why_vi": "zu … als dass + Konjunktiv II."
+   },
+   {
+    "text": "Er ging, ohne dass jemand es bemerkt hätte gehabt.",
+    "fix": "Er ging, ohne dass es jemand bemerkt hätte.",
+    "why_vi": "Chỉ một trợ động từ: bemerkt hätte."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Một du học sinh kể về những ngày đầu ở Đức",
+  "lines": [
+   {
+    "speaker": "Interviewerin",
+    "text": "Wie war Ihr erstes Jahr in Leipzig?",
+    "vi": "Năm đầu của bạn ở Leipzig thế nào?"
+   },
+   {
+    "speaker": "Linh",
+    "text": "Am Anfang fühlte ich mich sehr fremd. Die Leute sprachen so schnell, als hätten sie es immer eilig.",
+    "vi": "Lúc đầu tôi thấy rất xa lạ. Người ta nói nhanh như thể lúc nào cũng vội."
+   },
+   {
+    "speaker": "Linh",
+    "text": "Einmal stand ich an der Kasse und tat so, als ob ich alles verstünde. Dabei hatte ich keine Ahnung.",
+    "vi": "Có lần tôi đứng ở quầy tính tiền và làm như thể hiểu hết. Thật ra tôi chẳng hiểu gì."
+   },
+   {
+    "speaker": "Interviewerin",
+    "text": "Und was hat Ihnen geholfen?",
+    "vi": "Điều gì đã giúp bạn?"
+   },
+   {
+    "speaker": "Linh",
+    "text": "Eine Nachbarin hat mich zum Sprachcafé mitgenommen. Dort engagieren sich viele Leute für neue Studierende. Seitdem fühle ich mich hier zu Hause.",
+    "vi": "Một bà hàng xóm dẫn tôi đến quán cà phê ngôn ngữ. Ở đó nhiều người tích cực giúp sinh viên mới. Từ đó tôi thấy như ở nhà."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie wirkten die Leute auf Linh?",
+    "options": [
+     "als hätten sie es immer eilig",
+     "als wären sie unfreundlich",
+     "als sprächen sie kein Deutsch"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was tat Linh an der Kasse?",
+    "options": [
+     "Sie tat so, als ob sie alles verstünde.",
+     "Sie fragte nach Hilfe.",
+     "Sie ging weg."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hat Linh geholfen?",
+    "options": [
+     "ein Sprachcafé",
+     "ein Kurs an der Uni",
+     "ein Buch"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bình luận: Định kiến bắt đầu từ đâu?",
+  "text": "Wo Vorurteile beginnen\nViele Menschen sprechen über Zugewanderte, als wüssten sie genau, wie \"die anderen\" leben. Dabei haben sie oft noch nie mit ihnen gesprochen. Vorurteile entstehen selten aus eigener Erfahrung, sondern aus Geschichten, die weitergegeben werden. Wer dagegen in einer gemischten Nachbarschaft lebt, erlebt die Vielfalt meist als Bereicherung. Natürlich gibt es auch Konflikte; sie sind aber zu alltäglich, als dass man sie auf die Herkunft der Nachbarn zurückführen könnte. Laute Musik stört schließlich unabhängig davon, wer sie hört. Für den Zusammenhalt braucht es vor allem Orte, an denen man sich begegnet: Vereine, Märkte, Sprachcafés. Dort fallen Grenzen oft, ohne dass es jemand bewusst geplant hätte.",
+  "vi": "Định kiến bắt đầu từ đâu\nNhiều người nói về người nhập cư như thể họ biết rõ \"người khác\" sống thế nào. Trong khi đó, họ thường chưa từng nói chuyện với những người ấy. Định kiến hiếm khi đến từ trải nghiệm của chính mình mà từ những câu chuyện được truyền tai. Ngược lại, ai sống trong khu phố đa dạng thường thấy sự đa dạng là điều làm phong phú. Tất nhiên cũng có xung đột; nhưng chúng quá đỗi thường ngày để có thể quy cho nguồn gốc của hàng xóm. Nhạc to thì làm phiền bất kể ai nghe. Để gắn kết, trước hết cần những nơi người ta gặp nhau: câu lạc bộ, chợ, quán cà phê ngôn ngữ. Ở đó ranh giới thường tự mất đi mà chẳng ai cố ý lên kế hoạch.",
+  "questions": [
+   {
+    "q_vi": "Wie sprechen viele Menschen über Zugewanderte?",
+    "options": [
+     "als wüssten sie genau, wie sie leben",
+     "mit großem Respekt",
+     "gar nicht"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Woher kommen Vorurteile meistens?",
+    "options": [
+     "aus weitergegebenen Geschichten",
+     "aus eigener Erfahrung",
+     "aus der Schule"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bedeutet \"zu alltäglich, als dass man sie auf die Herkunft zurückführen könnte\"?",
+    "options": [
+     "Man kann sie nicht mit der Herkunft erklären.",
+     "Sie haben immer mit der Herkunft zu tun.",
+     "Sie sind sehr selten."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Er tut, als ob er nichts wüsste.",
+    "vi": "Anh ta làm như thể không biết gì."
+   },
+   {
+    "text": "Sie spricht, als wäre sie hier aufgewachsen.",
+    "vi": "Cô ấy nói như thể lớn lên ở đây."
+   },
+   {
+    "text": "Das ist zu wichtig, als dass man es ignorieren könnte.",
+    "vi": "Điều đó quá quan trọng để có thể bỏ qua."
+   },
+   {
+    "text": "Er ging, ohne dass es jemand bemerkt hätte.",
+    "vi": "Anh ấy đi mà không ai nhận ra."
+   },
+   {
+    "text": "Gegenseitiger Respekt ist die Grundlage.",
+    "vi": "Tôn trọng lẫn nhau là nền tảng."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Er tut, als wäre er krank.",
+    "vi": "Anh ta làm như thể bị ốm."
+   },
+   {
+    "answer": "Am Anfang fühlte ich mich fremd.",
+    "vi": "Lúc đầu tôi thấy xa lạ."
+   },
+   {
+    "answer": "Vorurteile entstehen aus Unwissen.",
+    "vi": "Định kiến xuất phát từ thiếu hiểu biết."
+   },
+   {
+    "answer": "Sie engagiert sich für Kinder.",
+    "vi": "Cô ấy tích cực giúp trẻ em."
+   },
+   {
+    "answer": "Die Stadt gilt als tolerant.",
+    "vi": "Thành phố được coi là cởi mở."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Er tut, als ob er alles ___.",
+    "vi": "Anh ta làm như thể biết hết.",
+    "options": [
+     "wüsste",
+     "weiß",
+     "wusste"
+    ],
+    "answer": "wüsste",
+    "hint_vi": "so sánh không thật → Konjunktiv II"
+   },
+   {
+    "text": "Sie lächelte, als ___ sie mich schon lange gekannt.",
+    "vi": "Cô ấy cười như thể đã quen tôi từ lâu.",
+    "options": [
+     "hätte",
+     "wäre",
+     "hat"
+    ],
+    "answer": "hätte",
+    "hint_vi": "als + động từ ngay sau; kennen → hätte"
+   },
+   {
+    "text": "Es ist zu laut, ___ man schlafen könnte.",
+    "vi": "Ồn quá không ngủ được.",
+    "options": [
+     "als dass",
+     "dass",
+     "ohne dass"
+    ],
+    "answer": "als dass",
+    "hint_vi": "zu … als dass"
+   },
+   {
+    "text": "Er verließ den Raum, ___ es jemand bemerkte.",
+    "vi": "Anh ta rời phòng mà không ai nhận ra.",
+    "options": [
+     "ohne dass",
+     "als dass",
+     "als ob"
+    ],
+    "answer": "ohne dass",
+    "hint_vi": "mà không → ohne dass"
+   },
+   {
+    "text": "Niemand darf wegen seiner Herkunft ___ werden.",
+    "vi": "Không ai được bị gạt ra ngoài vì nguồn gốc.",
+    "options": [
+     "ausgegrenzt",
+     "integriert",
+     "respektiert"
+    ],
+    "answer": "ausgegrenzt",
+    "hint_vi": "gạt ra ngoài → ausgrenzen"
+   },
+   {
+    "text": "Viele Studierende engagieren ___ für Geflüchtete.",
+    "vi": "Nhiều sinh viên tích cực giúp người tị nạn.",
+    "options": [
+     "sich",
+     "ihnen",
+     "ihr"
+    ],
+    "answer": "sich",
+    "hint_vi": "sich engagieren"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Er tut, als wäre er krank.",
+    "vi": "Anh ta làm như thể ốm."
+   },
+   {
+    "text": "Ich fühlte mich fremd.",
+    "vi": "Tôi thấy xa lạ."
+   },
+   {
+    "text": "Respekt ist wichtig.",
+    "vi": "Sự tôn trọng là quan trọng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Trò chuyện với khách về cuộc sống ở Việt Nam",
+   "scene_vi": "Ông Schuster (khách quen) hỏi mày về cảm giác của người nước ngoài sống ở Hà Nội.",
+   "turns": [
+    {
+     "speaker": "Herr Schuster",
+     "text": "Meine Tochter lebt seit einem Jahr in Hanoi. Sie sagt, sie fühle sich dort wie zu Hause.",
+     "vi": "Con gái tôi sống ở Hà Nội một năm. Nó nói nó thấy như ở nhà."
+    },
+    {
+     "choose": [
+      {
+       "text": "Das freut mich! Viele Expats erzählen, die Nachbarn hätten sie behandelt, als gehörten sie zur Familie.",
+       "ok": true,
+       "why_vi": "als + Konjunktiv II ngay sau als."
+      },
+      {
+       "text": "Das freut mich! Die Nachbarn behandeln sie, als ob gehören sie zur Familie.",
+       "ok": false,
+       "why_vi": "Có ob → động từ cuối, và dùng Konjunktiv II: gehörten."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schuster",
+     "text": "Aber die Sprache ist doch sehr schwer, oder?",
+     "vi": "Nhưng tiếng Việt rất khó phải không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, die Töne sind für viele zu schwierig, als dass man sie schnell lernen könnte.",
+       "ok": true,
+       "why_vi": "zu … als dass + Konjunktiv II."
+      },
+      {
+       "text": "Ja, die Töne sind zu schwierig, dass man sie schnell lernen kann.",
+       "ok": false,
+       "why_vi": "Thiếu als: zu … als dass."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schuster",
+     "text": "Und wie hat sie trotzdem Freunde gefunden?",
+     "vi": "Thế mà nó vẫn tìm được bạn bằng cách nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Vielleicht über Sport oder Kurse. Dort entstehen Freundschaften oft, ohne dass man viel sprechen müsste.",
+       "ok": true,
+       "why_vi": "ohne dass + Konjunktiv II hợp lý."
+      },
+      {
+       "text": "Vielleicht über Sport. Dort entstehen Freundschaften, als ob man viel sprechen muss.",
+       "ok": false,
+       "why_vi": "Sai nghĩa và sai dạng."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Er",
+     "tut,",
+     "als",
+     "ob",
+     "er",
+     "krank",
+     "ist."
+    ],
+    "wrong": 6,
+    "fix": "wäre.",
+    "why_vi": "So sánh không thật (văn viết) → wäre."
+   },
+   {
+    "words": [
+     "Sie",
+     "tut,",
+     "als",
+     "hat",
+     "sie",
+     "nichts",
+     "gehört."
+    ],
+    "wrong": 3,
+    "fix": "hätte",
+    "why_vi": "Konjunktiv II: hätte."
+   },
+   {
+    "words": [
+     "Es",
+     "ist",
+     "zu",
+     "kalt,",
+     "ohne",
+     "dass",
+     "man",
+     "baden",
+     "könnte."
+    ],
+    "wrong": 4,
+    "fix": "als",
+    "why_vi": "zu … als dass."
+   },
+   {
+    "words": [
+     "Wir",
+     "respektieren",
+     "die",
+     "Vorurteile",
+     "unserer",
+     "Gäste."
+    ],
+    "wrong": 3,
+    "fix": "Traditionen",
+    "why_vi": "Tôn trọng truyền thống, không phải định kiến."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er tut, ___ er der Chef wäre.",
+    "options": [
+     "als ob",
+     "als dass",
+     "ohne dass"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Sie tut, als wüsste sie nichts.",
+     "Sie tut, als ob wüsste sie nichts.",
+     "Sie tut, als sie wüsste nichts."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Der Koffer ist zu schwer, als dass ich ihn tragen ___.",
+    "options": [
+     "könnte",
+     "kann",
+     "konnte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Vergangenheit: Er sah aus, als ___ er die ganze Nacht nicht geschlafen.",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Er ging, ohne dass es jemand bemerkt hätte.\" bedeutet:",
+    "options": [
+     "Niemand hat es bemerkt.",
+     "Alle haben es bemerkt.",
+     "Er wollte, dass man es bemerkt."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Vorurteil\" bedeutet:",
+    "options": [
+     "định kiến",
+     "sự tôn trọng",
+     "sự gắn kết"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"gleichberechtigt\" bedeutet:",
+    "options": [
+     "bình đẳng về quyền",
+     "khoan dung",
+     "xa lạ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"sự đa dạng\"",
+    "answer": [
+     "die Vielfalt"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"khu phố, tình hàng xóm\"",
+    "answer": [
+     "die Nachbarschaft"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Leute sprachen so schnell, als hätten sie es immer eilig.",
+    "q_vi": "Người ta nói thế nào?",
+    "options": [
+     "nhanh như thể luôn vội",
+     "chậm rãi",
+     "rất to"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Seitdem fühle ich mich hier zu Hause.",
+    "q_vi": "Giờ Linh cảm thấy thế nào?",
+    "options": [
+     "như ở nhà",
+     "xa lạ",
+     "muốn về nước"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Viele Menschen sprechen über Zugewanderte, als wüssten sie genau, wie \"die anderen\" leben.",
+    "q_vi": "Wissen diese Menschen es wirklich genau?",
+    "options": [
+     "Nein, sie tun nur so.",
+     "Ja."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

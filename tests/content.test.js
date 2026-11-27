@@ -14,9 +14,9 @@ async function json(p) {
 
 group('Nội dung khóa học', () => {
   for (const c of ['de', 'en']) {
-    test(`${c}: course.json có 4 cấp A1–B2, mỗi cấp 12–16 unit, id không trùng`, async () => {
+    test(`${c}: course.json có 5 cấp A1–C1, mỗi cấp 12–16 unit, id không trùng`, async () => {
       const cj = await json(`courses/${c}/course.json`);
-      eq(cj.levels.map((l) => l.id), ['A1', 'A2', 'B1', 'B2']);
+      eq(cj.levels.map((l) => l.id), ['A1', 'A2', 'B1', 'B2', 'C1']);
       for (const lv of cj.levels) {
         const n = lv.units.length;
         assert(n >= 12 && n <= 16, `${lv.id} có ${n} unit`);

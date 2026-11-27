@@ -1,0 +1,152 @@
+{
+ "id": "de-c1-u04", "level": "C1", "order": 4,
+ "title": "Bildung", "title_vi": "Giáo dục",
+ "can_do": ["Ich kann Debatten über Schule, Hochschule und Chancengleichheit verstehen.", "Ich kann das Passiv mit Modalverben auch in der Vergangenheit bilden (hätte geändert werden müssen).", "Ich kann mit es gilt zu, es bleibt abzuwarten und sein + zu Aufgaben und offene Fragen formulieren."],
+ "can_do_vi": ["Tôi hiểu được các cuộc tranh luận về trường học, đại học và bình đẳng cơ hội.", "Tôi tạo được bị động với động từ khuyết thiếu ở quá khứ (hätte geändert werden müssen).", "Tôi diễn đạt nhiệm vụ và câu hỏi còn bỏ ngỏ với es gilt zu, es bleibt abzuwarten, sein + zu."],
+ "vocab": [
+  {"noun": "Bildungssystem", "g": "n", "pl": "Bildungssysteme", "vi": "hệ thống giáo dục", "ex": "Das Bildungssystem muss reformiert werden.", "exvi": "Hệ thống giáo dục cần được cải cách.", "rule": "compound"},
+  {"noun": "Chancengleichheit", "g": "f", "nopl": true, "vi": "bình đẳng cơ hội", "ex": "Chancengleichheit beginnt schon im Kindergarten.", "exvi": "Bình đẳng cơ hội bắt đầu ngay từ mẫu giáo.", "rule": "heit"},
+  {"noun": "Lehrplan", "g": "m", "pl": "Lehrpläne", "vi": "chương trình giảng dạy", "ex": "Im neuen Lehrplan spielt Medienkompetenz eine große Rolle.", "exvi": "Trong chương trình mới, năng lực truyền thông giữ vai trò lớn.", "rule": "compound"},
+  {"noun": "Hochschule", "g": "f", "pl": "Hochschulen", "vi": "trường đại học, cao đẳng", "ex": "An deutschen Hochschulen studieren viele internationale Studierende.", "exvi": "Ở các trường đại học Đức có nhiều sinh viên quốc tế.", "rule": "compound"},
+  {"noun": "Studiengebühr", "g": "f", "pl": "Studiengebühren", "vi": "học phí đại học", "ex": "Die Studiengebühren wurden in einigen Ländern abgeschafft.", "exvi": "Học phí đại học đã bị bãi bỏ ở một số nước.", "rule": "compound"},
+  {"noun": "Lehrkraft", "g": "f", "pl": "Lehrkräfte", "vi": "giáo viên (cách nói trang trọng)", "ex": "An vielen Schulen fehlen Lehrkräfte.", "exvi": "Nhiều trường thiếu giáo viên.", "rule": "compound"},
+  {"noun": "Leistung", "g": "f", "pl": "Leistungen", "vi": "thành tích; năng suất", "ex": "Die Leistungen der Schüler werden regelmäßig bewertet.", "exvi": "Thành tích của học sinh được đánh giá đều đặn.", "rule": "ung"},
+  {"noun": "Begabung", "g": "f", "pl": "Begabungen", "vi": "năng khiếu", "ex": "Jedes Kind hat andere Begabungen.", "exvi": "Mỗi đứa trẻ có năng khiếu khác nhau.", "rule": "ung"},
+  {"verb": "vermitteln", "p3": "vermittelt", "pf": "hat vermittelt", "vi": "truyền đạt; làm trung gian", "ex": "Die Schule soll nicht nur Wissen vermitteln.", "exvi": "Nhà trường không chỉ nên truyền đạt kiến thức."},
+  {"verb": "benachteiligen", "p3": "benachteiligt", "pf": "hat benachteiligt", "vi": "gây thiệt thòi, phân biệt", "ex": "Kinder aus armen Familien werden oft benachteiligt.", "exvi": "Trẻ em nhà nghèo thường bị thiệt thòi."},
+  {"verb": "abschaffen", "sep": true, "p3": "schafft ab", "pf": "hat abgeschafft", "vi": "bãi bỏ", "ex": "Die Noten in der Grundschule sollen abgeschafft werden.", "exvi": "Điểm số ở tiểu học dự định bị bãi bỏ."},
+  {"verb": "einführen", "sep": true, "p3": "führt ein", "pf": "hat eingeführt", "vi": "đưa vào, áp dụng (mới)", "ex": "Die Schule hat ein neues Fach eingeführt.", "exvi": "Trường đã đưa vào một môn học mới.", "forms": ["eingeführt"]},
+  {"verb": "bewerten", "p3": "bewertet", "pf": "hat bewertet", "vi": "đánh giá, chấm điểm", "ex": "Wie sollen mündliche Leistungen bewertet werden?", "exvi": "Nên chấm điểm phần nói như thế nào?"},
+  {"verb": "überfordern", "p3": "überfordert", "pf": "hat überfordert", "vi": "đòi hỏi quá sức", "ex": "Viele Schüler fühlen sich vom Lehrplan überfordert.", "exvi": "Nhiều học sinh thấy chương trình quá sức."},
+  {"word": "ausreichend", "pos": "adj", "vi": "đủ", "ex": "Es gibt nicht ausreichend Plätze an den Hochschulen.", "exvi": "Không đủ chỗ ở các trường đại học."},
+  {"word": "lebenslang", "pos": "adj", "vi": "suốt đời", "ex": "Lebenslanges Lernen ist heute selbstverständlich.", "exvi": "Học tập suốt đời ngày nay là điều đương nhiên.", "forms": ["lebenslanges"]}
+ ],
+ "grammar": {
+  "id": "de-g-passiv-modal-vergangenheit",
+  "title": "Passiv mit Modalverben in der Vergangenheit; es gilt zu, bleibt abzuwarten",
+  "title_vi": "Bị động với động từ khuyết thiếu ở quá khứ; es gilt zu, bleibt abzuwarten",
+  "explain": [
+   "Passiv mit Modalverb im Präsens: Das Problem muss gelöst werden.",
+   "Präteritum (häufig in Berichten): Das Problem musste gelöst werden. Perfekt: Das Problem hat gelöst werden müssen. (Im Perfekt steht der doppelte Infinitiv am Ende: gelöst werden müssen.)",
+   "Konjunktiv II der Vergangenheit = Kritik oder Bedauern: Das Problem hätte früher gelöst werden müssen. (= Man hat es nicht früher gelöst, das war ein Fehler.)",
+   "Im Nebensatz steht hätte vor dem doppelten Infinitiv: …, weil das Problem früher hätte gelöst werden müssen.",
+   "Formelle Alternativen für Aufgaben und offene Fragen: Es gilt, die Lücken zu schließen (= Man muss die Lücken schließen). Es bleibt abzuwarten, ob die Reform wirkt (= Man weiß es noch nicht). Die Frage ist noch zu klären (= muss noch geklärt werden)."
+  ],
+  "explain_vi": [
+   "Bị động với modal ở hiện tại: Das Problem muss gelöst werden (vấn đề phải được giải quyết).",
+   "Präteritum (hay dùng trong báo cáo): Das Problem musste gelöst werden. Perfekt: Das Problem hat gelöst werden müssen (cuối câu là hai nguyên mẫu: gelöst werden müssen).",
+   "Konjunktiv II quá khứ = phê bình, tiếc nuối: Das Problem hätte früher gelöst werden müssen (lẽ ra vấn đề phải được giải quyết sớm hơn – nhưng đã không).",
+   "Trong câu phụ, hätte đứng TRƯỚC cụm nguyên mẫu kép: …, weil das Problem früher hätte gelöst werden müssen.",
+   "Cách trang trọng nói nhiệm vụ và câu hỏi bỏ ngỏ: Es gilt, die Lücken zu schließen (cần phải lấp khoảng trống). Es bleibt abzuwarten, ob … (còn phải chờ xem liệu …). Die Frage ist noch zu klären (câu hỏi còn phải làm rõ)."
+  ],
+  "table": {
+   "head": ["Zeit", "Passiv mit müssen", "Bedeutung"],
+   "rows": [
+    ["Präsens", "Das Gesetz muss geändert werden.", "phải được sửa"], ["Präteritum", "Das Gesetz musste geändert werden.", "đã phải được sửa"],
+    ["Perfekt", "Das Gesetz hat geändert werden müssen.", "đã phải được sửa"], ["Konj. II Vergangenheit", "Das Gesetz hätte geändert werden müssen.", "lẽ ra phải được sửa"], ["Nebensatz", "…, weil das Gesetz hätte geändert werden müssen.", "hätte trước cụm động từ"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"lẽ ra phải được …\" rất gọn. Tiếng Đức cần ba động từ ở cuối: hätte … geändert werden müssen. Lỗi hay gặp: \"hätte geändert müssen werden\" (sai thứ tự), \"hätte geändert worden müssen\" (dùng worden sai), và trong câu phụ đặt hätte ở cuối (…, weil es geändert werden müssen hätte – sai).",
+  "correct": ["Die Reform hätte viel früher eingeführt werden müssen.", "Die Prüfung musste wegen des Sturms verschoben werden.", "Es gilt, mehr Lehrkräfte auszubilden.", "Es bleibt abzuwarten, ob die Reform Erfolg hat."],
+  "wrong": [
+   {"text": "Das hätte früher gemacht müssen werden.", "fix": "Das hätte früher gemacht werden müssen.", "why_vi": "Thứ tự: Partizip II + werden + modal."},
+   {"text": "Das hätte früher gemacht worden müssen.", "fix": "Das hätte früher gemacht werden müssen.", "why_vi": "Với modal dùng werden (nguyên mẫu), không dùng worden."},
+   {"text": "…, weil es früher gemacht werden müssen hätte.", "fix": "…, weil es früher hätte gemacht werden müssen.", "why_vi": "Câu phụ: hätte đứng trước cụm nguyên mẫu kép."},
+   {"text": "Es gilt, mehr Lehrkräfte ausbilden.", "fix": "Es gilt, mehr Lehrkräfte auszubilden.", "why_vi": "es gilt + zu + nguyên mẫu."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hiệu trưởng nói về thiếu giáo viên",
+  "lines": [
+   {"speaker": "Reporterin", "text": "Frau Direktorin, an Ihrer Schule fehlen sechs Lehrkräfte. Wie konnte es so weit kommen?", "vi": "Thưa bà hiệu trưởng, trường bà thiếu sáu giáo viên. Sao lại đến mức này?"},
+   {"speaker": "Direktorin", "text": "Das Problem ist seit Jahren bekannt. Es hätte schon längst gelöst werden müssen.", "vi": "Vấn đề đã được biết nhiều năm. Lẽ ra nó phải được giải quyết từ lâu."},
+   {"speaker": "Reporterin", "text": "Was haben Sie kurzfristig getan?", "vi": "Trước mắt bà đã làm gì?"},
+   {"speaker": "Direktorin", "text": "Einige Kurse mussten zusammengelegt werden. Außerdem haben wir Studierende als Hilfslehrkräfte eingestellt.", "vi": "Một số lớp phải ghép lại. Ngoài ra chúng tôi tuyển sinh viên làm trợ giảng."},
+   {"speaker": "Direktorin", "text": "Jetzt gilt es, den Beruf attraktiver zu machen. Ob das neue Programm der Regierung hilft, bleibt abzuwarten.", "vi": "Giờ cần làm cho nghề giáo hấp dẫn hơn. Chương trình mới của chính phủ có giúp được không thì còn phải chờ xem."}
+  ],
+  "questions": [
+   {"q_vi": "Was sagt die Direktorin über das Problem?", "options": ["Es hätte längst gelöst werden müssen.", "Es ist ganz neu.", "Es gibt kein Problem."], "answer": 0},
+   {"q_vi": "Was musste kurzfristig gemacht werden?", "options": ["Kurse zusammenlegen", "die Schule schließen", "die Ferien verlängern"], "answer": 0},
+   {"q_vi": "Wie beurteilt sie das Regierungsprogramm?", "options": ["Man muss abwarten, ob es hilft.", "Es hilft sicher.", "Es ist schlecht."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bình luận: Có nên bỏ điểm số ở tiểu học?",
+  "text": "Noten in der Grundschule – Zeit für einen Abschied?\nImmer wieder wird darüber diskutiert, ob die Noten in den ersten Schuljahren abgeschafft werden sollten. Befürworter argumentieren, Ziffern könnten die Begabungen eines Kindes nicht ausreichend beschreiben; schriftliche Beurteilungen vermittelten ein genaueres Bild. Zudem würden schwächere Kinder durch schlechte Noten früh entmutigt und damit benachteiligt. Kritiker halten dagegen, Eltern wollten wissen, wo ihr Kind stehe, und lange Texte überforderten viele Familien. Einig sind sich beide Seiten darin, dass die Lehrkräfte mehr Zeit für Gespräche brauchen. Dies hätte, so ein Bildungsforscher, schon bei der letzten Reform berücksichtigt werden müssen. Ob sich die neue Regelung bewährt, bleibt abzuwarten.",
+  "vi": "Điểm số ở tiểu học – đến lúc từ biệt?\nNgười ta vẫn thường tranh luận có nên bỏ điểm số trong những năm học đầu. Người ủng hộ lập luận rằng con số không thể mô tả đủ năng khiếu của trẻ; nhận xét bằng chữ cho bức tranh chính xác hơn. Hơn nữa trẻ yếu hơn bị điểm kém làm nản lòng từ sớm và vì thế bị thiệt thòi. Người phản đối thì cho rằng phụ huynh muốn biết con mình đang ở đâu, và những đoạn nhận xét dài làm nhiều gia đình thấy quá sức. Hai bên thống nhất ở chỗ giáo viên cần thêm thời gian để trò chuyện. Theo một nhà nghiên cứu giáo dục, điều này lẽ ra phải được tính đến ngay từ đợt cải cách trước. Quy định mới có hiệu quả không thì còn phải chờ xem.",
+  "questions": [
+   {"q_vi": "Was ist laut Befürwortern der Nachteil von Ziffernnoten?", "options": ["Sie beschreiben die Begabungen nicht ausreichend.", "Sie sind zu teuer.", "Sie sind zu kompliziert."], "answer": 0},
+   {"q_vi": "Worin sind sich beide Seiten einig?", "options": ["Lehrkräfte brauchen mehr Zeit für Gespräche.", "Noten müssen bleiben.", "Texte sind besser."], "answer": 0},
+   {"q_vi": "Was hätte laut dem Bildungsforscher schon früher passieren müssen?", "options": ["Der Zeitbedarf hätte berücksichtigt werden müssen.", "Die Noten hätten abgeschafft werden müssen.", "Die Schulen hätten geschlossen werden müssen."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Das Problem hätte schon längst gelöst werden müssen.", "vi": "Lẽ ra vấn đề phải được giải quyết từ lâu."},
+  {"text": "Einige Kurse mussten zusammengelegt werden.", "vi": "Một số lớp đã phải ghép lại."},
+  {"text": "Es gilt, den Beruf attraktiver zu machen.", "vi": "Cần làm cho nghề này hấp dẫn hơn."},
+  {"text": "Es bleibt abzuwarten, ob die Reform wirkt.", "vi": "Cải cách có hiệu quả không thì còn phải chờ xem."},
+  {"text": "Kinder aus armen Familien werden oft benachteiligt.", "vi": "Trẻ em nhà nghèo thường bị thiệt thòi."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das hätte geändert werden müssen.", "vi": "Lẽ ra điều đó phải được thay đổi."},
+   {"answer": "Die Prüfung musste verschoben werden.", "vi": "Kỳ thi đã phải hoãn lại."},
+   {"answer": "Es bleibt abzuwarten.", "vi": "Còn phải chờ xem."},
+   {"answer": "Die Noten werden abgeschafft.", "vi": "Điểm số bị bãi bỏ."},
+   {"answer": "Jedes Kind hat andere Begabungen.", "vi": "Mỗi đứa trẻ có năng khiếu khác nhau."}
+  ],
+  "gap": [
+   {"text": "Die Reform hätte früher eingeführt werden ___.", "vi": "Lẽ ra cải cách phải được áp dụng sớm hơn.", "options": ["müssen", "gemusst", "musste"], "answer": "müssen", "hint_vi": "cuối câu: werden + modal nguyên mẫu"},
+   {"text": "Die Prüfung ___ wegen des Sturms verschoben werden.", "vi": "Kỳ thi đã phải hoãn vì bão.", "options": ["musste", "hätte", "wurde"], "answer": "musste", "hint_vi": "Präteritum của müssen"},
+   {"text": "…, weil die Schule früher ___ renoviert werden müssen.", "vi": "…, vì lẽ ra trường phải được sửa sớm hơn.", "options": ["hätte", "hat", "wäre"], "answer": "hätte", "hint_vi": "câu phụ: hätte đứng trước cụm động từ"},
+   {"text": "Es ___, mehr Lehrkräfte auszubilden.", "vi": "Cần phải đào tạo thêm giáo viên.", "options": ["gilt", "bleibt", "ist"], "answer": "gilt", "hint_vi": "es gilt + zu = cần phải"},
+   {"text": "Es bleibt ___, ob das Gesetz wirkt.", "vi": "Còn phải chờ xem luật có hiệu quả không.", "options": ["abzuwarten", "abwarten", "zu abwarten"], "answer": "abzuwarten", "hint_vi": "động từ tách: ab-zu-warten"},
+   {"text": "Viele Schüler fühlen sich vom Lehrplan ___.", "vi": "Nhiều học sinh thấy chương trình quá sức.", "options": ["überfordert", "benachteiligt", "vermittelt"], "answer": "überfordert", "hint_vi": "quá sức → überfordert"}
+  ],
+  "dictation": [
+   {"text": "Das hätte geändert werden müssen.", "vi": "Lẽ ra điều đó phải được thay đổi."},
+   {"text": "Es bleibt abzuwarten.", "vi": "Còn phải chờ xem."},
+   {"text": "An vielen Schulen fehlen Lehrkräfte.", "vi": "Nhiều trường thiếu giáo viên."}
+  ],
+  "dialogue": {
+   "title_vi": "Phản hồi khiếu nại về một khóa học", "scene_vi": "Ông Becker phàn nàn khóa tiếng Việt của công ty mày bị hủy mà không báo trước; mày là người phụ trách.",
+   "turns": [
+    {"speaker": "Herr Becker", "text": "Der Kurs wurde einen Tag vorher abgesagt. Das ist doch nicht in Ordnung!", "vi": "Khóa học bị hủy trước một ngày. Thế là không được!"},
+    {"choose": [
+     {"text": "Sie haben völlig recht. Sie hätten viel früher informiert werden müssen.", "ok": true, "why_vi": "Nhận lỗi bằng bị động + modal quá khứ đúng."},
+     {"text": "Sie haben recht. Sie hätten früher informiert müssen werden.", "ok": false, "why_vi": "Thứ tự sai: informiert werden müssen."}
+    ]},
+    {"speaker": "Herr Becker", "text": "Warum ist das überhaupt passiert?", "vi": "Sao lại xảy ra chuyện này?"},
+    {"choose": [
+     {"text": "Die Lehrerin ist krank geworden, und der Kurs musste kurzfristig abgesagt werden.", "ok": true, "why_vi": "Präteritum + Passiv + modal đúng."},
+     {"text": "Die Lehrerin ist krank geworden, und der Kurs hat abgesagt werden gemusst.", "ok": false, "why_vi": "Perfekt dùng hai nguyên mẫu: hat abgesagt werden müssen."}
+    ]},
+    {"speaker": "Herr Becker", "text": "Und wie geht es jetzt weiter?", "vi": "Thế giờ thì sao?"},
+    {"choose": [
+     {"text": "Es gilt jetzt, schnell einen Ersatztermin zu finden. Ich schlage Ihnen bis morgen zwei Termine vor.", "ok": true, "why_vi": "es gilt + zu, hứa cụ thể."},
+     {"text": "Es gilt jetzt, schnell einen Ersatztermin finden.", "ok": false, "why_vi": "Thiếu zu: zu finden."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Das", "hätte", "früher", "gemacht", "worden", "müssen."], "wrong": 4, "fix": "werden", "why_vi": "Với modal: werden, không phải worden."},
+   {"words": ["Es", "gilt,", "mehr", "Lehrer", "ausbilden."], "wrong": 4, "fix": "auszubilden.", "why_vi": "es gilt + zu (động từ tách: aus-zu-bilden)."},
+   {"words": ["Die", "Prüfung", "muss", "gestern", "verschoben", "werden."], "wrong": 2, "fix": "musste", "why_vi": "gestern → quá khứ: musste."},
+   {"words": ["Es", "bleibt", "abwarten,", "ob", "das", "hilft."], "wrong": 2, "fix": "abzuwarten,", "why_vi": "es bleibt + zu: abzuwarten."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Lẽ ra phải được kiểm tra: Das ___ geprüft werden müssen.", "options": ["hätte", "hat", "wäre"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle die richtige Wortstellung:", "options": ["Das hätte früher gesagt werden müssen.", "Das hätte früher gesagt müssen werden.", "Das hätte früher müssen gesagt werden."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "…, weil die Brücke früher ___.", "options": ["hätte repariert werden müssen", "repariert werden müssen hätte", "hätte repariert worden müssen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Es bleibt abzuwarten\" bedeutet:", "options": ["Man weiß es noch nicht.", "Man muss sofort handeln.", "Es ist sicher."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Es gilt, die Probleme ___.", "options": ["zu lösen", "lösen", "gelöst"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"benachteiligen\" bedeutet:", "options": ["gây thiệt thòi", "đánh giá", "bãi bỏ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Chancengleichheit\" bedeutet:", "options": ["bình đẳng cơ hội", "học phí", "năng khiếu"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"chương trình giảng dạy\"", "answer": ["der Lehrplan"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Ergänze: Das hätte gemacht werden ___. (lẽ ra phải)", "answer": ["müssen"]},
+  {"type": "listen", "skill": "listening", "audio": "Es hätte schon längst gelöst werden müssen.", "q_vi": "Hiệu trưởng nói gì?", "options": ["lẽ ra phải giải quyết từ lâu", "đã giải quyết xong", "không cần giải quyết"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Einige Kurse mussten zusammengelegt werden.", "q_vi": "Điều gì đã phải làm?", "options": ["ghép một số lớp", "đóng cửa trường", "tăng học phí"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Dies hätte schon bei der letzten Reform berücksichtigt werden müssen.", "q_vi": "Wurde das bei der letzten Reform berücksichtigt?", "options": ["Nein.", "Ja."], "answer": 0}
+ ]}
+}

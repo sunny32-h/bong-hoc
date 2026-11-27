@@ -126,3 +126,13 @@ Ghi chú: biểu đồ, bài nghe, bài đọc, đề viết và bài mẫu tron
 
 Ghi chú: câu về Sie/du, mạo từ và giới từ tiếng Anh do app tự viết theo quy tắc ngữ pháp phổ thông. Câu "at the weekend" ghi chú Anh–Anh và Anh–Mỹ (on the weekend) đều dùng.
 
+## Cấp C1
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Goethe-Institut: Goethe-Zertifikat C1](https://www.goethe.de/ins/de/de/prf/gzc1.cfm) | Thi thử Đức C1: Hören 40′, Lesen 65′, Schreiben 75′ (bài diễn đàn + tin nhắn trang trọng, đổi văn phong theo người nhận), Sprechen 20′ (thuyết trình + trao đổi, rồi thảo luận chủ đề gây tranh cãi). **Mới có 1 nguồn** (nguồn chính thức); số từ của bài viết là gợi ý của app |
+| [Cambridge English: C1 Advanced exam format](https://www.cambridgeenglish.org/exams-and-tests/advanced/exam-format/) | Thi thử Anh C1: Reading and Use of English 1 giờ 30′ (8 phần, 56 câu), Writing 1 giờ 30′ (bài luận bắt buộc 220–260 từ + một bài chọn: thư/email, đề xuất, báo cáo, review, 220–260 từ), Listening khoảng 40′ (4 phần, 30 câu, nghe 2 lần), Speaking 15′ mỗi cặp (4 phần). **Mới có 1 nguồn** (nguồn chính thức) |
+| DWDS + de.wiktionary; en.wiktionary (theo đúng từ loại) + CMUdict | Từ vựng C1 hai khóa (đối chiếu tự động như các cấp trước) |
+
+Ghi chú C1: các nghiên cứu, số liệu, khách sạn, công ty và bài báo trong bài là ví dụ tự đặt và có ghi rõ. Phố cổ Hội An – di sản thế giới năm 1999 – dùng lại nguồn đã kiểm ở cấp B2. Lời khuyên sức khỏe trong Anh C1 U6 là thông tin chung, có ghi chú "không phải lời khuyên y khoa".
+

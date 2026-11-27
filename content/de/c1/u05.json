@@ -1,0 +1,152 @@
+{
+ "id": "de-c1-u05", "level": "C1", "order": 5,
+ "title": "Kultur & Erbe", "title_vi": "Văn hóa & di sản",
+ "can_do": ["Ich kann über Traditionen, Bräuche und den Schutz von Kulturgütern differenziert sprechen.", "Ich kann durch die Wahl des Vorfelds und durch Ausklammerung Informationen gezielt betonen.", "Ich kann Texte so gliedern, dass bekannte Information vor neuer steht."],
+ "can_do_vi": ["Tôi nói được sâu sắc về truyền thống, phong tục và việc bảo vệ di sản văn hóa.", "Tôi nhấn mạnh thông tin có chủ đích bằng cách chọn thành phần đầu câu và đưa thành phần ra sau khung câu.", "Tôi sắp xếp câu sao cho thông tin đã biết đứng trước thông tin mới."],
+ "vocab": [
+  {"noun": "Denkmalschutz", "g": "m", "nopl": true, "vi": "bảo tồn di tích", "ex": "Das Haus steht seit 1990 unter Denkmalschutz.", "exvi": "Ngôi nhà được bảo tồn là di tích từ năm 1990.", "rule": "compound"},
+  {"noun": "Kulturgut", "g": "n", "pl": "Kulturgüter", "vi": "di sản văn hóa (vật thể hoặc phi vật thể)", "ex": "Die alten Lieder sind ein wertvolles Kulturgut.", "exvi": "Những bài hát cổ là di sản văn hóa quý.", "rule": "compound"},
+  {"noun": "Überlieferung", "g": "f", "pl": "Überlieferungen", "vi": "truyền thuyết, điều được truyền lại", "ex": "Nach der Überlieferung wurde der Tempel von Fischern gegründet.", "exvi": "Theo lời truyền lại, ngôi đền do ngư dân lập nên.", "rule": "ung"},
+  {"noun": "Brauch", "g": "m", "pl": "Bräuche", "vi": "phong tục", "ex": "Viele Bräuche werden nur noch auf dem Land gepflegt.", "exvi": "Nhiều phong tục chỉ còn được giữ ở nông thôn."},
+  {"noun": "Tradition", "g": "f", "pl": "Traditionen", "vi": "truyền thống", "ex": "In unserer Familie hat das gemeinsame Kochen Tradition.", "exvi": "Nấu ăn cùng nhau là truyền thống của gia đình tôi."},
+  {"noun": "Restaurierung", "g": "f", "pl": "Restaurierungen", "vi": "sự trùng tu", "ex": "Die Restaurierung des Daches hat zwei Jahre gedauert.", "exvi": "Việc trùng tu mái nhà kéo dài hai năm.", "rule": "ung"},
+  {"noun": "Bedeutung", "g": "f", "pl": "Bedeutungen", "vi": "ý nghĩa, tầm quan trọng", "ex": "Das Fest hat für die Dorfbewohner eine große Bedeutung.", "exvi": "Lễ hội có ý nghĩa lớn với dân làng.", "rule": "ung"},
+  {"noun": "Gemeinschaft", "g": "f", "pl": "Gemeinschaften", "vi": "cộng đồng", "ex": "Das Fest stärkt die Gemeinschaft im Dorf.", "exvi": "Lễ hội gắn kết cộng đồng trong làng.", "rule": "schaft"},
+  {"noun": "Zeremonie", "g": "f", "pl": "Zeremonien", "vi": "nghi lễ", "ex": "Die Zeremonie beginnt bei Sonnenaufgang.", "exvi": "Nghi lễ bắt đầu lúc mặt trời mọc.", "rule": "e"},
+  {"verb": "bewahren", "p3": "bewahrt", "pf": "hat bewahrt", "vi": "gìn giữ", "ex": "Das Dorf hat seine Traditionen bis heute bewahrt.", "exvi": "Ngôi làng gìn giữ truyền thống đến tận hôm nay."},
+  {"verb": "überliefern", "p3": "überliefert", "pf": "hat überliefert", "vi": "truyền lại (qua nhiều thế hệ)", "ex": "Die Geschichte wurde mündlich überliefert.", "exvi": "Câu chuyện được truyền miệng qua các thế hệ."},
+  {"verb": "prägen", "p3": "prägt", "pf": "hat geprägt", "vi": "định hình, ảnh hưởng sâu sắc", "ex": "Der Handel mit dem Ausland hat die Architektur der Stadt geprägt.", "exvi": "Việc buôn bán với nước ngoài đã định hình kiến trúc thành phố."},
+  {"verb": "würdigen", "p3": "würdigt", "pf": "hat gewürdigt", "vi": "ghi nhận, tôn vinh", "ex": "Die Ausstellung würdigt das Werk der Handwerker.", "exvi": "Triển lãm tôn vinh công việc của các nghệ nhân."},
+  {"word": "immateriell", "pos": "adj", "vi": "phi vật thể", "ex": "Auch Lieder und Feste können immaterielles Kulturerbe sein.", "exvi": "Bài hát và lễ hội cũng có thể là di sản văn hóa phi vật thể.", "forms": ["immaterielles"]},
+  {"word": "bedeutend", "pos": "adj", "vi": "quan trọng, đáng kể", "ex": "Die Stadt war früher ein bedeutender Hafen.", "exvi": "Thành phố từng là một cảng quan trọng.", "forms": ["bedeutender"]},
+  {"word": "kulturell", "pos": "adj", "vi": "thuộc văn hóa", "ex": "Die kulturelle Vielfalt des Landes ist beeindruckend.", "exvi": "Sự đa dạng văn hóa của đất nước thật ấn tượng.", "forms": ["kulturelle"]}
+ ],
+ "grammar": {
+  "id": "de-g-vorfeld-ausklammerung",
+  "title": "Vorfeld, Ausklammerung und Thema–Rhema",
+  "title_vi": "Đầu câu, đưa ra ngoài khung câu và thông tin cũ – mới",
+  "explain": [
+   "Im deutschen Hauptsatz steht das Verb an Position 2. Davor steht genau ein Satzglied, das Vorfeld. Was im Vorfeld steht, ist der Ausgangspunkt des Satzes oder wird betont.",
+   "Thema vor Rhema: Bekannte Information (Thema) steht meist im Vorfeld, neue Information (Rhema) weiter hinten. Wir haben einen alten Tempel besucht. Dieser Tempel wurde vor 300 Jahren gebaut.",
+   "Für Kontraste oder Betonung kann fast jedes Satzglied ins Vorfeld: Den Tempel haben wir gesehen, das Museum leider nicht.",
+   "Ausklammerung: Lange Satzglieder, vor allem Vergleiche mit als / wie und Präpositionalgruppen, stehen oft nach dem zweiten Verbteil, damit der Satz verständlich bleibt: Das Fest ist bekannter geworden als jedes andere Fest der Region.",
+   "Der Satzklammer (Verb Position 2 … Verb am Ende) sollte nicht zu viel Information enthalten. In Texten wirkt ein Satz mit Ausklammerung oft natürlicher."
+  ],
+  "explain_vi": [
+   "Trong câu chính tiếng Đức, động từ đứng vị trí 2. Trước nó là đúng một thành phần câu – gọi là Vorfeld. Thành phần đứng đầu là điểm xuất phát của câu hoặc được nhấn mạnh.",
+   "Cũ trước mới: thông tin đã biết (Thema) thường đứng đầu, thông tin mới (Rhema) đứng sau. Wir haben einen alten Tempel besucht. Dieser Tempel wurde vor 300 Jahren gebaut.",
+   "Để đối lập hoặc nhấn mạnh, gần như thành phần nào cũng lên đầu được: Den Tempel haben wir gesehen, das Museum leider nicht.",
+   "Ausklammerung: thành phần dài, nhất là phép so sánh với als / wie và cụm giới từ, thường đứng SAU phần động từ thứ hai để câu dễ hiểu: Das Fest ist bekannter geworden als jedes andere Fest der Region.",
+   "Không nên nhồi quá nhiều thông tin vào giữa khung câu. Trong văn viết, câu có Ausklammerung thường tự nhiên hơn."
+  ],
+  "table": {
+   "head": ["Variante", "Satz", "Wirkung"],
+   "rows": [
+    ["neutral", "Die Familie feiert das Fest jedes Jahr im Februar.", "Subjekt im Vorfeld"], ["Betonung der Zeit", "Jedes Jahr im Februar feiert die Familie das Fest.", "Zeit im Vorfeld"],
+    ["Kontrast", "Das Fest feiern wir, den Geburtstag eher nicht.", "Objekt im Vorfeld"], ["Ausklammerung", "Das Dorf ist bekannter geworden als die Stadt.", "Vergleich nach dem Partizip"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng hay đưa thông tin cũ lên trước (\"Ngôi đền này được xây …\"), nhưng không có \"khung câu\". Tiếng Đức chỉ cho MỘT thành phần trước động từ: không viết \"Jedes Jahr die Familie feiert\". Lỗi hay gặp: hai thành phần ở đầu câu, nhồi so sánh dài vào giữa khung (…ist als jedes andere Fest bekannter geworden – nặng nề), và mở đầu mọi câu bằng chủ ngữ khiến văn đơn điệu.",
+  "correct": ["Jedes Jahr im Februar feiert die Familie das Fest.", "Diesen Brauch kennen heute nur noch wenige.", "Das Fest ist bekannter geworden als jedes andere Fest der Region.", "Wir haben ein altes Haus besichtigt. Dieses Haus steht unter Denkmalschutz."],
+  "wrong": [
+   {"text": "Jedes Jahr die Familie feiert das Fest.", "fix": "Jedes Jahr feiert die Familie das Fest.", "why_vi": "Chỉ một thành phần trước động từ."},
+   {"text": "Den Tempel wir haben gesehen.", "fix": "Den Tempel haben wir gesehen.", "why_vi": "Tân ngữ đầu câu → động từ vị trí 2."},
+   {"text": "Das Fest ist als jedes andere Fest der Region bekannter geworden.", "fix": "Das Fest ist bekannter geworden als jedes andere Fest der Region.", "why_vi": "Ngữ pháp vẫn được nhưng nặng; đưa so sánh ra sau cho tự nhiên."},
+   {"text": "Ein Tempel wurde vor 300 Jahren gebaut. Ein Tempel ist sehr bekannt.", "fix": "… Dieser Tempel ist sehr bekannt.", "why_vi": "Nhắc lại thông tin đã biết → dieser/der, đặt đầu câu."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Nghệ nhân kể về nghề làm đèn lồng",
+  "lines": [
+   {"speaker": "Reporter", "text": "Herr Tran, Ihre Familie macht seit Generationen Laternen. Wie hat alles angefangen?", "vi": "Ông Trần, gia đình ông làm đèn lồng qua nhiều thế hệ. Mọi chuyện bắt đầu thế nào?"},
+   {"speaker": "Herr Tran", "text": "Das Handwerk hat mein Urgroßvater gelernt. Von ihm wurde es an meinen Großvater überliefert.", "vi": "Nghề này cụ cố tôi đã học. Từ cụ, nghề được truyền lại cho ông tôi."},
+   {"speaker": "Reporter", "text": "Hat sich die Arbeit seitdem verändert?", "vi": "Công việc từ đó đến nay có thay đổi không?"},
+   {"speaker": "Herr Tran", "text": "Die Technik ist fast gleich geblieben. Verändert haben sich die Kunden: Heute kaufen mehr Touristen als Einheimische.", "vi": "Kỹ thuật gần như không đổi. Thứ thay đổi là khách hàng: ngày nay khách du lịch mua nhiều hơn người địa phương."},
+   {"speaker": "Herr Tran", "text": "Für mich hat das Handwerk eine große Bedeutung. Ich möchte es bewahren, auch wenn meine Kinder lieber in der Stadt arbeiten.", "vi": "Với tôi, nghề này rất có ý nghĩa. Tôi muốn gìn giữ nó, dù các con tôi thích làm việc ở thành phố hơn."}
+  ],
+  "questions": [
+   {"q_vi": "Wer hat das Handwerk zuerst gelernt?", "options": ["der Urgroßvater", "der Vater", "Herr Tran selbst"], "answer": 0},
+   {"q_vi": "Was hat sich verändert?", "options": ["die Kunden", "die Technik", "das Material"], "answer": 0},
+   {"q_vi": "Was ist Herrn Tran wichtig?", "options": ["das Handwerk zu bewahren", "in der Stadt zu arbeiten", "mehr Touristen zu haben"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bình luận: Ai sở hữu một phong tục? (văn bản ví dụ)",
+  "text": "Wem gehört ein Brauch?\nIn einem kleinen Dorf am Fluss wird jedes Frühjahr ein Bootsfest gefeiert. Dieses Fest war lange nur den Einheimischen bekannt. Seit einigen Jahren aber kommen Busse voller Touristen, und die Zeremonie wird live im Internet übertragen. Für die Dorfgemeinschaft ist das Fluch und Segen zugleich. Einerseits bringt der Tourismus Geld, mit dem die Restaurierung des alten Gemeindehauses bezahlt werden konnte. Andererseits fürchten ältere Bewohner, das Fest verliere seine Bedeutung, wenn es vor allem für Kameras stattfinde. Einen einfachen Ausweg gibt es nicht. Entscheidend ist wohl, dass die Gemeinschaft selbst bestimmt, welche Teile des Festes öffentlich sein sollen und welche nicht.",
+  "vi": "Phong tục thuộc về ai?\nỞ một ngôi làng nhỏ bên sông, mỗi mùa xuân có lễ hội đua thuyền. Lễ hội này từ lâu chỉ người địa phương biết. Nhưng vài năm nay, xe buýt chở đầy khách du lịch kéo đến, và nghi lễ được phát trực tiếp trên mạng. Với cộng đồng trong làng, đó vừa là họa vừa là phúc. Một mặt, du lịch mang lại tiền, nhờ đó việc trùng tu nhà văn hóa cũ được chi trả. Mặt khác, người già lo lễ hội sẽ mất ý nghĩa nếu chủ yếu diễn ra cho máy quay. Không có lối ra đơn giản. Có lẽ điều quyết định là chính cộng đồng tự quyết phần nào của lễ hội được công khai, phần nào thì không.",
+  "questions": [
+   {"q_vi": "Was hat sich in den letzten Jahren geändert?", "options": ["Es kommen viele Touristen.", "Das Fest findet nicht mehr statt.", "Das Dorf ist umgezogen."], "answer": 0},
+   {"q_vi": "Was wurde mit dem Geld aus dem Tourismus bezahlt?", "options": ["die Restaurierung des Gemeindehauses", "neue Boote", "eine Straße"], "answer": 0},
+   {"q_vi": "Was ist laut Text entscheidend?", "options": ["dass die Gemeinschaft selbst bestimmt", "dass mehr Touristen kommen", "dass das Fest verboten wird"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Jedes Jahr im Februar feiert die Familie das Fest.", "vi": "Mỗi năm vào tháng Hai, gia đình tổ chức lễ."},
+  {"text": "Diesen Brauch kennen heute nur noch wenige.", "vi": "Phong tục này ngày nay chỉ còn ít người biết."},
+  {"text": "Das Haus steht unter Denkmalschutz.", "vi": "Ngôi nhà được bảo tồn là di tích."},
+  {"text": "Die Geschichte wurde mündlich überliefert.", "vi": "Câu chuyện được truyền miệng."},
+  {"text": "Das Fest stärkt die Gemeinschaft.", "vi": "Lễ hội gắn kết cộng đồng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Diesen Brauch kennen nur wenige.", "vi": "Phong tục này ít người biết."},
+   {"answer": "Jedes Jahr feiert das Dorf ein Fest.", "vi": "Mỗi năm làng tổ chức một lễ hội."},
+   {"answer": "Das Dorf hat seine Traditionen bewahrt.", "vi": "Làng đã gìn giữ truyền thống."},
+   {"answer": "Die Zeremonie beginnt am Morgen.", "vi": "Nghi lễ bắt đầu vào buổi sáng."},
+   {"answer": "Das Fest hat eine große Bedeutung.", "vi": "Lễ hội có ý nghĩa lớn."}
+  ],
+  "gap": [
+   {"text": "Jedes Jahr im Frühling ___ das Dorf ein Bootsfest.", "vi": "Mỗi năm vào mùa xuân làng tổ chức lễ đua thuyền.", "options": ["feiert", "das Dorf feiert", "gefeiert"], "answer": "feiert", "hint_vi": "thời gian đầu câu → động từ vị trí 2"},
+   {"text": "Den Tempel ___ wir gestern besucht.", "vi": "Ngôi đền thì hôm qua chúng tôi đã thăm.", "options": ["haben", "wir haben", "hat"], "answer": "haben", "hint_vi": "tân ngữ đầu câu → haben ngay sau"},
+   {"text": "Wir sahen ein altes Haus. ___ Haus steht unter Denkmalschutz.", "vi": "Chúng tôi thấy một ngôi nhà cổ. Ngôi nhà này được bảo tồn.", "options": ["Dieses", "Ein", "Kein"], "answer": "Dieses", "hint_vi": "thông tin đã biết → dieses"},
+   {"text": "Das Fest ist bekannter geworden ___ jedes andere.", "vi": "Lễ hội nổi tiếng hơn mọi lễ hội khác.", "options": ["als", "wie", "dass"], "answer": "als", "hint_vi": "so sánh hơn → als (đặt sau phân từ)"},
+   {"text": "Die Geschichte wurde mündlich ___.", "vi": "Câu chuyện được truyền miệng.", "options": ["überliefert", "bewahrt", "gewürdigt"], "answer": "überliefert", "hint_vi": "truyền lại → überliefern"},
+   {"text": "Der Handel hat die Architektur der Stadt ___.", "vi": "Thương mại đã định hình kiến trúc thành phố.", "options": ["geprägt", "bewahrt", "überliefert"], "answer": "geprägt", "hint_vi": "định hình → prägen"}
+  ],
+  "dictation": [
+   {"text": "Diesen Brauch kennen nur wenige.", "vi": "Phong tục này ít người biết."},
+   {"text": "Das Haus steht unter Denkmalschutz.", "vi": "Ngôi nhà được bảo tồn."},
+   {"text": "Das Fest hat Tradition.", "vi": "Lễ hội có truyền thống lâu đời."}
+  ],
+  "dialogue": {
+   "title_vi": "Thuyết minh về một lễ hội làng", "scene_vi": "Mày dẫn đoàn khách Đức đến một lễ hội làng (ví dụ tự đặt); ông Wagner hỏi.",
+   "turns": [
+    {"speaker": "Herr Wagner", "text": "Wie alt ist dieses Fest eigentlich?", "vi": "Lễ hội này bao nhiêu tuổi rồi?"},
+    {"choose": [
+     {"text": "Genau weiß das niemand. Nach der Überlieferung wird es seit mehreren Jahrhunderten gefeiert.", "ok": true, "why_vi": "Thận trọng (theo lời truyền lại), không bịa con số."},
+     {"text": "Es wurde genau im Jahr 1432 gegründet.", "ok": false, "why_vi": "Đưa con số không có nguồn – không nên khi thuyết minh."}
+    ]},
+    {"speaker": "Herr Wagner", "text": "Darf man die Zeremonie fotografieren?", "vi": "Có được chụp ảnh nghi lễ không?"},
+    {"choose": [
+     {"text": "Den Umzug dürfen Sie fotografieren, die Zeremonie im Tempel aber bitte nicht.", "ok": true, "why_vi": "Tân ngữ đầu câu để đối lập, động từ vị trí 2."},
+     {"text": "Den Umzug Sie dürfen fotografieren, aber nicht die Zeremonie.", "ok": false, "why_vi": "Tân ngữ đầu câu → động từ ngay sau: dürfen Sie."}
+    ]},
+    {"speaker": "Herr Wagner", "text": "Warum ist das Fest so wichtig für die Leute hier?", "vi": "Vì sao lễ hội quan trọng với người ở đây?"},
+    {"choose": [
+     {"text": "Für die Dorfbewohner hat es eine große Bedeutung, weil es die Gemeinschaft stärkt.", "ok": true, "why_vi": "Đưa đối tượng (für die Dorfbewohner) lên đầu, động từ vị trí 2."},
+     {"text": "Für die Dorfbewohner es hat eine große Bedeutung.", "ok": false, "why_vi": "Hai thành phần trước động từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Jedes", "Jahr", "feiert", "die", "Familie", "das", "Feste."], "wrong": 5, "fix": "Fest.", "why_vi": "das Fest (số ít), không thêm -e."},
+   {"words": ["Den", "Tempel", "haben", "wir", "gestern", "besuchen."], "wrong": 4, "fix": "besucht.", "why_vi": "Perfekt: haben + Partizip II."},
+   {"words": ["Das", "Dorf", "hat", "seine", "Bräuche", "bis", "heute", "geprägt."], "wrong": 7, "fix": "bewahrt.", "why_vi": "Gìn giữ phong tục → bewahren."},
+   {"words": ["Wir", "sahen", "einen", "Tempel.", "Ein", "Tempel", "ist", "alt."], "wrong": 4, "fix": "Dieser", "why_vi": "Thông tin đã biết → dieser."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Im Frühling feiert das Dorf ein Fest.", "Im Frühling das Dorf feiert ein Fest.", "Im Frühling das Dorf ein Fest feiert."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Betonung (Kontrast): ___", "options": ["Den Tempel haben wir gesehen, das Museum nicht.", "Den Tempel wir haben gesehen.", "Wir den Tempel haben gesehen."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Natürlichste Variante mit Ausklammerung:", "options": ["Es ist schöner geworden als früher.", "Es ist als früher schöner geworden.", "Es als früher ist schöner geworden."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Thema vor Rhema: \"Wir sahen ein Boot. ___ war sehr alt.\"", "options": ["Das Boot", "Ein Boot", "Kein Boot"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wie viele Satzglieder stehen vor dem Verb im Hauptsatz?", "options": ["genau eins", "zwei", "beliebig viele"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"überliefern\" bedeutet:", "options": ["truyền lại qua thế hệ", "trùng tu", "tôn vinh"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"immateriell\" bedeutet:", "options": ["phi vật thể", "quan trọng", "cổ xưa"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"phong tục\"", "answer": ["der Brauch"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nghi lễ\"", "answer": ["die Zeremonie"]},
+  {"type": "listen", "skill": "listening", "audio": "Das Handwerk hat mein Urgroßvater gelernt.", "q_vi": "Ai đã học nghề đầu tiên?", "options": ["cụ cố", "bố", "ông Trần"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Heute kaufen mehr Touristen als Einheimische.", "q_vi": "Ai mua nhiều hơn?", "options": ["khách du lịch", "người địa phương", "nhà hàng"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Dieses Fest war lange nur den Einheimischen bekannt.", "q_vi": "Wer kannte das Fest früher?", "options": ["nur die Einheimischen", "viele Touristen"], "answer": 0}
+ ]}
+}

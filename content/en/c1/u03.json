@@ -1,0 +1,162 @@
+{
+ "id": "en-c1-u03", "level": "C1", "order": 3,
+ "title": "Environment", "title_vi": "Môi trường",
+ "can_do": ["I can understand and discuss complex environmental issues.", "I can link ideas precisely with albeit, notwithstanding, inasmuch as, whereby, thereby and given that.", "I can write a balanced paragraph on causes, effects and solutions."],
+ "can_do_vi": ["Tôi hiểu và thảo luận được các vấn đề môi trường phức tạp.", "Tôi nối ý chính xác với albeit, notwithstanding, inasmuch as, whereby, thereby, given that.", "Tôi viết được đoạn văn cân bằng về nguyên nhân, hệ quả và giải pháp."],
+ "vocab": [
+  {"noun": "emission", "art": "an", "pl": "emissions", "ps": "z", "vi": "sự phát thải; khí thải", "ex": "Aviation accounts for a growing share of emissions.", "exvi": "Hàng không chiếm tỷ trọng phát thải ngày càng lớn."},
+  {"noun": "biodiversity", "nopl": true, "vi": "đa dạng sinh học", "ex": "The national park is famous for its biodiversity.", "exvi": "Vườn quốc gia nổi tiếng về đa dạng sinh học."},
+  {"noun": "pollution", "nopl": true, "vi": "sự ô nhiễm", "ex": "Air pollution is a serious problem in big cities.", "exvi": "Ô nhiễm không khí là vấn đề nghiêm trọng ở thành phố lớn."},
+  {"noun": "habitat", "art": "a", "pl": "habitats", "ps": "s", "vi": "môi trường sống", "ex": "The river is a natural habitat for many birds.", "exvi": "Con sông là môi trường sống tự nhiên của nhiều loài chim."},
+  {"noun": "drought", "art": "a", "pl": "droughts", "ps": "s", "vi": "hạn hán", "ex": "The region suffered a severe drought last year.", "exvi": "Năm ngoái vùng này chịu hạn hán nghiêm trọng."},
+  {"noun": "erosion", "nopl": true, "vi": "sự xói mòn", "ex": "Coastal erosion threatens several villages.", "exvi": "Xói mòn bờ biển đe dọa nhiều ngôi làng."},
+  {"noun": "conservation", "nopl": true, "vi": "sự bảo tồn", "ex": "Some of the ticket money goes to conservation projects.", "exvi": "Một phần tiền vé dành cho các dự án bảo tồn."},
+  {"noun": "pollutant", "art": "a", "pl": "pollutants", "ps": "s", "vi": "chất gây ô nhiễm", "ex": "Plastic is one of the most common pollutants in the ocean.", "exvi": "Nhựa là một trong những chất gây ô nhiễm phổ biến nhất ở đại dương."},
+  {"verb": "mitigate", "s3": "mitigates", "past": "mitigated", "vi": "giảm nhẹ", "ex": "Planting trees can help mitigate flooding.", "exvi": "Trồng cây có thể giúp giảm nhẹ lũ lụt."},
+  {"verb": "deplete", "s3": "depletes", "past": "depleted", "vi": "làm cạn kiệt", "ex": "Overfishing has depleted fish stocks in the bay.", "exvi": "Đánh bắt quá mức đã làm cạn kiệt cá trong vịnh."},
+  {"verb": "offset", "s3": "offsets", "past": "offset", "irr": true, "vi": "bù đắp", "ex": "Some airlines let passengers offset their emissions.", "exvi": "Một số hãng bay cho hành khách bù đắp lượng phát thải."},
+  {"word": "albeit", "pos": "conj", "vi": "mặc dù (+ tính từ / cụm từ)", "ex": "The project was successful, albeit expensive.", "exvi": "Dự án thành công, dù tốn kém."},
+  {"word": "notwithstanding", "pos": "prep", "vi": "bất chấp (+ danh từ, trang trọng)", "ex": "Notwithstanding the high cost, the city built the new railway.", "exvi": "Bất chấp chi phí cao, thành phố vẫn xây đường sắt mới."},
+  {"word": "whereby", "pos": "adv", "vi": "nhờ đó, theo đó (= by which)", "ex": "The town introduced a system whereby visitors pay a small fee.", "exvi": "Thị trấn áp dụng hệ thống theo đó khách trả một khoản phí nhỏ."},
+  {"word": "thereby", "pos": "adv", "vi": "nhờ đó, do đó", "ex": "The hotel installed solar panels, thereby reducing its energy bills.", "exvi": "Khách sạn lắp pin mặt trời, nhờ đó giảm hóa đơn điện."},
+  {"word": "irreversible", "pos": "adj", "vi": "không thể đảo ngược", "ex": "Some damage to the reef may be irreversible.", "exvi": "Một số tổn hại với rạn san hô có thể không đảo ngược được."}
+ ],
+ "grammar": {
+  "id": "en-g-advanced-linkers",
+  "title": "Advanced linkers",
+  "title_vi": "Từ nối nâng cao",
+  "explain": [
+   "albeit (= although it is / was) is followed by an adjective, adverb or noun phrase, not a full clause: The plan worked, albeit slowly.",
+   "notwithstanding (= despite, very formal) is followed by a noun phrase and can also come after the noun: Notwithstanding the cost, … / The cost notwithstanding, …",
+   "inasmuch as / insofar as (= to the extent that) limits a statement: The policy is useful inasmuch as it raises awareness.",
+   "whereby (= by which, through which) introduces a system or method: a scheme whereby hotels earn a green certificate.",
+   "thereby (= as a result of this) is usually followed by an -ing clause: The city banned cars, thereby reducing pollution.",
+   "given that / in that give reasons in a formal way: Given that the area is fragile, numbers should be limited. The trip was unusual in that it had no fixed schedule."
+  ],
+  "explain_vi": [
+   "albeit (= mặc dù nó …) đi với tính từ, trạng từ hoặc cụm danh từ, không đi với mệnh đề đầy đủ: The plan worked, albeit slowly (kế hoạch thành công, dù chậm).",
+   "notwithstanding (= bất chấp, rất trang trọng) + cụm danh từ, có thể đứng sau danh từ: Notwithstanding the cost, … / The cost notwithstanding, …",
+   "inasmuch as / insofar as (= ở mức độ mà) giới hạn câu nói: The policy is useful inasmuch as it raises awareness.",
+   "whereby (= theo đó, nhờ đó) giới thiệu một hệ thống, cách thức: a scheme whereby hotels earn a green certificate.",
+   "thereby (= nhờ đó, do đó) thường + V-ing: The city banned cars, thereby reducing pollution.",
+   "given that / in that nêu lý do trang trọng: Given that the area is fragile, … (vì khu vực này mong manh …). The trip was unusual in that … (chuyến đi khác thường ở chỗ …)."
+  ],
+  "table": {
+   "head": ["linker", "followed by", "example"],
+   "rows": [
+    ["albeit", "adjective / adverb / noun phrase", "successful, albeit expensive"], ["notwithstanding", "noun phrase", "notwithstanding the cost"],
+    ["inasmuch as", "clause", "useful inasmuch as it informs people"], ["whereby", "clause", "a system whereby guests reuse towels"], ["thereby", "-ing clause", "…, thereby saving water"], ["given that", "clause", "Given that it's fragile, …"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"dù\", \"bất chấp\", \"ở chỗ\", \"theo đó\", \"nhờ đó\", \"vì\". Lỗi hay gặp: \"albeit it was expensive\" (albeit không + mệnh đề), \"thereby reduce\" (phải reducing), dùng whereby cho nơi chốn (a town whereby I live – sai, phải where), và lạm dụng những từ này trong lời nói thường ngày.",
+  "correct": ["The project was a success, albeit a costly one.", "Notwithstanding the protests, the plan went ahead.", "The hotel reuses towels, thereby saving thousands of litres of water.", "Given that the reef is fragile, the number of divers should be limited."],
+  "wrong": [
+   {"text": "The trip was fun, albeit it was expensive.", "fix": "The trip was fun, albeit expensive.", "why_vi": "albeit + tính từ, không + mệnh đề."},
+   {"text": "The city banned cars, thereby reduce pollution.", "fix": "The city banned cars, thereby reducing pollution.", "why_vi": "thereby + V-ing."},
+   {"text": "This is the village whereby I grew up.", "fix": "This is the village where I grew up.", "why_vi": "Nơi chốn → where; whereby = theo cách đó."},
+   {"text": "Notwithstanding it rained, we went out.", "fix": "Notwithstanding the rain, we went out.", "why_vi": "notwithstanding + danh từ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Bài giảng ngắn về bảo vệ rạn san hô",
+  "lines": [
+   {"speaker": "Lecturer", "text": "Coral reefs support an enormous level of biodiversity, albeit covering only a tiny part of the ocean floor.", "vi": "Rạn san hô nuôi dưỡng mức đa dạng sinh học khổng lồ, dù chỉ phủ một phần rất nhỏ đáy đại dương."},
+   {"speaker": "Lecturer", "text": "Given that reefs are so fragile, some damage caused by pollutants may be irreversible.", "vi": "Vì rạn san hô rất mong manh, một số tổn hại do chất ô nhiễm có thể không đảo ngược được."},
+   {"speaker": "Lecturer", "text": "One island introduced a scheme whereby every diver pays a conservation fee.", "vi": "Một hòn đảo áp dụng cơ chế theo đó mỗi thợ lặn trả phí bảo tồn."},
+   {"speaker": "Lecturer", "text": "The money funds local rangers, thereby creating jobs as well as protecting the reef.", "vi": "Tiền này trả lương cho kiểm lâm địa phương, nhờ đó vừa tạo việc làm vừa bảo vệ rạn san hô."},
+   {"speaker": "Lecturer", "text": "Notwithstanding some initial complaints, most divers now support the fee.", "vi": "Bất chấp một số phàn nàn ban đầu, giờ đa số thợ lặn ủng hộ khoản phí."}
+  ],
+  "questions": [
+   {"q_vi": "What is special about coral reefs?", "options": ["They support huge biodiversity despite being small.", "They cover most of the ocean floor.", "They are not fragile."], "answer": 0},
+   {"q_vi": "What scheme did one island introduce?", "options": ["Every diver pays a conservation fee.", "Diving is banned.", "Divers must plant coral."], "answer": 0},
+   {"q_vi": "What do most divers think now?", "options": ["They support the fee.", "They refuse to pay.", "They stopped diving."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài luận: Du lịch sinh thái có thật sự xanh?",
+  "text": "Is ecotourism really green?\nEcotourism is often presented as a solution to environmental problems, albeit one with limitations. In theory, it works through a simple mechanism whereby visitors pay to see nature, thereby giving local communities a financial reason to protect it. Inasmuch as this creates jobs in conservation rather than in logging or overfishing, the idea is persuasive. Notwithstanding these benefits, critics point out that most ecotourists still fly long distances, and the emissions from a single flight can offset years of careful local work. Moreover, popular sites can suffer from erosion and waste if visitor numbers are not controlled. Given that some ecosystems are already close to collapse, the answer may lie not in more tourism, but in better-managed tourism.",
+  "vi": "Du lịch sinh thái có thật sự xanh?\nDu lịch sinh thái thường được giới thiệu như giải pháp cho các vấn đề môi trường, dù là giải pháp có giới hạn. Về lý thuyết, nó vận hành qua một cơ chế đơn giản theo đó du khách trả tiền để ngắm thiên nhiên, nhờ đó cộng đồng địa phương có lý do tài chính để bảo vệ thiên nhiên. Ở mức độ nó tạo việc làm trong bảo tồn thay vì khai thác gỗ hay đánh bắt quá mức, ý tưởng này thuyết phục. Bất chấp những lợi ích đó, người phê bình chỉ ra rằng đa số khách du lịch sinh thái vẫn bay đường dài, và phát thải từ một chuyến bay có thể xóa đi nhiều năm nỗ lực ở địa phương. Hơn nữa, các điểm nổi tiếng có thể bị xói mòn và rác thải nếu không kiểm soát lượng khách. Vì một số hệ sinh thái đã gần sụp đổ, câu trả lời có lẽ không nằm ở nhiều du lịch hơn, mà ở du lịch được quản lý tốt hơn.",
+  "questions": [
+   {"q_vi": "How does ecotourism work in theory?", "options": ["Visitors pay to see nature, giving communities a reason to protect it.", "Visitors plant trees.", "The government pays local people."], "answer": 0},
+   {"q_vi": "What is the critics' main point?", "options": ["Long-distance flights cause emissions.", "Ecotourism is too cheap.", "Nobody wants to visit nature."], "answer": 0},
+   {"q_vi": "What does the writer conclude?", "options": ["Tourism should be better managed.", "Tourism should be banned.", "More tourism is the answer."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "The project was a success, albeit a costly one.", "vi": "Dự án thành công, dù tốn kém."},
+  {"text": "Notwithstanding the protests, the plan went ahead.", "vi": "Bất chấp phản đối, kế hoạch vẫn được tiến hành."},
+  {"text": "The hotel reuses towels, thereby saving water.", "vi": "Khách sạn dùng lại khăn, nhờ đó tiết kiệm nước."},
+  {"text": "Given that the reef is fragile, numbers should be limited.", "vi": "Vì rạn san hô mong manh, nên giới hạn số khách."},
+  {"text": "Some damage may be irreversible.", "vi": "Một số tổn hại có thể không đảo ngược được."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "It worked, albeit slowly.", "vi": "Nó hiệu quả, dù chậm."},
+   {"answer": "Deforestation destroys habitats.", "vi": "Phá rừng phá hủy môi trường sống."},
+   {"answer": "The region suffered a drought.", "vi": "Vùng này bị hạn hán."},
+   {"answer": "Trees help mitigate flooding.", "vi": "Cây giúp giảm nhẹ lũ."},
+   {"answer": "Overfishing depleted the stocks.", "vi": "Đánh bắt quá mức làm cạn kiệt nguồn cá."}
+  ],
+  "gap": [
+   {"text": "The tour was enjoyable, ___ a little tiring.", "vi": "Tour thú vị, dù hơi mệt.", "options": ["albeit", "notwithstanding", "whereby"], "answer": "albeit", "hint_vi": "albeit + tính từ"},
+   {"text": "___ the bad weather, the festival took place.", "vi": "Bất chấp thời tiết xấu, lễ hội vẫn diễn ra.", "options": ["Notwithstanding", "Albeit", "Thereby"], "answer": "Notwithstanding", "hint_vi": "notwithstanding + danh từ"},
+   {"text": "They introduced a system ___ guests can refill their bottles.", "vi": "Họ áp dụng hệ thống theo đó khách có thể đổ đầy chai.", "options": ["whereby", "thereby", "albeit"], "answer": "whereby", "hint_vi": "hệ thống theo đó → whereby"},
+   {"text": "The city banned plastic bags, thereby ___ waste.", "vi": "Thành phố cấm túi nhựa, nhờ đó giảm rác.", "options": ["reducing", "reduce", "reduced"], "answer": "reducing", "hint_vi": "thereby + V-ing"},
+   {"text": "___ that the island is small, visitor numbers must be limited.", "vi": "Vì hòn đảo nhỏ, phải giới hạn số khách.", "options": ["Given", "Albeit", "Whereby"], "answer": "Given", "hint_vi": "given that = vì"},
+   {"text": "Coastal ___ threatens several villages.", "vi": "Xói mòn bờ biển đe dọa nhiều làng.", "options": ["erosion", "drought", "habitat"], "answer": "erosion", "hint_vi": "xói mòn → erosion"}
+  ],
+  "dictation": [
+   {"text": "It worked, albeit slowly.", "vi": "Nó hiệu quả, dù chậm."},
+   {"text": "Some damage is irreversible.", "vi": "Một số tổn hại không đảo ngược được."},
+   {"text": "Conservation costs money.", "vi": "Bảo tồn tốn tiền."}
+  ],
+  "dialogue": {
+   "title_vi": "Thuyết minh ở vườn quốc gia", "scene_vi": "Mày dẫn khách ở một vườn quốc gia (ví dụ); ông Carter hỏi về bảo tồn.",
+   "turns": [
+    {"speaker": "Mr. Carter", "text": "Why is there an entrance fee here?", "vi": "Sao ở đây lại thu phí vào cửa?"},
+    {"choose": [
+     {"text": "It's part of a scheme whereby visitors help fund conservation.", "ok": true, "why_vi": "whereby giới thiệu cơ chế."},
+     {"text": "It's part of a scheme thereby visitors help fund conservation.", "ok": false, "why_vi": "thereby + V-ing; ở đây cần whereby."}
+    ]},
+    {"speaker": "Mr. Carter", "text": "Has it worked?", "vi": "Có hiệu quả không?"},
+    {"choose": [
+     {"text": "Yes, albeit slowly. The number of rare birds has started to rise again.", "ok": true, "why_vi": "albeit + trạng từ."},
+     {"text": "Yes, albeit it has been slow.", "ok": false, "why_vi": "albeit không đi với mệnh đề."}
+    ]},
+    {"speaker": "Mr. Carter", "text": "And what about the farmers living near the park?", "vi": "Còn nông dân sống gần vườn thì sao?"},
+    {"choose": [
+     {"text": "Many now work as rangers, thereby earning more than they did from logging.", "ok": true, "why_vi": "thereby + V-ing."},
+     {"text": "Many now work as rangers, thereby earn more money.", "ok": false, "why_vi": "thereby + V-ing: earning."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["The", "trip", "was", "fun,", "albeit", "it", "expensive."], "wrong": 5, "fix": "–", "why_vi": "albeit + tính từ: bỏ it (gõ –)."},
+   {"words": ["They", "banned", "cars,", "thereby", "reduce", "pollution."], "wrong": 4, "fix": "reducing", "why_vi": "thereby + V-ing."},
+   {"words": ["This", "is", "the", "village", "whereby", "I", "grew", "up."], "wrong": 4, "fix": "where", "why_vi": "Nơi chốn → where."},
+   {"words": ["Planting", "trees", "can", "deplete", "flooding."], "wrong": 3, "fix": "mitigate", "why_vi": "Giảm nhẹ lũ → mitigate."}
+  ],
+  "aanthe": [
+   {"word": "emission", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "habitat", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "irreversible change", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "severe drought", "answer": "a", "why_vi": "/s/ là phụ âm"},
+   {"word": "unusual pollutant", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "European habitat", "answer": "a", "why_vi": "European đọc /j/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "The hotel was comfortable, ___ a bit noisy.", "options": ["albeit", "whereby", "notwithstanding"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The council planted trees, thereby ___ the risk of floods.", "options": ["reducing", "reduce", "to reduce"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["Notwithstanding the cost, they built it.", "Notwithstanding it was costly, they built it.", "Albeit the cost, they built it."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "a scheme ___ customers return empty bottles", "options": ["whereby", "thereby", "albeit"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Given that\" means:", "options": ["vì, xét rằng", "mặc dù", "nhờ đó"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"deforestation\" nghĩa là gì?", "options": ["nạn phá rừng", "hạn hán", "xói mòn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"mitigate\" nghĩa là gì?", "options": ["giảm nhẹ", "làm cạn kiệt", "bù đắp"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"đa dạng sinh học\"", "answer": ["biodiversity"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"môi trường sống\"", "answer": ["habitat", "a habitat"]},
+  {"type": "listen", "skill": "listening", "audio": "One island introduced a scheme whereby every diver pays a conservation fee.", "q_vi": "Hòn đảo áp dụng gì?", "options": ["mỗi thợ lặn trả phí bảo tồn", "cấm lặn", "trồng san hô"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Notwithstanding some initial complaints, most divers now support the fee.", "q_vi": "Giờ thợ lặn nghĩ gì về khoản phí?", "options": ["đa số ủng hộ", "đa số phản đối", "không ai biết"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "The emissions from a single flight can offset years of careful local work.", "q_vi": "What can a single flight do?", "options": ["cancel out years of local work", "support local work"], "answer": 0}
+ ]}
+}

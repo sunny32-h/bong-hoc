@@ -1,0 +1,905 @@
+{
+ "id": "de-c1-u09",
+ "course": "de",
+ "level": "C1",
+ "order": 9,
+ "title": "Sprache & Wortbildung",
+ "title_vi": "Ngôn ngữ & cấu tạo từ",
+ "can_do_vi": [
+  "Tôi đoán được nghĩa từ lạ qua các bộ phận của nó (tiền tố, hậu tố, từ ghép).",
+  "Tôi giải thích được nghĩa của hậu tố -los, -haft, -bar, -lich và tiền tố ver-, zer-, ent-, miss-.",
+  "Tôi nói được về ngôn ngữ, phương ngữ và sự hiểu lầm."
+ ],
+ "vocab": [
+  {
+   "id": "de-c1-u09-v01",
+   "lemma": "Wortschatz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Wortschätze",
+   "meaning_vi": "vốn từ vựng",
+   "examples": [
+    {
+     "de": "Durch Lesen vergrößert man seinen Wortschatz.",
+     "vi": "Đọc sách giúp mở rộng vốn từ."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v02",
+   "lemma": "Wortbildung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Wortbildungen",
+   "meaning_vi": "cấu tạo từ",
+   "examples": [
+    {
+     "de": "Die Wortbildung im Deutschen ist sehr produktiv.",
+     "vi": "Cấu tạo từ trong tiếng Đức rất phong phú."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v03",
+   "lemma": "Vorsilbe",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Vorsilben",
+   "meaning_vi": "tiền tố",
+   "examples": [
+    {
+     "de": "Die Vorsilbe \"zer-\" bedeutet oft, dass etwas kaputtgeht.",
+     "vi": "Tiền tố \"zer-\" thường có nghĩa là thứ gì đó bị hỏng."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v04",
+   "lemma": "Redewendung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Redewendungen",
+   "meaning_vi": "thành ngữ, cách nói",
+   "examples": [
+    {
+     "de": "Viele Redewendungen kann man nicht wörtlich übersetzen.",
+     "vi": "Nhiều thành ngữ không dịch từng chữ được."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v05",
+   "lemma": "Fremdwort",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Fremdwörter",
+   "meaning_vi": "từ ngoại lai",
+   "examples": [
+    {
+     "de": "Viele Fremdwörter im Deutschen kommen aus dem Englischen.",
+     "vi": "Nhiều từ ngoại lai trong tiếng Đức đến từ tiếng Anh."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v06",
+   "lemma": "Dialekt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Dialekte",
+   "meaning_vi": "phương ngữ",
+   "examples": [
+    {
+     "de": "In Bayern spricht man einen ganz anderen Dialekt als in Hamburg.",
+     "vi": "Ở Bayern người ta nói phương ngữ rất khác ở Hamburg."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v07",
+   "lemma": "hilflos",
+   "pos": "adj",
+   "meaning_vi": "bất lực, không được giúp",
+   "examples": [
+    {
+     "de": "Ohne Sprachkenntnisse fühlte ich mich am Amt hilflos.",
+     "vi": "Không biết tiếng, tôi thấy bất lực ở cơ quan."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v08",
+   "lemma": "fehlerhaft",
+   "pos": "adj",
+   "meaning_vi": "có lỗi, sai sót",
+   "examples": [
+    {
+     "de": "Die Übersetzung war leider fehlerhaft.",
+     "vi": "Tiếc là bản dịch có lỗi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v09",
+   "lemma": "zweifelhaft",
+   "pos": "adj",
+   "meaning_vi": "đáng ngờ",
+   "examples": [
+    {
+     "de": "Die Quelle des Artikels ist zweifelhaft.",
+     "vi": "Nguồn của bài báo đáng ngờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v10",
+   "lemma": "mühelos",
+   "pos": "adj",
+   "meaning_vi": "không cần cố gắng, dễ dàng",
+   "examples": [
+    {
+     "de": "Sie wechselt mühelos zwischen drei Sprachen.",
+     "vi": "Cô ấy chuyển đổi dễ dàng giữa ba thứ tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v11",
+   "lemma": "unverständlich",
+   "pos": "adj",
+   "meaning_vi": "khó hiểu, không hiểu được",
+   "examples": [
+    {
+     "de": "Der Brief vom Amt war für mich völlig unverständlich.",
+     "vi": "Lá thư của cơ quan với tôi hoàn toàn khó hiểu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v12",
+   "lemma": "zerlegen",
+   "pos": "verb",
+   "praesens_3sg": "zerlegt",
+   "perfekt": "hat zerlegt",
+   "meaning_vi": "tách ra, tháo rời",
+   "examples": [
+    {
+     "de": "Lange Wörter kann man in ihre Teile zerlegen.",
+     "vi": "Từ dài có thể tách thành các phần."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v13",
+   "lemma": "verschlechtern",
+   "pos": "verb",
+   "praesens_3sg": "verschlechtert",
+   "perfekt": "hat verschlechtert",
+   "meaning_vi": "làm xấu đi",
+   "examples": [
+    {
+     "de": "Ohne Übung hat sich mein Deutsch verschlechtert.",
+     "vi": "Không luyện, tiếng Đức của tôi kém đi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v14",
+   "lemma": "entschlüsseln",
+   "pos": "verb",
+   "praesens_3sg": "entschlüsselt",
+   "perfekt": "hat entschlüsselt",
+   "meaning_vi": "giải mã",
+   "examples": [
+    {
+     "de": "Mit etwas Übung kann man lange Wörter leicht entschlüsseln.",
+     "vi": "Luyện một chút là giải mã từ dài dễ dàng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v15",
+   "lemma": "missverstehen",
+   "pos": "verb",
+   "praesens_3sg": "missversteht",
+   "perfekt": "hat missverstanden",
+   "meaning_vi": "hiểu lầm",
+   "examples": [
+    {
+     "de": "Ich habe die Frage leider missverstanden.",
+     "vi": "Tiếc là tôi đã hiểu lầm câu hỏi."
+    }
+   ],
+   "forms": [
+    "missverstanden"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u09-v16",
+   "lemma": "verdeutlichen",
+   "pos": "verb",
+   "praesens_3sg": "verdeutlicht",
+   "perfekt": "hat verdeutlicht",
+   "meaning_vi": "làm rõ",
+   "examples": [
+    {
+     "de": "Ein Beispiel kann die Regel verdeutlichen.",
+     "vi": "Một ví dụ có thể làm rõ quy tắc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann unbekannte Wörter über ihre Bausteine (Vorsilben, Nachsilben, Komposita) erschließen.",
+  "Ich kann die Bedeutung von Nachsilben wie -los, -haft, -bar, -lich und Vorsilben wie ver-, zer-, ent-, miss- erklären.",
+  "Ich kann über Sprache, Dialekte und Missverständnisse sprechen."
+ ],
+ "grammar": {
+  "id": "de-g-wortbildung",
+  "title": "Wortbildung: Vorsilben und Nachsilben",
+  "title_vi": "Cấu tạo từ: tiền tố và hậu tố",
+  "explain": [
+   "Viele lange Wörter lassen sich aus bekannten Teilen erschließen. Bei Komposita bestimmt das letzte Wort die Grundbedeutung und den Artikel: die Sprach|schule ist eine Schule.",
+   "Nachsilben bei Adjektiven: -los = ohne (hilflos, mühelos), -haft = mit der Eigenschaft von, oft negativ (fehlerhaft, zweifelhaft), -bar = kann gemacht werden (lesbar, machbar), -lich bildet Adjektive aus Verben und Nomen (verständlich, ärztlich); un- verneint (unverständlich).",
+   "Vorsilben bei Verben (nicht trennbar, Partizip II ohne ge-): ver- oft = Veränderung oder Fehler (verschlechtern, sich verlaufen), zer- = kaputt, in Teile (zerlegen, zerstören), ent- = weg, Gegenteil (entschlüsseln, entfernen), miss- = falsch (missverstehen, misslingen).",
+   "Aus Adjektiven werden Verben: deutlich → verdeutlichen, schlecht → verschlechtern, einfach → vereinfachen.",
+   "Lesetipp: Zuerst den Stamm suchen, dann Vorsilbe und Nachsilbe deuten. unverständlich = un + verständ + lich = nicht zu verstehen."
+  ],
+  "explain_vi": [
+   "Nhiều từ dài đoán được nghĩa từ các phần quen thuộc. Với từ ghép, từ cuối quyết định nghĩa gốc và mạo từ: die Sprach|schule là một ngôi trường.",
+   "Hậu tố tính từ: -los = không có (hilflos, mühelos), -haft = mang tính chất của, hay mang nghĩa xấu (fehlerhaft, zweifelhaft), -bar = có thể được làm (lesbar), -lich tạo tính từ từ động từ và danh từ (verständlich); un- phủ định (unverständlich).",
+   "Tiền tố động từ (không tách, Partizip II không có ge-): ver- thường = thay đổi hoặc sai (verschlechtern, sich verlaufen), zer- = hỏng, thành mảnh (zerlegen, zerstören), ent- = rời đi, ngược lại (entschlüsseln, entfernen), miss- = sai (missverstehen).",
+   "Từ tính từ tạo động từ: deutlich → verdeutlichen (làm rõ), schlecht → verschlechtern (làm xấu đi), einfach → vereinfachen (đơn giản hóa).",
+   "Mẹo đọc: tìm gốc từ trước, rồi đoán tiền tố và hậu tố. unverständlich = un + verständ + lich = không hiểu được."
+  ],
+  "table": {
+   "head": [
+    "Baustein",
+    "Bedeutung",
+    "Beispiele"
+   ],
+   "rows": [
+    [
+     "-los",
+     "không có",
+     "hilflos, mühelos, arbeitslos"
+    ],
+    [
+     "-haft",
+     "có tính chất (thường xấu)",
+     "fehlerhaft, zweifelhaft"
+    ],
+    [
+     "-bar",
+     "có thể được làm",
+     "lesbar, machbar, essbar"
+    ],
+    [
+     "zer-",
+     "hỏng, thành mảnh",
+     "zerlegen, zerstören"
+    ],
+    [
+     "ent-",
+     "rời đi, ngược lại",
+     "entschlüsseln, entfernen"
+    ],
+    [
+     "miss-",
+     "sai",
+     "missverstehen, misslingen"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt ghép từ bằng cách thêm chữ (\"không\", \"bất\", \"vô\": vô ích, bất lực). Tiếng Đức gắn tiền tố, hậu tố thành một từ, và tiền tố đổi cả cách chia: missverstehen → hat missverstanden (không có ge-). Lỗi hay gặp: viết \"hat gemissverstanden\", \"hat zergelegt\", và nhầm -los (không có) với -voll (đầy): hilflos ≠ hilfsbereit.",
+  "correct": [
+   "Ich habe die Frage leider missverstanden.",
+   "Die Übersetzung war fehlerhaft.",
+   "Lange Wörter kann man in ihre Teile zerlegen.",
+   "Ein Beispiel verdeutlicht die Regel."
+  ],
+  "wrong": [
+   {
+    "text": "Ich habe dich gemissverstanden.",
+    "fix": "Ich habe dich missverstanden.",
+    "why_vi": "Tiền tố không tách → Partizip II không có ge-."
+   },
+   {
+    "text": "Er hat das Wort zergelegt.",
+    "fix": "Er hat das Wort zerlegt.",
+    "why_vi": "zer- không tách → không có ge-."
+   },
+   {
+    "text": "Ohne Hilfe fühlte ich mich hilfsbereit.",
+    "fix": "Ohne Hilfe fühlte ich mich hilflos.",
+    "why_vi": "hilflos = bất lực; hilfsbereit = sẵn lòng giúp."
+   },
+   {
+    "text": "Der Text ist unverstehbar.",
+    "fix": "Der Text ist unverständlich.",
+    "why_vi": "Dạng chuẩn: unverständlich."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Podcast: Vì sao từ tiếng Đức dài thế?",
+  "lines": [
+   {
+    "speaker": "Moderatorin",
+    "text": "Heute geht es um lange deutsche Wörter. Viele Lernende fühlen sich davor hilflos.",
+    "vi": "Hôm nay nói về từ dài tiếng Đức. Nhiều người học thấy bất lực trước chúng."
+   },
+   {
+    "speaker": "Sprachforscher",
+    "text": "Dabei sind sie gar nicht so schwer. Man muss sie nur in ihre Teile zerlegen.",
+    "vi": "Thật ra chúng không khó lắm. Chỉ cần tách chúng thành từng phần."
+   },
+   {
+    "speaker": "Sprachforscher",
+    "text": "Nehmen wir \"Reiseveranstalter\": Reise plus Veranstalter, also jemand, der Reisen veranstaltet.",
+    "vi": "Lấy ví dụ \"Reiseveranstalter\": Reise cộng Veranstalter, tức là người tổ chức các chuyến đi."
+   },
+   {
+    "speaker": "Moderatorin",
+    "text": "Und warum ist es \"der\" Reiseveranstalter?",
+    "vi": "Vậy sao lại là \"der\" Reiseveranstalter?"
+   },
+   {
+    "speaker": "Sprachforscher",
+    "text": "Weil immer das letzte Wort den Artikel bestimmt. Mit dieser Regel kann man viele Wörter mühelos entschlüsseln.",
+    "vi": "Vì từ cuối luôn quyết định mạo từ. Với quy tắc này, nhiều từ giải mã dễ dàng."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie fühlen sich viele Lernende vor langen Wörtern?",
+    "options": [
+     "hilflos",
+     "mühelos",
+     "glücklich"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was soll man mit langen Wörtern tun?",
+    "options": [
+     "sie in ihre Teile zerlegen",
+     "sie auswendig lernen",
+     "sie vermeiden"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bestimmt den Artikel eines Kompositums?",
+    "options": [
+     "das letzte Wort",
+     "das erste Wort",
+     "die Länge des Wortes"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết: Học tiếng địa phương",
+  "text": "Hochdeutsch oder Dialekt?\nWer in Deutschland, Österreich oder der Schweiz lebt, merkt schnell: Das im Kurs gelernte Hochdeutsch ist nicht die einzige Variante. In vielen Regionen sprechen Menschen im Alltag Dialekt, der für Lernende oft unverständlich ist. Viele fühlen sich deshalb anfangs hilflos und glauben, ihr Deutsch habe sich verschlechtert. Doch das ist ein Missverständnis: Auch Muttersprachler aus anderen Regionen verstehen nicht jeden Dialekt mühelos. Hilfreich ist es, offen zu fragen, wenn man etwas missverstanden hat. Die meisten Menschen wechseln dann gern ins Hochdeutsche. Und wer ein paar regionale Redewendungen lernt, gewinnt schnell Sympathien.",
+  "vi": "Tiếng Đức chuẩn hay phương ngữ?\nAi sống ở Đức, Áo hay Thụy Sĩ đều sớm nhận ra: tiếng Đức chuẩn học ở lớp không phải biến thể duy nhất. Nhiều vùng dùng phương ngữ hằng ngày, thứ mà người học thường không hiểu nổi. Vì vậy lúc đầu nhiều người thấy bất lực và tưởng tiếng Đức của mình kém đi. Nhưng đó là hiểu lầm: người bản ngữ ở vùng khác cũng không hiểu dễ dàng mọi phương ngữ. Điều hữu ích là thẳng thắn hỏi khi mình hiểu lầm điều gì. Phần lớn mọi người sẽ vui vẻ chuyển sang tiếng Đức chuẩn. Và ai học vài thành ngữ địa phương thì nhanh chóng được quý mến.",
+  "questions": [
+   {
+    "q_vi": "Was glauben viele Lernende anfangs?",
+    "options": [
+     "Ihr Deutsch habe sich verschlechtert.",
+     "Dialekte seien leicht.",
+     "Hochdeutsch werde nicht verstanden."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Verstehen alle Muttersprachler jeden Dialekt mühelos?",
+    "options": [
+     "Nein.",
+     "Ja.",
+     "Der Text sagt nichts dazu."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was empfiehlt der Text?",
+    "options": [
+     "offen fragen, wenn man etwas missverstanden hat",
+     "nur Dialekt lernen",
+     "nicht mehr sprechen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich habe die Frage leider missverstanden.",
+    "vi": "Tiếc là tôi đã hiểu lầm câu hỏi."
+   },
+   {
+    "text": "Lange Wörter kann man in ihre Teile zerlegen.",
+    "vi": "Từ dài có thể tách thành từng phần."
+   },
+   {
+    "text": "Der Brief war für mich unverständlich.",
+    "vi": "Lá thư với tôi khó hiểu."
+   },
+   {
+    "text": "Sie wechselt mühelos zwischen drei Sprachen.",
+    "vi": "Cô ấy chuyển ba thứ tiếng dễ dàng."
+   },
+   {
+    "text": "Ein Beispiel kann die Regel verdeutlichen.",
+    "vi": "Một ví dụ có thể làm rõ quy tắc."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich habe dich missverstanden.",
+    "vi": "Tôi đã hiểu lầm bạn."
+   },
+   {
+    "answer": "Die Quelle ist zweifelhaft.",
+    "vi": "Nguồn này đáng ngờ."
+   },
+   {
+    "answer": "Die Übersetzung war fehlerhaft.",
+    "vi": "Bản dịch có lỗi."
+   },
+   {
+    "answer": "Lesen vergrößert den Wortschatz.",
+    "vi": "Đọc giúp tăng vốn từ."
+   },
+   {
+    "answer": "Er spricht einen starken Dialekt.",
+    "vi": "Anh ấy nói phương ngữ nặng."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ohne Hoffnung = ___",
+    "vi": "không có hy vọng",
+    "options": [
+     "hoffnungslos",
+     "hoffnungsvoll",
+     "hoffnungsbar"
+    ],
+    "answer": "hoffnungslos",
+    "hint_vi": "-los = không có"
+   },
+   {
+    "text": "Was man lesen kann, ist ___.",
+    "vi": "Cái đọc được là …",
+    "options": [
+     "lesbar",
+     "leselos",
+     "lesehaft"
+    ],
+    "answer": "lesbar",
+    "hint_vi": "-bar = có thể được làm"
+   },
+   {
+    "text": "Ich habe die Aufgabe ___.",
+    "vi": "Tôi đã hiểu lầm bài tập.",
+    "options": [
+     "missverstanden",
+     "gemissverstanden",
+     "missverstehen"
+    ],
+    "answer": "missverstanden",
+    "hint_vi": "miss- không tách → không có ge-"
+   },
+   {
+    "text": "deutlich → ___ (deutlich machen)",
+    "vi": "làm rõ",
+    "options": [
+     "verdeutlichen",
+     "entdeutlichen",
+     "zerdeutlichen"
+    ],
+    "answer": "verdeutlichen",
+    "hint_vi": "ver- + tính từ → động từ"
+   },
+   {
+    "text": "Eine Übersetzung mit vielen Fehlern ist ___.",
+    "vi": "Bản dịch nhiều lỗi là …",
+    "options": [
+     "fehlerhaft",
+     "fehlerlos",
+     "fehlbar"
+    ],
+    "answer": "fehlerhaft",
+    "hint_vi": "-haft = có tính chất (xấu)"
+   },
+   {
+    "text": "Den Code kann man nur mit einem Schlüssel ___.",
+    "vi": "Mã chỉ giải được bằng khóa.",
+    "options": [
+     "entschlüsseln",
+     "verschlüsseln",
+     "zerschlüsseln"
+    ],
+    "answer": "entschlüsseln",
+    "hint_vi": "ent- = ngược lại (giải mã)"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich habe dich missverstanden.",
+    "vi": "Tôi hiểu lầm bạn."
+   },
+   {
+    "text": "Der Text ist unverständlich.",
+    "vi": "Văn bản khó hiểu."
+   },
+   {
+    "text": "Das war mühelos.",
+    "vi": "Việc đó dễ dàng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách đọc một từ dài",
+   "scene_vi": "Bà Lorenz hỏi mày một từ trên biển ở sân bay Frankfurt khi đi cùng đoàn.",
+   "turns": [
+    {
+     "speaker": "Frau Lorenz",
+     "text": "Sie lernen doch Deutsch. Was bedeutet \"Gepäckaufbewahrung\"?",
+     "vi": "Anh/chị học tiếng Đức mà. \"Gepäckaufbewahrung\" là gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Man kann es zerlegen: Gepäck plus Aufbewahrung, also ein Ort, wo man Gepäck aufbewahren kann.",
+       "ok": true,
+       "why_vi": "Tách từ ghép đúng cách."
+      },
+      {
+       "text": "Man kann es zergelegt: Gepäck und Aufbewahrung.",
+       "ok": false,
+       "why_vi": "Sai dạng động từ: zerlegen."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lorenz",
+     "text": "Und ist es der, die oder das?",
+     "vi": "Thế là der, die hay das?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Die, weil das letzte Wort \"die Aufbewahrung\" ist.",
+       "ok": true,
+       "why_vi": "Từ cuối quyết định mạo từ."
+      },
+      {
+       "text": "Das, weil das erste Wort \"das Gepäck\" ist.",
+       "ok": false,
+       "why_vi": "Mạo từ theo từ CUỐI, không phải từ đầu."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lorenz",
+     "text": "Toll! Ich hatte das Schild vorhin völlig missverstanden.",
+     "vi": "Hay quá! Lúc nãy tôi đã hiểu nhầm hẳn tấm biển."
+    },
+    {
+     "choose": [
+      {
+       "text": "Das passiert vielen. Lange Wörter sind nur auf den ersten Blick unverständlich.",
+       "ok": true,
+       "why_vi": "Đáp lại tự nhiên, dùng đúng từ."
+      },
+      {
+       "text": "Das passiert vielen. Lange Wörter sind hilflos.",
+       "ok": false,
+       "why_vi": "Sai nghĩa: hilflos dùng cho người."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "dich",
+     "gemissverstanden."
+    ],
+    "wrong": 3,
+    "fix": "missverstanden.",
+    "why_vi": "Không có ge-."
+   },
+   {
+    "words": [
+     "Ohne",
+     "Hilfe",
+     "war",
+     "ich",
+     "hilfsbereit."
+    ],
+    "wrong": 4,
+    "fix": "hilflos.",
+    "why_vi": "Không có ai giúp → hilflos."
+   },
+   {
+    "words": [
+     "Die",
+     "Übersetzung",
+     "war",
+     "fehlerlos,",
+     "überall",
+     "gab",
+     "es",
+     "Fehler."
+    ],
+    "wrong": 3,
+    "fix": "fehlerhaft,",
+    "why_vi": "Đầy lỗi → fehlerhaft."
+   },
+   {
+    "words": [
+     "Er",
+     "hat",
+     "das",
+     "Wort",
+     "in",
+     "Teile",
+     "zergelegt."
+    ],
+    "wrong": 6,
+    "fix": "zerlegt.",
+    "why_vi": "zer- không tách → không có ge-."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"-los\" bedeutet:",
+    "options": [
+     "không có",
+     "có thể được làm",
+     "đầy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Partizip II von \"missverstehen\":",
+    "options": [
+     "missverstanden",
+     "gemissverstanden",
+     "missgeverstanden"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Vorsilbe \"zer-\" bedeutet oft:",
+    "options": [
+     "hỏng, thành mảnh",
+     "lặp lại",
+     "cùng nhau"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Artikel: \"Sprach\" + \"schule\" = ___ Sprachschule",
+    "options": [
+     "die",
+     "der",
+     "das"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "einfach → ___ (einfacher machen)",
+    "options": [
+     "vereinfachen",
+     "zereinfachen",
+     "enteinfachen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"zweifelhaft\" bedeutet:",
+    "options": [
+     "đáng ngờ",
+     "chắc chắn",
+     "dễ dàng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Redewendung\" bedeutet:",
+    "options": [
+     "thành ngữ, cách nói",
+     "phương ngữ",
+     "tiền tố"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"vốn từ vựng\"",
+    "answer": [
+     "der Wortschatz"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"phương ngữ\"",
+    "answer": [
+     "der Dialekt"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Man muss sie nur in ihre Teile zerlegen.",
+    "q_vi": "Nên làm gì với từ dài?",
+    "options": [
+     "tách thành từng phần",
+     "học thuộc",
+     "bỏ qua"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Weil immer das letzte Wort den Artikel bestimmt.",
+    "q_vi": "Cái gì quyết định mạo từ?",
+    "options": [
+     "từ cuối",
+     "từ đầu",
+     "độ dài từ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Auch Muttersprachler aus anderen Regionen verstehen nicht jeden Dialekt mühelos.",
+    "q_vi": "Haben nur Lernende Probleme mit Dialekten?",
+    "options": [
+     "Nein.",
+     "Ja."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

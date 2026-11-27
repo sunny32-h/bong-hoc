@@ -1,0 +1,154 @@
+{
+ "id": "de-c1-u03", "level": "C1", "order": 3,
+ "title": "Umwelt & Verantwortung", "title_vi": "Môi trường & trách nhiệm",
+ "can_do": ["Ich kann komplexe Argumente zu Umwelt- und Klimafragen verstehen und gewichten.", "Ich kann Gedanken mit zumal, insofern, wohingegen, geschweige denn und es sei denn präzise verknüpfen.", "Ich kann in einer Diskussion Einschränkungen und Steigerungen ausdrücken."],
+ "can_do_vi": ["Tôi hiểu và cân nhắc được lập luận phức tạp về môi trường, khí hậu.", "Tôi nối ý chính xác với zumal, insofern, wohingegen, geschweige denn, es sei denn.", "Tôi diễn đạt được sự giới hạn và sự tăng tiến khi thảo luận."],
+ "vocab": [
+  {"noun": "Klimaschutz", "g": "m", "nopl": true, "vi": "bảo vệ khí hậu", "ex": "Klimaschutz ist eine Aufgabe für alle Generationen.", "exvi": "Bảo vệ khí hậu là nhiệm vụ của mọi thế hệ.", "rule": "compound"},
+  {"noun": "Emission", "g": "f", "pl": "Emissionen", "vi": "lượng phát thải", "ex": "Der Flugverkehr verursacht hohe Emissionen.", "exvi": "Giao thông hàng không gây lượng phát thải lớn."},
+  {"noun": "Ressource", "g": "f", "pl": "Ressourcen", "vi": "tài nguyên", "ex": "Wasser ist eine knappe Ressource.", "exvi": "Nước là tài nguyên khan hiếm.", "rule": "e"},
+  {"noun": "Abfall", "g": "m", "pl": "Abfälle", "vi": "rác thải", "ex": "Ein Großteil der Abfälle könnte recycelt werden.", "exvi": "Phần lớn rác thải có thể được tái chế."},
+  {"noun": "Artenvielfalt", "g": "f", "nopl": true, "vi": "đa dạng sinh học", "ex": "Die Artenvielfalt in den Wäldern nimmt ab.", "exvi": "Đa dạng sinh học trong rừng đang giảm.", "rule": "compound"},
+  {"noun": "Erderwärmung", "g": "f", "nopl": true, "vi": "sự nóng lên toàn cầu", "ex": "Die Erderwärmung bedroht viele Küstenregionen.", "exvi": "Sự nóng lên toàn cầu đe dọa nhiều vùng ven biển.", "rule": "ung"},
+  {"noun": "Verzicht", "g": "m", "pl": "Verzichte", "vi": "sự từ bỏ, kiêng", "ex": "Der Verzicht auf das Auto fällt vielen schwer.", "exvi": "Từ bỏ ô tô là điều khó với nhiều người."},
+  {"noun": "Verpackung", "g": "f", "pl": "Verpackungen", "vi": "bao bì", "ex": "Viele Läden verkaufen Obst inzwischen ohne Verpackung.", "exvi": "Nhiều cửa hàng nay bán trái cây không bao bì.", "rule": "ung"},
+  {"verb": "einsparen", "sep": true, "p3": "spart ein", "pf": "hat eingespart", "vi": "tiết kiệm (cắt giảm được)", "ex": "So lassen sich jährlich Tonnen von Plastik einsparen.", "exvi": "Như vậy mỗi năm có thể cắt giảm hàng tấn nhựa."},
+  {"verb": "belasten", "p3": "belastet", "pf": "hat belastet", "vi": "gây gánh nặng, làm ô nhiễm", "ex": "Der Massentourismus belastet die Umwelt.", "exvi": "Du lịch đại trà gây gánh nặng cho môi trường."},
+  {"verb": "ausstoßen", "sep": true, "p3": "stößt aus", "pf": "hat ausgestoßen", "vi": "thải ra", "ex": "Ein Flugzeug stößt pro Passagier viel CO₂ aus.", "exvi": "Máy bay thải ra nhiều CO₂ trên mỗi hành khách.", "forms": ["stößt"]},
+  {"verb": "eindämmen", "sep": true, "p3": "dämmt ein", "pf": "hat eingedämmt", "vi": "kiềm chế, ngăn chặn", "ex": "Man muss den Plastikmüll eindämmen.", "exvi": "Phải kiềm chế rác nhựa."},
+  {"word": "zumal", "pos": "conj", "vi": "nhất là vì, huống chi", "ex": "Ich fahre lieber mit dem Zug, zumal er kaum länger braucht.", "exvi": "Tôi thích đi tàu hơn, nhất là vì nó cũng chẳng lâu hơn bao nhiêu."},
+  {"word": "wohingegen", "pos": "conj", "vi": "trong khi (đối lập)", "ex": "Der Zug ist umweltfreundlich, wohingegen das Flugzeug viele Emissionen verursacht.", "exvi": "Tàu thân thiện môi trường, trong khi máy bay phát thải nhiều."},
+  {"word": "verantwortungsvoll", "pos": "adj", "vi": "có trách nhiệm", "ex": "Wir müssen verantwortungsvoll mit Ressourcen umgehen.", "exvi": "Chúng ta phải sử dụng tài nguyên có trách nhiệm."},
+  {"word": "unumgänglich", "pos": "adj", "vi": "không thể tránh khỏi, bắt buộc", "ex": "Ein Umdenken ist unumgänglich.", "exvi": "Thay đổi tư duy là điều không thể tránh."}
+ ],
+ "grammar": {
+  "id": "de-g-konnektoren-c1",
+  "title": "Konnektoren auf C1-Niveau",
+  "title_vi": "Liên từ trình độ C1",
+  "explain": [
+   "zumal (Nebensatz) gibt einen zusätzlichen, besonders wichtigen Grund: Wir nehmen den Zug, zumal er billiger ist.",
+   "insofern … als / insofern, als schränkt eine Aussage ein: Die Studie ist insofern interessant, als sie neue Daten liefert. (= Sie ist nur in diesem Punkt interessant.)",
+   "wohingegen (Nebensatz) stellt zwei Sachverhalte gegenüber, ähnlich wie während: Der Norden ist kühl, wohingegen der Süden heiß ist.",
+   "geschweige denn verstärkt eine Verneinung (= erst recht nicht): Er kann kaum Englisch, geschweige denn Deutsch.",
+   "es sei denn (Hauptsatz oder dass-Satz) nennt die einzige Ausnahme: Wir fahren morgen, es sei denn, es regnet.",
+   "Wortstellung: zumal, wohingegen, insofern als leiten Nebensätze ein (Verb am Ende). Nach es sei denn folgt meist ein Hauptsatz (es regnet)."
+  ],
+  "explain_vi": [
+   "zumal (câu phụ) đưa thêm một lý do đặc biệt quan trọng: Wir nehmen den Zug, zumal er billiger ist (nhất là vì nó rẻ hơn).",
+   "insofern … als giới hạn câu nói: Die Studie ist insofern interessant, als sie neue Daten liefert (nghiên cứu đáng chú ý ở chỗ nó đưa ra dữ liệu mới).",
+   "wohingegen (câu phụ) đặt hai sự việc đối lập, giống während: Der Norden ist kühl, wohingegen der Süden heiß ist.",
+   "geschweige denn nhấn mạnh phủ định (huống chi là, càng không): Er kann kaum Englisch, geschweige denn Deutsch.",
+   "es sei denn nêu ngoại lệ duy nhất (trừ khi): Wir fahren morgen, es sei denn, es regnet.",
+   "Trật tự: zumal, wohingegen, insofern als mở câu phụ (động từ cuối). Sau es sei denn thường là câu chính (es regnet)."
+  ],
+  "table": {
+   "head": ["Konnektor", "Bedeutung", "Beispiel"],
+   "rows": [
+    ["zumal", "nhất là vì", "…, zumal es billiger ist."], ["insofern … als", "ở chỗ, xét ở điểm", "insofern sinnvoll, als es Geld spart"],
+    ["wohingegen", "trong khi (đối lập)", "…, wohingegen der Zug sauber ist."], ["geschweige denn", "huống chi là", "kaum ein Fahrrad, geschweige denn ein Auto"], ["es sei denn", "trừ khi", "…, es sei denn, es regnet."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"nhất là vì\", \"ở chỗ\", \"trong khi\", \"huống chi\", \"trừ khi\". Lỗi hay gặp: dùng geschweige denn trong câu khẳng định (chỉ dùng sau phủ định: kaum, nicht, kein), quên đẩy động từ ra cuối sau zumal/wohingegen, và đảo động từ sau es sei denn (es sei denn, regnet es – sai).",
+  "correct": ["Wir nehmen den Zug, zumal er kaum länger braucht.", "Die Maßnahme ist insofern sinnvoll, als sie Müll vermeidet.", "Viele können sich kein Elektroauto leisten, geschweige denn ein Haus mit Solaranlage.", "Wir wandern morgen, es sei denn, es regnet."],
+  "wrong": [
+   {"text": "Wir nehmen den Zug, zumal er ist billiger.", "fix": "Wir nehmen den Zug, zumal er billiger ist.", "why_vi": "zumal mở câu phụ: động từ cuối."},
+   {"text": "Er spricht gut Englisch, geschweige denn Deutsch.", "fix": "Er spricht kaum Englisch, geschweige denn Deutsch.", "why_vi": "geschweige denn chỉ đứng sau phủ định."},
+   {"text": "Wir fahren, es sei denn, regnet es.", "fix": "Wir fahren, es sei denn, es regnet.", "why_vi": "Sau es sei denn: câu chính bình thường."},
+   {"text": "Der Zug ist sauber, wohingegen das Flugzeug verursacht viele Emissionen.", "fix": "…, wohingegen das Flugzeug viele Emissionen verursacht.", "why_vi": "wohingegen → động từ cuối."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Tranh luận: có nên từ bỏ máy bay cho các chặng ngắn?",
+  "lines": [
+   {"speaker": "Moderatorin", "text": "Sollte man auf Inlandsflüge verzichten? Herr Wolf, Sie sind dafür.", "vi": "Có nên từ bỏ các chuyến bay nội địa? Ông Wolf, ông ủng hộ."},
+   {"speaker": "Herr Wolf", "text": "Ja. Ein Flugzeug stößt pro Passagier ein Vielfaches an CO₂ aus, wohingegen der Zug kaum Emissionen verursacht.", "vi": "Vâng. Máy bay thải lượng CO₂ trên mỗi hành khách cao gấp nhiều lần, trong khi tàu hầu như không phát thải."},
+   {"speaker": "Frau Sommer", "text": "Das ist insofern richtig, als es gute Zugverbindungen gibt. Aber in vielen Regionen fährt kaum ein Bus, geschweige denn ein Schnellzug.", "vi": "Điều đó đúng ở chỗ là có tàu tốt. Nhưng nhiều vùng hầu như không có xe buýt, huống chi tàu nhanh."},
+   {"speaker": "Herr Wolf", "text": "Deshalb muss man das Zugnetz ausbauen, zumal das auch Arbeitsplätze schafft.", "vi": "Vì vậy phải mở rộng mạng lưới đường sắt, nhất là vì điều đó còn tạo việc làm."},
+   {"speaker": "Frau Sommer", "text": "Einverstanden. Ein Verbot lehne ich aber ab, es sei denn, es gibt wirklich eine Alternative.", "vi": "Đồng ý. Nhưng tôi phản đối lệnh cấm, trừ khi thật sự có phương án thay thế."}
+  ],
+  "questions": [
+   {"q_vi": "Womit vergleicht Herr Wolf das Flugzeug?", "options": ["mit dem Zug", "mit dem Auto", "mit dem Schiff"], "answer": 0},
+   {"q_vi": "Was kritisiert Frau Sommer?", "options": ["In vielen Regionen fehlen Verbindungen.", "Züge sind zu teuer.", "Flugzeuge sind zu laut."], "answer": 0},
+   {"q_vi": "Unter welcher Bedingung würde Frau Sommer ein Verbot akzeptieren?", "options": ["wenn es eine echte Alternative gibt", "nie", "wenn Flüge billiger werden"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bình luận: Du lịch xanh hay chỉ là quảng cáo?",
+  "text": "Grünes Reisen – nur ein Etikett?\nImmer mehr Reiseveranstalter werben mit dem Wort \"nachhaltig\". Das ist insofern erfreulich, als das Thema Klimaschutz offenbar bei den Kunden angekommen ist. Doch nicht alles, was grün aussieht, ist es auch. Ein Hotel, das Handtücher nur auf Wunsch wechselt, spart zwar Wasser, wohingegen der Flug dorthin die Bilanz deutlich belastet. Kritiker sprechen daher von \"Greenwashing\". Wirklich verantwortungsvolles Reisen beginnt mit der Wahl des Verkehrsmittels und der Aufenthaltsdauer. Wer für drei Tage um die halbe Welt fliegt, verursacht mehr Emissionen als ein Hotel in einem ganzen Monat einsparen kann. Ein Umdenken ist unumgänglich, zumal die Zahl der Reisenden weiter steigt.",
+  "vi": "Du lịch xanh – chỉ là cái nhãn?\nNgày càng nhiều công ty du lịch quảng cáo bằng chữ \"bền vững\". Điều đó đáng mừng ở chỗ chủ đề bảo vệ khí hậu rõ ràng đã đến được với khách. Nhưng không phải cái gì trông xanh cũng thật sự xanh. Một khách sạn chỉ thay khăn khi khách yêu cầu thì tiết kiệm được nước, trong khi chuyến bay tới đó làm cán cân xấu đi rõ rệt. Vì vậy những người phê bình gọi đó là \"tẩy xanh\". Du lịch thật sự có trách nhiệm bắt đầu từ việc chọn phương tiện và thời gian lưu trú. Ai bay nửa vòng trái đất để ở ba ngày thì gây phát thải nhiều hơn mức một khách sạn tiết kiệm được trong cả tháng. Thay đổi tư duy là điều không thể tránh, nhất là vì số người đi du lịch vẫn tăng.",
+  "questions": [
+   {"q_vi": "Warum ist die Werbung mit \"nachhaltig\" insofern erfreulich?", "options": ["Das Thema ist bei den Kunden angekommen.", "Die Reisen werden billiger.", "Hotels sparen viel Geld."], "answer": 0},
+   {"q_vi": "Was meinen Kritiker mit \"Greenwashing\"?", "options": ["Etwas sieht grüner aus, als es ist.", "Hotels waschen zu oft.", "Grüne Hotels sind teuer."], "answer": 0},
+   {"q_vi": "Womit beginnt laut Text verantwortungsvolles Reisen?", "options": ["mit der Wahl des Verkehrsmittels und der Aufenthaltsdauer", "mit dem Handtuch", "mit dem Preis"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Wir nehmen den Zug, zumal er kaum länger braucht.", "vi": "Chúng ta đi tàu, nhất là vì nó cũng không lâu hơn mấy."},
+  {"text": "Das ist insofern richtig, als es gute Verbindungen gibt.", "vi": "Điều đó đúng ở chỗ là có tuyến tàu tốt."},
+  {"text": "Er kann kaum Englisch, geschweige denn Deutsch.", "vi": "Anh ấy hầu như không biết tiếng Anh, huống chi tiếng Đức."},
+  {"text": "Wir wandern morgen, es sei denn, es regnet.", "vi": "Mai chúng ta đi bộ đường dài, trừ khi trời mưa."},
+  {"text": "Ein Umdenken ist unumgänglich.", "vi": "Thay đổi tư duy là điều không thể tránh."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Wir fahren, es sei denn, es schneit.", "vi": "Chúng ta đi, trừ khi tuyết rơi."},
+   {"answer": "Das belastet die Umwelt.", "vi": "Điều đó gây hại cho môi trường."},
+   {"answer": "Wasser ist eine knappe Ressource.", "vi": "Nước là tài nguyên khan hiếm."},
+   {"answer": "So lässt sich viel Plastik einsparen.", "vi": "Như vậy cắt giảm được nhiều nhựa."},
+   {"answer": "Ein Umdenken ist unumgänglich.", "vi": "Thay đổi tư duy là bắt buộc."}
+  ],
+  "gap": [
+   {"text": "Ich nehme das Fahrrad, ___ es kaum länger dauert.", "vi": "Tôi đi xe đạp, nhất là vì cũng không lâu hơn mấy.", "options": ["zumal", "geschweige denn", "es sei denn"], "answer": "zumal", "hint_vi": "thêm lý do quan trọng → zumal"},
+   {"text": "Er hat kein Fahrrad, ___ ein Auto.", "vi": "Anh ấy không có xe đạp, huống chi ô tô.", "options": ["geschweige denn", "zumal", "wohingegen"], "answer": "geschweige denn", "hint_vi": "sau phủ định, tăng tiến → geschweige denn"},
+   {"text": "Der Zug ist sauber, ___ das Flugzeug viel CO₂ ausstößt.", "vi": "Tàu sạch, trong khi máy bay thải nhiều CO₂.", "options": ["wohingegen", "zumal", "insofern"], "answer": "wohingegen", "hint_vi": "đối lập → wohingegen"},
+   {"text": "Wir kommen morgen, es sei denn, der Zug ___ aus.", "vi": "Mai chúng tôi đến, trừ khi tàu bị hủy.", "options": ["fällt", "ausfällt", "fallen"], "answer": "fällt", "hint_vi": "sau es sei denn: câu chính → fällt … aus"},
+   {"text": "Die Idee ist ___ gut, als sie Geld spart.", "vi": "Ý tưởng hay ở chỗ nó tiết kiệm tiền.", "options": ["insofern", "zumal", "wohingegen"], "answer": "insofern", "hint_vi": "insofern … als"},
+   {"text": "Der Massentourismus ___ die Umwelt.", "vi": "Du lịch đại trà gây hại cho môi trường.", "options": ["belastet", "einspart", "dämmt"], "answer": "belastet", "hint_vi": "gây gánh nặng → belasten"}
+  ],
+  "dictation": [
+   {"text": "Wasser ist eine knappe Ressource.", "vi": "Nước là tài nguyên khan hiếm."},
+   {"text": "Wir fahren, es sei denn, es regnet.", "vi": "Chúng ta đi, trừ khi trời mưa."},
+   {"text": "Das belastet die Umwelt.", "vi": "Điều đó gây hại cho môi trường."}
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn tour xanh cho khách", "scene_vi": "Bà Ritter muốn đi Sa Pa nhưng lo về môi trường; mày tư vấn.",
+   "turns": [
+    {"speaker": "Frau Ritter", "text": "Ich möchte nach Sa Pa, aber möglichst umweltfreundlich. Fliegen oder Zug?", "vi": "Tôi muốn đi Sa Pa nhưng càng thân thiện môi trường càng tốt. Bay hay tàu?"},
+    {"choose": [
+     {"text": "Ich empfehle den Nachtzug, zumal es bis Lao Cai keinen Flughafen gibt.", "ok": true, "why_vi": "zumal + động từ cuối (gibt)."},
+     {"text": "Ich empfehle den Nachtzug, zumal gibt es keinen Flughafen.", "ok": false, "why_vi": "zumal mở câu phụ: động từ cuối."}
+    ]},
+    {"speaker": "Frau Ritter", "text": "Gibt es dort auch Hotels mit Solarstrom?", "vi": "Ở đó có khách sạn dùng điện mặt trời không?"},
+    {"choose": [
+     {"text": "Einige Homestays nutzen Solarstrom, wohingegen die großen Hotels meist noch normalen Strom haben.", "ok": true, "why_vi": "Đối lập bằng wohingegen, động từ cuối."},
+     {"text": "Einige Homestays nutzen Solarstrom, geschweige denn die großen Hotels.", "ok": false, "why_vi": "geschweige denn chỉ đi sau phủ định."}
+    ]},
+    {"speaker": "Frau Ritter", "text": "Und die Wanderung? Ich bin nicht sehr sportlich.", "vi": "Còn chặng đi bộ? Tôi không khỏe lắm."},
+    {"choose": [
+     {"text": "Die Strecke ist leicht. Wir gehen am Morgen los, es sei denn, es regnet stark.", "ok": true, "why_vi": "es sei denn + câu chính."},
+     {"text": "Die Strecke ist leicht. Wir gehen los, es sei denn, regnet es stark.", "ok": false, "why_vi": "Sau es sei denn không đảo động từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Wir", "bleiben", "heute", "zu", "Hause,", "wohingegen", "es", "stark", "regnet."], "wrong": 5, "fix": "zumal", "why_vi": "Lý do bổ sung (nhất là vì trời mưa to) → zumal; wohingegen là đối lập."},
+   {"words": ["Er", "spricht", "fließend", "Englisch,", "geschweige", "denn", "Deutsch."], "wrong": 2, "fix": "kaum", "why_vi": "geschweige denn cần phủ định trước đó: kaum."},
+   {"words": ["Wir", "fahren", "morgen,", "es", "sei", "denn,", "es", "regnen."], "wrong": 6, "fix": "regnet.", "why_vi": "Sau es sei denn là câu chính bình thường: es regnet."},
+   {"words": ["Der", "Tourismus", "belastet", "die", "Artenvielfalt", "und", "die", "Ressource."], "wrong": 7, "fix": "Ressourcen.", "why_vi": "Nói chung về tài nguyên → số nhiều."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich bleibe zu Hause, ___ ich erkältet bin.", "options": ["zumal", "geschweige denn", "es sei denn"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie hat keine Zeit für einen Kaffee, ___ für ein langes Gespräch.", "options": ["geschweige denn", "zumal", "wohingegen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Wir gehen, es sei denn, es regnet.", "Wir gehen, es sei denn, regnet es.", "Wir gehen, es sei denn, es regnen."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Im Norden ist es kalt, ___ es im Süden warm ist.", "options": ["wohingegen", "zumal", "insofern"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"insofern … als\" bedeutet:", "options": ["ở chỗ, xét ở điểm", "huống chi", "trừ khi"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Artenvielfalt\" bedeutet:", "options": ["đa dạng sinh học", "rác thải", "tài nguyên"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"eindämmen\" bedeutet:", "options": ["kiềm chế, ngăn chặn", "thải ra", "tiết kiệm"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bao bì\"", "answer": ["die Verpackung"]},
+  {"type": "type", "skill": "grammar", "q_vi": "\"trừ khi\" (ba từ): es sei ___", "answer": ["denn"]},
+  {"type": "listen", "skill": "listening", "audio": "Aber in vielen Regionen fährt kaum ein Bus, geschweige denn ein Schnellzug.", "q_vi": "Ở nhiều vùng có gì?", "options": ["hầu như không có xe buýt, huống chi tàu nhanh", "nhiều tàu nhanh", "nhiều sân bay"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ein Verbot lehne ich ab, es sei denn, es gibt wirklich eine Alternative.", "q_vi": "Bà Sommer nghĩ gì về lệnh cấm?", "options": ["phản đối, trừ khi có phương án thay thế", "ủng hộ hoàn toàn", "chưa nghĩ đến"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Ein Umdenken ist unumgänglich, zumal die Zahl der Reisenden weiter steigt.", "q_vi": "Warum ist ein Umdenken besonders nötig?", "options": ["Die Zahl der Reisenden steigt.", "Die Hotels sind zu teuer."], "answer": 0}
+ ]}
+}

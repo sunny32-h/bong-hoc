@@ -1,0 +1,153 @@
+{
+ "id": "de-c1-u07", "level": "C1", "order": 7,
+ "title": "Wirtschaft & Konsum", "title_vi": "Kinh tế & tiêu dùng",
+ "can_do": ["Ich kann Wirtschaftsnachrichten über Preise, Handel und Konsum verstehen.", "Ich kann formelle Präpositionen mit Genitiv wie zwecks, mangels, hinsichtlich, ungeachtet und infolge verwenden.", "Ich kann in formellen Texten Gründe, Zwecke und Einschränkungen knapp ausdrücken."],
+ "can_do_vi": ["Tôi hiểu tin kinh tế về giá cả, thương mại và tiêu dùng.", "Tôi dùng được giới từ trang trọng đi với Genitiv như zwecks, mangels, hinsichtlich, ungeachtet, infolge.", "Tôi diễn đạt ngắn gọn lý do, mục đích và giới hạn trong văn bản trang trọng."],
+ "vocab": [
+  {"noun": "Verbraucher", "g": "m", "pl": "Verbraucher", "vi": "người tiêu dùng", "ex": "Die Verbraucher müssen für Lebensmittel mehr bezahlen.", "exvi": "Người tiêu dùng phải trả nhiều hơn cho thực phẩm.", "rule": "er"},
+  {"noun": "Umsatz", "g": "m", "pl": "Umsätze", "vi": "doanh thu", "ex": "Der Umsatz des Hotels ist um zehn Prozent gestiegen.", "exvi": "Doanh thu khách sạn tăng mười phần trăm."},
+  {"noun": "Gewinn", "g": "m", "pl": "Gewinne", "vi": "lợi nhuận", "ex": "Trotz höherer Umsätze ist der Gewinn gesunken.", "exvi": "Dù doanh thu cao hơn, lợi nhuận lại giảm."},
+  {"noun": "Nachfrage", "g": "f", "pl": "Nachfragen", "vi": "nhu cầu (thị trường)", "ex": "Die Nachfrage nach Bio-Produkten wächst.", "exvi": "Nhu cầu sản phẩm hữu cơ đang tăng.", "rule": "e"},
+  {"noun": "Inflation", "g": "f", "pl": "Inflationen", "vi": "lạm phát", "ex": "Infolge der Inflation reisen viele Familien weniger.", "exvi": "Do lạm phát, nhiều gia đình đi du lịch ít hơn."},
+  {"noun": "Kaufkraft", "g": "f", "nopl": true, "vi": "sức mua", "ex": "Die Kaufkraft der Haushalte ist gesunken.", "exvi": "Sức mua của các hộ gia đình đã giảm.", "rule": "compound"},
+  {"noun": "Wettbewerb", "g": "m", "pl": "Wettbewerbe", "vi": "cạnh tranh; cuộc thi", "ex": "Der Wettbewerb zwischen den Reiseportalen ist hart.", "exvi": "Cạnh tranh giữa các trang du lịch rất gay gắt."},
+  {"noun": "Handel", "g": "m", "nopl": true, "vi": "thương mại", "ex": "Der Handel mit Asien ist für viele Firmen wichtig.", "exvi": "Thương mại với châu Á quan trọng với nhiều công ty."},
+  {"noun": "Lieferkette", "g": "f", "pl": "Lieferketten", "vi": "chuỗi cung ứng", "ex": "Die Pandemie hat viele Lieferketten unterbrochen.", "exvi": "Đại dịch đã làm gián đoạn nhiều chuỗi cung ứng.", "rule": "compound"},
+  {"verb": "investieren", "p3": "investiert", "pf": "hat investiert", "vi": "đầu tư", "ex": "Das Unternehmen investiert in erneuerbare Energien.", "exvi": "Công ty đầu tư vào năng lượng tái tạo."},
+  {"verb": "konsumieren", "p3": "konsumiert", "pf": "hat konsumiert", "vi": "tiêu dùng", "ex": "Wir konsumieren mehr, als wir brauchen.", "exvi": "Chúng ta tiêu dùng nhiều hơn mức cần."},
+  {"verb": "steigern", "p3": "steigert", "pf": "hat gesteigert", "vi": "nâng cao, làm tăng", "ex": "Die Firma will ihren Umsatz im nächsten Jahr steigern.", "exvi": "Công ty muốn tăng doanh thu năm tới."},
+  {"word": "zwecks", "pos": "prep", "vi": "nhằm mục đích (+ Genitiv, trang trọng)", "ex": "Zwecks besserer Planung bitten wir um Anmeldung.", "exvi": "Để lên kế hoạch tốt hơn, xin vui lòng đăng ký."},
+  {"word": "mangels", "pos": "prep", "vi": "do thiếu (+ Genitiv)", "ex": "Mangels Interesses wurde die Tour abgesagt.", "exvi": "Do không có người quan tâm, tour bị hủy."},
+  {"word": "hinsichtlich", "pos": "prep", "vi": "về mặt, liên quan đến (+ Genitiv)", "ex": "Hinsichtlich der Preise gibt es große Unterschiede.", "exvi": "Về giá cả có khác biệt lớn."},
+  {"word": "ungeachtet", "pos": "prep", "vi": "bất chấp (+ Genitiv)", "ex": "Ungeachtet der Kritik hält die Firma an ihrem Plan fest.", "exvi": "Bất chấp chỉ trích, công ty vẫn giữ kế hoạch."}
+ ],
+ "grammar": {
+  "id": "de-g-praepositionen-genitiv-c1",
+  "title": "Formelle Präpositionen mit Genitiv",
+  "title_vi": "Giới từ trang trọng đi với Genitiv",
+  "explain": [
+   "In Wirtschaftstexten, Verträgen und Behördenbriefen ersetzen Präpositionen mit Genitiv oft ganze Nebensätze.",
+   "Grund: infolge (als Folge von): Infolge der Inflation sinkt die Kaufkraft. mangels (weil etwas fehlt): Mangels Beweisen wurde das Verfahren eingestellt.",
+   "Zweck: zwecks (um … zu, sehr formell): zwecks Verbesserung des Service.",
+   "Bezug: hinsichtlich, bezüglich (in Bezug auf): hinsichtlich der Kosten.",
+   "Gegensatz: ungeachtet (trotz, formell): ungeachtet aller Warnungen.",
+   "Besonderheit: Bei Nomen ohne Artikel und ohne Adjektiv im Plural nimmt man oft den Dativ, weil der Genitiv nicht zu erkennen ist: mangels Beweisen, zwecks Gesprächen. Mit Adjektiv bleibt der Genitiv: mangels ausreichender Beweise."
+  ],
+  "explain_vi": [
+   "Trong văn bản kinh tế, hợp đồng, công văn, giới từ đi với Genitiv thường thay cả một câu phụ.",
+   "Lý do: infolge (do hậu quả của): Infolge der Inflation sinkt die Kaufkraft. mangels (do thiếu): Mangels Beweisen … (do thiếu bằng chứng).",
+   "Mục đích: zwecks (nhằm, rất trang trọng): zwecks Verbesserung des Service.",
+   "Liên quan: hinsichtlich, bezüglich (về mặt): hinsichtlich der Kosten.",
+   "Đối lập: ungeachtet (bất chấp, trang trọng): ungeachtet aller Warnungen.",
+   "Đặc biệt: danh từ số nhiều không mạo từ, không tính từ thì thường dùng Dativ vì Genitiv không thấy được: mangels Beweisen. Có tính từ thì giữ Genitiv: mangels ausreichender Beweise."
+  ],
+  "table": {
+   "head": ["Präposition", "Bedeutung", "Beispiel"],
+   "rows": [
+    ["infolge", "do, hậu quả của", "infolge des Streiks"], ["mangels", "do thiếu", "mangels Nachfrage"], ["zwecks", "nhằm mục đích", "zwecks Anmeldung"],
+    ["hinsichtlich", "về mặt", "hinsichtlich der Qualität"], ["ungeachtet", "bất chấp", "ungeachtet der hohen Kosten"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"do\", \"do thiếu\", \"nhằm\", \"về mặt\", \"bất chấp\" + danh từ, không đổi đuôi. Tiếng Đức buộc danh từ ở Genitiv. Lỗi hay gặp: dùng Dativ khi có mạo từ (infolge dem Streik – sai), dùng các giới từ này trong nói chuyện thân mật (nghe cứng nhắc), và quên -s Genitiv (mangels Interesse → mangels Interesses; trong thực tế cả hai đều gặp, nhưng văn viết chuẩn có -s).",
+  "correct": ["Infolge der Inflation reisen viele Familien weniger.", "Mangels Nachfrage wurde die Tour gestrichen.", "Hinsichtlich der Qualität gibt es keine Beschwerden.", "Ungeachtet der hohen Kosten investiert die Stadt in den Hafen."],
+  "wrong": [
+   {"text": "Infolge dem Streik fallen Flüge aus.", "fix": "Infolge des Streiks fallen Flüge aus.", "why_vi": "infolge + Genitiv."},
+   {"text": "Ungeachtet die Kritik …", "fix": "Ungeachtet der Kritik …", "why_vi": "ungeachtet + Genitiv: der Kritik."},
+   {"text": "Zwecks wir den Service verbessern, …", "fix": "Zwecks Verbesserung des Service …", "why_vi": "zwecks là giới từ, đi với danh từ, không đi với câu."},
+   {"text": "Hey, mangels Zeit komme ich heute nicht! (Chat mit Freunden)", "fix": "Ich hab heute leider keine Zeit.", "why_vi": "Giới từ trang trọng không hợp khi nhắn tin bạn bè."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Bản tin kinh tế du lịch (số liệu ví dụ)",
+  "lines": [
+   {"speaker": "Sprecher", "text": "Infolge der gestiegenen Energiepreise haben viele Hotels ihre Zimmerpreise erhöht.", "vi": "Do giá năng lượng tăng, nhiều khách sạn đã tăng giá phòng."},
+   {"speaker": "Sprecher", "text": "Ungeachtet dessen ist die Nachfrage nach Fernreisen hoch geblieben.", "vi": "Bất chấp điều đó, nhu cầu du lịch xa vẫn cao."},
+   {"speaker": "Sprecher", "text": "Ein Reiseveranstalter meldete einen Anstieg des Umsatzes, der Gewinn sei jedoch gesunken.", "vi": "Một công ty du lịch báo doanh thu tăng, nhưng lợi nhuận lại giảm."},
+   {"speaker": "Sprecher", "text": "Mangels Personal mussten einige Restaurants in der Hochsaison ihre Öffnungszeiten verkürzen.", "vi": "Do thiếu nhân sự, một số nhà hàng phải rút ngắn giờ mở cửa vào mùa cao điểm."}
+  ],
+  "questions": [
+   {"q_vi": "Warum haben Hotels ihre Preise erhöht?", "options": ["infolge gestiegener Energiepreise", "mangels Gästen", "wegen eines Streiks"], "answer": 0},
+   {"q_vi": "Wie hat sich die Nachfrage nach Fernreisen entwickelt?", "options": ["Sie ist hoch geblieben.", "Sie ist stark gesunken.", "Sie ist verschwunden."], "answer": 0},
+   {"q_vi": "Warum haben Restaurants kürzere Öffnungszeiten?", "options": ["Es fehlt Personal.", "Es fehlen Gäste.", "Es fehlt Strom."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư gửi đối tác về thay đổi giá (văn bản ví dụ)",
+  "text": "Sehr geehrte Damen und Herren,\nhinsichtlich der Preise für die Saison 2027 möchten wir Sie über folgende Änderungen informieren: Infolge gestiegener Energie- und Personalkosten erhöhen sich die Zimmerpreise um durchschnittlich sechs Prozent. Ungeachtet dessen bleiben die Preise für Gruppen ab zwanzig Personen unverändert, da wir die Zusammenarbeit mit Ihnen langfristig fortsetzen möchten. Mangels ausreichender Nachfrage wird die Bootstour am Montag ab Januar nicht mehr angeboten. Zwecks besserer Planung bitten wir Sie, Gruppenbuchungen mindestens acht Wochen im Voraus vorzunehmen.\nMit freundlichen Grüßen\nHotel Lotus (Beispiel)",
+  "vi": "Kính gửi Quý đối tác,\nliên quan đến giá mùa 2027, chúng tôi xin thông báo các thay đổi sau: do chi phí năng lượng và nhân sự tăng, giá phòng tăng trung bình sáu phần trăm. Tuy vậy, giá cho đoàn từ hai mươi người trở lên giữ nguyên, vì chúng tôi muốn hợp tác lâu dài với Quý đối tác. Do không đủ nhu cầu, tour thuyền ngày thứ Hai sẽ ngừng từ tháng Một. Để lên kế hoạch tốt hơn, xin Quý đối tác đặt đoàn trước ít nhất tám tuần.\nTrân trọng,\nKhách sạn Lotus (ví dụ)",
+  "questions": [
+   {"q_vi": "Warum steigen die Zimmerpreise?", "options": ["infolge gestiegener Energie- und Personalkosten", "mangels Gästen", "wegen einer Renovierung"], "answer": 0},
+   {"q_vi": "Was bleibt unverändert?", "options": ["die Preise für Gruppen ab zwanzig Personen", "alle Preise", "die Bootstour am Montag"], "answer": 0},
+   {"q_vi": "Warum wird die Bootstour am Montag gestrichen?", "options": ["mangels ausreichender Nachfrage", "wegen des Wetters", "infolge eines Unfalls"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Infolge der Inflation reisen viele Familien weniger.", "vi": "Do lạm phát, nhiều gia đình đi du lịch ít hơn."},
+  {"text": "Mangels Nachfrage wurde die Tour gestrichen.", "vi": "Do thiếu nhu cầu, tour bị hủy."},
+  {"text": "Hinsichtlich der Preise gibt es große Unterschiede.", "vi": "Về giá cả có khác biệt lớn."},
+  {"text": "Ungeachtet der Kritik hält die Firma an ihrem Plan fest.", "vi": "Bất chấp chỉ trích, công ty vẫn giữ kế hoạch."},
+  {"text": "Die Nachfrage nach Bio-Produkten wächst.", "vi": "Nhu cầu sản phẩm hữu cơ đang tăng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Der Umsatz ist gestiegen.", "vi": "Doanh thu đã tăng."},
+   {"answer": "Der Gewinn ist gesunken.", "vi": "Lợi nhuận đã giảm."},
+   {"answer": "Die Firma investiert viel Geld.", "vi": "Công ty đầu tư nhiều tiền."},
+   {"answer": "Mangels Interesses fällt der Kurs aus.", "vi": "Do không ai quan tâm, khóa học bị hủy."},
+   {"answer": "Der Wettbewerb ist sehr hart.", "vi": "Cạnh tranh rất gay gắt."}
+  ],
+  "gap": [
+   {"text": "___ des Streiks fallen viele Züge aus.", "vi": "Do đình công, nhiều chuyến tàu bị hủy.", "options": ["Infolge", "Zwecks", "Ungeachtet"], "answer": "Infolge", "hint_vi": "do, hậu quả của → infolge"},
+   {"text": "___ Nachfrage wurde der Kurs gestrichen.", "vi": "Do thiếu nhu cầu, khóa học bị hủy.", "options": ["Mangels", "Hinsichtlich", "Zwecks"], "answer": "Mangels", "hint_vi": "do thiếu → mangels"},
+   {"text": "___ der Warnungen fuhren sie weiter.", "vi": "Bất chấp cảnh báo, họ vẫn đi tiếp.", "options": ["Ungeachtet", "Infolge", "Mangels"], "answer": "Ungeachtet", "hint_vi": "bất chấp → ungeachtet"},
+   {"text": "Hinsichtlich ___ Qualität gibt es keine Beschwerden.", "vi": "Về chất lượng không có phàn nàn nào.", "options": ["der", "die", "dem"], "answer": "der", "hint_vi": "Genitiv của die Qualität → der"},
+   {"text": "___ besserer Planung bitten wir um frühe Buchung.", "vi": "Để lên kế hoạch tốt hơn, xin đặt sớm.", "options": ["Zwecks", "Mangels", "Infolge"], "answer": "Zwecks", "hint_vi": "nhằm mục đích → zwecks"},
+   {"text": "Die Firma will ihren Umsatz ___.", "vi": "Công ty muốn tăng doanh thu.", "options": ["steigern", "konsumieren", "sinken"], "answer": "steigern", "hint_vi": "làm tăng → steigern"}
+  ],
+  "dictation": [
+   {"text": "Der Umsatz ist gestiegen.", "vi": "Doanh thu đã tăng."},
+   {"text": "Infolge der Inflation steigen die Preise.", "vi": "Do lạm phát, giá tăng."},
+   {"text": "Die Nachfrage wächst.", "vi": "Nhu cầu đang tăng."}
+  ],
+  "dialogue": {
+   "title_vi": "Đàm phán giá với đối tác Đức", "scene_vi": "Ông Fuchs (công ty lữ hành Đức) hỏi về giá mới; mày đại diện khách sạn.",
+   "turns": [
+    {"speaker": "Herr Fuchs", "text": "Warum sind die Preise für nächstes Jahr höher?", "vi": "Vì sao giá năm sau cao hơn?"},
+    {"choose": [
+     {"text": "Infolge der gestiegenen Energiekosten mussten wir die Preise leicht anpassen.", "ok": true, "why_vi": "infolge + Genitiv, giọng trang trọng."},
+     {"text": "Infolge den Energiekosten mussten wir die Preise anpassen.", "ok": false, "why_vi": "infolge + Genitiv: der … Energiekosten."}
+    ]},
+    {"speaker": "Herr Fuchs", "text": "Und für große Gruppen?", "vi": "Còn đoàn lớn thì sao?"},
+    {"choose": [
+     {"text": "Ungeachtet der Erhöhung bleiben die Gruppenpreise gleich.", "ok": true, "why_vi": "ungeachtet + Genitiv."},
+     {"text": "Ungeachtet die Erhöhung bleiben die Gruppenpreise gleich.", "ok": false, "why_vi": "ungeachtet + Genitiv: der Erhöhung."}
+    ]},
+    {"speaker": "Herr Fuchs", "text": "Gut. Gibt es noch die Kochkurse?", "vi": "Tốt. Lớp nấu ăn còn không?"},
+    {"choose": [
+     {"text": "Leider nicht. Mangels Nachfrage haben wir sie gestrichen, aber wir bieten jetzt Marktbesuche an.", "ok": true, "why_vi": "mangels + danh từ, có phương án thay thế."},
+     {"text": "Leider nicht. Mangels wir keine Gäste hatten, haben wir sie gestrichen.", "ok": false, "why_vi": "mangels là giới từ, không mở câu."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Infolge", "dem", "Streik", "fallen", "Flüge", "aus."], "wrong": 1, "fix": "des", "why_vi": "infolge + Genitiv (des Streiks)."},
+   {"words": ["Ungeachtet", "die", "Kritik", "macht", "die", "Firma", "weiter."], "wrong": 1, "fix": "der", "why_vi": "ungeachtet + Genitiv."},
+   {"words": ["Mangels", "Nachfrage", "wurde", "die", "Tour", "gesteigert."], "wrong": 5, "fix": "gestrichen.", "why_vi": "Do thiếu nhu cầu → tour bị hủy: gestrichen."},
+   {"words": ["Trotz", "höherer", "Umsätze", "ist", "der", "Gewinn", "gestiegen."], "wrong": 6, "fix": "gesunken.", "why_vi": "trotz → ý trái ngược: lợi nhuận giảm."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "___ des Unwetters wurde das Konzert abgesagt.", "options": ["Infolge", "Zwecks", "Hinsichtlich"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ Geld konnte das Projekt nicht starten.", "options": ["Mangels", "Ungeachtet", "Zwecks"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle die richtige Form:", "options": ["ungeachtet der hohen Kosten", "ungeachtet den hohen Kosten", "ungeachtet die hohen Kosten"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"zwecks\" bedeutet:", "options": ["nhằm mục đích", "do thiếu", "bất chấp"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wo passt \"hinsichtlich\" NICHT gut?", "options": ["in einer WhatsApp-Nachricht an Freunde", "in einem Geschäftsbrief", "in einem Bericht"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der Umsatz\" bedeutet:", "options": ["doanh thu", "lợi nhuận", "lạm phát"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Lieferkette\" bedeutet:", "options": ["chuỗi cung ứng", "cạnh tranh", "sức mua"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"người tiêu dùng\"", "answer": ["der Verbraucher"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nhu cầu (thị trường)\"", "answer": ["die Nachfrage"]},
+  {"type": "listen", "skill": "listening", "audio": "Infolge der gestiegenen Energiepreise haben viele Hotels ihre Zimmerpreise erhöht.", "q_vi": "Vì sao khách sạn tăng giá?", "options": ["giá năng lượng tăng", "thiếu khách", "đình công"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Mangels Personal mussten einige Restaurants ihre Öffnungszeiten verkürzen.", "q_vi": "Vì sao nhà hàng rút giờ mở cửa?", "options": ["thiếu nhân sự", "thiếu khách", "mất điện"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Ungeachtet dessen bleiben die Preise für Gruppen ab zwanzig Personen unverändert.", "q_vi": "Steigen die Gruppenpreise?", "options": ["Nein.", "Ja."], "answer": 0}
+ ]}
+}

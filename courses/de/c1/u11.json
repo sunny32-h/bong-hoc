@@ -1,0 +1,918 @@
+{
+ "id": "de-c1-u11",
+ "course": "de",
+ "level": "C1",
+ "order": 11,
+ "title": "Vortrag & Diskussion",
+ "title_vi": "Thuyết trình & thảo luận",
+ "can_do_vi": [
+  "Tôi thuyết trình có bố cục tốt về một chủ đề phức tạp.",
+  "Tôi nối câu thành văn bản mạch lạc bằng từ quy chiếu như dies, hierbei, wobei, Ersteres, Letzteres.",
+  "Tôi trả lời câu hỏi của khán giả và điều chỉnh văn phong theo tình huống."
+ ],
+ "vocab": [
+  {
+   "id": "de-c1-u11-v01",
+   "lemma": "Vortrag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Vorträge",
+   "meaning_vi": "bài thuyết trình, bài nói",
+   "examples": [
+    {
+     "de": "Ihr Vortrag über Hoi An war sehr anschaulich.",
+     "vi": "Bài thuyết trình của chị về Hội An rất sinh động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v02",
+   "lemma": "Gliederung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Gliederungen",
+   "meaning_vi": "bố cục, dàn ý",
+   "examples": [
+    {
+     "de": "Zu Beginn zeige ich Ihnen kurz die Gliederung.",
+     "vi": "Đầu tiên tôi giới thiệu ngắn gọn bố cục."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v03",
+   "lemma": "Folie",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Folien",
+   "meaning_vi": "trang chiếu",
+   "examples": [
+    {
+     "de": "Auf dieser Folie sehen Sie die wichtigsten Zahlen.",
+     "vi": "Trên trang chiếu này quý vị thấy các số liệu chính."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v04",
+   "lemma": "Zuhörer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zuhörer",
+   "meaning_vi": "người nghe",
+   "examples": [
+    {
+     "de": "Die Zuhörer stellten viele Fragen.",
+     "vi": "Người nghe đặt nhiều câu hỏi."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v05",
+   "lemma": "Schwerpunkt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Schwerpunkte",
+   "meaning_vi": "trọng tâm",
+   "examples": [
+    {
+     "de": "Der Schwerpunkt meines Vortrags liegt auf dem Ökotourismus.",
+     "vi": "Trọng tâm bài nói của tôi là du lịch sinh thái."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v06",
+   "lemma": "Überblick",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Überblicke",
+   "meaning_vi": "cái nhìn tổng quan",
+   "examples": [
+    {
+     "de": "Zunächst gebe ich einen kurzen Überblick.",
+     "vi": "Trước hết tôi đưa ra cái nhìn tổng quan ngắn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v07",
+   "lemma": "Einleitung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Einleitungen",
+   "meaning_vi": "phần mở đầu",
+   "examples": [
+    {
+     "de": "In der Einleitung nenne ich das Thema und das Ziel.",
+     "vi": "Ở phần mở đầu tôi nêu chủ đề và mục tiêu."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v08",
+   "lemma": "Aspekt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Aspekte",
+   "meaning_vi": "khía cạnh",
+   "examples": [
+    {
+     "de": "Ein weiterer Aspekt ist die Sicherheit.",
+     "vi": "Một khía cạnh khác là an toàn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v09",
+   "lemma": "zusammenfassen",
+   "pos": "verb",
+   "praesens_3sg": "fasst zusammen",
+   "perfekt": "hat zusammengefasst",
+   "separable": true,
+   "meaning_vi": "tóm tắt",
+   "examples": [
+    {
+     "de": "Lassen Sie mich die wichtigsten Punkte zusammenfassen.",
+     "vi": "Cho phép tôi tóm tắt các ý chính."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v10",
+   "lemma": "erläutern",
+   "pos": "verb",
+   "praesens_3sg": "erläutert",
+   "perfekt": "hat erläutert",
+   "meaning_vi": "giải thích, làm rõ (trang trọng)",
+   "examples": [
+    {
+     "de": "Ich möchte diesen Punkt an einem Beispiel erläutern.",
+     "vi": "Tôi xin làm rõ ý này bằng một ví dụ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v11",
+   "lemma": "veranschaulichen",
+   "pos": "verb",
+   "praesens_3sg": "veranschaulicht",
+   "perfekt": "hat veranschaulicht",
+   "meaning_vi": "minh họa",
+   "examples": [
+    {
+     "de": "Die Grafik veranschaulicht die Entwicklung der letzten Jahre.",
+     "vi": "Biểu đồ minh họa diễn biến những năm qua."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v12",
+   "lemma": "eingehen",
+   "pos": "verb",
+   "praesens_3sg": "geht ein",
+   "perfekt": "ist eingegangen",
+   "separable": true,
+   "meaning_vi": "đi sâu vào, trả lời (eingehen auf)",
+   "examples": [
+    {
+     "de": "Auf diese Frage gehe ich am Ende noch ein.",
+     "vi": "Câu hỏi này tôi sẽ trả lời ở cuối."
+    }
+   ],
+   "forms": [
+    "gehe"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v13",
+   "lemma": "hervorheben",
+   "pos": "verb",
+   "praesens_3sg": "hebt hervor",
+   "perfekt": "hat hervorgehoben",
+   "separable": true,
+   "meaning_vi": "nhấn mạnh, làm nổi bật",
+   "examples": [
+    {
+     "de": "Ich möchte vor allem einen Punkt hervorheben.",
+     "vi": "Tôi đặc biệt muốn nhấn mạnh một điểm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v14",
+   "lemma": "zunächst",
+   "pos": "adv",
+   "meaning_vi": "trước hết",
+   "examples": [
+    {
+     "de": "Zunächst möchte ich mich vorstellen.",
+     "vi": "Trước hết tôi xin tự giới thiệu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v15",
+   "lemma": "anschaulich",
+   "pos": "adj",
+   "meaning_vi": "sinh động, dễ hình dung",
+   "examples": [
+    {
+     "de": "Beispiele machen einen Vortrag anschaulich.",
+     "vi": "Ví dụ làm bài nói sinh động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c1-u11-v16",
+   "lemma": "abschließend",
+   "pos": "adj",
+   "meaning_vi": "kết luận, cuối cùng",
+   "examples": [
+    {
+     "de": "Abschließend möchte ich mich für Ihre Aufmerksamkeit bedanken.",
+     "vi": "Cuối cùng tôi xin cảm ơn quý vị đã lắng nghe."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann einen gut gegliederten Vortrag zu einem komplexen Thema halten.",
+  "Ich kann Sätze mit Verweiswörtern wie dies, hierbei, wobei, Ersteres und Letzteres zu einem zusammenhängenden Text verbinden.",
+  "Ich kann auf Fragen aus dem Publikum eingehen und meinen Stil der Situation anpassen."
+ ],
+ "grammar": {
+  "id": "de-g-textkohaerenz",
+  "title": "Textzusammenhang: Verweiswörter",
+  "title_vi": "Mạch văn: từ quy chiếu",
+  "explain": [
+   "Ein Vortrag oder Text wirkt zusammenhängend, wenn Sätze aufeinander verweisen, statt Wörter zu wiederholen.",
+   "dies / das fasst einen ganzen vorigen Satz zusammen: Die Preise sind gestiegen. Dies hat mehrere Gründe.",
+   "Präpositionaladverbien verweisen auf Sachen oder Sätze: dabei, dadurch, hierbei, hierzu, damit. Wir haben eine Umfrage gemacht. Hierbei zeigte sich, dass …",
+   "wobei (Nebensatz) fügt eine Einschränkung oder Ergänzung hinzu: Die meisten Gäste waren zufrieden, wobei vor allem das Essen gelobt wurde.",
+   "Ersteres / Letzteres verweist auf das erste bzw. letzte von zwei genannten Dingen: Man kann mit dem Zug oder mit dem Bus fahren. Letzteres ist billiger.",
+   "Relativpronomen im Genitiv (dessen, deren) verbinden Informationen elegant: die Stadt, deren Altstadt Welterbe ist.",
+   "Stil anpassen: Im Vortrag sagt man Ich möchte … erläutern; im Gespräch mit Freunden eher Ich erklär dir mal …"
+  ],
+  "explain_vi": [
+   "Bài nói hay văn bản mạch lạc khi các câu quy chiếu lẫn nhau thay vì lặp từ.",
+   "dies / das tóm cả câu trước: Die Preise sind gestiegen. Dies hat mehrere Gründe (điều này có nhiều lý do).",
+   "Trạng từ giới từ quy chiếu sự vật hoặc câu: dabei, dadurch, hierbei, hierzu, damit. Wir haben eine Umfrage gemacht. Hierbei zeigte sich, dass … (qua đó cho thấy …).",
+   "wobei (câu phụ) thêm giới hạn hoặc bổ sung: Die meisten Gäste waren zufrieden, wobei vor allem das Essen gelobt wurde (trong đó đồ ăn được khen nhiều nhất).",
+   "Ersteres / Letzteres chỉ cái thứ nhất / cái sau trong hai thứ vừa nêu: … Letzteres ist billiger (cái sau rẻ hơn).",
+   "Đại từ quan hệ Genitiv (dessen, deren) nối thông tin gọn: die Stadt, deren Altstadt Welterbe ist (thành phố có phố cổ là di sản thế giới).",
+   "Điều chỉnh văn phong: khi thuyết trình nói Ich möchte … erläutern; với bạn bè nói Ich erklär dir mal …"
+  ],
+  "table": {
+   "head": [
+    "Verweiswort",
+    "Funktion",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "dies",
+     "tóm câu trước",
+     "Dies zeigt, dass …"
+    ],
+    [
+     "hierbei / dabei",
+     "trong quá trình đó",
+     "Hierbei ist wichtig, dass …"
+    ],
+    [
+     "wobei",
+     "bổ sung, giới hạn",
+     "…, wobei vor allem …"
+    ],
+    [
+     "Ersteres / Letzteres",
+     "cái thứ nhất / cái sau",
+     "Letzteres ist teurer."
+    ],
+    [
+     "dessen / deren",
+     "của nó / của họ",
+     "die Stadt, deren Hafen …"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"điều này\", \"qua đó\", \"trong đó\", \"cái sau\". Lỗi hay gặp: lặp nguyên danh từ (Die Umfrage … Die Umfrage zeigte …), dùng wobei như liên từ chính (wobei war das Essen gut – sai, động từ phải cuối), và nhầm dessen/deren (die Stadt, dessen Hafen – sai: Stadt giống cái → deren).",
+  "correct": [
+   "Die Preise sind gestiegen. Dies hat mehrere Gründe.",
+   "Wir haben die Gäste befragt. Hierbei zeigte sich, dass viele allein reisen.",
+   "Die meisten waren zufrieden, wobei vor allem das Essen gelobt wurde.",
+   "Hoi An ist eine Stadt, deren Altstadt seit 1999 Welterbe ist."
+  ],
+  "wrong": [
+   {
+    "text": "…, wobei war das Essen besonders gut.",
+    "fix": "…, wobei das Essen besonders gut war.",
+    "why_vi": "wobei mở câu phụ: động từ cuối."
+   },
+   {
+    "text": "Hoi An ist eine Stadt, dessen Altstadt Welterbe ist.",
+    "fix": "Hoi An ist eine Stadt, deren Altstadt Welterbe ist.",
+    "why_vi": "die Stadt (giống cái) → deren."
+   },
+   {
+    "text": "Zug oder Bus? Letztere ist billiger.",
+    "fix": "Zug oder Bus? Letzterer ist billiger. / Letzteres ist billiger.",
+    "why_vi": "Theo giống của từ: der Bus → Letzterer; nói chung chung → Letzteres."
+   },
+   {
+    "text": "Wir haben eine Umfrage gemacht. Bei der Umfrage zeigte die Umfrage, …",
+    "fix": "Wir haben eine Umfrage gemacht. Hierbei zeigte sich, …",
+    "why_vi": "Tránh lặp: dùng hierbei."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Mở đầu và kết thúc một bài thuyết trình",
+  "lines": [
+   {
+    "speaker": "Referentin",
+    "text": "Guten Tag, meine Damen und Herren. Zunächst gebe ich Ihnen einen kurzen Überblick über die Gliederung.",
+    "vi": "Kính chào quý vị. Trước hết tôi giới thiệu ngắn gọn bố cục."
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Der Schwerpunkt liegt auf dem Ökotourismus in Vietnam. Dabei gehe ich auf zwei Beispiele ein.",
+    "vi": "Trọng tâm là du lịch sinh thái ở Việt Nam. Trong đó tôi sẽ đi vào hai ví dụ."
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Die Grafik auf dieser Folie veranschaulicht, wie stark die Zahl der Homestays gestiegen ist, wobei die Zahlen nur Beispiele sind.",
+    "vi": "Biểu đồ trên trang chiếu này minh họa số homestay tăng mạnh thế nào, lưu ý đây chỉ là số liệu ví dụ."
+   },
+   {
+    "speaker": "Referentin",
+    "text": "Abschließend möchte ich die wichtigsten Punkte zusammenfassen. Danach gehe ich gern auf Ihre Fragen ein.",
+    "vi": "Cuối cùng tôi xin tóm tắt các ý chính. Sau đó tôi sẵn lòng trả lời câu hỏi của quý vị."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was zeigt die Referentin zuerst?",
+    "options": [
+     "die Gliederung",
+     "eine Grafik",
+     "ein Video"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Worauf liegt der Schwerpunkt?",
+    "options": [
+     "auf dem Ökotourismus",
+     "auf Hotels",
+     "auf Flugreisen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was macht sie am Ende?",
+    "options": [
+     "Sie fasst zusammen und beantwortet Fragen.",
+     "Sie zeigt einen Film.",
+     "Sie verteilt Prospekte."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo thuyết trình cho phần Sprechen C1",
+  "text": "Überzeugend vortragen\nIn der mündlichen Prüfung halten Sie einen kurzen Vortrag und diskutieren anschließend. Hierbei kommt es weniger auf perfekte Grammatik an als auf einen klaren Aufbau. Beginnen Sie mit einer Einleitung, in der Sie das Thema und Ihre Gliederung nennen. Dies hilft den Zuhörern, Ihnen zu folgen. Im Hauptteil sollten Sie zwei oder drei Aspekte erläutern, wobei jeder Punkt durch ein Beispiel veranschaulicht werden sollte. Vermeiden Sie es, ganze Sätze abzulesen; Stichworte auf einer Karte reichen. Abschließend fassen Sie das Wichtigste zusammen und nennen Ihre eigene Position. Wenn danach Fragen kommen, gehen Sie ruhig darauf ein, auch wenn Sie die Antwort nicht sofort wissen: Ein ehrliches \"Darüber müsste ich nachdenken\" wirkt überzeugender als eine erfundene Zahl.",
+  "vi": "Thuyết trình thuyết phục\nTrong phần thi nói, bạn thuyết trình ngắn rồi thảo luận. Ở đây, ngữ pháp hoàn hảo không quan trọng bằng bố cục rõ ràng. Hãy bắt đầu bằng phần mở đầu nêu chủ đề và bố cục. Điều này giúp người nghe theo kịp. Ở phần thân, nên làm rõ hai hoặc ba khía cạnh, trong đó mỗi ý nên được minh họa bằng một ví dụ. Tránh đọc nguyên câu; vài từ khóa trên thẻ là đủ. Cuối cùng tóm tắt điều quan trọng nhất và nêu quan điểm của mình. Nếu sau đó có câu hỏi, cứ bình tĩnh trả lời, kể cả khi chưa biết ngay: một câu thật lòng \"Điều này tôi cần suy nghĩ thêm\" thuyết phục hơn một con số bịa ra.",
+  "questions": [
+   {
+    "q_vi": "Worauf kommt es laut Text vor allem an?",
+    "options": [
+     "auf einen klaren Aufbau",
+     "auf perfekte Grammatik",
+     "auf viele Folien"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie sollte jeder Punkt veranschaulicht werden?",
+    "options": [
+     "durch ein Beispiel",
+     "durch ein Video",
+     "durch eine Zahl"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was empfiehlt der Text, wenn man eine Antwort nicht weiß?",
+    "options": [
+     "ehrlich sagen, dass man nachdenken müsste",
+     "eine Zahl erfinden",
+     "die Frage ignorieren"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Zunächst gebe ich Ihnen einen kurzen Überblick.",
+    "vi": "Trước hết tôi xin đưa ra cái nhìn tổng quan."
+   },
+   {
+    "text": "Der Schwerpunkt liegt auf dem Ökotourismus.",
+    "vi": "Trọng tâm là du lịch sinh thái."
+   },
+   {
+    "text": "Ich möchte diesen Punkt an einem Beispiel erläutern.",
+    "vi": "Tôi xin làm rõ ý này bằng một ví dụ."
+   },
+   {
+    "text": "Auf diese Frage gehe ich am Ende noch ein.",
+    "vi": "Câu hỏi này tôi sẽ trả lời ở cuối."
+   },
+   {
+    "text": "Abschließend möchte ich die wichtigsten Punkte zusammenfassen.",
+    "vi": "Cuối cùng tôi xin tóm tắt các ý chính."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Dies hat mehrere Gründe.",
+    "vi": "Điều này có nhiều lý do."
+   },
+   {
+    "answer": "Letzteres ist billiger.",
+    "vi": "Cái sau rẻ hơn."
+   },
+   {
+    "answer": "Die Grafik veranschaulicht die Entwicklung.",
+    "vi": "Biểu đồ minh họa diễn biến."
+   },
+   {
+    "answer": "Ich fasse kurz zusammen.",
+    "vi": "Tôi xin tóm tắt ngắn."
+   },
+   {
+    "answer": "Ein weiterer Aspekt ist die Sicherheit.",
+    "vi": "Một khía cạnh khác là an toàn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Die Preise sind gestiegen. ___ hat mehrere Gründe.",
+    "vi": "Giá đã tăng. Điều này có nhiều lý do.",
+    "options": [
+     "Dies",
+     "Dessen",
+     "Wobei"
+    ],
+    "answer": "Dies",
+    "hint_vi": "tóm câu trước → dies"
+   },
+   {
+    "text": "Die Gäste waren zufrieden, ___ vor allem das Essen gelobt wurde.",
+    "vi": "Khách hài lòng, trong đó đồ ăn được khen nhất.",
+    "options": [
+     "wobei",
+     "dies",
+     "hierbei"
+    ],
+    "answer": "wobei",
+    "hint_vi": "bổ sung trong câu phụ → wobei"
+   },
+   {
+    "text": "Hue ist eine Stadt, ___ Zitadelle sehr bekannt ist.",
+    "vi": "Huế là thành phố có kinh thành rất nổi tiếng.",
+    "options": [
+     "deren",
+     "dessen",
+     "die"
+    ],
+    "answer": "deren",
+    "hint_vi": "die Stadt → deren"
+   },
+   {
+    "text": "Wir haben die Gäste befragt. ___ zeigte sich, dass viele allein reisen.",
+    "vi": "Chúng tôi khảo sát khách. Qua đó cho thấy nhiều người đi một mình.",
+    "options": [
+     "Hierbei",
+     "Wobei",
+     "Deren"
+    ],
+    "answer": "Hierbei",
+    "hint_vi": "câu mới, quy chiếu → hierbei"
+   },
+   {
+    "text": "Auf Ihre Frage gehe ich gleich ___.",
+    "vi": "Câu hỏi của anh/chị tôi sẽ trả lời ngay.",
+    "options": [
+     "ein",
+     "an",
+     "zu"
+    ],
+    "answer": "ein",
+    "hint_vi": "eingehen auf (động từ tách)"
+   },
+   {
+    "text": "___ möchte ich mich vorstellen.",
+    "vi": "Trước hết tôi xin tự giới thiệu.",
+    "options": [
+     "Zunächst",
+     "Abschließend",
+     "Letzteres"
+    ],
+    "answer": "Zunächst",
+    "hint_vi": "trước hết → zunächst"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Dies hat mehrere Gründe.",
+    "vi": "Điều này có nhiều lý do."
+   },
+   {
+    "text": "Ich fasse kurz zusammen.",
+    "vi": "Tôi xin tóm tắt ngắn."
+   },
+   {
+    "text": "Zunächst ein kurzer Überblick.",
+    "vi": "Trước hết là cái nhìn tổng quan."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Trả lời câu hỏi sau bài thuyết trình",
+   "scene_vi": "Mày vừa thuyết trình về du lịch Hội An; một người nghe đặt câu hỏi khó.",
+   "turns": [
+    {
+     "speaker": "Zuhörer",
+     "text": "Sie sprachen von nachhaltigem Tourismus. Wie viele Touristen besuchen Hoi An eigentlich pro Jahr?",
+     "vi": "Bạn nói về du lịch bền vững. Thật ra mỗi năm Hội An đón bao nhiêu khách?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Eine genaue Zahl habe ich leider nicht im Kopf. Darauf gehe ich gern per E-Mail noch ein.",
+       "ok": true,
+       "why_vi": "Trung thực, không bịa số; eingehen auf."
+      },
+      {
+       "text": "Genau zwölf Millionen, glaube ich.",
+       "ok": false,
+       "why_vi": "Đưa con số không chắc chắn."
+      }
+     ]
+    },
+    {
+     "speaker": "Zuhörer",
+     "text": "Und was ist wichtiger: weniger Touristen oder bessere Verteilung?",
+     "vi": "Vậy điều gì quan trọng hơn: ít khách hơn hay phân bổ tốt hơn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Beides spielt eine Rolle, wobei ich Letzteres für realistischer halte.",
+       "ok": true,
+       "why_vi": "wobei + động từ cuối; Letzteres quy chiếu ý thứ hai."
+      },
+      {
+       "text": "Beides spielt eine Rolle, wobei halte ich Letzteres für realistischer.",
+       "ok": false,
+       "why_vi": "wobei → động từ cuối."
+      }
+     ]
+    },
+    {
+     "speaker": "Zuhörer",
+     "text": "Können Sie das noch etwas erläutern?",
+     "vi": "Bạn giải thích thêm được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Gern. Viele Gäste kommen nur abends in die Altstadt. Dies führt zu vollen Gassen, obwohl es tagsüber ruhig ist.",
+       "ok": true,
+       "why_vi": "Dies tóm câu trước, giải thích mạch lạc."
+      },
+      {
+       "text": "Gern. Viele Gäste kommen abends. Die Gäste machen die Gassen voll, die Gäste …",
+       "ok": false,
+       "why_vi": "Lặp danh từ, thiếu từ quy chiếu."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Die",
+     "Gäste",
+     "waren",
+     "zufrieden,",
+     "dessen",
+     "vor",
+     "allem",
+     "das",
+     "Essen",
+     "gelobt",
+     "wurde."
+    ],
+    "wrong": 4,
+    "fix": "wobei",
+    "why_vi": "Bổ sung trong câu phụ → wobei."
+   },
+   {
+    "words": [
+     "Hue",
+     "ist",
+     "eine",
+     "Stadt,",
+     "dessen",
+     "Zitadelle",
+     "bekannt",
+     "ist."
+    ],
+    "wrong": 4,
+    "fix": "deren",
+    "why_vi": "die Stadt → deren."
+   },
+   {
+    "words": [
+     "Auf",
+     "diese",
+     "Frage",
+     "gehe",
+     "ich",
+     "später",
+     "an."
+    ],
+    "wrong": 6,
+    "fix": "ein.",
+    "why_vi": "eingehen auf."
+   },
+   {
+    "words": [
+     "Zunächst",
+     "möchte",
+     "ich",
+     "mich",
+     "für",
+     "Ihre",
+     "Aufmerksamkeit",
+     "bedanken."
+    ],
+    "wrong": 0,
+    "fix": "Abschließend",
+    "why_vi": "Cảm ơn khán giả ở cuối → abschließend."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Zahl der Gäste ist gesunken. ___ liegt vor allem am Wetter.",
+    "options": [
+     "Dies",
+     "Wobei",
+     "Deren"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wähle den richtigen Satz:",
+    "options": [
+     "Alle waren zufrieden, wobei das Essen besonders gelobt wurde.",
+     "Alle waren zufrieden, wobei wurde das Essen gelobt.",
+     "Alle waren zufrieden, wobei das Essen wurde gelobt."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "der Mann, ___ Tochter in Berlin studiert",
+    "options": [
+     "dessen",
+     "deren",
+     "dem"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Kaffee oder Tee? Ich nehme ___. (= den Tee)",
+    "options": [
+     "Letzteren",
+     "Ersteren",
+     "Dessen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Passend im Vortrag:",
+    "options": [
+     "Ich möchte diesen Punkt erläutern.",
+     "Ich erklär dir das mal kurz.",
+     "Guck mal hier!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"veranschaulichen\" bedeutet:",
+    "options": [
+     "minh họa",
+     "tóm tắt",
+     "nhấn mạnh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Schwerpunkt\" bedeutet:",
+    "options": [
+     "trọng tâm",
+     "bố cục",
+     "phần mở đầu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"trang chiếu\"",
+    "answer": [
+     "die Folie"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bố cục, dàn ý\"",
+    "answer": [
+     "die Gliederung"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Zunächst gebe ich Ihnen einen kurzen Überblick über die Gliederung.",
+    "q_vi": "Diễn giả làm gì trước?",
+    "options": [
+     "giới thiệu bố cục",
+     "chiếu biểu đồ",
+     "trả lời câu hỏi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Danach gehe ich gern auf Ihre Fragen ein.",
+    "q_vi": "Sau phần tóm tắt diễn giả làm gì?",
+    "options": [
+     "trả lời câu hỏi",
+     "kết thúc ngay",
+     "chiếu phim"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Hierbei kommt es weniger auf perfekte Grammatik an als auf einen klaren Aufbau.",
+    "q_vi": "Was ist wichtiger?",
+    "options": [
+     "ein klarer Aufbau",
+     "perfekte Grammatik"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

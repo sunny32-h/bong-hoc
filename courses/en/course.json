@@ -477,6 +477,109 @@
     }
    ],
    "levelTest": "b2/level-test.json"
+  },
+  {
+   "id": "C1",
+   "title_vi": "Cao cấp",
+   "units": [
+    {
+     "id": "en-c1-u00",
+     "order": 0,
+     "title": "Hypotheticals",
+     "title_vi": "Giả định",
+     "grammar_vi": "Inverted and advanced conditionals: were to, should, but for, otherwise",
+     "file": "c1/u00.json"
+    },
+    {
+     "id": "en-c1-u01",
+     "order": 1,
+     "title": "Recommendations",
+     "title_vi": "Khuyến nghị",
+     "grammar_vi": "The subjunctive: I suggest that she be…, It is vital that…",
+     "file": "c1/u01.json"
+    },
+    {
+     "id": "en-c1-u02",
+     "order": 2,
+     "title": "Science & research",
+     "title_vi": "Khoa học & nghiên cứu",
+     "grammar_vi": "Complex noun phrases, reduced relative clauses",
+     "file": "c1/u02.json"
+    },
+    {
+     "id": "en-c1-u03",
+     "order": 3,
+     "title": "Environment",
+     "title_vi": "Môi trường",
+     "grammar_vi": "Advanced linkers: albeit, notwithstanding, inasmuch as, whereby",
+     "file": "c1/u03.json"
+    },
+    {
+     "id": "en-c1-u04",
+     "order": 4,
+     "title": "Media & reporting",
+     "title_vi": "Truyền thông & đưa tin",
+     "grammar_vi": "Reporting verbs and their patterns (accuse sb of, urge sb to)",
+     "file": "c1/u04.json"
+    },
+    {
+     "id": "en-c1-u05",
+     "order": 5,
+     "title": "Culture & heritage",
+     "title_vi": "Văn hóa & di sản",
+     "grammar_vi": "Fronting and emphasis: Such was…, So … that…, Little did…",
+     "file": "c1/u05.json"
+    },
+    {
+     "id": "en-c1-u06",
+     "order": 6,
+     "title": "Health",
+     "title_vi": "Sức khỏe",
+     "grammar_vi": "Modal nuances: may well, bound to, could hardly, needn't have",
+     "file": "c1/u06.json"
+    },
+    {
+     "id": "en-c1-u07",
+     "order": 7,
+     "title": "Business",
+     "title_vi": "Kinh doanh",
+     "grammar_vi": "Impersonal and advanced passives: be deemed, be held responsible",
+     "file": "c1/u07.json"
+    },
+    {
+     "id": "en-c1-u08",
+     "order": 8,
+     "title": "Society",
+     "title_vi": "Xã hội",
+     "grammar_vi": "Ellipsis and substitution: so, not, do so, one(s)",
+     "file": "c1/u08.json"
+    },
+    {
+     "id": "en-c1-u09",
+     "order": 9,
+     "title": "Register",
+     "title_vi": "Văn phong",
+     "grammar_vi": "Formal vs informal register, idioms in context",
+     "file": "c1/u09.json"
+    },
+    {
+     "id": "en-c1-u10",
+     "order": 10,
+     "title": "Travel writing",
+     "title_vi": "Văn du lịch",
+     "grammar_vi": "Descriptive language: intensifiers, adjective order, vivid verbs",
+     "file": "c1/u10.json"
+    },
+    {
+     "id": "en-c1-u11",
+     "order": 11,
+     "title": "Academic skills",
+     "title_vi": "Kỹ năng học thuật",
+     "grammar_vi": "Paraphrasing and summarising, discourse markers",
+     "file": "c1/u11.json"
+    }
+   ],
+   "levelTest": "c1/level-test.json"
   }
  ]
 }

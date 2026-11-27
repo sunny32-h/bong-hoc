@@ -1,0 +1,982 @@
+{
+ "id": "en-c1-u00",
+ "course": "en",
+ "level": "C1",
+ "order": 0,
+ "title": "Hypotheticals",
+ "title_vi": "Giả định",
+ "can_do_vi": [
+  "Tôi bàn được về các kịch bản giả định và kết quả có thể xảy ra một cách chính xác, trang trọng.",
+  "Tôi dùng được were to, should, but for, otherwise và câu điều kiện đảo (Had I known…, Were it not for…).",
+  "Tôi cân nhắc các phương án và giải thích chuyện gì sẽ xảy ra trong các hoàn cảnh khác nhau."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u00-v01",
+   "lemma": "scenario",
+   "pos": "noun",
+   "article": "a",
+   "plural": "scenarios",
+   "plural_sound": "z",
+   "meaning_vi": "kịch bản, tình huống giả định",
+   "examples": [
+    {
+     "en": "In the worst-case scenario, the whole tour would be cancelled.",
+     "vi": "Trong kịch bản xấu nhất, cả tour sẽ bị hủy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sɪˈnɛərioʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v02",
+   "lemma": "outcome",
+   "pos": "noun",
+   "article": "an",
+   "plural": "outcomes",
+   "plural_sound": "z",
+   "meaning_vi": "kết quả, kết cục",
+   "examples": [
+    {
+     "en": "Nobody could have predicted the outcome.",
+     "vi": "Không ai có thể đoán trước được kết cục."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈaʊtkʌm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v03",
+   "lemma": "dilemma",
+   "pos": "noun",
+   "article": "a",
+   "plural": "dilemmas",
+   "plural_sound": "z",
+   "meaning_vi": "tình thế khó xử",
+   "examples": [
+    {
+     "en": "Should we cancel or wait? It's a real dilemma.",
+     "vi": "Hủy hay chờ? Đúng là khó xử."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dɪˈlɛmə/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v04",
+   "lemma": "assumption",
+   "pos": "noun",
+   "article": "an",
+   "plural": "assumptions",
+   "plural_sound": "z",
+   "meaning_vi": "giả định, điều mặc nhiên cho là đúng",
+   "examples": [
+    {
+     "en": "The plan was based on the assumption that prices would stay low.",
+     "vi": "Kế hoạch dựa trên giả định rằng giá sẽ vẫn thấp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈsʌm(p)ʃ(ə)n/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v05",
+   "lemma": "circumstance",
+   "pos": "noun",
+   "article": "a",
+   "plural": "circumstances",
+   "plural_sound": "iz",
+   "meaning_vi": "hoàn cảnh",
+   "examples": [
+    {
+     "en": "Under no circumstances should you leave the group.",
+     "vi": "Trong bất kỳ hoàn cảnh nào cũng không được rời đoàn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɝkəmˌstæns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v06",
+   "lemma": "alternative",
+   "pos": "noun",
+   "article": "an",
+   "plural": "alternatives",
+   "plural_sound": "z",
+   "meaning_vi": "phương án thay thế",
+   "examples": [
+    {
+     "en": "If the road were closed, what would be the alternative?",
+     "vi": "Nếu đường bị chặn thì phương án thay thế là gì?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɔlˈtɝnətɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v07",
+   "lemma": "likelihood",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "khả năng xảy ra",
+   "examples": [
+    {
+     "en": "There is little likelihood of rain this week.",
+     "vi": "Tuần này khả năng mưa rất thấp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlaɪklihʊd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v08",
+   "lemma": "hypothetical",
+   "pos": "adj",
+   "meaning_vi": "giả định",
+   "examples": [
+    {
+     "en": "Let me ask you a hypothetical question.",
+     "vi": "Để tôi hỏi bạn một câu hỏi giả định."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌhaɪpəˈθɛtɪkəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v09",
+   "lemma": "inevitable",
+   "pos": "adj",
+   "meaning_vi": "không thể tránh khỏi",
+   "examples": [
+    {
+     "en": "Some delays are inevitable in the rainy season.",
+     "vi": "Một số chậm trễ là không tránh khỏi vào mùa mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪˈnɛvɪtəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v10",
+   "lemma": "feasible",
+   "pos": "adj",
+   "meaning_vi": "khả thi",
+   "examples": [
+    {
+     "en": "Is it feasible to visit both cities in one day?",
+     "vi": "Đi cả hai thành phố trong một ngày có khả thi không?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfizəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v11",
+   "lemma": "drastic",
+   "pos": "adj",
+   "meaning_vi": "quyết liệt, mạnh tay",
+   "examples": [
+    {
+     "en": "Without drastic action, the reef would disappear.",
+     "vi": "Không có hành động quyết liệt, rạn san hô sẽ biến mất."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdræstɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v12",
+   "lemma": "anticipate",
+   "pos": "verb",
+   "s3": "anticipates",
+   "past": "anticipated",
+   "meaning_vi": "lường trước, dự đoán",
+   "examples": [
+    {
+     "en": "We didn't anticipate so many guests.",
+     "vi": "Chúng tôi không lường trước có nhiều khách đến thế."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ænˈtɪsəpeɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v13",
+   "lemma": "foresee",
+   "pos": "verb",
+   "s3": "foresees",
+   "past": "foresaw",
+   "irregular": true,
+   "meaning_vi": "thấy trước",
+   "examples": [
+    {
+     "en": "Had we foreseen the storm, we would have changed the route.",
+     "vi": "Nếu thấy trước cơn bão, chúng tôi đã đổi lộ trình."
+    }
+   ],
+   "forms": [
+    "foreseen"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɔrˈsi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v14",
+   "lemma": "jeopardize",
+   "pos": "verb",
+   "s3": "jeopardizes",
+   "past": "jeopardized",
+   "meaning_vi": "gây nguy hại, đe dọa",
+   "examples": [
+    {
+     "en": "One mistake could jeopardize the whole project.",
+     "vi": "Một sai lầm có thể đe dọa cả dự án."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdʒɛpɚdaɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v15",
+   "lemma": "presumably",
+   "pos": "adv",
+   "meaning_vi": "có lẽ, được cho là",
+   "examples": [
+    {
+     "en": "The museum is presumably closed on public holidays.",
+     "vi": "Có lẽ bảo tàng đóng cửa ngày lễ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prɪˈzuːməbli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u00-v16",
+   "lemma": "contingency",
+   "pos": "noun",
+   "article": "a",
+   "plural": "contingencies",
+   "plural_sound": "z",
+   "meaning_vi": "tình huống bất ngờ; dự phòng",
+   "examples": [
+    {
+     "en": "We need a contingency plan in case of bad weather.",
+     "vi": "Chúng ta cần kế hoạch dự phòng phòng khi thời tiết xấu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kənˈtɪndʒənsi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can discuss imaginary scenarios and their likely outcomes in a precise, formal way.",
+  "I can use were to, should, but for, otherwise and inverted conditionals (Had I known…, Were it not for…).",
+  "I can weigh alternatives and explain what would happen under different circumstances."
+ ],
+ "grammar": {
+  "id": "en-g-advanced-conditionals",
+  "title": "Advanced and inverted conditionals",
+  "title_vi": "Câu điều kiện nâng cao và đảo ngữ",
+  "explain": [
+   "were to + base form makes a future possibility sound more hypothetical or polite: If the flight were to be delayed, we would rebook you.",
+   "should (often inverted) = if by chance, typical of formal instructions: Should you need assistance, please contact reception. (= If you need …)",
+   "Inversion replaces if in formal English: Had I known (= If I had known), Were we to cancel (= If we were to cancel), Should it rain (= If it rains). Negatives: Had it not been for…, Were it not for… (no contraction: not Hadn't it been).",
+   "but for / if it weren't for / were it not for + noun = without: But for your help, we would have failed. Were it not for the bridge, the island would be isolated.",
+   "otherwise / or (else) give the result if the condition is not met: Leave now; otherwise you'll miss the train.",
+   "Other conditional linkers: provided (that) / providing, as long as (only if), supposing / suppose (imagine), unless (if … not), in case (as a precaution)."
+  ],
+  "explain_vi": [
+   "were to + nguyên mẫu làm khả năng tương lai nghe giả định hơn hoặc lịch sự hơn: If the flight were to be delayed, we would rebook you.",
+   "should (thường đảo) = nếu chẳng may, hay gặp trong hướng dẫn trang trọng: Should you need assistance, please contact reception.",
+   "Đảo ngữ thay if trong văn trang trọng: Had I known (= If I had known), Were we to cancel, Should it rain. Phủ định: Had it not been for…, Were it not for… (không rút gọn: không nói Hadn't it been).",
+   "but for / if it weren't for / were it not for + danh từ = nếu không có: But for your help, we would have failed.",
+   "otherwise / or (else) nêu kết quả nếu điều kiện không được đáp ứng: Leave now; otherwise you'll miss the train.",
+   "Liên từ điều kiện khác: provided (that) (với điều kiện), as long as (miễn là), supposing (giả sử), unless (trừ khi), in case (phòng khi)."
+  ],
+  "table": {
+   "head": [
+    "standard",
+    "formal / advanced"
+   ],
+   "rows": [
+    [
+     "If you need help, …",
+     "Should you need help, …"
+    ],
+    [
+     "If I had known, …",
+     "Had I known, …"
+    ],
+    [
+     "If we cancelled the trip, …",
+     "Were we to cancel the trip, …"
+    ],
+    [
+     "If it hadn't been for the guide, …",
+     "Had it not been for the guide, … / But for the guide, …"
+    ],
+    [
+     "If you don't hurry, you'll be late.",
+     "Hurry up; otherwise you'll be late."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"giả sử\", \"nếu chẳng may\", \"nếu không có\", \"nếu không thì\". Lỗi hay gặp: rút gọn khi đảo ngữ phủ định (Hadn't it been for… – sai; đúng: Had it not been for…), giữ cả if và đảo ngữ (If had I known – sai), dùng in case như if (in case = phòng khi, không phải nếu), và \"but for\" + mệnh đề (but for he helped – sai).",
+  "correct": [
+   "Should you have any questions, please do not hesitate to contact us.",
+   "Had we left earlier, we would have avoided the traffic.",
+   "Were it not for tourism, the village would be much poorer.",
+   "But for the guide's quick thinking, we would have got lost."
+  ],
+  "wrong": [
+   {
+    "text": "Hadn't it been for the guide, we would have got lost.",
+    "fix": "Had it not been for the guide, we would have got lost.",
+    "why_vi": "Đảo ngữ phủ định không rút gọn."
+   },
+   {
+    "text": "If had I known, I would have called.",
+    "fix": "Had I known, I would have called.",
+    "why_vi": "Đảo ngữ thay hẳn if."
+   },
+   {
+    "text": "But for he helped us, we would have failed.",
+    "fix": "But for his help, we would have failed.",
+    "why_vi": "but for + danh từ."
+   },
+   {
+    "text": "Should you will need help, call us.",
+    "fix": "Should you need help, call us.",
+    "why_vi": "should + nguyên mẫu."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Họp lên phương án dự phòng cho tour",
+  "lines": [
+   {
+    "speaker": "Manager",
+    "text": "Let's look at the worst-case scenario. What if the typhoon were to hit on the day of the cruise?",
+    "vi": "Xem kịch bản xấu nhất. Nếu bão đổ bộ đúng ngày đi du thuyền thì sao?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Then the cruise would be cancelled. Should that happen, we could offer a cooking class in Hanoi instead.",
+    "vi": "Thì du thuyền bị hủy. Nếu chẳng may xảy ra, ta có thể thay bằng lớp nấu ăn ở Hà Nội."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Is that feasible at such short notice?",
+    "vi": "Báo gấp như vậy có khả thi không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Provided we book the school a week in advance, yes. Otherwise, it might be full.",
+    "vi": "Miễn là đặt trường trước một tuần thì được. Nếu không, có thể hết chỗ."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Good. Had we planned like this last year, we wouldn't have had so many complaints.",
+    "vi": "Tốt. Nếu năm ngoái chúng ta lên kế hoạch như thế này thì đã không có nhiều phàn nàn đến vậy."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is the worst-case scenario?",
+    "options": [
+     "a typhoon on the day of the cruise",
+     "a strike at the airport",
+     "a sick guide"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is the alternative?",
+    "options": [
+     "a cooking class in Hanoi",
+     "a later cruise",
+     "a refund only"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Under what condition is the alternative feasible?",
+    "options": [
+     "if they book a week in advance",
+     "if it doesn't rain",
+     "if guests pay extra"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài bình luận: Nếu không có du lịch?",
+  "text": "What if the tourists stopped coming?\nIt is a hypothetical question, but one worth asking. Were tourism to collapse overnight, many coastal towns would lose their main source of income. Hotels would close, and young people would presumably move to the cities in search of work. On the other hand, some changes might be welcome. But for the constant flow of visitors, beaches would be cleaner and rents more affordable for local families. The outcome, then, is far from simple. Had planners anticipated the rapid growth of recent decades, many of today's problems might have been avoided. Provided that communities are involved in decisions, tourism need not jeopardize the very places that attract it; otherwise, the dilemma will only grow.",
+  "vi": "Nếu du khách ngừng đến thì sao?\nĐó là câu hỏi giả định, nhưng đáng đặt ra. Nếu du lịch sụp đổ trong một đêm, nhiều thị trấn ven biển sẽ mất nguồn thu chính. Khách sạn đóng cửa, và người trẻ có lẽ sẽ lên thành phố tìm việc. Mặt khác, vài thay đổi có thể đáng mừng. Nếu không có dòng khách liên tục, bãi biển sẽ sạch hơn và giá thuê nhà dễ chịu hơn với các gia đình địa phương. Vậy kết cục không hề đơn giản. Nếu các nhà quy hoạch lường trước sự tăng trưởng nhanh của những thập kỷ gần đây, nhiều vấn đề ngày nay có thể đã tránh được. Miễn là cộng đồng được tham gia quyết định, du lịch không nhất thiết phải đe dọa chính những nơi thu hút nó; nếu không, thế khó xử sẽ chỉ lớn thêm.",
+  "questions": [
+   {
+    "q_vi": "What would happen if tourism collapsed?",
+    "options": [
+     "Many coastal towns would lose their main income.",
+     "Beaches would become dirtier.",
+     "Rents would rise."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Which change might be welcome?",
+    "options": [
+     "cleaner beaches and cheaper rents",
+     "more hotels",
+     "fewer jobs"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Under what condition need tourism not harm these places?",
+    "options": [
+     "if communities are involved in decisions",
+     "if prices go up",
+     "if fewer people work in tourism"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Should you need any help, please contact reception.",
+    "vi": "Nếu cần giúp đỡ, xin liên hệ lễ tân."
+   },
+   {
+    "text": "Had we left earlier, we would have avoided the traffic.",
+    "vi": "Nếu đi sớm hơn, chúng ta đã tránh được kẹt xe."
+   },
+   {
+    "text": "Were it not for tourism, the village would be much poorer.",
+    "vi": "Nếu không có du lịch, ngôi làng sẽ nghèo hơn nhiều."
+   },
+   {
+    "text": "But for your help, we would have failed.",
+    "vi": "Nếu không có bạn giúp, chúng tôi đã thất bại."
+   },
+   {
+    "text": "Book early; otherwise you won't get a seat.",
+    "vi": "Đặt sớm đi, nếu không sẽ hết chỗ."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Had I known, I would have come.",
+    "vi": "Nếu biết thì tôi đã đến."
+   },
+   {
+    "answer": "Should you need help, call me.",
+    "vi": "Nếu cần giúp, gọi tôi."
+   },
+   {
+    "answer": "Some delays are inevitable.",
+    "vi": "Một số chậm trễ không tránh được."
+   },
+   {
+    "answer": "It's a real dilemma.",
+    "vi": "Thật là khó xử."
+   },
+   {
+    "answer": "Is the plan feasible?",
+    "vi": "Kế hoạch có khả thi không?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ you require further information, please contact us.",
+    "vi": "Nếu quý vị cần thêm thông tin, xin liên hệ.",
+    "options": [
+     "Should",
+     "Had",
+     "Were"
+    ],
+    "answer": "Should",
+    "hint_vi": "If you require → Should you require"
+   },
+   {
+    "text": "___ I known about the strike, I would have flown.",
+    "vi": "Nếu biết có đình công, tôi đã đi máy bay.",
+    "options": [
+     "Had",
+     "Should",
+     "Were"
+    ],
+    "answer": "Had",
+    "hint_vi": "If I had known → Had I known"
+   },
+   {
+    "text": "___ it not for the bridge, the island would be cut off.",
+    "vi": "Nếu không có cây cầu, hòn đảo sẽ bị cô lập.",
+    "options": [
+     "Were",
+     "Had",
+     "Should"
+    ],
+    "answer": "Were",
+    "hint_vi": "If it weren't for → Were it not for"
+   },
+   {
+    "text": "But for your ___, we would have got lost.",
+    "vi": "Nếu không có bạn giúp, chúng tôi đã lạc.",
+    "options": [
+     "help",
+     "helped",
+     "helping us we"
+    ],
+    "answer": "help",
+    "hint_vi": "but for + danh từ"
+   },
+   {
+    "text": "Take a jacket; ___ you'll be cold on the mountain.",
+    "vi": "Mang áo khoác đi, nếu không sẽ lạnh trên núi.",
+    "options": [
+     "otherwise",
+     "unless",
+     "provided"
+    ],
+    "answer": "otherwise",
+    "hint_vi": "nếu không thì → otherwise"
+   },
+   {
+    "text": "If prices ___ to rise sharply, fewer people would travel.",
+    "vi": "Nếu giá tăng mạnh, ít người sẽ đi du lịch hơn.",
+    "options": [
+     "were",
+     "would",
+     "had"
+    ],
+    "answer": "were",
+    "hint_vi": "if … were to + V"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Had I known, I would have called.",
+    "vi": "Nếu biết thì tôi đã gọi."
+   },
+   {
+    "text": "Should you need help, ask me.",
+    "vi": "Nếu cần giúp, hỏi tôi."
+   },
+   {
+    "text": "Some delays are inevitable.",
+    "vi": "Một số chậm trễ không tránh được."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Viết email xác nhận tour trang trọng",
+   "scene_vi": "Bà Hughes nhờ mày soạn câu cho email gửi khách VIP.",
+   "turns": [
+    {
+     "speaker": "Ms. Hughes",
+     "text": "How can we say \"If you have any problems, call us\" more formally?",
+     "vi": "Nói \"Nếu có vấn đề gì, hãy gọi chúng tôi\" trang trọng hơn thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Should you experience any difficulties, please do not hesitate to contact us.",
+       "ok": true,
+       "why_vi": "Should + chủ ngữ + nguyên mẫu."
+      },
+      {
+       "text": "Should you will experience any difficulties, contact us.",
+       "ok": false,
+       "why_vi": "Sau should là nguyên mẫu."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Hughes",
+     "text": "And we need to explain why last year's tour failed. Without the storm, it would have been fine.",
+     "vi": "Và cần giải thích vì sao tour năm ngoái thất bại. Nếu không có bão thì đã ổn."
+    },
+    {
+     "choose": [
+      {
+       "text": "Had it not been for the storm, the tour would have gone ahead as planned.",
+       "ok": true,
+       "why_vi": "Đảo ngữ phủ định đầy đủ."
+      },
+      {
+       "text": "Hadn't it been for the storm, the tour would have gone ahead.",
+       "ok": false,
+       "why_vi": "Không rút gọn khi đảo ngữ."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Hughes",
+     "text": "Finally, remind them to confirm by Friday.",
+     "vi": "Cuối cùng nhắc họ xác nhận trước thứ Sáu."
+    },
+    {
+     "choose": [
+      {
+       "text": "Kindly confirm by Friday; otherwise, we may not be able to guarantee your cabin.",
+       "ok": true,
+       "why_vi": "otherwise nêu hệ quả, giọng lịch sự."
+      },
+      {
+       "text": "Kindly confirm by Friday; unless we can't guarantee your cabin.",
+       "ok": false,
+       "why_vi": "unless không dùng như vậy; cần otherwise."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "If",
+     "had",
+     "I",
+     "known,",
+     "I",
+     "would",
+     "have",
+     "called."
+    ],
+    "wrong": 0,
+    "fix": "–",
+    "why_vi": "Đảo ngữ thay hẳn if: bỏ If (gõ –)."
+   },
+   {
+    "words": [
+     "Should",
+     "you",
+     "needed",
+     "help,",
+     "call",
+     "us."
+    ],
+    "wrong": 2,
+    "fix": "need",
+    "why_vi": "should + nguyên mẫu."
+   },
+   {
+    "words": [
+     "Were",
+     "it",
+     "not",
+     "for",
+     "the",
+     "bridge,",
+     "the",
+     "island",
+     "will",
+     "be",
+     "isolated."
+    ],
+    "wrong": 8,
+    "fix": "would",
+    "why_vi": "Giả định hiện tại → would."
+   },
+   {
+    "words": [
+     "Hurry",
+     "up;",
+     "unless",
+     "you'll",
+     "miss",
+     "the",
+     "bus."
+    ],
+    "wrong": 2,
+    "fix": "otherwise",
+    "why_vi": "Nếu không thì → otherwise."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "outcome",
+    "answer": "an",
+    "why_vi": "/aʊ/ là nguyên âm"
+   },
+   {
+    "word": "unexpected scenario",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "hypothetical question",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   },
+   {
+    "word": "alternative",
+    "answer": "an",
+    "why_vi": "/ɔ/ là nguyên âm"
+   },
+   {
+    "word": "difficult dilemma",
+    "answer": "a",
+    "why_vi": "/d/ là phụ âm"
+   },
+   {
+    "word": "honest assumption",
+    "answer": "an",
+    "why_vi": "h câm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ you need a taxi, the reception will call one.",
+    "options": [
+     "Should",
+     "Had",
+     "Were"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ we known, we would have stayed longer.",
+    "options": [
+     "Had",
+     "Should",
+     "If"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "Had it not been for the map, we would have got lost.",
+     "Hadn't it been for the map, we would have got lost.",
+     "If had it not been for the map, we would have got lost."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "But for ___, the project would have failed.",
+    "options": [
+     "her support",
+     "she supported it",
+     "her supported"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Leave now, ___ you'll be late.",
+    "options": [
+     "otherwise",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"feasible\" nghĩa là gì?",
+    "options": [
+     "khả thi",
+     "không tránh khỏi",
+     "giả định"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"jeopardize\" nghĩa là gì?",
+    "options": [
+     "gây nguy hại",
+     "lường trước",
+     "thấy trước"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"tình thế khó xử\"",
+    "answer": [
+     "dilemma",
+     "a dilemma"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "If I had known = ___ I known",
+    "answer": [
+     "Had",
+     "had"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Should that happen, we could offer a cooking class in Hanoi instead.",
+    "q_vi": "Phương án thay thế là gì?",
+    "options": [
+     "lớp nấu ăn ở Hà Nội",
+     "du thuyền hôm khác",
+     "hoàn tiền"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Provided we book the school a week in advance, yes.",
+    "q_vi": "Điều kiện là gì?",
+    "options": [
+     "đặt trước một tuần",
+     "trời không mưa",
+     "khách trả thêm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Were tourism to collapse overnight, many coastal towns would lose their main source of income.",
+    "q_vi": "Has tourism collapsed?",
+    "options": [
+     "No, it's hypothetical.",
+     "Yes."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

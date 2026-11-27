@@ -1,0 +1,163 @@
+{
+ "id": "en-c1-u04", "level": "C1", "order": 4,
+ "title": "Media & reporting", "title_vi": "Truyền thông & đưa tin",
+ "can_do": ["I can understand news reports and evaluate how events are presented.", "I can use reporting verbs with the right patterns (accuse sb of -ing, deny -ing, urge sb to, concede that).", "I can report what people said precisely, showing their attitude."],
+ "can_do_vi": ["Tôi hiểu được bản tin và đánh giá cách sự việc được trình bày.", "Tôi dùng động từ tường thuật với đúng cấu trúc (accuse sb of -ing, deny -ing, urge sb to, concede that).", "Tôi thuật lại chính xác lời người khác, thể hiện cả thái độ của họ."],
+ "vocab": [
+  {"verb": "accuse", "s3": "accuses", "past": "accused", "vi": "buộc tội (accuse sb of -ing)", "ex": "The article accused the company of hiding the truth.", "exvi": "Bài báo buộc tội công ty che giấu sự thật."},
+  {"verb": "allege", "s3": "alleges", "past": "alleged", "vi": "cáo buộc (chưa chứng minh)", "ex": "It is alleged that the money was never paid.", "exvi": "Có cáo buộc rằng số tiền chưa bao giờ được trả."},
+  {"verb": "condemn", "s3": "condemns", "past": "condemned", "vi": "lên án", "ex": "Many groups condemned the decision.", "exvi": "Nhiều tổ chức lên án quyết định này."},
+  {"verb": "dismiss", "s3": "dismisses", "past": "dismissed", "vi": "bác bỏ, gạt đi; sa thải", "ex": "The minister dismissed the report as nonsense.", "exvi": "Bộ trưởng gạt bản báo cáo đi, cho là vô lý."},
+  {"verb": "reveal", "s3": "reveals", "past": "revealed", "vi": "tiết lộ", "ex": "The investigation revealed serious mistakes.", "exvi": "Cuộc điều tra tiết lộ những sai sót nghiêm trọng."},
+  {"verb": "acknowledge", "s3": "acknowledges", "past": "acknowledged", "vi": "thừa nhận", "ex": "The hotel acknowledged that the service had been poor.", "exvi": "Khách sạn thừa nhận dịch vụ đã kém."},
+  {"verb": "concede", "s3": "concedes", "past": "conceded", "vi": "miễn cưỡng thừa nhận", "ex": "She conceded that the plan had some weaknesses.", "exvi": "Bà miễn cưỡng thừa nhận kế hoạch có vài điểm yếu."},
+  {"verb": "speculate", "s3": "speculates", "past": "speculated", "vi": "suy đoán", "ex": "Journalists speculated about the reasons for his resignation.", "exvi": "Các nhà báo suy đoán về lý do ông ấy từ chức."},
+  {"noun": "reporter", "art": "a", "pl": "reporters", "ps": "z", "vi": "phóng viên", "ex": "A reporter accused the company of hiding the truth.", "exvi": "Một phóng viên buộc tội công ty che giấu sự thật."},
+  {"noun": "journalist", "art": "a", "pl": "journalists", "ps": "s", "vi": "nhà báo", "ex": "A journalist urged readers to check their sources.", "exvi": "Một nhà báo kêu gọi độc giả kiểm tra nguồn tin."},
+  {"noun": "coverage", "nopl": true, "vi": "việc đưa tin", "ex": "The media coverage of the festival was very positive.", "exvi": "Báo chí đưa tin về lễ hội rất tích cực."},
+  {"noun": "allegation", "art": "an", "pl": "allegations", "ps": "z", "vi": "lời cáo buộc", "ex": "The company denied all the allegations.", "exvi": "Công ty phủ nhận mọi cáo buộc."},
+  {"noun": "press", "nopl": true, "vi": "báo chí", "ex": "The press was not allowed into the meeting.", "exvi": "Báo chí không được vào cuộc họp."},
+  {"noun": "bias", "art": "a", "pl": "biases", "ps": "iz", "vi": "sự thiên vị, thiên kiến", "ex": "Readers complained about the newspaper's political bias.", "exvi": "Độc giả phàn nàn về thiên kiến chính trị của tờ báo."},
+  {"word": "misleading", "pos": "adj", "vi": "gây hiểu lầm", "ex": "The headline was completely misleading.", "exvi": "Tít báo hoàn toàn gây hiểu lầm."},
+  {"word": "credible", "pos": "adj", "vi": "đáng tin", "ex": "Is this source credible?", "exvi": "Nguồn này có đáng tin không?"}
+ ],
+ "grammar": {
+  "id": "en-g-reporting-verbs",
+  "title": "Reporting verbs and their patterns",
+  "title_vi": "Động từ tường thuật và cấu trúc đi kèm",
+  "explain": [
+   "Instead of always using say and tell, choose a verb that shows the speaker's attitude, and use the correct pattern after it.",
+   "verb + that-clause: admit, claim, concede, acknowledge, insist, deny, reveal: She conceded that the plan was risky.",
+   "verb + -ing: deny, admit, suggest, recommend: He denied taking the money.",
+   "verb + object + to-infinitive: urge, warn, encourage, persuade, advise, invite: The police urged drivers to stay at home. Negative: warned us not to swim.",
+   "verb + to-infinitive: refuse, agree, offer, threaten, promise, claim: The hotel refused to give a refund. She claims to have seen the thief.",
+   "verb + object + preposition + -ing: accuse sb of, blame sb for, congratulate sb on, apologize (to sb) for, criticize sb for: They accused the mayor of wasting money.",
+   "Passive reporting for unproven claims: He is alleged to have accepted bribes. It is alleged that …"
+  ],
+  "explain_vi": [
+   "Thay vì lúc nào cũng dùng say và tell, chọn động từ thể hiện thái độ người nói và dùng đúng cấu trúc sau nó.",
+   "Động từ + that: admit, claim, concede, acknowledge, insist, deny, reveal: She conceded that the plan was risky.",
+   "Động từ + V-ing: deny, admit, suggest, recommend: He denied taking the money (anh ta chối đã lấy tiền).",
+   "Động từ + tân ngữ + to-V: urge, warn, encourage, persuade, advise, invite: The police urged drivers to stay at home. Phủ định: warned us not to swim.",
+   "Động từ + to-V: refuse, agree, offer, threaten, promise, claim: The hotel refused to give a refund.",
+   "Động từ + tân ngữ + giới từ + V-ing: accuse sb of, blame sb for, congratulate sb on, apologize for, criticize sb for: They accused the mayor of wasting money.",
+   "Bị động cho cáo buộc chưa chứng minh: He is alleged to have accepted bribes. It is alleged that …"
+  ],
+  "table": {
+   "head": ["pattern", "verbs", "example"],
+   "rows": [
+    ["+ that", "concede, reveal, acknowledge", "He acknowledged that it was a mistake."], ["+ -ing", "deny, admit", "She denied leaking the story."],
+    ["+ object + to-V", "urge, warn, encourage", "They urged us to leave."], ["+ to-V", "refuse, threaten, offer", "He refused to comment."], ["+ object + prep + -ing", "accuse of, blame for", "They blamed him for losing the files."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"buộc tội ai đã…\", \"chối đã…\", \"kêu gọi ai…\" – không đổi dạng động từ. Tiếng Anh mỗi động từ có cấu trúc riêng. Lỗi hay gặp: \"accused him to steal\" (đúng: of stealing), \"denied to take\" (đúng: denied taking), \"suggested him to go\" (đúng: suggested that he go / suggested going), và \"apologized to be late\" (đúng: for being late).",
+  "correct": ["The article accused the company of misleading customers.", "The minister denied knowing about the problem.", "Police urged residents to stay indoors.", "The hotel refused to comment on the allegations."],
+  "wrong": [
+   {"text": "They accused him to steal the money.", "fix": "They accused him of stealing the money.", "why_vi": "accuse sb of + V-ing."},
+   {"text": "She denied to take the documents.", "fix": "She denied taking the documents.", "why_vi": "deny + V-ing."},
+   {"text": "He apologized to be late.", "fix": "He apologized for being late.", "why_vi": "apologize for + V-ing."},
+   {"text": "The police urged that drivers to stay home.", "fix": "The police urged drivers to stay home.", "why_vi": "urge + tân ngữ + to-V (bỏ that)."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Bản tin: tranh cãi về tour giá rẻ",
+  "lines": [
+   {"speaker": "Newsreader", "text": "A consumer group has accused several online agencies of using misleading prices.", "vi": "Một nhóm bảo vệ người tiêu dùng cáo buộc vài công ty du lịch trực tuyến dùng giá gây hiểu lầm."},
+   {"speaker": "Newsreader", "text": "It is alleged that extra fees were only revealed at the final stage of booking.", "vi": "Có cáo buộc rằng phí phụ chỉ được tiết lộ ở bước đặt cuối cùng."},
+   {"speaker": "Newsreader", "text": "One company denied hiding any costs, but conceded that its website could be clearer.", "vi": "Một công ty phủ nhận che giấu chi phí, nhưng thừa nhận trang web có thể rõ ràng hơn."},
+   {"speaker": "Newsreader", "text": "The group has urged travelers to compare final prices carefully before paying.", "vi": "Nhóm này kêu gọi du khách so sánh kỹ giá cuối cùng trước khi trả tiền."}
+  ],
+  "questions": [
+   {"q_vi": "What were the agencies accused of?", "options": ["using misleading prices", "cancelling tours", "selling fake tickets"], "answer": 0},
+   {"q_vi": "What did one company concede?", "options": ["Its website could be clearer.", "It had hidden costs.", "It would close."], "answer": 0},
+   {"q_vi": "What did the group urge travelers to do?", "options": ["compare final prices carefully", "stop booking online", "complain to the police"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài bình luận: tít báo và sự thật",
+  "text": "When headlines mislead\nA recent headline claimed that a popular island had been \"destroyed by tourism\". The article beneath it, however, told a more complex story. Local officials acknowledged that some beaches were overcrowded, but they dismissed the idea that the island had been ruined. Environmental groups, for their part, condemned the lack of planning and urged the government to limit construction. Several journalists later admitted exaggerating the problem in order to attract readers. Media experts warn readers not to judge a story by its headline alone. Credible coverage, they argue, presents different voices and clearly separates facts from allegations. When a source refuses to name its witnesses or is unwilling to correct mistakes, readers should be cautious.",
+  "vi": "Khi tít báo gây hiểu lầm\nMột tít báo gần đây khẳng định một hòn đảo nổi tiếng đã bị \"du lịch phá hủy\". Tuy nhiên, bài viết bên dưới kể một câu chuyện phức tạp hơn. Quan chức địa phương thừa nhận một số bãi biển quá đông, nhưng bác bỏ ý cho rằng hòn đảo đã bị hủy hoại. Về phần mình, các tổ chức môi trường lên án việc thiếu quy hoạch và kêu gọi chính phủ hạn chế xây dựng. Sau đó, vài nhà báo thừa nhận đã phóng đại vấn đề để thu hút độc giả. Các chuyên gia truyền thông cảnh báo độc giả đừng đánh giá câu chuyện chỉ qua tít báo. Họ cho rằng đưa tin đáng tin cậy phải nêu nhiều tiếng nói khác nhau và tách bạch rõ sự thật với cáo buộc. Khi một nguồn từ chối nêu tên nhân chứng hoặc không chịu sửa sai, độc giả nên thận trọng.",
+  "questions": [
+   {"q_vi": "What did local officials dismiss?", "options": ["the idea that the island had been ruined", "the idea that beaches were crowded", "the environmental groups"], "answer": 0},
+   {"q_vi": "What did several journalists admit?", "options": ["exaggerating the problem", "inventing the island", "working for the government"], "answer": 0},
+   {"q_vi": "What do media experts warn readers not to do?", "options": ["judge a story by its headline alone", "read newspapers", "trust any source"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "The article accused the company of misleading customers.", "vi": "Bài báo buộc tội công ty đánh lừa khách hàng."},
+  {"text": "The minister denied knowing about the problem.", "vi": "Bộ trưởng chối là đã biết về vấn đề."},
+  {"text": "Police urged residents to stay indoors.", "vi": "Cảnh sát kêu gọi cư dân ở trong nhà."},
+  {"text": "She conceded that the plan had some weaknesses.", "vi": "Bà thừa nhận kế hoạch có vài điểm yếu."},
+  {"text": "The headline was completely misleading.", "vi": "Tít báo hoàn toàn gây hiểu lầm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "He denied taking the money.", "vi": "Anh ta chối đã lấy tiền."},
+   {"answer": "They urged us to leave.", "vi": "Họ kêu gọi chúng tôi rời đi."},
+   {"answer": "The hotel refused to comment.", "vi": "Khách sạn từ chối bình luận."},
+   {"answer": "The story made headlines.", "vi": "Câu chuyện lên tít báo."},
+   {"answer": "Is this source credible?", "vi": "Nguồn này có đáng tin không?"}
+  ],
+  "gap": [
+   {"text": "They accused the manager ___ lying.", "vi": "Họ buộc tội quản lý nói dối.", "options": ["of", "for", "to"], "answer": "of", "hint_vi": "accuse sb of + V-ing"},
+   {"text": "She denied ___ the email.", "vi": "Cô ấy chối đã gửi email.", "options": ["sending", "to send", "send"], "answer": "sending", "hint_vi": "deny + V-ing"},
+   {"text": "The guide warned us ___ to swim there.", "vi": "Hướng dẫn viên cảnh báo chúng tôi đừng bơi ở đó.", "options": ["not", "don't", "no"], "answer": "not", "hint_vi": "warn sb not to + V"},
+   {"text": "He apologized ___ being late.", "vi": "Anh ấy xin lỗi vì đến muộn.", "options": ["for", "of", "to"], "answer": "for", "hint_vi": "apologize for + V-ing"},
+   {"text": "The company refused ___ a refund.", "vi": "Công ty từ chối hoàn tiền.", "options": ["to give", "giving", "give"], "answer": "to give", "hint_vi": "refuse + to-V"},
+   {"text": "The company denied all the ___.", "vi": "Công ty phủ nhận mọi cáo buộc.", "options": ["allegations", "headlines", "coverage"], "answer": "allegations", "hint_vi": "lời cáo buộc"}
+  ],
+  "dictation": [
+   {"text": "He denied taking the money.", "vi": "Anh ta chối đã lấy tiền."},
+   {"text": "The headline was misleading.", "vi": "Tít báo gây hiểu lầm."},
+   {"text": "They urged us to leave.", "vi": "Họ kêu gọi chúng tôi rời đi."}
+  ],
+  "dialogue": {
+   "title_vi": "Tóm tắt một bài báo cho sếp", "scene_vi": "Bà Lane hỏi mày về bài báo (tình huống ví dụ) nói khách sạn đối tác có vấn đề vệ sinh.",
+   "turns": [
+    {"speaker": "Ms. Lane", "text": "What does the article say about our partner hotel?", "vi": "Bài báo nói gì về khách sạn đối tác của mình?"},
+    {"choose": [
+     {"text": "It accuses the hotel of ignoring several hygiene rules.", "ok": true, "why_vi": "accuse sb of + V-ing."},
+     {"text": "It accuses the hotel to ignore several hygiene rules.", "ok": false, "why_vi": "accuse sb of + V-ing."}
+    ]},
+    {"speaker": "Ms. Lane", "text": "Has the hotel responded?", "vi": "Khách sạn đã phản hồi chưa?"},
+    {"choose": [
+     {"text": "Yes. The manager denied breaking any rules but acknowledged that the kitchen needed renovating.", "ok": true, "why_vi": "deny + V-ing; acknowledge that…"},
+     {"text": "Yes. The manager denied to break any rules.", "ok": false, "why_vi": "deny + V-ing."}
+    ]},
+    {"speaker": "Ms. Lane", "text": "Should we stop sending groups there?", "vi": "Mình có nên ngừng gửi đoàn đến đó không?"},
+    {"choose": [
+     {"text": "I'd suggest waiting for the official inspection. The article's sources aren't entirely credible.", "ok": true, "why_vi": "suggest + V-ing, đánh giá nguồn thận trọng."},
+     {"text": "I'd suggest you to wait for the inspection.", "ok": false, "why_vi": "suggest không đi với tân ngữ + to-V."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["They", "accused", "him", "for", "stealing", "the", "money."], "wrong": 3, "fix": "of", "why_vi": "accuse sb of."},
+   {"words": ["She", "denied", "leak", "the", "story."], "wrong": 2, "fix": "leaking", "why_vi": "deny + V-ing."},
+   {"words": ["The", "police", "urged", "drivers", "to", "staying", "at", "home."], "wrong": 4, "fix": "stay", "why_vi": "urge sb to + nguyên mẫu."},
+   {"words": ["He", "apologized", "for", "be", "late."], "wrong": 3, "fix": "being", "why_vi": "apologize for + V-ing."}
+  ],
+  "aanthe": [
+   {"word": "allegation", "answer": "an", "why_vi": "/æ/ là nguyên âm"},
+   {"word": "misleading headline", "answer": "a", "why_vi": "/m/ là phụ âm"},
+   {"word": "honest journalist", "answer": "an", "why_vi": "h câm"},
+   {"word": "obvious bias", "answer": "an", "why_vi": "/ɑ/ là nguyên âm"},
+   {"word": "credible source", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "unfair allegation", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "The newspaper accused the mayor ___ public money.", "options": ["of wasting", "to waste", "for waste"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He denied ___ the documents.", "options": ["having seen", "to have seen", "to see"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The doctor urged him ___ smoking.", "options": ["to stop", "stopping", "stop"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct sentence:", "options": ["She refused to answer the question.", "She refused answering to the question.", "She refused that she answer."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "They blamed the guide ___ the bus.", "options": ["for missing", "of missing", "to miss"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"concede\" nghĩa là gì?", "options": ["miễn cưỡng thừa nhận", "lên án", "suy đoán"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"bias\" nghĩa là gì?", "options": ["sự thiên vị", "lời cáo buộc", "việc đưa tin"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"nhà báo\"", "answer": ["journalist", "a journalist"]},
+  {"type": "type", "skill": "grammar", "q_vi": "He apologized ___ being late. (giới từ)", "answer": ["for"]},
+  {"type": "listen", "skill": "listening", "audio": "One company denied hiding any costs, but conceded that its website could be clearer.", "q_vi": "Công ty thừa nhận điều gì?", "options": ["trang web có thể rõ hơn", "đã che giấu chi phí", "sẽ hoàn tiền"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "The group has urged travelers to compare final prices carefully before paying.", "q_vi": "Nhóm kêu gọi du khách làm gì?", "options": ["so sánh kỹ giá cuối cùng", "ngừng đặt tour", "khiếu nại"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Several journalists later admitted exaggerating the problem in order to attract readers.", "q_vi": "Why did they exaggerate?", "options": ["to attract readers", "to help the island"], "answer": 0}
+ ]}
+}

@@ -1,0 +1,161 @@
+{
+ "id": "en-c1-u10", "level": "C1", "order": 10,
+ "title": "Travel writing", "title_vi": "Văn du ký",
+ "can_do": ["I can write vivid descriptions of places for a blog, brochure or review.", "I can use intensifiers correctly (very good, absolutely stunning) and put several adjectives in the right order.", "I can choose precise verbs and adjectives instead of general ones like nice, good and go."],
+ "can_do_vi": ["Tôi viết được đoạn miêu tả nơi chốn sinh động cho blog, tờ rơi hoặc bài review.", "Tôi dùng đúng trạng từ nhấn mạnh (very good, absolutely stunning) và sắp đúng thứ tự nhiều tính từ.", "Tôi chọn động từ, tính từ chính xác thay cho từ chung chung như nice, good, go."],
+ "vocab": [
+  {"word": "vivid", "pos": "adj", "vi": "sống động, rực rỡ", "ex": "The market is full of vivid colors.", "exvi": "Khu chợ đầy màu sắc rực rỡ."},
+  {"word": "serene", "pos": "adj", "vi": "thanh bình", "ex": "The lake is serene in the early morning.", "exvi": "Hồ thanh bình vào sáng sớm."},
+  {"word": "bustling", "pos": "adj", "vi": "nhộn nhịp", "ex": "We wandered through the bustling streets of the old quarter.", "exvi": "Chúng tôi dạo qua những con phố nhộn nhịp của phố cổ."},
+  {"word": "picturesque", "pos": "adj", "vi": "đẹp như tranh", "ex": "It is a picturesque village surrounded by rice fields.", "exvi": "Đó là ngôi làng đẹp như tranh giữa ruộng lúa."},
+  {"word": "rugged", "pos": "adj", "vi": "gồ ghề, hoang sơ (địa hình)", "ex": "The rugged mountains are popular with trekkers.", "exvi": "Những ngọn núi hoang sơ được dân đi bộ ưa thích."},
+  {"word": "lush", "pos": "adj", "vi": "xanh tươi, um tùm", "ex": "The path winds through lush green forest.", "exvi": "Con đường uốn quanh cánh rừng xanh tươi."},
+  {"noun": "glimpse", "art": "a", "pl": "glimpses", "ps": "iz", "vi": "cái nhìn thoáng qua", "ex": "From the train we caught a glimpse of the sea.", "exvi": "Từ tàu chúng tôi thoáng thấy biển."},
+  {"noun": "horizon", "art": "a", "pl": "horizons", "ps": "z", "vi": "đường chân trời", "ex": "The sun slowly disappeared below the horizon.", "exvi": "Mặt trời từ từ lặn xuống đường chân trời."},
+  {"noun": "haze", "nopl": true, "vi": "làn sương mờ", "ex": "The islands rose out of the morning haze.", "exvi": "Những hòn đảo hiện lên từ làn sương sớm."},
+  {"noun": "breeze", "art": "a", "pl": "breezes", "ps": "iz", "vi": "làn gió nhẹ", "ex": "A cool breeze came off the river.", "exvi": "Một làn gió mát thổi từ sông lên."},
+  {"verb": "stroll", "s3": "strolls", "past": "strolled", "vi": "đi dạo", "ex": "We strolled along the beach at sunset.", "exvi": "Chúng tôi dạo dọc bãi biển lúc hoàng hôn."},
+  {"verb": "wander", "s3": "wanders", "past": "wandered", "vi": "lang thang", "ex": "I love to wander through markets without a map.", "exvi": "Tôi thích lang thang trong chợ không cần bản đồ."},
+  {"verb": "gaze", "s3": "gazes", "past": "gazed", "vi": "nhìn chăm chú, ngắm", "ex": "We sat on the rocks and gazed at the sea.", "exvi": "Chúng tôi ngồi trên đá ngắm biển."},
+  {"verb": "linger", "s3": "lingers", "past": "lingered", "vi": "nán lại; còn vương lại", "ex": "The smell of incense lingered in the temple.", "exvi": "Mùi nhang còn vương trong ngôi đền."},
+  {"word": "utterly", "pos": "adv", "vi": "hoàn toàn, vô cùng (+ tính từ mạnh)", "ex": "The view from the top was utterly breathtaking.", "exvi": "Cảnh từ đỉnh núi vô cùng ngoạn mục."},
+  {"word": "remarkably", "pos": "adv", "vi": "đáng kinh ngạc, cực kỳ", "ex": "The old town is remarkably well preserved.", "exvi": "Phố cổ được bảo tồn tốt đến kinh ngạc."}
+ ],
+ "grammar": {
+  "id": "en-g-descriptive-language",
+  "title": "Descriptive language: intensifiers and adjective order",
+  "title_vi": "Ngôn ngữ miêu tả: trạng từ nhấn mạnh và thứ tự tính từ",
+  "explain": [
+   "Gradable adjectives (good, cold, big) take very, extremely, really, rather, fairly: very cold, extremely busy.",
+   "Extreme (non-gradable) adjectives (stunning, freezing, huge, breathtaking, exhausted) take absolutely, utterly, totally, completely or really, not very: absolutely stunning (not very stunning).",
+   "When several adjectives come before a noun, the usual order is: opinion – size – age – shape – color – origin – material – purpose + noun: a beautiful old wooden house; a small round Japanese bridge.",
+   "Commas: use a comma between two opinion adjectives (a quiet, peaceful village), but not between adjectives of different types (a big old house).",
+   "Replace general words with precise ones: nice → picturesque, serene, charming; go → stroll, wander, wind (for roads); good → delicious, fragrant, remarkable.",
+   "Use all five senses: what you see, hear, smell, taste and feel makes writing vivid."
+  ],
+  "explain_vi": [
+   "Tính từ có mức độ (good, cold, big) đi với very, extremely, really, rather, fairly.",
+   "Tính từ cực cấp (stunning, freezing, huge, breathtaking, exhausted) đi với absolutely, utterly, totally, completely hoặc really, KHÔNG dùng very: absolutely stunning.",
+   "Nhiều tính từ trước danh từ, thứ tự thường gặp: nhận xét – kích thước – tuổi – hình dạng – màu – xuất xứ – chất liệu – mục đích + danh từ: a beautiful old wooden house; a small round Japanese bridge.",
+   "Dấu phẩy: giữa hai tính từ nhận xét thì có phẩy (a quiet, peaceful village), khác loại thì không (a big old house).",
+   "Thay từ chung chung bằng từ chính xác: nice → picturesque, serene, charming; go → stroll, wander, wind (đường uốn lượn); good → delicious, fragrant, remarkable.",
+   "Dùng đủ năm giác quan: thấy, nghe, ngửi, nếm, chạm làm bài viết sống động."
+  ],
+  "table": {
+   "head": ["type", "intensifier", "example"],
+   "rows": [
+    ["gradable", "very / extremely / rather", "very crowded, extremely hot"], ["extreme", "absolutely / utterly / totally", "absolutely stunning, utterly exhausted"],
+    ["adjective order", "opinion → size → age → color → origin → material", "a charming small old blue French wooden house"], ["precise verbs", "stroll, wander, wind, linger", "The road winds through the hills."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt tính từ SAU danh từ (\"ngôi nhà gỗ cổ đẹp\"), tiếng Anh đặt TRƯỚC và theo thứ tự ngược (\"a beautiful old wooden house\"). Lỗi hay gặp: \"very stunning\", \"absolutely good\", \"a wooden beautiful old house\", và lạm dụng nice, good, beautiful trong mọi câu.",
+  "correct": ["The view was absolutely breathtaking.", "We stayed in a charming little wooden house.", "It was extremely hot, so we rested in a quiet, shady garden.", "The road winds through lush green hills."],
+  "wrong": [
+   {"text": "The view was very breathtaking.", "fix": "The view was absolutely breathtaking.", "why_vi": "Tính từ cực cấp → absolutely/utterly."},
+   {"text": "a wooden beautiful old house", "fix": "a beautiful old wooden house", "why_vi": "Nhận xét – tuổi – chất liệu."},
+   {"text": "The food was absolutely good.", "fix": "The food was really good. / The food was absolutely delicious.", "why_vi": "good là tính từ có mức độ → very/really."},
+   {"text": "a Japanese small bridge", "fix": "a small Japanese bridge", "why_vi": "Kích thước trước xuất xứ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Một blogger kể về chuyến đi Hà Giang (cảm nhận cá nhân)",
+  "lines": [
+   {"speaker": "Blogger", "text": "We set off before sunrise, when the valleys were still hidden in a thick morning haze.", "vi": "Chúng tôi khởi hành trước bình minh, khi các thung lũng còn chìm trong làn sương dày."},
+   {"speaker": "Blogger", "text": "The road winds through rugged limestone mountains, and every corner offers a glimpse of something new.", "vi": "Con đường uốn qua những núi đá vôi hoang sơ, và mỗi khúc cua lại hé lộ một điều mới."},
+   {"speaker": "Blogger", "text": "At a small roadside market, we savored a bowl of hot noodle soup while a cool breeze came down from the hills.", "vi": "Ở một phiên chợ nhỏ ven đường, chúng tôi thưởng thức bát phở nóng trong làn gió mát từ đồi xuống."},
+   {"speaker": "Blogger", "text": "By the evening, I was utterly exhausted, but the views were absolutely worth it.", "vi": "Đến tối thì tôi mệt rã rời, nhưng phong cảnh hoàn toàn xứng đáng."}
+  ],
+  "questions": [
+   {"q_vi": "What were the valleys like at sunrise?", "options": ["hidden in haze", "bright and sunny", "full of people"], "answer": 0},
+   {"q_vi": "What kind of mountains does the road pass through?", "options": ["rugged limestone mountains", "snowy mountains", "volcanoes"], "answer": 0},
+   {"q_vi": "How did the blogger feel in the evening?", "options": ["utterly exhausted but happy", "bored", "lost"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Đoạn văn du ký mẫu (bài tự viết)",
+  "text": "Morning on the river\nThe boat slid silently across the water as the first light touched the horizon. On both banks, lush green bamboo bent towards the river, and somewhere a rooster was crowing. We passed a small wooden fishing boat where an elderly woman was preparing her nets, her conical hat bright against the grey haze. The air smelled of wet earth and wood smoke. When we reached the village, we strolled along a narrow path between picturesque old houses, lingering at a tiny café to savor a cup of remarkably strong coffee. Nothing about the morning was dramatic, yet the whole scene was utterly unforgettable: serene, simple and full of life.",
+  "vi": "Buổi sáng trên sông\nCon thuyền lướt êm trên mặt nước khi tia sáng đầu tiên chạm đường chân trời. Hai bên bờ, tre xanh tươi nghiêng mình xuống dòng sông, và đâu đó có tiếng gà gáy. Chúng tôi đi qua một chiếc thuyền đánh cá nhỏ bằng gỗ, nơi một bà cụ đang chuẩn bị lưới, chiếc nón lá nổi bật trên nền sương xám. Không khí thoang thoảng mùi đất ẩm và khói củi. Đến làng, chúng tôi dạo theo con đường hẹp giữa những ngôi nhà cổ đẹp như tranh, nán lại ở một quán cà phê nhỏ để thưởng thức ly cà phê đậm đến kinh ngạc. Buổi sáng chẳng có gì kịch tính, vậy mà cả khung cảnh thật khó quên: thanh bình, giản dị và tràn đầy sức sống.",
+  "questions": [
+   {"q_vi": "What did the air smell of?", "options": ["wet earth and wood smoke", "flowers", "fish"], "answer": 0},
+   {"q_vi": "Which phrase follows the correct adjective order?", "options": ["a small wooden fishing boat", "a wooden small fishing boat", "a fishing wooden small boat"], "answer": 0},
+   {"q_vi": "How does the writer describe the scene at the end?", "options": ["serene, simple and full of life", "dramatic and dangerous", "boring and grey"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "The view from the top was utterly breathtaking.", "vi": "Cảnh từ đỉnh núi vô cùng ngoạn mục."},
+  {"text": "We stayed in a charming little wooden house.", "vi": "Chúng tôi ở trong một ngôi nhà gỗ nhỏ xinh."},
+  {"text": "The road winds through lush green hills.", "vi": "Con đường uốn qua những ngọn đồi xanh tươi."},
+  {"text": "We strolled along the beach at sunset.", "vi": "Chúng tôi dạo dọc bãi biển lúc hoàng hôn."},
+  {"text": "The old town is remarkably well preserved.", "vi": "Phố cổ được bảo tồn tốt đến kinh ngạc."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "The lake is serene at dawn.", "vi": "Hồ thanh bình lúc bình minh."},
+   {"answer": "We wandered through the market.", "vi": "Chúng tôi lang thang trong chợ."},
+   {"answer": "It was absolutely freezing.", "vi": "Trời lạnh cóng."},
+   {"answer": "A cool breeze came off the sea.", "vi": "Gió mát thổi từ biển vào."},
+   {"answer": "We caught a glimpse of the sea.", "vi": "Chúng tôi thoáng thấy biển."}
+  ],
+  "gap": [
+   {"text": "The sunset was ___ stunning.", "vi": "Hoàng hôn đẹp tuyệt vời.", "options": ["absolutely", "very", "fairly"], "answer": "absolutely", "hint_vi": "tính từ cực cấp → absolutely"},
+   {"text": "It was ___ hot, so we stayed in the shade.", "vi": "Trời rất nóng nên chúng tôi ở trong bóng râm.", "options": ["extremely", "utterly", "absolutely"], "answer": "extremely", "hint_vi": "hot có mức độ → extremely"},
+   {"text": "We stayed in a ___ house.", "vi": "Chúng tôi ở một ngôi nhà gỗ cổ đẹp.", "options": ["beautiful old wooden", "wooden beautiful old", "old wooden beautiful"], "answer": "beautiful old wooden", "hint_vi": "nhận xét – tuổi – chất liệu"},
+   {"text": "We ___ along the river after dinner.", "vi": "Sau bữa tối chúng tôi dạo dọc bờ sông.", "options": ["strolled", "lingered", "savored"], "answer": "strolled", "hint_vi": "đi dạo → stroll"},
+   {"text": "The smell of coffee ___ in the air.", "vi": "Mùi cà phê còn vương trong không khí.", "options": ["lingered", "wandered", "strolled"], "answer": "lingered", "hint_vi": "còn vương lại → linger"},
+   {"text": "It's a ___ village surrounded by rice fields.", "vi": "Đó là ngôi làng đẹp như tranh giữa ruộng lúa.", "options": ["picturesque", "bustling", "rugged"], "answer": "picturesque", "hint_vi": "đẹp như tranh → picturesque"}
+  ],
+  "dictation": [
+   {"text": "The view was utterly breathtaking.", "vi": "Cảnh vô cùng ngoạn mục."},
+   {"text": "We strolled along the beach.", "vi": "Chúng tôi dạo dọc bãi biển."},
+   {"text": "The lake is serene.", "vi": "Hồ thanh bình."}
+  ],
+  "dialogue": {
+   "title_vi": "Biên tập tờ giới thiệu tour", "scene_vi": "Anh Reed (biên tập viên) giúp mày làm câu giới thiệu tour sinh động hơn.",
+   "turns": [
+    {"speaker": "Mr. Reed", "text": "You wrote: \"It's a very nice village with nice old houses.\" Can we make it more vivid?", "vi": "Em viết: \"Đó là một làng rất đẹp với những ngôi nhà cổ đẹp.\" Làm sinh động hơn được không?"},
+    {"choose": [
+     {"text": "It's a picturesque village of charming old wooden houses.", "ok": true, "why_vi": "Từ chính xác và đúng thứ tự tính từ."},
+     {"text": "It's a very picturesque village of wooden charming old houses.", "ok": false, "why_vi": "Sai thứ tự tính từ."}
+    ]},
+    {"speaker": "Mr. Reed", "text": "Good. And \"The view is very amazing\"?", "vi": "Tốt. Còn câu \"Cảnh rất tuyệt\"?"},
+    {"choose": [
+     {"text": "The view from the pass is absolutely breathtaking.", "ok": true, "why_vi": "absolutely + tính từ cực cấp."},
+     {"text": "The view from the pass is very breathtaking.", "ok": false, "why_vi": "Không dùng very với tính từ cực cấp."}
+    ]},
+    {"speaker": "Mr. Reed", "text": "Lastly: \"Then we go to the market.\"", "vi": "Cuối cùng: \"Sau đó chúng ta đi chợ.\""},
+    {"choose": [
+     {"text": "Then we wander through a bustling local market, full of vivid colors and fragrant herbs.", "ok": true, "why_vi": "Động từ chính xác, đủ giác quan."},
+     {"text": "Then we go to a nice market with nice things.", "ok": false, "why_vi": "Từ chung chung, lặp nice."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["The", "view", "was", "very", "breathtaking."], "wrong": 3, "fix": "absolutely", "why_vi": "Tính từ cực cấp → absolutely."},
+   {"words": ["The", "food", "was", "utterly", "good."], "wrong": 3, "fix": "really", "why_vi": "good có mức độ → really/very."},
+   {"words": ["It", "was", "a", "utterly", "breathtaking", "view."], "wrong": 2, "fix": "an", "why_vi": "utterly bắt đầu bằng nguyên âm /ʌ/ → an."},
+   {"words": ["We", "lingered", "along", "the", "beach", "for", "an", "hour."], "wrong": 1, "fix": "strolled", "why_vi": "Đi dạo dọc bãi biển → strolled."}
+  ],
+  "aanthe": [
+   {"word": "utterly serene morning", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "picturesque village", "answer": "a", "why_vi": "/p/ là phụ âm"},
+   {"word": "horizon", "answer": "a", "why_vi": "/h/ đọc rõ"},
+   {"word": "old wooden boat", "answer": "an", "why_vi": "/oʊ/ là nguyên âm"},
+   {"word": "unforgettable glimpse", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "European travel writer", "answer": "a", "why_vi": "European đọc /j/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "The hotel was ___ amazing.", "options": ["absolutely", "very", "fairly"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The streets were ___ crowded.", "options": ["extremely", "utterly", "absolutely"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct order:", "options": ["a lovely little silk scarf", "a silk lovely little scarf", "a little silk lovely scarf"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct order:", "options": ["an old red Chinese temple", "a Chinese red old temple", "a red old Chinese temple"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Most precise verb for a road in the mountains:", "options": ["winds", "goes", "is"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"serene\" nghĩa là gì?", "options": ["thanh bình", "nhộn nhịp", "hoang sơ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"linger\" nghĩa là gì?", "options": ["nán lại, còn vương lại", "đi dạo", "thoáng nhìn"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"đường chân trời\"", "answer": ["horizon", "the horizon", "a horizon"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"đẹp như tranh\"", "answer": ["picturesque"]},
+  {"type": "listen", "skill": "listening", "audio": "We savored a bowl of hot noodle soup while a cool breeze came down from the hills.", "q_vi": "Họ thưởng thức gì?", "options": ["bát phở nóng", "cà phê", "trái cây"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "By the evening, I was utterly exhausted, but the views were absolutely worth it.", "q_vi": "Buổi tối blogger cảm thấy thế nào?", "options": ["mệt rã rời nhưng xứng đáng", "chán", "bị lạc"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Nothing about the morning was dramatic, yet the whole scene was utterly unforgettable.", "q_vi": "Was the morning dramatic?", "options": ["No.", "Yes."], "answer": 0}
+ ]}
+}

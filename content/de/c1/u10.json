@@ -1,0 +1,151 @@
+{
+ "id": "de-c1-u10", "level": "C1", "order": 10,
+ "title": "Recht & Gesellschaft", "title_vi": "Pháp luật & xã hội",
+ "can_do": ["Ich kann Hinweise, Vorschriften und einfache Rechtstexte verstehen.", "Ich kann das unpersönliche Passiv und typische Wendungen des Behördenstils verwenden (Es wird darauf hingewiesen, dass …).", "Ich kann Regeln formell formulieren und über Rechte und Pflichten sprechen."],
+ "can_do_vi": ["Tôi hiểu được thông báo, quy định và văn bản pháp lý đơn giản.", "Tôi dùng được bị động vô nhân xưng và cách nói đặc trưng của văn phong hành chính (Es wird darauf hingewiesen, dass …).", "Tôi viết quy định một cách trang trọng và nói về quyền, nghĩa vụ."],
+ "vocab": [
+  {"noun": "Gesetz", "g": "n", "pl": "Gesetze", "vi": "luật", "ex": "Das neue Gesetz schützt die Rechte von Mietern.", "exvi": "Luật mới bảo vệ quyền của người thuê nhà."},
+  {"noun": "Vorschrift", "g": "f", "pl": "Vorschriften", "vi": "quy định", "ex": "Die Vorschriften müssen eingehalten werden.", "exvi": "Phải tuân thủ các quy định."},
+  {"noun": "Verstoß", "g": "m", "pl": "Verstöße", "vi": "sự vi phạm", "ex": "Bei einem Verstoß droht ein Bußgeld.", "exvi": "Vi phạm có thể bị phạt tiền."},
+  {"noun": "Bußgeld", "g": "n", "pl": "Bußgelder", "vi": "tiền phạt hành chính", "ex": "Wer falsch parkt, muss ein Bußgeld zahlen.", "exvi": "Ai đỗ xe sai phải nộp phạt.", "rule": "compound"},
+  {"noun": "Gericht", "g": "n", "pl": "Gerichte", "vi": "tòa án; món ăn", "ex": "Der Fall wird vor Gericht verhandelt.", "exvi": "Vụ việc được xét xử trước tòa."},
+  {"noun": "Urteil", "g": "n", "pl": "Urteile", "vi": "bản án, phán quyết", "ex": "Das Urteil wurde gestern verkündet.", "exvi": "Phán quyết được tuyên hôm qua."},
+  {"noun": "Anwalt", "g": "m", "pl": "Anwälte", "vi": "luật sư", "ex": "Sie hat sich einen Anwalt genommen.", "exvi": "Cô ấy đã thuê một luật sư."},
+  {"noun": "Datenschutz", "g": "m", "nopl": true, "vi": "bảo vệ dữ liệu cá nhân", "ex": "Aus Gründen des Datenschutzes geben wir keine Auskunft.", "exvi": "Vì lý do bảo vệ dữ liệu, chúng tôi không cung cấp thông tin.", "rule": "compound", "forms": ["datenschutzes"]},
+  {"noun": "Pflicht", "g": "f", "pl": "Pflichten", "vi": "nghĩa vụ", "ex": "Jeder Bürger hat Rechte und Pflichten.", "exvi": "Mỗi công dân có quyền và nghĩa vụ."},
+  {"verb": "untersagen", "p3": "untersagt", "pf": "hat untersagt", "vi": "cấm (trang trọng)", "ex": "Das Fotografieren ist in diesem Bereich untersagt.", "exvi": "Cấm chụp ảnh ở khu vực này."},
+  {"verb": "verstoßen", "p3": "verstößt", "pf": "hat verstoßen", "vi": "vi phạm (verstoßen gegen)", "ex": "Die Firma hat gegen den Datenschutz verstoßen.", "exvi": "Công ty đã vi phạm quy định bảo vệ dữ liệu."},
+  {"verb": "klagen", "p3": "klagt", "pf": "hat geklagt", "vi": "kiện; than phiền", "ex": "Die Anwohner haben gegen den Bau geklagt.", "exvi": "Cư dân đã kiện việc xây dựng."},
+  {"verb": "verpflichten", "p3": "verpflichtet", "pf": "hat verpflichtet", "vi": "bắt buộc, ràng buộc", "ex": "Hotels sind verpflichtet, die Daten ihrer Gäste zu schützen.", "exvi": "Khách sạn bắt buộc phải bảo vệ dữ liệu của khách."},
+  {"verb": "hinweisen", "sep": true, "p3": "weist hin", "pf": "hat hingewiesen", "vi": "lưu ý, nhắc (hinweisen auf)", "ex": "Es wird darauf hingewiesen, dass Rauchen verboten ist.", "exvi": "Xin lưu ý rằng cấm hút thuốc.", "forms": ["hingewiesen"]},
+  {"word": "rechtlich", "pos": "adj", "vi": "về mặt pháp lý", "ex": "Rechtlich ist die Situation noch unklar.", "exvi": "Về mặt pháp lý tình hình vẫn chưa rõ."},
+  {"word": "zulässig", "pos": "adj", "vi": "được phép (theo luật)", "ex": "Ist eine solche Klausel im Vertrag zulässig?", "exvi": "Điều khoản như vậy trong hợp đồng có hợp lệ không?"}
+ ],
+ "grammar": {
+  "id": "de-g-behoerdenstil",
+  "title": "Unpersönliches Passiv und Behördenstil",
+  "title_vi": "Bị động vô nhân xưng và văn phong hành chính",
+  "explain": [
+   "Behörden, Gerichte und Firmen vermeiden oft eine handelnde Person. So wirken Regeln neutral und allgemein gültig.",
+   "Unpersönliches Passiv ohne Subjekt: Hier wird nicht geraucht. Am Sonntag wird nicht gearbeitet. Steht nichts anderes auf Position 1, nimmt man es als Platzhalter: Es wird gebeten, die Türen zu schließen. (Wenn etwas anderes auf Position 1 steht, fällt es weg: Um Ruhe wird gebeten.)",
+   "Typische Wendungen: Es wird darauf hingewiesen, dass … / Es wird gebeten, … zu … / Hiermit wird bestätigt, dass … / Zuwiderhandlungen werden mit einem Bußgeld geahndet.",
+   "Verbote und Pflichten formell: ist untersagt / ist nicht gestattet / ist verpflichtet, … zu / ist zulässig. Das Rauchen ist im Gebäude untersagt.",
+   "Im Alltag klingen diese Formen sehr steif. In einer E-Mail an Kollegen schreibt man eher: Bitte schließt die Tür."
+  ],
+  "explain_vi": [
+   "Cơ quan, tòa án và doanh nghiệp thường tránh nêu người hành động. Như vậy quy định nghe trung lập và áp dụng chung.",
+   "Bị động vô nhân xưng (không có chủ ngữ): Hier wird nicht geraucht (ở đây không hút thuốc). Nếu không có gì khác ở vị trí 1, dùng es làm chủ ngữ giả: Es wird gebeten, die Türen zu schließen. (Có thành phần khác ở đầu câu thì bỏ es: Um Ruhe wird gebeten.)",
+   "Cách nói hay gặp: Es wird darauf hingewiesen, dass … (xin lưu ý rằng …) / Es wird gebeten, … zu … (đề nghị …) / Hiermit wird bestätigt, dass … (xác nhận rằng …) / Zuwiderhandlungen werden … geahndet (vi phạm sẽ bị xử lý).",
+   "Cấm và bắt buộc trang trọng: ist untersagt / ist nicht gestattet / ist verpflichtet, … zu / ist zulässig.",
+   "Trong đời thường những dạng này nghe rất cứng. Email cho đồng nghiệp nên viết: Bitte schließt die Tür."
+  ],
+  "table": {
+   "head": ["Alltagssprache", "Behördenstil"],
+   "rows": [
+    ["Bitte nicht rauchen!", "Das Rauchen ist untersagt."], ["Bitte seien Sie leise.", "Um Ruhe wird gebeten."],
+    ["Achtung: Der Eingang ist geschlossen.", "Es wird darauf hingewiesen, dass der Eingang geschlossen ist."], ["Wer falsch parkt, zahlt Strafe.", "Zuwiderhandlungen werden mit einem Bußgeld geahndet."], ["Wir bestätigen, dass …", "Hiermit wird bestätigt, dass …"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hành chính cũng có \"đề nghị\", \"nghiêm cấm\", \"xin lưu ý\" và hay lược chủ ngữ. Tiếng Đức dùng Passiv với es giả. Lỗi hay gặp: giữ es khi đã có thành phần khác đầu câu (Um Ruhe wird es gebeten – sai), dùng werden chia số nhiều không có chủ ngữ số nhiều (Hier werden nicht geraucht – sai), và dùng giọng hành chính trong tin nhắn bạn bè.",
+  "correct": ["Es wird darauf hingewiesen, dass das Museum montags geschlossen ist.", "Um Ruhe wird gebeten.", "Das Fotografieren ist in diesem Bereich untersagt.", "Hotels sind verpflichtet, die Daten ihrer Gäste zu schützen."],
+  "wrong": [
+   {"text": "Um Ruhe wird es gebeten.", "fix": "Um Ruhe wird gebeten.", "why_vi": "Đã có thành phần ở đầu câu → bỏ es."},
+   {"text": "Hier werden nicht geraucht.", "fix": "Hier wird nicht geraucht.", "why_vi": "Không có chủ ngữ → wird (số ít)."},
+   {"text": "Es wird darauf hingewiesen, dass ist das Museum geschlossen.", "fix": "…, dass das Museum geschlossen ist.", "why_vi": "dass → động từ cuối."},
+   {"text": "Die Firma hat den Datenschutz verstoßen.", "fix": "Die Firma hat gegen den Datenschutz verstoßen.", "why_vi": "verstoßen gegen + Akk."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thông báo ở bảo tàng",
+  "lines": [
+   {"speaker": "Durchsage", "text": "Sehr geehrte Besucherinnen und Besucher, es wird darauf hingewiesen, dass das Museum in dreißig Minuten schließt.", "vi": "Kính thưa quý khách, xin lưu ý bảo tàng sẽ đóng cửa sau ba mươi phút."},
+   {"speaker": "Durchsage", "text": "Das Fotografieren mit Blitz ist in allen Räumen untersagt.", "vi": "Nghiêm cấm chụp ảnh có đèn flash ở mọi phòng."},
+   {"speaker": "Durchsage", "text": "Es wird gebeten, große Taschen an der Garderobe abzugeben.", "vi": "Đề nghị quý khách gửi túi lớn tại quầy gửi đồ."},
+   {"speaker": "Durchsage", "text": "Für verlorene Gegenstände wird keine Haftung übernommen. Vielen Dank für Ihr Verständnis.", "vi": "Bảo tàng không chịu trách nhiệm với đồ thất lạc. Cảm ơn quý khách đã thông cảm."}
+  ],
+  "questions": [
+   {"q_vi": "Wann schließt das Museum?", "options": ["in dreißig Minuten", "in einer Stunde", "sofort"], "answer": 0},
+   {"q_vi": "Was ist untersagt?", "options": ["Fotografieren mit Blitz", "jedes Fotografieren", "Sprechen"], "answer": 0},
+   {"q_vi": "Was sollen Besucher mit großen Taschen tun?", "options": ["an der Garderobe abgeben", "mitnehmen", "im Bus lassen"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Nội quy nhà khách (văn bản ví dụ)",
+  "text": "Hausordnung – Gästehaus am See (Beispieltext)\n1. In allen Zimmern wird nicht geraucht. Zuwiderhandlungen werden mit einer Reinigungsgebühr von 100 Euro geahndet.\n2. Zwischen 22 und 7 Uhr wird um Ruhe gebeten.\n3. Es wird darauf hingewiesen, dass Haustiere nur nach vorheriger Absprache zulässig sind.\n4. Die Gäste sind verpflichtet, beim Check-in einen gültigen Ausweis vorzulegen. Die Daten werden gemäß den Vorschriften zum Datenschutz behandelt und nicht an Dritte weitergegeben.\n5. Das Mitbringen eigener Getränke in den Frühstücksraum ist nicht gestattet.\nHiermit wird bestätigt, dass die Hausordnung zur Kenntnis genommen wurde.\nUnterschrift des Gastes: ____________",
+  "vi": "Nội quy – Nhà khách bên hồ (văn bản ví dụ)\n1. Không hút thuốc trong mọi phòng. Vi phạm sẽ bị thu phí vệ sinh 100 euro.\n2. Từ 22 giờ đến 7 giờ đề nghị giữ yên tĩnh.\n3. Xin lưu ý: vật nuôi chỉ được phép khi đã thỏa thuận trước.\n4. Khách bắt buộc xuất trình giấy tờ tùy thân hợp lệ khi nhận phòng. Dữ liệu được xử lý theo quy định bảo vệ dữ liệu và không chuyển cho bên thứ ba.\n5. Không được mang đồ uống riêng vào phòng ăn sáng.\nXác nhận đã đọc nội quy.\nChữ ký của khách: ____________",
+  "questions": [
+   {"q_vi": "Was passiert, wenn man im Zimmer raucht?", "options": ["Man zahlt eine Reinigungsgebühr.", "Man muss sofort abreisen.", "Nichts."], "answer": 0},
+   {"q_vi": "Wann sind Haustiere erlaubt?", "options": ["nur nach vorheriger Absprache", "immer", "nie"], "answer": 0},
+   {"q_vi": "Was passiert mit den Daten der Gäste?", "options": ["Sie werden nicht an Dritte weitergegeben.", "Sie werden veröffentlicht.", "Sie werden nicht gespeichert."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Es wird darauf hingewiesen, dass das Museum montags geschlossen ist.", "vi": "Xin lưu ý bảo tàng đóng cửa thứ Hai."},
+  {"text": "Um Ruhe wird gebeten.", "vi": "Đề nghị giữ yên lặng."},
+  {"text": "Das Fotografieren ist hier untersagt.", "vi": "Cấm chụp ảnh ở đây."},
+  {"text": "Die Firma hat gegen den Datenschutz verstoßen.", "vi": "Công ty đã vi phạm bảo vệ dữ liệu."},
+  {"text": "Jeder Bürger hat Rechte und Pflichten.", "vi": "Mỗi công dân có quyền và nghĩa vụ."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Hier wird nicht geraucht.", "vi": "Ở đây không hút thuốc."},
+   {"answer": "Um Ruhe wird gebeten.", "vi": "Đề nghị giữ yên lặng."},
+   {"answer": "Das ist rechtlich zulässig.", "vi": "Điều đó hợp pháp."},
+   {"answer": "Sie hat sich einen Anwalt genommen.", "vi": "Cô ấy đã thuê luật sư."},
+   {"answer": "Das Urteil wurde verkündet.", "vi": "Phán quyết đã được tuyên."}
+  ],
+  "gap": [
+   {"text": "Hier ___ nicht geraucht.", "vi": "Ở đây không hút thuốc.", "options": ["wird", "werden", "ist"], "answer": "wird", "hint_vi": "bị động vô nhân xưng → wird"},
+   {"text": "___ wird gebeten, die Türen zu schließen.", "vi": "Đề nghị đóng cửa.", "options": ["Es", "Man", "Sie"], "answer": "Es", "hint_vi": "vị trí 1 trống → es"},
+   {"text": "Um Ruhe ___ gebeten.", "vi": "Đề nghị giữ yên lặng.", "options": ["wird", "wird es", "werden"], "answer": "wird", "hint_vi": "đã có thành phần đầu câu → không có es"},
+   {"text": "Die Firma hat ___ den Datenschutz verstoßen.", "vi": "Công ty vi phạm bảo vệ dữ liệu.", "options": ["gegen", "über", "auf"], "answer": "gegen", "hint_vi": "verstoßen gegen"},
+   {"text": "Das Fotografieren ist in diesem Raum ___.", "vi": "Cấm chụp ảnh trong phòng này.", "options": ["untersagt", "zulässig", "verpflichtet"], "answer": "untersagt", "hint_vi": "cấm → untersagt"},
+   {"text": "Gäste sind ___, einen Ausweis vorzulegen.", "vi": "Khách bắt buộc xuất trình giấy tờ.", "options": ["verpflichtet", "untersagt", "zulässig"], "answer": "verpflichtet", "hint_vi": "bắt buộc → verpflichtet"}
+  ],
+  "dictation": [
+   {"text": "Hier wird nicht geraucht.", "vi": "Ở đây không hút thuốc."},
+   {"text": "Um Ruhe wird gebeten.", "vi": "Đề nghị giữ yên lặng."},
+   {"text": "Das ist nicht zulässig.", "vi": "Điều đó không được phép."}
+  ],
+  "dialogue": {
+   "title_vi": "Soạn biển thông báo cho khách sạn", "scene_vi": "Bà Vogt (quản lý) nhờ mày viết lại biển thông báo bằng văn phong trang trọng.",
+   "turns": [
+    {"speaker": "Frau Vogt", "text": "Auf dem Schild steht: \"Bitte nicht im Zimmer rauchen!\" Wie sagt man das formeller?", "vi": "Trên biển ghi: \"Xin đừng hút thuốc trong phòng!\" Nói trang trọng thế nào?"},
+    {"choose": [
+     {"text": "\"Das Rauchen ist in den Zimmern untersagt.\"", "ok": true, "why_vi": "Văn phong hành chính chuẩn."},
+     {"text": "\"In den Zimmern werden nicht geraucht.\"", "ok": false, "why_vi": "Không chủ ngữ → wird."}
+    ]},
+    {"speaker": "Frau Vogt", "text": "Und für die Ruhezeit?", "vi": "Còn giờ yên tĩnh?"},
+    {"choose": [
+     {"text": "\"Zwischen 22 und 7 Uhr wird um Ruhe gebeten.\"", "ok": true, "why_vi": "Không có es khi đầu câu đã có thành phần khác."},
+     {"text": "\"Zwischen 22 und 7 Uhr wird es um Ruhe gebeten.\"", "ok": false, "why_vi": "Thừa es."}
+    ]},
+    {"speaker": "Frau Vogt", "text": "Und wir wollen auch sagen, dass das WLAN nachts abgeschaltet wird.", "vi": "Mình cũng muốn nói Wi-Fi tắt vào ban đêm."},
+    {"choose": [
+     {"text": "\"Es wird darauf hingewiesen, dass das WLAN nachts abgeschaltet wird.\"", "ok": true, "why_vi": "Mẫu câu chuẩn, động từ cuối sau dass."},
+     {"text": "\"Es wird darauf hingewiesen, dass wird das WLAN nachts abgeschaltet.\"", "ok": false, "why_vi": "dass → động từ cuối."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Um", "Ruhe", "wird", "es", "gebeten."], "wrong": 3, "fix": "–", "why_vi": "Bỏ es (gõ –)."},
+   {"words": ["Hier", "werden", "nicht", "geraucht."], "wrong": 1, "fix": "wird", "why_vi": "Không chủ ngữ → wird."},
+   {"words": ["Die", "Firma", "hat", "über", "den", "Datenschutz", "verstoßen."], "wrong": 3, "fix": "gegen", "why_vi": "verstoßen gegen."},
+   {"words": ["Haustiere", "sind", "nur", "nach", "Absprache", "untersagt."], "wrong": 5, "fix": "zulässig.", "why_vi": "\"chỉ … sau khi thỏa thuận\" → được phép: zulässig."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Am Sonntag ___ nicht gearbeitet.", "options": ["wird", "werden", "wird es"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ wird darauf hingewiesen, dass der Eingang geschlossen ist.", "options": ["Es", "Man", "Er"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle den richtigen Satz:", "options": ["Um Verständnis wird gebeten.", "Um Verständnis wird es gebeten.", "Um Verständnis werden gebeten."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Formell für \"Bitte nicht fotografieren!\":", "options": ["Das Fotografieren ist untersagt.", "Fotografieren ist doof.", "Mach keine Fotos!"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Firma hat ___ das Gesetz verstoßen.", "options": ["gegen", "über", "an"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"das Bußgeld\" bedeutet:", "options": ["tiền phạt hành chính", "bản án", "luật sư"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"zulässig\" bedeutet:", "options": ["được phép theo luật", "bị cấm", "bắt buộc"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"quy định\"", "answer": ["die Vorschrift"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nghĩa vụ\"", "answer": ["die Pflicht"]},
+  {"type": "listen", "skill": "listening", "audio": "Das Fotografieren mit Blitz ist in allen Räumen untersagt.", "q_vi": "Điều gì bị cấm?", "options": ["chụp ảnh có flash", "mọi kiểu chụp ảnh", "nói chuyện"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Es wird gebeten, große Taschen an der Garderobe abzugeben.", "q_vi": "Khách được đề nghị làm gì?", "options": ["gửi túi lớn", "mua vé", "rời đi"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Das Mitbringen eigener Getränke in den Frühstücksraum ist nicht gestattet.", "q_vi": "Darf man eigene Getränke zum Frühstück mitbringen?", "options": ["Nein.", "Ja."], "answer": 0}
+ ]}
+}

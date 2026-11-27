@@ -1,0 +1,162 @@
+{
+ "id": "en-c1-u02", "level": "C1", "order": 2,
+ "title": "Science & research", "title_vi": "Khoa học & nghiên cứu",
+ "can_do": ["I can understand articles about scientific studies and evaluate their findings.", "I can build complex noun phrases and use reduced relative clauses (the data collected last year, people living nearby).", "I can summarize how a study was conducted and what it showed."],
+ "can_do_vi": ["Tôi hiểu được bài viết về nghiên cứu khoa học và đánh giá được kết quả.", "Tôi tạo được cụm danh từ phức và dùng mệnh đề quan hệ rút gọn (the data collected last year, people living nearby).", "Tôi tóm tắt được cách một nghiên cứu được tiến hành và nó cho thấy điều gì."],
+ "vocab": [
+  {"noun": "experiment", "art": "an", "pl": "experiments", "ps": "s", "vi": "thí nghiệm", "ex": "The experiment was repeated three times.", "exvi": "Thí nghiệm được lặp lại ba lần."},
+  {"noun": "sample", "art": "a", "pl": "samples", "ps": "z", "vi": "mẫu", "ex": "The samples taken from the river contained plastic.", "exvi": "Các mẫu lấy từ sông có chứa nhựa."},
+  {"noun": "factor", "art": "a", "pl": "factors", "ps": "z", "vi": "yếu tố", "ex": "Age is an important factor in this study.", "exvi": "Tuổi là một yếu tố quan trọng trong nghiên cứu này."},
+  {"noun": "correlation", "art": "a", "pl": "correlations", "ps": "z", "vi": "mối tương quan", "ex": "There is a strong correlation between sleep and memory.", "exvi": "Có mối tương quan chặt giữa giấc ngủ và trí nhớ."},
+  {"noun": "breakthrough", "art": "a", "pl": "breakthroughs", "ps": "z", "vi": "bước đột phá", "ex": "The discovery was hailed as a major breakthrough.", "exvi": "Phát hiện được ca ngợi là bước đột phá lớn."},
+  {"noun": "researcher", "art": "a", "pl": "researchers", "ps": "z", "vi": "nhà nghiên cứu", "ex": "Researchers working in the lab analyzed the data.", "exvi": "Các nhà nghiên cứu làm việc trong phòng thí nghiệm đã phân tích dữ liệu."},
+  {"noun": "laboratory", "art": "a", "pl": "laboratories", "ps": "z", "vi": "phòng thí nghiệm", "ex": "The samples were sent to a laboratory in Hanoi.", "exvi": "Các mẫu được gửi đến một phòng thí nghiệm ở Hà Nội."},
+  {"noun": "theory", "art": "a", "pl": "theories", "ps": "z", "vi": "lý thuyết", "ex": "The results support the theory proposed in 2015.", "exvi": "Kết quả ủng hộ lý thuyết được đề xuất năm 2015."},
+  {"verb": "conduct", "s3": "conducts", "past": "conducted", "vi": "tiến hành", "ex": "The study was conducted over two years.", "exvi": "Nghiên cứu được tiến hành trong hai năm."},
+  {"verb": "verify", "s3": "verifies", "past": "verified", "vi": "kiểm chứng", "ex": "The claim has not been verified by other scientists.", "exvi": "Khẳng định này chưa được các nhà khoa học khác kiểm chứng."},
+  {"verb": "replicate", "s3": "replicates", "past": "replicated", "vi": "lặp lại (thí nghiệm) và cho kết quả tương tự", "ex": "Other teams have failed to replicate the results.", "exvi": "Các nhóm khác không lặp lại được kết quả."},
+  {"verb": "analyze", "s3": "analyzes", "past": "analyzed", "vi": "phân tích", "ex": "The team analyzed data from over 600 homes.", "exvi": "Nhóm đã phân tích dữ liệu từ hơn 600 hộ."},
+  {"word": "empirical", "pos": "adj", "vi": "thực nghiệm, dựa trên dữ liệu", "ex": "There is little empirical evidence for this idea.", "exvi": "Có rất ít bằng chứng thực nghiệm cho ý tưởng này."},
+  {"word": "rigorous", "pos": "adj", "vi": "chặt chẽ, nghiêm ngặt", "ex": "The study used rigorous methods.", "exvi": "Nghiên cứu dùng phương pháp chặt chẽ."},
+  {"word": "preliminary", "pos": "adj", "vi": "sơ bộ", "ex": "These are only preliminary results.", "exvi": "Đây chỉ là kết quả sơ bộ."},
+  {"word": "consistently", "pos": "adv", "vi": "một cách nhất quán", "ex": "Students who slept well consistently performed better.", "exvi": "Sinh viên ngủ đủ luôn đạt kết quả tốt hơn."}
+ ],
+ "grammar": {
+  "id": "en-g-complex-noun-phrases",
+  "title": "Complex noun phrases and reduced relative clauses",
+  "title_vi": "Cụm danh từ phức và mệnh đề quan hệ rút gọn",
+  "explain": [
+   "Academic texts pack a lot of information into noun phrases: the results of a two-year study conducted by researchers in Hanoi.",
+   "Reduced relative clauses with -ing (active): people who live near the river → people living near the river. Students who took part in the study → students taking part in the study (or who took part).",
+   "Reduced relative clauses with past participle (passive): the data that was collected last year → the data collected last year; a theory which was proposed in 2015 → a theory proposed in 2015.",
+   "to-infinitive after first, last, only and superlatives: She was the first woman to win the prize. (= the first woman who won)",
+   "Noun + noun and adjective + noun before the head noun: a long-term memory study; prepositional phrases after it: a study of sleep patterns among university students.",
+   "Tip for reading: find the head noun first (study), then the words before it (a long-term memory) and after it (of sleep patterns among students)."
+  ],
+  "explain_vi": [
+   "Văn học thuật nhồi nhiều thông tin vào cụm danh từ: the results of a two-year study conducted by researchers in Hanoi (kết quả của nghiên cứu hai năm do các nhà nghiên cứu ở Hà Nội tiến hành).",
+   "Rút gọn mệnh đề quan hệ bằng -ing (chủ động): people who live near the river → people living near the river.",
+   "Rút gọn bằng V3 (bị động): the data that was collected last year → the data collected last year.",
+   "to-V sau first, last, only và so sánh nhất: She was the first woman to win the prize (người phụ nữ đầu tiên giành giải).",
+   "Danh từ + danh từ, tính từ + danh từ đứng trước danh từ chính: a long-term memory study; cụm giới từ đứng sau: a study of sleep patterns among university students.",
+   "Mẹo đọc: tìm danh từ chính trước (study), rồi phần đứng trước (a long-term memory) và phần đứng sau (of sleep patterns among students)."
+  ],
+  "table": {
+   "head": ["full relative clause", "reduced"],
+   "rows": [
+    ["people who live near the river", "people living near the river"], ["the samples which were taken in May", "the samples taken in May"],
+    ["the first scientist who described it", "the first scientist to describe it"], ["a study which was conducted in 2020", "a study conducted in 2020"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt bổ ngữ sau danh từ (\"những người sống gần sông\"), tiếng Anh cũng vậy khi rút gọn – nhưng phải chọn đúng -ing (chủ động) hay V3 (bị động). Lỗi hay gặp: \"the data collecting last year\" (sai, dữ liệu được thu thập → collected), \"people lived near the river\" (sai → living), và chồng quá nhiều danh từ trước danh từ chính khiến câu khó đọc.",
+  "correct": ["People living near the river were interviewed.", "The data collected last year confirmed the theory.", "She was the first researcher to replicate the experiment.", "A study conducted in three cities found a strong correlation."],
+  "wrong": [
+   {"text": "The data collecting last year was incomplete.", "fix": "The data collected last year was incomplete.", "why_vi": "Dữ liệu được thu thập → V3."},
+   {"text": "People lived near the factory were interviewed.", "fix": "People living near the factory were interviewed.", "why_vi": "Chủ động → -ing."},
+   {"text": "She was the first woman winning the prize.", "fix": "She was the first woman to win the prize.", "why_vi": "the first + to-V."},
+   {"text": "the results of the study conducting in 2020", "fix": "the results of the study conducted in 2020", "why_vi": "Nghiên cứu được tiến hành → V3."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Podcast: Ngủ đủ có giúp học tốt hơn?",
+  "lines": [
+   {"speaker": "Host", "text": "Today we're discussing a study on sleep and learning. Dr. Patel, what did your team do?", "vi": "Hôm nay chúng ta bàn về một nghiên cứu về giấc ngủ và học tập. Tiến sĩ Patel, nhóm của bà đã làm gì?"},
+   {"speaker": "Dr. Patel", "text": "We followed students taking part in an intensive language course for six months.", "vi": "Chúng tôi theo dõi các sinh viên tham gia một khóa ngoại ngữ cấp tốc trong sáu tháng."},
+   {"speaker": "Dr. Patel", "text": "The students sleeping at least seven hours consistently performed better in vocabulary tests.", "vi": "Những sinh viên ngủ ít nhất bảy tiếng luôn làm bài kiểm tra từ vựng tốt hơn."},
+   {"speaker": "Host", "text": "So sleep causes better results?", "vi": "Vậy giấc ngủ gây ra kết quả tốt hơn?"},
+   {"speaker": "Dr. Patel", "text": "Not necessarily. We found a correlation, not proof of a cause. These are preliminary results, and other teams will need to replicate them.", "vi": "Chưa chắc. Chúng tôi thấy mối tương quan, không phải bằng chứng nhân quả. Đây là kết quả sơ bộ, và các nhóm khác sẽ cần lặp lại chúng."}
+  ],
+  "questions": [
+   {"q_vi": "Who took part in the study?", "options": ["students on an intensive language course", "teachers", "patients in a hospital"], "answer": 0},
+   {"q_vi": "Who performed better?", "options": ["students sleeping at least seven hours", "students studying at night", "students drinking coffee"], "answer": 0},
+   {"q_vi": "Why is Dr. Patel careful?", "options": ["They found a correlation, not proof of a cause.", "The study was too expensive.", "The students were too young."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài báo khoa học phổ thông (nghiên cứu ví dụ)",
+  "text": "Note: the study described here is invented for practice.\nCan city noise affect sleep? A study conducted in three Asian cities suggests that it can. Researchers measured noise levels in more than 600 homes and asked the people living there to keep sleep diaries for a month. Residents exposed to traffic noise above a certain level reported waking up significantly more often. However, the authors are careful not to overstate their findings. Sleep is affected by many variables, including stress, diet and screen use, and these were difficult to quantify. The researchers, the first to combine noise sensors with diaries on this scale, call for more rigorous studies using objective sleep measurements. Until such work is done, the evidence remains promising but preliminary.",
+  "vi": "Lưu ý: nghiên cứu trong bài là hư cấu để luyện tập.\nTiếng ồn đô thị có ảnh hưởng đến giấc ngủ không? Một nghiên cứu tiến hành ở ba thành phố châu Á cho thấy là có. Các nhà nghiên cứu đo mức ồn ở hơn 600 hộ và đề nghị người sống ở đó ghi nhật ký ngủ trong một tháng. Cư dân chịu tiếng ồn giao thông trên một mức nhất định cho biết thức giấc nhiều hơn đáng kể. Tuy nhiên, các tác giả cẩn thận không thổi phồng kết quả. Giấc ngủ chịu tác động của nhiều biến số, gồm căng thẳng, ăn uống và dùng màn hình, và những yếu tố này khó định lượng. Các nhà nghiên cứu – những người đầu tiên kết hợp cảm biến tiếng ồn với nhật ký ở quy mô này – kêu gọi thêm nghiên cứu chặt chẽ dùng phép đo giấc ngủ khách quan. Cho đến lúc đó, bằng chứng vẫn hứa hẹn nhưng mới chỉ là sơ bộ.",
+  "questions": [
+   {"q_vi": "What did the residents do?", "options": ["They kept sleep diaries for a month.", "They wore noise sensors.", "They moved house."], "answer": 0},
+   {"q_vi": "Why are the authors careful?", "options": ["Sleep is affected by many variables.", "The noise levels were low.", "Nobody woke up."], "answer": 0},
+   {"q_vi": "What does \"the first to combine noise sensors with diaries\" mean?", "options": ["the first researchers who combined them", "the first sensors that were combined", "the first diaries that were written"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "People living near the river were interviewed.", "vi": "Những người sống gần sông được phỏng vấn."},
+  {"text": "The data collected last year confirmed the theory.", "vi": "Dữ liệu thu thập năm ngoái xác nhận lý thuyết."},
+  {"text": "She was the first researcher to replicate the experiment.", "vi": "Bà là nhà nghiên cứu đầu tiên lặp lại được thí nghiệm."},
+  {"text": "We found a correlation, not proof of a cause.", "vi": "Chúng tôi thấy mối tương quan, không phải bằng chứng nhân quả."},
+  {"text": "These are only preliminary results.", "vi": "Đây chỉ là kết quả sơ bộ."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "The study was conducted in Hanoi.", "vi": "Nghiên cứu được tiến hành ở Hà Nội."},
+   {"answer": "The results were not verified.", "vi": "Kết quả chưa được kiểm chứng."},
+   {"answer": "It was a major breakthrough.", "vi": "Đó là bước đột phá lớn."},
+   {"answer": "The samples taken in May were tested.", "vi": "Các mẫu lấy vào tháng Năm đã được xét nghiệm."},
+   {"answer": "The method was very rigorous.", "vi": "Phương pháp rất chặt chẽ."}
+  ],
+  "gap": [
+   {"text": "Families ___ near the airport complained about the noise.", "vi": "Các gia đình sống gần sân bay phàn nàn về tiếng ồn.", "options": ["living", "lived", "who living"], "answer": "living", "hint_vi": "chủ động → -ing"},
+   {"text": "The samples ___ last week are being tested.", "vi": "Các mẫu lấy tuần trước đang được xét nghiệm.", "options": ["taken", "taking", "took"], "answer": "taken", "hint_vi": "bị động → V3"},
+   {"text": "He was the first person ___ the island.", "vi": "Ông là người đầu tiên khám phá hòn đảo.", "options": ["to explore", "exploring", "explored"], "answer": "to explore", "hint_vi": "the first + to-V"},
+   {"text": "Other teams failed to ___ the results.", "vi": "Các nhóm khác không lặp lại được kết quả.", "options": ["replicate", "quantify", "conduct"], "answer": "replicate", "hint_vi": "lặp lại thí nghiệm → replicate"},
+   {"text": "There is a strong ___ between sleep and memory.", "vi": "Có mối tương quan chặt giữa giấc ngủ và trí nhớ.", "options": ["correlation", "variable", "sample"], "answer": "correlation", "hint_vi": "mối tương quan"},
+   {"text": "The study was ___ over two years.", "vi": "Nghiên cứu được tiến hành trong hai năm.", "options": ["conducted", "verified", "replicated"], "answer": "conducted", "hint_vi": "tiến hành → conduct"}
+  ],
+  "dictation": [
+   {"text": "The study was conducted last year.", "vi": "Nghiên cứu được tiến hành năm ngoái."},
+   {"text": "These results are preliminary.", "vi": "Các kết quả này là sơ bộ."},
+   {"text": "It was a major breakthrough.", "vi": "Đó là bước đột phá lớn."}
+  ],
+  "dialogue": {
+   "title_vi": "Thảo luận một bài báo với giảng viên", "scene_vi": "Thầy Wood hỏi mày về bài báo nghiên cứu mày đọc cho bài luận.",
+   "turns": [
+    {"speaker": "Mr. Wood", "text": "So what does the article claim?", "vi": "Bài báo khẳng định điều gì?"},
+    {"choose": [
+     {"text": "It claims that tourists staying in homestays spend more money locally.", "ok": true, "why_vi": "Rút gọn chủ động: tourists staying."},
+     {"text": "It claims that tourists stayed in homestays spend more money locally.", "ok": false, "why_vi": "Chủ động → staying, không phải stayed."}
+    ]},
+    {"speaker": "Mr. Wood", "text": "How reliable is that?", "vi": "Điều đó đáng tin đến đâu?"},
+    {"choose": [
+     {"text": "The data was collected in only one village, so the results are rather preliminary.", "ok": true, "why_vi": "Đánh giá thận trọng, đúng từ."},
+     {"text": "The data was collected in one village, so it is a major breakthrough.", "ok": false, "why_vi": "Kết luận phóng đại, không hợp lý."}
+    ]},
+    {"speaker": "Mr. Wood", "text": "Good point. How would you improve the study?", "vi": "Ý hay. Em sẽ cải thiện nghiên cứu thế nào?"},
+    {"choose": [
+     {"text": "I'd suggest a larger study conducted in several regions to see if the results can be replicated.", "ok": true, "why_vi": "Cụm danh từ với V3 rút gọn: a study conducted in…"},
+     {"text": "I'd suggest a larger study conducting in several regions.", "ok": false, "why_vi": "Nghiên cứu được tiến hành → conducted."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["The", "data", "collecting", "last", "year", "was", "incomplete."], "wrong": 2, "fix": "collected", "why_vi": "Bị động → V3."},
+   {"words": ["People", "lived", "near", "the", "factory", "were", "interviewed."], "wrong": 1, "fix": "living", "why_vi": "Chủ động → -ing."},
+   {"words": ["She", "was", "the", "first", "woman", "to", "winning", "the", "prize."], "wrong": 5, "fix": "win", "why_vi": "the first + to + nguyên mẫu."},
+   {"words": ["The", "results", "have", "not", "been", "replicate."], "wrong": 5, "fix": "replicated.", "why_vi": "Bị động hoàn thành: been + V3."}
+  ],
+  "aanthe": [
+   {"word": "experiment", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "empirical study", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "rigorous method", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "unexpected correlation", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "university laboratory", "answer": "a", "why_vi": "university đọc /j/"},
+   {"word": "hour-long experiment", "answer": "an", "why_vi": "h câm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Tourists ___ in the old town were surveyed.", "options": ["staying", "stayed", "who staying"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The photos ___ by the drone were stunning.", "options": ["taken", "taking", "took"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He was the last person ___ the building.", "options": ["to leave", "leaving", "left"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Choose the correct phrase:", "options": ["a study conducted in 2020", "a study conducting in 2020", "a study conduct in 2020"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"people living nearby\" = ", "options": ["people who live nearby", "people who were lived nearby", "people who lived far away"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"preliminary\" nghĩa là gì?", "options": ["sơ bộ", "chặt chẽ", "thực nghiệm"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"replicate\" nghĩa là gì?", "options": ["lặp lại thí nghiệm với kết quả tương tự", "định lượng", "kiểm chứng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"bước đột phá\"", "answer": ["breakthrough", "a breakthrough"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"phòng thí nghiệm\"", "answer": ["laboratory", "a laboratory", "lab"]},
+  {"type": "listen", "skill": "listening", "audio": "The students sleeping at least seven hours consistently performed better in vocabulary tests.", "q_vi": "Ai làm bài tốt hơn?", "options": ["sinh viên ngủ ít nhất bảy tiếng", "sinh viên học khuya", "sinh viên uống cà phê"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "We found a correlation, not proof of a cause.", "q_vi": "Nhóm nghiên cứu tìm thấy gì?", "options": ["mối tương quan", "bằng chứng nhân quả", "không gì cả"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Residents exposed to traffic noise above a certain level reported waking up significantly more often.", "q_vi": "Who woke up more often?", "options": ["residents exposed to more traffic noise", "residents in quiet homes"], "answer": 0}
+ ]}
+}

@@ -1,0 +1,65 @@
+{
+ "id": "de-c1-level",
+ "course": "de",
+ "level": "C1",
+ "title_vi": "Thi thử cuối cấp C1",
+ "note_vi": "Mô phỏng 4 mô-đun của Goethe-Zertifikat C1 theo trang thông tin của Goethe-Institut (đọc tháng 11/2026): Hören 40 phút (podcast, phỏng vấn, thảo luận, bài giảng), Lesen 65 phút (bài báo, bài viết trên báo và tạp chí), Schreiben 75 phút (bài nêu ý kiến trên diễn đàn về chủ đề xã hội + tin nhắn trang trọng, đổi giọng văn và văn phong theo người nhận), Sprechen 20 phút thi theo cặp (thuyết trình ngắn về chủ đề phức tạp rồi trao đổi, sau đó thảo luận một chủ đề gây tranh cãi). Bài này rút gọn, câu hỏi do app tự viết; số từ của bài viết là gợi ý của app, trang Goethe không ghi.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "lesen", "title": "Lesen (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc bài báo và bài bình luận, chú ý cả ý ngầm và quan điểm của tác giả.",
+   "items": [
+    {"passage": "Kaum ein Thema wird so emotional diskutiert wie der Massentourismus. Dabei geraten die eigentlichen Fragen oft in den Hintergrund: Wer profitiert, wer trägt die Kosten? Einer aktuellen Studie zufolge fließt nur ein kleiner Teil der Einnahmen in die Regionen zurück, die besucht werden.", "q_vi": "Was kritisiert der Autor implizit?", "options": ["dass die eigentlichen Fragen kaum beachtet werden", "dass zu wenig über Tourismus gesprochen wird", "dass Touristen zu wenig bezahlen"], "answer": 0},
+    {"passage": "Einer aktuellen Studie zufolge fließt nur ein kleiner Teil der Einnahmen in die Regionen zurück, die besucht werden.", "q_vi": "Was besagt die Studie?", "options": ["Die besuchten Regionen erhalten wenig von den Einnahmen.", "Die Regionen werden reich.", "Die Einnahmen sinken."], "answer": 0},
+    {"passage": "Die Reform ist insofern ein Fortschritt, als sie erstmals verbindliche Regeln schafft. Ob diese Regeln auch eingehalten werden, bleibt allerdings abzuwarten.", "q_vi": "Wie bewertet der Text die Reform?", "options": ["als Fortschritt mit offener Frage nach der Umsetzung", "als völlig gescheitert", "als bereits erfolgreich umgesetzt"], "answer": 0},
+    {"passage": "Der Minister will von den Problemen nichts gewusst haben. Mehrere Mitarbeiter sollen ihn jedoch schon im Frühjahr informiert haben.", "q_vi": "Was ist sicher?", "options": ["Nichts davon ist bewiesen; beides sind Behauptungen.", "Der Minister hat nichts gewusst.", "Die Mitarbeiter haben ihn sicher informiert."], "answer": 0},
+    {"passage": "Die Frage ist zu komplex, als dass man sie in einem kurzen Artikel beantworten ___.", "q_vi": "Wähle die passende Form:", "options": ["könnte", "kann", "konnte"], "answer": 0},
+    {"passage": "Das Problem ___ schon vor Jahren gelöst werden müssen.", "q_vi": "Wähle die passende Form:", "options": ["hätte", "wäre", "würde"], "answer": 0},
+    {"passage": "___ der hohen Kosten hält die Stadt an ihrem Plan fest.", "q_vi": "Wähle die passende Präposition:", "options": ["Ungeachtet", "Mangels", "Zwecks"], "answer": 0},
+    {"passage": "Die Vier-Tage-Woche steht in vielen Unternehmen zur ___.", "q_vi": "Wähle das passende Wort:", "options": ["Diskussion", "Verfügung", "Kraft"], "answer": 0}
+   ]
+  },
+  {
+   "id": "hoeren", "title": "Hören (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe podcast, phỏng vấn, thảo luận và bài giảng ngắn rồi chọn đáp án.",
+   "items": [
+    {"audio": "Moderatorin: Frau Professor Lang, ist das Homeoffice ein Modell für die Zukunft? Professorin: Für viele Tätigkeiten ja, wobei man die soziale Seite nicht unterschätzen darf. Wer nur noch zu Hause arbeitet, verliert leicht den Kontakt zum Team.", "q_vi": "Welche Einschränkung macht die Professorin?", "options": ["Man darf die soziale Seite nicht unterschätzen.", "Homeoffice ist für niemanden geeignet.", "Homeoffice ist zu teuer."], "answer": 0},
+    {"audio": "In unserem Podcast geht es heute um Sprache. Unser Gast meint, Dialekte seien kein Zeichen mangelnder Bildung, sondern ein wertvolles Kulturgut.", "q_vi": "Was meint der Gast über Dialekte?", "options": ["Sie sind ein wertvolles Kulturgut.", "Sie zeigen mangelnde Bildung.", "Sie sollten verschwinden."], "answer": 0},
+    {"audio": "Mann: Die neue Regel ist doch übertrieben. Frau: Das sehe ich anders. Zwar ist sie streng, aber ohne sie hätte sich die Lage weiter verschlechtert.", "q_vi": "Was meint die Frau?", "options": ["Ohne die Regel wäre es schlimmer geworden.", "Die Regel ist übertrieben.", "Die Regel ist nicht streng genug."], "answer": 0},
+    {"audio": "Vortrag: Die Ergebnisse unserer Untersuchung sind nicht repräsentativ, da nur zweihundert Personen befragt wurden. Sie geben aber erste Hinweise auf einen Zusammenhang.", "q_vi": "Warum sind die Ergebnisse nicht repräsentativ?", "options": ["Es wurden nur zweihundert Personen befragt.", "Die Fragen waren falsch.", "Es gab keinen Zusammenhang."], "answer": 0},
+    {"audio": "Interviewer: Was hat Sie damals überzeugt, nach Deutschland zu gehen? Frau Nguyen: Ehrlich gesagt hatte ich keine Ahnung, was mich erwartet. Es war eher ein Zufall, dass ich das Stipendium bekommen habe.", "q_vi": "Wie kam Frau Nguyen nach Deutschland?", "options": ["eher durch Zufall", "nach langer Planung", "wegen ihrer Familie"], "answer": 0},
+    {"audio": "Der Bürgermeister räumte ein, dass Fehler gemacht worden seien. Man habe die Anwohner zu spät informiert.", "q_vi": "Was hat der Bürgermeister eingeräumt?", "options": ["Die Anwohner wurden zu spät informiert.", "Es gab keine Fehler.", "Die Anwohner sind schuld."], "answer": 0},
+    {"audio": "Diskussion: Ich bin grundsätzlich für Studiengebühren, sofern es genug Stipendien gibt. Andernfalls würden Studierende aus armen Familien benachteiligt.", "q_vi": "Unter welcher Bedingung ist der Sprecher für Studiengebühren?", "options": ["wenn es genug Stipendien gibt", "immer", "nur für ausländische Studierende"], "answer": 0},
+    {"audio": "Podcast: Viele Menschen tun so, als hätten sie keine Vorurteile. Dabei hat jeder welche – entscheidend ist, wie man mit ihnen umgeht.", "q_vi": "Was ist laut Podcast entscheidend?", "options": ["wie man mit Vorurteilen umgeht", "dass man keine Vorurteile hat", "dass man nicht darüber spricht"], "answer": 0}
+   ]
+  },
+  {
+   "id": "schreiben", "title": "Schreiben (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết giống hai phần của đề Goethe C1: nêu ý kiến trên diễn đàn và tin nhắn trang trọng. Chú ý đổi văn phong cho hợp người đọc.",
+   "tasks": [
+    {
+     "title_vi": "Teil 1: Bài diễn đàn (gợi ý khoảng 230 từ)",
+     "prompt_vi": "Một diễn đàn trực tuyến hỏi: \"Sollten Hochschulen Präsenzvorlesungen zugunsten von Online-Kursen abschaffen?\" Viết bài nêu ý kiến: quan điểm, ít nhất hai lập luận có ví dụ, một phản biện và cách mày đáp lại, kết luận. Dùng ngôn ngữ C1 (zumal, insofern … als, es sei denn, Konjunktiv II).",
+     "checklist_vi": ["Nêu quan điểm rõ ở đầu", "Ít nhất hai lập luận, mỗi lập luận có ví dụ", "Nêu phản biện và đáp lại (Zwar …, doch …)", "Có liên từ C1 (zumal, insofern … als, wohingegen, es sei denn)", "Dùng từ quy chiếu để nối câu (dies, hierbei, wobei)", "Có kết luận rõ", "Văn phong trung tính, không quá thân mật", "Khoảng 230 từ"],
+     "sample": "Die Frage, ob Präsenzvorlesungen durch Online-Kurse ersetzt werden sollten, wird seit einigen Jahren intensiv diskutiert. Ich vertrete den Standpunkt, dass ein vollständiger Verzicht auf Präsenzlehre ein Fehler wäre.\nZwar bieten Online-Kurse große Vorteile: Studierende können Inhalte wiederholen, wann immer sie wollen, und sparen lange Fahrtzeiten. Dies ist insofern wichtig, als viele neben dem Studium arbeiten müssen. Dennoch ersetzt ein Video nicht die direkte Diskussion mit Lehrenden und Kommilitonen. Gerade in Seminaren entstehen neue Ideen oft spontan, wobei auch Körpersprache und Atmosphäre eine Rolle spielen.\nHinzu kommt, dass ein Studium nicht nur Wissen vermittelt, sondern auch soziale Kontakte schafft. Wer ausschließlich online lernt, fühlt sich leicht isoliert, zumal viele Studierende neu in einer fremden Stadt sind.\nBefürworter reiner Online-Lehre argumentieren, die Hochschulen könnten so Kosten einsparen. Dieses Argument ist nachvollziehbar, greift aber zu kurz: Die eingesparten Mittel wären wenig wert, wenn die Qualität der Lehre darunter litte.\nAlles in allem halte ich eine Mischung für die beste Lösung. Vorlesungen mit vielen Teilnehmenden können online stattfinden, wohingegen Seminare und Übungen weiterhin vor Ort angeboten werden sollten – es sei denn, besondere Umstände machen dies unmöglich."
+    },
+    {
+     "title_vi": "Teil 2: Tin nhắn trang trọng (gợi ý khoảng 120 từ)",
+     "prompt_vi": "Mày làm ở phòng du lịch quốc tế của một trường đại học. Đoàn sinh viên Đức sắp đến nhưng khách sạn đã đặt bị hủy vì sửa chữa. Viết email cho trưởng đoàn, giáo sư Hoffmann: thông báo sự việc, xin lỗi, nêu phương án thay thế và hỏi ý kiến. Văn phong trang trọng, lịch sự.",
+     "checklist_vi": ["Lời chào trang trọng (Sehr geehrter Herr Professor Hoffmann,)", "Nêu sự việc ngắn gọn, khách quan (Leider müssen wir Ihnen mitteilen, dass …)", "Xin lỗi phù hợp", "Phương án thay thế cụ thể", "Hỏi ý kiến bằng Konjunktiv II (Wären Sie damit einverstanden, …?)", "Lời kết trang trọng", "Không dùng giọng thân mật hay viết tắt"],
+     "sample": "Sehr geehrter Herr Professor Hoffmann,\nleider müssen wir Ihnen mitteilen, dass das für Ihre Gruppe reservierte Hotel aufgrund unerwarteter Renovierungsarbeiten im März nicht zur Verfügung steht. Wir bedauern diese Änderung sehr, zumal Sie die Reise schon lange geplant haben.\nWir haben jedoch bereits eine Alternative gefunden: Das Gästehaus der Universität liegt nur zehn Minuten vom Campus entfernt und bietet Zimmer in vergleichbarer Qualität. Der Preis wäre sogar etwas günstiger. Selbstverständlich würden wir die Differenz erstatten.\nWären Sie mit dieser Lösung einverstanden? Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.\nMit freundlichen Grüßen\nLan Nguyen\nInternational Office"
+    }
+   ]
+  },
+  {
+   "id": "sprechen", "title": "Sprechen (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp, khoảng 20 phút. Ở đây mày tự luyện: chuẩn bị, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Teil 1: Thuyết trình (khoảng 4 phút) + trao đổi", "prompt": "Thema: \"Künstliche Intelligenz in der Bildung – Chance oder Risiko?\" Halten Sie einen kurzen Vortrag: Einleitung, Situation, Vor- und Nachteile mit Beispielen, eigene Position, Schluss. Beantworten Sie danach Fragen Ihres Gesprächspartners.", "prompt_vi": "Bố cục rõ ràng, có từ quy chiếu và từ nối C1; sau đó trả lời câu hỏi, thừa nhận khi không chắc.", "sample": "Ich möchte heute über künstliche Intelligenz in der Bildung sprechen. Zunächst gebe ich einen kurzen Überblick, danach gehe ich auf Vor- und Nachteile ein und abschließend nenne ich meine eigene Position. KI-Programme können Lernenden individuell helfen, etwa indem sie Fehler sofort erklären. Dies ist insofern ein großer Vorteil, als Lehrkräfte nicht jedem Schüler gleich viel Zeit widmen können. Dem steht allerdings gegenüber, dass manche Schüler Aufgaben einfach von der KI erledigen lassen, ohne selbst nachzudenken. Hierbei geht genau das verloren, was Lernen eigentlich ausmacht. Meiner Ansicht nach ist KI eine Chance, sofern Schulen klare Regeln festlegen. Vielen Dank."},
+    {"title_vi": "Teil 2: Thảo luận chủ đề gây tranh cãi (khoảng 6 phút)", "prompt": "Diskussion: \"Sollten Städte Kreuzfahrtschiffen das Anlegen verbieten?\" Tauschen Sie Argumente aus, gehen Sie auf Ihren Partner ein, widersprechen Sie höflich und versuchen Sie, einen Kompromiss zu finden.", "prompt_vi": "Phản bác lịch sự, đưa ví dụ, dùng Konjunktiv II để đề xuất, đi đến thỏa hiệp.", "sample": "Ich halte ein komplettes Verbot für übertrieben, zumal viele Arbeitsplätze vom Tourismus abhängen. – Das kann ich nachvollziehen, allerdings belasten die Schiffe die Luft in den Hafenstädten enorm. – Da haben Sie zwar recht, doch wäre es nicht sinnvoller, die Zahl der Schiffe zu begrenzen, statt sie ganz zu verbieten? – Das wäre ein Kompromiss, mit dem ich leben könnte, sofern die Schiffe im Hafen Landstrom nutzen."}
+   ],
+   "checklist_vi": ["Thuyết trình có Einleitung – Hauptteil – Schluss và từ quy chiếu (dies, hierbei)", "Lập luận có ví dụ, nêu cả hai mặt", "Phản bác lịch sự (Das kann ich nachvollziehen, allerdings …)", "Dùng liên từ và cấu trúc C1 (zumal, insofern … als, sofern, Konjunktiv II)", "Đi đến thỏa hiệp hoặc kết luận", "Nói trôi chảy, ít ngập ngừng"]
+  }
+ ]
+}

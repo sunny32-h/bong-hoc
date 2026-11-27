@@ -516,6 +516,51 @@
    "verb": "fahren",
    "slot": 1,
    "why_vi": "Morgen (vị trí 1) → động từ vị trí 2, rồi chủ ngữ."
+  },
+  {
+   "from": "de-c1-u04",
+   "words": [
+    "Das",
+    "Problem",
+    "hätte",
+    "früher",
+    "gelöst",
+    "werden"
+   ],
+   "verb": "müssen.",
+   "slot": 6,
+   "why_vi": "Konjunktiv II quá khứ với modal: hätte … gelöst werden müssen (modal ở cuối)."
+  },
+  {
+   "from": "de-c1-u04",
+   "words": [
+    "…,",
+    "weil",
+    "das",
+    "Problem",
+    "früher",
+    "gelöst",
+    "werden",
+    "müssen."
+   ],
+   "verb": "hätte",
+   "slot": 5,
+   "why_vi": "Câu phụ với nguyên mẫu kép: hätte đứng TRƯỚC cụm động từ."
+  },
+  {
+   "from": "de-c1-u03",
+   "words": [
+    "Wir",
+    "nehmen",
+    "den",
+    "Zug,",
+    "zumal",
+    "er",
+    "billiger"
+   ],
+   "verb": "ist.",
+   "slot": 7,
+   "why_vi": "zumal mở câu phụ: động từ cuối."
   }
  ]
 }

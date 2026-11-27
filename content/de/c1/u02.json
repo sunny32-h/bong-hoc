@@ -1,0 +1,152 @@
+{
+ "id": "de-c1-u02", "level": "C1", "order": 2,
+ "title": "Wissenschaft & Forschung", "title_vi": "Khoa học & nghiên cứu",
+ "can_do": ["Ich kann populärwissenschaftliche Texte über Studien und Experimente verstehen.", "Ich kann erweiterte Partizipialattribute, auch mit zu + Partizip I (die zu lösende Aufgabe), auflösen und bilden.", "Ich kann Ergebnisse einer Studie wiedergeben und ihre Aussagekraft beurteilen."],
+ "can_do_vi": ["Tôi hiểu được bài phổ biến khoa học về nghiên cứu và thí nghiệm.", "Tôi tách và tạo được cụm phân từ dài, cả dạng zu + Partizip I (die zu lösende Aufgabe).", "Tôi thuật lại kết quả nghiên cứu và đánh giá được giá trị của nó."],
+ "vocab": [
+  {"noun": "Forschung", "g": "f", "pl": "Forschungen", "vi": "nghiên cứu (hoạt động)", "ex": "Die Forschung zu diesem Thema steht noch am Anfang.", "exvi": "Việc nghiên cứu chủ đề này vẫn mới bắt đầu.", "rule": "ung"},
+  {"noun": "Forscher", "g": "m", "pl": "Forscher", "vi": "nhà nghiên cứu", "ex": "Die Forscher haben über tausend Personen befragt.", "exvi": "Các nhà nghiên cứu đã khảo sát hơn một nghìn người.", "rule": "er"},
+  {"noun": "Hypothese", "g": "f", "pl": "Hypothesen", "vi": "giả thuyết", "ex": "Die Hypothese konnte nicht bestätigt werden.", "exvi": "Giả thuyết không được xác nhận.", "rule": "e"},
+  {"noun": "Experiment", "g": "n", "pl": "Experimente", "vi": "thí nghiệm", "ex": "Das Experiment wurde dreimal wiederholt.", "exvi": "Thí nghiệm được lặp lại ba lần.", "rule": "ment"},
+  {"noun": "Erkenntnis", "g": "f", "pl": "Erkenntnisse", "vi": "nhận thức, phát hiện", "ex": "Die neuen Erkenntnisse überraschen viele Experten.", "exvi": "Những phát hiện mới làm nhiều chuyên gia ngạc nhiên."},
+  {"noun": "Messung", "g": "f", "pl": "Messungen", "vi": "phép đo", "ex": "Die Messungen zeigen einen deutlichen Anstieg der Temperatur.", "exvi": "Các phép đo cho thấy nhiệt độ tăng rõ rệt.", "rule": "ung"},
+  {"noun": "Wirkung", "g": "f", "pl": "Wirkungen", "vi": "tác dụng, hiệu quả", "ex": "Die Wirkung des Medikaments ist noch nicht belegt.", "exvi": "Tác dụng của thuốc chưa được chứng minh.", "rule": "ung"},
+  {"noun": "Methode", "g": "f", "pl": "Methoden", "vi": "phương pháp", "ex": "Mit welcher Methode wurden die Daten erhoben?", "exvi": "Dữ liệu được thu thập bằng phương pháp nào?", "rule": "e"},
+  {"noun": "Zusammenarbeit", "g": "f", "nopl": true, "vi": "sự hợp tác", "ex": "Die Studie entstand in Zusammenarbeit mit drei Universitäten.", "exvi": "Nghiên cứu ra đời nhờ hợp tác với ba trường đại học.", "rule": "compound"},
+  {"noun": "Probe", "g": "f", "pl": "Proben", "vi": "mẫu (xét nghiệm); buổi tập", "ex": "Die Proben werden im Labor untersucht.", "exvi": "Các mẫu được xét nghiệm trong phòng thí nghiệm.", "rule": "e"},
+  {"verb": "belegen", "p3": "belegt", "pf": "hat belegt", "vi": "chứng minh (bằng dữ liệu)", "ex": "Zahlreiche Studien belegen diesen Zusammenhang.", "exvi": "Nhiều nghiên cứu chứng minh mối liên hệ này."},
+  {"verb": "nachweisen", "sep": true, "p3": "weist nach", "pf": "hat nachgewiesen", "vi": "chứng minh, phát hiện ra", "ex": "Im Wasser wurden Spuren von Plastik nachgewiesen.", "exvi": "Đã phát hiện vết nhựa trong nước.", "forms": ["nachgewiesen"]},
+  {"verb": "widerlegen", "p3": "widerlegt", "pf": "hat widerlegt", "vi": "bác bỏ", "ex": "Die alte Theorie wurde inzwischen widerlegt.", "exvi": "Lý thuyết cũ nay đã bị bác bỏ."},
+  {"verb": "erforschen", "p3": "erforscht", "pf": "hat erforscht", "vi": "nghiên cứu, khám phá", "ex": "Die Höhle wurde erst vor wenigen Jahren genauer erforscht.", "exvi": "Hang động mới được nghiên cứu kỹ vài năm gần đây."},
+  {"word": "repräsentativ", "pos": "adj", "vi": "mang tính đại diện", "ex": "Die Umfrage ist nicht repräsentativ.", "exvi": "Cuộc khảo sát không mang tính đại diện."},
+  {"word": "bahnbrechend", "pos": "adj", "vi": "mang tính đột phá", "ex": "Die Entdeckung gilt als bahnbrechend.", "exvi": "Phát hiện này được coi là đột phá."}
+ ],
+ "grammar": {
+  "id": "de-g-partizipialattribute-c1",
+  "title": "Erweiterte Partizipialattribute und zu + Partizip I",
+  "title_vi": "Cụm phân từ mở rộng và zu + Partizip I",
+  "explain": [
+   "In wissenschaftlichen Texten stehen vor einem Nomen oft lange Attribute: die von den Forschern im Labor untersuchten Proben = die Proben, die von den Forschern im Labor untersucht wurden.",
+   "Partizip I = aktiv und gleichzeitig: die ständig steigenden Temperaturen (= die Temperaturen, die ständig steigen). Partizip II = passiv oder abgeschlossen: die bereits widerlegte Theorie (= die Theorie, die bereits widerlegt wurde).",
+   "zu + Partizip I (Gerundivum) = etwas muss oder kann gemacht werden: die noch zu lösenden Probleme = die Probleme, die noch gelöst werden müssen. Bei trennbaren Verben steht zu in der Mitte: die nachzuweisende Wirkung.",
+   "Auflösen in drei Schritten: 1. Artikel und Nomen finden (die … Probleme). 2. Das Partizip direkt vor dem Nomen bestimmen (zu lösenden). 3. Den Rest als Relativsatz ordnen (die noch gelöst werden müssen).",
+   "Beim Schreiben gilt: Lange Attribute machen Texte kompakt, aber schwer lesbar. Mehr als eine Erweiterung pro Nomen sollte man vermeiden."
+  ],
+  "explain_vi": [
+   "Văn bản khoa học hay đặt cụm bổ nghĩa dài trước danh từ: die von den Forschern im Labor untersuchten Proben = các mẫu được các nhà nghiên cứu xét nghiệm trong phòng thí nghiệm.",
+   "Partizip I = chủ động, đang diễn ra: die ständig steigenden Temperaturen (nhiệt độ liên tục tăng). Partizip II = bị động hoặc đã xong: die bereits widerlegte Theorie (lý thuyết đã bị bác bỏ).",
+   "zu + Partizip I = cần phải / có thể được làm: die noch zu lösenden Probleme = những vấn đề còn phải giải quyết. Động từ tách: zu chen giữa: die nachzuweisende Wirkung.",
+   "Tách cụm theo 3 bước: 1. tìm mạo từ và danh từ (die … Probleme); 2. xác định phân từ ngay trước danh từ (zu lösenden); 3. sắp phần còn lại thành câu quan hệ (die noch gelöst werden müssen).",
+   "Khi viết: cụm dài làm văn gọn nhưng khó đọc. Đừng chồng quá một cụm mở rộng cho mỗi danh từ."
+  ],
+  "table": {
+   "head": ["Partizipialattribut", "Relativsatz", "Typ"],
+   "rows": [
+    ["die ständig steigenden Kosten", "die Kosten, die ständig steigen", "Partizip I"], ["die 2020 veröffentlichte Studie", "die Studie, die 2020 veröffentlicht wurde", "Partizip II"],
+    ["die noch zu lösenden Probleme", "die Probleme, die noch gelöst werden müssen", "zu + Partizip I"], ["ein leicht zu bedienendes Gerät", "ein Gerät, das leicht bedient werden kann", "zu + Partizip I"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt phần bổ nghĩa sau danh từ (những vấn đề còn phải giải quyết). Tiếng Đức khoa học đặt trước và kẹp giữa mạo từ – danh từ, nên phải đọc \"từ ngoài vào trong\". Lỗi hay gặp: nhầm zu lösend (phải giải quyết) với gelöst (đã giải quyết), quên đuôi tính từ (die zu lösende Probleme), và đặt zu sai ở động từ tách (zu nachweisende).",
+  "correct": ["Die von den Forschern untersuchten Proben stammen aus dem Fluss.", "Die ständig steigenden Kosten sind ein Problem.", "Die noch zu lösenden Fragen werden im nächsten Jahr erforscht.", "Das ist ein leicht zu bedienendes Gerät."],
+  "wrong": [
+   {"text": "die zu lösende Probleme", "fix": "die zu lösenden Probleme", "why_vi": "Đuôi tính từ: die + số nhiều → -en."},
+   {"text": "die zu nachweisende Wirkung", "fix": "die nachzuweisende Wirkung", "why_vi": "Động từ tách: zu chen giữa."},
+   {"text": "die gelösten Probleme (= die Probleme, die man noch lösen muss)", "fix": "die zu lösenden Probleme", "why_vi": "Còn phải làm → zu + Partizip I, không phải Partizip II."},
+   {"text": "die untersuchten von den Forschern Proben", "fix": "die von den Forschern untersuchten Proben", "why_vi": "Phần mở rộng đứng TRƯỚC phân từ."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn nhà nghiên cứu về vi nhựa",
+  "lines": [
+   {"speaker": "Moderatorin", "text": "Frau Dr. Lehmann, Sie untersuchen Mikroplastik in Flüssen. Was haben Sie herausgefunden?", "vi": "Thưa tiến sĩ Lehmann, bà nghiên cứu vi nhựa trong sông. Bà đã phát hiện gì?"},
+   {"speaker": "Dr. Lehmann", "text": "In allen untersuchten Proben haben wir Mikroplastik nachgewiesen, auch an Orten weit weg von Städten.", "vi": "Trong tất cả các mẫu được xét nghiệm, chúng tôi đều phát hiện vi nhựa, kể cả ở nơi xa thành phố."},
+   {"speaker": "Moderatorin", "text": "Ist das gefährlich für Menschen?", "vi": "Điều đó có nguy hiểm cho con người không?"},
+   {"speaker": "Dr. Lehmann", "text": "Die Wirkung auf die Gesundheit ist noch nicht ausreichend erforscht. Das ist eine der wichtigsten noch zu klärenden Fragen.", "vi": "Tác động lên sức khỏe chưa được nghiên cứu đủ. Đó là một trong những câu hỏi quan trọng nhất còn phải làm rõ."},
+   {"speaker": "Dr. Lehmann", "text": "Unsere Ergebnisse sind allerdings nicht repräsentativ für ganz Europa. Dafür brauchen wir mehr Messungen in Zusammenarbeit mit anderen Ländern.", "vi": "Tuy nhiên kết quả của chúng tôi không đại diện cho cả châu Âu. Để có điều đó cần thêm phép đo, hợp tác với các nước khác."}
+  ],
+  "questions": [
+   {"q_vi": "Wo wurde Mikroplastik nachgewiesen?", "options": ["in allen untersuchten Proben", "nur in Städten", "in keiner Probe"], "answer": 0},
+   {"q_vi": "Was ist noch nicht ausreichend erforscht?", "options": ["die Wirkung auf die Gesundheit", "die Zahl der Flüsse", "die Kosten der Studie"], "answer": 0},
+   {"q_vi": "Warum braucht man mehr Messungen?", "options": ["Die Ergebnisse sind nicht repräsentativ für Europa.", "Die Messungen waren falsch.", "Die Proben sind verloren."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Tóm tắt một nghiên cứu (văn bản ví dụ)",
+  "text": "Hinweis: Die Studie in diesem Text ist ausgedacht und dient nur zur Übung.\nIn einer an drei Universitäten durchgeführten Studie wurde untersucht, ob Musik beim Vokabellernen hilft. Die Hypothese der Forscher lautete, dass ruhige Musik die Konzentration fördert. Die zufällig in zwei Gruppen eingeteilten Teilnehmer lernten jeweils zwanzig neue Wörter, eine Gruppe mit, die andere ohne Musik. Die nach einer Woche wiederholten Tests zeigten jedoch keinen nennenswerten Unterschied. Die Hypothese konnte damit nicht belegt werden. Die Autoren betonen allerdings, dass die Zahl der Teilnehmer gering gewesen sei. Die eigentlich zu beantwortende Frage, welche Art von Musik welche Wirkung habe, bleibe daher offen.",
+  "vi": "Lưu ý: nghiên cứu trong bài là tự đặt để luyện tập.\nTrong một nghiên cứu thực hiện ở ba trường đại học, người ta tìm hiểu xem âm nhạc có giúp học từ vựng không. Giả thuyết của các nhà nghiên cứu là nhạc nhẹ giúp tập trung. Những người tham gia, được chia ngẫu nhiên thành hai nhóm, mỗi người học hai mươi từ mới, một nhóm có nhạc, nhóm kia không. Nhưng các bài kiểm tra làm lại sau một tuần không cho thấy khác biệt đáng kể. Vì vậy giả thuyết không được chứng minh. Tuy nhiên các tác giả nhấn mạnh rằng số người tham gia ít. Do đó câu hỏi thực sự cần trả lời – loại nhạc nào có tác dụng gì – vẫn còn bỏ ngỏ.",
+  "questions": [
+   {"q_vi": "Was war die Hypothese?", "options": ["Ruhige Musik fördert die Konzentration.", "Musik stört beim Lernen.", "Laute Musik hilft am meisten."], "answer": 0},
+   {"q_vi": "Was zeigten die Tests nach einer Woche?", "options": ["keinen nennenswerten Unterschied", "einen großen Unterschied", "bessere Ergebnisse ohne Musik"], "answer": 0},
+   {"q_vi": "Was bedeutet \"die eigentlich zu beantwortende Frage\"?", "options": ["die Frage, die eigentlich beantwortet werden muss", "die Frage, die schon beantwortet wurde", "die Frage, die niemand beantworten kann"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Die von den Forschern untersuchten Proben stammen aus dem Fluss.", "vi": "Các mẫu do nhà nghiên cứu xét nghiệm lấy từ con sông."},
+  {"text": "Das ist eine der wichtigsten noch zu klärenden Fragen.", "vi": "Đó là một trong những câu hỏi quan trọng nhất còn phải làm rõ."},
+  {"text": "Die Hypothese konnte nicht belegt werden.", "vi": "Giả thuyết không được chứng minh."},
+  {"text": "Die Umfrage ist nicht repräsentativ.", "vi": "Cuộc khảo sát không mang tính đại diện."},
+  {"text": "Die alte Theorie wurde widerlegt.", "vi": "Lý thuyết cũ đã bị bác bỏ."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Die Hypothese wurde widerlegt.", "vi": "Giả thuyết đã bị bác bỏ."},
+   {"answer": "Das Experiment wurde wiederholt.", "vi": "Thí nghiệm được lặp lại."},
+   {"answer": "Die Studie ist nicht repräsentativ.", "vi": "Nghiên cứu không mang tính đại diện."},
+   {"answer": "Das ist ein leicht zu bedienendes Gerät.", "vi": "Đây là thiết bị dễ sử dụng."},
+   {"answer": "Viele Studien belegen das.", "vi": "Nhiều nghiên cứu chứng minh điều đó."}
+  ],
+  "gap": [
+   {"text": "die Probleme, die noch gelöst werden müssen = die noch zu ___ Probleme", "vi": "những vấn đề còn phải giải quyết", "options": ["lösenden", "gelösten", "lösende"], "answer": "lösenden", "hint_vi": "phải làm → zu + Partizip I + đuôi -en"},
+   {"text": "die Studie, die 2020 veröffentlicht wurde = die 2020 ___ Studie", "vi": "nghiên cứu được công bố năm 2020", "options": ["veröffentlichte", "veröffentlichende", "zu veröffentlichende"], "answer": "veröffentlichte", "hint_vi": "đã xong, bị động → Partizip II"},
+   {"text": "die Kosten, die ständig steigen = die ständig ___ Kosten", "vi": "chi phí liên tục tăng", "options": ["steigenden", "gestiegenen", "zu steigenden"], "answer": "steigenden", "hint_vi": "đang diễn ra → Partizip I"},
+   {"text": "die Wirkung, die nachgewiesen werden muss = die ___ Wirkung", "vi": "tác dụng cần được chứng minh", "options": ["nachzuweisende", "zu nachweisende", "nachgewiesene"], "answer": "nachzuweisende", "hint_vi": "động từ tách: nach-zu-weisende"},
+   {"text": "Die alte Theorie wurde inzwischen ___.", "vi": "Lý thuyết cũ nay đã bị bác bỏ.", "options": ["widerlegt", "belegt", "erforscht"], "answer": "widerlegt", "hint_vi": "bác bỏ → widerlegen"},
+   {"text": "Die Studie entstand in ___ mit drei Universitäten.", "vi": "Nghiên cứu ra đời nhờ hợp tác với ba trường.", "options": ["Zusammenarbeit", "Erkenntnis", "Messung"], "answer": "Zusammenarbeit", "hint_vi": "hợp tác"}
+  ],
+  "dictation": [
+   {"text": "Die Hypothese wurde widerlegt.", "vi": "Giả thuyết bị bác bỏ."},
+   {"text": "Das Experiment war bahnbrechend.", "vi": "Thí nghiệm mang tính đột phá."},
+   {"text": "Die Proben werden untersucht.", "vi": "Các mẫu đang được xét nghiệm."}
+  ],
+  "dialogue": {
+   "title_vi": "Giải thích một biển thông tin ở bảo tàng", "scene_vi": "Khách hỏi mày nghĩa của một câu dài trên bảng giới thiệu ở bảo tàng khoa học.",
+   "turns": [
+    {"speaker": "Besucherin", "text": "Hier steht: \"die bis heute nicht vollständig erforschten Höhlen\". Was heißt das genau?", "vi": "Ở đây viết: \"die bis heute nicht vollständig erforschten Höhlen\". Chính xác là gì?"},
+    {"choose": [
+     {"text": "Das sind die Höhlen, die bis heute nicht vollständig erforscht worden sind.", "ok": true, "why_vi": "Tách đúng: Partizip II → bị động."},
+     {"text": "Das sind die Höhlen, die bis heute nicht vollständig erforschen.", "ok": false, "why_vi": "Partizip II mang nghĩa bị động, không phải chủ động."}
+    ]},
+    {"speaker": "Besucherin", "text": "Und \"die noch zu schützenden Tierarten\"?", "vi": "Còn \"die noch zu schützenden Tierarten\"?"},
+    {"choose": [
+     {"text": "Das sind Tierarten, die noch geschützt werden müssen.", "ok": true, "why_vi": "zu + Partizip I = cần phải được làm."},
+     {"text": "Das sind Tierarten, die schon geschützt worden sind.", "ok": false, "why_vi": "Sai nghĩa: zu + Partizip I là việc CÒN phải làm."}
+    ]},
+    {"speaker": "Besucherin", "text": "Danke! Deutsche Texte sind manchmal wie ein Rätsel.", "vi": "Cảm ơn! Văn tiếng Đức đôi khi như câu đố."},
+    {"choose": [
+     {"text": "Ein Tipp: Suchen Sie zuerst den Artikel und das Nomen, dann wird es leichter.", "ok": true, "why_vi": "Mẹo đọc đúng."},
+     {"text": "Ein Tipp: Lesen Sie einfach das erste Wort, das reicht.", "ok": false, "why_vi": "Mẹo sai."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["die", "zu", "lösende", "Probleme"], "wrong": 2, "fix": "lösenden", "why_vi": "die + số nhiều → -en."},
+   {"words": ["die", "noch", "zu", "bediente", "Maschine"], "wrong": 3, "fix": "bedienende", "why_vi": "zu + Partizip I (bedienend + đuôi -e), không phải Partizip II."},
+   {"words": ["Die", "Hypothese", "konnte", "nicht", "belegt", "worden."], "wrong": 5, "fix": "werden.", "why_vi": "Passiv với Modalverb: belegt werden."},
+   {"words": ["Die", "Umfrage", "ist", "nicht", "bahnbrechend,", "es", "gab", "nur", "zehn", "Teilnehmer."], "wrong": 4, "fix": "repräsentativ,", "why_vi": "Chỉ mười người → không mang tính đại diện."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "die Aufgabe, die noch erledigt werden muss = die noch ___ Aufgabe", "options": ["zu erledigende", "erledigte", "erledigende"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "die Preise, die ständig fallen = die ständig ___ Preise", "options": ["fallenden", "gefallenen", "zu fallenden"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"die bereits widerlegte Theorie\" bedeutet:", "options": ["die Theorie, die bereits widerlegt wurde", "die Theorie, die man noch widerlegen muss", "die Theorie, die andere widerlegt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wähle die richtige Wortstellung:", "options": ["die von der Universität veröffentlichte Studie", "die veröffentlichte von der Universität Studie", "die Studie veröffentlichte von der Universität"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "ein Gerät, das leicht bedient werden kann = ein leicht ___ Gerät", "options": ["zu bedienendes", "bedientes", "zu bedienende"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"widerlegen\" bedeutet:", "options": ["bác bỏ", "chứng minh", "đo"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"repräsentativ\" bedeutet:", "options": ["mang tính đại diện", "đột phá", "đáng tin"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"giả thuyết\"", "answer": ["die Hypothese"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thí nghiệm\"", "answer": ["das Experiment"]},
+  {"type": "listen", "skill": "listening", "audio": "In allen untersuchten Proben haben wir Mikroplastik nachgewiesen.", "q_vi": "Phát hiện vi nhựa ở đâu?", "options": ["trong mọi mẫu được xét nghiệm", "chỉ ở thành phố", "không ở đâu"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Unsere Ergebnisse sind allerdings nicht repräsentativ für ganz Europa.", "q_vi": "Kết quả có đại diện cho cả châu Âu không?", "options": ["không", "có", "chưa biết"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Die nach einer Woche wiederholten Tests zeigten keinen nennenswerten Unterschied.", "q_vi": "Wann wurden die Tests wiederholt?", "options": ["nach einer Woche", "nach einem Jahr"], "answer": 0}
+ ]}
+}

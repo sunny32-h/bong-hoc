@@ -1013,6 +1013,54 @@
    ],
    "ex": "A game is a good way to break the ice.",
    "vi": "phá băng, bắt chuyện"
+  },
+  {
+   "from": "en-c1-u09",
+   "gap": "___ a complaint",
+   "answer": "make",
+   "options": [
+    "make",
+    "do",
+    "take"
+   ],
+   "ex": "I'd like to make a complaint about the noise.",
+   "vi": "khiếu nại"
+  },
+  {
+   "from": "en-c1-u09",
+   "gap": "___ responsibility",
+   "answer": "take",
+   "options": [
+    "take",
+    "make",
+    "do"
+   ],
+   "ex": "The manager took responsibility for the mistake.",
+   "vi": "nhận trách nhiệm"
+  },
+  {
+   "from": "en-c1-u09",
+   "gap": "___ a compromise",
+   "answer": "reach",
+   "options": [
+    "reach",
+    "do",
+    "get to"
+   ],
+   "ex": "After long talks, they finally reached a compromise.",
+   "vi": "đạt được thỏa hiệp"
+  },
+  {
+   "from": "en-c1-u09",
+   "gap": "___ an impact",
+   "answer": "have",
+   "options": [
+    "have",
+    "do",
+    "give"
+   ],
+   "ex": "Tourism has a huge impact on the island.",
+   "vi": "có tác động"
   }
  ]
 }

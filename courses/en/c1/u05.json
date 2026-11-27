@@ -1,0 +1,979 @@
+{
+ "id": "en-c1-u05",
+ "course": "en",
+ "level": "C1",
+ "order": 5,
+ "title": "Culture & heritage",
+ "title_vi": "Văn hóa & di sản",
+ "can_do_vi": [
+  "Tôi miêu tả truyền thống, nghi lễ và di tích bằng tiếng Anh sinh động, chính xác.",
+  "Tôi dùng đảo trật tự và đảo ngữ để nhấn mạnh (Such was…, So … was … that, Not until…, Beautiful though it is…).",
+  "Tôi thuyết minh cuốn hút người nghe."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u05-v01",
+   "lemma": "craftsmanship",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tay nghề thủ công",
+   "examples": [
+    {
+     "en": "Such was the craftsmanship that the carvings look almost alive.",
+     "vi": "Tay nghề tinh xảo đến mức những hình chạm trông gần như sống động."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkræftsmənʃɪp/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v02",
+   "lemma": "artifact",
+   "pos": "noun",
+   "article": "an",
+   "plural": "artifacts",
+   "plural_sound": "s",
+   "meaning_vi": "hiện vật",
+   "examples": [
+    {
+     "en": "The museum displays artifacts found during the excavation.",
+     "vi": "Bảo tàng trưng bày hiện vật tìm thấy khi khai quật."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑrtɪfækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v03",
+   "lemma": "inscription",
+   "pos": "noun",
+   "article": "an",
+   "plural": "inscriptions",
+   "plural_sound": "z",
+   "meaning_vi": "văn khắc, bia khắc",
+   "examples": [
+    {
+     "en": "The inscription on the stone is written in Chinese characters.",
+     "vi": "Văn khắc trên đá được viết bằng chữ Hán."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈskrɪpʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v04",
+   "lemma": "ritual",
+   "pos": "noun",
+   "article": "a",
+   "plural": "rituals",
+   "plural_sound": "z",
+   "meaning_vi": "nghi lễ",
+   "examples": [
+    {
+     "en": "The ritual has been performed in the village for generations.",
+     "vi": "Nghi lễ được làng thực hiện qua nhiều thế hệ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈrɪtʃuəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v05",
+   "lemma": "ancestor",
+   "pos": "noun",
+   "article": "an",
+   "plural": "ancestors",
+   "plural_sound": "z",
+   "meaning_vi": "tổ tiên",
+   "examples": [
+    {
+     "en": "Many families keep an altar to honor their ancestors.",
+     "vi": "Nhiều gia đình có bàn thờ để tưởng nhớ tổ tiên."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈænsɛstɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v06",
+   "lemma": "legacy",
+   "pos": "noun",
+   "article": "a",
+   "plural": "legacies",
+   "plural_sound": "z",
+   "meaning_vi": "di sản để lại",
+   "examples": [
+    {
+     "en": "The old town is the legacy of centuries of trade.",
+     "vi": "Phố cổ là di sản của nhiều thế kỷ buôn bán."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlɛɡəsi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v07",
+   "lemma": "shrine",
+   "pos": "noun",
+   "article": "a",
+   "plural": "shrines",
+   "plural_sound": "z",
+   "meaning_vi": "điện thờ, miếu",
+   "examples": [
+    {
+     "en": "There is a small shrine at the entrance of the village.",
+     "vi": "Có một ngôi miếu nhỏ ở đầu làng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃraɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v08",
+   "lemma": "relic",
+   "pos": "noun",
+   "article": "a",
+   "plural": "relics",
+   "plural_sound": "s",
+   "meaning_vi": "di vật, cổ vật",
+   "examples": [
+    {
+     "en": "The temple is said to hold an ancient relic.",
+     "vi": "Người ta nói ngôi đền lưu giữ một cổ vật."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈrɛlɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v09",
+   "lemma": "procession",
+   "pos": "noun",
+   "article": "a",
+   "plural": "processions",
+   "plural_sound": "z",
+   "meaning_vi": "đám rước",
+   "examples": [
+    {
+     "en": "The festival begins with a colorful procession.",
+     "vi": "Lễ hội mở đầu bằng một đám rước rực rỡ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prəˈsɛʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v10",
+   "lemma": "revive",
+   "pos": "verb",
+   "s3": "revives",
+   "past": "revived",
+   "meaning_vi": "khôi phục, hồi sinh",
+   "examples": [
+    {
+     "en": "Young artists are reviving the old craft.",
+     "vi": "Nghệ nhân trẻ đang hồi sinh nghề cũ."
+    }
+   ],
+   "forms": [
+    "reviving"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈvaɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v11",
+   "lemma": "commemorate",
+   "pos": "verb",
+   "s3": "commemorates",
+   "past": "commemorated",
+   "meaning_vi": "tưởng niệm",
+   "examples": [
+    {
+     "en": "The festival commemorates a local hero.",
+     "vi": "Lễ hội tưởng niệm một vị anh hùng địa phương."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəˈmɛməˌreɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v12",
+   "lemma": "flourish",
+   "pos": "verb",
+   "s3": "flourishes",
+   "past": "flourished",
+   "meaning_vi": "phát triển rực rỡ",
+   "examples": [
+    {
+     "en": "Trade flourished in the port for centuries.",
+     "vi": "Thương mại ở cảng phát triển rực rỡ suốt nhiều thế kỷ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈflʌrɪʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v13",
+   "lemma": "ornate",
+   "pos": "adj",
+   "meaning_vi": "trang trí cầu kỳ",
+   "examples": [
+    {
+     "en": "The roof is decorated with ornate dragons.",
+     "vi": "Mái nhà được trang trí hình rồng cầu kỳ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɔrˈneɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v14",
+   "lemma": "intricate",
+   "pos": "adj",
+   "meaning_vi": "tinh xảo, phức tạp",
+   "examples": [
+    {
+     "en": "So intricate are the patterns that each one takes weeks to finish.",
+     "vi": "Hoa văn tinh xảo đến mức mỗi cái mất hàng tuần mới xong."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɪntrɪkət/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v15",
+   "lemma": "authentic",
+   "pos": "adj",
+   "meaning_vi": "đích thực, nguyên bản",
+   "examples": [
+    {
+     "en": "Visitors want an authentic experience, not a show.",
+     "vi": "Khách muốn trải nghiệm đích thực, không phải màn trình diễn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɔˈθɛntɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u05-v16",
+   "lemma": "elegant",
+   "pos": "adj",
+   "meaning_vi": "thanh lịch, trang nhã",
+   "examples": [
+    {
+     "en": "The old houses have an elegant simplicity.",
+     "vi": "Những ngôi nhà cổ có vẻ giản dị trang nhã."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɛləɡənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can describe traditions, rituals and historic sites in vivid, precise English.",
+  "I can use fronting and inversion for emphasis (Such was…, So … was … that, Not until…, Beautiful though it is…).",
+  "I can give a guided commentary that holds the listener's attention."
+ ],
+ "grammar": {
+  "id": "en-g-fronting-emphasis",
+  "title": "Fronting and inversion for emphasis",
+  "title_vi": "Đảo trật tự và đảo ngữ để nhấn mạnh",
+  "explain": [
+   "Moving words to the front of a sentence adds emphasis and drama, especially in descriptive writing and commentary.",
+   "Such + be + noun phrase + that: Such was the crowd that we couldn't move. (= The crowd was so big that …)",
+   "So + adjective/adverb + auxiliary + subject + that: So intricate are the carvings that each one takes months. So quickly did the news spread that …",
+   "Not until / Only after / Only by + auxiliary + subject: Not until the 1990s did the town become popular. Only by walking can you really see the old quarter.",
+   "Adjective + though/as + subject + verb (= although): Beautiful though the temple is, it is rarely visited. Tired as we were, we kept walking.",
+   "Fronting an object or complement (no inversion): This temple, few tourists know about. Particularly impressive is the main hall (subject and verb invert after a fronted complement)."
+  ],
+  "explain_vi": [
+   "Đưa từ lên đầu câu tạo nhấn mạnh và kịch tính, nhất là trong văn miêu tả và thuyết minh.",
+   "Such + be + cụm danh từ + that: Such was the crowd that we couldn't move (đông đến mức không nhúc nhích được).",
+   "So + tính từ/trạng từ + trợ động từ + chủ ngữ + that: So intricate are the carvings that each one takes months (hình chạm tinh xảo đến mức mỗi cái mất hàng tháng).",
+   "Not until / Only after / Only by + trợ động từ + chủ ngữ: Not until the 1990s did the town become popular (mãi đến thập niên 1990 thị trấn mới nổi tiếng). Only by walking can you really see the old quarter.",
+   "Tính từ + though/as + chủ ngữ + động từ (= mặc dù): Beautiful though the temple is, it is rarely visited. Tired as we were, we kept walking.",
+   "Đưa tân ngữ/bổ ngữ lên đầu: This temple, few tourists know about (không đảo). Particularly impressive is the main hall (đảo chủ – vị sau bổ ngữ)."
+  ],
+  "table": {
+   "head": [
+    "neutral",
+    "emphatic"
+   ],
+   "rows": [
+    [
+     "The crowd was so big that we couldn't move.",
+     "Such was the crowd that we couldn't move."
+    ],
+    [
+     "The patterns are so intricate that …",
+     "So intricate are the patterns that …"
+    ],
+    [
+     "The town became popular only in the 1990s.",
+     "Not until the 1990s did the town become popular."
+    ],
+    [
+     "Although the temple is beautiful, …",
+     "Beautiful though the temple is, …"
+    ],
+    [
+     "The main hall is particularly impressive.",
+     "Particularly impressive is the main hall."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nhấn mạnh bằng \"đến mức\", \"mãi đến … mới\", \"dù … đến đâu\". Tiếng Anh dùng đảo ngữ. Lỗi hay gặp: \"So intricate the patterns are that\" (thiếu đảo), \"Not until the 1990s the town became\" (thiếu did), \"Such was crowded that\" (Such + be + DANH TỪ), và \"Although beautiful though\" (lặp liên từ).",
+  "correct": [
+   "Such was the beauty of the bay that we fell silent.",
+   "So ornate is the roof that visitors stop to take photos.",
+   "Not until the guide explained the inscription did we understand its meaning.",
+   "Small though the shrine is, it is very important to the villagers."
+  ],
+  "wrong": [
+   {
+    "text": "So intricate the carvings are that each takes months.",
+    "fix": "So intricate are the carvings that each takes months.",
+    "why_vi": "So + tính từ + động từ + chủ ngữ."
+   },
+   {
+    "text": "Not until 1999 the town became famous.",
+    "fix": "Not until 1999 did the town become famous.",
+    "why_vi": "Not until … + did + chủ ngữ + nguyên mẫu."
+   },
+   {
+    "text": "Such was crowded that we left.",
+    "fix": "Such was the crowd that we left.",
+    "why_vi": "Such + be + cụm danh từ."
+   },
+   {
+    "text": "Although small though the shrine is, …",
+    "fix": "Small though the shrine is, …",
+    "why_vi": "Không dùng cả although lẫn though."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết minh ở một làng nghề (ví dụ)",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Welcome to the village. Small though it is, it has been famous for its silk for generations.",
+    "vi": "Chào mừng đến làng. Dù nhỏ, làng nổi tiếng về lụa qua nhiều thế hệ."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Such is the craftsmanship here that a single scarf can take a week to weave.",
+    "vi": "Tay nghề ở đây tinh xảo đến mức một chiếc khăn có thể mất một tuần để dệt."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Is the craft still popular with young people?",
+    "vi": "Nghề này còn được người trẻ ưa chuộng không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "For a while it almost disappeared. Only in recent years have young designers started to revive it.",
+    "vi": "Có thời gian nó gần như biến mất. Chỉ vài năm gần đây các nhà thiết kế trẻ mới bắt đầu hồi sinh nó."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Particularly interesting is the shrine at the end of the street, where the villagers commemorate the founder of the craft.",
+    "vi": "Đặc biệt thú vị là ngôi miếu cuối phố, nơi dân làng tưởng niệm ông tổ nghề."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is the village famous for?",
+    "options": [
+     "silk",
+     "pottery",
+     "lanterns"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How long can a single scarf take?",
+    "options": [
+     "a week",
+     "a day",
+     "a month"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who is commemorated at the shrine?",
+    "options": [
+     "the founder of the craft",
+     "a king",
+     "a famous designer"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Văn du ký: Một đêm ở phố cổ",
+  "text": "A night in the old quarter\nNot until the sun had set did the old quarter truly come alive. Lanterns appeared in every doorway, and such was the crowd along the river that we could only move at a snail's pace. Crowded though the streets were, there was something timeless about the scene: an old woman selling incense outside a shrine, children releasing paper lanterns onto the water, the smell of grilled corn drifting from a side street. So intricate were the wooden carvings above the shop fronts that I kept stopping to look up. Only later did I learn that many of these houses had been carefully restored, a legacy of the port's long history of trade. Authentic or not, the experience was unforgettable.",
+  "vi": "Một đêm ở phố cổ\nMãi đến khi mặt trời lặn, phố cổ mới thật sự bừng tỉnh. Đèn lồng xuất hiện ở mọi cửa nhà, và đám đông bên sông đông đến mức chúng tôi chỉ nhích từng bước. Dù phố đông nghẹt, cảnh tượng có gì đó vượt thời gian: một bà cụ bán nhang trước ngôi miếu, lũ trẻ thả đèn giấy xuống nước, mùi ngô nướng lan từ con hẻm. Những hình chạm gỗ trên mặt tiền cửa hiệu tinh xảo đến mức tôi cứ dừng lại ngước nhìn. Mãi sau tôi mới biết nhiều ngôi nhà đã được trùng tu cẩn thận, di sản của lịch sử buôn bán lâu đời của thương cảng. Dù nguyên bản hay không, trải nghiệm ấy thật khó quên.",
+  "questions": [
+   {
+    "q_vi": "When did the old quarter come alive?",
+    "options": [
+     "after the sun had set",
+     "early in the morning",
+     "at noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why did the writer keep stopping?",
+    "options": [
+     "to look at the intricate carvings",
+     "to buy incense",
+     "because he was tired"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did the writer learn later?",
+    "options": [
+     "Many houses had been restored.",
+     "The lanterns were electric.",
+     "The shrine was new."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Such was the beauty of the bay that we fell silent.",
+    "vi": "Vịnh đẹp đến mức chúng tôi lặng người."
+   },
+   {
+    "text": "So ornate is the roof that visitors stop to take photos.",
+    "vi": "Mái nhà cầu kỳ đến mức khách dừng lại chụp ảnh."
+   },
+   {
+    "text": "Not until the guide explained it did we understand.",
+    "vi": "Mãi đến khi hướng dẫn viên giải thích chúng tôi mới hiểu."
+   },
+   {
+    "text": "Small though the shrine is, it is very important.",
+    "vi": "Ngôi miếu tuy nhỏ nhưng rất quan trọng."
+   },
+   {
+    "text": "Particularly impressive is the main hall.",
+    "vi": "Đặc biệt ấn tượng là chính điện."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Such was the noise that we left.",
+    "vi": "Ồn đến mức chúng tôi bỏ đi."
+   },
+   {
+    "answer": "Tired as we were, we kept walking.",
+    "vi": "Dù mệt, chúng tôi vẫn đi tiếp."
+   },
+   {
+    "answer": "The festival commemorates a hero.",
+    "vi": "Lễ hội tưởng niệm một vị anh hùng."
+   },
+   {
+    "answer": "Young artists revive the craft.",
+    "vi": "Nghệ nhân trẻ hồi sinh nghề."
+   },
+   {
+    "answer": "Trade flourished for centuries.",
+    "vi": "Buôn bán phát triển rực rỡ nhiều thế kỷ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ was the heat that nobody wanted to walk.",
+    "vi": "Trời nóng đến mức không ai muốn đi bộ.",
+    "options": [
+     "Such",
+     "So",
+     "Only"
+    ],
+    "answer": "Such",
+    "hint_vi": "Such + be + danh từ"
+   },
+   {
+    "text": "So beautiful ___ the view that we stayed for hours.",
+    "vi": "Cảnh đẹp đến mức chúng tôi ở lại hàng giờ.",
+    "options": [
+     "was",
+     "it was",
+     "were it"
+    ],
+    "answer": "was",
+    "hint_vi": "So + tính từ + động từ + chủ ngữ"
+   },
+   {
+    "text": "Not until we arrived ___ we realize how big it was.",
+    "vi": "Mãi đến khi tới nơi chúng tôi mới thấy nó lớn thế nào.",
+    "options": [
+     "did",
+     "we",
+     "had"
+    ],
+    "answer": "did",
+    "hint_vi": "Not until … did + chủ ngữ"
+   },
+   {
+    "text": "Small ___ the village is, it has three temples.",
+    "vi": "Làng tuy nhỏ nhưng có ba ngôi đền.",
+    "options": [
+     "though",
+     "although",
+     "despite"
+    ],
+    "answer": "though",
+    "hint_vi": "tính từ + though + chủ ngữ + động từ"
+   },
+   {
+    "text": "The roof is decorated with ___ dragons.",
+    "vi": "Mái nhà trang trí rồng cầu kỳ.",
+    "options": [
+     "ornate",
+     "timeless",
+     "authentic"
+    ],
+    "answer": "ornate",
+    "hint_vi": "cầu kỳ → ornate"
+   },
+   {
+    "text": "Many families honor their ___ at Tet.",
+    "vi": "Nhiều gia đình tưởng nhớ tổ tiên dịp Tết.",
+    "options": [
+     "ancestors",
+     "artifacts",
+     "relics"
+    ],
+    "answer": "ancestors",
+    "hint_vi": "tổ tiên"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Such was the crowd that we waited.",
+    "vi": "Đông đến mức chúng tôi phải chờ."
+   },
+   {
+    "text": "The patterns are intricate.",
+    "vi": "Hoa văn tinh xảo."
+   },
+   {
+    "text": "Its beauty is timeless.",
+    "vi": "Vẻ đẹp của nó vượt thời gian."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Tập câu mở đầu thuyết minh",
+   "scene_vi": "Chị Moss (huấn luyện viên hướng dẫn viên) giúp mày làm câu thuyết minh hấp dẫn hơn.",
+   "turns": [
+    {
+     "speaker": "Ms. Moss",
+     "text": "You said: \"The temple is very old, and the carvings are very detailed.\" Make it more dramatic.",
+     "vi": "Em nói: \"Ngôi đền rất cổ và hình chạm rất chi tiết.\" Làm nó kịch tính hơn."
+    },
+    {
+     "choose": [
+      {
+       "text": "So intricate are the carvings that each one took months to complete.",
+       "ok": true,
+       "why_vi": "So + tính từ + are + chủ ngữ + that."
+      },
+      {
+       "text": "So intricate the carvings are that each took months.",
+       "ok": false,
+       "why_vi": "Thiếu đảo ngữ: are the carvings."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Moss",
+     "text": "Good. Now: \"People only understood the inscription after it was translated.\"",
+     "vi": "Tốt. Giờ câu: \"Người ta chỉ hiểu văn khắc sau khi nó được dịch.\""
+    },
+    {
+     "choose": [
+      {
+       "text": "Only after it was translated did people understand the inscription.",
+       "ok": true,
+       "why_vi": "Only after … did + chủ ngữ."
+      },
+      {
+       "text": "Only after it was translated people understood the inscription.",
+       "ok": false,
+       "why_vi": "Thiếu đảo ngữ: did people understand."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Moss",
+     "text": "And one with \"though\"?",
+     "vi": "Một câu với \"though\" nữa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Modest though the shrine looks, it is the heart of the village.",
+       "ok": true,
+       "why_vi": "tính từ + though + chủ ngữ + động từ."
+      },
+      {
+       "text": "Though modest the shrine looks, it is the heart.",
+       "ok": false,
+       "why_vi": "Sai trật tự: Modest though the shrine looks."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Not",
+     "until",
+     "1999",
+     "did",
+     "the",
+     "town",
+     "became",
+     "famous."
+    ],
+    "wrong": 5,
+    "fix": "become",
+    "why_vi": "Sau did là nguyên mẫu: become."
+   },
+   {
+    "words": [
+     "Such",
+     "were",
+     "the",
+     "crowd",
+     "that",
+     "we",
+     "left."
+    ],
+    "wrong": 1,
+    "fix": "was",
+    "why_vi": "Such + be chia theo the crowd (số ít): was."
+   },
+   {
+    "words": [
+     "Although",
+     "small",
+     "though",
+     "it",
+     "is,",
+     "…"
+    ],
+    "wrong": 0,
+    "fix": "–",
+    "why_vi": "Bỏ Although (gõ –)."
+   },
+   {
+    "words": [
+     "The",
+     "festival",
+     "revives",
+     "a",
+     "local",
+     "hero."
+    ],
+    "wrong": 2,
+    "fix": "commemorates",
+    "why_vi": "Tưởng niệm anh hùng → commemorate."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "artifact",
+    "answer": "an",
+    "why_vi": "/ɑ/ là nguyên âm"
+   },
+   {
+    "word": "ancient ritual",
+    "answer": "an",
+    "why_vi": "/eɪ/ là nguyên âm"
+   },
+   {
+    "word": "ornate roof",
+    "answer": "an",
+    "why_vi": "/ɔ/ là nguyên âm"
+   },
+   {
+    "word": "historic shrine",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   },
+   {
+    "word": "unique legacy",
+    "answer": "a",
+    "why_vi": "unique đọc /j/"
+   },
+   {
+    "word": "intricate inscription",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ was the storm that all flights were cancelled.",
+    "options": [
+     "Such",
+     "So",
+     "Very"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "So crowded ___ that we couldn't find a seat.",
+    "options": [
+     "was the restaurant",
+     "the restaurant was",
+     "the restaurant"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Not until midnight ___ home.",
+    "options": [
+     "did we get",
+     "we got",
+     "we did get"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "Tired as she was, she finished the tour.",
+     "As tired she was, she finished the tour.",
+     "Tired she was as, she finished the tour."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Only by booking early ___ a good price.",
+    "options": [
+     "can you get",
+     "you can get",
+     "you get"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"commemorate\" nghĩa là gì?",
+    "options": [
+     "tưởng niệm",
+     "hồi sinh",
+     "phát triển"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"intricate\" nghĩa là gì?",
+    "options": [
+     "tinh xảo",
+     "giản dị",
+     "vượt thời gian"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"đám rước\"",
+    "answer": [
+     "procession",
+     "a procession"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"tổ tiên\" (số ít)",
+    "answer": [
+     "ancestor",
+     "an ancestor"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Such is the craftsmanship here that a single scarf can take a week to weave.",
+    "q_vi": "Một chiếc khăn mất bao lâu?",
+    "options": [
+     "một tuần",
+     "một ngày",
+     "một tháng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Only in recent years have young designers started to revive it.",
+    "q_vi": "Ai đang hồi sinh nghề?",
+    "options": [
+     "các nhà thiết kế trẻ",
+     "chính quyền",
+     "khách du lịch"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Not until the sun had set did the old quarter truly come alive.",
+    "q_vi": "When was the old quarter most lively?",
+    "options": [
+     "after sunset",
+     "in the afternoon"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

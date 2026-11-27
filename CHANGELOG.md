@@ -1,5 +1,14 @@
 # Nhật ký thay đổi
 
+## Cấp C1 — 2026-11-28
+- **Đề cương C1 mới** (`docs/C1_DE_XUAT.md`), vì kế hoạch giai đoạn 0 chỉ ghi "C1 làm sau": 12 unit mỗi khóa, hướng dẫn bằng ngôn ngữ đích, không có "Đi nhanh".
+- **Đức C1, 12 unit:** Konjunktiv I mọi thì và dẫn nguồn (zufolge/laut/nach), Funktionsverbgefüge mang nghĩa bị động, Partizipialattribute mở rộng và zu + Partizip I, zumal / insofern … als / wohingegen / geschweige denn / es sei denn, bị động với modal ở quá khứ và es gilt zu / bleibt abzuwarten, Vorfeld – Ausklammerung – Thema/Rhema, modal phỏng đoán ở quá khứ, giới từ Genitiv trang trọng (zwecks, mangels, hinsichtlich, ungeachtet), als ob / zu … als dass / ohne dass, cấu tạo từ, văn phong hành chính, mạch văn với từ quy chiếu.
+- **Anh C1, 12 unit:** điều kiện nâng cao và đảo ngữ (Had I known, Were it not for, But for), thức giả định, cụm danh từ phức và mệnh đề rút gọn, albeit / notwithstanding / whereby / thereby, động từ tường thuật, đảo nhấn mạnh (Such was…, So … that, Not until…), sắc thái modal (may well, bound to, could hardly), bị động vô nhân xưng trong kinh doanh, tỉnh lược và thay thế, văn phong trang trọng – thân mật, ngôn ngữ miêu tả, diễn đạt lại – tóm tắt – dẫn nguồn.
+- **Thi thử cuối cấp C1:** Đức theo Goethe-Zertifikat C1 (Schreiben: bài diễn đàn ~230 từ + email trang trọng; Sprechen: thuyết trình + thảo luận), Anh theo Cambridge C1 Advanced (bài luận 220–260 từ + đề xuất 220–260 từ; Speaking 4 phần).
+- Huy hiệu Đức C1, Anh C1; thêm câu C1 cho game Vị trí động từ và Ghép collocation.
+- Từ vựng C1 đối chiếu 2 nguồn: 384/384 (toàn bộ A1–C1: 2242/2242). Thay 11 từ chưa đủ nguồn (Weiterbildung → Arbeitsmarkt; variable → factor, quantify → analyze, deforestation → pollution, headline → reporter, timeless → elegant, urbanization → housing, assist → notify, savor → gaze, paraphrase → revise, synthesize → evaluate). Test đuôi -s bắt được và sửa một lỗi do app viết (breakthroughs đọc /z/).
+- Kiểm thử: 94 test qua; quét tự động 370 màn hình C1 không có lỗi JavaScript.
+
 ## Luyện điểm yếu — 2026-11-28
 - **Mục "Luyện điểm yếu" luôn mở** (nút ở trang chủ, theo khóa đang học), đúng danh sách lỗi người Việt trong kế hoạch giai đoạn 0. Bài chỉ dùng từ và ngữ pháp đã học (unit đã qua hoặc đã nắm ở kiểm tra đầu vào); chủ đề chưa đủ nội dung ghi rõ "Mở khi qua …".
   - Đức (11 chủ đề): giống và mạo từ, từ ghép (giống theo từ cuối), Kasus, vị trí động từ, viết hoa danh từ, Sie và du, nguyên âm dài – ngắn, ü/ö/ä, ch (ich-Laut/ach-Laut), r và l, ß hay ss.

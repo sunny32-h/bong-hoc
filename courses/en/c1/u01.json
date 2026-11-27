@@ -1,0 +1,979 @@
+{
+ "id": "en-c1-u01",
+ "course": "en",
+ "level": "C1",
+ "order": 1,
+ "title": "Recommendations",
+ "title_vi": "Khuyến nghị",
+ "can_do_vi": [
+  "Tôi đưa ra khuyến nghị trang trọng và nêu yêu cầu trong báo cáo, email.",
+  "Tôi dùng được thức giả định sau suggest, insist, essential, vital.",
+  "Tôi giải thích rõ quy định và biện pháp an toàn cho một nhóm."
+ ],
+ "vocab": [
+  {
+   "id": "en-c1-u01-v01",
+   "lemma": "insist",
+   "pos": "verb",
+   "s3": "insists",
+   "past": "insisted",
+   "meaning_vi": "khăng khăng, nhất quyết",
+   "examples": [
+    {
+     "en": "The captain insisted that everyone wear a life jacket.",
+     "vi": "Thuyền trưởng nhất quyết yêu cầu mọi người mặc áo phao."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪnˈsɪst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v02",
+   "lemma": "propose",
+   "pos": "verb",
+   "s3": "proposes",
+   "past": "proposed",
+   "meaning_vi": "đề xuất",
+   "examples": [
+    {
+     "en": "I propose that the tour start an hour earlier.",
+     "vi": "Tôi đề xuất tour bắt đầu sớm hơn một tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prəˈpoʊz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v03",
+   "lemma": "urge",
+   "pos": "verb",
+   "s3": "urges",
+   "past": "urged",
+   "meaning_vi": "thúc giục, kêu gọi",
+   "examples": [
+    {
+     "en": "The authorities urged visitors to stay indoors.",
+     "vi": "Nhà chức trách kêu gọi du khách ở trong nhà."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɝdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v04",
+   "lemma": "advocate",
+   "pos": "verb",
+   "s3": "advocates",
+   "past": "advocated",
+   "meaning_vi": "ủng hộ, chủ trương",
+   "examples": [
+    {
+     "en": "Many experts advocate limiting the number of visitors.",
+     "vi": "Nhiều chuyên gia chủ trương giới hạn số khách."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈædvəkət/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v05",
+   "lemma": "adhere",
+   "pos": "verb",
+   "s3": "adheres",
+   "past": "adhered",
+   "meaning_vi": "tuân thủ (adhere to)",
+   "examples": [
+    {
+     "en": "All staff must adhere to the safety guidelines.",
+     "vi": "Mọi nhân viên phải tuân thủ hướng dẫn an toàn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ædˈhɪr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v06",
+   "lemma": "prioritize",
+   "pos": "verb",
+   "s3": "prioritizes",
+   "past": "prioritized",
+   "meaning_vi": "ưu tiên",
+   "examples": [
+    {
+     "en": "We recommend that the hotel prioritize guest safety.",
+     "vi": "Chúng tôi khuyến nghị khách sạn ưu tiên an toàn của khách."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/praɪˈorətaɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v07",
+   "lemma": "mandatory",
+   "pos": "adj",
+   "meaning_vi": "bắt buộc",
+   "examples": [
+    {
+     "en": "Wearing a helmet is mandatory on this tour.",
+     "vi": "Đội mũ bảo hiểm là bắt buộc trong tour này."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmændəˌtɔri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v08",
+   "lemma": "imperative",
+   "pos": "adj",
+   "meaning_vi": "cấp thiết, bắt buộc",
+   "examples": [
+    {
+     "en": "It is imperative that the group leave before dark.",
+     "vi": "Đoàn nhất thiết phải rời đi trước khi trời tối."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɪmˈpɛrətɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v09",
+   "lemma": "compulsory",
+   "pos": "adj",
+   "meaning_vi": "bắt buộc",
+   "examples": [
+    {
+     "en": "Travel insurance is compulsory for this trip.",
+     "vi": "Bảo hiểm du lịch là bắt buộc cho chuyến này."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəmˈpʌlsəri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v10",
+   "lemma": "vital",
+   "pos": "adj",
+   "meaning_vi": "cực kỳ quan trọng",
+   "examples": [
+    {
+     "en": "It is vital that every guest be informed in advance.",
+     "vi": "Điều cực kỳ quan trọng là mọi khách được báo trước."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvaɪtəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v11",
+   "lemma": "guideline",
+   "pos": "noun",
+   "article": "a",
+   "plural": "guidelines",
+   "plural_sound": "z",
+   "meaning_vi": "hướng dẫn, nguyên tắc",
+   "examples": [
+    {
+     "en": "Please follow the guidelines on the website.",
+     "vi": "Xin làm theo hướng dẫn trên trang web."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɡaɪdˌlaɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v12",
+   "lemma": "requirement",
+   "pos": "noun",
+   "article": "a",
+   "plural": "requirements",
+   "plural_sound": "s",
+   "meaning_vi": "yêu cầu, điều kiện",
+   "examples": [
+    {
+     "en": "A valid passport is a basic requirement.",
+     "vi": "Hộ chiếu còn hạn là yêu cầu cơ bản."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈkwaɪrmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v13",
+   "lemma": "precaution",
+   "pos": "noun",
+   "article": "a",
+   "plural": "precautions",
+   "plural_sound": "z",
+   "meaning_vi": "biện pháp phòng ngừa",
+   "examples": [
+    {
+     "en": "As a precaution, the beach has been closed.",
+     "vi": "Để phòng ngừa, bãi biển đã bị đóng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/priːˈkɔʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v14",
+   "lemma": "measure",
+   "pos": "noun",
+   "article": "a",
+   "plural": "measures",
+   "plural_sound": "z",
+   "meaning_vi": "biện pháp",
+   "examples": [
+    {
+     "en": "The city has introduced new measures to reduce traffic.",
+     "vi": "Thành phố đã đưa ra biện pháp mới để giảm giao thông."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmɛʒɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v15",
+   "lemma": "consultant",
+   "pos": "noun",
+   "article": "a",
+   "plural": "consultants",
+   "plural_sound": "s",
+   "meaning_vi": "chuyên gia tư vấn",
+   "examples": [
+    {
+     "en": "The consultant recommended that the company hire more guides.",
+     "vi": "Chuyên gia tư vấn khuyến nghị công ty tuyển thêm hướng dẫn viên."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kənˈsʌltənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c1-u01-v16",
+   "lemma": "regulation",
+   "pos": "noun",
+   "article": "a",
+   "plural": "regulations",
+   "plural_sound": "z",
+   "meaning_vi": "quy định",
+   "examples": [
+    {
+     "en": "New regulations require all boats to carry life jackets.",
+     "vi": "Quy định mới yêu cầu mọi thuyền phải có áo phao."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌrɛɡjʊˈleɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can make formal recommendations and state requirements in reports and emails.",
+  "I can use the subjunctive after verbs and adjectives like suggest, insist, essential and vital.",
+  "I can explain rules and safety precautions clearly to a group."
+ ],
+ "grammar": {
+  "id": "en-g-subjunctive",
+  "title": "The subjunctive",
+  "title_vi": "Thức giả định (subjunctive)",
+  "explain": [
+   "In formal English, after verbs of suggestion and demand (suggest, recommend, propose, insist, demand, request, ask) + that, we use the base form of the verb for every person: I suggest that he book early. (not books)",
+   "The same happens after adjectives of importance: It is essential / vital / important / imperative / necessary that + base form: It is vital that she be on time.",
+   "For negatives, put not before the base form: We recommend that guests not swim after dark.",
+   "The passive uses be + past participle: The committee insisted that the rules be followed.",
+   "In British English, should + base form is also common: I suggest that he should book early. In everyday speech, people often use normal present tense or an infinitive: I suggest booking early.",
+   "Be careful: suggest is not followed by to-infinitive. Not: I suggest you to book."
+  ],
+  "explain_vi": [
+   "Văn trang trọng: sau động từ đề nghị, yêu cầu (suggest, recommend, propose, insist, demand, request, ask) + that, dùng động từ NGUYÊN MẪU cho mọi ngôi: I suggest that he book early (không phải books).",
+   "Tương tự sau tính từ chỉ tầm quan trọng: It is essential / vital / important / imperative / necessary that + nguyên mẫu: It is vital that she be on time.",
+   "Phủ định: đặt not trước nguyên mẫu: We recommend that guests not swim after dark.",
+   "Bị động: be + V3: The committee insisted that the rules be followed.",
+   "Anh–Anh hay dùng should + nguyên mẫu: I suggest that he should book early. Khi nói thường ngày có thể dùng hiện tại thường hoặc V-ing: I suggest booking early.",
+   "Cẩn thận: suggest không đi với to-V. Không nói: I suggest you to book."
+  ],
+  "table": {
+   "head": [
+    "trigger",
+    "subjunctive",
+    "example"
+   ],
+   "rows": [
+    [
+     "suggest / recommend that",
+     "+ base form",
+     "We recommend that he take a taxi."
+    ],
+    [
+     "insist / demand that",
+     "+ base form",
+     "She insisted that the hotel refund her."
+    ],
+    [
+     "It is vital / essential that",
+     "+ base form",
+     "It is essential that everyone be ready."
+    ],
+    [
+     "negative",
+     "not + base form",
+     "We ask that guests not smoke."
+    ],
+    [
+     "passive",
+     "be + past participle",
+     "They demanded that the road be repaired."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không chia động từ nên câu \"tôi đề nghị anh ấy đặt sớm\" rất dễ. Tiếng Anh trang trọng bỏ -s ở ngôi thứ ba: that he book, that she be. Lỗi hay gặp: \"I suggest him to go\" (sai), \"It is vital that she is on time\" (chấp nhận được khi nói nhưng văn trang trọng dùng be), và \"that he doesn't swim\" (đúng: that he not swim).",
+  "correct": [
+   "We recommend that every guest carry a copy of their passport.",
+   "The captain insisted that everyone wear a life jacket.",
+   "It is essential that the group be at the pier by six.",
+   "We ask that visitors not touch the statues."
+  ],
+  "wrong": [
+   {
+    "text": "I suggest you to book early.",
+    "fix": "I suggest that you book early. / I suggest booking early.",
+    "why_vi": "suggest không đi với to-V."
+   },
+   {
+    "text": "It is vital that he is informed. (formal report)",
+    "fix": "It is vital that he be informed.",
+    "why_vi": "Văn trang trọng: be."
+   },
+   {
+    "text": "We recommend that guests don't swim after dark.",
+    "fix": "We recommend that guests not swim after dark.",
+    "why_vi": "Phủ định: not + nguyên mẫu."
+   },
+   {
+    "text": "She insisted that the manager refunds her.",
+    "fix": "She insisted that the manager refund her.",
+    "why_vi": "Thức giả định: nguyên mẫu, không -s."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hướng dẫn an toàn trước chuyến chèo thuyền",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Before we start, a few safety guidelines. It is essential that everyone wear a life jacket at all times.",
+    "vi": "Trước khi bắt đầu, vài hướng dẫn an toàn. Điều thiết yếu là mọi người luôn mặc áo phao."
+   },
+   {
+    "speaker": "Guide",
+    "text": "We also recommend that you not bring your phone unless it's in a waterproof bag.",
+    "vi": "Chúng tôi cũng khuyên quý vị không mang điện thoại trừ khi để trong túi chống nước."
+   },
+   {
+    "speaker": "Guest",
+    "text": "What if someone falls in?",
+    "vi": "Nếu có người rơi xuống nước thì sao?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Stay calm and hold on to the boat. As a precaution, there's a rescue boat following us.",
+    "vi": "Bình tĩnh và bám vào thuyền. Để phòng ngừa, có một thuyền cứu hộ đi theo."
+   },
+   {
+    "speaker": "Guide",
+    "text": "And the regulations require that children under twelve be accompanied by an adult.",
+    "vi": "Và quy định yêu cầu trẻ dưới mười hai tuổi phải có người lớn đi kèm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is essential?",
+    "options": [
+     "Everyone wears a life jacket.",
+     "Everyone brings a phone.",
+     "Everyone can swim."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is there as a precaution?",
+    "options": [
+     "a rescue boat",
+     "a doctor on land",
+     "extra paddles"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do the regulations require for children under twelve?",
+    "options": [
+     "They must be accompanied by an adult.",
+     "They can't come.",
+     "They must sit at the front."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Báo cáo khuyến nghị cho khách sạn (văn bản ví dụ)",
+  "text": "Recommendations following the guest survey (example report)\nFollowing the analysis of this year's guest feedback, the consultant team makes the following recommendations. Firstly, we recommend that the hotel introduce online check-in, as long waiting times were the most frequent complaint. Secondly, it is vital that all reception staff be trained in at least one foreign language other than English. Thirdly, we propose that the breakfast area be redesigned to reduce crowding at peak times. Finally, given the new regulations on fire safety, it is imperative that the evacuation guidelines be displayed in every room. We further suggest that management prioritize these measures in the order listed above, since the first two can be implemented at relatively low cost.",
+  "vi": "Khuyến nghị sau khảo sát khách (báo cáo ví dụ)\nSau khi phân tích phản hồi của khách năm nay, nhóm tư vấn đưa ra các khuyến nghị sau. Thứ nhất, chúng tôi khuyến nghị khách sạn áp dụng nhận phòng trực tuyến, vì thời gian chờ lâu là phàn nàn thường gặp nhất. Thứ hai, điều cực kỳ quan trọng là mọi nhân viên lễ tân được đào tạo ít nhất một ngoại ngữ ngoài tiếng Anh. Thứ ba, chúng tôi đề xuất thiết kế lại khu ăn sáng để giảm đông đúc vào giờ cao điểm. Cuối cùng, theo quy định mới về phòng cháy, nhất thiết phải dán hướng dẫn thoát hiểm ở mọi phòng. Chúng tôi cũng đề nghị ban quản lý ưu tiên các biện pháp theo thứ tự trên, vì hai biện pháp đầu có thể thực hiện với chi phí tương đối thấp.",
+  "questions": [
+   {
+    "q_vi": "What was the most frequent complaint?",
+    "options": [
+     "long waiting times",
+     "noisy rooms",
+     "expensive breakfast"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is imperative because of new regulations?",
+    "options": [
+     "displaying evacuation guidelines in every room",
+     "online check-in",
+     "redesigning the breakfast area"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why should the first two measures come first?",
+    "options": [
+     "They are relatively cheap.",
+     "Guests asked for them most.",
+     "They are required by law."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "We recommend that every guest carry a copy of their passport.",
+    "vi": "Chúng tôi khuyên mọi khách mang bản sao hộ chiếu."
+   },
+   {
+    "text": "It is essential that everyone wear a life jacket.",
+    "vi": "Điều thiết yếu là mọi người mặc áo phao."
+   },
+   {
+    "text": "We ask that visitors not touch the statues.",
+    "vi": "Chúng tôi đề nghị khách không chạm vào tượng."
+   },
+   {
+    "text": "As a precaution, the beach has been closed.",
+    "vi": "Để phòng ngừa, bãi biển đã bị đóng."
+   },
+   {
+    "text": "Wearing a helmet is mandatory.",
+    "vi": "Đội mũ bảo hiểm là bắt buộc."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I suggest that he book early.",
+    "vi": "Tôi đề nghị anh ấy đặt sớm."
+   },
+   {
+    "answer": "It is vital that she be on time.",
+    "vi": "Điều cực kỳ quan trọng là cô ấy đến đúng giờ."
+   },
+   {
+    "answer": "Insurance is compulsory.",
+    "vi": "Bảo hiểm là bắt buộc."
+   },
+   {
+    "answer": "Please follow the guidelines.",
+    "vi": "Xin làm theo hướng dẫn."
+   },
+   {
+    "answer": "All staff must adhere to the rules.",
+    "vi": "Mọi nhân viên phải tuân thủ quy định."
+   }
+  ],
+  "gap": [
+   {
+    "text": "The doctor recommended that he ___ more water.",
+    "vi": "Bác sĩ khuyên anh ấy uống nhiều nước hơn.",
+    "options": [
+     "drink",
+     "drinks",
+     "to drink"
+    ],
+    "answer": "drink",
+    "hint_vi": "recommend that + nguyên mẫu"
+   },
+   {
+    "text": "It is essential that every guest ___ informed.",
+    "vi": "Điều thiết yếu là mọi khách được thông báo.",
+    "options": [
+     "be",
+     "is",
+     "being"
+    ],
+    "answer": "be",
+    "hint_vi": "It is essential that + be"
+   },
+   {
+    "text": "We ask that visitors ___ smoke inside.",
+    "vi": "Chúng tôi đề nghị khách không hút thuốc bên trong.",
+    "options": [
+     "not",
+     "don't",
+     "doesn't"
+    ],
+    "answer": "not",
+    "hint_vi": "phủ định: not + nguyên mẫu"
+   },
+   {
+    "text": "She insisted that the hotel ___ her money.",
+    "vi": "Cô ấy nhất quyết đòi khách sạn hoàn tiền.",
+    "options": [
+     "refund",
+     "refunds",
+     "to refund"
+    ],
+    "answer": "refund",
+    "hint_vi": "insist that + nguyên mẫu"
+   },
+   {
+    "text": "All staff must ___ to the safety rules.",
+    "vi": "Mọi nhân viên phải tuân thủ quy định an toàn.",
+    "options": [
+     "adhere",
+     "insist",
+     "urge"
+    ],
+    "answer": "adhere",
+    "hint_vi": "tuân thủ → adhere to"
+   },
+   {
+    "text": "I suggest ___ a taxi.",
+    "vi": "Tôi đề nghị đi taxi.",
+    "options": [
+     "taking",
+     "to take",
+     "take to"
+    ],
+    "answer": "taking",
+    "hint_vi": "suggest + V-ing (không dùng to-V)"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "It is vital that she be on time.",
+    "vi": "Điều cực kỳ quan trọng là cô ấy đến đúng giờ."
+   },
+   {
+    "text": "Insurance is mandatory.",
+    "vi": "Bảo hiểm là bắt buộc."
+   },
+   {
+    "text": "I suggest that he wait.",
+    "vi": "Tôi đề nghị anh ấy chờ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Họp an toàn với đối tác tour mạo hiểm",
+   "scene_vi": "Ông Grant (đối tác Úc) muốn tổ chức tour leo núi; mày nêu yêu cầu an toàn.",
+   "turns": [
+    {
+     "speaker": "Mr. Grant",
+     "text": "What are the main safety requirements for the trek?",
+     "vi": "Yêu cầu an toàn chính cho chặng trek là gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It is essential that every participant have travel insurance and good hiking boots.",
+       "ok": true,
+       "why_vi": "It is essential that + nguyên mẫu (have)."
+      },
+      {
+       "text": "It is essential that every participant has to have insurance.",
+       "ok": false,
+       "why_vi": "Lặp has to và sai thức giả định."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Grant",
+     "text": "Some guests want to go off the path to take photos.",
+     "vi": "Một số khách muốn đi ra khỏi đường mòn để chụp ảnh."
+    },
+    {
+     "choose": [
+      {
+       "text": "We strongly recommend that guests not leave the marked path.",
+       "ok": true,
+       "why_vi": "Phủ định: not + nguyên mẫu."
+      },
+      {
+       "text": "We strongly recommend that guests don't leaving the path.",
+       "ok": false,
+       "why_vi": "Sai dạng: dùng not + nguyên mẫu (that guests not leave)."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Grant",
+     "text": "And if the weather turns bad?",
+     "vi": "Thế nếu thời tiết xấu đi?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Then the guide may insist that the group turn back. Safety always comes first.",
+       "ok": true,
+       "why_vi": "insist that + nguyên mẫu."
+      },
+      {
+       "text": "Then the guide may insist that the group turns back or not.",
+       "ok": false,
+       "why_vi": "Sai thức giả định, câu lủng củng."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "suggest",
+     "you",
+     "to",
+     "book",
+     "early."
+    ],
+    "wrong": 3,
+    "fix": "–",
+    "why_vi": "Bỏ to (gõ –): I suggest you book early."
+   },
+   {
+    "words": [
+     "It",
+     "is",
+     "vital",
+     "that",
+     "she",
+     "is",
+     "informed."
+    ],
+    "wrong": 5,
+    "fix": "be",
+    "why_vi": "Văn trang trọng: be."
+   },
+   {
+    "words": [
+     "She",
+     "insisted",
+     "that",
+     "he",
+     "pays",
+     "the",
+     "bill."
+    ],
+    "wrong": 4,
+    "fix": "pay",
+    "why_vi": "Thức giả định: nguyên mẫu."
+   },
+   {
+    "words": [
+     "We",
+     "ask",
+     "that",
+     "guests",
+     "don't",
+     "smoke."
+    ],
+    "wrong": 4,
+    "fix": "not",
+    "why_vi": "Phủ định: not + nguyên mẫu."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "requirement",
+    "answer": "a",
+    "why_vi": "/r/ là phụ âm"
+   },
+   {
+    "word": "imperative step",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "urgent measure",
+    "answer": "an",
+    "why_vi": "/ɜ/ là nguyên âm"
+   },
+   {
+    "word": "useful guideline",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   },
+   {
+    "word": "extra precaution",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "hotel regulation",
+    "answer": "a",
+    "why_vi": "/h/ đọc rõ"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The manager suggested that she ___ a day off.",
+    "options": [
+     "take",
+     "takes",
+     "to take"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "It is imperative that the documents ___ signed today.",
+    "options": [
+     "be",
+     "are being",
+     "to be"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "We recommend that he not drive at night.",
+     "We recommend that he doesn't drives at night.",
+     "We recommend him to not drive at night."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Choose the correct sentence:",
+    "options": [
+     "I suggest going by train.",
+     "I suggest to go by train.",
+     "I suggest you to go by train."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They demanded that the road ___.",
+    "options": [
+     "be repaired",
+     "is repaired",
+     "repairs"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"mandatory\" nghĩa là gì?",
+    "options": [
+     "bắt buộc",
+     "tùy chọn",
+     "nguy hiểm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"precaution\" nghĩa là gì?",
+    "options": [
+     "biện pháp phòng ngừa",
+     "quy định",
+     "hướng dẫn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"chuyên gia tư vấn\"",
+    "answer": [
+     "consultant",
+     "a consultant"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "It is vital that he ___ (be) on time.",
+    "answer": [
+     "be"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "It is essential that everyone wear a life jacket at all times.",
+    "q_vi": "Điều gì là thiết yếu?",
+    "options": [
+     "mọi người luôn mặc áo phao",
+     "mọi người biết bơi",
+     "mọi người mang điện thoại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "As a precaution, there's a rescue boat following us.",
+    "q_vi": "Có gì để phòng ngừa?",
+    "options": [
+     "thuyền cứu hộ đi theo",
+     "bác sĩ trên bờ",
+     "áo phao dự phòng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "We recommend that the hotel introduce online check-in, as long waiting times were the most frequent complaint.",
+    "q_vi": "Why is online check-in recommended?",
+    "options": [
+     "because of long waiting times",
+     "because it is cheaper"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
