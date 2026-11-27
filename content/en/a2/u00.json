@@ -1,0 +1,155 @@
+{
+ "id": "en-a2-u00", "level": "A2", "order": 0,
+ "title": "Last weekend", "title_vi": "Cuối tuần trước",
+ "can_do_vi": ["Tôi có thể kể ngắn gọn mình đã làm gì cuối tuần trước.", "Tôi chia được quá khứ đơn có quy tắc (-ed) và viết đúng chính tả.", "Tôi đọc đúng đuôi -ed: /t/, /d/, /ɪd/."],
+ "vocab": [
+  {"verb": "clean", "s3": "cleans", "past": "cleaned", "vi": "lau dọn", "ex": "I cleaned my room on Saturday.", "exvi": "Thứ bảy tôi dọn phòng.", "tip": "cleaned đọc /d/: /kliːnd/."},
+  {"verb": "stay", "s3": "stays", "past": "stayed", "vi": "ở lại, lưu trú", "ex": "We stayed at home last Sunday.", "exvi": "Chủ nhật tuần trước chúng tôi ở nhà.", "col": ["stay at home", "stay at a hotel"]},
+  {"verb": "enjoy", "s3": "enjoys", "past": "enjoyed", "vi": "thích, tận hưởng", "ex": "Did you enjoy the party?", "exvi": "Bạn có thích bữa tiệc không?", "tip": "enjoy + danh từ hoặc V-ing: I enjoyed swimming."},
+  {"verb": "invite", "s3": "invites", "past": "invited", "vi": "mời", "ex": "My friend invited me to her birthday party.", "exvi": "Bạn tôi mời tôi đến tiệc sinh nhật.", "tip": "invited đọc /ɪd/ vì gốc tận cùng /t/."},
+  {"verb": "plan", "s3": "plans", "past": "planned", "vi": "lên kế hoạch", "ex": "We planned a trip to Ha Long Bay.", "exvi": "Chúng tôi lên kế hoạch đi vịnh Hạ Long.", "tip": "Gấp đôi phụ âm cuối: plan → planned."},
+  {"verb": "try", "s3": "tries", "past": "tried", "vi": "thử", "ex": "I tried banh xeo for the first time.", "exvi": "Lần đầu tiên tôi ăn thử bánh xèo.", "tip": "phụ âm + y → ied: try → tried."},
+  {"verb": "decide", "s3": "decides", "past": "decided", "vi": "quyết định", "ex": "We decided to stay at home.", "exvi": "Chúng tôi quyết định ở nhà."},
+  {"verb": "arrive", "s3": "arrives", "past": "arrived", "vi": "đến nơi", "ex": "The guests arrived at nine o'clock.", "exvi": "Khách đến lúc chín giờ.", "tip": "arrive at (sân bay, khách sạn), arrive in (thành phố, nước)."},
+  {"verb": "want", "s3": "wants", "past": "wanted", "vi": "muốn", "ex": "She wanted a cup of coffee.", "exvi": "Cô ấy muốn một tách cà phê."},
+  {"verb": "help", "s3": "helps", "past": "helped", "vi": "giúp đỡ", "ex": "I helped my mother in the kitchen.", "exvi": "Tôi giúp mẹ trong bếp.", "tip": "helped đọc /t/: /hɛlpt/."},
+  {"verb": "laugh", "s3": "laughs", "past": "laughed", "vi": "cười (thành tiếng)", "ex": "We laughed a lot at the movie.", "exvi": "Chúng tôi cười rất nhiều khi xem phim.", "tip": "gh đọc /f/: /læf/; laughed đọc /læft/."},
+  {"noun": "party", "art": "a", "pl": "parties", "ps": "z", "vi": "bữa tiệc", "ex": "The party was really fun.", "exvi": "Bữa tiệc rất vui."},
+  {"noun": "concert", "art": "a", "pl": "concerts", "ps": "s", "vi": "buổi hòa nhạc", "ex": "We went to a concert on Friday night.", "exvi": "Tối thứ sáu chúng tôi đi xem hòa nhạc."},
+  {"noun": "beach", "art": "a", "pl": "beaches", "ps": "iz", "vi": "bãi biển", "ex": "We walked on the beach in Da Nang.", "exvi": "Chúng tôi đi dạo trên bãi biển ở Đà Nẵng.", "tip": "beach có âm /iː/ dài; đọc ngắn thành /ɪ/ sẽ thành một từ khác hẳn nghĩa."},
+  {"noun": "trip", "art": "a", "pl": "trips", "ps": "s", "vi": "chuyến đi", "ex": "The trip to Sa Pa was amazing.", "exvi": "Chuyến đi Sa Pa thật tuyệt.", "col": ["take a trip", "day trip"]},
+  {"word": "ago", "pos": "adv", "vi": "cách đây, trước", "ex": "I arrived in Hanoi two days ago.", "exvi": "Tôi đến Hà Nội cách đây hai ngày.", "tip": "ago đứng SAU khoảng thời gian: two days ago, a week ago."}
+ ],
+ "grammar": {
+  "id": "en-g-past-simple-regular",
+  "title_vi": "Quá khứ đơn có quy tắc (-ed) và cách đọc đuôi -ed",
+  "explain_vi": [
+   "Quá khứ đơn dùng cho việc đã xong ở một thời điểm trong quá khứ: yesterday, last weekend, two days ago.",
+   "Câu khẳng định: động từ + -ed, mọi ngôi giống nhau: I/she/they cleaned.",
+   "Chính tả: thêm -d nếu tận cùng e (arrive → arrived); phụ âm + y → -ied (try → tried); một nguyên âm + một phụ âm, có trọng âm → gấp đôi (plan → planned, stop → stopped). Nguyên âm + y giữ nguyên: stay → stayed.",
+   "Phủ định: didn't + nguyên mẫu: I didn't clean my room. Câu hỏi: Did + chủ ngữ + nguyên mẫu: Did you enjoy it? — Yes, I did. / No, I didn't.",
+   "Sau did/didn't KHÔNG thêm -ed nữa: Did you watch…? (không nói Did you watched…?).",
+   "Đọc đuôi -ed: /ɪd/ sau /t/ /d/ (wanted, decided); /t/ sau âm vô thanh /p k f s ʃ tʃ/ (helped, laughed, watched); /d/ sau các âm còn lại (cleaned, stayed, arrived)."
+  ],
+  "table": {
+   "head": ["đuôi đọc", "khi gốc tận cùng bằng", "ví dụ"],
+   "rows": [
+    ["/ɪd/", "/t/, /d/", "wanted, invited, decided"], ["/t/", "/p/, /k/, /f/, /s/, /ʃ/, /tʃ/", "helped, laughed, watched"],
+    ["/d/", "nguyên âm và phụ âm hữu thanh còn lại", "cleaned, stayed, arrived, tried"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"đã\" hoặc \"hôm qua\", động từ không đổi. Tiếng Anh bắt buộc đổi động từ: clean → cleaned. Người Việt hay (1) quên -ed khi nói, (2) đọc thêm âm /ɪd/ cho mọi từ (helped thành \"hel-pết\"). Chỉ đọc /ɪd/ sau /t/ và /d/; còn lại -ed gần như dính vào âm trước.",
+  "correct": ["I cleaned my room yesterday.", "We stayed at a small hotel.", "Did you enjoy the concert?", "She didn't want any dessert."],
+  "wrong": [
+   {"text": "Yesterday I clean my room.", "fix": "Yesterday I cleaned my room.", "why_vi": "Quá khứ → cleaned."},
+   {"text": "Did you enjoyed the party?", "fix": "Did you enjoy the party?", "why_vi": "Sau did dùng nguyên mẫu."},
+   {"text": "We planed a trip.", "fix": "We planned a trip.", "why_vi": "Gấp đôi n: planned."},
+   {"text": "I didn't stayed at home.", "fix": "I didn't stay at home.", "why_vi": "Sau didn't dùng nguyên mẫu."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hai bạn kể chuyện cuối tuần",
+  "lines": [
+   {"speaker": "Mai", "text": "Hi Tom! How was your weekend?", "vi": "Chào Tom! Cuối tuần của bạn thế nào?"},
+   {"speaker": "Tom", "text": "It was great. A friend invited me to a party on Saturday.", "vi": "Tuyệt lắm. Một người bạn mời mình đến tiệc vào thứ bảy."},
+   {"speaker": "Mai", "text": "Nice! Did you enjoy it?", "vi": "Hay quá! Bạn có vui không?"},
+   {"speaker": "Tom", "text": "Yes, we laughed a lot. What about you?", "vi": "Có, bọn mình cười suốt. Còn bạn?"},
+   {"speaker": "Mai", "text": "I stayed at home and cleaned my apartment. On Sunday I helped my mom in the kitchen.", "vi": "Mình ở nhà dọn căn hộ. Chủ nhật mình giúp mẹ trong bếp."},
+   {"speaker": "Tom", "text": "That sounds relaxing.", "vi": "Nghe thư giãn đấy."}
+  ],
+  "questions": [
+   {"q_vi": "Where did Tom go on Saturday?", "options": ["to a party", "to a concert", "to the beach"], "answer": 0},
+   {"q_vi": "What did Mai do?", "options": ["She cleaned her apartment.", "She went to a party.", "She visited Da Nang."], "answer": 0},
+   {"q_vi": "Who did Mai help on Sunday?", "options": ["her mom", "Tom", "her teacher"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Nhật ký cuối tuần của Linh",
+  "text": "Last weekend my cousin arrived from Hue. On Saturday morning we walked around Hoan Kiem Lake and tried egg coffee. She loved it! In the afternoon it started to rain, so we stayed at a small cafe and talked for hours. On Sunday we wanted to go to the beach, but it was too far. We decided to visit a museum instead. It was a lovely weekend.",
+  "vi": "Cuối tuần trước em họ tôi từ Huế ra. Sáng thứ bảy chúng tôi đi dạo quanh hồ Hoàn Kiếm và uống thử cà phê trứng. Em ấy thích lắm! Buổi chiều trời bắt đầu mưa nên chúng tôi ngồi lại một quán nhỏ và nói chuyện hàng giờ. Chủ nhật chúng tôi muốn đi biển nhưng xa quá. Chúng tôi quyết định đi bảo tàng thay vào đó. Một cuối tuần thật dễ thương.",
+  "questions": [
+   {"q_vi": "Where did Linh's cousin come from?", "options": ["Hue", "Da Nang", "Hanoi"], "answer": 0},
+   {"q_vi": "What did they try on Saturday?", "options": ["egg coffee", "banh xeo", "green tea"], "answer": 0},
+   {"q_vi": "Why didn't they go to the beach?", "options": ["It was too far.", "It rained.", "They were tired."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "How was your weekend?", "vi": "Cuối tuần của bạn thế nào?"},
+  {"text": "I stayed at home and cleaned my room.", "vi": "Tôi ở nhà và dọn phòng."},
+  {"text": "We walked on the beach and laughed a lot.", "vi": "Chúng tôi đi dạo trên biển và cười rất nhiều."},
+  {"text": "Did you enjoy the concert?", "vi": "Bạn có thích buổi hòa nhạc không?"},
+  {"text": "She wanted to help, but she was busy.", "vi": "Cô ấy muốn giúp nhưng bận."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I cleaned my room yesterday.", "vi": "Hôm qua tôi dọn phòng."},
+   {"answer": "We stayed at a small hotel.", "vi": "Chúng tôi ở một khách sạn nhỏ."},
+   {"answer": "Did you enjoy the party?", "vi": "Bạn có thích bữa tiệc không?"},
+   {"answer": "She didn't want any coffee.", "vi": "Cô ấy không muốn cà phê."},
+   {"answer": "They arrived two days ago.", "vi": "Họ đến cách đây hai ngày."}
+  ],
+  "gap": [
+   {"text": "Yesterday I ___ my mother. (help)", "vi": "Hôm qua tôi giúp mẹ.", "answer": "helped", "hint_vi": "help → helped"},
+   {"text": "We ___ a trip to Hue. (plan)", "vi": "Chúng tôi lên kế hoạch đi Huế.", "options": ["planned", "planed", "plan"], "answer": "planned", "hint_vi": "gấp đôi n"},
+   {"text": "I ___ pho for the first time. (try)", "vi": "Lần đầu tôi ăn thử phở.", "options": ["tried", "tryed", "try"], "answer": "tried", "hint_vi": "y → ied"},
+   {"text": "Did you ___ the concert?", "vi": "Bạn có thích buổi hòa nhạc không?", "options": ["enjoy", "enjoyed", "enjoys"], "answer": "enjoy", "hint_vi": "sau did → nguyên mẫu"},
+   {"text": "She ___ stay at home. (phủ định)", "vi": "Cô ấy đã không ở nhà.", "options": ["didn't", "doesn't", "wasn't"], "answer": "didn't", "hint_vi": "quá khứ phủ định → didn't"},
+   {"text": "They arrived two weeks ___.", "vi": "Họ đến cách đây hai tuần.", "options": ["ago", "before", "last"], "answer": "ago", "hint_vi": "khoảng thời gian + ago"}
+  ],
+  "dictation": [
+   {"text": "I stayed at home.", "vi": "Tôi ở nhà."},
+   {"text": "We laughed a lot.", "vi": "Chúng tôi cười rất nhiều."},
+   {"text": "Did you enjoy it?", "vi": "Bạn có thích không?"}
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi khách về hôm qua", "scene_vi": "Sáng thứ hai, mày hỏi bà Smith (khách trong đoàn) về ngày tự do hôm qua.",
+   "turns": [
+    {"speaker": "Mrs. Smith", "text": "Good morning! Yesterday was our free day.", "vi": "Chào buổi sáng! Hôm qua là ngày tự do của chúng tôi."},
+    {"choose": [
+     {"text": "Good morning! Did you enjoy your free day?", "ok": true, "why_vi": "Did + nguyên mẫu."},
+     {"text": "Good morning! Did you enjoyed your free day?", "ok": false, "why_vi": "Sau did không thêm -ed."}
+    ]},
+    {"speaker": "Mrs. Smith", "text": "Yes! We walked around the Old Quarter and tried bun cha.", "vi": "Có! Chúng tôi đi dạo phố cổ và ăn thử bún chả."},
+    {"choose": [
+     {"text": "Great! Did you like it?", "ok": true, "why_vi": "Câu hỏi quá khứ đúng."},
+     {"text": "Great! You liked it?", "ok": false, "why_vi": "Câu hỏi chuẩn cần Did: Did you like it?"}
+    ]},
+    {"speaker": "Mrs. Smith", "text": "We loved it. But my husband didn't try the chili.", "vi": "Chúng tôi rất thích. Nhưng chồng tôi không thử ớt."},
+    {"choose": [
+     {"text": "That's OK. Many guests don't like spicy food.", "ok": true, "why_vi": "Phản hồi tự nhiên, lịch sự."},
+     {"text": "That's OK. He didn't tried it.", "ok": false, "why_vi": "Sau didn't dùng nguyên mẫu: try."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Yesterday", "I", "clean", "my", "room."], "wrong": 2, "fix": "cleaned", "why_vi": "Quá khứ → cleaned."},
+   {"words": ["Did", "you", "enjoyed", "the", "party?"], "wrong": 2, "fix": "enjoy", "why_vi": "Sau did → nguyên mẫu."},
+   {"words": ["We", "planed", "a", "trip."], "wrong": 1, "fix": "planned", "why_vi": "Gấp đôi n."},
+   {"words": ["I", "tryed", "egg", "coffee."], "wrong": 1, "fix": "tried", "why_vi": "y → ied."}
+  ],
+  "aanthe": [
+   {"word": "party", "answer": "a", "why_vi": "/p/ là phụ âm"},
+   {"word": "amazing trip", "answer": "an", "why_vi": "amazing bắt đầu bằng /ə/"},
+   {"word": "hour ago", "answer": "an", "why_vi": "h câm: /aʊ/"},
+   {"word": "university concert", "answer": "a", "why_vi": "university đọc /j/ (phụ âm)"},
+   {"word": "old friend", "answer": "an", "why_vi": "/oʊ/ là nguyên âm"},
+   {"word": "beach", "answer": "a", "why_vi": "/b/ là phụ âm"},
+   {"word": "expensive concert", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "huge party", "answer": "a", "why_vi": "huge đọc /hj/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Last Sunday we ___ at home.", "options": ["stayed", "stay", "stayd"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Did she ___ you?", "options": ["help", "helped", "helps"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Quá khứ của \"try\":", "options": ["tried", "tryed", "trieed"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"wanted\" đọc đuôi -ed là:", "options": ["/ɪd/", "/t/", "/d/"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"helped\" đọc đuôi -ed là:", "options": ["/t/", "/ɪd/", "/d/"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"invite\" nghĩa là gì?", "options": ["mời", "đến nơi", "quyết định"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"two days ago\" nghĩa là gì?", "options": ["cách đây hai ngày", "hai ngày nữa", "trong hai ngày"], "answer": 0},
+  {"type": "type", "skill": "grammar", "q_vi": "Quá khứ của \"plan\"", "answer": ["planned"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"bãi biển\"", "answer": ["beach", "a beach", "the beach"]},
+  {"type": "listen", "skill": "listening", "audio": "A friend invited me to a party on Saturday.", "q_vi": "Bạn của Tom mời anh ấy đi đâu?", "options": ["dự tiệc", "xem hòa nhạc", "đi biển"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "I stayed at home and cleaned my apartment.", "q_vi": "Mai đã làm gì?", "options": ["ở nhà dọn dẹp", "đi chơi", "đi làm"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "On Sunday we wanted to go to the beach, but it was too far.", "q_vi": "Did they go to the beach?", "options": ["No, they didn't.", "Yes, they did."], "answer": 0}
+ ]}
+}

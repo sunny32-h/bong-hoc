@@ -1,0 +1,907 @@
+{
+ "id": "de-a2-u11",
+ "course": "de",
+ "level": "A2",
+ "order": 11,
+ "title": "Essen gehen",
+ "title_vi": "Đi ăn nhà hàng",
+ "can_do_vi": [
+  "Tôi có thể gọi món, hỏi gợi ý và thanh toán ở nhà hàng.",
+  "Tôi chia đuôi tính từ sau ein/kein/mein và khi không có mạo từ.",
+  "Tôi giới thiệu món Việt cho khách bằng tiếng Đức."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u11-v01",
+   "lemma": "Restaurant",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Restaurants",
+   "meaning_vi": "nhà hàng",
+   "examples": [
+    {
+     "de": "Das Restaurant ist heute voll.",
+     "vi": "Hôm nay nhà hàng kín chỗ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v02",
+   "lemma": "Speisekarte",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Speisekarten",
+   "meaning_vi": "thực đơn",
+   "examples": [
+    {
+     "de": "Die Speisekarte, bitte!",
+     "vi": "Cho tôi xin thực đơn!"
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v03",
+   "lemma": "Vorspeise",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Vorspeisen",
+   "meaning_vi": "món khai vị",
+   "examples": [
+    {
+     "de": "Als Vorspeise nehme ich Frühlingsrollen.",
+     "vi": "Món khai vị tôi gọi nem rán."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v04",
+   "lemma": "Hauptgericht",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Hauptgerichte",
+   "meaning_vi": "món chính",
+   "examples": [
+    {
+     "de": "Das Hauptgericht ist ein gegrillter Fisch.",
+     "vi": "Món chính là một con cá nướng."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v05",
+   "lemma": "Nachtisch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Nachtische",
+   "meaning_vi": "món tráng miệng",
+   "examples": [
+    {
+     "de": "Zum Nachtisch gibt es frisches Obst.",
+     "vi": "Tráng miệng có hoa quả tươi."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v06",
+   "lemma": "Suppe",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Suppen",
+   "meaning_vi": "món súp, canh",
+   "examples": [
+    {
+     "de": "Pho ist eine heiße Suppe mit Nudeln.",
+     "vi": "Phở là một món nước nóng có bánh phở."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v07",
+   "lemma": "Salat",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Salate",
+   "meaning_vi": "món salad, rau trộn",
+   "examples": [
+    {
+     "de": "Ich nehme einen kleinen Salat.",
+     "vi": "Tôi gọi một đĩa salad nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v08",
+   "lemma": "Rechnung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Rechnungen",
+   "meaning_vi": "hóa đơn",
+   "examples": [
+    {
+     "de": "Die Rechnung, bitte!",
+     "vi": "Cho tôi hóa đơn!"
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v09",
+   "lemma": "Trinkgeld",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Trinkgelder",
+   "meaning_vi": "tiền boa",
+   "examples": [
+    {
+     "de": "In Deutschland gibt man etwa zehn Prozent Trinkgeld.",
+     "vi": "Ở Đức người ta boa khoảng mười phần trăm."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v10",
+   "lemma": "Gabel",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Gabeln",
+   "meaning_vi": "cái nĩa",
+   "examples": [
+    {
+     "de": "Kann ich bitte eine Gabel haben?",
+     "vi": "Cho tôi xin một cái nĩa được không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v11",
+   "lemma": "Messer",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Messer",
+   "meaning_vi": "con dao",
+   "examples": [
+    {
+     "de": "Das Messer ist nicht sauber.",
+     "vi": "Con dao không sạch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v12",
+   "lemma": "bestellen",
+   "pos": "verb",
+   "praesens_3sg": "bestellt",
+   "perfekt": "hat bestellt",
+   "meaning_vi": "gọi món, đặt",
+   "examples": [
+    {
+     "de": "Möchten Sie jetzt bestellen?",
+     "vi": "Anh chị muốn gọi món bây giờ không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v13",
+   "lemma": "bezahlen",
+   "pos": "verb",
+   "praesens_3sg": "bezahlt",
+   "perfekt": "hat bezahlt",
+   "meaning_vi": "trả tiền",
+   "examples": [
+    {
+     "de": "Wir möchten bitte bezahlen.",
+     "vi": "Chúng tôi muốn thanh toán."
+    }
+   ],
+   "tip_vi": "Zusammen oder getrennt? = Trả chung hay riêng? — câu bồi bàn Đức hay hỏi.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v14",
+   "lemma": "empfehlen",
+   "pos": "verb",
+   "praesens_3sg": "empfiehlt",
+   "perfekt": "hat empfohlen",
+   "meaning_vi": "gợi ý, khuyên",
+   "examples": [
+    {
+     "de": "Was empfehlen Sie?",
+     "vi": "Anh/chị gợi ý món gì?"
+    }
+   ],
+   "tip_vi": "e → ie: du empfiehlst, er empfiehlt.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v15",
+   "lemma": "lecker",
+   "pos": "adj",
+   "meaning_vi": "ngon",
+   "examples": [
+    {
+     "de": "Das ist ein leckerer Kuchen.",
+     "vi": "Đây là một chiếc bánh ngon."
+    }
+   ],
+   "forms": [
+    "leckerer"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u11-v16",
+   "lemma": "scharf",
+   "pos": "adj",
+   "meaning_vi": "cay; sắc",
+   "examples": [
+    {
+     "de": "Ist die Suppe scharf?",
+     "vi": "Món súp có cay không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-adjektiv-unbestimmt-null",
+  "title_vi": "Đuôi tính từ sau ein/kein/mein và khi không có mạo từ",
+  "explain_vi": [
+   "Sau ein, kein, mein, dein… (mạo từ không xác định, phủ định, sở hữu) tính từ phải \"bù\" giống mà mạo từ không thể hiện: ein großer Salat (der), ein kleines Bier (das).",
+   "Nominativ: ein kleiner Salat (m), eine heiße Suppe (f), ein kaltes Bier (n), meine neuen Schuhe (số nhiều).",
+   "Akkusativ: chỉ giống đực đổi: einen kleinen Salat. Giống cái và trung giữ nguyên: eine heiße Suppe, ein kaltes Bier.",
+   "Dativ: luôn -en: mit einem kleinen Salat, mit einer heißen Suppe.",
+   "Không có mạo từ: tính từ mang đuôi giống mạo từ der/die/das: frischer Fisch, frische Milch, frisches Obst, scharfe Gerichte (số nhiều Nom/Akk).",
+   "Mẹo: nhìn chữ cuối của der/die/das: deR → -er, diE → -e, daS → -es. Khi mạo từ đã có dấu hiệu thì tính từ chỉ cần -e hoặc -en."
+  ],
+  "table": {
+   "head": [
+    "",
+    "der (m)",
+    "die (f)",
+    "das (n)",
+    "số nhiều"
+   ],
+   "rows": [
+    [
+     "Nom (ein)",
+     "ein kleiner Salat",
+     "eine heiße Suppe",
+     "ein kaltes Bier",
+     "keine scharfen Gerichte"
+    ],
+    [
+     "Akk (ein)",
+     "einen kleinen Salat",
+     "eine heiße Suppe",
+     "ein kaltes Bier",
+     "keine scharfen Gerichte"
+    ],
+    [
+     "Dat (ein)",
+     "einem kleinen Salat",
+     "einer heißen Suppe",
+     "einem kalten Bier",
+     "keinen scharfen Gerichten"
+    ],
+    [
+     "không mạo từ (Nom)",
+     "frischer Fisch",
+     "frische Milch",
+     "frisches Obst",
+     "scharfe Gerichte"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt tính từ đứng sau và không đổi: \"một món súp nóng\". Tiếng Đức tính từ đứng trước danh từ và đổi đuôi theo giống, cách và mạo từ. Đừng học thuộc cả bảng ngay: nhớ trước ein kleiner (m), eine heiße (f), ein kaltes (n), và Akkusativ giống đực -en.",
+  "correct": [
+   "Ich nehme einen kleinen Salat.",
+   "Das ist eine heiße Suppe.",
+   "Ich möchte ein kaltes Bier.",
+   "Hier gibt es frischen Fisch."
+  ],
+  "wrong": [
+   {
+    "text": "Ich nehme einen klein Salat.",
+    "fix": "Ich nehme einen kleinen Salat.",
+    "why_vi": "Tính từ trước danh từ phải có đuôi: kleinen."
+   },
+   {
+    "text": "Ich möchte ein kalte Bier.",
+    "fix": "Ich möchte ein kaltes Bier.",
+    "why_vi": "das Bier, sau ein → -es."
+   },
+   {
+    "text": "Das ist ein großes Salat.",
+    "fix": "Das ist ein großer Salat.",
+    "why_vi": "der Salat → -er."
+   },
+   {
+    "text": "Hier gibt es frische Fisch.",
+    "fix": "Hier gibt es frischen Fisch.",
+    "why_vi": "Không mạo từ, Akk giống đực → -en."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi món ở nhà hàng Việt tại Berlin",
+  "lines": [
+   {
+    "speaker": "Kellnerin",
+    "text": "Guten Abend! Möchten Sie schon bestellen?",
+    "vi": "Chào buổi tối! Anh chị gọi món luôn chứ?"
+   },
+   {
+    "speaker": "Gast",
+    "text": "Was empfehlen Sie als Vorspeise?",
+    "vi": "Món khai vị chị gợi ý gì?"
+   },
+   {
+    "speaker": "Kellnerin",
+    "text": "Unsere Frühlingsrollen sind sehr lecker. Und als Hauptgericht eine heiße Pho.",
+    "vi": "Nem của quán rất ngon. Món chính thì một bát phở nóng."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Ist die Suppe scharf?",
+    "vi": "Món đó có cay không?"
+   },
+   {
+    "speaker": "Kellnerin",
+    "text": "Nein, aber Sie bekommen frische Chili extra.",
+    "vi": "Không, nhưng anh sẽ có ớt tươi để riêng."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Gut, dann nehme ich das. Und ein kaltes Bier, bitte.",
+    "vi": "Được, vậy tôi gọi món đó. Và một cốc bia lạnh."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was empfiehlt die Kellnerin als Vorspeise?",
+    "options": [
+     "Frühlingsrollen",
+     "einen Salat",
+     "eine Suppe"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Ist die Pho scharf?",
+    "options": [
+     "Nein, Chili gibt es extra.",
+     "Ja, sehr scharf.",
+     "Das weiß sie nicht."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was trinkt der Gast?",
+    "options": [
+     "ein kaltes Bier",
+     "einen Tee",
+     "einen Saft"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Đánh giá một quán ăn",
+  "text": "Gestern war ich mit meiner Familie in einem kleinen Restaurant am See. Die Speisekarte war nicht lang, aber alles war frisch. Als Vorspeise hatten wir einen gemischten Salat. Mein Vater hat einen großen Fisch bestellt, meine Mutter eine scharfe Suppe. Zum Nachtisch gab es ein leckeres Eis. Die Rechnung war nicht teuer, deshalb haben wir ein gutes Trinkgeld gegeben.",
+  "vi": "Hôm qua tôi đi cùng gia đình đến một nhà hàng nhỏ bên hồ. Thực đơn không dài nhưng món nào cũng tươi. Khai vị chúng tôi ăn salad trộn. Bố tôi gọi một con cá to, mẹ tôi một bát súp cay. Tráng miệng có kem rất ngon. Hóa đơn không đắt nên chúng tôi boa khá hậu.",
+  "questions": [
+   {
+    "q_vi": "Wo war das Restaurant?",
+    "options": [
+     "am See",
+     "im Hotel",
+     "am Bahnhof"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hat die Mutter bestellt?",
+    "options": [
+     "eine scharfe Suppe",
+     "einen großen Fisch",
+     "einen Salat"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum haben sie ein gutes Trinkgeld gegeben?",
+    "options": [
+     "Die Rechnung war nicht teuer.",
+     "Das Essen war kalt.",
+     "Der Kellner war ihr Freund."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Die Speisekarte, bitte.",
+    "vi": "Cho tôi xin thực đơn."
+   },
+   {
+    "text": "Was empfehlen Sie?",
+    "vi": "Anh/chị gợi ý món gì?"
+   },
+   {
+    "text": "Ich nehme einen kleinen Salat und eine heiße Suppe.",
+    "vi": "Tôi gọi một đĩa salad nhỏ và một bát súp nóng."
+   },
+   {
+    "text": "Ist das Essen scharf?",
+    "vi": "Món này có cay không?"
+   },
+   {
+    "text": "Wir möchten bitte bezahlen. Zusammen, bitte.",
+    "vi": "Chúng tôi muốn thanh toán. Trả chung nhé."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich nehme einen kleinen Salat.",
+    "vi": "Tôi gọi một đĩa salad nhỏ."
+   },
+   {
+    "answer": "Das ist eine heiße Suppe.",
+    "vi": "Đây là một bát súp nóng."
+   },
+   {
+    "answer": "Ich möchte ein kaltes Bier.",
+    "vi": "Tôi muốn một cốc bia lạnh."
+   },
+   {
+    "answer": "Was empfehlen Sie heute?",
+    "vi": "Hôm nay anh/chị gợi ý món gì?"
+   },
+   {
+    "answer": "Die Rechnung, bitte!",
+    "vi": "Cho tôi hóa đơn!"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich nehme einen klein___ Salat.",
+    "vi": "Tôi gọi một đĩa salad nhỏ.",
+    "options": [
+     "en",
+     "er",
+     "es"
+    ],
+    "answer": "en",
+    "hint_vi": "Akk giống đực sau einen → -en"
+   },
+   {
+    "text": "Das ist ein groß___ Salat.",
+    "vi": "Đây là một đĩa salad to.",
+    "options": [
+     "er",
+     "en",
+     "es"
+    ],
+    "answer": "er",
+    "hint_vi": "Nom giống đực sau ein → -er"
+   },
+   {
+    "text": "Ich möchte ein kalt___ Bier.",
+    "vi": "Tôi muốn một cốc bia lạnh.",
+    "options": [
+     "es",
+     "e",
+     "en"
+    ],
+    "answer": "es",
+    "hint_vi": "das Bier sau ein → -es"
+   },
+   {
+    "text": "Wir essen eine scharf___ Suppe.",
+    "vi": "Chúng tôi ăn một bát súp cay.",
+    "options": [
+     "e",
+     "en",
+     "er"
+    ],
+    "answer": "e",
+    "hint_vi": "die Suppe → -e"
+   },
+   {
+    "text": "Hier gibt es frisch___ Obst.",
+    "vi": "Ở đây có hoa quả tươi.",
+    "options": [
+     "es",
+     "e",
+     "en"
+    ],
+    "answer": "es",
+    "hint_vi": "không mạo từ, das Obst → -es"
+   },
+   {
+    "text": "Was ___ Sie? (empfehlen)",
+    "vi": "Anh/chị gợi ý gì?",
+    "options": [
+     "empfehlen",
+     "empfiehlt",
+     "empfiehlst"
+    ],
+    "answer": "empfehlen",
+    "hint_vi": "Sie → empfehlen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Rechnung, bitte.",
+    "vi": "Cho tôi hóa đơn."
+   },
+   {
+    "text": "Ich nehme einen kleinen Salat.",
+    "vi": "Tôi gọi một đĩa salad nhỏ."
+   },
+   {
+    "text": "Was empfehlen Sie?",
+    "vi": "Anh/chị gợi ý món gì?"
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giới thiệu món Việt cho đoàn khách",
+   "scene_vi": "Mày đưa đoàn khách Đức đi ăn tối ở Hà Nội; ông Braun hỏi về món ăn (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Braun",
+     "text": "Was ist Bun Cha?",
+     "vi": "Bún chả là gì vậy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das ist gegrilltes Schweinefleisch mit frischen Nudeln und Kräutern.",
+       "ok": true,
+       "why_vi": "Không mạo từ: gegrilltes (das Fleisch), frischen (Dativ số nhiều sau mit)."
+      },
+      {
+       "text": "Das ist gegrillt Schweinefleisch mit frisch Nudeln.",
+       "ok": false,
+       "why_vi": "Tính từ trước danh từ phải có đuôi."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Braun",
+     "text": "Klingt gut! Ist es scharf?",
+     "vi": "Nghe ngon! Có cay không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Nein, aber es gibt eine scharfe Soße extra.",
+       "ok": true,
+       "why_vi": "die Soße sau eine → scharfe."
+      },
+      {
+       "text": "Nein, aber es gibt einen scharfen Soße extra.",
+       "ok": false,
+       "why_vi": "Soße là giống cái: eine scharfe Soße."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Braun",
+     "text": "Und was trinken wir dazu?",
+     "vi": "Thế mình uống gì kèm?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich empfehle einen kalten Eistee.",
+       "ok": true,
+       "why_vi": "der Eistee, Akk sau einen → kalten."
+      },
+      {
+       "text": "Ich empfehle ein kalter Eistee.",
+       "ok": false,
+       "why_vi": "Tân ngữ Akk giống đực: einen kalten Eistee."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "nehme",
+     "einen",
+     "klein",
+     "Salat."
+    ],
+    "wrong": 3,
+    "fix": "kleinen",
+    "why_vi": "Akk giống đực → kleinen."
+   },
+   {
+    "words": [
+     "Ich",
+     "möchte",
+     "ein",
+     "kalte",
+     "Bier."
+    ],
+    "wrong": 3,
+    "fix": "kaltes",
+    "why_vi": "das Bier → kaltes."
+   },
+   {
+    "words": [
+     "Das",
+     "ist",
+     "ein",
+     "großes",
+     "Salat."
+    ],
+    "wrong": 3,
+    "fix": "großer",
+    "why_vi": "der Salat → großer."
+   },
+   {
+    "words": [
+     "Was",
+     "empfiehlst",
+     "Sie?"
+    ],
+    "wrong": 1,
+    "fix": "empfehlen",
+    "why_vi": "Sie → empfehlen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich nehme einen ___ Salat.",
+    "options": [
+     "kleinen",
+     "kleiner",
+     "kleines"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das ist ein ___ Restaurant.",
+    "options": [
+     "gutes",
+     "guter",
+     "gute"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich trinke ___ Milch. (không mạo từ)",
+    "options": [
+     "frische",
+     "frischer",
+     "frisches"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "mit einer ___ Suppe",
+    "options": [
+     "heißen",
+     "heiße",
+     "heißer"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Der Kellner ___ den Fisch.",
+    "options": [
+     "empfiehlt",
+     "empfehlt",
+     "empfehlen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Rechnung\" nghĩa là gì?",
+    "options": [
+     "hóa đơn",
+     "thực đơn",
+     "tiền boa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Nachtisch\" nghĩa là gì?",
+    "options": [
+     "món tráng miệng",
+     "món khai vị",
+     "bữa tối"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thực đơn\"",
+    "answer": [
+     "die Speisekarte"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tiền boa\"",
+    "answer": [
+     "das Trinkgeld"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Unsere Frühlingsrollen sind sehr lecker.",
+    "q_vi": "Món gì rất ngon?",
+    "options": [
+     "nem",
+     "phở",
+     "cá"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wir möchten bitte bezahlen.",
+    "q_vi": "Khách muốn làm gì?",
+    "options": [
+     "thanh toán",
+     "gọi món",
+     "đặt bàn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Mein Vater hat einen großen Fisch bestellt.",
+    "q_vi": "Was hat der Vater bestellt?",
+    "options": [
+     "einen großen Fisch",
+     "eine Suppe"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

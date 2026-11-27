@@ -30,14 +30,14 @@
     }
    ],
    "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnʌmbər/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "status": "verified",
-   "ipa": {
-    "us": "/ˈnʌmbər/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-a1-u02-v02",

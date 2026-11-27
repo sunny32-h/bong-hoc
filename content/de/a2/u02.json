@@ -1,0 +1,145 @@
+{
+ "id": "de-a2-u02", "level": "A2", "order": 2,
+ "title": "Wohnen", "title_vi": "Nhà ở",
+ "can_do_vi": ["Tôi có thể tả đồ đạc ở đâu trong nhà.", "Tôi phân biệt được Wo? (Dativ) và Wohin? (Akkusativ) với giới từ hai cách.", "Tôi dùng đúng stellen/stehen, legen/liegen."],
+ "vocab": [
+  {"verb": "stellen", "p3": "stellt", "pf": "hat gestellt", "vi": "đặt (dựng đứng)", "ex": "Ich stelle die Lampe neben das Sofa.", "exvi": "Tôi đặt cái đèn cạnh ghế sofa.", "forms": ["stelle"], "tip": "Hành động đặt vào chỗ → Wohin? → Akkusativ."},
+  {"verb": "stehen", "p3": "steht", "pf": "hat gestanden", "vi": "đứng, (đồ vật) được đặt đứng", "ex": "Die Lampe steht neben dem Sofa.", "exvi": "Cái đèn ở cạnh ghế sofa.", "tip": "Trạng thái ở đâu → Wo? → Dativ. Miền Nam Đức và Áo nói ist gestanden."},
+  {"verb": "legen", "p3": "legt", "pf": "hat gelegt", "vi": "đặt (nằm ngang)", "ex": "Leg das Buch auf den Tisch!", "exvi": "Để quyển sách lên bàn đi!", "forms": ["leg"]},
+  {"verb": "liegen", "p3": "liegt", "pf": "hat gelegen", "vi": "nằm", "ex": "Das Buch liegt auf dem Tisch.", "exvi": "Quyển sách nằm trên bàn."},
+  {"verb": "putzen", "p3": "putzt", "pf": "hat geputzt", "vi": "lau dọn, chùi", "ex": "Am Samstag putze ich die Wohnung.", "exvi": "Thứ bảy tôi dọn nhà.", "forms": ["putze"], "tip": "Đánh răng: Zähne putzen."},
+  {"noun": "Keller", "g": "m", "pl": "Keller", "vi": "tầng hầm", "ex": "Das Fahrrad steht im Keller.", "exvi": "Xe đạp ở dưới tầng hầm."},
+  {"noun": "Flur", "g": "m", "pl": "Flure", "vi": "hành lang (trong nhà)", "ex": "Die Schuhe stehen im Flur.", "exvi": "Giày để ở hành lang."},
+  {"noun": "Wohnzimmer", "g": "n", "pl": "Wohnzimmer", "vi": "phòng khách", "ex": "Wir sitzen im Wohnzimmer.", "exvi": "Chúng tôi ngồi trong phòng khách.", "rule": "compound"},
+  {"noun": "Schlafzimmer", "g": "n", "pl": "Schlafzimmer", "vi": "phòng ngủ", "ex": "Das Schlafzimmer ist klein.", "exvi": "Phòng ngủ nhỏ.", "rule": "compound"},
+  {"noun": "Miete", "g": "f", "pl": "Mieten", "vi": "tiền thuê nhà", "ex": "Die Miete ist sehr hoch.", "exvi": "Tiền thuê nhà rất cao.", "rule": "e"},
+  {"noun": "Nachbar", "g": "m", "pl": "Nachbarn", "vi": "hàng xóm", "ex": "Mein Nachbar ist sehr nett.", "exvi": "Hàng xóm của tôi rất dễ mến.", "tip": "Hàng xóm nữ: die Nachbarin."},
+  {"noun": "Wand", "g": "f", "pl": "Wände", "vi": "bức tường", "ex": "Das Bild hängt an der Wand.", "exvi": "Bức tranh treo trên tường."},
+  {"noun": "Boden", "g": "m", "pl": "Böden", "vi": "sàn nhà; mặt đất", "ex": "Die Tasche liegt auf dem Boden.", "exvi": "Cái túi nằm trên sàn."},
+  {"word": "zwischen", "pos": "prep", "vi": "giữa", "ex": "Der Tisch steht zwischen dem Sofa und dem Fenster.", "exvi": "Cái bàn ở giữa sofa và cửa sổ."},
+  {"word": "neben", "pos": "prep", "vi": "bên cạnh", "ex": "Die Bank ist neben der Post.", "exvi": "Ngân hàng ở cạnh bưu điện."},
+  {"word": "unter", "pos": "prep", "vi": "bên dưới", "ex": "Die Katze liegt unter dem Bett.", "exvi": "Con mèo nằm dưới gầm giường."}
+ ],
+ "grammar": {
+  "id": "de-g-wechselpraepositionen",
+  "title_vi": "Giới từ hai cách: Wo? + Dativ, Wohin? + Akkusativ",
+  "explain_vi": [
+   "9 giới từ hai cách: in, an, auf, über, unter, vor, hinter, neben, zwischen.",
+   "Hỏi Wo? (ở đâu, trạng thái, không di chuyển) → Dativ: Das Buch liegt auf dem Tisch.",
+   "Hỏi Wohin? (đến đâu, có di chuyển, hướng tới) → Akkusativ: Ich lege das Buch auf den Tisch.",
+   "Mạo từ Dativ: der → dem, die → der, das → dem, số nhiều die → den (danh từ thêm -n: in den Zimmern). Mạo từ Akkusativ: chỉ der → den.",
+   "Rút gọn hay gặp: in dem → im, an dem → am, in das → ins, an das → ans.",
+   "Cặp động từ: stellen (đặt đứng, Wohin?) – stehen (đứng, Wo?); legen (đặt nằm) – liegen (nằm); hängen (treo / đang treo)."
+  ],
+  "table": {
+   "head": ["", "Wo? (Dativ)", "Wohin? (Akkusativ)"],
+   "rows": [
+    ["der Tisch", "auf dem Tisch", "auf den Tisch"], ["die Wand", "an der Wand", "an die Wand"],
+    ["das Zimmer", "im Zimmer", "ins Zimmer"], ["die Regale (số nhiều)", "in den Regalen", "in die Regale"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt \"trên bàn\" dùng cho cả \"để lên bàn\" lẫn \"nằm trên bàn\". Tiếng Đức phân biệt: có chuyển động hướng tới → Akkusativ (auf den Tisch), chỉ vị trí → Dativ (auf dem Tisch). Mẹo: đọc động từ trước. stellen/legen/hängen (làm) → Akk; stehen/liegen/hängen (đang) → Dat.",
+  "correct": ["Ich stelle die Lampe neben das Sofa.", "Die Lampe steht neben dem Sofa.", "Das Bild hängt an der Wand.", "Wir gehen ins Wohnzimmer."],
+  "wrong": [
+   {"text": "Das Buch liegt auf den Tisch.", "fix": "Das Buch liegt auf dem Tisch.", "why_vi": "liegen = Wo? → Dativ."},
+   {"text": "Ich lege das Buch auf dem Tisch.", "fix": "Ich lege das Buch auf den Tisch.", "why_vi": "legen = Wohin? → Akkusativ."},
+   {"text": "Ich stehe die Lampe in die Ecke.", "fix": "Ich stelle die Lampe in die Ecke.", "why_vi": "Hành động đặt → stellen."},
+   {"text": "Wir sitzen in das Wohnzimmer.", "fix": "Wir sitzen im Wohnzimmer.", "why_vi": "sitzen = Wo? → Dativ: im."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Chuyển nhà",
+  "lines": [
+   {"speaker": "Lan", "text": "Wohin stellen wir das Sofa?", "vi": "Mình đặt sofa ở đâu nhỉ?"},
+   {"speaker": "Jonas", "text": "Ins Wohnzimmer, zwischen das Fenster und die Tür.", "vi": "Vào phòng khách, giữa cửa sổ và cửa ra vào."},
+   {"speaker": "Lan", "text": "Und der Fernseher?", "vi": "Còn ti vi?"},
+   {"speaker": "Jonas", "text": "Der steht schon im Wohnzimmer, an der Wand. Wo liegen die Bücher?", "vi": "Nó để trong phòng khách rồi, sát tường. Sách để đâu?"},
+   {"speaker": "Lan", "text": "Die liegen im Flur auf dem Boden. Leg sie bitte ins Regal.", "vi": "Ở ngoài hành lang dưới sàn. Cậu xếp lên kệ giúp mình nhé."},
+   {"speaker": "Jonas", "text": "Okay. Und das Fahrrad bringe ich in den Keller.", "vi": "Được. Còn xe đạp mình mang xuống hầm."}
+  ],
+  "questions": [
+   {"q_vi": "Wohin stellen sie das Sofa?", "options": ["ins Wohnzimmer", "ins Schlafzimmer", "in den Keller"], "answer": 0},
+   {"q_vi": "Wo liegen die Bücher?", "options": ["im Flur auf dem Boden", "im Regal", "im Keller"], "answer": 0},
+   {"q_vi": "Wohin bringt Jonas das Fahrrad?", "options": ["in den Keller", "in den Flur", "auf den Balkon"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư phàn nàn với hàng xóm",
+  "text": "Liebe Nachbarn, bitte stellen Sie Ihre Fahrräder nicht in den Flur, sondern in den Keller. Im Flur ist zu wenig Platz und die Kinder können nicht spielen. Und bitte legen Sie keine Werbung auf den Boden vor der Tür. Danke! Familie Nguyen, 2. Stock",
+  "vi": "Gửi các hàng xóm, xin đừng để xe đạp ở hành lang mà hãy để xuống tầng hầm. Hành lang quá chật và bọn trẻ không chơi được. Và xin đừng vứt tờ quảng cáo trên sàn trước cửa. Cảm ơn! Gia đình Nguyễn, tầng 2",
+  "questions": [
+   {"q_vi": "Wohin sollen die Fahrräder?", "options": ["in den Keller", "in den Flur", "auf die Straße"], "answer": 0},
+   {"q_vi": "Warum? (Vì sao?)", "options": ["Im Flur ist zu wenig Platz.", "Der Keller ist zu groß.", "Die Fahrräder sind kaputt."], "answer": 0},
+   {"q_vi": "Wer hat den Brief geschrieben?", "options": ["Familie Nguyen", "der Vermieter", "die Kinder"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Wohin stelle ich die Lampe?", "vi": "Tôi đặt cái đèn ở đâu?"},
+  {"text": "Das Buch liegt auf dem Tisch.", "vi": "Quyển sách nằm trên bàn."},
+  {"text": "Leg die Schlüssel bitte auf den Tisch.", "vi": "Để chìa khóa lên bàn giúp mình."},
+  {"text": "Das Bild hängt an der Wand.", "vi": "Bức tranh treo trên tường."},
+  {"text": "Die Miete ist zu hoch.", "vi": "Tiền thuê nhà cao quá."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Das Buch liegt auf dem Tisch.", "vi": "Quyển sách nằm trên bàn."},
+   {"answer": "Ich lege das Buch auf den Tisch.", "vi": "Tôi đặt quyển sách lên bàn."},
+   {"answer": "Die Lampe steht neben dem Sofa.", "vi": "Cái đèn ở cạnh sofa."},
+   {"answer": "Wir gehen ins Wohnzimmer.", "vi": "Chúng tôi đi vào phòng khách."},
+   {"answer": "Das Fahrrad steht im Keller.", "vi": "Xe đạp ở dưới tầng hầm."}
+  ],
+  "gap": [
+   {"text": "Das Bild hängt an ___ Wand.", "vi": "Bức tranh treo trên tường.", "options": ["der", "die", "den"], "answer": "der", "hint_vi": "Wo? → Dativ: die → der"},
+   {"text": "Ich hänge das Bild an ___ Wand.", "vi": "Tôi treo bức tranh lên tường.", "options": ["die", "der", "dem"], "answer": "die", "hint_vi": "Wohin? → Akkusativ: die giữ nguyên"},
+   {"text": "Die Katze liegt unter ___ Bett.", "vi": "Con mèo nằm dưới giường.", "options": ["dem", "das", "den"], "answer": "dem", "hint_vi": "Wo? → Dativ: das → dem"},
+   {"text": "Ich ___ die Flasche in den Kühlschrank.", "vi": "Tôi đặt chai vào tủ lạnh.", "options": ["stelle", "stehe"], "answer": "stelle", "hint_vi": "hành động đặt → stellen"},
+   {"text": "Der Teppich ___ auf dem Boden.", "vi": "Tấm thảm nằm trên sàn.", "options": ["liegt", "legt"], "answer": "liegt", "hint_vi": "trạng thái → liegen"},
+   {"text": "Wir gehen ___ Kino.", "vi": "Chúng tôi đi xem phim.", "options": ["ins", "im"], "answer": "ins", "hint_vi": "Wohin? → in das = ins"}
+  ],
+  "dictation": [
+   {"text": "Das Buch liegt auf dem Tisch.", "vi": "Quyển sách nằm trên bàn."},
+   {"text": "Ich stelle die Lampe neben das Sofa.", "vi": "Tôi đặt đèn cạnh sofa."},
+   {"text": "Die Miete ist hoch.", "vi": "Tiền thuê nhà cao."}
+  ],
+  "dialogue": {
+   "title_vi": "Nhận phòng homestay", "scene_vi": "Mày đưa bà Weber vào phòng homestay và chỉ đồ đạc (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Weber", "text": "Wohin kann ich meinen Koffer stellen?", "vi": "Tôi để va li ở đâu được?"},
+    {"choose": [
+     {"text": "Stellen Sie ihn bitte neben den Schrank.", "ok": true, "why_vi": "Wohin? → Akkusativ: neben den Schrank."},
+     {"text": "Stellen Sie ihn bitte neben dem Schrank.", "ok": false, "why_vi": "stellen = Wohin? → Akkusativ (den), không phải Dativ."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Und wo sind die Handtücher?", "vi": "Còn khăn tắm ở đâu?"},
+    {"choose": [
+     {"text": "Sie liegen im Bad auf dem Regal.", "ok": true, "why_vi": "Wo? → Dativ: im Bad, auf dem Regal."},
+     {"text": "Sie liegen ins Bad auf das Regal.", "ok": false, "why_vi": "liegen = Wo? → Dativ: im, auf dem."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Perfekt. Wo kann ich mein Fahrrad parken?", "vi": "Tuyệt. Tôi đỗ xe đạp ở đâu?"},
+    {"choose": [
+     {"text": "Im Hof hinter dem Haus.", "ok": true, "why_vi": "Wo? → Dativ: im Hof, hinter dem Haus."},
+     {"text": "In den Hof hinter das Haus.", "ok": false, "why_vi": "Câu hỏi Wo? → trả lời bằng Dativ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Das", "Buch", "liegt", "auf", "den", "Tisch."], "wrong": 4, "fix": "dem", "why_vi": "liegen → Dativ."},
+   {"words": ["Ich", "lege", "das", "Buch", "auf", "dem", "Tisch."], "wrong": 5, "fix": "den", "why_vi": "legen → Akkusativ."},
+   {"words": ["Wir", "sitzen", "ins", "Wohnzimmer."], "wrong": 2, "fix": "im", "why_vi": "sitzen → Dativ: im."},
+   {"words": ["Ich", "stehe", "die", "Flasche", "auf", "den", "Tisch."], "wrong": 1, "fix": "stelle", "why_vi": "Hành động đặt → stellen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Das Handy liegt auf ___ Tisch.", "options": ["den", "dem", "der"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich lege das Handy auf ___ Tisch.", "options": ["den", "dem", "der"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wir gehen ___ Wohnzimmer.", "options": ["ins", "im"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Lampe ___ neben dem Bett.", "options": ["steht", "stellt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Der Hund liegt zwischen ___ Sofa und ___ Tisch.", "options": ["dem … dem", "das … den", "den … dem"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der Keller\" nghĩa là gì?", "options": ["tầng hầm", "hành lang", "ban công"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Miete\" nghĩa là gì?", "options": ["tiền thuê nhà", "hàng xóm", "bức tường"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"phòng khách\"", "answer": ["das Wohnzimmer"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Rút gọn: in + dem = ?", "answer": ["im"]},
+  {"type": "listen", "skill": "listening", "audio": "Die Bücher liegen im Flur auf dem Boden.", "q_vi": "Wo liegen die Bücher?", "options": ["im Flur", "im Regal", "im Keller"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Stell das Fahrrad bitte in den Keller.", "q_vi": "Đem xe đạp đi đâu?", "options": ["xuống tầng hầm", "ra hành lang", "vào phòng khách"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Bitte stellen Sie Ihre Fahrräder nicht in den Flur, sondern in den Keller.", "q_vi": "Wohin sollen die Fahrräder?", "options": ["in den Keller", "in den Flur"], "answer": 0}
+ ]}
+}

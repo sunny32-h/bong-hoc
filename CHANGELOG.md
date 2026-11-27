@@ -1,5 +1,16 @@
 # Nhật ký thay đổi
 
+## Giai đoạn 3 — 2026-11-27
+- Mở rộng đều hai khóa lên cấp A2: **Đức A2 đủ 14 unit** (U0 Erinnerungen → U13 Natur & Umwelt) và **Anh A2 đủ 14 unit** (U0 Last weekend → U13 Articles deep-dive), mỗi unit 16 từ, đủ 8 phần và các game.
+- Ngữ pháp Đức A2: Perfekt với haben/sein, giới từ hai cách (Wo?/Wohin?), Dativ, giới từ luôn Dativ/Akkusativ, câu phụ weil/dass/wenn/ob, Präteritum của động từ khuyết thiếu, đuôi tính từ (sau der/ein/không mạo từ), so sánh, động từ phản thân, giới từ thời gian, động từ đi với giới từ và da-/wo-.
+- Ngữ pháp Anh A2: quá khứ đơn có/không quy tắc (kèm cách đọc -ed), going to, will, đếm được/không đếm được, so sánh, trạng từ tần suất, hiện tại hoàn thành cơ bản, must/have to/should, yêu cầu lịch sự, liên từ, tính từ/trạng từ, quá khứ tiếp diễn, mạo từ.
+- Hỗ trợ động từ phản thân tiếng Đức (hiện "sich" trước động từ trên thẻ, trong bài và khi đọc).
+- Thi thử cuối cấp A2 cho từng khóa: tiếng Đức theo 4 phần của Goethe-Zertifikat A2, tiếng Anh theo cấu trúc Cambridge A2 Key (2 bài viết: email 25+ từ và kể chuyện theo tranh 35+ từ). Màn thi thử hỗ trợ nhiều bài viết, phần điền phiếu thành tùy chọn.
+- Từ vựng A2 đối chiếu 2 nguồn như cấp A1: **448/448 mục khớp** (Đức 224 theo DWDS + de.wiktionary; Anh 224 theo Wiktionary + CMU, gồm cả dạng ngôi 3 và quá khứ của động từ). Toàn bộ A1–A2: 930/930.
+- Script đối chiếu: tự chờ và thử lại khi Wikimedia báo gửi quá nhiều yêu cầu; đọc được trợ động từ phụ (passieren: ist passiert), giới từ trên DWDS, âm tùy chọn trong IPA (/wʌn(t)s/). Thay "tidy" bằng "jog" (CMU không có tidies/tidied); Kindheit ghi là không có số nhiều.
+- Sửa lỗi: câu trắc nghiệm (bài nghe, bài đọc, bài kiểm tra unit, kiểm tra đầu vào, thi thử) giờ xáo thứ tự lựa chọn; trước đây đáp án đúng nằm cố định ở vị trí trong file.
+- Kiểm thử: 78 test tự động.
+
 ## Giai đoạn 2 — 2026-11-27
 - Hoàn thiện cấp khởi điểm của cả hai khóa: **Đức A1 đủ 15 unit** (U0 Phát âm → U14 Điền phiếu, viết tin nhắn) và **Anh A1 đủ 13 unit** (U0 Âm tiếng Anh → U12 Đi lại).
 - Script đối chiếu 2 nguồn `tools/check_sources.py`: tiếng Đức so DWDS với de.wiktionary (giống, số nhiều, ngôi 3, Perfekt), tiếng Anh so Wiktionary với từ điển phát âm CMU (IPA giọng Mỹ). Từ nào chưa khớp 2 nguồn thì không vào bài chính thức.

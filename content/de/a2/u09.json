@@ -1,0 +1,145 @@
+{
+ "id": "de-a2-u09", "level": "A2", "order": 9,
+ "title": "Alltag", "title_vi": "Sinh hoạt hằng ngày",
+ "can_do_vi": ["Tôi có thể kể thói quen buổi sáng, buổi tối chi tiết hơn.", "Tôi dùng đúng động từ phản thân với mich, dich, sich…", "Tôi nói được mình quan tâm đến gì, mong chờ điều gì."],
+ "vocab": [
+  {"verb": "freuen", "refl": true, "p3": "freut", "pf": "hat gefreut", "vi": "vui (sich freuen); mong chờ (sich freuen auf)", "ex": "Ich freue mich auf den Urlaub.", "exvi": "Tôi mong chờ kỳ nghỉ.", "forms": ["freue"], "tip": "sich freuen auf + Akk = mong chờ (tương lai); sich freuen über + Akk = vui vì (đã có)."},
+  {"verb": "beeilen", "refl": true, "p3": "beeilt", "pf": "hat beeilt", "vi": "khẩn trương (sich beeilen)", "ex": "Beeil dich, der Bus kommt!", "exvi": "Nhanh lên, xe buýt đến rồi!", "forms": ["beeil"]},
+  {"verb": "ausruhen", "refl": true, "sep": true, "p3": "ruht aus", "pf": "hat ausgeruht", "vi": "nghỉ ngơi (sich ausruhen)", "ex": "Am Sonntag ruhe ich mich aus.", "exvi": "Chủ nhật tôi nghỉ ngơi.", "forms": ["ruhe"]},
+  {"verb": "anziehen", "refl": true, "sep": true, "p3": "zieht an", "pf": "hat angezogen", "vi": "mặc quần áo (sich anziehen)", "ex": "Ich ziehe mich schnell an.", "exvi": "Tôi mặc quần áo thật nhanh.", "forms": ["ziehe"], "tip": "Không phản thân: Ich ziehe eine Jacke an (mặc áo khoác)."},
+  {"verb": "waschen", "p3": "wäscht", "pf": "hat gewaschen", "vi": "rửa, giặt (sich waschen: tắm rửa)", "ex": "Ich wasche mir die Hände.", "exvi": "Tôi rửa tay.", "forms": ["wasche"], "tip": "Có bộ phận cơ thể thì dùng Dativ: Ich wasche mir die Hände."},
+  {"verb": "duschen", "p3": "duscht", "pf": "hat geduscht", "vi": "tắm vòi sen", "ex": "Ich dusche jeden Morgen.", "exvi": "Sáng nào tôi cũng tắm.", "forms": ["dusche"]},
+  {"verb": "treffen", "p3": "trifft", "pf": "hat getroffen", "vi": "gặp (sich treffen: gặp nhau)", "ex": "Wir treffen uns um acht.", "exvi": "Chúng ta gặp nhau lúc tám giờ.", "tip": "e → i: du triffst, er trifft."},
+  {"verb": "interessieren", "refl": true, "p3": "interessiert", "pf": "hat interessiert", "vi": "quan tâm (sich interessieren für)", "ex": "Ich interessiere mich für Geschichte.", "exvi": "Tôi quan tâm đến lịch sử.", "forms": ["interessiere"]},
+  {"verb": "setzen", "refl": true, "p3": "setzt", "pf": "hat gesetzt", "vi": "ngồi xuống (sich setzen)", "ex": "Setzen Sie sich bitte!", "exvi": "Mời ông/bà ngồi!"},
+  {"verb": "fühlen", "refl": true, "p3": "fühlt", "pf": "hat gefühlt", "vi": "cảm thấy (sich fühlen)", "ex": "Wie fühlst du dich heute?", "exvi": "Hôm nay bạn thấy thế nào?", "forms": ["fühlst"]},
+  {"noun": "Alltag", "g": "m", "nopl": true, "vi": "cuộc sống thường ngày", "ex": "Mein Alltag ist sehr stressig.", "exvi": "Cuộc sống thường ngày của tôi rất căng thẳng.", "rule": "compound"},
+  {"noun": "Zahnbürste", "g": "f", "pl": "Zahnbürsten", "vi": "bàn chải đánh răng", "ex": "Ich habe meine Zahnbürste vergessen.", "exvi": "Tôi quên bàn chải đánh răng.", "rule": "compound"},
+  {"noun": "Handtuch", "g": "n", "pl": "Handtücher", "vi": "khăn tắm, khăn lau tay", "ex": "Das Handtuch hängt im Bad.", "exvi": "Khăn tắm treo trong phòng tắm.", "rule": "compound"},
+  {"noun": "Dusche", "g": "f", "pl": "Duschen", "vi": "vòi sen, buồng tắm", "ex": "Die Dusche ist kaputt.", "exvi": "Vòi sen bị hỏng.", "rule": "e"},
+  {"noun": "Haushalt", "g": "m", "pl": "Haushalte", "vi": "việc nhà; hộ gia đình", "ex": "Wir teilen uns den Haushalt.", "exvi": "Chúng tôi chia nhau việc nhà.", "rule": "compound"},
+  {"noun": "Wäsche", "g": "f", "nopl": true, "vi": "quần áo giặt", "ex": "Am Montag wasche ich die Wäsche.", "exvi": "Thứ hai tôi giặt đồ.", "rule": "e"}
+ ],
+ "grammar": {
+  "id": "de-g-reflexiv",
+  "title_vi": "Động từ phản thân (sich freuen, sich beeilen…)",
+  "explain_vi": [
+   "Động từ phản thân có thêm đại từ chỉ chính chủ ngữ: Ich freue MICH. Du beeilst DICH. Er setzt SICH.",
+   "Đại từ phản thân (Akkusativ): ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.",
+   "Vị trí: ngay sau động từ chia: Ich ziehe mich an. Khi đảo: Am Morgen ziehe ich mich an. Câu phụ: …, weil ich mich beeilen muss.",
+   "Khi có thêm tân ngữ khác (thường là bộ phận cơ thể) thì đại từ ở Dativ: Ich wasche mir die Hände. Du putzt dir die Zähne.",
+   "Một số động từ chỉ dùng phản thân với giới từ cố định: sich freuen auf/über, sich interessieren für, sich treffen mit.",
+   "Perfekt của động từ phản thân dùng haben: Ich habe mich beeilt."
+  ],
+  "table": {
+   "head": ["chủ ngữ", "Akkusativ", "Dativ (khi có tân ngữ khác)"],
+   "rows": [
+    ["ich", "Ich freue mich.", "Ich wasche mir die Hände."], ["du", "Du freust dich.", "Du wäschst dir die Hände."],
+    ["er / sie", "Er freut sich.", "Sie wäscht sich die Hände."], ["wir", "Wir freuen uns.", "Wir waschen uns die Hände."],
+    ["Sie", "Setzen Sie sich!", "Waschen Sie sich die Hände."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có \"tự\" (\"tự mặc quần áo\") nhưng hầu như không dùng. Tiếng Đức nhiều động từ BẮT BUỘC có mich/dich/sich, bỏ đi là sai: Ich freue mich (không nói Ich freue). Người Việt hay quên đại từ hoặc dùng sai ngôi (Ich freue sich).",
+  "correct": ["Ich freue mich auf das Wochenende.", "Beeil dich!", "Wir treffen uns um acht.", "Ich wasche mir die Hände."],
+  "wrong": [
+   {"text": "Ich freue auf den Urlaub.", "fix": "Ich freue mich auf den Urlaub.", "why_vi": "sich freuen cần mich."},
+   {"text": "Ich interessiere sich für Musik.", "fix": "Ich interessiere mich für Musik.", "why_vi": "ich → mich."},
+   {"text": "Ich wasche mich die Hände.", "fix": "Ich wasche mir die Hände.", "why_vi": "Có tân ngữ die Hände → Dativ: mir."},
+   {"text": "Setz dich, Herr Lange!", "fix": "Setzen Sie sich, Herr Lange!", "why_vi": "Với Herr Lange dùng Sie: Setzen Sie sich."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Buổi sáng bận rộn",
+  "lines": [
+   {"speaker": "Mutter", "text": "Minh, steh auf! Es ist schon sieben!", "vi": "Minh, dậy đi! Bảy giờ rồi!"},
+   {"speaker": "Minh", "text": "Ich bin so müde. Ich will mich noch ein bisschen ausruhen.", "vi": "Con mệt quá. Con muốn nằm thêm chút nữa."},
+   {"speaker": "Mutter", "text": "Nein, beeil dich! Du musst dich noch duschen und anziehen.", "vi": "Không, nhanh lên! Con còn phải tắm và thay đồ."},
+   {"speaker": "Minh", "text": "Okay, okay. Wo ist meine Zahnbürste?", "vi": "Vâng, vâng. Bàn chải đánh răng của con đâu?"},
+   {"speaker": "Mutter", "text": "Im Bad, neben dem Handtuch. Und vergiss nicht: Wir treffen uns um fünf mit Oma!", "vi": "Trong phòng tắm, cạnh khăn tắm. Và đừng quên: năm giờ mình gặp bà nhé!"}
+  ],
+  "questions": [
+   {"q_vi": "Wie spät ist es?", "options": ["sieben Uhr", "fünf Uhr", "acht Uhr"], "answer": 0},
+   {"q_vi": "Wo ist die Zahnbürste?", "options": ["im Bad neben dem Handtuch", "in der Küche", "im Schlafzimmer"], "answer": 0},
+   {"q_vi": "Wen treffen sie um fünf?", "options": ["die Oma", "den Lehrer", "einen Freund"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thói quen của một hướng dẫn viên",
+  "text": "Mein Alltag als Reiseführerin ist nie langweilig. Ich stehe um fünf Uhr auf, dusche mich und ziehe mich schnell an. Um sechs treffe ich mich mit der Gruppe im Hotel. Die Gäste interessieren sich vor allem für Geschichte und Essen. Am Abend bin ich oft müde, aber ich freue mich immer auf den nächsten Tag. Am Wochenende ruhe ich mich aus und mache den Haushalt.",
+  "vi": "Cuộc sống thường ngày của một hướng dẫn viên như tôi không bao giờ nhàm chán. Tôi dậy lúc năm giờ, tắm và thay đồ thật nhanh. Sáu giờ tôi gặp đoàn ở khách sạn. Khách chủ yếu quan tâm đến lịch sử và ẩm thực. Buổi tối tôi thường mệt nhưng luôn mong đến ngày hôm sau. Cuối tuần tôi nghỉ ngơi và làm việc nhà.",
+  "questions": [
+   {"q_vi": "Wann trifft sie die Gruppe?", "options": ["um sechs Uhr", "um fünf Uhr", "am Abend"], "answer": 0},
+   {"q_vi": "Wofür interessieren sich die Gäste?", "options": ["für Geschichte und Essen", "für Sport", "für Mode"], "answer": 0},
+   {"q_vi": "Was macht sie am Wochenende?", "options": ["Sie ruht sich aus.", "Sie arbeitet.", "Sie reist."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich freue mich auf das Wochenende.", "vi": "Tôi mong đến cuối tuần."},
+  {"text": "Beeil dich bitte!", "vi": "Nhanh lên nhé!"},
+  {"text": "Setzen Sie sich bitte.", "vi": "Mời ông/bà ngồi."},
+  {"text": "Ich interessiere mich für Geschichte.", "vi": "Tôi quan tâm đến lịch sử."},
+  {"text": "Wir treffen uns um acht vor dem Hotel.", "vi": "Chúng ta gặp nhau lúc tám giờ trước khách sạn."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich freue mich auf den Urlaub.", "vi": "Tôi mong chờ kỳ nghỉ."},
+   {"answer": "Wir treffen uns um acht.", "vi": "Chúng ta gặp nhau lúc tám giờ."},
+   {"answer": "Ich wasche mir die Hände.", "vi": "Tôi rửa tay."},
+   {"answer": "Setzen Sie sich bitte!", "vi": "Mời ông/bà ngồi!"},
+   {"answer": "Er interessiert sich für Fußball.", "vi": "Anh ấy quan tâm đến bóng đá."}
+  ],
+  "gap": [
+   {"text": "Ich freue ___ auf Samstag.", "vi": "Tôi mong đến thứ bảy.", "options": ["mich", "mir", "sich"], "answer": "mich", "hint_vi": "ich → mich"},
+   {"text": "Beeil ___!", "vi": "Nhanh lên! (du)", "options": ["dich", "dir", "sich"], "answer": "dich", "hint_vi": "du → dich"},
+   {"text": "Er setzt ___ auf das Sofa.", "vi": "Anh ấy ngồi xuống sofa.", "options": ["sich", "ihn", "ihm"], "answer": "sich", "hint_vi": "er → sich"},
+   {"text": "Wir treffen ___ vor dem Kino.", "vi": "Chúng ta gặp nhau trước rạp phim.", "options": ["uns", "euch", "sich"], "answer": "uns", "hint_vi": "wir → uns"},
+   {"text": "Ich putze ___ die Zähne.", "vi": "Tôi đánh răng.", "options": ["mir", "mich"], "answer": "mir", "hint_vi": "có tân ngữ die Zähne → Dativ: mir"},
+   {"text": "Sie interessiert sich ___ Musik.", "vi": "Cô ấy quan tâm đến âm nhạc.", "options": ["für", "auf", "über"], "answer": "für", "hint_vi": "sich interessieren für"}
+  ],
+  "dictation": [
+   {"text": "Ich freue mich.", "vi": "Tôi rất vui."},
+   {"text": "Wir treffen uns um acht.", "vi": "Chúng ta gặp nhau lúc tám giờ."},
+   {"text": "Beeil dich!", "vi": "Nhanh lên!"}
+  ],
+  "dialogue": {
+   "title_vi": "Hẹn giờ tập trung với đoàn", "scene_vi": "Cuối buổi, mày dặn đoàn khách lịch ngày mai (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Klein", "text": "Wann treffen wir uns morgen?", "vi": "Mai mình gặp nhau lúc mấy giờ?"},
+    {"choose": [
+     {"text": "Wir treffen uns um halb acht in der Lobby.", "ok": true, "why_vi": "sich treffen → wir treffen uns."},
+     {"text": "Wir treffen sich um halb acht.", "ok": false, "why_vi": "wir → uns."}
+    ]},
+    {"speaker": "Frau Klein", "text": "So früh! Dann muss ich mich beeilen.", "vi": "Sớm thế! Vậy tôi phải nhanh mới được."},
+    {"choose": [
+     {"text": "Ja, aber am Nachmittag können Sie sich ausruhen.", "ok": true, "why_vi": "sich ausruhen với Sie → sich."},
+     {"text": "Ja, aber am Nachmittag können Sie ausruhen.", "ok": false, "why_vi": "Thiếu đại từ phản thân: sich ausruhen."}
+    ]},
+    {"speaker": "Frau Klein", "text": "Gut. Ich freue mich schon auf die Bootstour!", "vi": "Được. Tôi đang rất mong chuyến đi thuyền!"},
+    {"choose": [
+     {"text": "Ich freue mich auch!", "ok": true, "why_vi": "ich → mich."},
+     {"text": "Ich freue sich auch!", "ok": false, "why_vi": "ich → mich, không phải sich."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "freue", "sich", "auf", "den", "Urlaub."], "wrong": 2, "fix": "mich", "why_vi": "ich → mich."},
+   {"words": ["Wir", "treffen", "sich", "um", "acht."], "wrong": 2, "fix": "uns", "why_vi": "wir → uns."},
+   {"words": ["Ich", "wasche", "mich", "die", "Hände."], "wrong": 2, "fix": "mir", "why_vi": "Có tân ngữ → Dativ: mir."},
+   {"words": ["Er", "interessiert", "sich", "auf", "Musik."], "wrong": 3, "fix": "für", "why_vi": "sich interessieren für."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Du musst ___ beeilen.", "options": ["dich", "dir", "sich"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie (họ) treffen ___ am Bahnhof.", "options": ["sich", "uns", "ihnen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich kämme ___ die Haare.", "options": ["mir", "mich"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich freue mich ___ die Ferien. (mong chờ)", "options": ["auf", "für", "an"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Mời khách ngồi:", "options": ["Setz dich!", "Setzen Sie sich!", "Setzen Sie!"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sich ausruhen\" nghĩa là gì?", "options": ["nghỉ ngơi", "khẩn trương", "mặc đồ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Zahnbürste\" là gì?", "options": ["bàn chải đánh răng", "khăn tắm", "lược"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"khăn tắm\"", "answer": ["das Handtuch"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Đại từ phản thân của \"wir\"", "answer": ["uns"]},
+  {"type": "listen", "skill": "listening", "audio": "Wir treffen uns um fünf mit Oma.", "q_vi": "Wann treffen sie sich?", "options": ["um fünf", "um sieben", "um acht"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ich interessiere mich für Geschichte.", "q_vi": "Người nói quan tâm gì?", "options": ["lịch sử", "âm nhạc", "thể thao"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Am Wochenende ruhe ich mich aus und mache den Haushalt.", "q_vi": "Was macht sie am Wochenende?", "options": ["Sie ruht sich aus.", "Sie trifft Gäste."], "answer": 0}
+ ]}
+}

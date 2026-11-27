@@ -63,6 +63,12 @@ group('Nội dung khóa học', () => {
             if (sec.skill === 'listening' && !q.audio) errs.push(`${lv.id} ${sec.id} câu ${i + 1}: thiếu audio`);
           }
           if (sec.form) for (const f of sec.form.fields) if (!f.answer?.length) errs.push(`${lv.id}: ô ${f.label} thiếu đáp án`);
+          if (sec.skill === 'writing') {
+            const tasks = sec.tasks || (sec.task ? [sec.task] : []);
+            if (!tasks.length) errs.push(`${lv.id}: phần Viết không có bài viết`);
+            for (const tk of tasks) if (!tk.prompt_vi || !tk.sample || !tk.checklist_vi?.length) errs.push(`${lv.id}: bài viết thiếu đề / bài mẫu / checklist`);
+          }
+          if (sec.skill === 'speaking' && !sec.parts?.length) errs.push(`${lv.id}: phần Nói không có câu hỏi`);
         }
       }
       assert(!errs.length, errs.join('\n'));

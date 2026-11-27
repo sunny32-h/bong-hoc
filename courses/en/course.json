@@ -122,100 +122,115 @@
      "order": 0,
      "title": "Last weekend",
      "title_vi": "Cuối tuần trước",
-     "grammar_vi": "Past simple có quy tắc; -ed"
+     "grammar_vi": "Past simple có quy tắc; -ed",
+     "file": "a2/u00.json"
     },
     {
      "id": "en-a2-u01",
      "order": 1,
      "title": "Travel stories",
      "title_vi": "Chuyện du lịch",
-     "grammar_vi": "Past simple bất quy tắc"
+     "grammar_vi": "Past simple bất quy tắc",
+     "file": "a2/u01.json"
     },
     {
      "id": "en-a2-u02",
      "order": 2,
      "title": "Plans",
      "title_vi": "Kế hoạch",
-     "grammar_vi": "going to"
+     "grammar_vi": "going to",
+     "file": "a2/u02.json"
     },
     {
      "id": "en-a2-u03",
      "order": 3,
      "title": "Predictions & offers",
      "title_vi": "Dự đoán, đề nghị",
-     "grammar_vi": "will / going to"
+     "grammar_vi": "will / going to",
+     "file": "a2/u03.json"
     },
     {
      "id": "en-a2-u04",
      "order": 4,
      "title": "Shopping",
      "title_vi": "Mua sắm",
-     "grammar_vi": "Đếm được / không đếm được"
+     "grammar_vi": "Đếm được / không đếm được",
+     "file": "a2/u04.json"
     },
     {
      "id": "en-a2-u05",
      "order": 5,
      "title": "Comparing places",
      "title_vi": "So sánh địa điểm",
-     "grammar_vi": "So sánh hơn và nhất"
+     "grammar_vi": "So sánh hơn và nhất",
+     "file": "a2/u05.json"
     },
     {
      "id": "en-a2-u06",
      "order": 6,
      "title": "Habits",
      "title_vi": "Thói quen",
-     "grammar_vi": "Trạng từ tần suất"
+     "grammar_vi": "Trạng từ tần suất",
+     "file": "a2/u06.json"
     },
     {
      "id": "en-a2-u07",
      "order": 7,
      "title": "Experiences",
      "title_vi": "Trải nghiệm",
-     "grammar_vi": "Present perfect cơ bản"
+     "grammar_vi": "Present perfect cơ bản",
+     "file": "a2/u07.json"
     },
     {
      "id": "en-a2-u08",
      "order": 8,
      "title": "Rules & advice",
      "title_vi": "Quy định, lời khuyên",
-     "grammar_vi": "should, must, have to"
+     "grammar_vi": "should, must, have to",
+     "file": "a2/u08.json"
     },
     {
      "id": "en-a2-u09",
      "order": 9,
      "title": "At the hotel",
      "title_vi": "Ở khách sạn",
-     "grammar_vi": "can/could, would like"
+     "grammar_vi": "can/could, would like",
+     "file": "a2/u09.json"
     },
     {
      "id": "en-a2-u10",
      "order": 10,
      "title": "Telling a story",
      "title_vi": "Kể chuyện",
-     "grammar_vi": "Liên từ"
+     "grammar_vi": "Liên từ",
+     "file": "a2/u10.json"
     },
     {
      "id": "en-a2-u11",
      "order": 11,
      "title": "Describing",
      "title_vi": "Miêu tả",
-     "grammar_vi": "Tính từ và trạng từ"
+     "grammar_vi": "Tính từ và trạng từ",
+     "file": "a2/u11.json"
     },
     {
      "id": "en-a2-u12",
      "order": 12,
      "title": "What happened?",
      "title_vi": "Chuyện gì xảy ra?",
-     "grammar_vi": "Past continuous"
+     "grammar_vi": "Past continuous",
+     "file": "a2/u12.json"
     },
     {
      "id": "en-a2-u13",
      "order": 13,
      "title": "Articles deep-dive",
      "title_vi": "Mạo từ chuyên sâu",
-     "grammar_vi": "a/an/the/không mạo từ"
+     "grammar_vi": "a/an/the/không mạo từ",
+     "file": "a2/u13.json"
     }
-   ]
+   ],
+   "levelTest": "a2/level-test.json"
   },
   {
    "id": "B1",

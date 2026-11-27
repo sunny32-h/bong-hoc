@@ -288,6 +288,7 @@ import { pickPlacementItems, placementResult } from '../app/screens/placement.js
 import { levelScore } from '../app/screens/leveltest.js';
 import { gamesFor } from '../app/games/index.js';
 import { LANGS } from '../app/lang/index.js';
+import { shuffleChoices } from '../app/ui/dom.js';
 
 group('Kiểm tra đầu vào và thi cuối cấp', () => {
   const mk = (id) => ({ id, title: id, test: { items: [
@@ -317,5 +318,19 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!gamesFor(LANGS.de, unit).includes('derdiedas'));
     assert(!gamesFor(LANGS.en, unit).includes('aanthe'));
     assert(!gamesFor(LANGS.de, unit).includes('match'), 'ít hơn 6 từ thì ẩn Ghép cặp');
+  });
+  test('xáo lựa chọn trắc nghiệm vẫn giữ đúng đáp án', () => {
+    const q = { q_vi: '?', options: ['đúng', 'sai 1', 'sai 2', 'sai 3'], answer: 0 };
+    const seen = new Set();
+    for (let k = 0; k < 40; k++) {
+      const r = shuffleChoices(q);
+      eq(r.options[r.answer], 'đúng');
+      eq([...r.options].sort().join(), [...q.options].sort().join());
+      seen.add(r.answer);
+    }
+    assert(seen.size > 1, 'đáp án đúng phải đổi vị trí');
+    eq(q.options[0], 'đúng', 'không sửa câu gốc');
+    const typed = { type: 'type', answer: ['x'] };
+    eq(shuffleChoices(typed), typed);
   });
 });

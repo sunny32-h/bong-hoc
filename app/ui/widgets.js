@@ -59,6 +59,7 @@ export function articleBadge(article) {
 // Hiện từ: danh từ Đức kèm mạo từ có màu
 export function wordLabel(item, course) {
   if (course === 'de' && item.pos === 'noun') return h('span', {}, articleBadge(item.article), ' ', item.lemma);
+  if (item.reflexive) return h('span', {}, h('span', { class: 'muted' }, 'sich '), item.lemma);
   return h('span', {}, item.lemma);
 }
 

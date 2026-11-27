@@ -1,0 +1,66 @@
+{
+ "id": "de-a2-level",
+ "course": "de",
+ "level": "A2",
+ "title_vi": "Thi thử cuối cấp A2",
+ "note_vi": "Bài thi thử này mô phỏng 4 phần thi của Goethe-Zertifikat A2 (Hören, Lesen, Schreiben, Sprechen) ở dạng rút gọn. Câu hỏi do app tự viết, không phải đề thật, và số câu ít hơn đề thật. Lưu ý: ở giai đoạn này app chưa đọc được bản mô tả đề chính thức của Goethe (trang tải về bị lỗi), nên cách chia phần chỉ ở mức gần đúng — hãy làm thêm đề mẫu trên trang luyện thi của Goethe-Institut. Nghe và Đọc chấm tự động; Viết và Nói tự chấm theo checklist.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "hoeren", "title": "Hören (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe thông báo, tin nhắn thoại và hội thoại ngắn (nghe lại tối đa 2 lần) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Achtung, eine Durchsage: Der Zug nach München fährt heute nicht von Gleis drei, sondern von Gleis sieben ab.", "q_vi": "Tàu đi München chạy từ đường ray số mấy?", "options": ["7", "3", "17"], "answer": 0},
+    {"audio": "Hallo Anna, hier ist Paul. Ich kann heute leider nicht kommen, weil ich krank bin. Können wir uns am Donnerstag treffen?", "q_vi": "Vì sao Paul không đến được?", "options": ["Paul bị ốm", "Paul phải làm việc", "Paul đi du lịch"], "answer": 0},
+    {"audio": "Hallo Anna, hier ist Paul. Ich kann heute leider nicht kommen, weil ich krank bin. Können wir uns am Donnerstag treffen?", "q_vi": "Paul muốn gặp khi nào?", "options": ["thứ năm", "hôm nay", "thứ bảy"], "answer": 0},
+    {"audio": "Liebe Kundinnen und Kunden, heute gibt es alle Pullover zwanzig Prozent billiger. Sie finden sie im ersten Stock.", "q_vi": "Áo len ở tầng mấy?", "options": ["tầng một (erster Stock)", "tầng trệt", "tầng hai"], "answer": 0},
+    {"audio": "Frau: Wie war dein Urlaub? Mann: Super! Wir waren zwei Wochen am Meer. Das Wetter war toll, nur am letzten Tag hat es geregnet.", "q_vi": "Thời tiết kỳ nghỉ thế nào?", "options": ["đẹp, chỉ ngày cuối mưa", "mưa suốt", "rất lạnh"], "answer": 0},
+    {"audio": "Mann: Entschuldigung, wie komme ich zum Rathaus? Frau: Nehmen Sie die Straßenbahn Linie vier und steigen Sie am Marktplatz aus.", "q_vi": "Xuống tàu điện ở đâu?", "options": ["ở Marktplatz", "ở Rathaus", "ở Bahnhof"], "answer": 0},
+    {"audio": "Praxis Doktor Weber, guten Tag. Leider ist die Praxis heute geschlossen. Ab Montag sind wir wieder von acht bis zwölf Uhr für Sie da.", "q_vi": "Từ thứ hai phòng khám mở lúc nào?", "options": ["8 giờ đến 12 giờ", "cả ngày", "từ 12 giờ"], "answer": 0},
+    {"audio": "Frau: Was schenkst du deiner Schwester zum Geburtstag? Mann: Ich weiß noch nicht. Vielleicht ein Buch, denn sie liest sehr gern.", "q_vi": "Người đàn ông có thể tặng em gái gì?", "options": ["một quyển sách", "hoa", "một chiếc áo"], "answer": 0}
+   ]
+  },
+  {
+   "id": "lesen", "title": "Lesen (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc email, quảng cáo, biển thông tin rồi chọn đáp án.",
+   "items": [
+    {"passage": "Liebe Mai, vielen Dank für deine Einladung! Ich komme gern zu deiner Party am Samstag. Ich bringe einen Kuchen mit. Leider muss ich um zehn Uhr nach Hause gehen, weil ich am Sonntag früh arbeite. Bis Samstag! Julia", "q_vi": "Julia mang gì đến?", "options": ["bánh ngọt", "hoa", "đồ uống"], "answer": 0},
+    {"passage": "Liebe Mai, vielen Dank für deine Einladung! Ich komme gern zu deiner Party am Samstag. Ich bringe einen Kuchen mit. Leider muss ich um zehn Uhr nach Hause gehen, weil ich am Sonntag früh arbeite. Bis Samstag! Julia", "q_vi": "Vì sao Julia phải về lúc 10 giờ?", "options": ["Chủ nhật cô ấy làm việc sớm", "Cô ấy bị ốm", "Cô ấy không thích tiệc"], "answer": 0},
+    {"passage": "Stadtbibliothek: Öffnungszeiten Mo–Fr 10–19 Uhr, Sa 10–14 Uhr, So geschlossen. Bücher können Sie vier Wochen ausleihen.", "q_vi": "Thứ bảy thư viện đóng cửa lúc mấy giờ?", "options": ["14 giờ", "19 giờ", "Thứ bảy đóng cửa"], "answer": 0},
+    {"passage": "Stadtbibliothek: Öffnungszeiten Mo–Fr 10–19 Uhr, Sa 10–14 Uhr, So geschlossen. Bücher können Sie vier Wochen ausleihen.", "q_vi": "Được mượn sách bao lâu?", "options": ["bốn tuần", "hai tuần", "một tháng rưỡi"], "answer": 0},
+    {"passage": "Wohnung zu vermieten: 2 Zimmer, Küche, Bad, Balkon, 55 m², im dritten Stock, mit Aufzug. Miete: 650 Euro warm. Haustiere nicht erlaubt.", "q_vi": "Có được nuôi thú cưng không?", "options": ["không", "có", "chỉ mèo"], "answer": 0},
+    {"passage": "Wohnung zu vermieten: 2 Zimmer, Küche, Bad, Balkon, 55 m², im dritten Stock, mit Aufzug. Miete: 650 Euro warm. Haustiere nicht erlaubt.", "q_vi": "Căn hộ có gì?", "options": ["ban công và thang máy", "vườn", "ba phòng ngủ"], "answer": 0},
+    {"passage": "Sprachkurs Deutsch A2 – Abendkurs: dienstags und donnerstags von 18 bis 20 Uhr. Beginn: 3. März. Anmeldung bis 20. Februar im Büro oder online.", "q_vi": "Hạn đăng ký là khi nào?", "options": ["20 tháng 2", "3 tháng 3", "thứ ba"], "answer": 0},
+    {"passage": "Hallo Tom, ich bin jetzt in Hanoi. Die Stadt ist lauter als Berlin, aber das Essen ist fantastisch! Gestern habe ich eine Bootstour in der Halong-Bucht gemacht. Morgen fahre ich mit dem Nachtzug nach Hue. Liebe Grüße, Sara", "q_vi": "Ngày mai Sara làm gì?", "options": ["đi tàu đêm vào Huế", "đi thuyền ở vịnh Hạ Long", "bay về Berlin"], "answer": 0}
+   ]
+  },
+  {
+   "id": "schreiben", "title": "Schreiben (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết ngắn. Viết xong mới mở bài mẫu, rồi tự chấm theo checklist.",
+   "tasks": [
+    {
+     "title_vi": "Tin nhắn SMS (khoảng 20–30 từ)",
+     "prompt_vi": "Mày hẹn bạn Lukas đi ăn tối lúc 19 giờ nhưng xe buýt bị muộn. Viết tin nhắn cho Lukas: xin lỗi, nói vì sao mày đến muộn, nói mấy giờ mày đến.",
+     "checklist_vi": ["Có lời gọi (Hallo Lukas / Lieber Lukas)", "Có xin lỗi", "Có lý do (weil … / denn …)", "Có giờ đến", "Sau weil động từ ở cuối câu", "Có lời kết và tên"],
+     "sample": "Hallo Lukas, es tut mir leid, ich komme später. Mein Bus hat Verspätung, weil es einen Unfall gibt. Ich bin um halb acht im Restaurant. Bis gleich! Lan"
+    },
+    {
+     "title_vi": "Email (khoảng 30–40 từ)",
+     "prompt_vi": "Cô giáo Frau Schmidt mời lớp đi dã ngoại vào thứ bảy. Mày không đi được. Viết email cho Frau Schmidt (dùng Sie): cảm ơn lời mời, nói vì sao không đi được, hỏi lần sau đi khi nào.",
+     "checklist_vi": ["Mở đầu trang trọng (Liebe Frau Schmidt, / Sehr geehrte Frau Schmidt,)", "Dùng Sie / Ihnen nhất quán", "Có cảm ơn lời mời", "Có lý do không đi được", "Có một câu hỏi", "Kết thư trang trọng (Viele Grüße / Mit freundlichen Grüßen)", "Danh từ viết hoa, động từ vị trí thứ hai"],
+     "sample": "Liebe Frau Schmidt, vielen Dank für Ihre Einladung zum Ausflug. Leider kann ich am Samstag nicht kommen, weil meine Eltern mich besuchen. Wann machen wir den nächsten Ausflug? Ich komme dann sehr gern mit. Viele Grüße, Lan Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "sprechen", "title": "Sprechen (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp. Ở đây mày tự luyện: đọc yêu cầu, thu âm câu trả lời, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Phần 1: Hỏi và trả lời theo thẻ", "prompt": "Karten: Wohnort? · Freizeit? · Arbeit / Studium? · Urlaub?", "prompt_vi": "Với mỗi thẻ, tự đặt một câu hỏi rồi tự trả lời bằng 1–2 câu.", "sample": "Wo wohnst du? – Ich wohne in Hanoi, in der Nähe vom Westsee. Was machst du in deiner Freizeit? – Ich lese gern und gehe oft schwimmen."},
+    {"title_vi": "Phần 2: Kể về bản thân", "prompt": "Thema: Mein letztes Wochenende", "prompt_vi": "Kể 5–7 câu về cuối tuần trước: đi đâu, với ai, làm gì, thấy thế nào (dùng Perfekt).", "sample": "Am Samstag bin ich mit meiner Freundin ins Kino gegangen. Danach haben wir in einem kleinen Restaurant gegessen. Am Sonntag habe ich lange geschlafen und meine Großeltern besucht. Das Wochenende war sehr schön."},
+    {"title_vi": "Phần 3: Cùng nhau lên kế hoạch", "prompt": "Sie möchten mit einem Freund ein Geschenk für eine Kollegin kaufen. Wann haben Sie beide Zeit?", "prompt_vi": "Tưởng tượng đang bàn với bạn: đề xuất thời gian, từ chối lịch sự một đề xuất, rồi chốt (Wie wäre es am …? / Da kann ich leider nicht. / Gut, dann treffen wir uns …).", "sample": "Wie wäre es am Montagabend? – Da kann ich leider nicht, ich habe einen Termin. Hast du am Dienstag Zeit? – Ja, am Dienstag nach der Arbeit passt es. Gut, dann treffen wir uns um sechs vor dem Kaufhaus."}
+   ],
+   "checklist_vi": ["Nói đủ ý được yêu cầu", "Perfekt đúng (haben/sein + Partizip II)", "Câu phụ (weil, dass) có động từ cuối câu", "Phát âm rõ ä ö ü, ch, r", "Nói trôi chảy, có từ nối (dann, danach, aber)"]
+  }
+ ]
+}

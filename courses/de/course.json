@@ -138,100 +138,115 @@
      "order": 0,
      "title": "Erinnerungen",
      "title_vi": "Kỷ niệm",
-     "grammar_vi": "Perfekt với haben"
+     "grammar_vi": "Perfekt với haben",
+     "file": "a2/u00.json"
     },
     {
      "id": "de-a2-u01",
      "order": 1,
      "title": "Reisen & Urlaub",
      "title_vi": "Du lịch",
-     "grammar_vi": "Perfekt với sein"
+     "grammar_vi": "Perfekt với sein",
+     "file": "a2/u01.json"
     },
     {
      "id": "de-a2-u02",
      "order": 2,
      "title": "Wohnen",
      "title_vi": "Nhà ở",
-     "grammar_vi": "Giới từ hai cách"
+     "grammar_vi": "Giới từ hai cách",
+     "file": "a2/u02.json"
     },
     {
      "id": "de-a2-u03",
      "order": 3,
      "title": "Geschenke & Feste",
      "title_vi": "Quà và lễ",
-     "grammar_vi": "Dativ"
+     "grammar_vi": "Dativ",
+     "file": "a2/u03.json"
     },
     {
      "id": "de-a2-u04",
      "order": 4,
      "title": "In der Stadt unterwegs",
      "title_vi": "Đi trong phố",
-     "grammar_vi": "Giới từ + Dativ / + Akkusativ"
+     "grammar_vi": "Giới từ + Dativ / + Akkusativ",
+     "file": "a2/u04.json"
     },
     {
      "id": "de-a2-u05",
      "order": 5,
      "title": "Gesundheit & Gefühle",
      "title_vi": "Sức khỏe, cảm xúc",
-     "grammar_vi": "weil; deshalb"
+     "grammar_vi": "weil; deshalb",
+     "file": "a2/u05.json"
     },
     {
      "id": "de-a2-u06",
      "order": 6,
      "title": "Arbeit & Bewerbung",
      "title_vi": "Xin việc",
-     "grammar_vi": "dass; Präteritum Modalverben"
+     "grammar_vi": "dass; Präteritum Modalverben",
+     "file": "a2/u06.json"
     },
     {
      "id": "de-a2-u07",
      "order": 7,
      "title": "Mode & Einkaufen",
      "title_vi": "Thời trang",
-     "grammar_vi": "Đuôi tính từ (mạo từ xác định)"
+     "grammar_vi": "Đuôi tính từ (mạo từ xác định)",
+     "file": "a2/u07.json"
     },
     {
      "id": "de-a2-u08",
      "order": 8,
      "title": "Vergleiche",
      "title_vi": "So sánh",
-     "grammar_vi": "So sánh hơn và nhất"
+     "grammar_vi": "So sánh hơn và nhất",
+     "file": "a2/u08.json"
     },
     {
      "id": "de-a2-u09",
      "order": 9,
      "title": "Alltag",
      "title_vi": "Sinh hoạt",
-     "grammar_vi": "Động từ phản thân"
+     "grammar_vi": "Động từ phản thân",
+     "file": "a2/u09.json"
     },
     {
      "id": "de-a2-u10",
      "order": 10,
      "title": "Medien",
      "title_vi": "Truyền thông",
-     "grammar_vi": "wenn; câu hỏi gián tiếp"
+     "grammar_vi": "wenn; câu hỏi gián tiếp",
+     "file": "a2/u10.json"
     },
     {
      "id": "de-a2-u11",
      "order": 11,
      "title": "Essen gehen",
      "title_vi": "Đi ăn",
-     "grammar_vi": "Đuôi tính từ (mạo từ không xác định)"
+     "grammar_vi": "Đuôi tính từ (mạo từ không xác định)",
+     "file": "a2/u11.json"
     },
     {
      "id": "de-a2-u12",
      "order": 12,
      "title": "Pläne & Termine",
      "title_vi": "Kế hoạch",
-     "grammar_vi": "Giới từ thời gian"
+     "grammar_vi": "Giới từ thời gian",
+     "file": "a2/u12.json"
     },
     {
      "id": "de-a2-u13",
      "order": 13,
      "title": "Natur & Umwelt",
      "title_vi": "Thiên nhiên",
-     "grammar_vi": "Động từ đi với giới từ"
+     "grammar_vi": "Động từ đi với giới từ",
+     "file": "a2/u13.json"
     }
-   ]
+   ],
+   "levelTest": "a2/level-test.json"
   },
   {
    "id": "B1",

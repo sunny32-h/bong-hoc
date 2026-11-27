@@ -1,0 +1,977 @@
+{
+ "id": "en-a2-u12",
+ "course": "en",
+ "level": "A2",
+ "order": 12,
+ "title": "What happened?",
+ "title_vi": "Chuyện gì xảy ra?",
+ "can_do_vi": [
+  "Tôi có thể kể sự cố: mất đồ, tai nạn nhỏ, bị trộm.",
+  "Tôi dùng quá khứ tiếp diễn (was/were + V-ing) cho hành động đang diễn ra và when/while.",
+  "Tôi giúp khách trình báo sự việc đơn giản."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u12-v01",
+   "lemma": "noise",
+   "pos": "noun",
+   "article": "a",
+   "plural": "noises",
+   "plural_sound": "iz",
+   "meaning_vi": "tiếng động, tiếng ồn",
+   "examples": [
+    {
+     "en": "I heard a strange noise at night.",
+     "vi": "Đêm qua tôi nghe một tiếng động lạ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnɔɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v02",
+   "lemma": "thief",
+   "pos": "noun",
+   "article": "a",
+   "plural": "thieves",
+   "plural_sound": "z",
+   "irregular": true,
+   "meaning_vi": "kẻ trộm",
+   "examples": [
+    {
+     "en": "A thief took her phone while she was sleeping.",
+     "vi": "Kẻ trộm lấy điện thoại khi cô ấy đang ngủ."
+    }
+   ],
+   "tip_vi": "Số nhiều bất quy tắc: thief → thieves (f → ves).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈθiːf/",
+    "us_plural": "/θiːvz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v03",
+   "lemma": "wallet",
+   "pos": "noun",
+   "article": "a",
+   "plural": "wallets",
+   "plural_sound": "s",
+   "meaning_vi": "ví tiền",
+   "examples": [
+    {
+     "en": "I lost my wallet on the bus.",
+     "vi": "Tôi mất ví trên xe buýt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɔlət/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v04",
+   "lemma": "fire",
+   "pos": "noun",
+   "article": "a",
+   "plural": "fires",
+   "plural_sound": "z",
+   "meaning_vi": "đám cháy; lửa",
+   "examples": [
+    {
+     "en": "There was a fire in the kitchen.",
+     "vi": "Có một đám cháy trong bếp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfaɪɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v05",
+   "lemma": "neighbor",
+   "pos": "noun",
+   "article": "a",
+   "plural": "neighbors",
+   "plural_sound": "z",
+   "meaning_vi": "hàng xóm",
+   "examples": [
+    {
+     "en": "My neighbor was watering the plants.",
+     "vi": "Hàng xóm tôi đang tưới cây."
+    }
+   ],
+   "tip_vi": "Mỹ: neighbor; Anh: neighbour.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈneɪbɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v06",
+   "lemma": "ambulance",
+   "pos": "noun",
+   "article": "an",
+   "plural": "ambulances",
+   "plural_sound": "iz",
+   "meaning_vi": "xe cứu thương",
+   "examples": [
+    {
+     "en": "Please call an ambulance!",
+     "vi": "Làm ơn gọi xe cứu thương!"
+    }
+   ],
+   "tip_vi": "Ở Việt Nam số cấp cứu là 115.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈæmbjələns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v07",
+   "lemma": "hospital",
+   "pos": "noun",
+   "article": "a",
+   "plural": "hospitals",
+   "plural_sound": "z",
+   "meaning_vi": "bệnh viện",
+   "examples": [
+    {
+     "en": "They took him to the hospital.",
+     "vi": "Họ đưa anh ấy vào bệnh viện."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhɑspɪtl̩/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v08",
+   "lemma": "steal",
+   "pos": "verb",
+   "s3": "steals",
+   "past": "stole",
+   "irregular": true,
+   "meaning_vi": "lấy trộm",
+   "examples": [
+    {
+     "en": "Someone stole my bike!",
+     "vi": "Ai đó lấy trộm xe đạp của tôi!"
+    }
+   ],
+   "tip_vi": "steal – stole – stolen.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/stiːl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v09",
+   "lemma": "shout",
+   "pos": "verb",
+   "s3": "shouts",
+   "past": "shouted",
+   "meaning_vi": "hét lên",
+   "examples": [
+    {
+     "en": "She shouted for help.",
+     "vi": "Cô ấy hét lên kêu cứu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃaʊt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v10",
+   "lemma": "drop",
+   "pos": "verb",
+   "s3": "drops",
+   "past": "dropped",
+   "meaning_vi": "đánh rơi",
+   "examples": [
+    {
+     "en": "I dropped my phone while I was walking.",
+     "vi": "Tôi đánh rơi điện thoại khi đang đi bộ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/drɑp/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v11",
+   "lemma": "crash",
+   "pos": "verb",
+   "s3": "crashes",
+   "past": "crashed",
+   "meaning_vi": "đâm, va chạm",
+   "examples": [
+    {
+     "en": "Two motorbikes crashed at the corner.",
+     "vi": "Hai xe máy va nhau ở góc đường."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkræʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v12",
+   "lemma": "slip",
+   "pos": "verb",
+   "s3": "slips",
+   "past": "slipped",
+   "meaning_vi": "trượt chân",
+   "examples": [
+    {
+     "en": "He slipped on the wet floor.",
+     "vi": "Anh ấy trượt chân trên sàn ướt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈslɪp/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v13",
+   "lemma": "hurt",
+   "pos": "verb",
+   "s3": "hurts",
+   "past": "hurt",
+   "irregular": true,
+   "meaning_vi": "làm đau; bị đau",
+   "examples": [
+    {
+     "en": "My leg hurts.",
+     "vi": "Chân tôi đau."
+    }
+   ],
+   "tip_vi": "hurt – hurt – hurt. I hurt my arm = Tôi bị đau tay.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/hɝt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v14",
+   "lemma": "ring",
+   "pos": "verb",
+   "s3": "rings",
+   "past": "rang",
+   "irregular": true,
+   "meaning_vi": "reo, rung chuông",
+   "examples": [
+    {
+     "en": "The phone rang while we were having dinner.",
+     "vi": "Điện thoại reo khi chúng tôi đang ăn tối."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v15",
+   "lemma": "while",
+   "pos": "conj",
+   "meaning_vi": "trong khi",
+   "examples": [
+    {
+     "en": "While I was shopping, it started to rain.",
+     "vi": "Trong khi tôi đang mua sắm thì trời mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/(h)waɪl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u12-v16",
+   "lemma": "during",
+   "pos": "prep",
+   "meaning_vi": "trong suốt",
+   "examples": [
+    {
+     "en": "It rained during the night.",
+     "vi": "Trời mưa suốt đêm."
+    }
+   ],
+   "tip_vi": "during + danh từ (during the night); while + mệnh đề (while I was sleeping).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdɝɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-past-continuous",
+  "title_vi": "Quá khứ tiếp diễn · when / while",
+  "explain_vi": [
+   "Cấu trúc: was/were + V-ing: I/he/she/it was walking; you/we/they were walking. Phủ định: wasn't/weren't walking. Câu hỏi: Were you sleeping?",
+   "Dùng cho hành động ĐANG diễn ra tại một thời điểm trong quá khứ: At 8 p.m. we were having dinner.",
+   "Kết hợp với quá khứ đơn: hành động dài (tiếp diễn) bị hành động ngắn (quá khứ đơn) cắt ngang: I was walking when I dropped my phone.",
+   "when + hành động ngắn (quá khứ đơn): We were sleeping when the phone rang. while + hành động dài (tiếp diễn): While we were sleeping, the phone rang.",
+   "Hai hành động dài song song: While I was cooking, my sister was cleaning.",
+   "Một số động từ chỉ trạng thái (know, like, want, have = sở hữu) không dùng dạng tiếp diễn."
+  ],
+  "table": {
+   "head": [
+    "",
+    "quá khứ tiếp diễn (dài)",
+    "quá khứ đơn (ngắn)"
+   ],
+   "rows": [
+    [
+     "ví dụ 1",
+     "I was walking",
+     "when I dropped my phone."
+    ],
+    [
+     "ví dụ 2",
+     "While she was sleeping,",
+     "a thief took her bag."
+    ],
+    [
+     "ví dụ 3",
+     "We were having dinner",
+     "when the phone rang."
+    ],
+    [
+     "chủ ngữ",
+     "I/he/she/it was · you/we/they were",
+     "mọi ngôi giống nhau"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"đang\" cho cả hiện tại và quá khứ: \"Lúc đó tôi đang đi bộ thì làm rơi điện thoại\". Tiếng Anh tách: was walking (đang, nền câu chuyện) + dropped (sự việc chen vào). Lỗi hay gặp: dùng tiếp diễn cho cả hai (\"I was walking when I was dropping…\") hoặc nhầm was/were.",
+  "correct": [
+   "I was walking when I dropped my phone.",
+   "While we were sleeping, the phone rang.",
+   "What were you doing at eight?",
+   "They weren't listening."
+  ],
+  "wrong": [
+   {
+    "text": "I was walk when I dropped my phone.",
+    "fix": "I was walking when I dropped my phone.",
+    "why_vi": "was + V-ing."
+   },
+   {
+    "text": "We was having dinner.",
+    "fix": "We were having dinner.",
+    "why_vi": "we → were."
+   },
+   {
+    "text": "While I was sleeping, the phone was ringing.",
+    "fix": "While I was sleeping, the phone rang.",
+    "why_vi": "Hành động ngắn chen vào → quá khứ đơn."
+   },
+   {
+    "text": "It rained while the night.",
+    "fix": "It rained during the night.",
+    "why_vi": "Trước danh từ → during."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách bị mất ví",
+  "lines": [
+   {
+    "speaker": "Guest",
+    "text": "Excuse me, I think someone stole my wallet!",
+    "vi": "Xin lỗi, hình như có người lấy trộm ví của tôi!"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Oh no! What were you doing when it happened?",
+    "vi": "Ôi! Lúc đó anh đang làm gì?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "I was taking photos at the market. A man was standing very close to me.",
+    "vi": "Tôi đang chụp ảnh ở chợ. Có một người đàn ông đứng rất sát tôi."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Was there a lot of money in it?",
+    "vi": "Trong ví có nhiều tiền không?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "About fifty dollars and my credit card. Luckily, my passport was in the hotel.",
+    "vi": "Khoảng năm mươi đô và thẻ tín dụng. May mà hộ chiếu để ở khách sạn."
+   },
+   {
+    "speaker": "Guide",
+    "text": "First, let's call your bank. Then I'll take you to the police station.",
+    "vi": "Trước tiên mình gọi ngân hàng của anh. Sau đó tôi đưa anh đến đồn công an."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What was the guest doing?",
+    "options": [
+     "taking photos at the market",
+     "eating lunch",
+     "sleeping on the bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What was in the wallet?",
+    "options": [
+     "about fifty dollars and a credit card",
+     "his passport",
+     "nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What will they do first?",
+    "options": [
+     "call the bank",
+     "go to the police",
+     "go back to the market"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Báo cáo sự việc của hướng dẫn viên",
+  "text": "Incident report, 12 May. At about 3 p.m. the group was visiting the waterfall. It was raining a little and the stones were wet. While Mr. Lee was walking down the steps, he slipped and hurt his ankle. Two guests were helping him when I arrived. I called an ambulance, and it came twenty minutes later. At the hospital the doctor said it was not broken. Mr. Lee is now resting at the hotel.",
+  "vi": "Báo cáo sự việc, ngày 12 tháng 5. Khoảng 3 giờ chiều đoàn đang tham quan thác nước. Trời mưa nhẹ và đá trơn. Khi ông Lee đang đi xuống bậc thang thì ông bị trượt chân và đau mắt cá. Hai vị khách đang đỡ ông khi tôi đến. Tôi gọi xe cấp cứu, hai mươi phút sau xe đến. Ở bệnh viện bác sĩ nói không bị gãy. Hiện ông Lee đang nghỉ ở khách sạn.",
+  "questions": [
+   {
+    "q_vi": "What was the group doing at 3 p.m.?",
+    "options": [
+     "visiting the waterfall",
+     "having lunch",
+     "shopping"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What happened to Mr. Lee?",
+    "options": [
+     "He slipped and hurt his ankle.",
+     "Someone stole his bag.",
+     "He got lost."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was his ankle broken?",
+    "options": [
+     "No, it wasn't.",
+     "Yes, it was.",
+     "The report doesn't say."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "What were you doing when it happened?",
+    "vi": "Lúc chuyện xảy ra anh/chị đang làm gì?"
+   },
+   {
+    "text": "I was walking when I dropped my phone.",
+    "vi": "Tôi đang đi bộ thì làm rơi điện thoại."
+   },
+   {
+    "text": "Someone stole my wallet!",
+    "vi": "Ai đó lấy trộm ví của tôi!"
+   },
+   {
+    "text": "Please call an ambulance.",
+    "vi": "Làm ơn gọi xe cứu thương."
+   },
+   {
+    "text": "While we were having dinner, the lights went out.",
+    "vi": "Khi chúng tôi đang ăn tối thì mất điện."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I was walking when I dropped my phone.",
+    "vi": "Tôi đang đi bộ thì làm rơi điện thoại."
+   },
+   {
+    "answer": "While we were sleeping, the phone rang.",
+    "vi": "Khi chúng tôi đang ngủ thì điện thoại reo."
+   },
+   {
+    "answer": "What were you doing at eight?",
+    "vi": "Lúc tám giờ bạn đang làm gì?"
+   },
+   {
+    "answer": "Someone stole my bike.",
+    "vi": "Ai đó lấy trộm xe đạp của tôi."
+   },
+   {
+    "answer": "He slipped on the wet floor.",
+    "vi": "Anh ấy trượt chân trên sàn ướt."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ walking when I fell.",
+    "vi": "Tôi đang đi bộ thì ngã.",
+    "options": [
+     "was",
+     "were",
+     "am"
+    ],
+    "answer": "was",
+    "hint_vi": "I → was"
+   },
+   {
+    "text": "They ___ having dinner when the phone rang.",
+    "vi": "Họ đang ăn tối thì điện thoại reo.",
+    "options": [
+     "were",
+     "was",
+     "are"
+    ],
+    "answer": "were",
+    "hint_vi": "they → were"
+   },
+   {
+    "text": "We were sleeping when the thief ___ in. (come)",
+    "vi": "Chúng tôi đang ngủ thì tên trộm vào.",
+    "options": [
+     "came",
+     "was coming",
+     "comes"
+    ],
+    "answer": "came",
+    "hint_vi": "hành động ngắn → quá khứ đơn"
+   },
+   {
+    "text": "___ I was shopping, it started to rain.",
+    "vi": "Trong khi tôi đang mua sắm thì trời mưa.",
+    "options": [
+     "While",
+     "During",
+     "When"
+    ],
+    "answer": "While",
+    "hint_vi": "+ mệnh đề dài → while"
+   },
+   {
+    "text": "It rained ___ the night.",
+    "vi": "Trời mưa suốt đêm.",
+    "options": [
+     "during",
+     "while"
+    ],
+    "answer": "during",
+    "hint_vi": "+ danh từ → during"
+   },
+   {
+    "text": "Someone ___ my wallet! (steal)",
+    "vi": "Ai đó lấy trộm ví của tôi!",
+    "answer": "stole",
+    "hint_vi": "steal → stole"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "What happened?",
+    "vi": "Chuyện gì xảy ra?"
+   },
+   {
+    "text": "I was walking home.",
+    "vi": "Tôi đang đi bộ về nhà."
+   },
+   {
+    "text": "Please call an ambulance.",
+    "vi": "Làm ơn gọi xe cứu thương."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi chuyện khách bị ngã",
+   "scene_vi": "Bà White bị ngã nhẹ ở khách sạn; mày hỏi thăm.",
+   "turns": [
+    {
+     "speaker": "Mrs. White",
+     "text": "I fell this morning. My arm hurts.",
+     "vi": "Sáng nay tôi bị ngã. Tay tôi đau."
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm so sorry! What were you doing when you fell?",
+       "ok": true,
+       "why_vi": "were you doing (tiếp diễn) + fell (quá khứ đơn)."
+      },
+      {
+       "text": "I'm so sorry! What did you doing when you fell?",
+       "ok": false,
+       "why_vi": "were you doing, không phải did you doing."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. White",
+     "text": "I was walking out of the shower, and I slipped.",
+     "vi": "Tôi đang bước ra khỏi phòng tắm thì trượt chân."
+    },
+    {
+     "choose": [
+      {
+       "text": "Would you like me to take you to the hospital?",
+       "ok": true,
+       "why_vi": "Đề nghị giúp lịch sự."
+      },
+      {
+       "text": "You was walking too fast?",
+       "ok": false,
+       "why_vi": "you → were; và câu nghe như trách khách."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. White",
+     "text": "Yes, please. I think that's a good idea.",
+     "vi": "Vâng, nhờ cô. Tôi nghĩ vậy là tốt."
+    },
+    {
+     "choose": [
+      {
+       "text": "OK. I'll call a taxi now. Please sit here and wait.",
+       "ok": true,
+       "why_vi": "Hành động ngay, chỉ dẫn rõ."
+      },
+      {
+       "text": "OK. I was calling a taxi now.",
+       "ok": false,
+       "why_vi": "Việc sắp làm → I'll call, không dùng quá khứ tiếp diễn."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "was",
+     "walk",
+     "when",
+     "I",
+     "fell."
+    ],
+    "wrong": 2,
+    "fix": "walking",
+    "why_vi": "was + V-ing."
+   },
+   {
+    "words": [
+     "We",
+     "was",
+     "having",
+     "dinner."
+    ],
+    "wrong": 1,
+    "fix": "were",
+    "why_vi": "we → were."
+   },
+   {
+    "words": [
+     "It",
+     "rained",
+     "while",
+     "the",
+     "night."
+    ],
+    "wrong": 2,
+    "fix": "during",
+    "why_vi": "+ danh từ → during."
+   },
+   {
+    "words": [
+     "Someone",
+     "stealed",
+     "my",
+     "wallet."
+    ],
+    "wrong": 1,
+    "fix": "stole",
+    "why_vi": "steal → stole."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "ambulance",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "hospital",
+    "answer": "a",
+    "why_vi": "h đọc rõ"
+   },
+   {
+    "word": "accident",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "thief",
+    "answer": "a",
+    "why_vi": "/θ/ là phụ âm"
+   },
+   {
+    "word": "empty wallet",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "neighbor",
+    "answer": "a",
+    "why_vi": "/n/ là phụ âm"
+   },
+   {
+    "word": "hour later",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "unusual noise",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "At 8 p.m. we ___ dinner.",
+    "options": [
+     "were having",
+     "was having",
+     "had having"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She was reading when the phone ___.",
+    "options": [
+     "rang",
+     "was ringing",
+     "rings"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ I was cooking, my sister was cleaning.",
+    "options": [
+     "While",
+     "During",
+     "When"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "What ___ you doing at ten?",
+    "options": [
+     "were",
+     "was",
+     "did"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "It snowed ___ the winter.",
+    "options": [
+     "during",
+     "while"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"wallet\" nghĩa là gì?",
+    "options": [
+     "ví tiền",
+     "túi xách",
+     "thẻ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"slip\" nghĩa là gì?",
+    "options": [
+     "trượt chân",
+     "đánh rơi",
+     "hét lên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"steal\"",
+    "answer": [
+     "stole"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"xe cứu thương\"",
+    "answer": [
+     "ambulance",
+     "an ambulance"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I was taking photos at the market.",
+    "q_vi": "Khách đang làm gì?",
+    "options": [
+     "chụp ảnh ở chợ",
+     "ăn trưa",
+     "ngủ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Luckily, my passport was in the hotel.",
+    "q_vi": "Hộ chiếu ở đâu?",
+    "options": [
+     "ở khách sạn",
+     "trong ví",
+     "ở chợ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "While Mr. Lee was walking down the steps, he slipped.",
+    "q_vi": "What was Mr. Lee doing when he slipped?",
+    "options": [
+     "walking down the steps",
+     "taking photos"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

@@ -1,0 +1,155 @@
+{
+ "id": "en-a2-u05", "level": "A2", "order": 5,
+ "title": "Comparing places", "title_vi": "So sánh địa điểm",
+ "can_do_vi": ["Tôi có thể so sánh hai thành phố, hai điểm đến.", "Tôi dùng so sánh hơn (-er / more) và so sánh nhất (the -est / the most).", "Tôi giới thiệu điểm đến nổi tiếng nhất cho khách."],
+ "vocab": [
+  {"noun": "capital", "art": "a", "pl": "capitals", "ps": "z", "vi": "thủ đô", "ex": "Hanoi is the capital of Vietnam.", "exvi": "Hà Nội là thủ đô của Việt Nam."},
+  {"noun": "village", "art": "a", "pl": "villages", "ps": "iz", "vi": "làng", "ex": "The village is quieter than the city.", "exvi": "Ngôi làng yên tĩnh hơn thành phố."},
+  {"noun": "mountain", "art": "a", "pl": "mountains", "ps": "z", "vi": "núi", "ex": "Fansipan is the highest mountain in Vietnam.", "exvi": "Fansipan là ngọn núi cao nhất Việt Nam."},
+  {"noun": "river", "art": "a", "pl": "rivers", "ps": "z", "vi": "con sông", "ex": "The Mekong is a very long river.", "exvi": "Mê Kông là một con sông rất dài."},
+  {"noun": "island", "art": "an", "pl": "islands", "ps": "z", "vi": "hòn đảo", "ex": "Phu Quoc is the biggest island in Vietnam.", "exvi": "Phú Quốc là đảo lớn nhất Việt Nam.", "tip": "s câm: /ˈaɪlənd/."},
+  {"word": "big", "pos": "adj", "vi": "lớn, to", "ex": "Ho Chi Minh City is bigger than Hanoi.", "exvi": "Thành phố Hồ Chí Minh lớn hơn Hà Nội.", "forms": ["bigger"]},
+  {"word": "small", "pos": "adj", "vi": "nhỏ", "ex": "Hoi An is smaller than Da Nang.", "exvi": "Hội An nhỏ hơn Đà Nẵng.", "forms": ["smaller"]},
+  {"word": "hot", "pos": "adj", "vi": "nóng", "ex": "The south is hotter than the north in winter.", "exvi": "Mùa đông miền Nam nóng hơn miền Bắc.", "forms": ["hotter"]},
+  {"word": "cold", "pos": "adj", "vi": "lạnh", "ex": "Sa Pa is colder than Hanoi.", "exvi": "Sa Pa lạnh hơn Hà Nội.", "forms": ["colder"]},
+  {"word": "quiet", "pos": "adj", "vi": "yên tĩnh", "ex": "Hue is a quiet city.", "exvi": "Huế là một thành phố yên tĩnh."},
+  {"word": "noisy", "pos": "adj", "vi": "ồn ào", "ex": "The Old Quarter is the noisiest part of Hanoi.", "exvi": "Phố cổ là khu ồn ào nhất Hà Nội.", "forms": ["noisiest"]},
+  {"word": "crowded", "pos": "adj", "vi": "đông đúc", "ex": "The beach is more crowded on weekends.", "exvi": "Cuối tuần bãi biển đông hơn."},
+  {"word": "famous", "pos": "adj", "vi": "nổi tiếng", "ex": "Ha Long Bay is the most famous place in the north.", "exvi": "Vịnh Hạ Long là nơi nổi tiếng nhất miền Bắc."},
+  {"word": "expensive", "pos": "adj", "vi": "đắt", "ex": "Hotels in the center are more expensive.", "exvi": "Khách sạn ở trung tâm đắt hơn."},
+  {"word": "dangerous", "pos": "adj", "vi": "nguy hiểm", "ex": "Swimming here is dangerous.", "exvi": "Bơi ở đây nguy hiểm."},
+  {"word": "beautiful", "pos": "adj", "vi": "đẹp", "ex": "I think Hue is more beautiful than Da Nang.", "exvi": "Tôi thấy Huế đẹp hơn Đà Nẵng."}
+ ],
+ "grammar": {
+  "id": "en-g-comparatives-superlatives",
+  "title_vi": "So sánh hơn và so sánh nhất",
+  "explain_vi": [
+   "Tính từ một âm tiết: thêm -er / the -est: small → smaller → the smallest. So sánh hơn dùng than: Hoi An is smaller than Da Nang.",
+   "Chính tả: tận cùng e chỉ thêm -r/-st (nice → nicer); một nguyên âm + một phụ âm thì gấp đôi (big → bigger, hot → hottest); tận cùng phụ âm + y → -ier/-iest (noisy → noisier, busy → busiest).",
+   "Tính từ hai âm tiết trở lên (không tận cùng -y): more / the most: more expensive, the most famous.",
+   "Bất quy tắc: good → better → the best; bad → worse → the worst; far → farther → the farthest (Mỹ).",
+   "So sánh nhất luôn có the và thường có in/of: the highest mountain in Vietnam, the best day of my life.",
+   "Bằng nhau: as … as: Hue is not as big as Hanoi."
+  ],
+  "table": {
+   "head": ["tính từ", "so sánh hơn", "so sánh nhất"],
+   "rows": [
+    ["small", "smaller", "the smallest"], ["big", "bigger", "the biggest"], ["noisy", "noisier", "the noisiest"],
+    ["famous", "more famous", "the most famous"], ["good", "better", "the best"], ["bad", "worse", "the worst"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"hơn\", \"nhất\" cho mọi tính từ. Tiếng Anh phải chọn -er hay more tùy độ dài từ, và không dùng cả hai cùng lúc. Lỗi điển hình: \"more bigger\", \"more cheap\", \"the most good\", hoặc quên the ở so sánh nhất.",
+  "correct": ["Ho Chi Minh City is bigger than Hanoi.", "Sa Pa is colder than Hanoi.", "Ha Long Bay is the most famous place in the north.", "This is the best pho in town."],
+  "wrong": [
+   {"text": "Hanoi is more bigger than Hue.", "fix": "Hanoi is bigger than Hue.", "why_vi": "Không dùng more với -er."},
+   {"text": "Sa Pa is colder that Hanoi.", "fix": "Sa Pa is colder than Hanoi.", "why_vi": "So sánh hơn dùng than."},
+   {"text": "It's the most good restaurant.", "fix": "It's the best restaurant.", "why_vi": "good → the best."},
+   {"text": "Phu Quoc is biggest island in Vietnam.", "fix": "Phu Quoc is the biggest island in Vietnam.", "why_vi": "So sánh nhất cần the."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách hỏi nên đi Đà Nẵng hay Nha Trang",
+  "lines": [
+   {"speaker": "Tourist", "text": "We have three days. Should we go to Da Nang or Nha Trang?", "vi": "Chúng tôi có ba ngày. Nên đi Đà Nẵng hay Nha Trang?"},
+   {"speaker": "Guide", "text": "Both are beautiful. Da Nang is bigger and more modern.", "vi": "Cả hai đều đẹp. Đà Nẵng lớn hơn và hiện đại hơn."},
+   {"speaker": "Guide", "text": "Nha Trang is smaller, but the islands there are amazing.", "vi": "Nha Trang nhỏ hơn nhưng các đảo ở đó tuyệt lắm."},
+   {"speaker": "Tourist", "text": "Which one is cheaper?", "vi": "Chỗ nào rẻ hơn?"},
+   {"speaker": "Guide", "text": "The hotels are about the same. But Hoi An is near Da Nang, and it's the most charming town in Vietnam.", "vi": "Khách sạn thì tương đương. Nhưng Hội An gần Đà Nẵng, và đó là thị trấn quyến rũ nhất Việt Nam."},
+   {"speaker": "Tourist", "text": "Then Da Nang is the best choice for us!", "vi": "Vậy Đà Nẵng là lựa chọn tốt nhất cho chúng tôi!"}
+  ],
+  "questions": [
+   {"q_vi": "Which city is bigger?", "options": ["Da Nang", "Nha Trang"], "answer": 0},
+   {"q_vi": "What is amazing in Nha Trang?", "options": ["the islands", "the hotels", "the mountains"], "answer": 0},
+   {"q_vi": "Why do they choose Da Nang?", "options": ["Hoi An is near it.", "It's cheaper.", "It's quieter."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Ba miền, ba sắc thái",
+  "text": "Vietnam is long and narrow, and each region is different. The north has four seasons, and in winter it is colder than the south. Hanoi, the capital, is older and more traditional than Ho Chi Minh City. The south is hotter all year, and Ho Chi Minh City is the biggest and busiest city in the country. The center has some of the most beautiful beaches. Many visitors say the food in Hue is the spiciest in Vietnam.",
+  "vi": "Việt Nam dài và hẹp, mỗi miền một khác. Miền Bắc có bốn mùa, mùa đông lạnh hơn miền Nam. Hà Nội, thủ đô, lâu đời và truyền thống hơn Thành phố Hồ Chí Minh. Miền Nam nóng quanh năm, và Thành phố Hồ Chí Minh là thành phố lớn nhất, nhộn nhịp nhất cả nước. Miền Trung có một số bãi biển đẹp nhất. Nhiều du khách nói đồ ăn Huế cay nhất Việt Nam.",
+  "questions": [
+   {"q_vi": "Which region has four seasons?", "options": ["the north", "the south", "the center"], "answer": 0},
+   {"q_vi": "Which city is the biggest?", "options": ["Ho Chi Minh City", "Hanoi", "Hue"], "answer": 0},
+   {"q_vi": "Where is the food the spiciest, according to many visitors?", "options": ["Hue", "Hanoi", "Da Nang"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Da Nang is bigger than Hoi An.", "vi": "Đà Nẵng lớn hơn Hội An."},
+  {"text": "Sa Pa is colder than Hanoi in winter.", "vi": "Mùa đông Sa Pa lạnh hơn Hà Nội."},
+  {"text": "Ha Long Bay is the most famous place in the north.", "vi": "Vịnh Hạ Long là nơi nổi tiếng nhất miền Bắc."},
+  {"text": "This is the best coffee in town.", "vi": "Đây là cà phê ngon nhất thành phố."},
+  {"text": "Hue is not as big as Hanoi.", "vi": "Huế không lớn bằng Hà Nội."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Hanoi is bigger than Hue.", "vi": "Hà Nội lớn hơn Huế."},
+   {"answer": "Sa Pa is colder than Hanoi.", "vi": "Sa Pa lạnh hơn Hà Nội."},
+   {"answer": "This is the best restaurant in town.", "vi": "Đây là nhà hàng ngon nhất thành phố."},
+   {"answer": "Hotels here are more expensive.", "vi": "Khách sạn ở đây đắt hơn."},
+   {"answer": "Hue is not as big as Hanoi.", "vi": "Huế không lớn bằng Hà Nội."}
+  ],
+  "gap": [
+   {"text": "Hanoi is ___ than Hue. (big)", "vi": "Hà Nội lớn hơn Huế.", "options": ["bigger", "more big", "biger"], "answer": "bigger", "hint_vi": "gấp đôi g"},
+   {"text": "Ha Long Bay is the ___ famous place.", "vi": "Hạ Long là nơi nổi tiếng nhất.", "options": ["most", "more", "-est"], "answer": "most", "hint_vi": "từ dài → the most"},
+   {"text": "This hotel is ___ than that one. (good)", "vi": "Khách sạn này tốt hơn cái kia.", "options": ["better", "gooder", "more good"], "answer": "better", "hint_vi": "good → better"},
+   {"text": "Sa Pa is colder ___ Hanoi.", "vi": "Sa Pa lạnh hơn Hà Nội.", "options": ["than", "that", "as"], "answer": "than", "hint_vi": "so sánh hơn → than"},
+   {"text": "The Old Quarter is the ___ part of Hanoi. (noisy)", "vi": "Phố cổ là khu ồn nhất Hà Nội.", "answer": "noisiest", "hint_vi": "y → iest"},
+   {"text": "Hue is not as big ___ Hanoi.", "vi": "Huế không lớn bằng Hà Nội.", "options": ["as", "than"], "answer": "as", "hint_vi": "as … as"}
+  ],
+  "dictation": [
+   {"text": "It's bigger than Hue.", "vi": "Nó lớn hơn Huế."},
+   {"text": "This is the best pho.", "vi": "Đây là phở ngon nhất."},
+   {"text": "Sa Pa is colder.", "vi": "Sa Pa lạnh hơn."}
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn chọn khách sạn", "scene_vi": "Bà Clark hỏi mày nên chọn khách sạn nào trong hai cái.",
+   "turns": [
+    {"speaker": "Mrs. Clark", "text": "Which hotel is better, the Lotus or the River Hotel?", "vi": "Khách sạn nào tốt hơn, Lotus hay River?"},
+    {"choose": [
+     {"text": "The River Hotel is newer, but the Lotus is cheaper.", "ok": true, "why_vi": "newer, cheaper: so sánh hơn đúng."},
+     {"text": "The River Hotel is more new, but the Lotus is more cheap.", "ok": false, "why_vi": "Từ ngắn → -er: newer, cheaper."}
+    ]},
+    {"speaker": "Mrs. Clark", "text": "Which one is closer to the beach?", "vi": "Cái nào gần biển hơn?"},
+    {"choose": [
+     {"text": "The Lotus. It's the closest hotel to the beach.", "ok": true, "why_vi": "the closest: so sánh nhất có the."},
+     {"text": "The Lotus. It's closest hotel to the beach.", "ok": false, "why_vi": "So sánh nhất cần the."}
+    ]},
+    {"speaker": "Mrs. Clark", "text": "Then I'll take the Lotus!", "vi": "Vậy tôi chọn Lotus!"},
+    {"choose": [
+     {"text": "Good choice. It also has the best breakfast in town.", "ok": true, "why_vi": "good → the best."},
+     {"text": "Good choice. It also has the most good breakfast.", "ok": false, "why_vi": "good → the best."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Hanoi", "is", "more", "bigger", "than", "Hue."], "wrong": 2, "fix": "–", "why_vi": "Bỏ more (gõ –)."},
+   {"words": ["Sa", "Pa", "is", "colder", "that", "Hanoi."], "wrong": 4, "fix": "than", "why_vi": "so sánh hơn → than."},
+   {"words": ["It's", "the", "goodest", "hotel."], "wrong": 2, "fix": "best", "why_vi": "good → the best."},
+   {"words": ["Hue", "is", "not", "as", "big", "than", "Hanoi."], "wrong": 5, "fix": "as", "why_vi": "as … as."}
+  ],
+  "aanthe": [
+   {"word": "island", "answer": "an", "why_vi": "s câm: /aɪ/"},
+   {"word": "village", "answer": "a", "why_vi": "/v/ là phụ âm"},
+   {"word": "old capital", "answer": "an", "why_vi": "/oʊ/ là nguyên âm"},
+   {"word": "mountain", "answer": "a", "why_vi": "/m/ là phụ âm"},
+   {"word": "ancient town", "answer": "an", "why_vi": "/eɪ/ là nguyên âm"},
+   {"word": "river", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "expensive hotel", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "one-street village", "answer": "a", "why_vi": "one đọc /w/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Da Nang is ___ than Hoi An.", "options": ["bigger", "more big", "biggest"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "It's the ___ expensive hotel in town.", "options": ["most", "more", "much"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "So sánh hơn của \"bad\":", "options": ["worse", "badder", "more bad"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Fansipan is ___ mountain in Vietnam.", "options": ["the highest", "highest", "the most high"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Hue is not as big ___ Hanoi.", "options": ["as", "than", "like"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"crowded\" nghĩa là gì?", "options": ["đông đúc", "yên tĩnh", "nguy hiểm"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"village\" nghĩa là gì?", "options": ["làng", "thủ đô", "hòn đảo"], "answer": 0},
+  {"type": "type", "skill": "grammar", "q_vi": "So sánh hơn của \"hot\"", "answer": ["hotter"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"nổi tiếng\"", "answer": ["famous"]},
+  {"type": "listen", "skill": "listening", "audio": "Da Nang is bigger and more modern.", "q_vi": "Đà Nẵng thế nào?", "options": ["lớn và hiện đại hơn", "nhỏ và yên tĩnh hơn", "rẻ hơn"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "The islands there are amazing.", "q_vi": "Cái gì tuyệt vời?", "options": ["các hòn đảo", "khách sạn", "đồ ăn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Ho Chi Minh City is the biggest and busiest city in the country.", "q_vi": "Which city is the busiest?", "options": ["Ho Chi Minh City", "Hanoi"], "answer": 0}
+ ]}
+}

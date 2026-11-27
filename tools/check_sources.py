@@ -25,13 +25,15 @@ def fetch(url):
             with urllib.request.urlopen(req, timeout=30) as r:
                 text = r.read().decode('utf-8', 'replace')
             cache[url] = text
-            time.sleep(1.0)
+            time.sleep(1.5)
             return text
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 cache[url] = ''
                 return ''
-            time.sleep(4)
+            # 429 = gửi quá nhiều yêu cầu: chờ lâu dần (theo Retry-After nếu có) rồi thử lại
+            wait = int(e.headers.get('Retry-After') or 0) if e.code == 429 else 0
+            time.sleep(max(wait, 15 * (attempt + 1)) if e.code == 429 else 4)
         except Exception:
             time.sleep(4)
     return None
@@ -67,6 +69,10 @@ def dwds(word):
             out['pos_all'].add('adj')
         elif 'Adverb' in seg[:200]:
             out['pos_all'].add('adv')
+    if not blocks:
+        # Trang không có khối "Form / Grammatik" (giới từ, liên từ…): lấy dòng mô tả đầu tiên của mục từ
+        texts = [nfc(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t))).strip() for t in re.findall(r'class="dwdswb-ft-blocktext"[^>]*>(.*?)</div>', html, re.S)]
+        out['raw'] = ' | '.join(t for t in texts if t)[:200]
     out['gender'] = next(iter(out['genders'])) if len(out['genders']) == 1 else None
     out['pos'] = 'verb' if 'verb' in out['pos_all'] else ('noun' if 'noun' in out['pos_all'] else None)
     return out
@@ -95,7 +101,7 @@ def dewikt(word):
         out['pos'] = 'verb'
         er = re.search(r'\|Präsens_er, sie, es\s*=\s*([^\n|]+)', sec)
         p2s = [x.strip() for x in re.findall(r'\|Partizip II(?: \d)?\s*=\s*([^\n|]+)', sec)]
-        hv = re.findall(r'\|Hilfsverb\d?\s*=\s*([^\n|]+)', sec)
+        hv = re.findall(r'\|Hilfsverb[\d*]?\s*=\s*([^\n|]+)', sec)  # Hilfsverb* = trợ động từ cho nghĩa khác
         out['p3'] = er.group(1).strip() if er else None
         out['p2'] = p2s[0] if p2s else None
         out['p2_all'] = p2s
@@ -223,7 +229,8 @@ def check_en(v):
     best = None
     # lượt 1: khớp hoàn toàn sau chuẩn hóa; lượt 2: khớp khung phụ âm (khác nguyên âm nhẹ)
     for exact in (True, False):
-        for w in wk:
+        # âm trong ngoặc là tùy chọn (/wʌn(t)s/, /ˈɛvə(ɹ)/): thử cả bản giữ và bản bỏ phần trong ngoặc
+        for w in [x for w0 in wk for x in (w0, re.sub(r'\([^)]*\)', '', w0))]:
             if any((norm_ipa(w) == norm_ipa(c)) if exact else (skeleton(norm_ipa(w)) == skeleton(norm_ipa(c))) for c in cmu):
                 best = w
                 break

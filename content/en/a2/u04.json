@@ -1,0 +1,155 @@
+{
+ "id": "en-a2-u04", "level": "A2", "order": 4,
+ "title": "Shopping", "title_vi": "Mua sắm",
+ "can_do_vi": ["Tôi có thể hỏi giá, số lượng và trả tiền khi đi chợ, siêu thị.", "Tôi phân biệt danh từ đếm được / không đếm được; dùng some, any, much, many, a lot of.", "Tôi giúp khách mua đồ và mặc cả lịch sự."],
+ "vocab": [
+  {"noun": "money", "nopl": true, "vi": "tiền", "ex": "I don't have much money with me.", "exvi": "Tôi không mang nhiều tiền."},
+  {"noun": "sugar", "nopl": true, "vi": "đường", "ex": "Do you want some sugar in your coffee?", "exvi": "Bạn có muốn cho chút đường vào cà phê không?"},
+  {"noun": "salt", "nopl": true, "vi": "muối", "ex": "There isn't any salt on the table.", "exvi": "Trên bàn không có muối."},
+  {"noun": "butter", "nopl": true, "vi": "bơ (sữa)", "ex": "We need some butter for the bread.", "exvi": "Chúng ta cần ít bơ để ăn bánh mì.", "tip": "Quả bơ là avocado, không phải butter."},
+  {"noun": "cash", "nopl": true, "vi": "tiền mặt", "ex": "Can I pay in cash?", "exvi": "Tôi trả tiền mặt được không?", "col": ["pay in cash", "pay by card"]},
+  {"noun": "bottle", "art": "a", "pl": "bottles", "ps": "z", "vi": "cái chai", "ex": "Two bottles of water, please.", "exvi": "Cho hai chai nước."},
+  {"noun": "packet", "art": "a", "pl": "packets", "ps": "s", "vi": "gói", "ex": "I bought a packet of green tea.", "exvi": "Tôi mua một gói trà xanh."},
+  {"noun": "kilo", "art": "a", "pl": "kilos", "ps": "z", "vi": "ký (kilôgam)", "ex": "How much is a kilo of mangoes?", "exvi": "Một ký xoài bao nhiêu tiền?"},
+  {"noun": "price", "art": "a", "pl": "prices", "ps": "iz", "vi": "giá", "ex": "The prices at this market are good.", "exvi": "Giá ở chợ này tốt."},
+  {"noun": "market", "art": "a", "pl": "markets", "ps": "s", "vi": "chợ", "ex": "Let's go to the night market.", "exvi": "Mình đi chợ đêm đi.", "col": ["night market", "floating market"]},
+  {"noun": "receipt", "art": "a", "pl": "receipts", "ps": "s", "vi": "biên lai, hóa đơn", "ex": "Can I have a receipt, please?", "exvi": "Cho tôi xin biên lai nhé.", "tip": "p câm: /rɪˈsit/."},
+  {"noun": "customer", "art": "a", "pl": "customers", "ps": "z", "vi": "khách hàng", "ex": "The shop has a lot of customers today.", "exvi": "Hôm nay cửa hàng có nhiều khách."},
+  {"verb": "pay", "s3": "pays", "past": "paid", "irr": true, "vi": "trả tiền", "ex": "Can I pay by card?", "exvi": "Tôi trả bằng thẻ được không?", "tip": "pay FOR something: I paid for the tickets."},
+  {"verb": "cost", "s3": "costs", "past": "cost", "irr": true, "vi": "có giá", "ex": "How much does this scarf cost?", "exvi": "Chiếc khăn này giá bao nhiêu?"},
+  {"verb": "sell", "s3": "sells", "past": "sold", "irr": true, "vi": "bán", "ex": "This shop sells silk scarves.", "exvi": "Cửa hàng này bán khăn lụa."},
+  {"word": "cheap", "pos": "adj", "vi": "rẻ", "ex": "The fruit here is very cheap.", "exvi": "Hoa quả ở đây rất rẻ."}
+ ],
+ "grammar": {
+  "id": "en-g-countable-uncountable",
+  "title_vi": "Danh từ đếm được / không đếm được · some, any, much, many, a lot of",
+  "explain_vi": [
+   "Đếm được: có số nhiều, dùng a/an: a bottle, two bottles. Không đếm được: không có số nhiều, không dùng a/an: money, water, sugar, rice, information, advice.",
+   "Muốn đếm danh từ không đếm được thì dùng đơn vị: a bottle of water, a kilo of rice, a packet of tea, a cup of coffee.",
+   "some: câu khẳng định và lời mời/đề nghị: I need some sugar. Would you like some tea? any: câu phủ định và câu hỏi: There isn't any salt. Do you have any cash?",
+   "many + đếm được số nhiều; much + không đếm được (chủ yếu trong câu phủ định, câu hỏi): How many bottles? How much money? I don't have much time.",
+   "a lot of dùng cho cả hai, nhất là câu khẳng định: a lot of people, a lot of money.",
+   "Hỏi giá: How much is it? / How much does it cost? / How much are these?"
+  ],
+  "table": {
+   "head": ["", "đếm được (bottles)", "không đếm được (money)"],
+   "rows": [
+    ["khẳng định", "some bottles / a lot of bottles", "some money / a lot of money"], ["phủ định", "not any bottles / not many bottles", "not any money / not much money"],
+    ["câu hỏi", "Are there any bottles? How many?", "Is there any money? How much?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đếm gì cũng cần loại từ (một CHAI nước, một CÁI bàn), nên người Việt dễ hiểu \"a bottle of water\". Nhưng tiếng Anh có những từ đếm được mà tiếng Việt coi như khối (a chair) và những từ không đếm được mà mình hay đếm (một lời khuyên = some advice, không nói an advice). Hai lỗi kinh điển: \"How many money?\" và \"a lot of informations\".",
+  "correct": ["I need some sugar.", "There isn't any salt.", "How much money do you have?", "How many bottles do we need?"],
+  "wrong": [
+   {"text": "How many money do you have?", "fix": "How much money do you have?", "why_vi": "money không đếm được → much."},
+   {"text": "I need a sugar.", "fix": "I need some sugar.", "why_vi": "sugar không đếm được: không dùng a."},
+   {"text": "There isn't some salt.", "fix": "There isn't any salt.", "why_vi": "Câu phủ định → any."},
+   {"text": "Two bottle of water, please.", "fix": "Two bottles of water, please.", "why_vi": "bottle đếm được → số nhiều bottles."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở chợ đêm",
+  "lines": [
+   {"speaker": "Tourist", "text": "Excuse me, how much is this scarf?", "vi": "Xin lỗi, chiếc khăn này bao nhiêu?"},
+   {"speaker": "Seller", "text": "It's two hundred thousand dong.", "vi": "Hai trăm nghìn đồng."},
+   {"speaker": "Tourist", "text": "Hmm, I don't have much cash. Can I pay by card?", "vi": "Hừm, tôi không có nhiều tiền mặt. Tôi trả bằng thẻ được không?"},
+   {"speaker": "Seller", "text": "Sorry, only cash. But there's an ATM near the entrance.", "vi": "Xin lỗi, chỉ tiền mặt. Nhưng có cây ATM gần cổng."},
+   {"speaker": "Tourist", "text": "OK. And how many scarves can I get for five hundred thousand?", "vi": "Được. Thế năm trăm nghìn thì tôi mua được mấy chiếc?"},
+   {"speaker": "Seller", "text": "For you, three scarves for five hundred.", "vi": "Với chị, ba chiếc năm trăm."}
+  ],
+  "questions": [
+   {"q_vi": "How much is one scarf?", "options": ["200,000 dong", "500,000 dong", "300,000 dong"], "answer": 0},
+   {"q_vi": "How can the tourist pay?", "options": ["only in cash", "by card", "by phone"], "answer": 0},
+   {"q_vi": "How many scarves can she get for 500,000 dong?", "options": ["three", "two", "five"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo đi chợ cho khách nước ngoài",
+  "text": "Vietnamese markets are full of life, but they can be confusing. Here are some tips. First, bring some cash: many small sellers don't take cards. Second, ask the price before you buy. At fruit stalls, prices are usually for one kilo. Third, don't be afraid to bargain a little, but always smile. Finally, there isn't much space, so keep your bag in front of you. You will find a lot of cheap and beautiful souvenirs!",
+  "vi": "Chợ Việt Nam rất sôi động nhưng có thể khiến khách bối rối. Đây là vài mẹo. Thứ nhất, mang theo tiền mặt: nhiều người bán nhỏ không nhận thẻ. Thứ hai, hỏi giá trước khi mua. Ở sạp hoa quả, giá thường tính theo một ký. Thứ ba, đừng ngại mặc cả một chút nhưng luôn mỉm cười. Cuối cùng, chợ không rộng nên hãy để túi ở phía trước. Bạn sẽ tìm được nhiều quà lưu niệm rẻ và đẹp!",
+  "questions": [
+   {"q_vi": "Why should you bring cash?", "options": ["Many small sellers don't take cards.", "Cash is cheaper.", "There are no ATMs."], "answer": 0},
+   {"q_vi": "At fruit stalls, prices are usually for…", "options": ["one kilo", "one piece", "one bag"], "answer": 0},
+   {"q_vi": "Where should you keep your bag?", "options": ["in front of you", "at the hotel", "on your back"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "How much is a kilo of mangoes?", "vi": "Một ký xoài bao nhiêu?"},
+  {"text": "Can I pay by card?", "vi": "Tôi trả bằng thẻ được không?"},
+  {"text": "I don't have much cash.", "vi": "Tôi không có nhiều tiền mặt."},
+  {"text": "Two bottles of water, please.", "vi": "Cho hai chai nước."},
+  {"text": "Can I have a receipt, please?", "vi": "Cho tôi xin biên lai."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "How much money do you have?", "vi": "Bạn có bao nhiêu tiền?"},
+   {"answer": "There isn't any salt.", "vi": "Không có muối."},
+   {"answer": "I need some sugar.", "vi": "Tôi cần ít đường."},
+   {"answer": "Two bottles of water, please.", "vi": "Cho hai chai nước."},
+   {"answer": "This shop sells silk scarves.", "vi": "Cửa hàng này bán khăn lụa."}
+  ],
+  "gap": [
+   {"text": "How ___ money do you need?", "vi": "Bạn cần bao nhiêu tiền?", "options": ["much", "many"], "answer": "much", "hint_vi": "money không đếm được"},
+   {"text": "How ___ bottles do we need?", "vi": "Mình cần mấy chai?", "options": ["many", "much"], "answer": "many", "hint_vi": "bottles đếm được"},
+   {"text": "There isn't ___ butter.", "vi": "Không có bơ.", "options": ["any", "some", "a"], "answer": "any", "hint_vi": "phủ định → any"},
+   {"text": "Would you like ___ tea?", "vi": "Bạn uống chút trà nhé?", "options": ["some", "any", "a"], "answer": "some", "hint_vi": "lời mời → some"},
+   {"text": "I bought a ___ of green tea.", "vi": "Tôi mua một gói trà xanh.", "options": ["packet", "bottle", "kilo"], "answer": "packet", "hint_vi": "gói → packet"},
+   {"text": "How much does it ___?", "vi": "Cái này giá bao nhiêu?", "options": ["cost", "costs", "pay"], "answer": "cost", "hint_vi": "sau does → nguyên mẫu"}
+  ],
+  "dictation": [
+   {"text": "How much is it?", "vi": "Bao nhiêu tiền?"},
+   {"text": "Can I pay in cash?", "vi": "Tôi trả tiền mặt được không?"},
+   {"text": "I need some sugar.", "vi": "Tôi cần ít đường."}
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách mua cà phê", "scene_vi": "Ông Wilson muốn mua cà phê làm quà; mày phiên dịch và tư vấn.",
+   "turns": [
+    {"speaker": "Mr. Wilson", "text": "I want to buy some coffee for my friends.", "vi": "Tôi muốn mua ít cà phê cho bạn bè."},
+    {"choose": [
+     {"text": "Sure. How many packets do you need?", "ok": true, "why_vi": "packets đếm được → many."},
+     {"text": "Sure. How much packets do you need?", "ok": false, "why_vi": "packets đếm được → many."}
+    ]},
+    {"speaker": "Mr. Wilson", "text": "Maybe six. How much do they cost?", "vi": "Chắc sáu gói. Giá bao nhiêu?"},
+    {"choose": [
+     {"text": "They're ninety thousand dong each. That's about four dollars.", "ok": true, "why_vi": "Báo giá rõ, quy đổi giúp khách."},
+     {"text": "It costs ninety thousand dong each.", "ok": false, "why_vi": "Nói về nhiều gói → They're… (they cost)."}
+    ]},
+    {"speaker": "Mr. Wilson", "text": "Great. Oh, I don't have any cash.", "vi": "Tốt. Ôi, tôi không có tiền mặt."},
+    {"choose": [
+     {"text": "No problem. This shop takes cards.", "ok": true, "why_vi": "Phản hồi tự nhiên."},
+     {"text": "No problem. You have some cash?", "ok": false, "why_vi": "Khách vừa nói không có tiền mặt; và câu hỏi thường dùng any."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["How", "many", "money", "do", "you", "have?"], "wrong": 1, "fix": "much", "why_vi": "money → much."},
+   {"words": ["There", "isn't", "some", "salt."], "wrong": 2, "fix": "any", "why_vi": "phủ định → any."},
+   {"words": ["Two", "bottle", "of", "water,", "please."], "wrong": 1, "fix": "bottles", "why_vi": "số nhiều → bottles."},
+   {"words": ["I", "need", "a", "sugar."], "wrong": 2, "fix": "some", "why_vi": "sugar không đếm được → some."}
+  ],
+  "aanthe": [
+   {"word": "bottle", "answer": "a", "why_vi": "/b/ là phụ âm"},
+   {"word": "ATM", "answer": "an", "why_vi": "A đọc /eɪ/"},
+   {"word": "kilo", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "orange", "answer": "an", "why_vi": "/ɔ/ là nguyên âm"},
+   {"word": "receipt", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "expensive scarf", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "useful market", "answer": "a", "why_vi": "useful đọc /j/"},
+   {"word": "honest seller", "answer": "an", "why_vi": "h câm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "How ___ water do you drink?", "options": ["much", "many", "a lot"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "How ___ customers are there?", "options": ["many", "much"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Do you have ___ cash?", "options": ["any", "some", "a"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Danh từ KHÔNG đếm được:", "options": ["money", "bottle", "receipt"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "There are ___ people at the market.", "options": ["a lot of", "much", "any"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"receipt\" nghĩa là gì?", "options": ["biên lai", "giá", "tiền mặt"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sell\" nghĩa là gì?", "options": ["bán", "mua", "trả tiền"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"tiền mặt\"", "answer": ["cash"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Quá khứ của \"pay\"", "answer": ["paid"]},
+  {"type": "listen", "skill": "listening", "audio": "Sorry, only cash.", "q_vi": "Người bán nhận gì?", "options": ["chỉ tiền mặt", "thẻ", "cả hai"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Three scarves for five hundred.", "q_vi": "Năm trăm nghìn được mấy chiếc khăn?", "options": ["ba", "hai", "năm"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Bring some cash: many small sellers don't take cards.", "q_vi": "Do many small sellers take cards?", "options": ["No, they don't.", "Yes, they do."], "answer": 0}
+ ]}
+}

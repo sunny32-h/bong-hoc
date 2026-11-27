@@ -1,0 +1,145 @@
+{
+ "id": "de-a2-u08", "level": "A2", "order": 8,
+ "title": "Vergleiche", "title_vi": "So sánh",
+ "can_do_vi": ["Tôi có thể so sánh hai thành phố, hai nước, hai món đồ.", "Tôi dùng so sánh hơn (schneller als) và so sánh nhất (am schnellsten).", "Tôi giới thiệu được điểm đến bằng số liệu đơn giản."],
+ "vocab": [
+  {"word": "schnell", "pos": "adj", "vi": "nhanh", "ex": "Der Zug ist schneller als der Bus.", "exvi": "Tàu nhanh hơn xe buýt.", "forms": ["schneller"]},
+  {"word": "langsam", "pos": "adj", "vi": "chậm", "ex": "Der Bus ist langsamer als der Zug.", "exvi": "Xe buýt chậm hơn tàu.", "forms": ["langsamer"]},
+  {"word": "laut", "pos": "adj", "vi": "ồn", "ex": "Hanoi ist lauter als Hue.", "exvi": "Hà Nội ồn hơn Huế.", "forms": ["lauter"]},
+  {"word": "leise", "pos": "adj", "vi": "khẽ, yên tĩnh", "ex": "Bitte sprechen Sie leiser.", "exvi": "Vui lòng nói nhỏ hơn.", "forms": ["leiser"]},
+  {"word": "hoch", "pos": "adj", "vi": "cao", "ex": "Der Fansipan ist höher als die Zugspitze.", "exvi": "Fansipan cao hơn Zugspitze.", "forms": ["höher"], "tip": "Bất quy tắc: hoch – höher – am höchsten; trước danh từ: der hohe Berg."},
+  {"word": "schwer", "pos": "adj", "vi": "nặng; khó", "ex": "Deutsch ist schwerer als Englisch.", "exvi": "Tiếng Đức khó hơn tiếng Anh.", "forms": ["schwerer"]},
+  {"word": "leicht", "pos": "adj", "vi": "nhẹ; dễ", "ex": "Die Prüfung war leicht.", "exvi": "Bài thi dễ."},
+  {"word": "interessant", "pos": "adj", "vi": "thú vị", "ex": "Das Museum ist am interessantesten.", "exvi": "Bảo tàng là thú vị nhất."},
+  {"word": "langweilig", "pos": "adj", "vi": "nhàm chán", "ex": "Der Film war langweilig.", "exvi": "Bộ phim nhàm chán."},
+  {"noun": "Hauptstadt", "g": "f", "pl": "Hauptstädte", "vi": "thủ đô", "ex": "Berlin ist die Hauptstadt von Deutschland.", "exvi": "Berlin là thủ đô của Đức.", "rule": "compound"},
+  {"noun": "Einwohner", "g": "m", "pl": "Einwohner", "vi": "cư dân", "ex": "Hanoi hat über acht Millionen Einwohner.", "exvi": "Hà Nội có hơn tám triệu dân."},
+  {"noun": "Fluss", "g": "m", "pl": "Flüsse", "vi": "con sông", "ex": "Der Mekong ist länger als der Rhein.", "exvi": "Sông Mê Kông dài hơn sông Rhein.", "forms": ["mekong"], "tip": "Tên sông ở Đức hay là der: der Rhein, die Donau là ngoại lệ."},
+  {"noun": "See", "g": "m", "pl": "Seen", "vi": "cái hồ", "ex": "Der See liegt im Zentrum von Hanoi.", "exvi": "Cái hồ nằm ở trung tâm Hà Nội.", "rule": "e_ex", "tip": "der See = hồ; die See = biển. Số nhiều: die Seen."},
+  {"noun": "Gebäude", "g": "n", "pl": "Gebäude", "vi": "tòa nhà", "ex": "Das Gebäude ist sehr modern.", "exvi": "Tòa nhà rất hiện đại.", "rule": "e_ex"},
+  {"noun": "Turm", "g": "m", "pl": "Türme", "vi": "tháp", "ex": "Der Fernsehturm in Berlin ist sehr hoch.", "exvi": "Tháp truyền hình ở Berlin rất cao.", "forms": ["fernsehturm"]},
+  {"verb": "vergleichen", "p3": "vergleicht", "pf": "hat verglichen", "vi": "so sánh", "ex": "Vergleichen Sie die Preise!", "exvi": "Hãy so sánh giá!"}
+ ],
+ "grammar": {
+  "id": "de-g-komparativ-superlativ",
+  "title_vi": "So sánh hơn và so sánh nhất",
+  "explain_vi": [
+   "So sánh hơn: tính từ + -er + als: schnell → schneller als. Der Zug ist schneller als der Bus.",
+   "So sánh nhất: am + tính từ + -sten: am schnellsten. Trước danh từ: der schnellste Zug.",
+   "Nhiều từ ngắn thêm umlaut: alt – älter – am ältesten, groß – größer – am größten, jung – jünger, kalt – kälter, lang – länger, warm – wärmer.",
+   "Bất quy tắc phải thuộc: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten, hoch – höher – am höchsten.",
+   "Tận cùng -d, -t, -s, -ß, -z thêm -e- ở so sánh nhất: am ältesten, am interessantesten, am heißesten.",
+   "Bằng nhau: so … wie: Hue ist nicht so groß wie Hanoi."
+  ],
+  "table": {
+   "head": ["tính từ", "so sánh hơn", "so sánh nhất"],
+   "rows": [
+    ["schnell", "schneller", "am schnellsten"], ["alt", "älter", "am ältesten"], ["groß", "größer", "am größten"],
+    ["gut", "besser", "am besten"], ["viel", "mehr", "am meisten"], ["gern", "lieber", "am liebsten"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt thêm \"hơn\", \"nhất\": \"nhanh hơn\", \"nhanh nhất\". Tiếng Đức đổi đuôi tính từ (-er, -sten) và hay thêm umlaut. \"Hơn\" so với ai dùng als (không dùng wie): schneller als, so schnell wie.",
+  "correct": ["Der Zug ist schneller als der Bus.", "Hanoi ist größer als Hue.", "Pho schmeckt mir am besten.", "Hue ist nicht so laut wie Hanoi."],
+  "wrong": [
+   {"text": "Der Zug ist schneller wie der Bus.", "fix": "Der Zug ist schneller als der Bus.", "why_vi": "So sánh hơn dùng als."},
+   {"text": "Hanoi ist mehr groß als Hue.", "fix": "Hanoi ist größer als Hue.", "why_vi": "Không dùng mehr + tính từ; dùng đuôi -er."},
+   {"text": "Pho schmeckt am gutesten.", "fix": "Pho schmeckt am besten.", "why_vi": "gut – besser – am besten."},
+   {"text": "Mein Bruder ist alter als ich.", "fix": "Mein Bruder ist älter als ich.", "why_vi": "alt → älter (umlaut)."}
+  ]
+ },
+ "listening": {
+  "title_vi": "So sánh Hà Nội và Thành phố Hồ Chí Minh",
+  "lines": [
+   {"speaker": "Tourist", "text": "Welche Stadt ist größer, Hanoi oder Ho-Chi-Minh-Stadt?", "vi": "Thành phố nào lớn hơn, Hà Nội hay Thành phố Hồ Chí Minh?"},
+   {"speaker": "Guide", "text": "Ho-Chi-Minh-Stadt hat mehr Einwohner. Aber Hanoi ist die Hauptstadt und älter.", "vi": "Thành phố Hồ Chí Minh đông dân hơn. Nhưng Hà Nội là thủ đô và lâu đời hơn."},
+   {"speaker": "Tourist", "text": "Und wo ist es wärmer?", "vi": "Thế ở đâu ấm hơn?"},
+   {"speaker": "Guide", "text": "Im Süden ist es das ganze Jahr warm. In Hanoi ist der Winter kälter.", "vi": "Ở miền Nam ấm quanh năm. Ở Hà Nội mùa đông lạnh hơn."},
+   {"speaker": "Tourist", "text": "Was gefällt Ihnen am besten?", "vi": "Cô thích nơi nào nhất?"},
+   {"speaker": "Guide", "text": "Ich finde Hue am schönsten, weil es ruhiger ist.", "vi": "Tôi thấy Huế đẹp nhất vì yên tĩnh hơn."}
+  ],
+  "questions": [
+   {"q_vi": "Welche Stadt hat mehr Einwohner?", "options": ["Ho-Chi-Minh-Stadt", "Hanoi", "Hue"], "answer": 0},
+   {"q_vi": "Wo ist der Winter kälter?", "options": ["in Hanoi", "im Süden", "in Hue"], "answer": 0},
+   {"q_vi": "Warum findet die Reiseführerin Hue am schönsten?", "options": ["Weil es ruhiger ist.", "Weil es größer ist.", "Weil es wärmer ist."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Vài con số về Việt Nam",
+  "text": "Vietnam ist etwa so groß wie Deutschland, aber das Land ist viel länger und schmaler. Der höchste Berg ist der Fansipan mit 3143 Metern. Er ist höher als die Zugspitze, der höchste Berg Deutschlands. Der längste Fluss ist der Mekong. Er fließt durch sechs Länder und ist mehr als dreimal so lang wie der Rhein.",
+  "vi": "Việt Nam rộng gần bằng nước Đức, nhưng dài và hẹp hơn nhiều. Núi cao nhất là Fansipan, 3143 mét. Nó cao hơn Zugspitze, đỉnh núi cao nhất nước Đức. Sông dài nhất là sông Mê Kông. Sông chảy qua sáu nước và dài hơn ba lần sông Rhein.",
+  "questions": [
+   {"q_vi": "Wie hoch ist der Fansipan?", "options": ["3143 Meter", "2962 Meter", "4313 Meter"], "answer": 0},
+   {"q_vi": "Welcher Berg ist höher?", "options": ["der Fansipan", "die Zugspitze"], "answer": 0},
+   {"q_vi": "Durch wie viele Länder fließt der Mekong?", "options": ["sechs", "drei", "zwei"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Der Zug ist schneller als der Bus.", "vi": "Tàu nhanh hơn xe buýt."},
+  {"text": "Hanoi ist älter als Ho-Chi-Minh-Stadt.", "vi": "Hà Nội lâu đời hơn Thành phố Hồ Chí Minh."},
+  {"text": "Der Fansipan ist der höchste Berg in Vietnam.", "vi": "Fansipan là núi cao nhất Việt Nam."},
+  {"text": "Was gefällt Ihnen am besten?", "vi": "Ông/bà thích gì nhất?"},
+  {"text": "Hue ist nicht so laut wie Hanoi.", "vi": "Huế không ồn như Hà Nội."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Der Zug ist schneller als der Bus.", "vi": "Tàu nhanh hơn xe buýt."},
+   {"answer": "Hanoi ist größer als Hue.", "vi": "Hà Nội lớn hơn Huế."},
+   {"answer": "Pho schmeckt mir am besten.", "vi": "Tôi thích phở nhất."},
+   {"answer": "Hue ist nicht so laut wie Hanoi.", "vi": "Huế không ồn như Hà Nội."},
+   {"answer": "Der Mekong ist sehr lang.", "vi": "Sông Mê Kông rất dài."}
+  ],
+  "gap": [
+   {"text": "Der Zug ist schneller ___ der Bus.", "vi": "Tàu nhanh hơn xe buýt.", "options": ["als", "wie"], "answer": "als", "hint_vi": "so sánh hơn → als"},
+   {"text": "Mein Bruder ist ___ als ich. (alt)", "vi": "Anh tôi lớn tuổi hơn tôi.", "answer": "älter", "hint_vi": "alt → älter"},
+   {"text": "Kaffee trinke ich ___ als Tee. (gern)", "vi": "Tôi thích cà phê hơn trà.", "options": ["lieber", "gerner", "mehr gern"], "answer": "lieber", "hint_vi": "gern – lieber – am liebsten"},
+   {"text": "Das Essen hier ist am ___. (gut)", "vi": "Đồ ăn ở đây ngon nhất.", "options": ["besten", "gutesten", "bessersten"], "answer": "besten", "hint_vi": "gut – besser – am besten"},
+   {"text": "Hue ist nicht so groß ___ Hanoi.", "vi": "Huế không lớn bằng Hà Nội.", "options": ["wie", "als"], "answer": "wie", "hint_vi": "so … wie"},
+   {"text": "Der Fansipan ist ___ als die Zugspitze. (hoch)", "vi": "Fansipan cao hơn Zugspitze.", "answer": "höher", "hint_vi": "hoch → höher"}
+  ],
+  "dictation": [
+   {"text": "Der Zug ist schneller als der Bus.", "vi": "Tàu nhanh hơn xe buýt."},
+   {"text": "Das gefällt mir am besten.", "vi": "Tôi thích cái này nhất."},
+   {"text": "Berlin ist die Hauptstadt.", "vi": "Berlin là thủ đô."}
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn khách chọn phương tiện", "scene_vi": "Ông Hartmann hỏi nên đi từ Hà Nội vào Huế bằng gì (dùng Sie).",
+   "turns": [
+    {"speaker": "Herr Hartmann", "text": "Soll ich mit dem Zug oder mit dem Flugzeug nach Hue fahren?", "vi": "Tôi nên đi Huế bằng tàu hay máy bay?"},
+    {"choose": [
+     {"text": "Das Flugzeug ist schneller, aber der Zug ist interessanter.", "ok": true, "why_vi": "So sánh hơn đúng: schneller, interessanter."},
+     {"text": "Das Flugzeug ist mehr schnell, aber der Zug ist mehr interessant.", "ok": false, "why_vi": "Tiếng Đức không dùng mehr + tính từ; thêm -er."}
+    ]},
+    {"speaker": "Herr Hartmann", "text": "Ist der Zug auch billiger?", "vi": "Tàu có rẻ hơn không?"},
+    {"choose": [
+     {"text": "Ja, der Zug ist billiger als das Flugzeug.", "ok": true, "why_vi": "billiger als."},
+     {"text": "Ja, der Zug ist billiger wie das Flugzeug.", "ok": false, "why_vi": "So sánh hơn dùng als."}
+    ]},
+    {"speaker": "Herr Hartmann", "text": "Und was empfehlen Sie?", "vi": "Thế cô khuyên đi gì?"},
+    {"choose": [
+     {"text": "Am besten nehmen Sie den Nachtzug. Das ist am bequemsten.", "ok": true, "why_vi": "am besten, am bequemsten: so sánh nhất đúng."},
+     {"text": "Am gutesten nehmen Sie den Nachtzug.", "ok": false, "why_vi": "gut → am besten."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Der", "Zug", "ist", "schneller", "wie", "der", "Bus."], "wrong": 4, "fix": "als", "why_vi": "So sánh hơn: als."},
+   {"words": ["Mein", "Bruder", "ist", "alter", "als", "ich."], "wrong": 3, "fix": "älter", "why_vi": "alt → älter."},
+   {"words": ["Pho", "schmeckt", "am", "gutesten."], "wrong": 3, "fix": "besten.", "why_vi": "gut → am besten."},
+   {"words": ["Hue", "ist", "nicht", "so", "groß", "als", "Hanoi."], "wrong": 5, "fix": "wie", "why_vi": "so … wie."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Hanoi ist ___ als Hue.", "options": ["größer", "mehr groß", "großer"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Der Zug ist schneller ___ das Auto.", "options": ["als", "wie", "so"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "So sánh hơn của \"gut\":", "options": ["guter", "besser", "mehr gut"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich trinke am ___ Tee.", "options": ["liebsten", "gernsten", "lieber"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Er ist so alt ___ ich.", "options": ["wie", "als"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Hauptstadt\" nghĩa là gì?", "options": ["thủ đô", "thành phố lớn", "trung tâm"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der See\" nghĩa là gì?", "options": ["cái hồ", "biển", "con sông"], "answer": 0},
+  {"type": "type", "skill": "grammar", "q_vi": "So sánh hơn của \"alt\"", "answer": ["älter", "aelter"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"con sông\"", "answer": ["der Fluss"]},
+  {"type": "listen", "skill": "listening", "audio": "In Hanoi ist der Winter kälter.", "q_vi": "Wo ist der Winter kälter?", "options": ["in Hanoi", "im Süden"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ich finde Hue am schönsten.", "q_vi": "Người nói thấy đâu đẹp nhất?", "options": ["Huế", "Hà Nội", "Sài Gòn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Der Fansipan ist höher als die Zugspitze.", "q_vi": "Welcher Berg ist höher?", "options": ["der Fansipan", "die Zugspitze"], "answer": 0}
+ ]}
+}

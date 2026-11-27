@@ -1,0 +1,943 @@
+{
+ "id": "en-a2-u11",
+ "course": "en",
+ "level": "A2",
+ "order": 11,
+ "title": "Describing",
+ "title_vi": "Miêu tả",
+ "can_do_vi": [
+  "Tôi có thể miêu tả ngoại hình và tính cách một người.",
+  "Tôi phân biệt tính từ (miêu tả danh từ) và trạng từ (miêu tả cách làm).",
+  "Tôi tạo trạng từ đuôi -ly và nhớ các ngoại lệ: good → well, fast, hard."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u11-v01",
+   "lemma": "tall",
+   "pos": "adj",
+   "meaning_vi": "cao (người, nhà)",
+   "examples": [
+    {
+     "en": "My brother is very tall.",
+     "vi": "Anh tôi rất cao."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tɔl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v02",
+   "lemma": "short",
+   "pos": "adj",
+   "meaning_vi": "thấp; ngắn",
+   "examples": [
+    {
+     "en": "She has short black hair.",
+     "vi": "Cô ấy tóc đen ngắn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃort/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v03",
+   "lemma": "curly",
+   "pos": "adj",
+   "meaning_vi": "xoăn",
+   "examples": [
+    {
+     "en": "The man with curly hair is our driver.",
+     "vi": "Người đàn ông tóc xoăn là tài xế của chúng ta."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɝli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v04",
+   "lemma": "friendly",
+   "pos": "adj",
+   "meaning_vi": "thân thiện",
+   "examples": [
+    {
+     "en": "The people here are very friendly.",
+     "vi": "Người ở đây rất thân thiện."
+    }
+   ],
+   "tip_vi": "friendly là TÍNH TỪ dù có đuôi -ly. Không có friendlily; nói in a friendly way.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfrɛndli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v05",
+   "lemma": "shy",
+   "pos": "adj",
+   "meaning_vi": "nhút nhát",
+   "examples": [
+    {
+     "en": "He's a little shy at first.",
+     "vi": "Lúc đầu anh ấy hơi nhút nhát."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃaɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v06",
+   "lemma": "careful",
+   "pos": "adj",
+   "meaning_vi": "cẩn thận",
+   "examples": [
+    {
+     "en": "Be careful! The floor is wet.",
+     "vi": "Cẩn thận! Sàn ướt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɛrfəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v07",
+   "lemma": "quick",
+   "pos": "adj",
+   "meaning_vi": "nhanh",
+   "examples": [
+    {
+     "en": "Let's have a quick lunch.",
+     "vi": "Mình ăn trưa nhanh nhé."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kwɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v08",
+   "lemma": "slow",
+   "pos": "adj",
+   "meaning_vi": "chậm",
+   "examples": [
+    {
+     "en": "The internet is very slow today.",
+     "vi": "Hôm nay mạng rất chậm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sloʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v09",
+   "lemma": "easy",
+   "pos": "adj",
+   "meaning_vi": "dễ",
+   "examples": [
+    {
+     "en": "The test was easy.",
+     "vi": "Bài kiểm tra dễ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈiːzi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v10",
+   "lemma": "carefully",
+   "pos": "adv",
+   "meaning_vi": "một cách cẩn thận",
+   "examples": [
+    {
+     "en": "Please drive carefully.",
+     "vi": "Xin lái xe cẩn thận."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɛrf(ə)li/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v11",
+   "lemma": "quickly",
+   "pos": "adv",
+   "meaning_vi": "một cách nhanh chóng",
+   "examples": [
+    {
+     "en": "She speaks English very quickly.",
+     "vi": "Cô ấy nói tiếng Anh rất nhanh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkwɪkli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v12",
+   "lemma": "slowly",
+   "pos": "adv",
+   "meaning_vi": "một cách chậm rãi",
+   "examples": [
+    {
+     "en": "Could you speak more slowly, please?",
+     "vi": "Anh/chị nói chậm hơn được không?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsloʊli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v13",
+   "lemma": "hard",
+   "pos": "adv",
+   "meaning_vi": "chăm chỉ, mạnh",
+   "examples": [
+    {
+     "en": "Tourism students work very hard.",
+     "vi": "Sinh viên du lịch học rất chăm chỉ."
+    }
+   ],
+   "tip_vi": "hard vừa là tính từ (khó) vừa là trạng từ (chăm chỉ). hardly nghĩa khác: hầu như không.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/hɑrd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v14",
+   "lemma": "fast",
+   "pos": "adv",
+   "meaning_vi": "nhanh",
+   "examples": [
+    {
+     "en": "The motorbikes go very fast.",
+     "vi": "Xe máy chạy rất nhanh."
+    }
+   ],
+   "tip_vi": "fast là tính từ và trạng từ; không có fastly.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fæst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v15",
+   "lemma": "hair",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tóc",
+   "examples": [
+    {
+     "en": "She has long hair.",
+     "vi": "Cô ấy tóc dài."
+    }
+   ],
+   "tip_vi": "Tóc trên đầu không đếm được: long hair (không nói long hairs, a long hair).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhɛɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u11-v16",
+   "lemma": "voice",
+   "pos": "noun",
+   "article": "a",
+   "plural": "voices",
+   "plural_sound": "iz",
+   "meaning_vi": "giọng nói",
+   "examples": [
+    {
+     "en": "Our guide has a beautiful voice.",
+     "vi": "Hướng dẫn viên của chúng ta có giọng nói hay."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/vɔɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-adjectives-adverbs",
+  "title_vi": "Tính từ và trạng từ cách thức",
+  "explain_vi": [
+   "Tính từ miêu tả DANH TỪ: đứng trước danh từ (a careful driver) hoặc sau be/look/feel/seem (He is careful. You look tired).",
+   "Trạng từ cách thức miêu tả ĐỘNG TỪ (làm thế nào): thường đứng sau động từ hoặc sau tân ngữ: He drives carefully. She speaks English quickly.",
+   "Cách tạo: tính từ + -ly: quick → quickly, slow → slowly. Tận cùng -y → -ily: easy → easily, happy → happily. Tận cùng -le → -ly: gentle → gently.",
+   "Bất quy tắc: good → well; fast → fast; hard → hard; late → late; early → early.",
+   "Một số từ đuôi -ly là tính từ: friendly, lovely, lonely. Không thêm -ly lần nữa.",
+   "Thứ tự tính từ miêu tả người (đơn giản): kích thước → hình dáng/kiểu → màu → danh từ: long curly black hair."
+  ],
+  "table": {
+   "head": [
+    "tính từ",
+    "trạng từ",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "careful",
+     "carefully",
+     "He's careful. He drives carefully."
+    ],
+    [
+     "quick",
+     "quickly",
+     "a quick answer · answer quickly"
+    ],
+    [
+     "easy",
+     "easily",
+     "an easy test · pass easily"
+    ],
+    [
+     "good",
+     "well",
+     "a good singer · sing well"
+    ],
+    [
+     "fast",
+     "fast",
+     "a fast car · drive fast"
+    ],
+    [
+     "hard",
+     "hard",
+     "hard work · work hard"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng cùng một từ cho cả hai: \"lái xe cẩn thận\", \"người lái xe cẩn thận\". Tiếng Anh phải đổi: careful (tính từ) → carefully (trạng từ). Lỗi rất hay gặp: \"She speaks English very good\" (đúng: very well), \"Drive careful\" (đúng: carefully). Nhớ: hỏi \"như thế nào?\" về hành động → trạng từ.",
+  "correct": [
+   "He is a careful driver.",
+   "He drives carefully.",
+   "She speaks English very well.",
+   "The motorbikes go very fast."
+  ],
+  "wrong": [
+   {
+    "text": "She speaks English very good.",
+    "fix": "She speaks English very well.",
+    "why_vi": "Miêu tả cách nói → well."
+   },
+   {
+    "text": "Please drive careful.",
+    "fix": "Please drive carefully.",
+    "why_vi": "Miêu tả động từ drive → trạng từ."
+   },
+   {
+    "text": "He drives very fastly.",
+    "fix": "He drives very fast.",
+    "why_vi": "fast không thêm -ly."
+   },
+   {
+    "text": "She has a long hair.",
+    "fix": "She has long hair.",
+    "why_vi": "hair (tóc trên đầu) không đếm được."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Tả người để tìm khách",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Excuse me, I'm looking for a guest from my group. Have you seen her?",
+    "vi": "Xin lỗi, tôi đang tìm một vị khách trong đoàn. Anh có thấy bà ấy không?"
+   },
+   {
+    "speaker": "Waiter",
+    "text": "What does she look like?",
+    "vi": "Bà ấy trông thế nào?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "She's tall and she has short curly gray hair. She's wearing a blue dress.",
+    "vi": "Bà cao, tóc xoăn ngắn màu bạc. Bà mặc váy xanh."
+   },
+   {
+    "speaker": "Waiter",
+    "text": "Is she very friendly? She talks quickly and laughs a lot?",
+    "vi": "Bà có thân thiện lắm không? Nói nhanh và cười nhiều?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Yes, that's her!",
+    "vi": "Đúng, chính bà ấy!"
+   },
+   {
+    "speaker": "Waiter",
+    "text": "She's on the terrace. She's eating her ice cream very slowly and enjoying the view.",
+    "vi": "Bà ngồi ngoài hiên. Đang ăn kem rất thong thả và ngắm cảnh."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What kind of hair does the guest have?",
+    "options": [
+     "short curly gray hair",
+     "long black hair",
+     "short straight hair"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is she wearing?",
+    "options": [
+     "a blue dress",
+     "a red hat",
+     "a white shirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How is she eating her ice cream?",
+    "options": [
+     "very slowly",
+     "very quickly",
+     "carefully"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hướng dẫn viên tốt là người thế nào?",
+  "text": "What makes a good tour guide? First, a good guide is friendly and patient. Guests often ask the same questions, so the guide has to answer calmly. Second, a guide should speak clearly and not too fast, because many guests are not native speakers. Third, a good guide plans carefully and arrives early. Finally, a guide has to work hard, but the job is never boring. Every day you meet interesting people.",
+  "vi": "Điều gì làm nên một hướng dẫn viên giỏi? Thứ nhất, hướng dẫn viên giỏi thân thiện và kiên nhẫn. Khách hay hỏi đi hỏi lại nên phải trả lời bình tĩnh. Thứ hai, nên nói rõ ràng và không quá nhanh, vì nhiều khách không phải người bản xứ. Thứ ba, hướng dẫn viên giỏi lên kế hoạch cẩn thận và đến sớm. Cuối cùng, phải làm việc chăm chỉ, nhưng công việc không bao giờ nhàm chán. Ngày nào bạn cũng gặp người thú vị.",
+  "questions": [
+   {
+    "q_vi": "How should a guide answer questions?",
+    "options": [
+     "calmly",
+     "quickly",
+     "loudly"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why should a guide speak clearly?",
+    "options": [
+     "Many guests are not native speakers.",
+     "Guests are tired.",
+     "The bus is noisy."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Is the job boring?",
+    "options": [
+     "No, never.",
+     "Yes, sometimes.",
+     "Yes, always."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Could you speak more slowly, please?",
+    "vi": "Anh/chị nói chậm hơn được không?"
+   },
+   {
+    "text": "She's tall and she has short curly hair.",
+    "vi": "Cô ấy cao, tóc xoăn ngắn."
+   },
+   {
+    "text": "Please cross the street carefully.",
+    "vi": "Xin qua đường cẩn thận."
+   },
+   {
+    "text": "He speaks English very well.",
+    "vi": "Anh ấy nói tiếng Anh rất giỏi."
+   },
+   {
+    "text": "The people here are very friendly.",
+    "vi": "Người ở đây rất thân thiện."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "He is a careful driver.",
+    "vi": "Anh ấy là tài xế cẩn thận."
+   },
+   {
+    "answer": "He drives carefully.",
+    "vi": "Anh ấy lái xe cẩn thận."
+   },
+   {
+    "answer": "She speaks English very well.",
+    "vi": "Cô ấy nói tiếng Anh rất giỏi."
+   },
+   {
+    "answer": "Could you speak more slowly?",
+    "vi": "Bạn nói chậm hơn được không?"
+   },
+   {
+    "answer": "She has long curly hair.",
+    "vi": "Cô ấy tóc dài xoăn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Please drive ___.",
+    "vi": "Xin lái xe cẩn thận.",
+    "options": [
+     "carefully",
+     "careful"
+    ],
+    "answer": "carefully",
+    "hint_vi": "miêu tả động từ → trạng từ"
+   },
+   {
+    "text": "He is a ___ driver.",
+    "vi": "Anh ấy là tài xế cẩn thận.",
+    "options": [
+     "careful",
+     "carefully"
+    ],
+    "answer": "careful",
+    "hint_vi": "miêu tả danh từ → tính từ"
+   },
+   {
+    "text": "She sings very ___.",
+    "vi": "Cô ấy hát rất hay.",
+    "options": [
+     "well",
+     "good",
+     "goodly"
+    ],
+    "answer": "well",
+    "hint_vi": "good → well"
+   },
+   {
+    "text": "The bus goes very ___.",
+    "vi": "Xe buýt chạy rất nhanh.",
+    "options": [
+     "fast",
+     "fastly"
+    ],
+    "answer": "fast",
+    "hint_vi": "fast không thêm -ly"
+   },
+   {
+    "text": "I passed the test ___. (easy)",
+    "vi": "Tôi qua bài kiểm tra dễ dàng.",
+    "answer": "easily",
+    "hint_vi": "y → ily"
+   },
+   {
+    "text": "The guide is very ___.",
+    "vi": "Hướng dẫn viên rất thân thiện.",
+    "options": [
+     "friendly",
+     "friendlily"
+    ],
+    "answer": "friendly",
+    "hint_vi": "friendly là tính từ"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Please speak slowly.",
+    "vi": "Xin nói chậm thôi."
+   },
+   {
+    "text": "He drives carefully.",
+    "vi": "Anh ấy lái xe cẩn thận."
+   },
+   {
+    "text": "She has short hair.",
+    "vi": "Cô ấy tóc ngắn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách khen và hỏi về tài xế",
+   "scene_vi": "Bà Moore nói chuyện với mày về tài xế của đoàn.",
+   "turns": [
+    {
+     "speaker": "Mrs. Moore",
+     "text": "Our driver is wonderful!",
+     "vi": "Tài xế của chúng ta tuyệt quá!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, he drives very carefully.",
+       "ok": true,
+       "why_vi": "Miêu tả cách lái → carefully."
+      },
+      {
+       "text": "Yes, he drives very careful.",
+       "ok": false,
+       "why_vi": "Cần trạng từ: carefully."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Moore",
+     "text": "Does he speak English?",
+     "vi": "Anh ấy có nói tiếng Anh không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "A little, but he understands well.",
+       "ok": true,
+       "why_vi": "understand well (trạng từ)."
+      },
+      {
+       "text": "A little, but he understands good.",
+       "ok": false,
+       "why_vi": "good → well khi miêu tả động từ."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Moore",
+     "text": "He's very quiet.",
+     "vi": "Anh ấy ít nói nhỉ."
+    },
+    {
+     "choose": [
+      {
+       "text": "He's a little shy, but he's very friendly.",
+       "ok": true,
+       "why_vi": "shy, friendly: tính từ sau be."
+      },
+      {
+       "text": "He's a little shyly, but very friendly.",
+       "ok": false,
+       "why_vi": "Sau be dùng tính từ: shy."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "She",
+     "speaks",
+     "English",
+     "very",
+     "good."
+    ],
+    "wrong": 4,
+    "fix": "well.",
+    "why_vi": "good → well."
+   },
+   {
+    "words": [
+     "Please",
+     "drive",
+     "careful."
+    ],
+    "wrong": 2,
+    "fix": "carefully.",
+    "why_vi": "Miêu tả động từ → trạng từ."
+   },
+   {
+    "words": [
+     "He",
+     "runs",
+     "very",
+     "fastly."
+    ],
+    "wrong": 3,
+    "fix": "fast.",
+    "why_vi": "fast không thêm -ly."
+   },
+   {
+    "words": [
+     "She",
+     "is",
+     "very",
+     "friendlily."
+    ],
+    "wrong": 3,
+    "fix": "friendly.",
+    "why_vi": "friendly là tính từ."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "friendly guide",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "easy test",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   },
+   {
+    "word": "tall man",
+    "answer": "a",
+    "why_vi": "/t/ là phụ âm"
+   },
+   {
+    "word": "old woman",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "quick answer",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "honest driver",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "unusual voice",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "useful tip",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He drives very ___.",
+    "options": [
+     "carefully",
+     "careful",
+     "care"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She's a ___ cook.",
+    "options": [
+     "good",
+     "well",
+     "goodly"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They work very ___.",
+    "options": [
+     "hard",
+     "hardly",
+     "hards"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Trạng từ của \"easy\":",
+    "options": [
+     "easily",
+     "easyly",
+     "easy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "She has long hair.",
+     "She has a long hair.",
+     "She has long hairs."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"shy\" nghĩa là gì?",
+    "options": [
+     "nhút nhát",
+     "thân thiện",
+     "cẩn thận"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"curly\" nghĩa là gì?",
+    "options": [
+     "xoăn",
+     "thẳng",
+     "ngắn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Trạng từ của \"slow\"",
+    "answer": [
+     "slowly"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Trạng từ của \"good\"",
+    "answer": [
+     "well"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "She's tall and she has short curly gray hair.",
+    "q_vi": "Tóc bà khách thế nào?",
+    "options": [
+     "xoăn, ngắn, bạc",
+     "dài, đen",
+     "thẳng, nâu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "She's eating her ice cream very slowly.",
+    "q_vi": "Bà ăn kem thế nào?",
+    "options": [
+     "rất chậm",
+     "rất nhanh",
+     "vội vàng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "A guide should speak clearly and not too fast.",
+    "q_vi": "How should a guide speak?",
+    "options": [
+     "clearly",
+     "very fast"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

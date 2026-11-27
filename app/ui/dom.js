@@ -40,6 +40,14 @@ export function clear(el) {
   return el;
 }
 
+// Xáo lựa chọn của câu trắc nghiệm có đáp án là số thứ tự (answer: index), giữ đúng đáp án.
+// Câu không có options hoặc answer không phải số thì trả lại nguyên.
+export function shuffleChoices(q, rnd = Math.random) {
+  if (!Array.isArray(q.options) || typeof q.answer !== 'number') return q;
+  const order = shuffle(q.options.map((_, i) => i), rnd);
+  return { ...q, options: order.map((i) => q.options[i]), answer: order.indexOf(q.answer) };
+}
+
 export function shuffle(arr, rnd = Math.random) {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {

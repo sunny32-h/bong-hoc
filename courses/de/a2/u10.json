@@ -1,0 +1,894 @@
+{
+ "id": "de-a2-u10",
+ "course": "de",
+ "level": "A2",
+ "order": 10,
+ "title": "Medien",
+ "title_vi": "Truyền thông, mạng",
+ "can_do_vi": [
+  "Tôi có thể nói mình dùng điện thoại, internet, xem tivi thế nào.",
+  "Tôi dùng wenn để nói điều kiện, thói quen (khi/nếu…).",
+  "Tôi hỏi gián tiếp lịch sự: Wissen Sie, ob … / wo …?"
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u10-v01",
+   "lemma": "Handy",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Handys",
+   "meaning_vi": "điện thoại di động",
+   "examples": [
+    {
+     "de": "Mein Handy ist leer.",
+     "vi": "Điện thoại của tôi hết pin."
+    }
+   ],
+   "tip_vi": "Người Đức nói Handy, không nói Mobile.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v02",
+   "lemma": "Internet",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "internet",
+   "examples": [
+    {
+     "de": "Gibt es hier Internet?",
+     "vi": "Ở đây có internet không?"
+    }
+   ],
+   "tip_vi": "im Internet = trên mạng.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v03",
+   "lemma": "Zeitung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Zeitungen",
+   "meaning_vi": "tờ báo",
+   "examples": [
+    {
+     "de": "Mein Vater liest jeden Morgen die Zeitung.",
+     "vi": "Bố tôi sáng nào cũng đọc báo."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v04",
+   "lemma": "Zeitschrift",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Zeitschriften",
+   "meaning_vi": "tạp chí",
+   "examples": [
+    {
+     "de": "Die Zeitschrift kostet fünf Euro.",
+     "vi": "Cuốn tạp chí giá năm euro."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v05",
+   "lemma": "Fernseher",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Fernseher",
+   "meaning_vi": "cái tivi",
+   "examples": [
+    {
+     "de": "Der Fernseher im Zimmer funktioniert nicht.",
+     "vi": "Tivi trong phòng không chạy."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v06",
+   "lemma": "Computer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Computer",
+   "meaning_vi": "máy tính",
+   "examples": [
+    {
+     "de": "Ich arbeite viel am Computer.",
+     "vi": "Tôi làm việc nhiều trên máy tính."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v07",
+   "lemma": "Sendung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Sendungen",
+   "meaning_vi": "chương trình (tivi, radio)",
+   "examples": [
+    {
+     "de": "Die Sendung beginnt um acht.",
+     "vi": "Chương trình bắt đầu lúc tám giờ."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v08",
+   "lemma": "Passwort",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Passwörter",
+   "meaning_vi": "mật khẩu",
+   "examples": [
+    {
+     "de": "Wie ist das Passwort für das WLAN?",
+     "vi": "Mật khẩu wifi là gì?"
+    }
+   ],
+   "tip_vi": "WLAN (đọc ve-lan) = wifi. Câu hỏi rất hay gặp ở khách sạn.",
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v09",
+   "lemma": "Seite",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Seiten",
+   "meaning_vi": "trang",
+   "examples": [
+    {
+     "de": "Die Information steht auf Seite zehn.",
+     "vi": "Thông tin nằm ở trang mười."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v10",
+   "lemma": "anrufen",
+   "pos": "verb",
+   "praesens_3sg": "ruft an",
+   "perfekt": "hat angerufen",
+   "separable": true,
+   "meaning_vi": "gọi điện",
+   "examples": [
+    {
+     "de": "Ich rufe dich morgen an.",
+     "vi": "Mai mình gọi cho bạn."
+    }
+   ],
+   "tip_vi": "jemanden anrufen: Akkusativ: Ich rufe DICH an.",
+   "forms": [
+    "rufe"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v11",
+   "lemma": "herunterladen",
+   "pos": "verb",
+   "praesens_3sg": "lädt herunter",
+   "perfekt": "hat heruntergeladen",
+   "separable": true,
+   "meaning_vi": "tải xuống",
+   "examples": [
+    {
+     "de": "Ich habe die App heruntergeladen.",
+     "vi": "Tôi đã tải ứng dụng về."
+    }
+   ],
+   "forms": [
+    "heruntergeladen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v12",
+   "lemma": "surfen",
+   "pos": "verb",
+   "praesens_3sg": "surft",
+   "perfekt": "hat gesurft",
+   "meaning_vi": "lướt (mạng); lướt sóng",
+   "examples": [
+    {
+     "de": "Er surft stundenlang im Internet.",
+     "vi": "Anh ấy lướt mạng hàng giờ liền."
+    }
+   ],
+   "forms": [
+    "surft"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v13",
+   "lemma": "fragen",
+   "pos": "verb",
+   "praesens_3sg": "fragt",
+   "perfekt": "hat gefragt",
+   "meaning_vi": "hỏi",
+   "examples": [
+    {
+     "de": "Ich frage die Rezeption, ob es WLAN gibt.",
+     "vi": "Tôi hỏi lễ tân xem có wifi không."
+    }
+   ],
+   "forms": [
+    "frage"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v14",
+   "lemma": "wenn",
+   "pos": "conj",
+   "meaning_vi": "khi, nếu",
+   "examples": [
+    {
+     "de": "Wenn ich Zeit habe, sehe ich fern.",
+     "vi": "Khi có thời gian, tôi xem tivi."
+    }
+   ],
+   "tip_vi": "wenn đẩy động từ chia xuống cuối câu: …, wenn ich Zeit habe.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v15",
+   "lemma": "ob",
+   "pos": "conj",
+   "meaning_vi": "liệu, có … không (câu hỏi gián tiếp)",
+   "examples": [
+    {
+     "de": "Wissen Sie, ob der Bus heute fährt?",
+     "vi": "Anh có biết hôm nay xe buýt có chạy không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u10-v16",
+   "lemma": "online",
+   "pos": "adv",
+   "meaning_vi": "trực tuyến",
+   "examples": [
+    {
+     "de": "Sie können das Ticket online kaufen.",
+     "vi": "Anh chị có thể mua vé trực tuyến."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-wenn-ob-indirekt",
+  "title_vi": "Câu phụ với wenn · câu hỏi gián tiếp với ob và từ để hỏi",
+  "explain_vi": [
+   "wenn (khi, nếu) mở câu phụ; động từ chia đứng cuối: Ich sehe fern, wenn ich müde bin.",
+   "Câu phụ đứng trước thì câu chính bắt đầu bằng động từ: Wenn ich müde bin, sehe ich fern. (động từ – động từ ở giữa, có dấu phẩy).",
+   "Câu hỏi có/không chuyển thành gián tiếp bằng ob: Fährt der Bus? → Wissen Sie, ob der Bus fährt?",
+   "Câu hỏi có từ để hỏi giữ nguyên từ đó: Wo ist der Bahnhof? → Können Sie mir sagen, wo der Bahnhof ist?",
+   "Câu hỏi gián tiếp lịch sự hơn câu hỏi trực tiếp; rất hữu ích khi làm hướng dẫn viên hay hỏi lễ tân.",
+   "Động từ tách được ở câu phụ thì dính lại: Ich weiß nicht, wann der Zug ankommt."
+  ],
+  "table": {
+   "head": [
+    "câu hỏi trực tiếp",
+    "câu hỏi gián tiếp"
+   ],
+   "rows": [
+    [
+     "Gibt es hier WLAN?",
+     "Wissen Sie, ob es hier WLAN gibt?"
+    ],
+    [
+     "Wo ist die Toilette?",
+     "Können Sie mir sagen, wo die Toilette ist?"
+    ],
+    [
+     "Wann fährt der Zug ab?",
+     "Ich weiß nicht, wann der Zug abfährt."
+    ],
+    [
+     "Kommt er heute?",
+     "Ich frage ihn, ob er heute kommt."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ cần thêm \"không biết…\", trật tự câu không đổi: \"Anh có biết xe buýt có chạy không?\". Tiếng Đức đẩy động từ chia xuống cuối câu phụ, và câu có/không phải thêm ob. Người Việt hay quên ob hoặc để động từ ở giữa.",
+  "correct": [
+   "Wenn es regnet, bleibe ich zu Hause.",
+   "Wissen Sie, ob das Museum heute offen ist?",
+   "Können Sie mir sagen, wo der Bahnhof ist?",
+   "Ich weiß nicht, wann die Sendung beginnt."
+  ],
+  "wrong": [
+   {
+    "text": "Wissen Sie, ob ist das Museum offen?",
+    "fix": "Wissen Sie, ob das Museum offen ist?",
+    "why_vi": "Câu phụ với ob: động từ cuối câu."
+   },
+   {
+    "text": "Können Sie mir sagen, wo ist der Bahnhof?",
+    "fix": "Können Sie mir sagen, wo der Bahnhof ist?",
+    "why_vi": "Câu hỏi gián tiếp: động từ cuối câu."
+   },
+   {
+    "text": "Wenn ich habe Zeit, sehe ich fern.",
+    "fix": "Wenn ich Zeit habe, sehe ich fern.",
+    "why_vi": "wenn đẩy động từ xuống cuối."
+   },
+   {
+    "text": "Wissen Sie, wenn der Bus fährt?",
+    "fix": "Wissen Sie, ob der Bus fährt?",
+    "why_vi": "Hỏi có/không gián tiếp dùng ob, không dùng wenn."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở quầy lễ tân khách sạn",
+  "lines": [
+   {
+    "speaker": "Gast",
+    "text": "Guten Abend. Können Sie mir sagen, wie das Passwort für das WLAN ist?",
+    "vi": "Chào buổi tối. Cô có thể cho tôi biết mật khẩu wifi không?"
+   },
+   {
+    "speaker": "Rezeption",
+    "text": "Natürlich. Das Passwort steht auf der Karte in Ihrem Zimmer.",
+    "vi": "Dĩ nhiên. Mật khẩu ghi trên tấm thẻ trong phòng anh."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Danke. Und wissen Sie, ob der Fernseher auch deutsche Sendungen hat?",
+    "vi": "Cảm ơn. Cô có biết tivi có kênh tiếng Đức không?"
+   },
+   {
+    "speaker": "Rezeption",
+    "text": "Ja, es gibt zwei deutsche Programme.",
+    "vi": "Có, có hai kênh tiếng Đức."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Super. Wenn ich morgen Fragen habe, rufe ich Sie an.",
+    "vi": "Tuyệt. Nếu mai có thắc mắc tôi sẽ gọi cho cô."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wo steht das Passwort?",
+    "options": [
+     "auf der Karte im Zimmer",
+     "an der Tür",
+     "im Internet"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie viele deutsche Programme gibt es?",
+    "options": [
+     "zwei",
+     "keine",
+     "zehn"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was macht der Gast, wenn er Fragen hat?",
+    "options": [
+     "Er ruft die Rezeption an.",
+     "Er liest die Zeitung.",
+     "Er schreibt eine E-Mail."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thói quen dùng mạng của Lan",
+  "text": "Lan ist Studentin in Hanoi. Wenn sie morgens aufsteht, liest sie zuerst die Nachrichten auf dem Handy. Eine Zeitung kauft sie nie. Für die Uni arbeitet sie viel am Computer. Am Abend surft sie oft im Internet oder sieht eine Sendung über Reisen. Ihre Mutter fragt manchmal, ob sie nicht zu viel online ist. Lan sagt: Wenn ich Deutsch lerne, ist das Handy aus!",
+  "vi": "Lan là sinh viên ở Hà Nội. Khi dậy buổi sáng, việc đầu tiên cô làm là đọc tin tức trên điện thoại. Cô không bao giờ mua báo giấy. Việc học ở trường cô làm nhiều trên máy tính. Buổi tối cô hay lướt mạng hoặc xem một chương trình về du lịch. Mẹ cô thỉnh thoảng hỏi có phải cô lên mạng quá nhiều không. Lan bảo: Khi con học tiếng Đức thì điện thoại tắt!",
+  "questions": [
+   {
+    "q_vi": "Was macht Lan zuerst am Morgen?",
+    "options": [
+     "Sie liest die Nachrichten auf dem Handy.",
+     "Sie kauft eine Zeitung.",
+     "Sie sieht fern."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was fragt die Mutter?",
+    "options": [
+     "ob Lan zu viel online ist",
+     "wo Lan wohnt",
+     "wann Lan isst"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann ist das Handy aus?",
+    "options": [
+     "wenn Lan Deutsch lernt",
+     "am Abend",
+     "nie"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Wie ist das Passwort für das WLAN?",
+    "vi": "Mật khẩu wifi là gì?"
+   },
+   {
+    "text": "Wissen Sie, ob das Museum heute offen ist?",
+    "vi": "Anh/chị có biết hôm nay bảo tàng có mở cửa không?"
+   },
+   {
+    "text": "Können Sie mir sagen, wo die Haltestelle ist?",
+    "vi": "Anh/chị chỉ giúp tôi trạm xe ở đâu được không?"
+   },
+   {
+    "text": "Wenn es regnet, bleiben wir im Hotel.",
+    "vi": "Nếu trời mưa, chúng ta ở lại khách sạn."
+   },
+   {
+    "text": "Ich rufe Sie morgen an.",
+    "vi": "Mai tôi sẽ gọi cho anh/chị."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Wenn ich Zeit habe, sehe ich fern.",
+    "vi": "Khi có thời gian, tôi xem tivi."
+   },
+   {
+    "answer": "Wissen Sie, ob der Bus fährt?",
+    "vi": "Anh có biết xe buýt có chạy không?"
+   },
+   {
+    "answer": "Ich weiß nicht, wo der Bahnhof ist.",
+    "vi": "Tôi không biết ga ở đâu."
+   },
+   {
+    "answer": "Ich rufe dich morgen an.",
+    "vi": "Mai mình gọi cho bạn."
+   },
+   {
+    "answer": "Gibt es hier Internet?",
+    "vi": "Ở đây có internet không?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wissen Sie, ___ das Museum heute offen ist?",
+    "vi": "Anh có biết hôm nay bảo tàng mở cửa không?",
+    "options": [
+     "ob",
+     "wenn",
+     "dass"
+    ],
+    "answer": "ob",
+    "hint_vi": "câu hỏi có/không gián tiếp → ob"
+   },
+   {
+    "text": "___ es regnet, bleibe ich zu Hause.",
+    "vi": "Nếu trời mưa, tôi ở nhà.",
+    "options": [
+     "Wenn",
+     "Ob",
+     "Weil"
+    ],
+    "answer": "Wenn",
+    "hint_vi": "nếu/khi → wenn"
+   },
+   {
+    "text": "Können Sie mir sagen, wo die Toilette ___?",
+    "vi": "Anh chỉ giúp nhà vệ sinh ở đâu được không?",
+    "options": [
+     "ist",
+     "sind"
+    ],
+    "answer": "ist",
+    "hint_vi": "động từ ở cuối câu"
+   },
+   {
+    "text": "Ich weiß nicht, wann der Zug ___.",
+    "vi": "Tôi không biết khi nào tàu đến.",
+    "options": [
+     "ankommt",
+     "kommt an"
+    ],
+    "answer": "ankommt",
+    "hint_vi": "câu phụ: động từ tách được dính lại"
+   },
+   {
+    "text": "Ich ___ dich heute Abend an.",
+    "vi": "Tối nay mình gọi cho bạn.",
+    "options": [
+     "rufe",
+     "rufst",
+     "ruft"
+    ],
+    "answer": "rufe",
+    "hint_vi": "ich rufe … an"
+   },
+   {
+    "text": "Ich habe die App ___.",
+    "vi": "Tôi đã tải ứng dụng về.",
+    "answer": "heruntergeladen",
+    "hint_vi": "Perfekt của herunterladen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Gibt es hier Internet?",
+    "vi": "Ở đây có internet không?"
+   },
+   {
+    "text": "Wissen Sie, ob der Bus fährt?",
+    "vi": "Anh có biết xe buýt có chạy không?"
+   },
+   {
+    "text": "Ich rufe dich an.",
+    "vi": "Mình sẽ gọi cho bạn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về vé tham quan",
+   "scene_vi": "Bà Weber hỏi mày về vé vào Văn Miếu (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Weber",
+     "text": "Wissen Sie, ob man das Ticket online kaufen kann?",
+     "vi": "Cô có biết có mua vé trực tuyến được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich glaube ja. Ich schaue gleich auf der Webseite nach.",
+       "ok": true,
+       "why_vi": "Trả lời tự nhiên, có xem giúp khách."
+      },
+      {
+       "text": "Ich weiß nicht, ob kann man online kaufen.",
+       "ok": false,
+       "why_vi": "Sau ob động từ chia phải ở cuối: ob man online kaufen kann."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Und was machen wir, wenn es morgen regnet?",
+     "vi": "Thế mai trời mưa thì mình làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wenn es regnet, besuchen wir das Museum.",
+       "ok": true,
+       "why_vi": "Câu phụ wenn đứng trước → câu chính bắt đầu bằng động từ: besuchen wir."
+      },
+      {
+       "text": "Wenn es regnet, wir besuchen das Museum.",
+       "ok": false,
+       "why_vi": "Sau câu phụ, động từ của câu chính đứng ngay đầu: besuchen wir."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Gut. Können Sie mir noch sagen, wann wir abfahren?",
+     "vi": "Được. Cô nói giúp tôi mấy giờ mình xuất phát nhé?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir fahren um acht Uhr ab. Ich rufe Sie vorher an.",
+       "ok": true,
+       "why_vi": "Câu chính: động từ tách được tách ra (fahren … ab, rufe … an)."
+      },
+      {
+       "text": "Wir abfahren um acht Uhr.",
+       "ok": false,
+       "why_vi": "Câu chính phải tách: Wir fahren um acht Uhr ab."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Wissen",
+     "Sie,",
+     "wenn",
+     "der",
+     "Bus",
+     "fährt?"
+    ],
+    "wrong": 2,
+    "fix": "ob",
+    "why_vi": "Hỏi có/không gián tiếp: ob."
+   },
+   {
+    "words": [
+     "Ich",
+     "weiß",
+     "nicht,",
+     "wo",
+     "der",
+     "Bahnhof",
+     "sind."
+    ],
+    "wrong": 6,
+    "fix": "ist.",
+    "why_vi": "der Bahnhof → ist."
+   },
+   {
+    "words": [
+     "Ich",
+     "ruft",
+     "dich",
+     "morgen",
+     "an."
+    ],
+    "wrong": 1,
+    "fix": "rufe",
+    "why_vi": "ich → rufe."
+   },
+   {
+    "words": [
+     "Ob",
+     "ich",
+     "Zeit",
+     "habe,",
+     "sehe",
+     "ich",
+     "fern."
+    ],
+    "wrong": 0,
+    "fix": "Wenn",
+    "why_vi": "Nghĩa \"khi/nếu\" → wenn."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wissen Sie, ___ es hier WLAN gibt?",
+    "options": [
+     "ob",
+     "wenn",
+     "was"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Können Sie mir sagen, wo der Bahnhof ist?",
+     "Können Sie mir sagen, wo ist der Bahnhof?"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wenn ich müde bin, ___",
+    "options": [
+     "gehe ich schlafen.",
+     "ich gehe schlafen.",
+     "ich schlafen gehe."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich weiß nicht, wann der Film ___.",
+    "options": [
+     "beginnt",
+     "beginnen",
+     "beginnt er"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich ___ meine Mutter jeden Sonntag ___.",
+    "options": [
+     "rufe … an",
+     "anrufe … –",
+     "rufe … –"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Passwort\" nghĩa là gì?",
+    "options": [
+     "mật khẩu",
+     "hộ chiếu",
+     "địa chỉ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Sendung\" nghĩa là gì?",
+    "options": [
+     "chương trình tivi",
+     "tờ báo",
+     "trang web"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tờ báo\"",
+    "answer": [
+     "die Zeitung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"điện thoại di động\"",
+    "answer": [
+     "das Handy"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Das Passwort steht auf der Karte in Ihrem Zimmer.",
+    "q_vi": "Mật khẩu ghi ở đâu?",
+    "options": [
+     "trên thẻ trong phòng",
+     "ở quầy lễ tân",
+     "trên tivi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wenn es regnet, besuchen wir das Museum.",
+    "q_vi": "Nếu trời mưa thì làm gì?",
+    "options": [
+     "đi bảo tàng",
+     "ở khách sạn",
+     "đi biển"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Eine Zeitung kauft Lan nie. Sie liest die Nachrichten auf dem Handy.",
+    "q_vi": "Wo liest Lan die Nachrichten?",
+    "options": [
+     "auf dem Handy",
+     "in der Zeitung"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

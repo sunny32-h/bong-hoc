@@ -1,0 +1,1001 @@
+{
+ "id": "en-a2-u01",
+ "course": "en",
+ "level": "A2",
+ "order": 1,
+ "title": "Travel stories",
+ "title_vi": "Chuyện du lịch",
+ "can_do_vi": [
+  "Tôi có thể kể một chuyến đi đã qua: đi đâu, mua gì, ăn gì, gặp chuyện gì.",
+  "Tôi dùng các động từ bất quy tắc thông dụng ở quá khứ đơn.",
+  "Tôi hỏi khách về chuyến bay, hành lý, kỷ niệm."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u01-v01",
+   "lemma": "buy",
+   "pos": "verb",
+   "s3": "buys",
+   "past": "bought",
+   "irregular": true,
+   "meaning_vi": "mua",
+   "examples": [
+    {
+     "en": "I bought a hat in Hoi An.",
+     "vi": "Tôi đã mua một cái nón ở Hội An."
+    }
+   ],
+   "tip_vi": "bought /bɔt/: gh câm.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/baɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v02",
+   "lemma": "take",
+   "pos": "verb",
+   "s3": "takes",
+   "past": "took",
+   "irregular": true,
+   "meaning_vi": "lấy, mang; đi (xe); chụp (ảnh)",
+   "collocations": [
+    "take a photo",
+    "take a taxi",
+    "take a boat"
+   ],
+   "examples": [
+    {
+     "en": "We took a boat to the island.",
+     "vi": "Chúng tôi đi thuyền ra đảo."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈteɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v03",
+   "lemma": "see",
+   "pos": "verb",
+   "s3": "sees",
+   "past": "saw",
+   "irregular": true,
+   "meaning_vi": "nhìn thấy, xem",
+   "examples": [
+    {
+     "en": "We saw the sunset from the hill.",
+     "vi": "Chúng tôi ngắm hoàng hôn từ trên đồi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/si/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v04",
+   "lemma": "eat",
+   "pos": "verb",
+   "s3": "eats",
+   "past": "ate",
+   "irregular": true,
+   "meaning_vi": "ăn",
+   "examples": [
+    {
+     "en": "We ate fresh seafood every day.",
+     "vi": "Ngày nào chúng tôi cũng ăn hải sản tươi."
+    }
+   ],
+   "tip_vi": "ate (Mỹ) đọc /eɪt/, giống eight.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/it/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v05",
+   "lemma": "make",
+   "pos": "verb",
+   "s3": "makes",
+   "past": "made",
+   "irregular": true,
+   "meaning_vi": "làm, tạo ra",
+   "collocations": [
+    "make friends",
+    "make a mistake"
+   ],
+   "examples": [
+    {
+     "en": "We made lanterns in a workshop.",
+     "vi": "Chúng tôi làm đèn lồng ở một xưởng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/meɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v06",
+   "lemma": "come",
+   "pos": "verb",
+   "s3": "comes",
+   "past": "came",
+   "irregular": true,
+   "meaning_vi": "đến",
+   "examples": [
+    {
+     "en": "My friends came to the airport to meet me.",
+     "vi": "Bạn bè đến sân bay đón tôi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kʌm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v07",
+   "lemma": "find",
+   "pos": "verb",
+   "s3": "finds",
+   "past": "found",
+   "irregular": true,
+   "meaning_vi": "tìm thấy",
+   "examples": [
+    {
+     "en": "I found a cheap hotel near the beach.",
+     "vi": "Tôi tìm được một khách sạn rẻ gần biển."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfaɪnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v08",
+   "lemma": "lose",
+   "pos": "verb",
+   "s3": "loses",
+   "past": "lost",
+   "irregular": true,
+   "meaning_vi": "làm mất; thua",
+   "examples": [
+    {
+     "en": "He lost his passport at the airport.",
+     "vi": "Anh ấy làm mất hộ chiếu ở sân bay."
+    }
+   ],
+   "tip_vi": "lose /luːz/ (mất) khác loose /luːs/ (lỏng).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/luz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v09",
+   "lemma": "give",
+   "pos": "verb",
+   "s3": "gives",
+   "past": "gave",
+   "irregular": true,
+   "meaning_vi": "đưa, tặng",
+   "examples": [
+    {
+     "en": "The guide gave us a map.",
+     "vi": "Hướng dẫn viên đưa chúng tôi một tấm bản đồ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɡɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v10",
+   "lemma": "forget",
+   "pos": "verb",
+   "s3": "forgets",
+   "past": "forgot",
+   "irregular": true,
+   "meaning_vi": "quên",
+   "examples": [
+    {
+     "en": "I forgot my umbrella in the taxi.",
+     "vi": "Tôi quên ô trên taxi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɚˈɡɛt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v11",
+   "lemma": "bring",
+   "pos": "verb",
+   "s3": "brings",
+   "past": "brought",
+   "irregular": true,
+   "meaning_vi": "mang theo",
+   "examples": [
+    {
+     "en": "Did you bring your passport?",
+     "vi": "Bạn có mang hộ chiếu không?"
+    }
+   ],
+   "tip_vi": "bring (mang đến chỗ người nói) – take (mang đi chỗ khác).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbrɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v12",
+   "lemma": "souvenir",
+   "pos": "noun",
+   "article": "a",
+   "plural": "souvenirs",
+   "plural_sound": "z",
+   "meaning_vi": "quà lưu niệm",
+   "examples": [
+    {
+     "en": "I bought some souvenirs for my family.",
+     "vi": "Tôi mua vài món quà lưu niệm cho gia đình."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsuvəˌnɪr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v13",
+   "lemma": "passport",
+   "pos": "noun",
+   "article": "a",
+   "plural": "passports",
+   "plural_sound": "s",
+   "meaning_vi": "hộ chiếu",
+   "examples": [
+    {
+     "en": "Please show me your passport.",
+     "vi": "Vui lòng cho tôi xem hộ chiếu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈpæspɔrt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v14",
+   "lemma": "suitcase",
+   "pos": "noun",
+   "article": "a",
+   "plural": "suitcases",
+   "plural_sound": "iz",
+   "meaning_vi": "va li",
+   "examples": [
+    {
+     "en": "My suitcase was too heavy.",
+     "vi": "Va li của tôi nặng quá."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsutkeɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v15",
+   "lemma": "vacation",
+   "pos": "noun",
+   "article": "a",
+   "plural": "vacations",
+   "plural_sound": "z",
+   "meaning_vi": "kỳ nghỉ",
+   "examples": [
+    {
+     "en": "We spent our vacation in Phu Quoc.",
+     "vi": "Chúng tôi đi nghỉ ở Phú Quốc."
+    }
+   ],
+   "tip_vi": "Mỹ: vacation; Anh: holiday. Giọng Mỹ thì dùng vacation.",
+   "forms": [
+    "vacation"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/veɪˈkeɪʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u01-v16",
+   "lemma": "flight",
+   "pos": "noun",
+   "article": "a",
+   "plural": "flights",
+   "plural_sound": "s",
+   "meaning_vi": "chuyến bay",
+   "examples": [
+    {
+     "en": "How was your flight?",
+     "vi": "Chuyến bay của anh chị thế nào?"
+    }
+   ],
+   "tip_vi": "Câu đầu tiên hướng dẫn viên hay hỏi khi đón khách.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈflaɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-past-simple-irregular",
+  "title_vi": "Quá khứ đơn bất quy tắc",
+  "explain_vi": [
+   "Nhiều động từ thông dụng không thêm -ed mà đổi dạng riêng: go → went, see → saw, buy → bought, eat → ate. Phải học thuộc.",
+   "Dạng quá khứ dùng cho mọi ngôi: I/he/they went.",
+   "Phủ định và câu hỏi vẫn dùng did/didn't + NGUYÊN MẪU, giống động từ có quy tắc: I didn't buy… / Did you see…?",
+   "Nhóm dễ nhớ theo âm: buy – bought, bring – brought, think – thought (đều -ought /ɔt/); take – took; give – gave, come – came; find – found.",
+   "Hỏi chuyện chuyến đi: Where did you go? What did you see? How was your flight? Did you buy any souvenirs?"
+  ],
+  "table": {
+   "head": [
+    "nguyên mẫu",
+    "quá khứ",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "go",
+     "went",
+     "We went to Hoi An."
+    ],
+    [
+     "see",
+     "saw",
+     "I saw a beautiful temple."
+    ],
+    [
+     "buy",
+     "bought",
+     "She bought a hat."
+    ],
+    [
+     "take",
+     "took",
+     "They took a boat."
+    ],
+    [
+     "eat",
+     "ate",
+     "We ate seafood."
+    ],
+    [
+     "lose",
+     "lost",
+     "He lost his key."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Tôi đi Hội An\", thêm \"đã\" hoặc mốc thời gian. Tiếng Anh phải dùng dạng quá khứ riêng: went. Lỗi phổ biến: \"I goed\", \"I buyed\", hoặc \"Did you went?\" (dùng quá khứ hai lần).",
+  "correct": [
+   "We went to Hoi An last year.",
+   "I bought some souvenirs.",
+   "Did you see the lanterns?",
+   "He didn't bring his passport."
+  ],
+  "wrong": [
+   {
+    "text": "I buyed a hat.",
+    "fix": "I bought a hat.",
+    "why_vi": "buy → bought."
+   },
+   {
+    "text": "Did you went to the beach?",
+    "fix": "Did you go to the beach?",
+    "why_vi": "Sau did dùng nguyên mẫu."
+   },
+   {
+    "text": "We eated seafood.",
+    "fix": "We ate seafood.",
+    "why_vi": "eat → ate."
+   },
+   {
+    "text": "She didn't brought her passport.",
+    "fix": "She didn't bring her passport.",
+    "why_vi": "Sau didn't dùng nguyên mẫu."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Đón khách ở sân bay",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Welcome to Vietnam, Mr. Brown! How was your flight?",
+    "vi": "Chào mừng ông Brown đến Việt Nam! Chuyến bay của ông thế nào?"
+   },
+   {
+    "speaker": "Mr. Brown",
+    "text": "It was long, but OK. I slept a little and saw two movies.",
+    "vi": "Dài nhưng ổn. Tôi ngủ được chút và xem hai bộ phim."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Did you bring all your bags?",
+    "vi": "Ông mang đủ túi chưa ạ?"
+   },
+   {
+    "speaker": "Mr. Brown",
+    "text": "Oh no! I forgot my small bag on the plane!",
+    "vi": "Ôi không! Tôi quên cái túi nhỏ trên máy bay!"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Don't worry. We can ask at the information desk.",
+    "vi": "Ông đừng lo. Mình có thể hỏi ở quầy thông tin."
+   },
+   {
+    "speaker": "Mr. Brown",
+    "text": "Thank you. Luckily, my passport is in my pocket.",
+    "vi": "Cảm ơn. May là hộ chiếu ở trong túi áo tôi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "How many movies did Mr. Brown see?",
+    "options": [
+     "two",
+     "one",
+     "three"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did he forget?",
+    "options": [
+     "his small bag",
+     "his passport",
+     "his phone"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where is his passport?",
+    "options": [
+     "in his pocket",
+     "on the plane",
+     "in his suitcase"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài blog: ba ngày ở Hội An",
+  "text": "Last summer I took a bus from Da Nang to Hoi An. I found a small family hotel near the old town. In the evenings I saw hundreds of colorful lanterns on the river. I ate cao lau, a special noodle dish, and made a lantern in a workshop. On the last day I bought some souvenirs, but I lost my sunglasses on the beach. It was still the best trip of my life!",
+  "vi": "Mùa hè năm ngoái tôi đi xe buýt từ Đà Nẵng đến Hội An. Tôi tìm được một khách sạn gia đình nhỏ gần phố cổ. Buổi tối tôi ngắm hàng trăm chiếc đèn lồng nhiều màu trên sông. Tôi ăn cao lầu, một món mì đặc sản, và tự làm đèn lồng ở một xưởng. Ngày cuối tôi mua quà lưu niệm, nhưng làm mất kính râm trên bãi biển. Dù vậy đó vẫn là chuyến đi tuyệt nhất đời tôi!",
+  "questions": [
+   {
+    "q_vi": "How did the writer go to Hoi An?",
+    "options": [
+     "by bus",
+     "by plane",
+     "by train"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did the writer make?",
+    "options": [
+     "a lantern",
+     "a hat",
+     "cao lau"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did the writer lose?",
+    "options": [
+     "sunglasses",
+     "a passport",
+     "a suitcase"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "How was your flight?",
+    "vi": "Chuyến bay của anh/chị thế nào?"
+   },
+   {
+    "text": "We took a boat to the island.",
+    "vi": "Chúng tôi đi thuyền ra đảo."
+   },
+   {
+    "text": "I bought some souvenirs for my family.",
+    "vi": "Tôi mua quà lưu niệm cho gia đình."
+   },
+   {
+    "text": "Did you bring your passport?",
+    "vi": "Anh/chị có mang hộ chiếu không?"
+   },
+   {
+    "text": "He lost his suitcase at the airport.",
+    "vi": "Anh ấy mất va li ở sân bay."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "We went to Hoi An last year.",
+    "vi": "Năm ngoái chúng tôi đi Hội An."
+   },
+   {
+    "answer": "I bought some souvenirs.",
+    "vi": "Tôi mua vài món quà lưu niệm."
+   },
+   {
+    "answer": "Did you see the lanterns?",
+    "vi": "Bạn có thấy đèn lồng không?"
+   },
+   {
+    "answer": "He didn't bring his passport.",
+    "vi": "Anh ấy không mang hộ chiếu."
+   },
+   {
+    "answer": "The guide gave us a map.",
+    "vi": "Hướng dẫn viên đưa chúng tôi bản đồ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ a hat in Hoi An. (buy)",
+    "vi": "Tôi mua một cái nón ở Hội An.",
+    "options": [
+     "bought",
+     "buyed",
+     "buy"
+    ],
+    "answer": "bought",
+    "hint_vi": "buy → bought"
+   },
+   {
+    "text": "We ___ a boat to the island. (take)",
+    "vi": "Chúng tôi đi thuyền ra đảo.",
+    "options": [
+     "took",
+     "taked",
+     "take"
+    ],
+    "answer": "took",
+    "hint_vi": "take → took"
+   },
+   {
+    "text": "Did you ___ the sunset?",
+    "vi": "Bạn có ngắm hoàng hôn không?",
+    "options": [
+     "see",
+     "saw",
+     "seen"
+    ],
+    "answer": "see",
+    "hint_vi": "sau did → nguyên mẫu"
+   },
+   {
+    "text": "I ___ my umbrella in the taxi. (forget)",
+    "vi": "Tôi quên ô trên taxi.",
+    "answer": "forgot",
+    "hint_vi": "forget → forgot"
+   },
+   {
+    "text": "We ___ fresh seafood. (eat)",
+    "vi": "Chúng tôi ăn hải sản tươi.",
+    "options": [
+     "ate",
+     "eated",
+     "eat"
+    ],
+    "answer": "ate",
+    "hint_vi": "eat → ate"
+   },
+   {
+    "text": "My friends ___ to the airport. (come)",
+    "vi": "Bạn tôi đến sân bay.",
+    "answer": "came",
+    "hint_vi": "come → came"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "How was your flight?",
+    "vi": "Chuyến bay thế nào?"
+   },
+   {
+    "text": "I bought a souvenir.",
+    "vi": "Tôi mua một món quà lưu niệm."
+   },
+   {
+    "text": "We took a taxi.",
+    "vi": "Chúng tôi đi taxi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách kể chuyện đi chợ",
+   "scene_vi": "Bà Lee vừa đi chợ Bến Thành về và nói chuyện với mày.",
+   "turns": [
+    {
+     "speaker": "Mrs. Lee",
+     "text": "I went to Ben Thanh Market this morning!",
+     "vi": "Sáng nay tôi đi chợ Bến Thành!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Great! What did you buy?",
+       "ok": true,
+       "why_vi": "did + nguyên mẫu buy."
+      },
+      {
+       "text": "Great! What did you bought?",
+       "ok": false,
+       "why_vi": "Sau did dùng nguyên mẫu."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Lee",
+     "text": "I bought some coffee and a silk scarf.",
+     "vi": "Tôi mua ít cà phê và một chiếc khăn lụa."
+    },
+    {
+     "choose": [
+      {
+       "text": "Nice! Did you eat anything there?",
+       "ok": true,
+       "why_vi": "Câu hỏi quá khứ đúng."
+      },
+      {
+       "text": "Nice! Did you ate anything there?",
+       "ok": false,
+       "why_vi": "Sau did: eat."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Lee",
+     "text": "Yes, I ate a delicious banh mi.",
+     "vi": "Có, tôi ăn một ổ bánh mì rất ngon."
+    },
+    {
+     "choose": [
+      {
+       "text": "Banh mi is very popular here. I'm glad you liked it.",
+       "ok": true,
+       "why_vi": "Phản hồi tự nhiên."
+      },
+      {
+       "text": "I'm glad you liked it. You eated well!",
+       "ok": false,
+       "why_vi": "eat → ate, không có eated."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "buyed",
+     "a",
+     "hat."
+    ],
+    "wrong": 1,
+    "fix": "bought",
+    "why_vi": "buy → bought."
+   },
+   {
+    "words": [
+     "Did",
+     "you",
+     "went",
+     "to",
+     "the",
+     "beach?"
+    ],
+    "wrong": 2,
+    "fix": "go",
+    "why_vi": "Sau did → go."
+   },
+   {
+    "words": [
+     "We",
+     "eated",
+     "seafood."
+    ],
+    "wrong": 1,
+    "fix": "ate",
+    "why_vi": "eat → ate."
+   },
+   {
+    "words": [
+     "He",
+     "losed",
+     "his",
+     "passport."
+    ],
+    "wrong": 1,
+    "fix": "lost",
+    "why_vi": "lose → lost."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "souvenir",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "early flight",
+    "answer": "an",
+    "why_vi": "/ɜ/ là nguyên âm"
+   },
+   {
+    "word": "suitcase",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "island",
+    "answer": "an",
+    "why_vi": "s câm: /aɪ/"
+   },
+   {
+    "word": "vacation",
+    "answer": "a",
+    "why_vi": "/v/ là phụ âm"
+   },
+   {
+    "word": "old passport",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "unusual souvenir",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "European passport",
+    "answer": "a",
+    "why_vi": "European đọc /j/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We ___ to Hue last year.",
+    "options": [
+     "went",
+     "goed",
+     "go"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Did you ___ any souvenirs?",
+    "options": [
+     "buy",
+     "bought",
+     "buyed"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"bring\":",
+    "options": [
+     "brought",
+     "bringed",
+     "brang"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ her passport. (không mang)",
+    "options": [
+     "didn't bring",
+     "didn't brought",
+     "not brought"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"take\":",
+    "options": [
+     "took",
+     "taked",
+     "taken"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"suitcase\" nghĩa là gì?",
+    "options": [
+     "va li",
+     "hộ chiếu",
+     "vé"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"souvenir\" nghĩa là gì?",
+    "options": [
+     "quà lưu niệm",
+     "kỳ nghỉ",
+     "chuyến bay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"eat\"",
+    "answer": [
+     "ate"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"hộ chiếu\"",
+    "answer": [
+     "passport",
+     "a passport"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I forgot my small bag on the plane.",
+    "q_vi": "Ông Brown quên gì trên máy bay?",
+    "options": [
+     "túi nhỏ",
+     "hộ chiếu",
+     "điện thoại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "How was your flight?",
+    "q_vi": "Câu này hỏi về gì?",
+    "options": [
+     "chuyến bay",
+     "khách sạn",
+     "món ăn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "I found a small family hotel near the old town.",
+    "q_vi": "Where was the hotel?",
+    "options": [
+     "near the old town",
+     "near the airport"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

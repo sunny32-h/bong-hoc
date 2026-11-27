@@ -1,0 +1,908 @@
+{
+ "id": "de-a2-u03",
+ "course": "de",
+ "level": "A2",
+ "order": 3,
+ "title": "Geschenke & Feste",
+ "title_vi": "Quà và lễ hội",
+ "can_do_vi": [
+  "Tôi có thể nói tặng ai cái gì, chúc mừng, cảm ơn.",
+  "Tôi dùng đúng mạo từ và đại từ ở Dativ (dem, der, mir, ihm…).",
+  "Tôi biết các động từ đi với Dativ: helfen, gefallen, gehören, danken."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u03-v01",
+   "lemma": "schenken",
+   "pos": "verb",
+   "praesens_3sg": "schenkt",
+   "perfekt": "hat geschenkt",
+   "meaning_vi": "tặng",
+   "examples": [
+    {
+     "de": "Ich schenke meiner Mutter Blumen.",
+     "vi": "Tôi tặng mẹ hoa."
+    }
+   ],
+   "tip_vi": "Tặng AI (Dativ) CÁI GÌ (Akkusativ).",
+   "forms": [
+    "schenke"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v02",
+   "lemma": "geben",
+   "pos": "verb",
+   "praesens_3sg": "gibt",
+   "perfekt": "hat gegeben",
+   "meaning_vi": "đưa, cho",
+   "examples": [
+    {
+     "de": "Gib mir bitte die Karte!",
+     "vi": "Đưa mình tấm thiệp nhé!"
+    }
+   ],
+   "tip_vi": "e → i: du gibst, er gibt; mệnh lệnh: Gib!",
+   "forms": [
+    "gib"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v03",
+   "lemma": "helfen",
+   "pos": "verb",
+   "praesens_3sg": "hilft",
+   "perfekt": "hat geholfen",
+   "meaning_vi": "giúp",
+   "examples": [
+    {
+     "de": "Kannst du mir helfen?",
+     "vi": "Bạn giúp mình được không?"
+    }
+   ],
+   "tip_vi": "helfen + Dativ: Ich helfe dir (không phải dich).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v04",
+   "lemma": "gefallen",
+   "pos": "verb",
+   "praesens_3sg": "gefällt",
+   "perfekt": "hat gefallen",
+   "meaning_vi": "làm (ai) thích",
+   "examples": [
+    {
+     "de": "Das Geschenk gefällt mir.",
+     "vi": "Tôi thích món quà."
+    }
+   ],
+   "tip_vi": "Món đồ là chủ ngữ, người thích ở Dativ: Das gefällt mir.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v05",
+   "lemma": "gehören",
+   "pos": "verb",
+   "praesens_3sg": "gehört",
+   "perfekt": "hat gehört",
+   "meaning_vi": "thuộc về",
+   "examples": [
+    {
+     "de": "Das Buch gehört mir.",
+     "vi": "Quyển sách là của tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v06",
+   "lemma": "danken",
+   "pos": "verb",
+   "praesens_3sg": "dankt",
+   "perfekt": "hat gedankt",
+   "meaning_vi": "cảm ơn",
+   "examples": [
+    {
+     "de": "Ich danke Ihnen!",
+     "vi": "Tôi cảm ơn ông/bà!"
+    }
+   ],
+   "forms": [
+    "danke"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v07",
+   "lemma": "Geschenk",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Geschenke",
+   "meaning_vi": "món quà",
+   "examples": [
+    {
+     "de": "Das ist ein Geschenk für dich.",
+     "vi": "Đây là quà cho bạn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v08",
+   "lemma": "Fest",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Feste",
+   "meaning_vi": "lễ hội, bữa tiệc",
+   "examples": [
+    {
+     "de": "Tet ist das wichtigste Fest in Vietnam.",
+     "vi": "Tết là lễ quan trọng nhất ở Việt Nam."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v09",
+   "lemma": "Geburtstag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Geburtstage",
+   "meaning_vi": "sinh nhật",
+   "examples": [
+    {
+     "de": "Herzlichen Glückwunsch zum Geburtstag!",
+     "vi": "Chúc mừng sinh nhật!"
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v10",
+   "lemma": "Party",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Partys",
+   "meaning_vi": "bữa tiệc",
+   "examples": [
+    {
+     "de": "Die Party war toll.",
+     "vi": "Bữa tiệc rất vui."
+    }
+   ],
+   "tip_vi": "Số nhiều: Partys (không phải Parties).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v11",
+   "lemma": "Hochzeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Hochzeiten",
+   "meaning_vi": "đám cưới",
+   "examples": [
+    {
+     "de": "Die Hochzeit ist im Mai.",
+     "vi": "Đám cưới vào tháng năm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v12",
+   "lemma": "Blume",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Blumen",
+   "meaning_vi": "bông hoa",
+   "examples": [
+    {
+     "de": "Ich kaufe Blumen für Oma.",
+     "vi": "Tôi mua hoa cho bà."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v13",
+   "lemma": "Karte",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Karten",
+   "meaning_vi": "tấm thiệp; vé; thẻ",
+   "examples": [
+    {
+     "de": "Ich schreibe ihr eine Karte.",
+     "vi": "Tôi viết cho cô ấy một tấm thiệp."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v14",
+   "lemma": "Gast",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Gäste",
+   "meaning_vi": "khách",
+   "examples": [
+    {
+     "de": "Wir haben zwanzig Gäste.",
+     "vi": "Chúng tôi có hai mươi khách."
+    }
+   ],
+   "tip_vi": "Khách du lịch trong đoàn cũng gọi là die Gäste.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v15",
+   "lemma": "Einladung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Einladungen",
+   "meaning_vi": "lời mời, thiệp mời",
+   "examples": [
+    {
+     "de": "Danke für die Einladung!",
+     "vi": "Cảm ơn vì đã mời!"
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u03-v16",
+   "lemma": "herzlich",
+   "pos": "adj",
+   "meaning_vi": "chân thành, nồng nhiệt",
+   "examples": [
+    {
+     "de": "Herzlichen Glückwunsch!",
+     "vi": "Xin chúc mừng!"
+    }
+   ],
+   "tip_vi": "Herzlich willkommen! = Nhiệt liệt chào mừng!",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-dativ",
+  "title_vi": "Dativ: tặng ai, giúp ai, ai thích",
+  "explain_vi": [
+   "Dativ trả lời câu hỏi Wem? (cho ai, với ai). Thường là NGƯỜI nhận: Ich schenke meiner Mutter Blumen.",
+   "Mạo từ Dativ: der → dem, die → der, das → dem, số nhiều die → den (+ -n ở danh từ: den Kindern). ein → einem, eine → einer. mein → meinem / meiner.",
+   "Đại từ Dativ: ich → mir, du → dir, er → ihm, sie → ihr, es → ihm, wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen.",
+   "Động từ có hai tân ngữ: schenken, geben, zeigen, bringen + Dativ (người) + Akkusativ (vật). Ich gebe dem Kind einen Apfel.",
+   "Động từ chỉ đi với Dativ: helfen, danken, gefallen, gehören, schmecken, gratulieren. Ich helfe dir. Das gefällt mir.",
+   "Chúc mừng: Herzlichen Glückwunsch zum Geburtstag! Frohe Weihnachten! Frohes neues Jahr!"
+  ],
+  "table": {
+   "head": [
+    "",
+    "Nominativ",
+    "Akkusativ",
+    "Dativ"
+   ],
+   "rows": [
+    [
+     "giống đực",
+     "der / ein",
+     "den / einen",
+     "dem / einem"
+    ],
+    [
+     "giống cái",
+     "die / eine",
+     "die / eine",
+     "der / einer"
+    ],
+    [
+     "giống trung",
+     "das / ein",
+     "das / ein",
+     "dem / einem"
+    ],
+    [
+     "số nhiều",
+     "die",
+     "die",
+     "den (+n)"
+    ],
+    [
+     "đại từ",
+     "ich, du, er, sie",
+     "mich, dich, ihn, sie",
+     "mir, dir, ihm, ihr"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"cho\": \"tặng hoa cho mẹ\". Tiếng Đức không cần chữ \"cho\" mà đổi mạo từ sang Dativ: meiner Mutter. \"Tôi thích món quà\" trong tiếng Đức lại nói ngược: \"Món quà làm tôi thích\" = Das Geschenk gefällt mir. Người Việt hay nói sai \"Ich helfe dich\" (đúng là dir).",
+  "correct": [
+   "Ich schenke meiner Mutter Blumen.",
+   "Das Geschenk gefällt mir.",
+   "Kannst du mir helfen?",
+   "Wir danken Ihnen!"
+  ],
+  "wrong": [
+   {
+    "text": "Ich helfe dich.",
+    "fix": "Ich helfe dir.",
+    "why_vi": "helfen + Dativ."
+   },
+   {
+    "text": "Ich gefalle das Geschenk.",
+    "fix": "Das Geschenk gefällt mir.",
+    "why_vi": "Món đồ là chủ ngữ; người thích ở Dativ."
+   },
+   {
+    "text": "Ich schenke meine Mutter Blumen.",
+    "fix": "Ich schenke meiner Mutter Blumen.",
+    "why_vi": "Người nhận → Dativ: meiner."
+   },
+   {
+    "text": "Das Buch gehört mich.",
+    "fix": "Das Buch gehört mir.",
+    "why_vi": "gehören + Dativ."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chọn quà sinh nhật",
+  "lines": [
+   {
+    "speaker": "Lan",
+    "text": "Nächste Woche hat meine Freundin Anna Geburtstag. Was schenke ich ihr?",
+    "vi": "Tuần sau là sinh nhật bạn Anna. Mình tặng bạn ấy gì nhỉ?"
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Schenk ihr doch ein Buch. Sie liest gern.",
+    "vi": "Tặng bạn ấy sách đi. Anna thích đọc."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ein Buch? Ich weiß nicht. Gefallen ihr Blumen?",
+    "vi": "Sách à? Mình không biết. Anna có thích hoa không?"
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Ja, aber Blumen sind schnell kaputt. Ich helfe dir. Wir gehen zusammen in die Buchhandlung.",
+    "vi": "Có, nhưng hoa mau héo. Mình giúp cậu. Mình cùng đi hiệu sách."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Super, danke! Und ich schreibe ihr eine schöne Karte.",
+    "vi": "Tuyệt, cảm ơn! Và mình sẽ viết cho bạn ấy một tấm thiệp đẹp."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wer hat Geburtstag?",
+    "options": [
+     "Anna",
+     "Lan",
+     "Jonas"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was schlägt Jonas vor? (Jonas gợi ý gì?)",
+    "options": [
+     "ein Buch",
+     "Blumen",
+     "Schokolade"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was schreibt Lan?",
+    "options": [
+     "eine Karte",
+     "einen Brief",
+     "eine E-Mail"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thiệp mời đám cưới",
+  "text": "Liebe Freunde, wir heiraten! Wir laden euch herzlich zu unserer Hochzeit am 14. Juni ein. Die Feier beginnt um 15 Uhr im Restaurant Lotus. Bitte antwortet uns bis zum 1. Mai. Geschenke sind nicht nötig. Wir freuen uns auf euch! Mai und Paul",
+  "vi": "Các bạn thân mến, tụi mình cưới rồi! Trân trọng mời các bạn đến dự đám cưới ngày 14 tháng 6. Tiệc bắt đầu lúc 15 giờ ở nhà hàng Lotus. Hãy trả lời tụi mình trước ngày 1 tháng 5. Không cần quà đâu. Tụi mình rất mong gặp các bạn! Mai và Paul",
+  "questions": [
+   {
+    "q_vi": "Wann ist die Hochzeit?",
+    "options": [
+     "am 14. Juni",
+     "am 1. Mai",
+     "am 15. Juni"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo ist die Feier?",
+    "options": [
+     "im Restaurant Lotus",
+     "zu Hause",
+     "in der Kirche"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Braucht man ein Geschenk?",
+    "options": [
+     "Nein",
+     "Ja"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Herzlichen Glückwunsch zum Geburtstag!",
+    "vi": "Chúc mừng sinh nhật!"
+   },
+   {
+    "text": "Das ist ein Geschenk für dich.",
+    "vi": "Đây là quà cho bạn."
+   },
+   {
+    "text": "Das gefällt mir sehr.",
+    "vi": "Tôi rất thích cái này."
+   },
+   {
+    "text": "Kann ich Ihnen helfen?",
+    "vi": "Tôi giúp gì được cho ông/bà?"
+   },
+   {
+    "text": "Vielen Dank für die Einladung!",
+    "vi": "Cảm ơn rất nhiều vì đã mời!"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich schenke meiner Mutter Blumen.",
+    "vi": "Tôi tặng mẹ hoa."
+   },
+   {
+    "answer": "Das Geschenk gefällt mir.",
+    "vi": "Tôi thích món quà."
+   },
+   {
+    "answer": "Kannst du mir helfen?",
+    "vi": "Bạn giúp mình được không?"
+   },
+   {
+    "answer": "Das Buch gehört ihm.",
+    "vi": "Quyển sách là của anh ấy."
+   },
+   {
+    "answer": "Ich gebe dem Kind einen Apfel.",
+    "vi": "Tôi đưa đứa bé một quả táo."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich helfe ___.",
+    "vi": "Tôi giúp bạn.",
+    "options": [
+     "dir",
+     "dich",
+     "du"
+    ],
+    "answer": "dir",
+    "hint_vi": "helfen + Dativ: dir"
+   },
+   {
+    "text": "Das Kleid gefällt ___.",
+    "vi": "Cô ấy thích chiếc đầm.",
+    "options": [
+     "ihr",
+     "sie",
+     "ihm"
+    ],
+    "answer": "ihr",
+    "hint_vi": "sie (cô ấy) → Dativ: ihr"
+   },
+   {
+    "text": "Ich schenke ___ Vater ein Buch.",
+    "vi": "Tôi tặng bố một quyển sách.",
+    "options": [
+     "meinem",
+     "meinen",
+     "mein"
+    ],
+    "answer": "meinem",
+    "hint_vi": "der Vater → Dativ: meinem"
+   },
+   {
+    "text": "Wir danken ___ Gästen.",
+    "vi": "Chúng tôi cảm ơn các vị khách.",
+    "options": [
+     "den",
+     "die",
+     "dem"
+    ],
+    "answer": "den",
+    "hint_vi": "số nhiều Dativ: den"
+   },
+   {
+    "text": "Gehört das Handy ___?",
+    "vi": "Điện thoại là của anh ấy à?",
+    "options": [
+     "ihm",
+     "ihn",
+     "er"
+    ],
+    "answer": "ihm",
+    "hint_vi": "er → Dativ: ihm"
+   },
+   {
+    "text": "Ich gebe ___ Frau die Karte.",
+    "vi": "Tôi đưa người phụ nữ tấm thiệp.",
+    "options": [
+     "der",
+     "die",
+     "dem"
+    ],
+    "answer": "der",
+    "hint_vi": "die Frau → Dativ: der"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Das Geschenk gefällt mir.",
+    "vi": "Tôi thích món quà."
+   },
+   {
+    "text": "Kannst du mir helfen?",
+    "vi": "Bạn giúp mình được không?"
+   },
+   {
+    "text": "Herzlichen Glückwunsch!",
+    "vi": "Xin chúc mừng!"
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Chúc mừng sinh nhật khách trong đoàn",
+   "scene_vi": "Hôm nay là sinh nhật ông Krause. Cả đoàn chuẩn bị bánh (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Krause",
+     "text": "Oh, ein Kuchen! Für wen ist der?",
+     "vi": "Ồ, bánh kem! Cho ai vậy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Für Sie! Herzlichen Glückwunsch zum Geburtstag!",
+       "ok": true,
+       "why_vi": "Chúc mừng đúng cụm."
+      },
+      {
+       "text": "Für Ihnen! Herzlichen Glückwunsch!",
+       "ok": false,
+       "why_vi": "für + Akkusativ → für Sie."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Das ist so nett! Vielen Dank!",
+     "vi": "Thật dễ thương! Cảm ơn nhiều!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Gern! Und das kleine Geschenk ist von der Gruppe.",
+       "ok": true,
+       "why_vi": "von + Dativ: von der Gruppe."
+      },
+      {
+       "text": "Gern! Und das Geschenk ist von die Gruppe.",
+       "ok": false,
+       "why_vi": "von + Dativ: die Gruppe → der Gruppe."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Oh, ein Hut aus Hoi An! Wunderschön!",
+     "vi": "Ồ, chiếc nón từ Hội An! Đẹp quá!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir hoffen, er gefällt Ihnen!",
+       "ok": true,
+       "why_vi": "gefallen + Dativ: Ihnen."
+      },
+      {
+       "text": "Wir hoffen, Sie gefallen ihn!",
+       "ok": false,
+       "why_vi": "Đảo ngược: món đồ gefällt + người ở Dativ."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "helfe",
+     "dich."
+    ],
+    "wrong": 2,
+    "fix": "dir.",
+    "why_vi": "helfen + Dativ."
+   },
+   {
+    "words": [
+     "Das",
+     "Buch",
+     "gehört",
+     "mich."
+    ],
+    "wrong": 3,
+    "fix": "mir.",
+    "why_vi": "gehören + Dativ."
+   },
+   {
+    "words": [
+     "Ich",
+     "schenke",
+     "meine",
+     "Mutter",
+     "Blumen."
+    ],
+    "wrong": 2,
+    "fix": "meiner",
+    "why_vi": "Người nhận → Dativ."
+   },
+   {
+    "words": [
+     "Wir",
+     "danken",
+     "die",
+     "Gästen."
+    ],
+    "wrong": 2,
+    "fix": "den",
+    "why_vi": "Số nhiều Dativ: den."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Kannst du ___ helfen? (tôi)",
+    "options": [
+     "mich",
+     "mir",
+     "ich"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das Geschenk gefällt ___. (anh ấy)",
+    "options": [
+     "ihm",
+     "ihn",
+     "er"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich gebe ___ Kind ein Eis.",
+    "options": [
+     "das",
+     "dem",
+     "den"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich schenke ___ Schwester eine Karte.",
+    "options": [
+     "meiner",
+     "meine",
+     "meinem"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Tôi thích chiếc áo này\":",
+    "options": [
+     "Ich gefalle das Hemd.",
+     "Das Hemd gefällt mir.",
+     "Das Hemd gefällt mich."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Hochzeit\" nghĩa là gì?",
+    "options": [
+     "đám cưới",
+     "sinh nhật",
+     "lễ Tết"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Einladung\" nghĩa là gì?",
+    "options": [
+     "lời mời",
+     "món quà",
+     "tấm thiệp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"món quà\"",
+    "answer": [
+     "das Geschenk"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Dativ của \"wir\"",
+    "answer": [
+     "uns"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Schenk ihr doch ein Buch.",
+    "q_vi": "Was soll man ihr schenken?",
+    "options": [
+     "ein Buch",
+     "Blumen",
+     "eine Karte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Das gefällt mir sehr gut.",
+    "q_vi": "Người nói thấy thế nào?",
+    "options": [
+     "rất thích",
+     "không thích",
+     "bình thường"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Bitte antwortet uns bis zum 1. Mai. Geschenke sind nicht nötig.",
+    "q_vi": "Bis wann soll man antworten?",
+    "options": [
+     "bis zum 1. Mai",
+     "bis zum 14. Juni"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

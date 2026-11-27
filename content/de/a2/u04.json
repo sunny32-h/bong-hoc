@@ -1,0 +1,146 @@
+{
+ "id": "de-a2-u04", "level": "A2", "order": 4,
+ "title": "In der Stadt unterwegs", "title_vi": "Đi trong phố",
+ "can_do_vi": ["Tôi có thể chỉ đường chi tiết và nói cách đi bằng phương tiện công cộng.", "Tôi dùng đúng giới từ luôn đi với Dativ (aus, bei, mit, nach, seit, von, zu) và Akkusativ (durch, für, gegen, ohne, um).", "Tôi biết khi nào lên xe, xuống xe, đổi tuyến."],
+ "vocab": [
+  {"noun": "Rathaus", "g": "n", "pl": "Rathäuser", "vi": "tòa thị chính", "ex": "Das Rathaus ist sehr alt.", "exvi": "Tòa thị chính rất cổ.", "rule": "compound"},
+  {"noun": "Brücke", "g": "f", "pl": "Brücken", "vi": "cây cầu", "ex": "Gehen Sie über die Brücke.", "exvi": "Ông/bà đi qua cầu.", "rule": "e"},
+  {"noun": "Kreuzung", "g": "f", "pl": "Kreuzungen", "vi": "ngã tư", "ex": "An der Kreuzung gehen Sie links.", "exvi": "Đến ngã tư thì rẽ trái.", "rule": "ung"},
+  {"noun": "Haltestelle", "g": "f", "pl": "Haltestellen", "vi": "trạm dừng (xe buýt, tàu điện)", "ex": "Die Haltestelle ist gegenüber vom Hotel.", "exvi": "Trạm xe ở đối diện khách sạn.", "rule": "compound"},
+  {"noun": "Markt", "g": "m", "pl": "Märkte", "vi": "chợ", "ex": "Wir gehen zum Markt.", "exvi": "Chúng tôi đi chợ."},
+  {"noun": "Zentrum", "g": "n", "pl": "Zentren", "vi": "trung tâm", "ex": "Das Hotel liegt im Zentrum.", "exvi": "Khách sạn nằm ở trung tâm.", "rule": "um"},
+  {"noun": "Polizei", "g": "f", "nopl": true, "vi": "cảnh sát", "ex": "Rufen Sie die Polizei!", "exvi": "Gọi cảnh sát đi!", "tip": "Số khẩn cấp ở Đức: 110 (cảnh sát), 112 (cứu thương, cứu hỏa)."},
+  {"noun": "Krankenhaus", "g": "n", "pl": "Krankenhäuser", "vi": "bệnh viện", "ex": "Er ist im Krankenhaus.", "exvi": "Anh ấy đang ở bệnh viện.", "rule": "compound"},
+  {"noun": "Straßenbahn", "g": "f", "pl": "Straßenbahnen", "vi": "tàu điện (chạy trên phố)", "ex": "Ich fahre mit der Straßenbahn.", "exvi": "Tôi đi tàu điện.", "rule": "compound"},
+  {"verb": "umsteigen", "p3": "steigt um", "pf": "ist umgestiegen", "sep": true, "vi": "đổi tuyến, chuyển xe", "ex": "Am Bahnhof steigen wir um.", "exvi": "Ở nhà ga chúng ta đổi xe.", "forms": ["steigen"]},
+  {"verb": "aussteigen", "p3": "steigt aus", "pf": "ist ausgestiegen", "sep": true, "vi": "xuống xe", "ex": "Wir steigen hier aus.", "exvi": "Chúng ta xuống ở đây.", "forms": ["steigen"]},
+  {"verb": "einsteigen", "p3": "steigt ein", "pf": "ist eingestiegen", "sep": true, "vi": "lên xe", "ex": "Bitte steigen Sie ein!", "exvi": "Mời quý khách lên xe!", "forms": ["steigen"]},
+  {"word": "durch", "pos": "prep", "vi": "xuyên qua", "ex": "Wir gehen durch den Park.", "exvi": "Chúng tôi đi xuyên qua công viên.", "tip": "durch + Akkusativ."},
+  {"word": "ohne", "pos": "prep", "vi": "không có, thiếu", "ex": "Ich fahre nie ohne meinen Pass.", "exvi": "Tôi không bao giờ đi mà không có hộ chiếu.", "tip": "ohne + Akkusativ."},
+  {"word": "gegenüber", "pos": "prep", "vi": "đối diện", "ex": "Gegenüber vom Bahnhof ist ein Café.", "exvi": "Đối diện nhà ga có một quán cà phê.", "tip": "gegenüber + Dativ (thường: gegenüber von + Dativ)."},
+  {"word": "seit", "pos": "prep", "vi": "từ (khi), đã … được", "ex": "Ich wohne seit zwei Jahren in Berlin.", "exvi": "Tôi sống ở Berlin được hai năm rồi.", "tip": "seit + Dativ, động từ ở hiện tại: Ich wohne seit…"}
+ ],
+ "grammar": {
+  "id": "de-g-praep-dativ-akk",
+  "title_vi": "Giới từ luôn đi với Dativ / luôn đi với Akkusativ",
+  "explain_vi": [
+   "Luôn + Dativ: aus, bei, mit, nach, seit, von, zu (và gegenüber). Mẹo nhớ theo vần: \"aus-bei-mit-nach-seit-von-zu\".",
+   "Luôn + Akkusativ: durch, für, gegen, ohne, um.",
+   "Rút gọn: zu dem → zum, zu der → zur, bei dem → beim, von dem → vom. Ich gehe zum Arzt, zur Post. Ich bin beim Arzt.",
+   "Đi bằng phương tiện: mit dem Bus, mit der Straßenbahn, mit dem Fahrrad. Đi bộ: zu Fuß.",
+   "Đi tới người / chỗ: zu + Dativ (zum Bahnhof, zu meiner Oma). Đi tới thành phố/nước: nach (nach Berlin). Về nhà: nach Hause. Ở nhà: zu Hause.",
+   "seit + Dativ dùng với thì HIỆN TẠI cho việc vẫn đang tiếp diễn: Ich lerne seit einem Jahr Deutsch."
+  ],
+  "table": {
+   "head": ["+ Dativ", "ví dụ", "+ Akkusativ", "ví dụ"],
+   "rows": [
+    ["mit", "mit dem Bus", "durch", "durch den Park"], ["zu", "zum Markt, zur Post", "für", "für meinen Vater"],
+    ["von", "vom Bahnhof", "ohne", "ohne meinen Pass"], ["bei", "beim Arzt", "um", "um die Ecke"],
+    ["seit", "seit einem Jahr", "gegen", "gegen die Wand"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt \"đi bằng xe buýt\", \"đến chỗ bà\", \"từ nhà ga\" chỉ thêm một từ, không đổi danh từ. Tiếng Đức mỗi giới từ kéo theo một cách nhất định. Người Việt hay nói \"Ich lerne Deutsch seit ein Jahr\" (đúng: seit einem Jahr) và dùng sai thì: \"Ich habe seit 2 Jahren hier gewohnt\" trong khi vẫn còn ở (đúng: Ich wohne seit 2 Jahren hier).",
+  "correct": ["Ich fahre mit dem Bus zum Markt.", "Wir gehen durch den Park.", "Ich lerne seit einem Jahr Deutsch.", "Er ist beim Arzt."],
+  "wrong": [
+   {"text": "Ich fahre mit der Bus.", "fix": "Ich fahre mit dem Bus.", "why_vi": "mit + Dativ: der Bus → dem Bus."},
+   {"text": "Ich gehe zu der Arzt.", "fix": "Ich gehe zum Arzt.", "why_vi": "zu + dem → zum."},
+   {"text": "Wir gehen durch dem Park.", "fix": "Wir gehen durch den Park.", "why_vi": "durch + Akkusativ."},
+   {"text": "Ich habe seit zwei Jahren hier gewohnt.", "fix": "Ich wohne seit zwei Jahren hier.", "why_vi": "Vẫn còn ở → seit + hiện tại."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi đường đến chợ",
+  "lines": [
+   {"speaker": "Tourist", "text": "Entschuldigung, wie komme ich zum Markt?", "vi": "Xin lỗi, đi đến chợ thế nào ạ?"},
+   {"speaker": "Frau", "text": "Nehmen Sie die Straßenbahn Linie 4. Die Haltestelle ist gegenüber vom Rathaus.", "vi": "Đi tàu điện tuyến số 4. Trạm ở đối diện tòa thị chính."},
+   {"speaker": "Tourist", "text": "Muss ich umsteigen?", "vi": "Tôi có phải đổi tuyến không?"},
+   {"speaker": "Frau", "text": "Nein. Sie fahren drei Stationen und steigen am Marktplatz aus.", "vi": "Không. Đi ba trạm rồi xuống ở quảng trường chợ."},
+   {"speaker": "Tourist", "text": "Kann ich auch zu Fuß gehen?", "vi": "Tôi đi bộ được không?"},
+   {"speaker": "Frau", "text": "Ja, durch den Park und über die Brücke. Das dauert zwanzig Minuten.", "vi": "Được, đi xuyên qua công viên rồi qua cầu. Mất khoảng hai mươi phút."}
+  ],
+  "questions": [
+   {"q_vi": "Wo ist die Haltestelle?", "options": ["gegenüber vom Rathaus", "neben der Brücke", "im Park"], "answer": 0},
+   {"q_vi": "Wo steigt man aus?", "options": ["am Marktplatz", "am Rathaus", "am Bahnhof"], "answer": 0},
+   {"q_vi": "Wie lange dauert es zu Fuß?", "options": ["zehn Minuten", "zwanzig Minuten", "drei Minuten"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Hướng dẫn đường đến khách sạn",
+  "text": "So kommen Sie zu uns: Vom Hauptbahnhof nehmen Sie die U-Bahn U2 Richtung Zentrum. Steigen Sie am Rathaus aus. Gehen Sie dann durch die Fußgängerzone bis zur Kreuzung. Unser Hotel ist gleich gegenüber von der Kirche. Ohne Gepäck sind es zu Fuß nur zehn Minuten. Mit dem Taxi kostet die Fahrt etwa 15 Euro.",
+  "vi": "Cách đến khách sạn: Từ ga chính, đi tàu điện ngầm U2 hướng trung tâm. Xuống ở tòa thị chính. Sau đó đi qua phố đi bộ đến ngã tư. Khách sạn ở ngay đối diện nhà thờ. Không có hành lý thì đi bộ chỉ mười phút. Đi taxi khoảng 15 euro.",
+  "questions": [
+   {"q_vi": "Wo steigt man aus?", "options": ["am Rathaus", "am Hauptbahnhof", "an der Kirche"], "answer": 0},
+   {"q_vi": "Wo ist das Hotel?", "options": ["gegenüber von der Kirche", "neben dem Bahnhof", "im Park"], "answer": 0},
+   {"q_vi": "Was kostet das Taxi?", "options": ["etwa 15 Euro", "10 Euro", "50 Euro"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Wie komme ich zum Bahnhof?", "vi": "Đi đến nhà ga thế nào?"},
+  {"text": "Nehmen Sie die Straßenbahn und steigen Sie am Rathaus aus.", "vi": "Đi tàu điện và xuống ở tòa thị chính."},
+  {"text": "Wir gehen zu Fuß durch den Park.", "vi": "Chúng ta đi bộ xuyên qua công viên."},
+  {"text": "Die Haltestelle ist gegenüber vom Hotel.", "vi": "Trạm xe ở đối diện khách sạn."},
+  {"text": "Ich lerne seit einem Jahr Deutsch.", "vi": "Tôi học tiếng Đức được một năm rồi."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich fahre mit dem Bus zum Markt.", "vi": "Tôi đi xe buýt đến chợ."},
+   {"answer": "Wir gehen durch den Park.", "vi": "Chúng tôi đi qua công viên."},
+   {"answer": "Am Bahnhof steigen wir um.", "vi": "Ở nhà ga chúng ta đổi xe."},
+   {"answer": "Ich wohne seit zwei Jahren hier.", "vi": "Tôi sống ở đây được hai năm."},
+   {"answer": "Das Café ist gegenüber vom Bahnhof.", "vi": "Quán cà phê ở đối diện nhà ga."}
+  ],
+  "gap": [
+   {"text": "Ich fahre mit ___ Straßenbahn.", "vi": "Tôi đi tàu điện.", "options": ["der", "die", "dem"], "answer": "der", "hint_vi": "mit + Dativ: die → der"},
+   {"text": "Wir gehen ___ Arzt.", "vi": "Chúng tôi đi khám bác sĩ.", "options": ["zum", "zur", "zu"], "answer": "zum", "hint_vi": "zu dem → zum"},
+   {"text": "Sie geht ___ Post.", "vi": "Cô ấy đi bưu điện.", "options": ["zur", "zum"], "answer": "zur", "hint_vi": "zu der → zur"},
+   {"text": "Das Geschenk ist für ___ Vater.", "vi": "Món quà dành cho bố tôi.", "options": ["meinen", "meinem"], "answer": "meinen", "hint_vi": "für + Akkusativ"},
+   {"text": "Ich lerne seit ___ Jahr Deutsch.", "vi": "Tôi học tiếng Đức được một năm.", "options": ["einem", "ein", "einen"], "answer": "einem", "hint_vi": "seit + Dativ: einem"},
+   {"text": "Wir steigen hier ___.", "vi": "Chúng ta xuống ở đây.", "options": ["aus", "ein", "um"], "answer": "aus", "hint_vi": "xuống xe = aussteigen"}
+  ],
+  "dictation": [
+   {"text": "Ich fahre mit dem Bus.", "vi": "Tôi đi xe buýt."},
+   {"text": "Wir steigen am Rathaus aus.", "vi": "Chúng ta xuống ở tòa thị chính."},
+   {"text": "Gehen Sie über die Brücke.", "vi": "Ông/bà đi qua cầu."}
+  ],
+  "dialogue": {
+   "title_vi": "Dẫn đoàn đi tàu điện", "scene_vi": "Mày dẫn đoàn khách đi tàu điện ở Berlin (dùng Sie với cả đoàn).",
+   "turns": [
+    {"speaker": "Herr Braun", "text": "Fahren wir mit dem Bus oder mit der Straßenbahn?", "vi": "Mình đi xe buýt hay tàu điện?"},
+    {"choose": [
+     {"text": "Mit der Straßenbahn. Die Haltestelle ist gegenüber vom Hotel.", "ok": true, "why_vi": "mit der, gegenüber vom: Dativ đúng."},
+     {"text": "Mit die Straßenbahn. Die Haltestelle ist gegenüber das Hotel.", "ok": false, "why_vi": "mit và gegenüber đi với Dativ."}
+    ]},
+    {"speaker": "Herr Braun", "text": "Müssen wir umsteigen?", "vi": "Có phải đổi tàu không?"},
+    {"choose": [
+     {"text": "Ja, am Hauptbahnhof steigen wir um.", "ok": true, "why_vi": "Động từ tách: steigen … um."},
+     {"text": "Ja, am Hauptbahnhof wir umsteigen.", "ok": false, "why_vi": "Động từ ở vị trí 2 và tách: steigen wir um."}
+    ]},
+    {"speaker": "Herr Braun", "text": "Und dann?", "vi": "Rồi sao nữa?"},
+    {"choose": [
+     {"text": "Dann gehen wir zu Fuß zum Museum.", "ok": true, "why_vi": "zu Fuß, zum Museum: đúng."},
+     {"text": "Dann gehen wir mit Fuß zu das Museum.", "ok": false, "why_vi": "Đi bộ là zu Fuß; zu + Dativ: zum Museum."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "fahre", "mit", "der", "Bus."], "wrong": 3, "fix": "dem", "why_vi": "mit + Dativ: dem Bus."},
+   {"words": ["Wir", "gehen", "durch", "dem", "Park."], "wrong": 3, "fix": "den", "why_vi": "durch + Akkusativ."},
+   {"words": ["Er", "geht", "zu", "der", "Arzt."], "wrong": 3, "fix": "dem", "why_vi": "zu + Dativ: dem Arzt (= zum Arzt)."},
+   {"words": ["Ich", "lerne", "seit", "ein", "Jahr", "Deutsch."], "wrong": 3, "fix": "einem", "why_vi": "seit + Dativ."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich fahre mit ___ Fahrrad.", "options": ["das", "dem", "den"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wir gehen ___ Bahnhof.", "options": ["zum", "zur", "zu"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das ist ein Geschenk für ___ Mutter.", "options": ["meine", "meiner", "meinem"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich wohne ___ drei Jahren in Hanoi.", "options": ["seit", "vor", "für"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Er geht ohne ___ Jacke.", "options": ["seine", "seiner", "seinem"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"umsteigen\" nghĩa là gì?", "options": ["đổi tuyến", "xuống xe", "lên xe"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Kreuzung\" nghĩa là gì?", "options": ["ngã tư", "cây cầu", "trạm xe"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bệnh viện\"", "answer": ["das Krankenhaus"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Rút gọn: zu + der = ?", "answer": ["zur"]},
+  {"type": "listen", "skill": "listening", "audio": "Sie fahren drei Stationen und steigen am Marktplatz aus.", "q_vi": "Wo steigt man aus?", "options": ["am Marktplatz", "am Rathaus", "an der Brücke"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Gehen Sie durch den Park und über die Brücke.", "q_vi": "Đi đường nào?", "options": ["qua công viên rồi qua cầu", "qua cầu rồi đi tàu", "đi taxi"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Unser Hotel ist gleich gegenüber von der Kirche.", "q_vi": "Wo ist das Hotel?", "options": ["gegenüber von der Kirche", "neben der Kirche", "hinter der Kirche"], "answer": 0}
+ ]}
+}

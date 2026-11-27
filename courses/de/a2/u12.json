@@ -1,0 +1,906 @@
+{
+ "id": "de-a2-u12",
+ "course": "de",
+ "level": "A2",
+ "order": 12,
+ "title": "Pläne & Termine",
+ "title_vi": "Kế hoạch và lịch hẹn",
+ "can_do_vi": [
+  "Tôi có thể hẹn, dời và hủy cuộc hẹn.",
+  "Tôi dùng đúng giới từ thời gian vor, nach, seit, bis, ab, in.",
+  "Tôi nói về các mùa và kế hoạch trong năm."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u12-v01",
+   "lemma": "Kalender",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kalender",
+   "meaning_vi": "lịch",
+   "examples": [
+    {
+     "de": "Ich schreibe den Termin in den Kalender.",
+     "vi": "Tôi ghi cuộc hẹn vào lịch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v02",
+   "lemma": "Verabredung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Verabredungen",
+   "meaning_vi": "cuộc hẹn (riêng tư)",
+   "examples": [
+    {
+     "de": "Ich habe heute Abend eine Verabredung.",
+     "vi": "Tối nay tôi có hẹn."
+    }
+   ],
+   "tip_vi": "der Termin: hẹn chính thức (bác sĩ, công việc); die Verabredung: hẹn bạn bè.",
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v03",
+   "lemma": "Plan",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Pläne",
+   "meaning_vi": "kế hoạch",
+   "examples": [
+    {
+     "de": "Hast du schon Pläne für den Sommer?",
+     "vi": "Bạn đã có kế hoạch cho mùa hè chưa?"
+    }
+   ],
+   "forms": [
+    "pläne"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v04",
+   "lemma": "Uhrzeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Uhrzeiten",
+   "meaning_vi": "giờ (thời điểm)",
+   "examples": [
+    {
+     "de": "Um welche Uhrzeit passt es Ihnen?",
+     "vi": "Giờ nào tiện cho anh/chị?"
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v05",
+   "lemma": "Frühling",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Frühlinge",
+   "meaning_vi": "mùa xuân",
+   "examples": [
+    {
+     "de": "Im Frühling blühen die Blumen.",
+     "vi": "Mùa xuân hoa nở."
+    }
+   ],
+   "tip_vi": "Mùa, tháng, ngày trong tuần đều là der: der Frühling, der Mai, der Montag. Dùng im: im Frühling.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v06",
+   "lemma": "Sommer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Sommer",
+   "meaning_vi": "mùa hè",
+   "examples": [
+    {
+     "de": "Im Sommer fahren wir ans Meer.",
+     "vi": "Mùa hè chúng tôi đi biển."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v07",
+   "lemma": "Herbst",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Herbste",
+   "meaning_vi": "mùa thu",
+   "examples": [
+    {
+     "de": "Hanoi ist im Herbst am schönsten.",
+     "vi": "Hà Nội đẹp nhất vào mùa thu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v08",
+   "lemma": "Winter",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Winter",
+   "meaning_vi": "mùa đông",
+   "examples": [
+    {
+     "de": "Der Winter in Deutschland ist lang.",
+     "vi": "Mùa đông ở Đức dài."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v09",
+   "lemma": "planen",
+   "pos": "verb",
+   "praesens_3sg": "plant",
+   "perfekt": "hat geplant",
+   "meaning_vi": "lên kế hoạch",
+   "examples": [
+    {
+     "de": "Wir planen eine Reise nach Hue.",
+     "vi": "Chúng tôi lên kế hoạch đi Huế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v10",
+   "lemma": "absagen",
+   "pos": "verb",
+   "praesens_3sg": "sagt ab",
+   "perfekt": "hat abgesagt",
+   "separable": true,
+   "meaning_vi": "hủy (hẹn)",
+   "examples": [
+    {
+     "de": "Ich muss den Termin leider absagen.",
+     "vi": "Tiếc là tôi phải hủy cuộc hẹn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v11",
+   "lemma": "verschieben",
+   "pos": "verb",
+   "praesens_3sg": "verschiebt",
+   "perfekt": "hat verschoben",
+   "meaning_vi": "dời lại",
+   "examples": [
+    {
+     "de": "Können wir den Termin verschieben?",
+     "vi": "Mình dời cuộc hẹn được không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v12",
+   "lemma": "dauern",
+   "pos": "verb",
+   "praesens_3sg": "dauert",
+   "perfekt": "hat gedauert",
+   "meaning_vi": "kéo dài",
+   "examples": [
+    {
+     "de": "Die Tour dauert drei Stunden.",
+     "vi": "Chuyến tham quan kéo dài ba tiếng."
+    }
+   ],
+   "forms": [
+    "dauert"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v13",
+   "lemma": "vor",
+   "pos": "prep",
+   "meaning_vi": "trước (thời gian, nơi chốn)",
+   "examples": [
+    {
+     "de": "Ich komme vor dem Essen.",
+     "vi": "Tôi đến trước bữa ăn."
+    }
+   ],
+   "tip_vi": "vor + Dativ: vor dem Essen. vor zwei Tagen = hai ngày trước.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v14",
+   "lemma": "nach",
+   "pos": "prep",
+   "meaning_vi": "sau (thời gian); đến (địa danh)",
+   "examples": [
+    {
+     "de": "Nach dem Frühstück fahren wir los.",
+     "vi": "Sau bữa sáng chúng ta xuất phát."
+    }
+   ],
+   "tip_vi": "nach + Dativ. Cũng dùng với thành phố, nước: nach Berlin.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v15",
+   "lemma": "bis",
+   "pos": "prep",
+   "meaning_vi": "đến, cho đến",
+   "examples": [
+    {
+     "de": "Das Museum ist bis 17 Uhr offen.",
+     "vi": "Bảo tàng mở cửa đến 17 giờ."
+    }
+   ],
+   "tip_vi": "von … bis …: von neun bis fünf.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u12-v16",
+   "lemma": "ab",
+   "pos": "prep",
+   "meaning_vi": "từ … trở đi",
+   "examples": [
+    {
+     "de": "Ab Montag habe ich Urlaub.",
+     "vi": "Từ thứ hai tôi được nghỉ phép."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-temporale-praepositionen",
+  "title_vi": "Giới từ thời gian: vor, nach, seit, bis, ab, in, um, am",
+  "explain_vi": [
+   "um + giờ: um acht Uhr. am + ngày, buổi: am Montag, am Abend. im + tháng, mùa: im Mai, im Sommer. Năm đứng một mình: 2025 (hoặc im Jahr 2025).",
+   "vor + Dativ = trước: vor dem Essen, vor der Arbeit. vor + khoảng thời gian = cách đây: vor zwei Jahren.",
+   "nach + Dativ = sau: nach dem Frühstück, nach der Arbeit.",
+   "seit + Dativ = từ (một mốc quá khứ) đến nay, động từ chia hiện tại: Ich lerne seit einem Monat Deutsch.",
+   "in + Dativ = trong/sau một khoảng (tương lai): in zwei Wochen = hai tuần nữa.",
+   "ab = từ … trở đi (thường cho tương lai): ab Montag. bis = đến: bis Freitag, von neun bis fünf."
+  ],
+  "table": {
+   "head": [
+    "giới từ",
+    "nghĩa",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "vor",
+     "trước / cách đây",
+     "vor dem Essen · vor zwei Jahren"
+    ],
+    [
+     "nach",
+     "sau",
+     "nach der Arbeit"
+    ],
+    [
+     "seit",
+     "từ … đến nay",
+     "seit einem Jahr"
+    ],
+    [
+     "in",
+     "… nữa",
+     "in einer Woche"
+    ],
+    [
+     "ab",
+     "từ … trở đi",
+     "ab Montag"
+    ],
+    [
+     "bis",
+     "đến",
+     "bis Freitag · von 9 bis 17 Uhr"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"hai năm trước\", \"hai tuần nữa\" — từ chỉ thời gian đứng sau. Tiếng Đức đưa giới từ lên trước và dùng Dativ: vor zwei Jahren, in zwei Wochen. \"Tôi học tiếng Đức được một tháng\" → seit einem Monat + hiện tại (không dùng Perfekt).",
+  "correct": [
+   "Ich lerne seit einem Monat Deutsch.",
+   "Nach dem Frühstück fahren wir los.",
+   "Vor zwei Jahren war ich in Berlin.",
+   "Ab Montag habe ich Urlaub."
+  ],
+  "wrong": [
+   {
+    "text": "Ich habe seit einem Monat Deutsch gelernt.",
+    "fix": "Ich lerne seit einem Monat Deutsch.",
+    "why_vi": "seit + hiện tại khi việc vẫn đang tiếp diễn."
+   },
+   {
+    "text": "Zwei Jahre vor war ich in Berlin.",
+    "fix": "Vor zwei Jahren war ich in Berlin.",
+    "why_vi": "vor đứng trước, Dativ số nhiều: Jahren."
+   },
+   {
+    "text": "Nach das Frühstück fahren wir los.",
+    "fix": "Nach dem Frühstück fahren wir los.",
+    "why_vi": "nach + Dativ: dem."
+   },
+   {
+    "text": "Ich komme in Montag.",
+    "fix": "Ich komme am Montag.",
+    "why_vi": "Ngày trong tuần dùng am."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Dời lịch hẹn qua điện thoại",
+  "lines": [
+   {
+    "speaker": "Frau Schulz",
+    "text": "Guten Tag, hier ist Schulz. Ich habe am Donnerstag um zehn einen Termin.",
+    "vi": "Chào anh, tôi là Schulz. Tôi có hẹn vào thứ năm lúc mười giờ."
+   },
+   {
+    "speaker": "Rezeption",
+    "text": "Ja, ich sehe es im Kalender.",
+    "vi": "Vâng, tôi thấy trong lịch rồi."
+   },
+   {
+    "speaker": "Frau Schulz",
+    "text": "Leider muss ich den Termin verschieben. Geht es nächste Woche?",
+    "vi": "Tiếc là tôi phải dời hẹn. Tuần sau được không?"
+   },
+   {
+    "speaker": "Rezeption",
+    "text": "Ab Montag ist alles frei. Passt Ihnen Dienstag nach dem Mittagessen?",
+    "vi": "Từ thứ hai thì trống hết. Thứ ba sau bữa trưa có tiện cho chị không?"
+   },
+   {
+    "speaker": "Frau Schulz",
+    "text": "Ja, um zwei Uhr ist gut. Wie lange dauert es?",
+    "vi": "Được, hai giờ là ổn. Mất bao lâu ạ?"
+   },
+   {
+    "speaker": "Rezeption",
+    "text": "Ungefähr eine Stunde. Bis Dienstag!",
+    "vi": "Khoảng một tiếng. Hẹn thứ ba nhé!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wann war der alte Termin?",
+    "options": [
+     "am Donnerstag um zehn",
+     "am Dienstag um zwei",
+     "am Montag"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann ist der neue Termin?",
+    "options": [
+     "am Dienstag um zwei",
+     "am Donnerstag um zehn",
+     "am Montag um zwei"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lange dauert der Termin?",
+    "options": [
+     "eine Stunde",
+     "zwei Stunden",
+     "dreißig Minuten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Khi nào nên đến Việt Nam?",
+  "text": "Viele Gäste fragen: Wann ist die beste Reisezeit für Vietnam? Das Land ist lang, deshalb ist das Wetter im Norden und im Süden anders. In Hanoi gibt es vier Jahreszeiten. Im Herbst, von September bis November, ist es warm und trocken. Im Winter ist es kühl. Im Süden ist es das ganze Jahr warm; die Regenzeit dauert ungefähr von Mai bis Oktober. Planen Sie Ihre Reise am besten früh: Vor dem Tet-Fest sind Hotels oft voll.",
+  "vi": "Nhiều khách hỏi: Khi nào đi Việt Nam đẹp nhất? Đất nước dài nên thời tiết miền Bắc và miền Nam khác nhau. Hà Nội có bốn mùa. Mùa thu, từ tháng Chín đến tháng Mười một, trời ấm và khô. Mùa đông thì se lạnh. Miền Nam ấm quanh năm; mùa mưa kéo dài khoảng từ tháng Năm đến tháng Mười. Tốt nhất nên lên kế hoạch sớm: trước Tết khách sạn thường kín chỗ.",
+  "questions": [
+   {
+    "q_vi": "Wie ist das Wetter in Hanoi im Herbst?",
+    "options": [
+     "warm und trocken",
+     "kalt und nass",
+     "sehr heiß"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lange dauert die Regenzeit im Süden ungefähr?",
+    "options": [
+     "von Mai bis Oktober",
+     "von September bis November",
+     "das ganze Jahr"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann sind Hotels oft voll?",
+    "options": [
+     "vor dem Tet-Fest",
+     "im Herbst",
+     "nach dem Winter"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Können wir den Termin verschieben?",
+    "vi": "Mình dời cuộc hẹn được không?"
+   },
+   {
+    "text": "Ich muss leider absagen.",
+    "vi": "Tiếc là tôi phải hủy."
+   },
+   {
+    "text": "Passt Ihnen Dienstag um zwei Uhr?",
+    "vi": "Thứ ba lúc hai giờ có tiện cho anh/chị không?"
+   },
+   {
+    "text": "Ich lerne seit drei Monaten Deutsch.",
+    "vi": "Tôi học tiếng Đức được ba tháng."
+   },
+   {
+    "text": "Die Tour dauert von neun bis zwölf Uhr.",
+    "vi": "Chuyến tham quan từ chín đến mười hai giờ."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Nach dem Frühstück fahren wir los.",
+    "vi": "Sau bữa sáng chúng ta xuất phát."
+   },
+   {
+    "answer": "Ich lerne seit einem Monat Deutsch.",
+    "vi": "Tôi học tiếng Đức được một tháng."
+   },
+   {
+    "answer": "Ab Montag habe ich Urlaub.",
+    "vi": "Từ thứ hai tôi được nghỉ phép."
+   },
+   {
+    "answer": "Können wir den Termin verschieben?",
+    "vi": "Mình dời cuộc hẹn được không?"
+   },
+   {
+    "answer": "Die Tour dauert drei Stunden.",
+    "vi": "Chuyến tham quan kéo dài ba tiếng."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich lerne ___ einem Jahr Deutsch.",
+    "vi": "Tôi học tiếng Đức được một năm.",
+    "options": [
+     "seit",
+     "vor",
+     "ab"
+    ],
+    "answer": "seit",
+    "hint_vi": "từ trước đến nay → seit"
+   },
+   {
+    "text": "___ zwei Jahren war ich in Berlin.",
+    "vi": "Hai năm trước tôi ở Berlin.",
+    "options": [
+     "Vor",
+     "Seit",
+     "In"
+    ],
+    "answer": "Vor",
+    "hint_vi": "cách đây → vor"
+   },
+   {
+    "text": "Wir treffen uns ___ der Arbeit.",
+    "vi": "Chúng ta gặp nhau sau giờ làm.",
+    "options": [
+     "nach",
+     "bis",
+     "ab"
+    ],
+    "answer": "nach",
+    "hint_vi": "sau → nach"
+   },
+   {
+    "text": "Das Museum ist ___ 17 Uhr offen.",
+    "vi": "Bảo tàng mở cửa đến 17 giờ.",
+    "options": [
+     "bis",
+     "ab",
+     "seit"
+    ],
+    "answer": "bis",
+    "hint_vi": "đến → bis"
+   },
+   {
+    "text": "Ich komme ___ Montag.",
+    "vi": "Tôi đến vào thứ hai.",
+    "options": [
+     "am",
+     "im",
+     "um"
+    ],
+    "answer": "am",
+    "hint_vi": "ngày → am"
+   },
+   {
+    "text": "___ Sommer fahren wir ans Meer.",
+    "vi": "Mùa hè chúng tôi đi biển.",
+    "options": [
+     "Im",
+     "Am",
+     "Um"
+    ],
+    "answer": "Im",
+    "hint_vi": "mùa → im"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich muss den Termin absagen.",
+    "vi": "Tôi phải hủy cuộc hẹn."
+   },
+   {
+    "text": "Ab Montag habe ich Zeit.",
+    "vi": "Từ thứ hai tôi rảnh."
+   },
+   {
+    "text": "Nach dem Essen gehen wir spazieren.",
+    "vi": "Sau bữa ăn chúng ta đi dạo."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Báo lịch trình cho đoàn khách",
+   "scene_vi": "Ông Fischer hỏi về lịch tour ngày mai (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Fischer",
+     "text": "Wann beginnt die Tour morgen?",
+     "vi": "Mai tour bắt đầu lúc mấy giờ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Um acht Uhr, nach dem Frühstück.",
+       "ok": true,
+       "why_vi": "um + giờ; nach + Dativ: dem Frühstück."
+      },
+      {
+       "text": "Am acht Uhr, nach das Frühstück.",
+       "ok": false,
+       "why_vi": "Giờ dùng um; nach + Dativ: dem."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Und wie lange dauert sie?",
+     "vi": "Thế kéo dài bao lâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie dauert bis zwölf Uhr. Dann essen wir zu Mittag.",
+       "ok": true,
+       "why_vi": "bis = đến."
+      },
+      {
+       "text": "Sie dauert seit zwölf Uhr.",
+       "ok": false,
+       "why_vi": "seit = từ trước đến nay; ở đây cần bis."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Leider bin ich krank. Kann ich die Tour verschieben?",
+     "vi": "Tiếc là tôi bị ốm. Tôi dời tour được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Kein Problem. In zwei Tagen gibt es noch eine Tour.",
+       "ok": true,
+       "why_vi": "in + khoảng thời gian = … nữa."
+      },
+      {
+       "text": "Kein Problem. Vor zwei Tagen gibt es noch eine Tour.",
+       "ok": false,
+       "why_vi": "vor zwei Tagen = hai ngày trước (quá khứ)."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Nach",
+     "das",
+     "Frühstück",
+     "fahren",
+     "wir",
+     "los."
+    ],
+    "wrong": 1,
+    "fix": "dem",
+    "why_vi": "nach + Dativ."
+   },
+   {
+    "words": [
+     "Ich",
+     "komme",
+     "im",
+     "Montag."
+    ],
+    "wrong": 2,
+    "fix": "am",
+    "why_vi": "ngày → am."
+   },
+   {
+    "words": [
+     "Ich",
+     "lerne",
+     "vor",
+     "einem",
+     "Jahr",
+     "Deutsch."
+    ],
+    "wrong": 2,
+    "fix": "seit",
+    "why_vi": "đang học đến nay → seit."
+   },
+   {
+    "words": [
+     "Die",
+     "Tour",
+     "dauert",
+     "ab",
+     "zwölf",
+     "Uhr."
+    ],
+    "wrong": 3,
+    "fix": "bis",
+    "why_vi": "kéo dài đến → bis."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich wohne ___ drei Jahren in Hanoi.",
+    "options": [
+     "seit",
+     "vor",
+     "ab"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ dem Essen putze ich die Zähne. (sau)",
+    "options": [
+     "Nach",
+     "Vor",
+     "Bis"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Hai tuần nữa:",
+    "options": [
+     "in zwei Wochen",
+     "vor zwei Wochen",
+     "seit zwei Wochen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das Geschäft ist von neun ___ achtzehn Uhr offen.",
+    "options": [
+     "bis",
+     "ab",
+     "nach"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ Winter ist es in Hanoi kühl.",
+    "options": [
+     "Im",
+     "Am",
+     "Um"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"absagen\" nghĩa là gì?",
+    "options": [
+     "hủy hẹn",
+     "dời hẹn",
+     "đặt hẹn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Herbst\" là mùa gì?",
+    "options": [
+     "mùa thu",
+     "mùa xuân",
+     "mùa đông"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cái lịch\"",
+    "answer": [
+     "der Kalender"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"dời lại\" (nguyên mẫu)",
+    "answer": [
+     "verschieben"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ab Montag ist alles frei.",
+    "q_vi": "Từ khi nào thì trống lịch?",
+    "options": [
+     "từ thứ hai",
+     "đến thứ hai",
+     "thứ năm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Tour dauert drei Stunden.",
+    "q_vi": "Tour kéo dài bao lâu?",
+    "options": [
+     "ba tiếng",
+     "hai tiếng",
+     "một ngày"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Im Herbst, von September bis November, ist es in Hanoi warm und trocken.",
+    "q_vi": "Wann ist es in Hanoi warm und trocken?",
+    "options": [
+     "im Herbst",
+     "im Winter"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

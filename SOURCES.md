@@ -1,7 +1,7 @@
 # Nguồn tham khảo
 
 Nguồn chỉ dùng làm **tham chiếu** để chọn từ và điểm ngữ pháp. Nghĩa, câu ví dụ, bài nghe/đọc và bài tập đều tự viết, không chép nguyên văn.
-Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 2 (2026-11-27).
+Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần cuối: giai đoạn 3 (2026-11-27).
 
 ## Tiếng Đức
 
@@ -15,8 +15,8 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Goethe-Zertifikat B1, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb1/inf.html) | Cấu trúc đề B1 (4 mô-đun) |
 | [Goethe: B1 Wortliste](https://www.goethe.de/pro/relaunch/prf/da/Goethe-Zertifikat_B1_Wortliste.pdf) | Chọn từ B1 |
 | [Goethe-Zertifikat B2, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzb2/wi9.html) · [Durchführungsbestimmungen B2](https://www.goethe.de/resources/files/pdf325/durchfuehrungsbestimmungen_b2.pdf) | Cấu trúc đề B2 |
-| [DWDS](https://www.dwds.de/wb/Tisch) (trang `dwds.de/wb/<Wort>` của từng từ) | Đức A1 (cả 15 unit, 258 mục): giống, số nhiều danh từ; ngôi 3 số ít và Perfekt của động từ; từ loại (nguồn 1, đối chiếu tự động bằng tools/check_sources.py) |
-| [de.wiktionary](https://de.wiktionary.org/wiki/Tisch) (trang `de.wiktionary.org/wiki/<Wort>`) | Đức A1: như trên (nguồn 2). Cả 258 mục khớp 2 nguồn |
+| [DWDS](https://www.dwds.de/wb/Tisch) (trang `dwds.de/wb/<Wort>` của từng từ) | Đức A1 (15 unit, 258 mục) và A2 (14 unit, 224 mục): giống, số nhiều danh từ; ngôi 3 số ít và Perfekt của động từ; từ loại (nguồn 1, đối chiếu tự động bằng tools/check_sources.py) |
+| [de.wiktionary](https://de.wiktionary.org/wiki/Tisch) (trang `de.wiktionary.org/wiki/<Wort>`) | Đức A1–A2: như trên (nguồn 2). Cả 482 mục khớp 2 nguồn |
 | [Deutsche Welle: Nicos Weg (qua LingoClub)](https://www.lingoclub.com/nicos-weg) | Thứ tự chủ đề A1–B1 tham khảo |
 | [Duden: Rat](https://www.duden.de/rechtschreibung/Rat) · [Wahrig Synonym: Rat](https://www.wissen.de/synonym/rat) | Từ dễ nhầm *Rat* |
 | [Wahrig Herkunftswörterbuch: Gift](https://www.wissen.de/wortherkunft/Gift) · [Duden: Mitgift](https://www.duden.de/rechtschreibung/Mitgift) | Từ dễ nhầm *Gift* |
@@ -30,8 +30,8 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Oxford 3000 và 5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) · [Danh sách theo CEFR](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr) | Chọn từ theo cấp (3000: A1–B2; 5000: thêm B2–C1) |
 | [English Vocabulary Profile (Cambridge Core)](https://www.cambridge.org/core/product/418955FC7ED2455E98A499BC40C2C816) · [Text Inspector: EVP](https://textinspector.com/help/lexis-evp/) | Cấp CEFR của từng nghĩa |
 | [Cambridge B1 Preliminary vocabulary list](https://www.cambridgeenglish.org/Images/506887-b1-preliminary-2020-vocabulary-list.pdf) | Từ vựng B1 |
-| [en.wiktionary](https://en.wiktionary.org/wiki/book) (trang `en.wiktionary.org/wiki/<word>`) | Anh A1: IPA giọng Mỹ (General American), nguồn 1 |
-| [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) (Carnegie Mellon University, file cmudict.dict) | Anh A1: phát âm Mỹ, nguồn 2 (đổi ký hiệu ARPAbet sang IPA rồi so tự động) |
+| [en.wiktionary](https://en.wiktionary.org/wiki/book) (trang `en.wiktionary.org/wiki/<word>`) | Anh A1–A2: IPA giọng Mỹ (General American); dạng ngôi 3 và quá khứ của động từ (nguồn 1) |
+| [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) (Carnegie Mellon University, file cmudict.dict) | Anh A1–A2: phát âm Mỹ, nguồn 2 (đổi ký hiệu ARPAbet sang IPA rồi so tự động; dạng ngôi 3/quá khứ phải có trong CMU). Anh A1–A2: cả 448 mục khớp 2 nguồn |
 | [British Council LearnEnglish: Grammar](https://learnenglish.britishcouncil.org/category/resource-skill/grammar) | Chia ngữ pháp theo A1–A2 / B1–B2 / C1 |
 | [Cambridge A2 Key format](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) · [B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/) · [B2 First](https://www.cambridgeenglish.org/exams-and-tests/first/exam-format) | Mô phỏng đề cuối cấp |
 | [IELTS test format (British Council)](https://takeielts.britishcouncil.org/take-ielts/prepare/test-format) | Nhánh IELTS: cấu trúc đề |
@@ -44,7 +44,8 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | Nguồn | Dùng cho |
 |---|---|
 | [Goethe-Institut: Start Deutsch 1](https://www.goethe.de/ins/sg/de/kur/prf/gzsd1/inf.html) | Cấu trúc 4 phần của bài thi thử Đức A1 (câu hỏi tự viết, không chép đề) |
-| [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) | Cambridge không có kỳ thi người lớn cấp A1; bài thi thử Anh A1 tự thiết kế, từ A2 sẽ theo cấu trúc A2 Key |
+| [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/key/exam-format) | Cambridge không có kỳ thi người lớn cấp A1; bài thi thử Anh A1 tự thiết kế. Bài thi thử Anh A2 theo cấu trúc A2 Key (Reading & Writing 7 phần / 1 giờ; Listening 5 phần, nghe 2 lần; Speaking 2 phần; email 25+ từ, kể chuyện theo tranh 35+ từ) — đã đọc trang này ở giai đoạn 3 |
+| [Goethe-Zertifikat A2, thông tin đề](https://www.goethe.de/ins/sg/de/kur/prf/gzsd2/inf.html) | Bài thi thử Đức A2: mô phỏng 4 phần (Hören, Lesen, Schreiben, Sprechen). **Cần kiểm lại**: ở giai đoạn 3 file mô tả đề A2 (Prüfungsziele/Testbeschreibung) trả về lỗi 404 và trang luyện thi bị chặn (403), nên chưa đối chiếu được số phần nhỏ và thời gian từng phần |
 
 ## Quy định Việt Nam
 
@@ -59,3 +60,7 @@ Cột "Dùng cho" ghi nguồn đó phục vụ phần nào. Cập nhật lần c
 | [Readium: SpeechSynthesis in browsers and OSes](https://readium.org/speech/docs/WebSpeech.html) · [Apple Developer Forums: thiếu giọng từ iOS 18](https://developer.apple.com/forums/thread/764438) · [caniuse: getVoices](https://caniuse.com/mdn-api_speechsynthesis_getvoices) | Giọng đọc trên điện thoại |
 | [WebKit blog: MediaRecorder API](https://webkit.org/blog/11353/mediarecorder-api/) · [caniuse: MediaRecorder](https://caniuse.com/mediarecorder) · [WebKit bug 299164](https://bugs.webkit.org/show_bug.cgi?id=299164) | Thu âm trên iPhone |
 | [Anki FAQ: thuật toán ôn tập](https://faqs.ankiweb.net/what-spaced-repetition-algorithm) · [RemNote: FSRS](https://help.remnote.com/en/articles/9124137-the-fsrs-spaced-repetition-algorithm) | Chọn SM-2, giữ đường lên FSRS |
+
+## Ghi chú giai đoạn 3: thứ tự ngữ pháp A2
+
+Thứ tự điểm ngữ pháp A2 của cả hai khóa theo lộ trình đã duyệt ở giai đoạn 0 (dựa trên British Council LearnEnglish, Nicos Weg và mô tả cấp độ CEFR). **Chưa đối chiếu được** với danh mục ngữ pháp chính thức A2: file Goethe A2 Testbeschreibung không tải được (404) và handbook Cambridge A2 Key là PDF mã hóa phông chữ, không trích được văn bản. Cần kiểm lại khi đọc được các tài liệu này.

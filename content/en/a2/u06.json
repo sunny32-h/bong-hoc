@@ -1,0 +1,155 @@
+{
+ "id": "en-a2-u06", "level": "A2", "order": 6,
+ "title": "Habits", "title_vi": "Thói quen",
+ "can_do_vi": ["Tôi có thể nói mình làm việc gì thường xuyên đến mức nào.", "Tôi đặt đúng vị trí trạng từ tần suất (always, usually, often…).", "Tôi hỏi và trả lời How often…? với once/twice a week."],
+ "vocab": [
+  {"word": "always", "pos": "adv", "vi": "luôn luôn", "ex": "I always drink coffee in the morning.", "exvi": "Sáng nào tôi cũng uống cà phê."},
+  {"word": "usually", "pos": "adv", "vi": "thường thường", "ex": "We usually have dinner at seven.", "exvi": "Chúng tôi thường ăn tối lúc bảy giờ."},
+  {"word": "often", "pos": "adv", "vi": "thường, hay", "ex": "She often goes to the gym after work.", "exvi": "Cô ấy hay đi tập gym sau giờ làm.", "tip": "Người Mỹ đọc /ˈɔfən/ (t câm); một số người đọc có /t/."},
+  {"word": "sometimes", "pos": "adv", "vi": "thỉnh thoảng", "ex": "I sometimes skip breakfast.", "exvi": "Thỉnh thoảng tôi bỏ bữa sáng."},
+  {"word": "rarely", "pos": "adv", "vi": "hiếm khi", "ex": "He rarely eats fast food.", "exvi": "Anh ấy hiếm khi ăn đồ ăn nhanh."},
+  {"word": "never", "pos": "adv", "vi": "không bao giờ", "ex": "My grandmother never drinks coffee.", "exvi": "Bà tôi không bao giờ uống cà phê."},
+  {"word": "once", "pos": "adv", "vi": "một lần", "ex": "I go swimming once a week.", "exvi": "Tôi đi bơi mỗi tuần một lần.", "tip": "once (1 lần), twice (2 lần), three times (3 lần) a week/month."},
+  {"verb": "exercise", "s3": "exercises", "past": "exercised", "vi": "tập thể dục", "ex": "I try to exercise three times a week.", "exvi": "Tôi cố tập thể dục ba lần một tuần."},
+  {"verb": "check", "s3": "checks", "past": "checked", "vi": "kiểm tra, xem", "ex": "I always check my phone before bed.", "exvi": "Tôi luôn xem điện thoại trước khi ngủ.", "col": ["check email", "check in"]},
+  {"verb": "jog", "s3": "jogs", "past": "jogged", "vi": "chạy bộ", "ex": "She jogs around the lake every morning.", "exvi": "Sáng nào cô ấy cũng chạy bộ quanh hồ.", "tip": "Gấp đôi g: jog → jogged, jogging."},
+  {"verb": "skip", "s3": "skips", "past": "skipped", "vi": "bỏ qua, bỏ (bữa, buổi)", "ex": "Don't skip breakfast before the tour.", "exvi": "Đừng bỏ bữa sáng trước khi đi tour."},
+  {"noun": "habit", "art": "a", "pl": "habits", "ps": "s", "vi": "thói quen", "ex": "Reading every day is a good habit.", "exvi": "Đọc sách mỗi ngày là một thói quen tốt."},
+  {"noun": "gym", "art": "a", "pl": "gyms", "ps": "z", "vi": "phòng tập", "ex": "The hotel has a small gym.", "exvi": "Khách sạn có một phòng tập nhỏ."},
+  {"noun": "snack", "art": "a", "pl": "snacks", "ps": "s", "vi": "đồ ăn vặt", "ex": "I usually have a snack in the afternoon.", "exvi": "Tôi thường ăn vặt vào buổi chiều."},
+  {"noun": "chore", "art": "a", "pl": "chores", "ps": "z", "vi": "việc nhà, việc vặt", "ex": "Washing the dishes is my least favorite chore.", "exvi": "Rửa bát là việc nhà tôi ghét nhất.", "col": ["do chores", "household chores"]},
+  {"word": "healthy", "pos": "adj", "vi": "lành mạnh, khỏe", "ex": "Vietnamese food is usually healthy.", "exvi": "Đồ ăn Việt thường lành mạnh."}
+ ],
+ "grammar": {
+  "id": "en-g-adverbs-frequency",
+  "title_vi": "Trạng từ tần suất và How often…?",
+  "explain_vi": [
+   "Thang tần suất: always (100%) → usually → often → sometimes → rarely → never (0%).",
+   "Vị trí: TRƯỚC động từ thường: I always drink coffee. She never eats meat.",
+   "Nhưng SAU be: I'm always tired. He is often late.",
+   "Câu phủ định với trợ động từ: đứng sau don't/doesn't: I don't usually eat breakfast. Câu hỏi: Do you often…?",
+   "sometimes có thể đứng đầu hoặc cuối câu: Sometimes I walk to work. / I walk to work sometimes.",
+   "Hỏi tần suất: How often do you…? Trả lời: every day, once a week, twice a month, three times a year."
+  ],
+  "table": {
+   "head": ["", "vị trí", "ví dụ"],
+   "rows": [
+    ["động từ thường", "trạng từ + động từ", "I often go to the gym."], ["be", "be + trạng từ", "She is always on time."],
+    ["phủ định", "don't + trạng từ + động từ", "I don't usually cook."], ["câu hỏi", "Do + S + trạng từ + động từ", "Do you often travel?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt \"luôn\", \"hay\", \"thỉnh thoảng\" trước động từ giống tiếng Anh, nên phần lớn dễ. Khác biệt: với be tiếng Anh đặt SAU (I'm always late), và never đã là phủ định nên không thêm not/don't (không nói \"I don't never…\"). Người Việt hay quên -s ngôi thứ ba: She often goes (không phải go).",
+  "correct": ["I always drink coffee in the morning.", "She is often late.", "We don't usually eat out.", "How often do you exercise?"],
+  "wrong": [
+   {"text": "I drink always coffee.", "fix": "I always drink coffee.", "why_vi": "Trạng từ tần suất đứng trước động từ thường."},
+   {"text": "She always is late.", "fix": "She is always late.", "why_vi": "Với be: đứng sau be."},
+   {"text": "I don't never eat meat.", "fix": "I never eat meat.", "why_vi": "never đã mang nghĩa phủ định."},
+   {"text": "He usually go to the gym.", "fix": "He usually goes to the gym.", "why_vi": "he → goes."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn ngắn về thói quen",
+  "lines": [
+   {"speaker": "Interviewer", "text": "How often do you exercise?", "vi": "Bạn tập thể dục thường xuyên thế nào?"},
+   {"speaker": "Hoa", "text": "I go to the gym twice a week, usually on Tuesday and Friday.", "vi": "Mình đi tập gym hai lần một tuần, thường là thứ ba và thứ sáu."},
+   {"speaker": "Interviewer", "text": "Do you always have breakfast?", "vi": "Bạn có luôn ăn sáng không?"},
+   {"speaker": "Hoa", "text": "Not always. When I'm late, I skip it and have a snack at work.", "vi": "Không phải lúc nào cũng vậy. Khi muộn mình bỏ bữa và ăn vặt ở chỗ làm."},
+   {"speaker": "Interviewer", "text": "And what about bad habits?", "vi": "Còn thói quen xấu thì sao?"},
+   {"speaker": "Hoa", "text": "I check my phone too often. I'm never without it!", "vi": "Mình xem điện thoại quá nhiều. Chẳng lúc nào rời nó!"}
+  ],
+  "questions": [
+   {"q_vi": "How often does Hoa go to the gym?", "options": ["twice a week", "once a week", "every day"], "answer": 0},
+   {"q_vi": "What does she do when she's late?", "options": ["She skips breakfast.", "She takes a taxi.", "She doesn't go to work."], "answer": 0},
+   {"q_vi": "What is her bad habit?", "options": ["checking her phone too often", "eating fast food", "sleeping late"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Một ngày của người Hà Nội",
+  "text": "Many people in Hanoi have similar habits. They usually get up early, often before six, and some exercise around the lake. Breakfast is almost always outside: a bowl of pho or sticky rice from a street seller. People rarely cook breakfast at home. At lunchtime, office workers often take a short nap. In the evening, families usually eat together, and after dinner young people sometimes meet friends for tea on the sidewalk.",
+  "vi": "Nhiều người Hà Nội có thói quen giống nhau. Họ thường dậy sớm, hay trước sáu giờ, và một số tập thể dục quanh hồ. Bữa sáng hầu như luôn ăn ngoài: một bát phở hay gói xôi ở hàng rong. Người ta hiếm khi nấu bữa sáng ở nhà. Buổi trưa dân văn phòng hay ngủ một giấc ngắn. Buổi tối các gia đình thường ăn cùng nhau, và sau bữa tối giới trẻ thỉnh thoảng hẹn bạn uống trà vỉa hè.",
+  "questions": [
+   {"q_vi": "When do many people in Hanoi get up?", "options": ["often before six", "usually at nine", "never early"], "answer": 0},
+   {"q_vi": "Do people often cook breakfast at home?", "options": ["No, rarely.", "Yes, always.", "Yes, usually."], "answer": 0},
+   {"q_vi": "What do office workers often do at lunchtime?", "options": ["take a short nap", "go to the gym", "drink tea on the sidewalk"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "How often do you exercise?", "vi": "Bạn tập thể dục thường xuyên thế nào?"},
+  {"text": "I usually get up at six.", "vi": "Tôi thường dậy lúc sáu giờ."},
+  {"text": "She is never late.", "vi": "Cô ấy không bao giờ đến muộn."},
+  {"text": "I go swimming once a week.", "vi": "Tôi đi bơi mỗi tuần một lần."},
+  {"text": "We don't usually eat out.", "vi": "Chúng tôi không hay ăn ngoài."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I always drink coffee in the morning.", "vi": "Sáng nào tôi cũng uống cà phê."},
+   {"answer": "She is often late.", "vi": "Cô ấy hay đến muộn."},
+   {"answer": "We don't usually eat out.", "vi": "Chúng tôi không hay ăn ngoài."},
+   {"answer": "How often do you exercise?", "vi": "Bạn tập thể dục thường xuyên thế nào?"},
+   {"answer": "He rarely skips breakfast.", "vi": "Anh ấy hiếm khi bỏ bữa sáng."}
+  ],
+  "gap": [
+   {"text": "I ___ drink tea. I don't like it.", "vi": "Tôi không bao giờ uống trà. Tôi không thích.", "options": ["never", "always", "often"], "answer": "never", "hint_vi": "0% → never"},
+   {"text": "She is ___ on time. (100%)", "vi": "Cô ấy luôn đúng giờ.", "options": ["always", "sometimes", "rarely"], "answer": "always", "hint_vi": "100% → always"},
+   {"text": "How ___ do you go to the gym?", "vi": "Bạn đi gym thường xuyên thế nào?", "options": ["often", "much", "many"], "answer": "often", "hint_vi": "How often"},
+   {"text": "I go swimming ___ a week. (2 lần)", "vi": "Tôi đi bơi hai lần một tuần.", "options": ["twice", "two", "second"], "answer": "twice", "hint_vi": "2 lần → twice"},
+   {"text": "He usually ___ to work by bike.", "vi": "Anh ấy thường đạp xe đi làm.", "options": ["goes", "go", "going"], "answer": "goes", "hint_vi": "he → goes"},
+   {"text": "I don't ___ cook at home.", "vi": "Tôi không hay nấu ở nhà.", "options": ["often", "never"], "answer": "often", "hint_vi": "don't + often (không dùng don't never)"}
+  ],
+  "dictation": [
+   {"text": "I always get up early.", "vi": "Tôi luôn dậy sớm."},
+   {"text": "She is never late.", "vi": "Cô ấy không bao giờ muộn."},
+   {"text": "How often do you exercise?", "vi": "Bạn tập thể dục thường xuyên thế nào?"}
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về thói quen người Việt", "scene_vi": "Trên xe, ông Miller tò mò về đời sống hằng ngày ở Việt Nam.",
+   "turns": [
+    {"speaker": "Mr. Miller", "text": "Do Vietnamese people often eat breakfast outside?", "vi": "Người Việt có hay ăn sáng ở ngoài không?"},
+    {"choose": [
+     {"text": "Yes, they usually eat pho or banh mi at a street stall.", "ok": true, "why_vi": "usually trước động từ eat."},
+     {"text": "Yes, they eat usually pho at a street stall.", "ok": false, "why_vi": "Trạng từ đứng trước động từ thường."}
+    ]},
+    {"speaker": "Mr. Miller", "text": "And do you always drink coffee?", "vi": "Còn cô có luôn uống cà phê không?"},
+    {"choose": [
+     {"text": "Not always. I sometimes drink green tea.", "ok": true, "why_vi": "sometimes trước drink."},
+     {"text": "No, I don't never drink coffee.", "ok": false, "why_vi": "Không dùng don't với never."}
+    ]},
+    {"speaker": "Mr. Miller", "text": "How often do you work as a guide?", "vi": "Cô làm hướng dẫn viên thường xuyên thế nào?"},
+    {"choose": [
+     {"text": "About three times a week. I'm usually very busy in summer.", "ok": true, "why_vi": "three times a week; I'm usually (sau be)."},
+     {"text": "About three times a week. I usually am very busy.", "ok": false, "why_vi": "Với be: I'm usually."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "go", "swimming", "two", "a", "week."], "wrong": 3, "fix": "twice", "why_vi": "2 lần → twice."},
+   {"words": ["He", "usually", "go", "to", "the", "gym."], "wrong": 2, "fix": "goes", "why_vi": "he → goes."},
+   {"words": ["I", "don't", "never", "eat", "meat."], "wrong": 1, "fix": "–", "why_vi": "Bỏ don't (gõ –)."},
+   {"words": ["How", "much", "do", "you", "exercise?"], "wrong": 1, "fix": "often", "why_vi": "Hỏi tần suất → How often."}
+  ],
+  "aanthe": [
+   {"word": "habit", "answer": "a", "why_vi": "h đọc rõ /h/"},
+   {"word": "early start", "answer": "an", "why_vi": "/ɜ/ là nguyên âm"},
+   {"word": "gym", "answer": "a", "why_vi": "/dʒ/ là phụ âm"},
+   {"word": "unhealthy snack", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "usual habit", "answer": "a", "why_vi": "usual đọc /j/"},
+   {"word": "hour a day", "answer": "an", "why_vi": "h câm"},
+   {"word": "easy chore", "answer": "an", "why_vi": "/i/ là nguyên âm"},
+   {"word": "snack", "answer": "a", "why_vi": "/s/ là phụ âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["I often go to the gym.", "I go often to the gym.", "Often I go gym."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["She is always late.", "She always is late."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ often do you travel?", "options": ["How", "What", "When"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He ___ eats meat.", "options": ["never", "don't never", "not never"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"hai lần một tuần\":", "options": ["twice a week", "two a week", "second a week"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"rarely\" nghĩa là gì?", "options": ["hiếm khi", "thường xuyên", "luôn luôn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"skip breakfast\" nghĩa là gì?", "options": ["bỏ bữa sáng", "ăn sáng sớm", "nấu bữa sáng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thói quen\"", "answer": ["habit", "a habit"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thỉnh thoảng\"", "answer": ["sometimes"]},
+  {"type": "listen", "skill": "listening", "audio": "I go to the gym twice a week.", "q_vi": "Hoa đi gym mấy lần một tuần?", "options": ["hai lần", "một lần", "ba lần"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "I check my phone too often.", "q_vi": "Thói quen xấu của Hoa là gì?", "options": ["xem điện thoại quá nhiều", "ngủ muộn", "ăn vặt"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "People rarely cook breakfast at home.", "q_vi": "Do people often cook breakfast at home?", "options": ["No, rarely.", "Yes, often."], "answer": 0}
+ ]}
+}

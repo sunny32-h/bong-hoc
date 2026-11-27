@@ -2,7 +2,7 @@
 
 App web học **tiếng Đức** và **tiếng Anh** song song, từ cơ bản tới B2. Dùng cá nhân: không tài khoản, không server, không quảng cáo, không theo dõi. Chạy trên điện thoại như một app (PWA) và dùng được khi không có mạng sau lần mở đầu.
 
-> Trạng thái: **giai đoạn 2**. Đủ cấp A1 cho cả hai khóa (Đức 15 unit, Anh 13 unit), kiểm tra đầu vào và thi thử cuối cấp A1. Các cấp A2–B2 hiện "sắp có".
+> Trạng thái: **giai đoạn 3**. Đủ cấp A1 và A2 cho cả hai khóa (Đức 15 + 14 unit, Anh 13 + 14 unit), kiểm tra đầu vào, thi thử cuối cấp A1 và A2. Cấp B1–B2 hiện "sắp có".
 
 ---
 

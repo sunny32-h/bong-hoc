@@ -1,5 +1,5 @@
 // Thi thử cuối cấp: Nghe, Đọc (chấm tự động), Viết (phiếu chấm tự động + bài viết tự chấm), Nói (thu âm, tự chấm).
-import { h, fill, add } from '../ui/dom.js';
+import { h, fill, add, shuffleChoices } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { store, courseData, commit, studied, addXp, skill, today, startTimer } from '../store.js';
 import { getLang, LANGS } from '../lang/index.js';
@@ -40,14 +40,14 @@ export async function leveltestScreen(view, { args }) {
     h('p', {}, test.note_vi),
     left ? h('div', { class: 'banner' }, icon('info'), h('div', { class: 'small' }, `Mày còn ${left} unit của cấp ${levelId} chưa qua. Vẫn làm thử được, nhưng nên học xong trước.`)) : null,
     h('ul', {}, test.sections.map((x) => h('li', {}, x.title))),
-    h('p', { class: 'small muted' }, `Đạt khi phần chấm tự động (Nghe, Đọc, điền phiếu) từ ${Math.round(test.pass * 100)}%.`),
+    h('p', { class: 'small muted' }, `Đạt khi phần chấm tự động (Nghe, Đọc${test.sections.some((x) => x.form) ? ', điền phiếu' : ''}) từ ${Math.round(test.pass * 100)}%.`),
     h('button', { class: 'btn primary block', onclick: () => section() }, 'Bắt đầu'));
 
   function section() {
     if (s >= test.sections.length) return end();
     const sec = test.sections[s];
     if (sec.items) return mcSection(sec);
-    if (sec.form) return writingSection(sec);
+    if (sec.form || sec.task || sec.tasks) return writingSection(sec);
     return speakingSection(sec);
   }
   const nextSection = () => { s++; section(); };
@@ -60,7 +60,7 @@ export async function leveltestScreen(view, { args }) {
         skill(course, sec.skill, right, sec.items.length);
         return nextSection();
       }
-      const it = sec.items[i];
+      const it = shuffleChoices(sec.items[i]);
       const fb = h('div');
       let plays = 0;
       const playBtn = it.audio ? h('button', { class: 'btn secondary pill-shape', onclick: (e) => {
@@ -86,12 +86,18 @@ export async function leveltestScreen(view, { args }) {
     one();
   }
 
+  // Phần Viết: phiếu điền (tùy chọn, chấm tự động) rồi một hoặc nhiều bài viết tự chấm (tasks; bản cũ dùng task).
   function writingSection(sec) {
+    const tasks = sec.tasks || (sec.task ? [sec.task] : []);
+    const scores = [];
+    let n = 0;
+    fill(area, h('p', { class: 'pill' }, sec.title), h('p', { class: 'muted small' }, sec.intro_vi));
+    if (!sec.form) return task(0);
     const inputs = sec.form.fields.map((f) => h('input', { class: 'input', lang: course, autocomplete: 'off', 'aria-label': f.label }));
-    fill(area, h('p', { class: 'pill' }, sec.title), h('p', { class: 'muted small' }, sec.intro_vi),
-      h('h3', {}, 'Phần 1: Điền phiếu'), h('p', {}, sec.form.intro_vi),
+    add(area, h('h3', {}, `Phần ${++n}: Điền phiếu`), h('p', {}, sec.form.intro_vi),
       sec.form.fields.map((f, k) => h('label', { class: 'field' }, h('span', { class: 'lbl', lang: course }, f.label), inputs[k])),
-      h('button', { class: 'btn primary block', onclick: () => {
+      h('button', { class: 'btn primary block', onclick: (e) => {
+        e.currentTarget.remove();
         let right = 0;
         sec.form.fields.forEach((f, k) => {
           const ok = grade(L, inputs[k].value, f.answer).score >= 1;
@@ -101,22 +107,28 @@ export async function leveltestScreen(view, { args }) {
           if (!ok) inputs[k].insertAdjacentElement('afterend', h('span', { class: 'small muted' }, `Đáp án: ${f.answer[0]}`));
         });
         results.auto.push({ id: 'form', right, total: sec.form.fields.length });
-        task();
+        task(0);
       } }, 'Chấm phiếu'));
 
-    function task() {
+    function task(t) {
+      const tk = tasks[t];
       const ta = h('textarea', { class: 'input', rows: 6, lang: course, 'aria-label': 'Bài viết của mày', style: { minHeight: '140px' } });
-      const boxes = sec.task.checklist_vi.map((c) => h('input', { type: 'checkbox' }));
+      const boxes = tk.checklist_vi.map(() => h('input', { type: 'checkbox' }));
       const words = h('span', { class: 'small muted' }, '0 từ');
       ta.addEventListener('input', () => { words.textContent = `${ta.value.trim().split(/\s+/).filter(Boolean).length} từ`; });
-      add(area, h('h3', { style: { marginTop: '16px' } }, 'Phần 2: Viết tin nhắn'), h('p', {}, sec.task.prompt_vi), ta, words,
-        h('details', {}, h('summary', { class: 'small' }, 'Xem bài mẫu (sau khi viết xong)'), h('p', { lang: course, class: 'small' }, sec.task.sample)),
+      const last = t === tasks.length - 1;
+      add(area, h('h3', { style: { marginTop: '16px' } }, `Phần ${++n}: ${tk.title_vi || 'Viết tin nhắn'}`), h('p', {}, tk.prompt_vi), ta, words,
+        h('details', {}, h('summary', { class: 'small' }, 'Xem bài mẫu (sau khi viết xong)'), h('p', { lang: course, class: 'small' }, tk.sample)),
         h('p', { style: { fontWeight: 800, marginTop: '12px' } }, 'Tự chấm: tick những điều bài của mày làm được'),
-        sec.task.checklist_vi.map((c, k) => h('label', { class: 'row', style: { minHeight: '44px' } }, boxes[k], h('span', { class: 'small' }, c))),
-        h('button', { class: 'btn primary block', onclick: () => {
-          results.self.writing = boxes.filter((b) => b.checked).length / boxes.length;
+        tk.checklist_vi.map((c, k) => h('label', { class: 'row', style: { minHeight: '44px' } }, boxes[k], h('span', { class: 'small' }, c))),
+        h('button', { class: 'btn primary block', onclick: (e) => {
+          e.currentTarget.remove();
+          ta.disabled = true;
+          scores.push(boxes.filter((b) => b.checked).length / boxes.length);
+          if (!last) return task(t + 1);
+          results.self.writing = scores.reduce((x, y) => x + y, 0) / scores.length;
           nextSection();
-        } }, 'Sang phần Nói', icon('arrowRight')));
+        } }, last ? 'Sang phần Nói' : 'Bài viết tiếp theo', icon('arrowRight')));
     }
   }
 

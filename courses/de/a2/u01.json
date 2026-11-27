@@ -1,0 +1,879 @@
+{
+ "id": "de-a2-u01",
+ "course": "de",
+ "level": "A2",
+ "order": 1,
+ "title": "Reisen & Urlaub",
+ "title_vi": "Du lịch và kỳ nghỉ",
+ "can_do_vi": [
+  "Tôi có thể kể về một chuyến đi đã qua.",
+  "Tôi biết động từ nào dùng Perfekt với sein (di chuyển, thay đổi trạng thái).",
+  "Tôi có thể đặt phòng, hỏi về hành lý, hộ chiếu."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u01-v01",
+   "lemma": "Urlaub",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Urlaube",
+   "meaning_vi": "kỳ nghỉ",
+   "examples": [
+    {
+     "de": "Im Urlaub sind wir ans Meer gefahren.",
+     "vi": "Kỳ nghỉ chúng tôi đi biển."
+    }
+   ],
+   "tip_vi": "in Urlaub fahren = đi nghỉ. Ferien (số nhiều) là kỳ nghỉ của học sinh.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v02",
+   "lemma": "Reise",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Reisen",
+   "meaning_vi": "chuyến đi",
+   "examples": [
+    {
+     "de": "Die Reise war sehr lang.",
+     "vi": "Chuyến đi rất dài."
+    }
+   ],
+   "tip_vi": "Chúc đi vui: Gute Reise!",
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v03",
+   "lemma": "Meer",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Meere",
+   "meaning_vi": "biển",
+   "examples": [
+    {
+     "de": "Das Meer war sehr warm.",
+     "vi": "Biển rất ấm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v04",
+   "lemma": "Strand",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Strände",
+   "meaning_vi": "bãi biển",
+   "examples": [
+    {
+     "de": "Wir sind jeden Tag an den Strand gegangen.",
+     "vi": "Ngày nào chúng tôi cũng ra bãi biển."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v05",
+   "lemma": "Berg",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Berge",
+   "meaning_vi": "núi",
+   "examples": [
+    {
+     "de": "Der Berg ist sehr hoch.",
+     "vi": "Ngọn núi rất cao."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v06",
+   "lemma": "Insel",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Inseln",
+   "meaning_vi": "hòn đảo",
+   "examples": [
+    {
+     "de": "Phu Quoc ist eine Insel.",
+     "vi": "Phú Quốc là một hòn đảo."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v07",
+   "lemma": "Koffer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Koffer",
+   "meaning_vi": "va li",
+   "examples": [
+    {
+     "de": "Mein Koffer ist zu schwer.",
+     "vi": "Va li của tôi nặng quá."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v08",
+   "lemma": "Gepäck",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "hành lý",
+   "examples": [
+    {
+     "de": "Wo ist mein Gepäck?",
+     "vi": "Hành lý của tôi đâu?"
+    }
+   ],
+   "tip_vi": "Không có số nhiều. Một kiện: ein Gepäckstück.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v09",
+   "lemma": "Pass",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Pässe",
+   "meaning_vi": "hộ chiếu",
+   "examples": [
+    {
+     "de": "Ich habe meinen Pass vergessen.",
+     "vi": "Tôi quên hộ chiếu rồi."
+    }
+   ],
+   "tip_vi": "Đầy đủ: der Reisepass.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v10",
+   "lemma": "Doppelzimmer",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Doppelzimmer",
+   "meaning_vi": "phòng đôi",
+   "examples": [
+    {
+     "de": "Wir haben ein Doppelzimmer gebucht.",
+     "vi": "Chúng tôi đã đặt một phòng đôi."
+    }
+   ],
+   "tip_vi": "Phòng đơn: das Einzelzimmer.",
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v11",
+   "lemma": "reisen",
+   "pos": "verb",
+   "praesens_3sg": "reist",
+   "perfekt": "ist gereist",
+   "meaning_vi": "đi du lịch",
+   "examples": [
+    {
+     "de": "Wir sind nach Vietnam gereist.",
+     "vi": "Chúng tôi đã đi du lịch Việt Nam."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v12",
+   "lemma": "bleiben",
+   "pos": "verb",
+   "praesens_3sg": "bleibt",
+   "perfekt": "ist geblieben",
+   "meaning_vi": "ở lại",
+   "examples": [
+    {
+     "de": "Wir sind zwei Wochen geblieben.",
+     "vi": "Chúng tôi đã ở lại hai tuần."
+    }
+   ],
+   "tip_vi": "bleiben không di chuyển nhưng vẫn dùng sein.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v13",
+   "lemma": "passieren",
+   "pos": "verb",
+   "praesens_3sg": "passiert",
+   "perfekt": "ist passiert",
+   "meaning_vi": "xảy ra",
+   "examples": [
+    {
+     "de": "Was ist passiert?",
+     "vi": "Chuyện gì đã xảy ra?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v14",
+   "lemma": "übernachten",
+   "pos": "verb",
+   "praesens_3sg": "übernachtet",
+   "perfekt": "hat übernachtet",
+   "meaning_vi": "ở qua đêm, nghỉ đêm",
+   "examples": [
+    {
+     "de": "Wir haben im Hotel übernachtet.",
+     "vi": "Chúng tôi đã nghỉ đêm ở khách sạn."
+    }
+   ],
+   "tip_vi": "über- ở đây không tách → không có ge-.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v15",
+   "lemma": "buchen",
+   "pos": "verb",
+   "praesens_3sg": "bucht",
+   "perfekt": "hat gebucht",
+   "meaning_vi": "đặt (phòng, vé, tour)",
+   "examples": [
+    {
+     "de": "Hast du die Reise schon gebucht?",
+     "vi": "Bạn đã đặt chuyến đi chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u01-v16",
+   "lemma": "wandern",
+   "pos": "verb",
+   "praesens_3sg": "wandert",
+   "perfekt": "ist gewandert",
+   "meaning_vi": "đi bộ đường dài (leo núi nhẹ)",
+   "examples": [
+    {
+     "de": "Wir sind in Sapa gewandert.",
+     "vi": "Chúng tôi đã đi bộ đường dài ở Sa Pa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-perfekt-sein",
+  "title_vi": "Perfekt với sein",
+  "explain_vi": [
+   "Phần lớn động từ dùng haben. Một nhóm dùng sein: động từ chỉ DI CHUYỂN từ nơi này đến nơi khác (fahren, fliegen, gehen, kommen, reisen, wandern) và THAY ĐỔI trạng thái (aufstehen, einschlafen, werden, sterben).",
+   "Một số động từ cần nhớ riêng: sein → ist gewesen, bleiben → ist geblieben, passieren → ist passiert.",
+   "Chia sein: ich bin gefahren, du bist gefahren, er ist gefahren, wir sind gefahren, ihr seid gefahren, sie sind gefahren.",
+   "Mẹo: hỏi \"có tân ngữ không?\". Động từ có tân ngữ Akkusativ (ăn cái gì, mua cái gì) gần như luôn dùng haben.",
+   "Đi đâu: nach + thành phố/nước (nach Hue), an den Strand / ans Meer (ra biển), in die Berge (lên núi). Các cụm này học như cụm cố định."
+  ],
+  "table": {
+   "head": [
+    "haben",
+    "sein"
+   ],
+   "rows": [
+    [
+     "Ich habe gegessen.",
+     "Ich bin gefahren."
+    ],
+    [
+     "Wir haben gebucht.",
+     "Wir sind geflogen."
+    ],
+    [
+     "Er hat übernachtet.",
+     "Er ist geblieben."
+    ],
+    [
+     "Sie hat fotografiert.",
+     "Sie ist aufgestanden."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ có \"đã\": \"đã đi\", \"đã ăn\". Tiếng Đức phải chọn giữa haben và sein. Nếu chọn nhầm người Đức vẫn hiểu, nhưng nghe rất lạ. Hãy học kèm luôn: fahren – ist gefahren.",
+  "correct": [
+   "Wir sind nach Da Nang geflogen.",
+   "Ich bin zwei Wochen geblieben.",
+   "Was ist passiert?",
+   "Wir haben im Hotel übernachtet."
+  ],
+  "wrong": [
+   {
+    "text": "Ich habe nach Hue gefahren.",
+    "fix": "Ich bin nach Hue gefahren.",
+    "why_vi": "Di chuyển → sein."
+   },
+   {
+    "text": "Wir haben drei Tage geblieben.",
+    "fix": "Wir sind drei Tage geblieben.",
+    "why_vi": "bleiben → sein."
+   },
+   {
+    "text": "Was hat passiert?",
+    "fix": "Was ist passiert?",
+    "why_vi": "passieren → sein."
+   },
+   {
+    "text": "Er ist gestern gewandern.",
+    "fix": "Er ist gestern gewandert.",
+    "why_vi": "wandern có quy tắc: gewandert."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể về chuyến đi Việt Nam",
+  "lines": [
+   {
+    "speaker": "Anna",
+    "text": "Wie war dein Urlaub in Vietnam?",
+    "vi": "Kỳ nghỉ ở Việt Nam của cậu thế nào?"
+   },
+   {
+    "speaker": "Tim",
+    "text": "Super! Wir sind zuerst nach Hanoi geflogen und dann mit dem Zug nach Hue gefahren.",
+    "vi": "Tuyệt! Đầu tiên bọn mình bay đến Hà Nội rồi đi tàu vào Huế."
+   },
+   {
+    "speaker": "Anna",
+    "text": "Wie lange seid ihr geblieben?",
+    "vi": "Các cậu ở lại bao lâu?"
+   },
+   {
+    "speaker": "Tim",
+    "text": "Drei Wochen. Am Ende sind wir auf die Insel Phu Quoc geflogen und jeden Tag an den Strand gegangen.",
+    "vi": "Ba tuần. Cuối chuyến bọn mình bay ra đảo Phú Quốc và ngày nào cũng ra biển."
+   },
+   {
+    "speaker": "Anna",
+    "text": "Ist etwas passiert?",
+    "vi": "Có chuyện gì xảy ra không?"
+   },
+   {
+    "speaker": "Tim",
+    "text": "Ja, in Hue ist mein Koffer verloren gegangen! Aber das Hotel hat ihn gefunden.",
+    "vi": "Có, ở Huế va li của mình bị thất lạc! Nhưng khách sạn đã tìm thấy nó."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie ist Tim von Hanoi nach Hue gereist?",
+    "options": [
+     "mit dem Zug",
+     "mit dem Flugzeug",
+     "mit dem Bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lange ist er geblieben?",
+    "options": [
+     "zwei Wochen",
+     "drei Wochen",
+     "einen Monat"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Was ist in Hue passiert?",
+    "options": [
+     "Der Koffer war verloren.",
+     "Er war krank.",
+     "Das Hotel war voll."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Đánh giá khách sạn trên mạng",
+  "text": "Wir haben im August vier Nächte im Hotel Sonne übernachtet. Wir haben ein Doppelzimmer mit Meerblick gebucht. Das Zimmer war sauber und der Strand war nur fünf Minuten entfernt. Leider ist am zweiten Abend das Licht im Bad kaputt gegangen. Der Service war aber schnell und freundlich. Wir sind gern geblieben!",
+  "vi": "Tháng tám chúng tôi ở khách sạn Sonne bốn đêm. Chúng tôi đặt phòng đôi nhìn ra biển. Phòng sạch và bãi biển chỉ cách năm phút. Tiếc là tối thứ hai đèn trong phòng tắm bị hỏng. Nhưng nhân viên phục vụ nhanh và thân thiện. Chúng tôi rất vui khi ở đây!",
+  "questions": [
+   {
+    "q_vi": "Wie viele Nächte waren sie im Hotel?",
+    "options": [
+     "zwei",
+     "vier",
+     "fünf"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Was ist kaputt gegangen?",
+    "options": [
+     "das Licht im Bad",
+     "der Fernseher",
+     "die Tür"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie war der Service?",
+    "options": [
+     "schnell und freundlich",
+     "langsam",
+     "unfreundlich"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Wir sind nach Hue gefahren.",
+    "vi": "Chúng tôi đã đi Huế."
+   },
+   {
+    "text": "Ich bin zwei Wochen geblieben.",
+    "vi": "Tôi đã ở lại hai tuần."
+   },
+   {
+    "text": "Was ist passiert?",
+    "vi": "Chuyện gì đã xảy ra?"
+   },
+   {
+    "text": "Wir haben ein Doppelzimmer gebucht.",
+    "vi": "Chúng tôi đã đặt một phòng đôi."
+   },
+   {
+    "text": "Gute Reise!",
+    "vi": "Chúc thượng lộ bình an!"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Wir sind nach Hue gefahren.",
+    "vi": "Chúng tôi đã đi Huế."
+   },
+   {
+    "answer": "Ich bin zwei Wochen geblieben.",
+    "vi": "Tôi đã ở lại hai tuần."
+   },
+   {
+    "answer": "Was ist passiert?",
+    "vi": "Chuyện gì đã xảy ra?"
+   },
+   {
+    "answer": "Wir haben im Hotel übernachtet.",
+    "vi": "Chúng tôi đã nghỉ đêm ở khách sạn."
+   },
+   {
+    "answer": "Bist du schon in Sapa gewandert?",
+    "vi": "Bạn đã đi bộ đường dài ở Sa Pa chưa?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wir ___ nach Berlin geflogen.",
+    "vi": "Chúng tôi đã bay đến Berlin.",
+    "options": [
+     "sind",
+     "haben"
+    ],
+    "answer": "sind",
+    "hint_vi": "di chuyển → sein"
+   },
+   {
+    "text": "Ich ___ ein Zimmer gebucht.",
+    "vi": "Tôi đã đặt một phòng.",
+    "options": [
+     "habe",
+     "bin"
+    ],
+    "answer": "habe",
+    "hint_vi": "có tân ngữ → haben"
+   },
+   {
+    "text": "Er ist drei Tage ___.",
+    "vi": "Anh ấy đã ở lại ba ngày. (bleiben)",
+    "answer": "geblieben",
+    "hint_vi": "bleiben → geblieben"
+   },
+   {
+    "text": "Was ___ passiert?",
+    "vi": "Chuyện gì đã xảy ra?",
+    "options": [
+     "ist",
+     "hat"
+    ],
+    "answer": "ist",
+    "hint_vi": "passieren → sein"
+   },
+   {
+    "text": "Wir sind an den Strand ___.",
+    "vi": "Chúng tôi đã ra bãi biển. (gehen)",
+    "answer": "gegangen",
+    "hint_vi": "gehen → gegangen"
+   },
+   {
+    "text": "Ihr ___ nach Vietnam gereist.",
+    "vi": "Các bạn đã đi du lịch Việt Nam.",
+    "options": [
+     "seid",
+     "sind",
+     "habt"
+    ],
+    "answer": "seid",
+    "hint_vi": "ihr seid"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Wir sind nach Hanoi geflogen.",
+    "vi": "Chúng tôi đã bay đến Hà Nội."
+   },
+   {
+    "text": "Was ist passiert?",
+    "vi": "Chuyện gì đã xảy ra?"
+   },
+   {
+    "text": "Mein Koffer ist zu schwer.",
+    "vi": "Va li của tôi nặng quá."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách bị mất hành lý",
+   "scene_vi": "Ở sân bay, ông Fischer báo không thấy va li (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Fischer",
+     "text": "Mein Koffer ist nicht da!",
+     "vi": "Va li của tôi không có ở đây!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Oh nein! Was ist passiert?",
+       "ok": true,
+       "why_vi": "passieren → ist passiert."
+      },
+      {
+       "text": "Oh nein! Was hat passiert?",
+       "ok": false,
+       "why_vi": "passieren dùng sein."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Ich bin über Bangkok geflogen. Vielleicht ist er noch dort.",
+     "vi": "Tôi bay quá cảnh Bangkok. Có lẽ nó vẫn ở đó."
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir gehen jetzt zum Schalter. Haben Sie Ihren Gepäckschein?",
+       "ok": true,
+       "why_vi": "Hướng dẫn cụ thể, hỏi thẻ hành lý."
+      },
+      {
+       "text": "Wir sind jetzt zum Schalter gegeht.",
+       "ok": false,
+       "why_vi": "gehen → gegangen; và nên nói ở hiện tại: Wir gehen jetzt…"
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Ja, hier. Danke für Ihre Hilfe!",
+     "vi": "Có, đây. Cảm ơn cô đã giúp!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Gern. Ihr Koffer kommt bestimmt morgen ins Hotel.",
+       "ok": true,
+       "why_vi": "Trấn an khách, nói ở hiện tại cho tương lai gần."
+      },
+      {
+       "text": "Gern. Ihr Gepäcke kommt morgen.",
+       "ok": false,
+       "why_vi": "Gepäck không có số nhiều."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "nach",
+     "Hue",
+     "gefahren."
+    ],
+    "wrong": 1,
+    "fix": "bin",
+    "why_vi": "Di chuyển → sein."
+   },
+   {
+    "words": [
+     "Wir",
+     "haben",
+     "drei",
+     "Tage",
+     "geblieben."
+    ],
+    "wrong": 1,
+    "fix": "sind",
+    "why_vi": "bleiben → sein."
+   },
+   {
+    "words": [
+     "Was",
+     "hat",
+     "passiert?"
+    ],
+    "wrong": 1,
+    "fix": "ist",
+    "why_vi": "passieren → sein."
+   },
+   {
+    "words": [
+     "Er",
+     "ist",
+     "in",
+     "Sapa",
+     "gewandern."
+    ],
+    "wrong": 4,
+    "fix": "gewandert.",
+    "why_vi": "wandern → gewandert."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wir ___ nach Paris geflogen.",
+    "options": [
+     "haben",
+     "sind",
+     "hat"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich ___ einen Koffer gekauft.",
+    "options": [
+     "habe",
+     "bin",
+     "ist"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er ist lange ___.",
+    "options": [
+     "gebleibt",
+     "geblieben",
+     "bleibt"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Was ___ passiert?",
+    "options": [
+     "hat",
+     "ist",
+     "sind"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Du ___ früh aufgestanden.",
+    "options": [
+     "bist",
+     "hast",
+     "ist"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Gepäck\" nghĩa là gì?",
+    "options": [
+     "hành lý",
+     "hộ chiếu",
+     "vé"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"übernachten\" nghĩa là gì?",
+    "options": [
+     "nghỉ đêm",
+     "đặt phòng",
+     "ở lại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"fliegen\"",
+    "answer": [
+     "geflogen"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bãi biển\"",
+    "answer": [
+     "der Strand"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wir sind mit dem Zug nach Hue gefahren.",
+    "q_vi": "Wie sind sie gefahren?",
+    "options": [
+     "mit dem Zug",
+     "mit dem Auto",
+     "mit dem Flugzeug"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Mein Koffer ist verloren gegangen.",
+    "q_vi": "Chuyện gì xảy ra?",
+    "options": [
+     "va li bị thất lạc",
+     "va li bị hỏng",
+     "va li quá nặng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Wir haben ein Doppelzimmer mit Meerblick gebucht.",
+    "q_vi": "Was haben sie gebucht?",
+    "options": [
+     "ein Doppelzimmer",
+     "ein Einzelzimmer",
+     "eine Wohnung"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

@@ -1,5 +1,5 @@
 // Màn hình một unit: mục tiêu → từ vựng → ngữ pháp → nghe → đọc → nói → luyện tập → kiểm tra.
-import { h, clear, fill, add } from '../ui/dom.js';
+import { h, clear, fill, add, shuffleChoices } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { store, courseData, findUnit, commit, startTimer } from '../store.js';
 import { LANGS } from '../lang/index.js';
@@ -75,7 +75,7 @@ export async function unitScreen(view, { args, onCleanup }) {
           conj: 'liên từ', interj: 'thán từ', modal: 'động từ khuyết thiếu', particle: 'tiểu từ', phrase: 'cụm từ', pron: 'đại từ' };
         if (!(course === 'de' && v.pos === 'noun')) meta.push(POS_VI[v.pos] || v.pos);
         if (course === 'de' && v.pos === 'noun') meta.push(v.no_plural ? 'không có số nhiều' : `số nhiều: ${v.plural}`);
-        if (course === 'de' && v.pos === 'verb') meta.push(`er/sie ${v.praesens_3sg}`, `Perfekt: ${v.perfekt}`, ...(v.separable ? ['động từ tách'] : []));
+        if (course === 'de' && v.pos === 'verb') meta.push(`er/sie ${v.praesens_3sg}`, `Perfekt: ${v.perfekt}`, ...(v.separable ? ['động từ tách'] : []), ...(v.reflexive ? ['phản thân'] : []));
         if (course === 'en' && v.pos === 'noun') {
           if (v.plural) meta.push(`số nhiều: ${v.plural}${v.irregular ? ' (bất quy tắc)' : ''}`);
           if (v.no_plural) meta.push('không đếm được');
@@ -172,7 +172,7 @@ export async function unitScreen(view, { args, onCleanup }) {
     }
     add(card, showText);
     const qs = h('div', { class: 'card' }, h('h3', {}, 'Câu hỏi'));
-    part.questions.forEach((q, qi) => {
+    part.questions.map((q0) => shuffleChoices(q0)).forEach((q, qi) => {
       const fb = h('div');
       const opts = h('div', { class: 'choices' });
       q.options.forEach((o, oi) => add(opts, h('button', { class: 'choice', lang: course, onclick: (e) => {

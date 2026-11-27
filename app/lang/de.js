@@ -65,14 +65,16 @@ export const de = {
   ],
   comfort: [['Kein Problem!', 'Không sao đâu!'], ['Noch einmal!', 'Thử lại lần nữa nào!']],
   // Hiển thị từ: danh từ kèm mạo từ
+  // Danh từ kèm mạo từ; động từ phản thân kèm sich
   display(item) {
-    return item.pos === 'noun' ? `${item.article} ${item.lemma}` : item.lemma;
+    if (item.pos === 'noun') return `${item.article} ${item.lemma}`;
+    return item.reflexive ? `sich ${item.lemma}` : item.lemma;
   },
   // Đáp án khi người học tự gõ (chiều Việt → Đức)
   recallAnswer(item) {
-    return item.pos === 'noun' ? `${item.article} ${item.lemma}` : item.lemma;
+    return de.display(item);
   },
   speakText(item) {
-    return item.pos === 'noun' ? `${item.article} ${item.lemma}` : item.lemma;
+    return de.display(item);
   },
 };

@@ -1,0 +1,968 @@
+{
+ "id": "en-a2-u03",
+ "course": "en",
+ "level": "A2",
+ "order": 3,
+ "title": "Predictions & offers",
+ "title_vi": "Dự đoán, đề nghị",
+ "can_do_vi": [
+  "Tôi có thể nói dự báo thời tiết và đoán chuyện tương lai.",
+  "Tôi phân biệt will (quyết định ngay, đề nghị, hứa, đoán) và going to (dự định, dấu hiệu rõ).",
+  "Tôi đề nghị giúp khách: I'll carry your bag."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u03-v01",
+   "lemma": "weather",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "thời tiết",
+   "examples": [
+    {
+     "en": "The weather will be nice tomorrow.",
+     "vi": "Mai thời tiết sẽ đẹp."
+    }
+   ],
+   "tip_vi": "weather không đếm được: không nói a weather.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɛðɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v02",
+   "lemma": "sunny",
+   "pos": "adj",
+   "meaning_vi": "nắng",
+   "examples": [
+    {
+     "en": "It will be sunny in the afternoon.",
+     "vi": "Buổi chiều trời sẽ nắng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌni/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v03",
+   "lemma": "cloudy",
+   "pos": "adj",
+   "meaning_vi": "nhiều mây",
+   "examples": [
+    {
+     "en": "It's cloudy this morning.",
+     "vi": "Sáng nay trời nhiều mây."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈklaʊdiː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v04",
+   "lemma": "windy",
+   "pos": "adj",
+   "meaning_vi": "nhiều gió",
+   "examples": [
+    {
+     "en": "It's too windy for a boat trip.",
+     "vi": "Gió quá to để đi thuyền."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɪndi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v05",
+   "lemma": "storm",
+   "pos": "noun",
+   "article": "a",
+   "plural": "storms",
+   "plural_sound": "z",
+   "meaning_vi": "cơn bão",
+   "examples": [
+    {
+     "en": "There will be a storm tonight.",
+     "vi": "Tối nay sẽ có bão."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/storm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v06",
+   "lemma": "temperature",
+   "pos": "noun",
+   "article": "a",
+   "plural": "temperatures",
+   "plural_sound": "z",
+   "meaning_vi": "nhiệt độ",
+   "examples": [
+    {
+     "en": "The temperature will be about thirty degrees.",
+     "vi": "Nhiệt độ sẽ khoảng ba mươi độ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtɛmpərətʃə(r)/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v07",
+   "lemma": "forecast",
+   "pos": "noun",
+   "article": "a",
+   "plural": "forecasts",
+   "plural_sound": "s",
+   "meaning_vi": "dự báo",
+   "collocations": [
+    "weather forecast"
+   ],
+   "examples": [
+    {
+     "en": "The forecast says it will rain.",
+     "vi": "Dự báo nói trời sẽ mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfɔrkæst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v08",
+   "lemma": "degree",
+   "pos": "noun",
+   "article": "a",
+   "plural": "degrees",
+   "plural_sound": "z",
+   "meaning_vi": "độ",
+   "examples": [
+    {
+     "en": "It's thirty-five degrees today!",
+     "vi": "Hôm nay ba mươi lăm độ!"
+    }
+   ],
+   "tip_vi": "Người Mỹ dùng độ F: 95°F ≈ 35°C. Khi nói với khách Mỹ có thể nói cả hai.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dɪˈɡriː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v09",
+   "lemma": "open",
+   "pos": "verb",
+   "s3": "opens",
+   "past": "opened",
+   "meaning_vi": "mở",
+   "examples": [
+    {
+     "en": "I'll open the window for you.",
+     "vi": "Để tôi mở cửa sổ cho anh/chị."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈoʊpən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v10",
+   "lemma": "close",
+   "pos": "verb",
+   "s3": "closes",
+   "past": "closed",
+   "meaning_vi": "đóng",
+   "examples": [
+    {
+     "en": "The museum closes at five.",
+     "vi": "Bảo tàng đóng cửa lúc năm giờ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkloʊz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v11",
+   "lemma": "lend",
+   "pos": "verb",
+   "s3": "lends",
+   "past": "lent",
+   "irregular": true,
+   "meaning_vi": "cho mượn",
+   "examples": [
+    {
+     "en": "I'll lend you my umbrella.",
+     "vi": "Tôi cho bạn mượn ô của tôi."
+    }
+   ],
+   "tip_vi": "lend = cho mượn; borrow = mượn (của ai).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v12",
+   "lemma": "promise",
+   "pos": "verb",
+   "s3": "promises",
+   "past": "promised",
+   "meaning_vi": "hứa",
+   "examples": [
+    {
+     "en": "I promise I'll call you.",
+     "vi": "Tôi hứa sẽ gọi cho bạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈprɑmɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v13",
+   "lemma": "hope",
+   "pos": "verb",
+   "s3": "hopes",
+   "past": "hoped",
+   "meaning_vi": "hy vọng",
+   "examples": [
+    {
+     "en": "I hope it won't rain.",
+     "vi": "Tôi hy vọng trời sẽ không mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/hoʊp/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v14",
+   "lemma": "probably",
+   "pos": "adv",
+   "meaning_vi": "có lẽ",
+   "examples": [
+    {
+     "en": "It will probably rain later.",
+     "vi": "Lát nữa có lẽ trời sẽ mưa."
+    }
+   ],
+   "tip_vi": "Vị trí: will probably (khẳng định), probably won't (phủ định).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈprɑbəbli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v15",
+   "lemma": "maybe",
+   "pos": "adv",
+   "meaning_vi": "có thể, có lẽ",
+   "examples": [
+    {
+     "en": "Maybe we'll go to the beach.",
+     "vi": "Có thể chúng ta sẽ đi biển."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmeɪbi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u03-v16",
+   "lemma": "sure",
+   "pos": "adj",
+   "meaning_vi": "chắc chắn",
+   "examples": [
+    {
+     "en": "I'm sure you'll love Hue.",
+     "vi": "Tôi chắc anh/chị sẽ thích Huế."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃʊr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-will-going-to",
+  "title_vi": "will và going to",
+  "explain_vi": [
+   "will + nguyên mẫu, mọi ngôi như nhau. Viết tắt: I'll, she'll. Phủ định: won't (= will not).",
+   "Dùng will khi quyết định NGAY lúc nói: The phone's ringing. — I'll answer it.",
+   "Dùng will để đề nghị, hứa: I'll carry your bag. I promise I'll be on time. Hỏi đề nghị: Shall I open the window? (lịch sự, hơi trang trọng).",
+   "Dùng will để đoán dựa trên ý kiến: I think it will be sunny. I'm sure you'll love it. Maybe we'll…",
+   "Dùng going to cho dự định đã quyết TRƯỚC và khi có dấu hiệu rõ: We're going to visit Hue (đã lên kế hoạch). Look at the clouds! It's going to rain.",
+   "Câu dự báo thời tiết dùng cả hai; will thường gặp trong bản tin: Tomorrow will be cloudy."
+  ],
+  "table": {
+   "head": [
+    "tình huống",
+    "dùng",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "quyết định ngay",
+     "will",
+     "I'll take the blue one."
+    ],
+    [
+     "đề nghị, hứa",
+     "will",
+     "I'll help you. I won't be late."
+    ],
+    [
+     "đoán theo ý kiến",
+     "will",
+     "I think it will rain."
+    ],
+    [
+     "dự định có trước",
+     "going to",
+     "I'm going to study tonight."
+    ],
+    [
+     "dấu hiệu rõ",
+     "going to",
+     "Look out! You're going to fall!"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ có một chữ \"sẽ\" cho mọi trường hợp. Tiếng Anh tách hai: will (vừa quyết, đề nghị, đoán) và going to (đã định trước, thấy rõ). Người Việt hay nói \"I will go to Hue next week\" cho việc đã đặt vé; tự nhiên hơn là \"I'm going to go to Hue\". Đề nghị giúp khách thì luôn dùng I'll: I'll carry it for you.",
+  "correct": [
+   "I'll carry your bag.",
+   "I think it will be sunny tomorrow.",
+   "We're going to visit Hue next week.",
+   "Look at those clouds! It's going to rain."
+  ],
+  "wrong": [
+   {
+    "text": "I will to help you.",
+    "fix": "I'll help you.",
+    "why_vi": "Sau will không có to."
+   },
+   {
+    "text": "It wills rain.",
+    "fix": "It will rain.",
+    "why_vi": "will không thêm -s."
+   },
+   {
+    "text": "The bag is heavy. — I'm going to carry it.",
+    "fix": "The bag is heavy. — I'll carry it.",
+    "why_vi": "Đề nghị quyết ngay lúc nói → I'll."
+   },
+   {
+    "text": "I don't will be late.",
+    "fix": "I won't be late.",
+    "why_vi": "Phủ định của will là won't."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Bản tin thời tiết và đổi lịch",
+  "lines": [
+   {
+    "speaker": "Radio",
+    "text": "Here is the weather forecast for Ha Long Bay. Tomorrow morning will be cloudy and windy.",
+    "vi": "Sau đây là dự báo thời tiết vịnh Hạ Long. Sáng mai trời nhiều mây và gió."
+   },
+   {
+    "speaker": "Radio",
+    "text": "There will probably be a storm in the afternoon. The temperature will be about twenty-four degrees.",
+    "vi": "Buổi chiều có thể có bão. Nhiệt độ khoảng hai mươi bốn độ."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Oh no. Are we going to take the boat tomorrow?",
+    "vi": "Ôi không. Mai mình có đi thuyền không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "I don't think so. I'll call the boat company tonight and ask.",
+    "vi": "Chắc là không. Tối nay tôi sẽ gọi cho công ty tàu để hỏi."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Maybe we'll go on Thursday. I promise I'll tell you soon.",
+    "vi": "Có thể mình sẽ đi vào thứ năm. Tôi hứa sẽ báo sớm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What will the weather be like tomorrow morning?",
+    "options": [
+     "cloudy and windy",
+     "sunny and hot",
+     "rainy and cold"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What will the guide do tonight?",
+    "options": [
+     "call the boat company",
+     "take the boat",
+     "watch the forecast"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "When will they maybe take the boat?",
+    "options": [
+     "on Thursday",
+     "tomorrow afternoon",
+     "next week"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Lời khuyên cho khách đến Hà Nội mùa đông",
+  "text": "Many visitors think Vietnam is always hot. In Hanoi, that is not true! From December to February the temperature is often only twelve to fifteen degrees, and it is usually cloudy. If you come in winter, you will need a warm jacket. Don't worry: you will probably see more blue sky in the south. I'm sure you will enjoy the food in any season. Hot pho on a cold morning is the best!",
+  "vi": "Nhiều khách nghĩ Việt Nam lúc nào cũng nóng. Ở Hà Nội thì không đúng! Từ tháng Mười hai đến tháng Hai nhiệt độ thường chỉ mười hai đến mười lăm độ và hay nhiều mây. Nếu đến vào mùa đông bạn sẽ cần áo khoác ấm. Đừng lo: có lẽ bạn sẽ thấy trời xanh nhiều hơn ở miền Nam. Tôi chắc bạn sẽ thích đồ ăn ở bất kỳ mùa nào. Phở nóng vào một buổi sáng lạnh là tuyệt nhất!",
+  "questions": [
+   {
+    "q_vi": "What is the temperature in Hanoi in winter?",
+    "options": [
+     "twelve to fifteen degrees",
+     "about thirty degrees",
+     "below zero"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What will visitors need in winter?",
+    "options": [
+     "a warm jacket",
+     "sunscreen",
+     "an umbrella"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where will you probably see more blue sky?",
+    "options": [
+     "in the south",
+     "in Hanoi",
+     "in the mountains"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I'll carry your bag for you.",
+    "vi": "Để tôi xách túi giúp anh/chị."
+   },
+   {
+    "text": "I think it will be sunny tomorrow.",
+    "vi": "Tôi nghĩ mai trời sẽ nắng."
+   },
+   {
+    "text": "Don't worry. I'll call the hotel.",
+    "vi": "Đừng lo. Tôi sẽ gọi cho khách sạn."
+   },
+   {
+    "text": "I promise I won't be late.",
+    "vi": "Tôi hứa sẽ không đến muộn."
+   },
+   {
+    "text": "Look at those clouds. It's going to rain.",
+    "vi": "Nhìn đám mây kìa. Sắp mưa rồi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I'll carry your bag.",
+    "vi": "Để tôi xách túi cho."
+   },
+   {
+    "answer": "I think it will be sunny.",
+    "vi": "Tôi nghĩ trời sẽ nắng."
+   },
+   {
+    "answer": "I promise I won't be late.",
+    "vi": "Tôi hứa sẽ không đến muộn."
+   },
+   {
+    "answer": "It will probably rain later.",
+    "vi": "Lát nữa có lẽ trời mưa."
+   },
+   {
+    "answer": "I'll lend you my umbrella.",
+    "vi": "Tôi cho bạn mượn ô."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Your bag looks heavy. I ___ carry it.",
+    "vi": "Túi trông nặng. Để tôi xách.",
+    "options": [
+     "'ll",
+     "'m going to",
+     "will to"
+    ],
+    "answer": "'ll",
+    "hint_vi": "đề nghị ngay → will"
+   },
+   {
+    "text": "We ___ visit Hue next week. We booked the hotel.",
+    "vi": "Tuần sau chúng tôi đi Huế. Đã đặt khách sạn rồi.",
+    "options": [
+     "are going to",
+     "will to",
+     "going"
+    ],
+    "answer": "are going to",
+    "hint_vi": "đã lên kế hoạch → going to"
+   },
+   {
+    "text": "I ___ be late. I promise.",
+    "vi": "Tôi sẽ không muộn. Tôi hứa.",
+    "options": [
+     "won't",
+     "don't",
+     "willn't"
+    ],
+    "answer": "won't",
+    "hint_vi": "will not → won't"
+   },
+   {
+    "text": "It will ___ rain later.",
+    "vi": "Lát nữa có lẽ mưa.",
+    "options": [
+     "probably",
+     "maybe"
+    ],
+    "answer": "probably",
+    "hint_vi": "will probably"
+   },
+   {
+    "text": "I'll ___ you my umbrella.",
+    "vi": "Tôi cho bạn mượn ô.",
+    "options": [
+     "lend",
+     "borrow",
+     "lent"
+    ],
+    "answer": "lend",
+    "hint_vi": "cho mượn → lend"
+   },
+   {
+    "text": "Look out! You ___ fall!",
+    "vi": "Cẩn thận! Bạn sắp ngã!",
+    "options": [
+     "'re going to",
+     "will to",
+     "going"
+    ],
+    "answer": "'re going to",
+    "hint_vi": "dấu hiệu rõ → going to"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I'll help you.",
+    "vi": "Tôi sẽ giúp bạn."
+   },
+   {
+    "text": "It will be sunny.",
+    "vi": "Trời sẽ nắng."
+   },
+   {
+    "text": "I won't be late.",
+    "vi": "Tôi sẽ không muộn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách khi trời đổi",
+   "scene_vi": "Đang đi bộ ở phố cổ, trời bắt đầu tối mây. Bà Taylor lo lắng.",
+   "turns": [
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Look at the sky! It's so dark.",
+     "vi": "Nhìn trời kìa! Tối quá."
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, it's going to rain. Let's go into that cafe.",
+       "ok": true,
+       "why_vi": "Dấu hiệu rõ → going to."
+      },
+      {
+       "text": "Yes, it rains soon.",
+       "ok": false,
+       "why_vi": "Nói tương lai cần will/going to."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Oh no, I didn't bring my umbrella.",
+     "vi": "Ôi không, tôi không mang ô."
+    },
+    {
+     "choose": [
+      {
+       "text": "Don't worry. I'll lend you mine.",
+       "ok": true,
+       "why_vi": "Đề nghị ngay → I'll; lend = cho mượn."
+      },
+      {
+       "text": "Don't worry. I'll borrow you mine.",
+       "ok": false,
+       "why_vi": "Cho mượn là lend, không phải borrow."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Thank you! Do you think it will stop soon?",
+     "vi": "Cảm ơn! Cô nghĩ trời có sớm tạnh không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I think it will stop in about thirty minutes.",
+       "ok": true,
+       "why_vi": "Đoán theo ý kiến → will."
+      },
+      {
+       "text": "I think it will stops in thirty minutes.",
+       "ok": false,
+       "why_vi": "Sau will: nguyên mẫu stop."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "will",
+     "to",
+     "help",
+     "you."
+    ],
+    "wrong": 2,
+    "fix": "–",
+    "why_vi": "Sau will không có to: bỏ to (gõ –)."
+   },
+   {
+    "words": [
+     "It",
+     "wills",
+     "rain."
+    ],
+    "wrong": 1,
+    "fix": "will",
+    "why_vi": "will không thêm -s."
+   },
+   {
+    "words": [
+     "I",
+     "think",
+     "it",
+     "will",
+     "is",
+     "sunny."
+    ],
+    "wrong": 4,
+    "fix": "be",
+    "why_vi": "will + be."
+   },
+   {
+    "words": [
+     "I'll",
+     "borrow",
+     "you",
+     "my",
+     "umbrella."
+    ],
+    "wrong": 1,
+    "fix": "lend",
+    "why_vi": "cho mượn → lend."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "storm",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "hour",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "forecast",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "umbrella",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "uniform temperature",
+    "answer": "a",
+    "why_vi": "uniform đọc /j/"
+   },
+   {
+    "word": "awful storm",
+    "answer": "an",
+    "why_vi": "/ɔ/ là nguyên âm"
+   },
+   {
+    "word": "windy day",
+    "answer": "a",
+    "why_vi": "/w/ là phụ âm"
+   },
+   {
+    "word": "eighty-degree day",
+    "answer": "an",
+    "why_vi": "eighty đọc /eɪ/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The phone is ringing. — I ___ answer it.",
+    "options": [
+     "'ll",
+     "'m going to",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We bought tickets. We ___ see the show.",
+    "options": [
+     "are going to",
+     "will to",
+     "going"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Phủ định của \"will\":",
+    "options": [
+     "won't",
+     "willn't",
+     "don't will"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I think it ___ sunny tomorrow.",
+    "options": [
+     "will be",
+     "will",
+     "is going be"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Đề nghị giúp khách xách túi:",
+    "options": [
+     "I'll carry it.",
+     "I carry it.",
+     "I'm carrying it tomorrow."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"forecast\" nghĩa là gì?",
+    "options": [
+     "dự báo",
+     "nhiệt độ",
+     "cơn bão"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"lend\" nghĩa là gì?",
+    "options": [
+     "cho mượn",
+     "mượn",
+     "hứa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"thời tiết\"",
+    "answer": [
+     "weather",
+     "the weather"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"nhiều mây\"",
+    "answer": [
+     "cloudy"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "There will probably be a storm in the afternoon.",
+    "q_vi": "Buổi chiều có thể có gì?",
+    "options": [
+     "bão",
+     "nắng",
+     "tuyết"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I'll call the boat company tonight.",
+    "q_vi": "Tối nay hướng dẫn viên sẽ làm gì?",
+    "options": [
+     "gọi công ty tàu",
+     "đi thuyền",
+     "xem dự báo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "If you come in winter, you will need a warm jacket.",
+    "q_vi": "What will you need in winter?",
+    "options": [
+     "a warm jacket",
+     "a hat"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

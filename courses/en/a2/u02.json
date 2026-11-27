@@ -1,0 +1,977 @@
+{
+ "id": "en-a2-u02",
+ "course": "en",
+ "level": "A2",
+ "order": 2,
+ "title": "Plans",
+ "title_vi": "Kế hoạch",
+ "can_do_vi": [
+  "Tôi có thể nói về kế hoạch và dự định của mình.",
+  "Tôi dùng be going to + động từ cho dự định đã quyết.",
+  "Tôi giới thiệu lịch trình tour cho khách."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u02-v01",
+   "lemma": "plan",
+   "pos": "noun",
+   "article": "a",
+   "plural": "plans",
+   "plural_sound": "z",
+   "meaning_vi": "kế hoạch",
+   "examples": [
+    {
+     "en": "What are your plans for tomorrow?",
+     "vi": "Kế hoạch ngày mai của bạn là gì?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/plæn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v02",
+   "lemma": "tour",
+   "pos": "noun",
+   "article": "a",
+   "plural": "tours",
+   "plural_sound": "z",
+   "meaning_vi": "chuyến tham quan, tour",
+   "collocations": [
+    "city tour",
+    "food tour",
+    "tour guide"
+   ],
+   "examples": [
+    {
+     "en": "We're going to take a city tour.",
+     "vi": "Chúng ta sẽ đi một tour thành phố."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tʊr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v03",
+   "lemma": "guest",
+   "pos": "noun",
+   "article": "a",
+   "plural": "guests",
+   "plural_sound": "s",
+   "meaning_vi": "khách",
+   "examples": [
+    {
+     "en": "The guests are going to arrive at noon.",
+     "vi": "Khách sẽ đến lúc trưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɡɛst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v04",
+   "lemma": "group",
+   "pos": "noun",
+   "article": "a",
+   "plural": "groups",
+   "plural_sound": "z",
+   "meaning_vi": "nhóm, đoàn",
+   "examples": [
+    {
+     "en": "Our group has twelve people.",
+     "vi": "Đoàn chúng ta có mười hai người."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɡrup/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v05",
+   "lemma": "festival",
+   "pos": "noun",
+   "article": "a",
+   "plural": "festivals",
+   "plural_sound": "z",
+   "meaning_vi": "lễ hội",
+   "examples": [
+    {
+     "en": "We're going to see the lantern festival.",
+     "vi": "Chúng ta sẽ đi xem lễ hội đèn lồng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfɛstəvəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v06",
+   "lemma": "wedding",
+   "pos": "noun",
+   "article": "a",
+   "plural": "weddings",
+   "plural_sound": "z",
+   "meaning_vi": "đám cưới",
+   "examples": [
+    {
+     "en": "My cousin is going to have a big wedding.",
+     "vi": "Em họ tôi sắp tổ chức đám cưới lớn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɛdɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v07",
+   "lemma": "book",
+   "pos": "verb",
+   "s3": "books",
+   "past": "booked",
+   "meaning_vi": "đặt (chỗ, vé)",
+   "examples": [
+    {
+     "en": "I'm going to book a table for six.",
+     "vi": "Tôi sẽ đặt một bàn sáu người."
+    }
+   ],
+   "tip_vi": "book là danh từ (quyển sách) và cũng là động từ (đặt chỗ).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bʊk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v08",
+   "lemma": "save",
+   "pos": "verb",
+   "s3": "saves",
+   "past": "saved",
+   "meaning_vi": "tiết kiệm; cứu; lưu",
+   "examples": [
+    {
+     "en": "She's going to save money for a trip.",
+     "vi": "Cô ấy định tiết kiệm tiền để đi du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/seɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v09",
+   "lemma": "rent",
+   "pos": "verb",
+   "s3": "rents",
+   "past": "rented",
+   "meaning_vi": "thuê",
+   "examples": [
+    {
+     "en": "We're going to rent bikes in Hoi An.",
+     "vi": "Chúng ta sẽ thuê xe đạp ở Hội An."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈrɛnt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v10",
+   "lemma": "spend",
+   "pos": "verb",
+   "s3": "spends",
+   "past": "spent",
+   "irregular": true,
+   "meaning_vi": "tiêu (tiền); dành (thời gian)",
+   "collocations": [
+    "spend time",
+    "spend money"
+   ],
+   "examples": [
+    {
+     "en": "We're going to spend two nights in Sa Pa.",
+     "vi": "Chúng ta sẽ ở Sa Pa hai đêm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/spɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v11",
+   "lemma": "move",
+   "pos": "verb",
+   "s3": "moves",
+   "past": "moved",
+   "meaning_vi": "chuyển (nhà), di chuyển",
+   "examples": [
+    {
+     "en": "They're going to move to Da Nang.",
+     "vi": "Họ sắp chuyển vào Đà Nẵng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/muːv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v12",
+   "lemma": "prepare",
+   "pos": "verb",
+   "s3": "prepares",
+   "past": "prepared",
+   "meaning_vi": "chuẩn bị",
+   "examples": [
+    {
+     "en": "I'm going to prepare the tickets tonight.",
+     "vi": "Tối nay tôi sẽ chuẩn bị vé."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/prɪˈpɛ(ə)r/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v13",
+   "lemma": "pack",
+   "pos": "verb",
+   "s3": "packs",
+   "past": "packed",
+   "meaning_vi": "xếp đồ (vào va li)",
+   "examples": [
+    {
+     "en": "Don't forget to pack your sunscreen.",
+     "vi": "Đừng quên cho kem chống nắng vào va li."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/pæk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v14",
+   "lemma": "soon",
+   "pos": "adv",
+   "meaning_vi": "sớm, sắp",
+   "examples": [
+    {
+     "en": "The bus is going to leave soon.",
+     "vi": "Xe buýt sắp chạy."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sun/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v15",
+   "lemma": "tonight",
+   "pos": "adv",
+   "meaning_vi": "tối nay",
+   "examples": [
+    {
+     "en": "What are you going to do tonight?",
+     "vi": "Tối nay bạn định làm gì?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/təˈnaɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u02-v16",
+   "lemma": "together",
+   "pos": "adv",
+   "meaning_vi": "cùng nhau",
+   "examples": [
+    {
+     "en": "We're going to have dinner together.",
+     "vi": "Chúng ta sẽ ăn tối cùng nhau."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/təˈɡɛðɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-going-to",
+  "title_vi": "be going to + động từ (dự định)",
+  "explain_vi": [
+   "be going to + nguyên mẫu nói về dự định đã quyết từ trước: I'm going to visit Hue next month.",
+   "be chia theo chủ ngữ: I am (I'm), he/she/it is ('s), you/we/they are ('re) going to…",
+   "Phủ định: I'm not going to…, She isn't going to… Câu hỏi: Are you going to…? What are you going to do?",
+   "Cũng dùng going to khi thấy dấu hiệu rõ ràng ở hiện tại: Look at those clouds! It's going to rain.",
+   "Khi nói nhanh, người Mỹ hay đọc going to thành \"gonna\". Nghe hiểu được, nhưng khi viết bài thi thì viết đầy đủ going to."
+  ],
+  "table": {
+   "head": [
+    "chủ ngữ",
+    "khẳng định",
+    "phủ định",
+    "câu hỏi"
+   ],
+   "rows": [
+    [
+     "I",
+     "I'm going to rest.",
+     "I'm not going to rest.",
+     "Am I going to…?"
+    ],
+    [
+     "he / she / it",
+     "She's going to rest.",
+     "She isn't going to rest.",
+     "Is she going to…?"
+    ],
+    [
+     "you / we / they",
+     "We're going to rest.",
+     "We aren't going to rest.",
+     "Are we going to…?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"sẽ\", \"định\", \"sắp\" và động từ không đổi. Tiếng Anh cần đủ ba phần: be + going to + nguyên mẫu. Lỗi hay gặp: thiếu be (\"I going to…\"), thiếu to (\"I'm going visit…\"), hoặc chia động từ sau to (\"going to visits\").",
+  "correct": [
+   "I'm going to visit Hue next month.",
+   "We're going to rent bikes.",
+   "Are you going to book a hotel?",
+   "She isn't going to come tonight."
+  ],
+  "wrong": [
+   {
+    "text": "I going to visit Hue.",
+    "fix": "I'm going to visit Hue.",
+    "why_vi": "Thiếu be: I'm."
+   },
+   {
+    "text": "We're going rent bikes.",
+    "fix": "We're going to rent bikes.",
+    "why_vi": "Thiếu to."
+   },
+   {
+    "text": "She's going to books a table.",
+    "fix": "She's going to book a table.",
+    "why_vi": "Sau to dùng nguyên mẫu."
+   },
+   {
+    "text": "Do you going to come?",
+    "fix": "Are you going to come?",
+    "why_vi": "Câu hỏi đảo be: Are you…?"
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Giới thiệu lịch trình ngày mai",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Good evening, everyone. Let me tell you our plans for tomorrow.",
+    "vi": "Chào buổi tối mọi người. Tôi xin giới thiệu kế hoạch ngày mai."
+   },
+   {
+    "speaker": "Guide",
+    "text": "We're going to leave the hotel at eight o'clock.",
+    "vi": "Chúng ta sẽ rời khách sạn lúc tám giờ."
+   },
+   {
+    "speaker": "Guide",
+    "text": "First, we're going to visit the Imperial City. Then we're going to have lunch together by the river.",
+    "vi": "Đầu tiên chúng ta sẽ thăm Đại Nội. Sau đó cùng ăn trưa bên sông."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Are we going to take a boat?",
+    "vi": "Chúng ta có đi thuyền không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Yes, in the afternoon. And in the evening you're going to have free time.",
+    "vi": "Có, vào buổi chiều. Và buổi tối mọi người sẽ có thời gian tự do."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When are they going to leave the hotel?",
+    "options": [
+     "at eight o'clock",
+     "at noon",
+     "in the evening"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where are they going to have lunch?",
+    "options": [
+     "by the river",
+     "at the hotel",
+     "in the Imperial City"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What are they going to do in the evening?",
+    "options": [
+     "have free time",
+     "take a boat",
+     "visit a museum"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Kế hoạch mùa hè của Nam",
+  "text": "Nam is a tourism student. This summer he isn't going to stay at home. He is going to work as a tour guide in Da Nang for two months. He is going to rent a small room near the beach and save money. In August his family is going to visit him. They are going to spend a week together in Hoi An. After that, Nam is going to go back to university.",
+  "vi": "Nam là sinh viên ngành du lịch. Hè này cậu sẽ không ở nhà. Cậu sẽ làm hướng dẫn viên ở Đà Nẵng trong hai tháng. Cậu sẽ thuê một phòng nhỏ gần biển và tiết kiệm tiền. Tháng Tám gia đình sẽ vào thăm cậu. Họ sẽ ở cùng nhau một tuần ở Hội An. Sau đó Nam sẽ quay lại trường.",
+  "questions": [
+   {
+    "q_vi": "What is Nam going to do this summer?",
+    "options": [
+     "work as a tour guide",
+     "stay at home",
+     "study English"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where is he going to live?",
+    "options": [
+     "near the beach",
+     "in Hoi An",
+     "with his family"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How long is his family going to stay in Hoi An?",
+    "options": [
+     "a week",
+     "two months",
+     "two days"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "What are you going to do tonight?",
+    "vi": "Tối nay bạn định làm gì?"
+   },
+   {
+    "text": "We're going to leave the hotel at eight.",
+    "vi": "Chúng ta sẽ rời khách sạn lúc tám giờ."
+   },
+   {
+    "text": "I'm going to book a table for six.",
+    "vi": "Tôi sẽ đặt bàn cho sáu người."
+   },
+   {
+    "text": "Are you going to rent a bike?",
+    "vi": "Bạn có định thuê xe đạp không?"
+   },
+   {
+    "text": "Look at the sky. It's going to rain.",
+    "vi": "Nhìn trời kìa. Sắp mưa rồi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I'm going to visit Hue next month.",
+    "vi": "Tháng sau tôi sẽ đi Huế."
+   },
+   {
+    "answer": "We're going to rent bikes.",
+    "vi": "Chúng ta sẽ thuê xe đạp."
+   },
+   {
+    "answer": "Are you going to book a hotel?",
+    "vi": "Bạn có định đặt khách sạn không?"
+   },
+   {
+    "answer": "She isn't going to come tonight.",
+    "vi": "Tối nay cô ấy sẽ không đến."
+   },
+   {
+    "answer": "It's going to rain soon.",
+    "vi": "Sắp mưa rồi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ going to visit my grandmother.",
+    "vi": "Tôi định đi thăm bà.",
+    "options": [
+     "am",
+     "is",
+     "are"
+    ],
+    "answer": "am",
+    "hint_vi": "I → am"
+   },
+   {
+    "text": "They ___ going to rent a car.",
+    "vi": "Họ định thuê ô tô.",
+    "options": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": "are",
+    "hint_vi": "they → are"
+   },
+   {
+    "text": "She's going ___ book a table.",
+    "vi": "Cô ấy sẽ đặt bàn.",
+    "options": [
+     "to",
+     "for",
+     "–"
+    ],
+    "answer": "to",
+    "hint_vi": "going to"
+   },
+   {
+    "text": "We're going to ___ two nights in Sa Pa.",
+    "vi": "Chúng ta sẽ ở Sa Pa hai đêm.",
+    "options": [
+     "spend",
+     "spends",
+     "spent"
+    ],
+    "answer": "spend",
+    "hint_vi": "sau to → nguyên mẫu"
+   },
+   {
+    "text": "___ you going to come with us?",
+    "vi": "Bạn có đi cùng chúng tôi không?",
+    "options": [
+     "Are",
+     "Do",
+     "Is"
+    ],
+    "answer": "Are",
+    "hint_vi": "câu hỏi: đảo be"
+   },
+   {
+    "text": "Look at those clouds! It's going to ___.",
+    "vi": "Nhìn mây kìa! Sắp mưa rồi.",
+    "options": [
+     "rain",
+     "rains",
+     "raining"
+    ],
+    "answer": "rain",
+    "hint_vi": "dấu hiệu hiện tại → going to + nguyên mẫu"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "We're going to leave at eight.",
+    "vi": "Chúng ta sẽ đi lúc tám giờ."
+   },
+   {
+    "text": "What are you going to do?",
+    "vi": "Bạn định làm gì?"
+   },
+   {
+    "text": "I'm going to pack tonight.",
+    "vi": "Tối nay tôi sẽ xếp đồ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về ngày cuối",
+   "scene_vi": "Ông Garcia hỏi mày về lịch trình ngày cuối của tour.",
+   "turns": [
+    {
+     "speaker": "Mr. Garcia",
+     "text": "What are we going to do on the last day?",
+     "vi": "Ngày cuối mình sẽ làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We're going to visit a cooking school in the morning.",
+       "ok": true,
+       "why_vi": "We're going to + nguyên mẫu."
+      },
+      {
+       "text": "We going to visit a cooking school.",
+       "ok": false,
+       "why_vi": "Thiếu be: We're."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Garcia",
+     "text": "Wonderful! And are we going to have time for shopping?",
+     "vi": "Tuyệt! Thế có thời gian mua sắm không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, you're going to have two free hours in the afternoon.",
+       "ok": true,
+       "why_vi": "you're going to have."
+      },
+      {
+       "text": "Yes, you're going to has two free hours.",
+       "ok": false,
+       "why_vi": "Sau to dùng nguyên mẫu: have."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Garcia",
+     "text": "Great. I'm going to buy coffee for my friends.",
+     "vi": "Hay quá. Tôi sẽ mua cà phê cho bạn bè."
+    },
+    {
+     "choose": [
+      {
+       "text": "Good idea! I can show you a nice shop.",
+       "ok": true,
+       "why_vi": "Phản hồi tự nhiên, gợi ý giúp khách."
+      },
+      {
+       "text": "Good idea! Are you going buy a lot?",
+       "ok": false,
+       "why_vi": "Thiếu to: going to buy."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "is",
+     "going",
+     "to",
+     "visit",
+     "Hue."
+    ],
+    "wrong": 1,
+    "fix": "am",
+    "why_vi": "I → am."
+   },
+   {
+    "words": [
+     "She's",
+     "going",
+     "to",
+     "books",
+     "a",
+     "table."
+    ],
+    "wrong": 3,
+    "fix": "book",
+    "why_vi": "Sau to → nguyên mẫu."
+   },
+   {
+    "words": [
+     "Do",
+     "you",
+     "going",
+     "to",
+     "come?"
+    ],
+    "wrong": 0,
+    "fix": "Are",
+    "why_vi": "Câu hỏi đảo be."
+   },
+   {
+    "words": [
+     "They",
+     "is",
+     "going",
+     "to",
+     "move."
+    ],
+    "wrong": 1,
+    "fix": "are",
+    "why_vi": "they → are."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "plan",
+    "answer": "a",
+    "why_vi": "/p/ là phụ âm"
+   },
+   {
+    "word": "evening tour",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   },
+   {
+    "word": "guest",
+    "answer": "a",
+    "why_vi": "/g/ là phụ âm"
+   },
+   {
+    "word": "eight-day tour",
+    "answer": "an",
+    "why_vi": "eight đọc /eɪ/"
+   },
+   {
+    "word": "festival",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "outdoor wedding",
+    "answer": "an",
+    "why_vi": "/aʊ/ là nguyên âm"
+   },
+   {
+    "word": "unique festival",
+    "answer": "a",
+    "why_vi": "unique đọc /j/"
+   },
+   {
+    "word": "honest guest",
+    "answer": "an",
+    "why_vi": "h câm: /ɑ/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We ___ going to visit Hue.",
+    "options": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He's going to ___ a car.",
+    "options": [
+     "rent",
+     "rents",
+     "rented"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ she going to come?",
+    "options": [
+     "Is",
+     "Does",
+     "Are"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "I'm not going to stay.",
+     "I'm going not to stay.",
+     "I don't going to stay."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Look at the sky! It ___ rain.",
+    "options": [
+     "'s going to",
+     "going to",
+     "goes to"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"rent\" nghĩa là gì?",
+    "options": [
+     "thuê",
+     "mua",
+     "bán"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"pack\" nghĩa là gì?",
+    "options": [
+     "xếp đồ vào va li",
+     "đặt chỗ",
+     "chuẩn bị bữa ăn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"cùng nhau\"",
+    "answer": [
+     "together"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"lễ hội\"",
+    "answer": [
+     "festival",
+     "a festival"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "We're going to leave the hotel at eight o'clock.",
+    "q_vi": "Mấy giờ rời khách sạn?",
+    "options": [
+     "tám giờ",
+     "chín giờ",
+     "mười giờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "In the evening you're going to have free time.",
+    "q_vi": "Buổi tối thế nào?",
+    "options": [
+     "tự do",
+     "đi thuyền",
+     "ăn tối cùng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "This summer Nam isn't going to stay at home. He is going to work in Da Nang.",
+    "q_vi": "Is Nam going to stay at home?",
+    "options": [
+     "No, he isn't.",
+     "Yes, he is."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

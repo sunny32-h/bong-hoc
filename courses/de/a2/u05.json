@@ -1,0 +1,879 @@
+{
+ "id": "de-a2-u05",
+ "course": "de",
+ "level": "A2",
+ "order": 5,
+ "title": "Gesundheit & Gefühle",
+ "title_vi": "Sức khỏe và cảm xúc",
+ "can_do_vi": [
+  "Tôi có thể nói mình cảm thấy thế nào và vì sao.",
+  "Tôi dùng câu phụ với weil (động từ xuống cuối).",
+  "Tôi dùng deshalb để nói kết quả."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u05-v01",
+   "lemma": "müde",
+   "pos": "adj",
+   "meaning_vi": "mệt, buồn ngủ",
+   "examples": [
+    {
+     "de": "Ich bin müde, weil ich wenig geschlafen habe.",
+     "vi": "Tôi mệt vì ngủ ít."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v02",
+   "lemma": "traurig",
+   "pos": "adj",
+   "meaning_vi": "buồn",
+   "examples": [
+    {
+     "de": "Sie ist traurig, weil ihr Hund krank ist.",
+     "vi": "Cô ấy buồn vì con chó bị ốm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v03",
+   "lemma": "glücklich",
+   "pos": "adj",
+   "meaning_vi": "hạnh phúc, vui",
+   "examples": [
+    {
+     "de": "Wir sind sehr glücklich.",
+     "vi": "Chúng tôi rất hạnh phúc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v04",
+   "lemma": "nervös",
+   "pos": "adj",
+   "meaning_vi": "lo lắng, hồi hộp",
+   "examples": [
+    {
+     "de": "Ich bin nervös, weil ich morgen eine Prüfung habe.",
+     "vi": "Tôi hồi hộp vì mai có bài thi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v05",
+   "lemma": "wütend",
+   "pos": "adj",
+   "meaning_vi": "tức giận",
+   "examples": [
+    {
+     "de": "Er ist wütend, weil der Bus nicht kommt.",
+     "vi": "Anh ấy tức giận vì xe buýt không đến."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v06",
+   "lemma": "Gefühl",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Gefühle",
+   "meaning_vi": "cảm giác, cảm xúc",
+   "examples": [
+    {
+     "de": "Ich habe ein gutes Gefühl.",
+     "vi": "Tôi có linh cảm tốt."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v07",
+   "lemma": "Angst",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ängste",
+   "meaning_vi": "nỗi sợ",
+   "examples": [
+    {
+     "de": "Ich habe Angst vor Hunden.",
+     "vi": "Tôi sợ chó."
+    }
+   ],
+   "tip_vi": "Angst haben vor + Dativ.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v08",
+   "lemma": "Stress",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "căng thẳng, áp lực",
+   "examples": [
+    {
+     "de": "Im Moment habe ich viel Stress.",
+     "vi": "Dạo này tôi rất căng thẳng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v09",
+   "lemma": "Erkältung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Erkältungen",
+   "meaning_vi": "cảm lạnh",
+   "examples": [
+    {
+     "de": "Ich habe eine Erkältung.",
+     "vi": "Tôi bị cảm lạnh."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v10",
+   "lemma": "Husten",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "ho",
+   "examples": [
+    {
+     "de": "Er hat Husten.",
+     "vi": "Anh ấy bị ho."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v11",
+   "lemma": "Schnupfen",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "sổ mũi",
+   "examples": [
+    {
+     "de": "Ich habe Schnupfen.",
+     "vi": "Tôi bị sổ mũi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v12",
+   "lemma": "Pause",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Pausen",
+   "meaning_vi": "giờ nghỉ",
+   "examples": [
+    {
+     "de": "Wir machen eine Pause.",
+     "vi": "Chúng ta nghỉ một chút."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v13",
+   "lemma": "weinen",
+   "pos": "verb",
+   "praesens_3sg": "weint",
+   "perfekt": "hat geweint",
+   "meaning_vi": "khóc",
+   "examples": [
+    {
+     "de": "Das Baby weint.",
+     "vi": "Em bé đang khóc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v14",
+   "lemma": "lachen",
+   "pos": "verb",
+   "praesens_3sg": "lacht",
+   "perfekt": "hat gelacht",
+   "meaning_vi": "cười (thành tiếng)",
+   "examples": [
+    {
+     "de": "Alle lachen.",
+     "vi": "Mọi người đều cười."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v15",
+   "lemma": "weil",
+   "pos": "conj",
+   "meaning_vi": "vì",
+   "examples": [
+    {
+     "de": "Ich komme nicht, weil ich krank bin.",
+     "vi": "Tôi không đến vì tôi bị ốm."
+    }
+   ],
+   "tip_vi": "Sau weil, động từ chia chạy xuống CUỐI câu.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u05-v16",
+   "lemma": "deshalb",
+   "pos": "adv",
+   "meaning_vi": "vì vậy, do đó",
+   "examples": [
+    {
+     "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+     "vi": "Tôi bị ốm nên ở nhà."
+    }
+   ],
+   "tip_vi": "Sau deshalb, động từ đứng ngay vị trí 2.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-weil-deshalb",
+  "title_vi": "Câu phụ weil · deshalb",
+  "explain_vi": [
+   "weil (vì) mở đầu một câu phụ. Trong câu phụ, động từ chia đứng ở CUỐI: Ich bleibe zu Hause, weil ich krank bin.",
+   "Với Perfekt hay động từ khuyết thiếu, động từ chia (habe, kann…) đứng cuối cùng: …, weil ich wenig geschlafen habe. …, weil ich arbeiten muss.",
+   "Động từ tách được nối lại ở cuối: …, weil ich früh aufstehe.",
+   "Trả lời câu hỏi Warum? có thể chỉ dùng câu phụ: Warum lernst du Deutsch? – Weil ich in Deutschland arbeiten möchte.",
+   "deshalb (vì vậy) nói KẾT QUẢ, đứng ở vị trí 1, động từ ngay sau: Ich bin krank, deshalb bleibe ich zu Hause.",
+   "So sánh với denn (A1): denn cũng là \"vì\" nhưng KHÔNG đổi thứ tự: …, denn ich bin krank."
+  ],
+  "table": {
+   "head": [
+    "câu",
+    "vị trí động từ"
+   ],
+   "rows": [
+    [
+     "Ich bleibe zu Hause, weil ich krank bin.",
+     "bin ở cuối"
+    ],
+    [
+     "…, weil ich wenig geschlafen habe.",
+     "habe ở cuối"
+    ],
+    [
+     "…, weil ich früh aufstehe.",
+     "aufstehe ở cuối (nối liền)"
+    ],
+    [
+     "Ich bin krank, deshalb bleibe ich zu Hause.",
+     "bleibe ngay sau deshalb"
+    ],
+    [
+     "…, denn ich bin krank.",
+     "thứ tự bình thường"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt \"vì tôi ốm\" giữ nguyên thứ tự. Tiếng Đức với weil phải đưa động từ xuống cuối: weil ich krank BIN. Đây là lỗi người Việt (và cả người nước ngoài khác) hay sai nhất ở A2. Nếu chưa quen, có thể dùng denn để giữ thứ tự bình thường, nhưng bài thi sẽ đánh giá cao weil.",
+  "correct": [
+   "Ich komme nicht, weil ich krank bin.",
+   "Sie ist müde, weil sie viel gearbeitet hat.",
+   "Es regnet, deshalb nehme ich ein Taxi.",
+   "Warum bist du nervös? – Weil ich eine Prüfung habe."
+  ],
+  "wrong": [
+   {
+    "text": "Ich komme nicht, weil ich bin krank.",
+    "fix": "Ich komme nicht, weil ich krank bin.",
+    "why_vi": "weil → động từ cuối câu."
+   },
+   {
+    "text": "…, weil ich habe wenig geschlafen.",
+    "fix": "…, weil ich wenig geschlafen habe.",
+    "why_vi": "habe xuống cuối."
+   },
+   {
+    "text": "Ich bin krank, deshalb ich bleibe zu Hause.",
+    "fix": "Ich bin krank, deshalb bleibe ich zu Hause.",
+    "why_vi": "Sau deshalb: động từ ngay vị trí 2."
+   },
+   {
+    "text": "…, weil ich stehe früh auf.",
+    "fix": "…, weil ich früh aufstehe.",
+    "why_vi": "Động từ tách nối lại ở cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi điện xin nghỉ học",
+  "lines": [
+   {
+    "speaker": "Lan",
+    "text": "Hallo Frau Weber, hier ist Lan. Ich kann heute leider nicht zum Kurs kommen.",
+    "vi": "Chào cô Weber, em Lan đây. Hôm nay tiếc là em không đến lớp được."
+   },
+   {
+    "speaker": "Frau Weber",
+    "text": "Oh, warum denn?",
+    "vi": "Ồ, sao vậy em?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Weil ich eine Erkältung habe. Ich habe Husten und Schnupfen.",
+    "vi": "Vì em bị cảm. Em bị ho và sổ mũi."
+   },
+   {
+    "speaker": "Frau Weber",
+    "text": "Das tut mir leid. Bleib im Bett und trink viel Tee!",
+    "vi": "Cô tiếc quá. Em nằm nghỉ và uống nhiều trà nhé!"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Danke. Ich bin ein bisschen traurig, weil wir heute einen Film sehen.",
+    "vi": "Em cảm ơn. Em hơi buồn vì hôm nay lớp xem phim."
+   },
+   {
+    "speaker": "Frau Weber",
+    "text": "Kein Problem. Wir sehen ihn nächste Woche noch einmal. Gute Besserung!",
+    "vi": "Không sao. Tuần sau cả lớp xem lại. Chúc em mau khỏe!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Warum kommt Lan nicht?",
+    "options": [
+     "Weil sie eine Erkältung hat.",
+     "Weil sie arbeiten muss.",
+     "Weil sie keine Zeit hat."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum ist Lan traurig?",
+    "options": [
+     "Weil der Kurs heute einen Film sieht.",
+     "Weil sie Angst hat.",
+     "Weil es regnet."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann sieht der Kurs den Film noch einmal?",
+    "options": [
+     "nächste Woche",
+     "morgen",
+     "nie"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết trên diễn đàn: căng thẳng khi thi",
+  "text": "Hallo zusammen! Ich habe nächste Woche meine Deutschprüfung und ich bin sehr nervös. Ich schlafe schlecht, weil ich immer an die Prüfung denke. Deshalb bin ich am Tag oft müde. Mein Lehrer sagt, ich soll Pausen machen und spazieren gehen. Habt ihr noch Tipps gegen Stress? Danke! Minh",
+  "vi": "Chào mọi người! Tuần sau mình thi tiếng Đức và mình rất hồi hộp. Mình ngủ không ngon vì lúc nào cũng nghĩ đến bài thi. Vì vậy ban ngày mình hay mệt. Thầy mình bảo nên nghỉ giải lao và đi dạo. Mọi người có mẹo nào chống căng thẳng không? Cảm ơn! Minh",
+  "questions": [
+   {
+    "q_vi": "Warum schläft Minh schlecht?",
+    "options": [
+     "Weil er an die Prüfung denkt.",
+     "Weil er krank ist.",
+     "Weil es laut ist."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was sagt der Lehrer?",
+    "options": [
+     "Pausen machen und spazieren gehen",
+     "mehr lernen",
+     "Kaffee trinken"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was möchte Minh?",
+    "options": [
+     "Tipps gegen Stress",
+     "einen neuen Lehrer",
+     "eine Pause von einem Jahr"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich bin müde, weil ich wenig geschlafen habe.",
+    "vi": "Tôi mệt vì ngủ ít."
+   },
+   {
+    "text": "Ich habe eine Erkältung.",
+    "vi": "Tôi bị cảm lạnh."
+   },
+   {
+    "text": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+    "vi": "Tôi học tiếng Đức vì muốn làm việc ở Đức."
+   },
+   {
+    "text": "Es regnet, deshalb nehmen wir ein Taxi.",
+    "vi": "Trời mưa nên chúng ta đi taxi."
+   },
+   {
+    "text": "Lass uns eine Pause machen.",
+    "vi": "Mình nghỉ một chút đi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich komme nicht, weil ich krank bin.",
+    "vi": "Tôi không đến vì tôi bị ốm."
+   },
+   {
+    "answer": "Sie ist müde, weil sie viel gearbeitet hat.",
+    "vi": "Cô ấy mệt vì đã làm việc nhiều."
+   },
+   {
+    "answer": "Es regnet, deshalb nehme ich ein Taxi.",
+    "vi": "Trời mưa nên tôi đi taxi."
+   },
+   {
+    "answer": "Ich habe Angst vor Hunden.",
+    "vi": "Tôi sợ chó."
+   },
+   {
+    "answer": "Wir machen eine Pause.",
+    "vi": "Chúng ta nghỉ một chút."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich bleibe zu Hause, weil ich krank ___.",
+    "vi": "Tôi ở nhà vì tôi bị ốm.",
+    "options": [
+     "bin",
+     "habe",
+     "ist"
+    ],
+    "answer": "bin",
+    "hint_vi": "động từ ở cuối câu weil"
+   },
+   {
+    "text": "Er ist müde, weil er schlecht geschlafen ___.",
+    "vi": "Anh ấy mệt vì ngủ không ngon.",
+    "options": [
+     "hat",
+     "ist"
+    ],
+    "answer": "hat",
+    "hint_vi": "schlafen → hat geschlafen, hat ở cuối"
+   },
+   {
+    "text": "Ich bin krank, deshalb ___ ich nicht.",
+    "vi": "Tôi ốm nên không đến.",
+    "options": [
+     "komme",
+     "ich komme"
+    ],
+    "answer": "komme",
+    "hint_vi": "sau deshalb: động từ ngay sau"
+   },
+   {
+    "text": "___ lernst du Deutsch? – Weil ich in Berlin wohne.",
+    "vi": "Sao bạn học tiếng Đức?",
+    "options": [
+     "Warum",
+     "Wie",
+     "Wo"
+    ],
+    "answer": "Warum",
+    "hint_vi": "vì sao = warum"
+   },
+   {
+    "text": "…, weil ich früh ___.",
+    "vi": "… vì tôi dậy sớm.",
+    "options": [
+     "aufstehe",
+     "stehe auf"
+    ],
+    "answer": "aufstehe",
+    "hint_vi": "động từ tách nối lại ở cuối"
+   },
+   {
+    "text": "Sie ist ___, weil ihr Freund nicht anruft.",
+    "vi": "Cô ấy buồn vì bạn trai không gọi.",
+    "options": [
+     "traurig",
+     "glücklich"
+    ],
+    "answer": "traurig",
+    "hint_vi": "buồn = traurig"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich bin müde.",
+    "vi": "Tôi mệt."
+   },
+   {
+    "text": "Ich komme nicht, weil ich krank bin.",
+    "vi": "Tôi không đến vì tôi bị ốm."
+   },
+   {
+    "text": "Wir machen eine Pause.",
+    "vi": "Chúng ta nghỉ một chút."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách mệt trong tour",
+   "scene_vi": "Bà Lange trông mệt mỏi khi đi bộ tham quan (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Lange",
+     "text": "Ich kann nicht mehr. Ich bin so müde.",
+     "vi": "Tôi không đi nổi nữa. Tôi mệt quá."
+    },
+    {
+     "choose": [
+      {
+       "text": "Warum sind Sie so müde?",
+       "ok": true,
+       "why_vi": "Hỏi lý do: warum."
+      },
+      {
+       "text": "Weil sind Sie so müde?",
+       "ok": false,
+       "why_vi": "Hỏi là warum; weil dùng để trả lời."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lange",
+     "text": "Weil es so heiß ist und ich schlecht geschlafen habe.",
+     "vi": "Vì trời nóng quá và tôi ngủ không ngon."
+    },
+    {
+     "choose": [
+      {
+       "text": "Dann machen wir jetzt eine Pause im Café.",
+       "ok": true,
+       "why_vi": "Đề xuất nghỉ: lịch sự, hợp lý."
+      },
+      {
+       "text": "Dann wir machen jetzt eine Pause.",
+       "ok": false,
+       "why_vi": "Sau dann, động từ đứng vị trí 2: machen wir."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lange",
+     "text": "Gute Idee! Danke!",
+     "vi": "Ý hay! Cảm ơn cô!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Gern. Es ist heiß, deshalb trinken wir viel Wasser.",
+       "ok": true,
+       "why_vi": "deshalb + động từ ngay sau."
+      },
+      {
+       "text": "Gern. Es ist heiß, deshalb wir trinken viel Wasser.",
+       "ok": false,
+       "why_vi": "Sau deshalb: trinken wir."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "bleibe",
+     "zu",
+     "Hause,",
+     "weil",
+     "ich",
+     "krank",
+     "habe."
+    ],
+    "wrong": 7,
+    "fix": "bin.",
+    "why_vi": "krank sein → weil ich krank bin."
+   },
+   {
+    "words": [
+     "Es",
+     "regnet,",
+     "deshalb",
+     "nehmen",
+     "ich",
+     "ein",
+     "Taxi."
+    ],
+    "wrong": 3,
+    "fix": "nehme",
+    "why_vi": "ich → nehme (sau deshalb: nehme ich)."
+   },
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "Angst",
+     "für",
+     "Hunden."
+    ],
+    "wrong": 3,
+    "fix": "vor",
+    "why_vi": "Angst haben vor + Dativ."
+   },
+   {
+    "words": [
+     "Wir",
+     "machen",
+     "eine",
+     "Pausen."
+    ],
+    "wrong": 3,
+    "fix": "Pause.",
+    "why_vi": "eine → số ít: Pause."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "…, weil ich bin müde.",
+     "…, weil ich müde bin.",
+     "…, weil müde ich bin."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "…, weil er viel gearbeitet hat.",
+     "…, weil er hat viel gearbeitet.",
+     "…, weil hat er viel gearbeitet."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es regnet, deshalb ___ ich zu Hause.",
+    "options": [
+     "bleibe",
+     "ich bleibe",
+     "bleiben"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ kommst du nicht? – Weil ich arbeiten muss.",
+    "options": [
+     "Warum",
+     "Weil",
+     "Deshalb"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "…, weil sie jeden Tag früh ___.",
+    "options": [
+     "aufsteht",
+     "steht auf",
+     "aufstehen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"nervös\" nghĩa là gì?",
+    "options": [
+     "hồi hộp, lo lắng",
+     "tức giận",
+     "hạnh phúc"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Erkältung\" nghĩa là gì?",
+    "options": [
+     "cảm lạnh",
+     "sốt",
+     "đau đầu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"mệt\"",
+    "answer": [
+     "müde",
+     "muede"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"giờ nghỉ\"",
+    "answer": [
+     "die Pause"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich kann nicht kommen, weil ich eine Erkältung habe.",
+    "q_vi": "Warum kommt die Person nicht?",
+    "options": [
+     "Erkältung",
+     "Arbeit",
+     "Urlaub"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich bin nervös, deshalb schlafe ich schlecht.",
+    "q_vi": "Kết quả là gì?",
+    "options": [
+     "ngủ không ngon",
+     "ăn nhiều",
+     "đi làm muộn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ich schlafe schlecht, weil ich immer an die Prüfung denke.",
+    "q_vi": "Warum schläft er schlecht?",
+    "options": [
+     "Er denkt an die Prüfung.",
+     "Er ist krank.",
+     "Es ist laut."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

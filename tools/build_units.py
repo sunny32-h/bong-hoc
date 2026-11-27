@@ -46,7 +46,7 @@ def build_vocab(course, uid, items, old):
                 else:
                     v['plural'] = 'die ' + s['pl']
             else:
-                v.update(article=s['art'], plural=s.get('pl'), plural_sound=s.get('ps'))
+                v.update(article=s.get('art'), plural=s.get('pl'), plural_sound=s.get('ps'))
                 if s.get('irr'):
                     v['irregular'] = True
                 if s.get('nopl'):
@@ -59,6 +59,8 @@ def build_vocab(course, uid, items, old):
                 v.update(praesens_3sg=s.get('p3'), perfekt=s.get('pf'))
                 if s.get('sep'):
                     v['separable'] = True
+                if s.get('refl'):
+                    v['reflexive'] = True
             else:
                 v.update(s3=s.get('s3'), past=s.get('past'))
                 if s.get('irr'):

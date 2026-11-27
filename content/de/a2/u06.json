@@ -1,0 +1,708 @@
+{
+ "id": "de-a2-u06",
+ "level": "A2",
+ "order": 6,
+ "title": "Arbeit & Bewerbung",
+ "title_vi": "Công việc và xin việc",
+ "can_do_vi": [
+  "Tôi có thể nói về công việc, kinh nghiệm, đồng nghiệp.",
+  "Tôi dùng câu phụ dass để nói mình nghĩ, biết, hy vọng điều gì.",
+  "Tôi dùng konnte, musste, wollte, durfte, sollte để kể quá khứ."
+ ],
+ "vocab": [
+  {
+   "noun": "Bewerbung",
+   "g": "f",
+   "pl": "Bewerbungen",
+   "vi": "đơn xin việc, hồ sơ ứng tuyển",
+   "ex": "Ich schreibe eine Bewerbung.",
+   "exvi": "Tôi viết đơn xin việc.",
+   "rule": "ung"
+  },
+  {
+   "noun": "Lebenslauf",
+   "g": "m",
+   "pl": "Lebensläufe",
+   "vi": "sơ yếu lý lịch",
+   "ex": "Schicken Sie uns bitte Ihren Lebenslauf.",
+   "exvi": "Vui lòng gửi cho chúng tôi sơ yếu lý lịch.",
+   "rule": "compound"
+  },
+  {
+   "noun": "Vorstellungsgespräch",
+   "g": "n",
+   "pl": "Vorstellungsgespräche",
+   "vi": "buổi phỏng vấn xin việc",
+   "ex": "Morgen habe ich ein Vorstellungsgespräch.",
+   "exvi": "Ngày mai tôi có buổi phỏng vấn.",
+   "rule": "compound"
+  },
+  {
+   "noun": "Stelle",
+   "g": "f",
+   "pl": "Stellen",
+   "vi": "vị trí việc làm, chỗ",
+   "ex": "Ich suche eine Stelle als Reiseführerin.",
+   "exvi": "Tôi tìm việc làm hướng dẫn viên du lịch.",
+   "rule": "e"
+  },
+  {
+   "noun": "Kollege",
+   "g": "m",
+   "pl": "Kollegen",
+   "vi": "đồng nghiệp (nam)",
+   "ex": "Mein Kollege hilft mir oft.",
+   "exvi": "Đồng nghiệp của tôi hay giúp tôi.",
+   "rule": "e_ex"
+  },
+  {
+   "noun": "Kollegin",
+   "g": "f",
+   "pl": "Kolleginnen",
+   "vi": "đồng nghiệp (nữ)",
+   "ex": "Meine Kollegin kommt aus Polen.",
+   "exvi": "Đồng nghiệp (nữ) của tôi đến từ Ba Lan.",
+   "rule": "in"
+  },
+  {
+   "noun": "Chef",
+   "g": "m",
+   "pl": "Chefs",
+   "vi": "sếp",
+   "ex": "Mein Chef ist sehr nett.",
+   "exvi": "Sếp của tôi rất dễ mến.",
+   "tip": "Chef = sếp, KHÔNG phải đầu bếp. Đầu bếp là der Koch."
+  },
+  {
+   "noun": "Erfahrung",
+   "g": "f",
+   "pl": "Erfahrungen",
+   "vi": "kinh nghiệm",
+   "ex": "Ich habe drei Jahre Erfahrung.",
+   "exvi": "Tôi có ba năm kinh nghiệm.",
+   "rule": "ung"
+  },
+  {
+   "noun": "Gehalt",
+   "g": "n",
+   "pl": "Gehälter",
+   "vi": "tiền lương",
+   "ex": "Das Gehalt ist gut.",
+   "exvi": "Lương tốt.",
+   "tip": "das Gehalt (lương) khác der Gehalt (hàm lượng)."
+  },
+  {
+   "noun": "Ausbildung",
+   "g": "f",
+   "pl": "Ausbildungen",
+   "vi": "khóa đào tạo nghề",
+   "ex": "Ich mache eine Ausbildung als Koch.",
+   "exvi": "Tôi học nghề đầu bếp.",
+   "rule": "ung",
+   "tip": "Ở Đức, Ausbildung là học nghề vừa học vừa làm, có lương."
+  },
+  {
+   "verb": "verdienen",
+   "p3": "verdient",
+   "pf": "hat verdient",
+   "vi": "kiếm (tiền)",
+   "ex": "Wie viel verdienst du?",
+   "exvi": "Bạn kiếm được bao nhiêu?",
+   "forms": [
+    "verdienst"
+   ],
+   "tip": "Ở Đức hỏi lương người khác là hơi bất lịch sự."
+  },
+  {
+   "verb": "glauben",
+   "p3": "glaubt",
+   "pf": "hat geglaubt",
+   "vi": "tin, nghĩ rằng",
+   "ex": "Ich glaube, dass er recht hat.",
+   "exvi": "Tôi nghĩ là anh ấy đúng.",
+   "forms": [
+    "glaube"
+   ]
+  },
+  {
+   "verb": "hoffen",
+   "p3": "hofft",
+   "pf": "hat gehofft",
+   "vi": "hy vọng",
+   "ex": "Ich hoffe, dass ich die Stelle bekomme.",
+   "exvi": "Tôi hy vọng là mình sẽ được nhận.",
+   "forms": [
+    "hoffe"
+   ]
+  },
+  {
+   "verb": "wissen",
+   "p3": "weiß",
+   "pf": "hat gewusst",
+   "vi": "biết (một thông tin)",
+   "ex": "Ich weiß, dass du müde bist.",
+   "exvi": "Tôi biết là bạn mệt.",
+   "tip": "wissen = biết thông tin; kennen = biết (người, nơi chốn). ich weiß, du weißt, er weiß."
+  },
+  {
+   "verb": "kündigen",
+   "p3": "kündigt",
+   "pf": "hat gekündigt",
+   "vi": "nghỉ việc, chấm dứt hợp đồng",
+   "ex": "Sie hat gekündigt.",
+   "exvi": "Cô ấy đã nghỉ việc."
+  },
+  {
+   "word": "dass",
+   "pos": "conj",
+   "vi": "rằng, là",
+   "ex": "Ich denke, dass das eine gute Idee ist.",
+   "exvi": "Tôi nghĩ rằng đó là một ý hay.",
+   "tip": "Sau dass, động từ chạy xuống cuối câu (giống weil)."
+  }
+ ],
+ "grammar": {
+  "id": "de-g-dass-praet-modal",
+  "title_vi": "Câu phụ dass · Präteritum của động từ khuyết thiếu",
+  "explain_vi": [
+   "dass (rằng) mở câu phụ, động từ chia đứng CUỐI: Ich glaube, dass er recht hat. Ich weiß, dass du müde bist.",
+   "Hay đi sau: glauben, denken, wissen, hoffen, sagen, finden, es ist wichtig/schön, dass…",
+   "Trước dass luôn có dấu phẩy. Đừng nhầm dass (liên từ) với das (mạo từ / đại từ).",
+   "Kể quá khứ với động từ khuyết thiếu, người Đức dùng Präteritum (không dùng Perfekt): können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte, mögen → mochte.",
+   "Chia: ich konnte, du konntest, er konnte, wir konnten, ihr konntet, sie konnten. (ich và er giống nhau, không có đuôi.)",
+   "Ví dụ: Gestern musste ich lange arbeiten. Als Kind wollte ich Pilot werden."
+  ],
+  "table": {
+   "head": [
+    "hiện tại",
+    "Präteritum (ich/er)",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "können",
+     "konnte",
+     "Ich konnte nicht kommen."
+    ],
+    [
+     "müssen",
+     "musste",
+     "Er musste arbeiten."
+    ],
+    [
+     "wollen",
+     "wollte",
+     "Sie wollte Lehrerin werden."
+    ],
+    [
+     "dürfen",
+     "durfte",
+     "Wir durften nicht rauchen."
+    ],
+    [
+     "sollen",
+     "sollte",
+     "Ich sollte anrufen."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt \"Tôi nghĩ là anh ấy đúng\" giữ thứ tự bình thường. Tiếng Đức với dass phải đẩy động từ xuống cuối: dass er recht HAT. Câu \"Hôm qua tôi phải làm việc\" không nói \"Ich habe gestern arbeiten gemusst\" mà dùng Präteritum: Gestern musste ich arbeiten.",
+  "correct": [
+   "Ich glaube, dass er recht hat.",
+   "Ich hoffe, dass ich die Stelle bekomme.",
+   "Gestern musste ich lange arbeiten.",
+   "Als Kind wollte ich Pilotin werden."
+  ],
+  "wrong": [
+   {
+    "text": "Ich glaube, dass er hat recht.",
+    "fix": "Ich glaube, dass er recht hat.",
+    "why_vi": "dass → động từ cuối."
+   },
+   {
+    "text": "Ich weiß, das du müde bist.",
+    "fix": "Ich weiß, dass du müde bist.",
+    "why_vi": "Liên từ viết dass (hai chữ s)."
+   },
+   {
+    "text": "Gestern ich musste arbeiten.",
+    "fix": "Gestern musste ich arbeiten.",
+    "why_vi": "Động từ ở vị trí 2."
+   },
+   {
+    "text": "Er konntet nicht kommen.",
+    "fix": "Er konnte nicht kommen.",
+    "why_vi": "er konnte (không có đuôi)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn xin việc ở công ty du lịch",
+  "lines": [
+   {
+    "speaker": "Frau Schmidt",
+    "text": "Frau Tran, warum möchten Sie bei uns arbeiten?",
+    "vi": "Chị Trần, vì sao chị muốn làm việc ở chỗ chúng tôi?"
+   },
+   {
+    "speaker": "Frau Tran",
+    "text": "Ich glaube, dass Ihre Firma sehr interessante Reisen nach Vietnam anbietet. Und ich kenne Vietnam sehr gut.",
+    "vi": "Tôi nghĩ rằng công ty có những tour Việt Nam rất hay. Và tôi rất hiểu Việt Nam."
+   },
+   {
+    "speaker": "Frau Schmidt",
+    "text": "Haben Sie Erfahrung als Reiseführerin?",
+    "vi": "Chị có kinh nghiệm làm hướng dẫn viên chưa?"
+   },
+   {
+    "speaker": "Frau Tran",
+    "text": "Ja, drei Jahre. Am Anfang konnte ich nur Englisch, aber jetzt spreche ich auch Deutsch.",
+    "vi": "Có, ba năm. Lúc đầu tôi chỉ biết tiếng Anh, giờ tôi nói được cả tiếng Đức."
+   },
+   {
+    "speaker": "Frau Schmidt",
+    "text": "Sehr gut. Wir hoffen, dass Sie im Mai anfangen können.",
+    "vi": "Rất tốt. Chúng tôi hy vọng chị có thể bắt đầu vào tháng năm."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie lange hat Frau Tran Erfahrung?",
+    "options": [
+     "drei Jahre",
+     "ein Jahr",
+     "fünf Jahre"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Welche Sprache konnte sie am Anfang?",
+    "options": [
+     "nur Englisch",
+     "nur Deutsch",
+     "Französisch"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann soll sie anfangen?",
+    "options": [
+     "im Mai",
+     "im Juni",
+     "morgen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tin tuyển dụng",
+  "text": "Reiseführer/in für Vietnam-Reisen gesucht! Sie sprechen Deutsch und Vietnamesisch? Sie haben Erfahrung mit Gruppen und sind gern unterwegs? Wir bieten ein gutes Gehalt, nette Kollegen und flexible Arbeitszeiten. Schicken Sie Ihre Bewerbung mit Lebenslauf bis zum 30. April an jobs@reiseweit.de. Wir freuen uns auf Sie!",
+  "vi": "Tuyển hướng dẫn viên tour Việt Nam! Bạn nói tiếng Đức và tiếng Việt? Bạn có kinh nghiệm dẫn đoàn và thích đi đây đó? Chúng tôi trả lương tốt, đồng nghiệp dễ mến và giờ làm linh hoạt. Gửi hồ sơ kèm sơ yếu lý lịch trước 30 tháng 4 tới jobs@reiseweit.de. Chúng tôi mong nhận được hồ sơ của bạn!",
+  "questions": [
+   {
+    "q_vi": "Welche Sprachen braucht man?",
+    "options": [
+     "Deutsch und Vietnamesisch",
+     "Englisch und Französisch",
+     "nur Deutsch"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bietet die Firma?",
+    "options": [
+     "gutes Gehalt, nette Kollegen, flexible Zeiten",
+     "ein Auto",
+     "eine Wohnung"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Bis wann soll man die Bewerbung schicken?",
+    "options": [
+     "bis zum 30. April",
+     "bis Mai",
+     "sofort"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich habe drei Jahre Erfahrung als Reiseführerin.",
+    "vi": "Tôi có ba năm kinh nghiệm làm hướng dẫn viên."
+   },
+   {
+    "text": "Ich glaube, dass ich gut ins Team passe.",
+    "vi": "Tôi nghĩ rằng tôi hợp với nhóm."
+   },
+   {
+    "text": "Ich hoffe, dass ich die Stelle bekomme.",
+    "vi": "Tôi hy vọng được nhận vào làm."
+   },
+   {
+    "text": "Früher konnte ich kein Deutsch.",
+    "vi": "Trước đây tôi không biết tiếng Đức."
+   },
+   {
+    "text": "Gestern musste ich lange arbeiten.",
+    "vi": "Hôm qua tôi phải làm việc rất lâu."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich glaube, dass er recht hat.",
+    "vi": "Tôi nghĩ là anh ấy đúng."
+   },
+   {
+    "answer": "Ich weiß, dass du müde bist.",
+    "vi": "Tôi biết là bạn mệt."
+   },
+   {
+    "answer": "Gestern musste ich lange arbeiten.",
+    "vi": "Hôm qua tôi phải làm việc rất lâu."
+   },
+   {
+    "answer": "Ich habe morgen ein Vorstellungsgespräch.",
+    "vi": "Ngày mai tôi có buổi phỏng vấn."
+   },
+   {
+    "answer": "Als Kind wollte ich Pilotin werden.",
+    "vi": "Hồi nhỏ tôi muốn làm phi công."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich hoffe, dass du bald ___.",
+    "vi": "Tôi hy vọng bạn sớm đến.",
+    "options": [
+     "kommst",
+     "kommen",
+     "du kommst"
+    ],
+    "answer": "kommst",
+    "hint_vi": "dass → động từ cuối"
+   },
+   {
+    "text": "Ich weiß, ___ er Chef ist.",
+    "vi": "Tôi biết là anh ấy làm sếp.",
+    "options": [
+     "dass",
+     "das"
+    ],
+    "answer": "dass",
+    "hint_vi": "liên từ = dass"
+   },
+   {
+    "text": "Gestern ___ ich nicht kommen.",
+    "vi": "Hôm qua tôi không đến được.",
+    "options": [
+     "konnte",
+     "kann",
+     "konntet"
+    ],
+    "answer": "konnte",
+    "hint_vi": "quá khứ của können: konnte"
+   },
+   {
+    "text": "Wir ___ früher nicht rauchen.",
+    "vi": "Ngày trước chúng tôi không được hút thuốc.",
+    "options": [
+     "durften",
+     "durfte",
+     "dürfen"
+    ],
+    "answer": "durften",
+    "hint_vi": "wir durften"
+   },
+   {
+    "text": "Er ___ als Kind Arzt werden.",
+    "vi": "Hồi nhỏ anh ấy muốn làm bác sĩ.",
+    "options": [
+     "wollte",
+     "will",
+     "wolltet"
+    ],
+    "answer": "wollte",
+    "hint_vi": "er wollte"
+   },
+   {
+    "text": "Mein ___ ist sehr streng.",
+    "vi": "Sếp tôi rất nghiêm khắc.",
+    "options": [
+     "Chef",
+     "Koch"
+    ],
+    "answer": "Chef",
+    "hint_vi": "sếp = der Chef"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich glaube, dass er recht hat.",
+    "vi": "Tôi nghĩ là anh ấy đúng."
+   },
+   {
+    "text": "Gestern musste ich arbeiten.",
+    "vi": "Hôm qua tôi phải làm việc."
+   },
+   {
+    "text": "Ich schreibe eine Bewerbung.",
+    "vi": "Tôi viết đơn xin việc."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Phỏng vấn qua điện thoại",
+   "scene_vi": "Một công ty lữ hành ở Đức gọi phỏng vấn mày (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Wolf",
+     "text": "Warum möchten Sie als Reiseführerin arbeiten?",
+     "vi": "Vì sao cô muốn làm hướng dẫn viên?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Weil ich gern mit Menschen arbeite und mein Land liebe.",
+       "ok": true,
+       "why_vi": "weil → động từ cuối: arbeite, liebe."
+      },
+      {
+       "text": "Weil ich arbeite gern mit Menschen.",
+       "ok": false,
+       "why_vi": "Sau weil động từ phải ở cuối."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Wolf",
+     "text": "Was haben Sie früher gemacht?",
+     "vi": "Trước đây cô làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich war Kellnerin. Ich musste oft am Wochenende arbeiten.",
+       "ok": true,
+       "why_vi": "war, musste: Präteritum đúng."
+      },
+      {
+       "text": "Ich war Kellnerin. Ich habe oft am Wochenende arbeiten gemusst.",
+       "ok": false,
+       "why_vi": "Với động từ khuyết thiếu, nói musste là tự nhiên nhất."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Wolf",
+     "text": "Glauben Sie, dass Sie mit großen Gruppen arbeiten können?",
+     "vi": "Cô có nghĩ mình làm được với đoàn đông không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, ich glaube, dass ich das gut kann.",
+       "ok": true,
+       "why_vi": "dass … kann ở cuối."
+      },
+      {
+       "text": "Ja, ich glaube, dass ich kann das gut.",
+       "ok": false,
+       "why_vi": "dass → động từ cuối: … gut kann."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "weiß,",
+     "dass",
+     "sie",
+     "morgen",
+     "kommen."
+    ],
+    "wrong": 5,
+    "fix": "kommt.",
+    "why_vi": "sie (cô ấy) → kommt, ở cuối câu dass."
+   },
+   {
+    "words": [
+     "Ich",
+     "weiß,",
+     "das",
+     "du",
+     "müde",
+     "bist."
+    ],
+    "wrong": 2,
+    "fix": "dass",
+    "why_vi": "Liên từ: dass."
+   },
+   {
+    "words": [
+     "Er",
+     "konntet",
+     "nicht",
+     "kommen."
+    ],
+    "wrong": 1,
+    "fix": "konnte",
+    "why_vi": "er konnte."
+   },
+   {
+    "words": [
+     "Mein",
+     "Koch",
+     "im",
+     "Büro",
+     "ist",
+     "sehr",
+     "nett."
+    ],
+    "wrong": 1,
+    "fix": "Chef",
+    "why_vi": "Sếp = Chef; Koch là đầu bếp."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "Ich hoffe, dass du kommst.",
+     "Ich hoffe, dass du kommst nicht spät.",
+     "Ich hoffe, dass kommst du."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich weiß, ___ sie Lehrerin ist.",
+    "options": [
+     "das",
+     "dass"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Gestern ___ wir lange warten.",
+    "options": [
+     "mussten",
+     "musste",
+     "müssen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Als Kind ___ ich keinen Fisch.",
+    "options": [
+     "mochte",
+     "mögte",
+     "mag"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "Ich glaube, dass sie hat recht.",
+     "Ich glaube, dass sie recht hat."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Chef\" nghĩa là gì?",
+    "options": [
+     "sếp",
+     "đầu bếp",
+     "đồng nghiệp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Lebenslauf\" là gì?",
+    "options": [
+     "sơ yếu lý lịch",
+     "đơn xin việc",
+     "hợp đồng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"kinh nghiệm\"",
+    "answer": [
+     "die Erfahrung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Präteritum của können: ich ___",
+    "answer": [
+     "konnte"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Am Anfang konnte ich nur Englisch.",
+    "q_vi": "Lúc đầu người nói biết tiếng gì?",
+    "options": [
+     "chỉ tiếng Anh",
+     "tiếng Đức",
+     "tiếng Pháp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich hoffe, dass ich die Stelle bekomme.",
+    "q_vi": "Người nói hy vọng gì?",
+    "options": [
+     "được nhận việc",
+     "được tăng lương",
+     "được nghỉ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Schicken Sie Ihre Bewerbung mit Lebenslauf bis zum 30. April.",
+    "q_vi": "Was soll man schicken?",
+    "options": [
+     "Bewerbung und Lebenslauf",
+     "nur ein Foto",
+     "eine Postkarte"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

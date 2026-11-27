@@ -1,5 +1,5 @@
 // Kiểm tra đầu vào: lấy 2 câu từ bài kiểm tra của mỗi unit có nội dung, xem unit nào mày đã nắm.
-import { h, fill, add, shuffle } from '../ui/dom.js';
+import { h, fill, add, shuffle, shuffleChoices } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { store, courseData, commit, today } from '../store.js';
 import { LANGS, getLang } from '../lang/index.js';
@@ -56,7 +56,7 @@ export async function placementScreen(view, { args }) {
   function show() {
     bar.style.width = `${(i / items.length) * 100}%`;
     if (i >= items.length) return end();
-    const it = items[i];
+    const it = shuffleChoices(items[i]);
     const next = (ok) => { answers[i] = ok; i++; show(); };
     const head = [h('p', { class: 'muted small' }, `Câu ${i + 1}/${items.length}`), h('p', { style: { fontWeight: 800, fontSize: '1.1rem' } }, it.q_vi)];
     if (it.passage) head.push(h('p', { class: 'card soft', lang: course }, it.passage));

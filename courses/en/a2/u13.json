@@ -1,0 +1,989 @@
+{
+ "id": "en-a2-u13",
+ "course": "en",
+ "level": "A2",
+ "order": 13,
+ "title": "Articles deep-dive",
+ "title_vi": "Mạo từ chuyên sâu",
+ "can_do_vi": [
+  "Tôi chọn đúng a/an theo ÂM đầu (an hour, a university).",
+  "Tôi biết khi nào dùng the và khi nào không dùng mạo từ.",
+  "Tôi dùng đúng mạo từ với tên địa danh khi giới thiệu Việt Nam."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u13-v01",
+   "lemma": "ocean",
+   "pos": "noun",
+   "article": "an",
+   "plural": "oceans",
+   "plural_sound": "z",
+   "meaning_vi": "đại dương",
+   "examples": [
+    {
+     "en": "The Pacific is the biggest ocean in the world.",
+     "vi": "Thái Bình Dương là đại dương lớn nhất thế giới."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈoʊʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v02",
+   "lemma": "sea",
+   "pos": "noun",
+   "article": "a",
+   "plural": "seas",
+   "plural_sound": "z",
+   "meaning_vi": "biển",
+   "examples": [
+    {
+     "en": "Vietnam has a long coast on the East Sea.",
+     "vi": "Việt Nam có bờ biển dài trên Biển Đông."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/siː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v03",
+   "lemma": "sky",
+   "pos": "noun",
+   "article": "a",
+   "plural": "skies",
+   "plural_sound": "z",
+   "meaning_vi": "bầu trời",
+   "examples": [
+    {
+     "en": "The sky is clear tonight.",
+     "vi": "Đêm nay trời quang."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/skaɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v04",
+   "lemma": "moon",
+   "pos": "noun",
+   "article": "a",
+   "plural": "moons",
+   "plural_sound": "z",
+   "meaning_vi": "mặt trăng",
+   "examples": [
+    {
+     "en": "We watched the moon at the Mid-Autumn Festival.",
+     "vi": "Chúng tôi ngắm trăng dịp Trung thu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mun/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v05",
+   "lemma": "sun",
+   "pos": "noun",
+   "article": "a",
+   "plural": "suns",
+   "plural_sound": "z",
+   "meaning_vi": "mặt trời",
+   "examples": [
+    {
+     "en": "The sun rises early in summer.",
+     "vi": "Mùa hè mặt trời mọc sớm."
+    }
+   ],
+   "tip_vi": "Thứ duy nhất → the: the sun, the moon, the sky, the world.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sʌn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v06",
+   "lemma": "world",
+   "pos": "noun",
+   "article": "a",
+   "plural": "worlds",
+   "plural_sound": "z",
+   "meaning_vi": "thế giới",
+   "examples": [
+    {
+     "en": "Ha Long Bay is famous all over the world.",
+     "vi": "Vịnh Hạ Long nổi tiếng khắp thế giới."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wɝld/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v07",
+   "lemma": "desert",
+   "pos": "noun",
+   "article": "a",
+   "plural": "deserts",
+   "plural_sound": "s",
+   "meaning_vi": "sa mạc",
+   "examples": [
+    {
+     "en": "The sand dunes in Mui Ne look like a small desert.",
+     "vi": "Đồi cát ở Mũi Né trông như một sa mạc nhỏ."
+    }
+   ],
+   "tip_vi": "desert /ˈdɛzərt/ (sa mạc) khác dessert /dɪˈzɝt/ (tráng miệng).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdɛzɚt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v08",
+   "lemma": "coast",
+   "pos": "noun",
+   "article": "a",
+   "plural": "coasts",
+   "plural_sound": "s",
+   "meaning_vi": "bờ biển",
+   "examples": [
+    {
+     "en": "We drove along the coast to Nha Trang.",
+     "vi": "Chúng tôi lái xe dọc bờ biển đến Nha Trang."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/koʊst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v09",
+   "lemma": "hostel",
+   "pos": "noun",
+   "article": "a",
+   "plural": "hostels",
+   "plural_sound": "z",
+   "meaning_vi": "nhà nghỉ tập thể (hostel)",
+   "examples": [
+    {
+     "en": "Backpackers often stay in a hostel.",
+     "vi": "Khách ba lô thường ở hostel."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhɑstəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v10",
+   "lemma": "honor",
+   "pos": "noun",
+   "article": "an",
+   "plural": "honors",
+   "plural_sound": "z",
+   "meaning_vi": "vinh dự",
+   "examples": [
+    {
+     "en": "It's an honor to meet you.",
+     "vi": "Rất vinh dự được gặp ông/bà."
+    }
+   ],
+   "tip_vi": "h câm → an honor. Mỹ: honor; Anh: honour.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑnɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v11",
+   "lemma": "honest",
+   "pos": "adj",
+   "meaning_vi": "trung thực",
+   "examples": [
+    {
+     "en": "He is an honest driver.",
+     "vi": "Anh ấy là một tài xế trung thực."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɑnəst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v12",
+   "lemma": "unique",
+   "pos": "adj",
+   "meaning_vi": "độc đáo, duy nhất",
+   "examples": [
+    {
+     "en": "Hoi An is a unique town.",
+     "vi": "Hội An là một thị trấn độc đáo."
+    }
+   ],
+   "tip_vi": "unique đọc /juˈnik/ → a unique (âm /j/ là phụ âm).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/juːˈniːk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v13",
+   "lemma": "European",
+   "pos": "adj",
+   "meaning_vi": "thuộc châu Âu",
+   "examples": [
+    {
+     "en": "She is a European tourist.",
+     "vi": "Cô ấy là một du khách châu Âu."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌjʊrəˈpiən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v14",
+   "lemma": "useful",
+   "pos": "adj",
+   "meaning_vi": "hữu ích",
+   "examples": [
+    {
+     "en": "This is a useful app for travelers.",
+     "vi": "Đây là ứng dụng hữu ích cho người đi du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈjusfəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v15",
+   "lemma": "unusual",
+   "pos": "adj",
+   "meaning_vi": "khác thường",
+   "examples": [
+    {
+     "en": "Egg coffee is an unusual drink.",
+     "vi": "Cà phê trứng là một thức uống khác thường."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʌnˈjuːʒ(u)əl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u13-v16",
+   "lemma": "heritage",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "di sản",
+   "examples": [
+    {
+     "en": "Hue is a World Heritage Site.",
+     "vi": "Huế là Di sản Thế giới."
+    }
+   ],
+   "tip_vi": "heritage không đếm được; nhưng site đếm được: a World Heritage Site.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhɛrətɪdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-articles-deep",
+  "title_vi": "a / an / the / không mạo từ",
+  "explain_vi": [
+   "a/an theo ÂM đầu, không theo chữ: an hour, an honest man (h câm); a university, a European, a one-way street (âm /j/, /w/ là phụ âm).",
+   "a/an: nhắc đến lần ĐẦU, một cái bất kỳ, nghề nghiệp: I saw a temple. She is a guide. the: đã biết / nhắc lần hai / chỉ có một: The temple was beautiful. the sun, the world.",
+   "the với: biển, sông, đại dương, dãy núi, quần đảo: the Pacific, the Mekong, the Alps; tên nước có Republic/States/Kingdom: the United States, the UK; so sánh nhất: the best.",
+   "Không mạo từ với: tên thành phố, nước thường, hồ, núi đơn: Hanoi, Vietnam, Hoan Kiem Lake, Fansipan; danh từ số nhiều/không đếm được nói chung: I love coffee. Tourists like markets.",
+   "Không mạo từ trong một số cụm cố định: go to school, go to bed, at home, at work, by bus, have breakfast.",
+   "Nói chung (nghĩa khái quát) không dùng the: Coffee is popular in Vietnam. Nói cụ thể thì dùng the: The coffee here is strong."
+  ],
+  "table": {
+   "head": [
+    "",
+    "mạo từ",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "sông, biển, đại dương",
+     "the",
+     "the Mekong, the East Sea, the Pacific"
+    ],
+    [
+     "thành phố, nước, hồ, núi đơn",
+     "–",
+     "Hanoi, Vietnam, Hoan Kiem Lake, Fansipan"
+    ],
+    [
+     "chỉ có một",
+     "the",
+     "the sun, the moon, the world"
+    ],
+    [
+     "nói chung",
+     "–",
+     "Coffee is popular. I like markets."
+    ],
+    [
+     "lần đầu → lần hai",
+     "a → the",
+     "I saw a temple. The temple was old."
+    ],
+    [
+     "nghề nghiệp",
+     "a/an",
+     "She is an engineer."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không có mạo từ nên đây là phần khó nhất với người Việt. Ba lỗi phổ biến: (1) bỏ a/an trước nghề và danh từ số ít đếm được (\"She is guide\"); (2) thêm the trước tên thành phố/nước (\"the Hanoi\", \"the Vietnam\"); (3) dùng the khi nói chung (\"The coffee is popular in Vietnam\"). Mẹo: danh từ số ít đếm được KHÔNG BAO GIỜ đứng trơ trọi.",
+  "correct": [
+   "She is a tour guide.",
+   "We visited Hanoi and the Mekong Delta.",
+   "It's an honor to meet you.",
+   "Coffee is very popular in Vietnam."
+  ],
+  "wrong": [
+   {
+    "text": "She is tour guide.",
+    "fix": "She is a tour guide.",
+    "why_vi": "Nghề nghiệp, số ít → a."
+   },
+   {
+    "text": "I live in the Hanoi.",
+    "fix": "I live in Hanoi.",
+    "why_vi": "Tên thành phố không có the."
+   },
+   {
+    "text": "The Mekong is the longest river in the Southeast Asia.",
+    "fix": "The Mekong is the longest river in Southeast Asia.",
+    "why_vi": "Tên khu vực/châu lục không có the."
+   },
+   {
+    "text": "It's a honor.",
+    "fix": "It's an honor.",
+    "why_vi": "h câm → an."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Giới thiệu Việt Nam cho khách",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Vietnam is a long country in Southeast Asia. It has a coast of more than three thousand kilometers.",
+    "vi": "Việt Nam là một đất nước dài ở Đông Nam Á. Có đường bờ biển hơn ba nghìn ki-lô-mét."
+   },
+   {
+    "speaker": "Guide",
+    "text": "In the north, there's Hanoi, the capital. In the south, there's the Mekong Delta.",
+    "vi": "Miền Bắc có Hà Nội, thủ đô. Miền Nam có Đồng bằng sông Cửu Long."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "And where is the highest mountain?",
+    "vi": "Thế núi cao nhất ở đâu?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Fansipan is in the northwest, near Sa Pa. You can take a cable car to the top.",
+    "vi": "Fansipan ở Tây Bắc, gần Sa Pa. Có thể đi cáp treo lên đỉnh."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "It's an honor to have such a good guide!",
+    "vi": "Thật vinh dự có một hướng dẫn viên giỏi như vậy!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "How long is Vietnam's coast?",
+    "options": [
+     "more than 3,000 km",
+     "about 1,000 km",
+     "less than 500 km"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where is the Mekong Delta?",
+    "options": [
+     "in the south",
+     "in the north",
+     "in the center"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How can you get to the top of Fansipan?",
+    "options": [
+     "by cable car",
+     "by boat",
+     "by train"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Di sản thế giới ở Việt Nam",
+  "text": "Vietnam has several World Heritage Sites. Ha Long Bay is a group of limestone islands in the Gulf of Tonkin. Hoi An is a unique old town; it was an important port for traders from Japan, China and Europe. The Imperial City in Hue was the home of the Nguyen kings. Phong Nha-Ke Bang has some of the biggest caves in the world. If you are a nature lover, you should also visit the Mekong Delta.",
+  "vi": "Việt Nam có nhiều Di sản Thế giới. Vịnh Hạ Long là quần thể đảo đá vôi trong vịnh Bắc Bộ. Hội An là một phố cổ độc đáo; từng là thương cảng quan trọng của thương nhân Nhật Bản, Trung Quốc và châu Âu. Đại Nội Huế từng là nơi ở của các vua triều Nguyễn. Phong Nha – Kẻ Bàng có một số hang động lớn nhất thế giới. Nếu yêu thiên nhiên, bạn cũng nên ghé Đồng bằng sông Cửu Long.",
+  "questions": [
+   {
+    "q_vi": "What is Ha Long Bay?",
+    "options": [
+     "a group of limestone islands",
+     "an old town",
+     "a big cave"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who traded in Hoi An?",
+    "options": [
+     "traders from Japan, China and Europe",
+     "only Vietnamese traders",
+     "American traders"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where are some of the biggest caves in the world?",
+    "options": [
+     "Phong Nha-Ke Bang",
+     "Hue",
+     "Hoi An"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "It's an honor to meet you.",
+    "vi": "Rất vinh dự được gặp ông/bà."
+   },
+   {
+    "text": "Hue is a World Heritage Site.",
+    "vi": "Huế là Di sản Thế giới."
+   },
+   {
+    "text": "The Mekong is the longest river in Southeast Asia.",
+    "vi": "Mê Kông là sông dài nhất Đông Nam Á."
+   },
+   {
+    "text": "I'm a student at a university in Hanoi.",
+    "vi": "Tôi là sinh viên một trường đại học ở Hà Nội."
+   },
+   {
+    "text": "Coffee is very popular in Vietnam.",
+    "vi": "Cà phê rất phổ biến ở Việt Nam."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "She is a tour guide.",
+    "vi": "Cô ấy là hướng dẫn viên."
+   },
+   {
+    "answer": "It's an honor to meet you.",
+    "vi": "Rất vinh dự được gặp bạn."
+   },
+   {
+    "answer": "I live in Hanoi.",
+    "vi": "Tôi sống ở Hà Nội."
+   },
+   {
+    "answer": "The sun rises in the east.",
+    "vi": "Mặt trời mọc ở hướng đông."
+   },
+   {
+    "answer": "Hoi An is a unique town.",
+    "vi": "Hội An là một thị trấn độc đáo."
+   }
+  ],
+  "gap": [
+   {
+    "text": "She is ___ engineer.",
+    "vi": "Cô ấy là kỹ sư.",
+    "options": [
+     "an",
+     "a",
+     "the"
+    ],
+    "answer": "an",
+    "hint_vi": "engineer bắt đầu bằng /ɛ/"
+   },
+   {
+    "text": "I'm a student at ___ university.",
+    "vi": "Tôi là sinh viên một trường đại học.",
+    "options": [
+     "a",
+     "an",
+     "–"
+    ],
+    "answer": "a",
+    "hint_vi": "university đọc /j/"
+   },
+   {
+    "text": "We swam in ___ Pacific Ocean.",
+    "vi": "Chúng tôi bơi ở Thái Bình Dương.",
+    "options": [
+     "the",
+     "a",
+     "–"
+    ],
+    "answer": "the",
+    "hint_vi": "đại dương → the"
+   },
+   {
+    "text": "My family lives in ___ Da Nang.",
+    "vi": "Gia đình tôi sống ở Đà Nẵng.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "hint_vi": "thành phố → không mạo từ"
+   },
+   {
+    "text": "I saw a cat. ___ cat was very small.",
+    "vi": "Tôi thấy một con mèo. Con mèo rất nhỏ.",
+    "options": [
+     "The",
+     "A",
+     "–"
+    ],
+    "answer": "The",
+    "hint_vi": "nhắc lần hai → the"
+   },
+   {
+    "text": "He is ___ honest man.",
+    "vi": "Anh ấy là người trung thực.",
+    "options": [
+     "an",
+     "a"
+    ],
+    "answer": "an",
+    "hint_vi": "h câm → an"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "It's an honor.",
+    "vi": "Thật vinh dự."
+   },
+   {
+    "text": "She is a guide.",
+    "vi": "Cô ấy là hướng dẫn viên."
+   },
+   {
+    "text": "The sky is blue.",
+    "vi": "Bầu trời xanh."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về hành trình miền Nam",
+   "scene_vi": "Ông Hall hỏi mày về chuyến đi miền Tây.",
+   "turns": [
+    {
+     "speaker": "Mr. Hall",
+     "text": "Where are we going tomorrow?",
+     "vi": "Mai mình đi đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We're going to the Mekong Delta. We'll take a boat on the river.",
+       "ok": true,
+       "why_vi": "the Mekong Delta; the river (đã xác định)."
+      },
+      {
+       "text": "We're going to Mekong Delta. We'll take boat on river.",
+       "ok": false,
+       "why_vi": "Thiếu the trước Mekong Delta; boat số ít đếm được cần a."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hall",
+     "text": "Is it far from Ho Chi Minh City?",
+     "vi": "Có xa Thành phố Hồ Chí Minh không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "About two hours by bus.",
+       "ok": true,
+       "why_vi": "by bus: cụm cố định, không mạo từ."
+      },
+      {
+       "text": "About two hours by the bus.",
+       "ok": false,
+       "why_vi": "Phương tiện: by bus (không có the)."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hall",
+     "text": "Great. I love fruit!",
+     "vi": "Tuyệt. Tôi rất thích hoa quả!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Then you'll love it. There's a big floating market there.",
+       "ok": true,
+       "why_vi": "a big floating market: lần đầu nhắc đến."
+      },
+      {
+       "text": "Then you'll love it. There's the big floating market there.",
+       "ok": false,
+       "why_vi": "Lần đầu nhắc đến → a."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "She",
+     "is",
+     "the",
+     "tour",
+     "guide",
+     "in",
+     "our",
+     "family."
+    ],
+    "wrong": 2,
+    "fix": "a",
+    "why_vi": "Nói nghề của một người → a."
+   },
+   {
+    "words": [
+     "I",
+     "live",
+     "in",
+     "the",
+     "Hanoi."
+    ],
+    "wrong": 3,
+    "fix": "–",
+    "why_vi": "Tên thành phố không có the: bỏ the (gõ –)."
+   },
+   {
+    "words": [
+     "It's",
+     "a",
+     "honor."
+    ],
+    "wrong": 1,
+    "fix": "an",
+    "why_vi": "h câm → an."
+   },
+   {
+    "words": [
+     "I'm",
+     "at",
+     "an",
+     "university."
+    ],
+    "wrong": 2,
+    "fix": "a",
+    "why_vi": "university đọc /j/ → a."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "hour",
+    "answer": "an",
+    "why_vi": "h câm: /aʊ/"
+   },
+   {
+    "word": "university",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   },
+   {
+    "word": "honest man",
+    "answer": "an",
+    "why_vi": "h câm: /ɑ/"
+   },
+   {
+    "word": "European city",
+    "answer": "a",
+    "why_vi": "European đọc /j/"
+   },
+   {
+    "word": "one-day tour",
+    "answer": "a",
+    "why_vi": "one đọc /w/"
+   },
+   {
+    "word": "unusual drink",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "MBA student",
+    "answer": "an",
+    "why_vi": "M đọc /ɛm/"
+   },
+   {
+    "word": "useful map",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   },
+   {
+    "word": "ocean view",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "hostel",
+    "answer": "a",
+    "why_vi": "h đọc rõ /h/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He waited for ___ hour.",
+    "options": [
+     "an",
+     "a",
+     "the"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She studies at ___ university in Hue.",
+    "options": [
+     "a",
+     "an",
+     "–"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I live in ___ Vietnam.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ Mekong is a long river.",
+    "options": [
+     "The",
+     "–",
+     "A"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng (nói chung):",
+    "options": [
+     "Coffee is popular in Vietnam.",
+     "The coffee is popular in the Vietnam."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"heritage\" nghĩa là gì?",
+    "options": [
+     "di sản",
+     "lịch sử",
+     "văn hóa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"coast\" nghĩa là gì?",
+    "options": [
+     "bờ biển",
+     "đại dương",
+     "sa mạc"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Điền a hoặc an: ___ honor",
+    "answer": [
+     "an"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"đại dương\"",
+    "answer": [
+     "ocean",
+     "an ocean",
+     "the ocean"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "In the south, there's the Mekong Delta.",
+    "q_vi": "Đồng bằng sông Cửu Long ở đâu?",
+    "options": [
+     "miền Nam",
+     "miền Bắc",
+     "miền Trung"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "You can take a cable car to the top.",
+    "q_vi": "Lên đỉnh bằng gì?",
+    "options": [
+     "cáp treo",
+     "xe buýt",
+     "tàu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Hoi An is a unique old town; it was an important port.",
+    "q_vi": "What was Hoi An?",
+    "options": [
+     "an important port",
+     "a capital"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

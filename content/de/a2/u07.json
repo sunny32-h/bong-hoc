@@ -1,0 +1,146 @@
+{
+ "id": "de-a2-u07", "level": "A2", "order": 7,
+ "title": "Mode & Einkaufen", "title_vi": "Thời trang và mua sắm",
+ "can_do_vi": ["Tôi có thể mua quần áo: hỏi cỡ, màu, thử đồ.", "Tôi thêm đúng đuôi tính từ sau mạo từ xác định (der rote Rock, den roten Rock).", "Tôi nói được món đồ có vừa không, có hợp không."],
+ "vocab": [
+  {"noun": "Größe", "g": "f", "pl": "Größen", "vi": "cỡ, kích thước", "ex": "Welche Größe haben Sie?", "exvi": "Quý khách mặc cỡ nào?", "rule": "e"},
+  {"noun": "Farbe", "g": "f", "pl": "Farben", "vi": "màu sắc", "ex": "Die Farbe gefällt mir.", "exvi": "Tôi thích màu này.", "rule": "e"},
+  {"noun": "Umkleidekabine", "g": "f", "pl": "Umkleidekabinen", "vi": "phòng thử đồ", "ex": "Die Umkleidekabine ist dort hinten.", "exvi": "Phòng thử đồ ở đằng sau kia.", "rule": "compound"},
+  {"noun": "Mantel", "g": "m", "pl": "Mäntel", "vi": "áo măng tô, áo khoác dài", "ex": "Der schwarze Mantel ist sehr warm.", "exvi": "Chiếc áo măng tô đen rất ấm."},
+  {"noun": "Pullover", "g": "m", "pl": "Pullover", "vi": "áo len chui đầu", "ex": "Ich nehme den grünen Pullover.", "exvi": "Tôi lấy chiếc áo len màu xanh lá."},
+  {"noun": "Bluse", "g": "f", "pl": "Blusen", "vi": "áo sơ mi nữ", "ex": "Die weiße Bluse ist schön.", "exvi": "Chiếc áo sơ mi trắng đẹp.", "rule": "e"},
+  {"noun": "Gürtel", "g": "m", "pl": "Gürtel", "vi": "thắt lưng", "ex": "Der braune Gürtel passt gut.", "exvi": "Chiếc thắt lưng nâu rất hợp."},
+  {"noun": "Mütze", "g": "f", "pl": "Mützen", "vi": "mũ len", "ex": "Die rote Mütze ist billig.", "exvi": "Chiếc mũ len đỏ rẻ.", "rule": "e"},
+  {"noun": "Stiefel", "g": "m", "pl": "Stiefel", "vi": "giày bốt", "ex": "Die Stiefel sind zu eng.", "exvi": "Đôi bốt chật quá."},
+  {"verb": "anprobieren", "p3": "probiert an", "pf": "hat anprobiert", "sep": true, "vi": "thử (quần áo)", "ex": "Kann ich die Jacke anprobieren?", "exvi": "Tôi thử chiếc áo khoác được không?"},
+  {"verb": "passen", "p3": "passt", "pf": "hat gepasst", "vi": "vừa, hợp", "ex": "Die Hose passt mir nicht.", "exvi": "Cái quần không vừa với tôi.", "tip": "passen + Dativ: Das passt mir."},
+  {"verb": "tragen", "p3": "trägt", "pf": "hat getragen", "vi": "mặc; mang, xách", "ex": "Sie trägt heute einen Hut.", "exvi": "Hôm nay cô ấy đội mũ.", "tip": "a → ä: du trägst, er trägt."},
+  {"word": "eng", "pos": "adj", "vi": "chật, hẹp", "ex": "Die Hose ist zu eng.", "exvi": "Cái quần chật quá."},
+  {"word": "modern", "pos": "adj", "vi": "hiện đại, hợp mốt", "ex": "Das Kleid ist sehr modern.", "exvi": "Chiếc đầm rất hợp mốt.", "tip": "Trọng âm sau: mo-DERN."},
+  {"word": "grün", "pos": "adj", "vi": "màu xanh lá", "ex": "Ich mag die grüne Jacke.", "exvi": "Tôi thích chiếc áo khoác xanh lá."},
+  {"word": "gelb", "pos": "adj", "vi": "màu vàng", "ex": "Das gelbe T-Shirt kostet zehn Euro.", "exvi": "Áo phông vàng giá mười euro."}
+ ],
+ "grammar": {
+  "id": "de-g-adjektiv-bestimmt",
+  "title_vi": "Đuôi tính từ sau mạo từ xác định (der, die, das)",
+  "explain_vi": [
+   "Tính từ đứng TRƯỚC danh từ phải thêm đuôi. (Đứng sau sein thì không: Der Rock ist rot.)",
+   "Sau der/die/das (và dieser, welcher, jeder) đuôi chỉ có -e hoặc -en.",
+   "-e ở: Nominativ cả ba giống (der rote Rock, die rote Jacke, das rote Kleid) và Akkusativ giống cái, giống trung (die rote Jacke, das rote Kleid).",
+   "-en ở MỌI chỗ còn lại: Akkusativ giống đực (den roten Rock), mọi Dativ (dem roten Rock, der roten Jacke), mọi số nhiều (die roten Schuhe).",
+   "Mẹo: nhớ \"5 chỗ -e\" trong bảng (3 Nominativ + 2 Akkusativ), còn lại là -en.",
+   "Hỏi chọn món: Welcher Rock? Welche Jacke? Welches Kleid? — Dieser hier. / Die blaue."
+  ],
+  "table": {
+   "head": ["", "giống đực", "giống cái", "giống trung", "số nhiều"],
+   "rows": [
+    ["Nom", "der rote Rock", "die rote Jacke", "das rote Kleid", "die roten Schuhe"],
+    ["Akk", "den roten Rock", "die rote Jacke", "das rote Kleid", "die roten Schuhe"],
+    ["Dat", "dem roten Rock", "der roten Jacke", "dem roten Kleid", "den roten Schuhen"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt tính từ đứng SAU danh từ và không đổi: \"chiếc váy đỏ\". Tiếng Đức tính từ đứng TRƯỚC và đổi đuôi theo giống và cách: der rote Rock, den roten Rock. Đây là phần khó nhất của A2, đừng nản: học thuộc bảng và luyện game nhiều lần là quen.",
+  "correct": ["Der rote Rock ist schön.", "Ich nehme den roten Rock.", "Die blauen Schuhe passen mir.", "Mit dem schwarzen Mantel ist mir warm."],
+  "wrong": [
+   {"text": "Ich nehme den rote Rock.", "fix": "Ich nehme den roten Rock.", "why_vi": "Akkusativ giống đực → -en."},
+   {"text": "Die blaue Schuhe sind schön.", "fix": "Die blauen Schuhe sind schön.", "why_vi": "Số nhiều → -en."},
+   {"text": "Das Kleid ist rote.", "fix": "Das Kleid ist rot.", "why_vi": "Sau sein không thêm đuôi."},
+   {"text": "Der grünen Pullover ist teuer.", "fix": "Der grüne Pullover ist teuer.", "why_vi": "Nominativ → -e."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Mua áo khoác mùa đông",
+  "lines": [
+   {"speaker": "Verkäufer", "text": "Guten Tag! Kann ich Ihnen helfen?", "vi": "Xin chào! Tôi giúp gì được ạ?"},
+   {"speaker": "Lan", "text": "Ja, ich suche einen warmen Mantel. Wie viel kostet der schwarze Mantel dort?", "vi": "Vâng, tôi tìm một chiếc áo măng tô ấm. Chiếc màu đen kia giá bao nhiêu?"},
+   {"speaker": "Verkäufer", "text": "Der kostet 120 Euro. Welche Größe haben Sie?", "vi": "Chiếc đó 120 euro. Chị mặc cỡ nào?"},
+   {"speaker": "Lan", "text": "Größe 36. Kann ich ihn anprobieren?", "vi": "Cỡ 36. Tôi thử được không?"},
+   {"speaker": "Verkäufer", "text": "Natürlich. Die Umkleidekabine ist dort hinten.", "vi": "Tất nhiên. Phòng thử ở đằng sau kia."},
+   {"speaker": "Lan", "text": "Hmm, der schwarze Mantel ist zu eng. Haben Sie den grauen Mantel in Größe 38?", "vi": "Hừm, chiếc màu đen chật quá. Anh có chiếc màu xám cỡ 38 không?"}
+  ],
+  "questions": [
+   {"q_vi": "Was kostet der schwarze Mantel?", "options": ["120 Euro", "100 Euro", "220 Euro"], "answer": 0},
+   {"q_vi": "Welche Größe hat Lan?", "options": ["36", "38", "40"], "answer": 0},
+   {"q_vi": "Warum möchte sie einen anderen Mantel?", "options": ["Der schwarze ist zu eng.", "Er ist zu teuer.", "Die Farbe ist hässlich."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Quảng cáo giảm giá",
+  "text": "Großer Winterverkauf! Alle warmen Mäntel jetzt 30 % billiger. Die roten und grünen Mützen kosten nur 5 Euro. Der beliebte schwarze Pullover ist wieder da, in allen Größen. Die Umkleidekabinen sind im ersten Stock. Nur bis Samstag!",
+  "vi": "Đại hạ giá mùa đông! Tất cả áo măng tô ấm giờ rẻ hơn 30%. Mũ len đỏ và xanh lá chỉ 5 euro. Chiếc áo len đen được ưa chuộng đã có hàng lại, đủ mọi cỡ. Phòng thử đồ ở tầng một. Chỉ đến thứ bảy!",
+  "questions": [
+   {"q_vi": "Wie viel billiger sind die Mäntel?", "options": ["30 %", "50 %", "5 %"], "answer": 0},
+   {"q_vi": "Was kostet eine Mütze?", "options": ["5 Euro", "30 Euro", "10 Euro"], "answer": 0},
+   {"q_vi": "Wo sind die Umkleidekabinen?", "options": ["im ersten Stock", "im Keller", "neben der Kasse"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Kann ich den blauen Pullover anprobieren?", "vi": "Tôi thử chiếc áo len xanh được không?"},
+  {"text": "Der Mantel ist zu eng.", "vi": "Áo măng tô chật quá."},
+  {"text": "Haben Sie die Jacke in Größe 38?", "vi": "Anh có áo khoác cỡ 38 không?"},
+  {"text": "Ich nehme die rote Mütze.", "vi": "Tôi lấy chiếc mũ len đỏ."},
+  {"text": "Die Farbe passt gut zu Ihnen.", "vi": "Màu này hợp với ông/bà lắm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich nehme den roten Rock.", "vi": "Tôi lấy chiếc chân váy đỏ."},
+   {"answer": "Der schwarze Mantel ist warm.", "vi": "Áo măng tô đen ấm."},
+   {"answer": "Kann ich die Jacke anprobieren?", "vi": "Tôi thử áo khoác được không?"},
+   {"answer": "Die blauen Schuhe passen mir.", "vi": "Đôi giày xanh vừa với tôi."},
+   {"answer": "Welche Größe haben Sie?", "vi": "Quý khách mặc cỡ nào?"}
+  ],
+  "gap": [
+   {"text": "Der rot___ Rock ist schön.", "vi": "Chân váy đỏ đẹp.", "options": ["e", "en"], "answer": "e", "hint_vi": "Nominativ giống đực → -e"},
+   {"text": "Ich kaufe den rot___ Rock.", "vi": "Tôi mua chân váy đỏ.", "options": ["en", "e"], "answer": "en", "hint_vi": "Akkusativ giống đực → -en"},
+   {"text": "Die grün___ Jacke ist teuer.", "vi": "Áo khoác xanh lá đắt.", "options": ["e", "en"], "answer": "e", "hint_vi": "Nominativ giống cái → -e"},
+   {"text": "Die schwarz___ Stiefel sind zu eng.", "vi": "Đôi bốt đen chật quá.", "options": ["en", "e"], "answer": "en", "hint_vi": "số nhiều → -en"},
+   {"text": "Ich nehme das gelb___ T-Shirt.", "vi": "Tôi lấy áo phông vàng.", "options": ["e", "en"], "answer": "e", "hint_vi": "Akkusativ giống trung → -e"},
+   {"text": "Mit dem weiß___ Hemd siehst du gut aus.", "vi": "Mặc áo sơ mi trắng trông bạn đẹp đấy.", "options": ["en", "e"], "answer": "en", "hint_vi": "Dativ → luôn -en"}
+  ],
+  "dictation": [
+   {"text": "Ich nehme den roten Rock.", "vi": "Tôi lấy chiếc chân váy đỏ."},
+   {"text": "Die Hose ist zu eng.", "vi": "Cái quần chật quá."},
+   {"text": "Welche Größe haben Sie?", "vi": "Quý khách mặc cỡ nào?"}
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách mua áo dài", "scene_vi": "Ở tiệm may Hội An, mày giúp bà Becker chọn áo dài (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Becker", "text": "Welches Kleid finden Sie schöner?", "vi": "Cô thấy chiếc nào đẹp hơn?"},
+    {"choose": [
+     {"text": "Ich finde das blaue Kleid sehr schön.", "ok": true, "why_vi": "Akkusativ giống trung → das blaue."},
+     {"text": "Ich finde das blauen Kleid sehr schön.", "ok": false, "why_vi": "Akkusativ giống trung sau das → -e."}
+    ]},
+    {"speaker": "Frau Becker", "text": "Gut. Kann ich es anprobieren?", "vi": "Được. Tôi thử được không?"},
+    {"choose": [
+     {"text": "Natürlich. Die Umkleidekabine ist dort hinten.", "ok": true, "why_vi": "Chỉ phòng thử đồ."},
+     {"text": "Natürlich. Sie können es anprobierst.", "ok": false, "why_vi": "Sau können dùng nguyên mẫu: anprobieren."}
+    ]},
+    {"speaker": "Frau Becker", "text": "Hmm, es ist ein bisschen eng.", "vi": "Hừm, hơi chật một chút."},
+    {"choose": [
+     {"text": "Kein Problem. Die Schneiderin kann es bis morgen ändern.", "ok": true, "why_vi": "Gợi ý thợ may sửa, rất hợp ở Hội An."},
+     {"text": "Kein Problem. Nehmen Sie den engen Kleid.", "ok": false, "why_vi": "das Kleid (giống trung): das enge Kleid; và khuyên lấy đồ chật là không hợp."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "nehme", "den", "rote", "Rock."], "wrong": 3, "fix": "roten", "why_vi": "Akkusativ giống đực → -en."},
+   {"words": ["Die", "blaue", "Schuhe", "sind", "teuer."], "wrong": 1, "fix": "blauen", "why_vi": "Số nhiều → -en."},
+   {"words": ["Der", "grünen", "Pullover", "ist", "warm."], "wrong": 1, "fix": "grüne", "why_vi": "Nominativ → -e."},
+   {"words": ["Das", "Kleid", "ist", "rote."], "wrong": 3, "fix": "rot.", "why_vi": "Sau sein không đuôi."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Der ___ Mantel ist teuer.", "options": ["schwarze", "schwarzen", "schwarz"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich kaufe den ___ Mantel.", "options": ["schwarze", "schwarzen"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Die ___ Schuhe passen mir.", "options": ["neue", "neuen"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich nehme die ___ Bluse.", "options": ["weiße", "weißen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Mit dem ___ Gürtel sieht es besser aus.", "options": ["braune", "braunen"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"anprobieren\" nghĩa là gì?", "options": ["thử (quần áo)", "mua", "trả lại"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"eng\" nghĩa là gì?", "options": ["chật", "rộng", "dài"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cỡ, kích thước\"", "answer": ["die Größe"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Điền đuôi: Ich mag den grün__ Pullover. (gõ cả từ: grün…)", "answer": ["grünen", "gruenen"]},
+  {"type": "listen", "skill": "listening", "audio": "Der schwarze Mantel ist zu eng.", "q_vi": "Vấn đề của áo măng tô đen?", "options": ["chật quá", "đắt quá", "dài quá"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Haben Sie den grauen Mantel in Größe 38?", "q_vi": "Khách hỏi cỡ nào?", "options": ["38", "36", "48"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Die roten und grünen Mützen kosten nur 5 Euro.", "q_vi": "Was kostet nur 5 Euro?", "options": ["die Mützen", "die Mäntel", "die Pullover"], "answer": 0}
+ ]}
+}

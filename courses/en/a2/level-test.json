@@ -1,0 +1,65 @@
+{
+ "id": "en-a2-level",
+ "course": "en",
+ "level": "A2",
+ "title_vi": "Thi thử cuối cấp A2 (kiểu A2 Key)",
+ "note_vi": "Bài thi thử này mô phỏng cấu trúc Cambridge A2 Key ở dạng rút gọn: đề thật có Reading & Writing (7 phần, 1 giờ), Listening (5 phần, khoảng 30 phút, mỗi bài nghe 2 lần) và Speaking (2 phần, thi theo cặp). Câu hỏi do app tự viết, không phải đề thật, và ít câu hơn. Phần tranh của bài viết kể chuyện được thay bằng mô tả bằng chữ. Nghe và Đọc chấm tự động; Viết và Nói tự chấm theo checklist.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "listening", "title": "Listening (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe đoạn hội thoại, tin nhắn thoại, thông báo ngắn (nghe lại tối đa 2 lần như đề thật) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Woman: What time does the museum open on Sundays? Man: It usually opens at nine, but on Sundays it opens at ten.", "q_vi": "Chủ nhật bảo tàng mở cửa lúc mấy giờ?", "options": ["10:00", "9:00", "Chủ nhật đóng cửa"], "answer": 0},
+    {"audio": "Man: How did you get to Hoi An? Woman: I wanted to take the train, but it was full, so I went by bus.", "q_vi": "Người phụ nữ đến Hội An bằng gì?", "options": ["xe buýt", "tàu hỏa", "máy bay"], "answer": 0},
+    {"audio": "Hi Sam, it's Kate. I'm going to be late for dinner. My meeting finishes at seven, so I'll see you at the restaurant at half past seven.", "q_vi": "Kate sẽ đến nhà hàng lúc mấy giờ?", "options": ["7:30", "7:00", "8:30"], "answer": 0},
+    {"audio": "Good morning, everyone. Today's boat trip is cancelled because of the storm. We're going to visit the cave tomorrow instead.", "q_vi": "Vì sao chuyến đi thuyền bị hủy?", "options": ["vì bão", "vì thuyền hỏng", "vì ít khách"], "answer": 0},
+    {"audio": "Woman: Have you ever been to Sa Pa? Man: Yes, I went there last winter. It was much colder than Hanoi, so bring a warm jacket.", "q_vi": "Người đàn ông khuyên mang gì?", "options": ["áo khoác ấm", "ô", "kem chống nắng"], "answer": 0},
+    {"audio": "Man: Which room would you like? Woman: The one with the sea view is more expensive, but I'd like it. It's our anniversary.", "q_vi": "Người phụ nữ chọn phòng nào?", "options": ["phòng nhìn ra biển", "phòng rẻ hơn", "phòng ở tầng trệt"], "answer": 0},
+    {"audio": "Attention, please. The flight to Da Nang will now leave from gate twelve, not gate eight.", "q_vi": "Chuyến bay đi Đà Nẵng ở cổng nào?", "options": ["12", "8", "20"], "answer": 0},
+    {"audio": "Woman: What were you doing when the lights went out? Man: I was cooking dinner, so I had to finish it with a candle!", "q_vi": "Người đàn ông đang làm gì khi mất điện?", "options": ["nấu bữa tối", "xem tivi", "đọc sách"], "answer": 0}
+   ]
+  },
+  {
+   "id": "reading", "title": "Reading (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc biển báo, tin nhắn, email và đoạn văn ngắn rồi chọn đáp án (giống Part 1–5 của A2 Key).",
+   "items": [
+    {"passage": "TEMPLE VISITORS: Please cover your shoulders and knees. Shoes must be left at the door.", "q_vi": "Biển báo nói gì?", "options": ["Khách phải để giày ở cửa.", "Khách không cần cởi giày.", "Khách không được vào chùa."], "answer": 0},
+    {"passage": "Hi Mia, the cooking class starts at 4 p.m., not 3 p.m. You don't have to bring anything – they give you everything. See you there! Ben", "q_vi": "Mia cần mang gì?", "options": ["không cần mang gì", "đồ nấu ăn", "tiền mặt"], "answer": 0},
+    {"passage": "FOR SALE: Bike, nearly new, only used twice. Cheaper than in the shop! Call Tuan after 6 p.m.", "q_vi": "Nên gọi Tuấn lúc nào?", "options": ["sau 6 giờ tối", "buổi sáng", "bất cứ lúc nào"], "answer": 0},
+    {"passage": "Dear guests, breakfast is served on the second floor from 6:30 to 9:30. If you are leaving early, you can ask for a breakfast box at reception.", "q_vi": "Khách đi sớm có thể làm gì?", "options": ["xin hộp đồ ăn sáng ở lễ tân", "ăn sáng lúc 5 giờ", "ăn sáng trong phòng miễn phí"], "answer": 0},
+    {"passage": "Last year, Linh started working as a tour guide in Hue. At the beginning, she was very nervous because her English wasn't very good. She practiced every evening with videos and talked to tourists as often as she could. Now she speaks much more confidently, and guests often write nice reviews about her.", "q_vi": "Vì sao lúc đầu Linh lo lắng?", "options": ["Tiếng Anh của cô chưa tốt", "Cô không biết đường", "Khách không thân thiện"], "answer": 0},
+    {"passage": "Last year, Linh started working as a tour guide in Hue. At the beginning, she was very nervous because her English wasn't very good. She practiced every evening with videos and talked to tourists as often as she could. Now she speaks much more confidently, and guests often write nice reviews about her.", "q_vi": "Bây giờ thế nào?", "options": ["Cô nói tự tin hơn nhiều", "Cô vẫn rất lo", "Cô đã nghỉ việc"], "answer": 0},
+    {"passage": "Ha Long Bay is one of the most popular places in Vietnam. Most visitors stay on a boat for one ___ two nights.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["or", "but", "so"], "answer": 0},
+    {"passage": "I have ___ been to Phu Quoc, but I'd love to go there next summer.", "q_vi": "Chọn từ điền vào chỗ trống:", "options": ["never", "ever", "yet"], "answer": 0}
+   ]
+  },
+  {
+   "id": "writing", "title": "Writing (Viết)", "skill": "writing",
+   "intro_vi": "Hai bài viết giống Part 6 và Part 7 của A2 Key. Viết xong mới mở bài mẫu, rồi tự chấm theo checklist.",
+   "tasks": [
+    {
+     "title_vi": "Email ngắn (25 từ trở lên)",
+     "prompt_vi": "Bạn người Mỹ tên Alex sắp đến Hà Nội và muốn đi chơi với mày. Viết email cho Alex: nói hai người sẽ đi đâu, đi lúc nào, và Alex nên mang theo gì.",
+     "checklist_vi": ["Có lời chào (Hi Alex,)", "Có nơi sẽ đi (going to / will)", "Có thời gian", "Có lời khuyên mang gì (You should bring …)", "Có lời kết (See you soon / Best wishes)", "Từ 25 từ trở lên"],
+     "sample": "Hi Alex, I'm so happy you're coming to Hanoi! On Saturday morning we're going to visit the Old Quarter and try egg coffee. It's going to be hot, so you should bring a hat and some water. See you soon, Lan"
+    },
+    {
+     "title_vi": "Kể chuyện theo tranh (35 từ trở lên)",
+     "prompt_vi": "Ba bức tranh (mô tả bằng chữ): (1) Một cô gái đang đi dạo trong công viên với chiếc điện thoại. (2) Trời đột nhiên mưa, cô chạy vào một quán cà phê và để quên điện thoại trên ghế đá. (3) Một cậu bé mang điện thoại đến trả cho cô. Viết câu chuyện bằng quá khứ.",
+     "checklist_vi": ["Kể đủ cả ba tranh", "Dùng quá khứ đơn đúng (động từ bất quy tắc: ran, left, gave…)", "Có quá khứ tiếp diễn (was walking …)", "Có từ nối (suddenly, so, because, then, finally)", "Từ 35 từ trở lên", "Có a/an/the đúng chỗ"],
+     "sample": "Last Sunday Mai was walking in the park with her phone. Suddenly, it started to rain, so she ran into a cafe. She left her phone on a bench. Ten minutes later, a little boy came into the cafe and gave her the phone. Mai was very happy and bought him an ice cream."
+    }
+   ]
+  },
+  {
+   "id": "speaking", "title": "Speaking (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo cặp với giám khảo. Ở đây mày tự luyện: đọc câu hỏi, thu âm, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Phần 1: Phỏng vấn", "prompt": "What's your name? Where do you live? Do you work or are you a student? What do you usually do at the weekend? Tell me about a place you visited last year.", "prompt_vi": "Trả lời từng câu hỏi, mỗi câu 1–3 câu. Câu cuối kể dài hơn (quá khứ đơn).", "sample": "I live in Hanoi with my family. I'm a tourism student. At the weekend I usually meet my friends or study English. Last year I visited Da Lat. It was cooler than Hanoi, and the flowers were beautiful."},
+    {"title_vi": "Phần 2: Thảo luận", "prompt": "Here are five ways to spend a day off: going to the beach, visiting a museum, shopping, cooking at home, hiking in the mountains. Which do you like best? Why?", "prompt_vi": "Nói mày thích và không thích hoạt động nào, vì sao (dùng because, so sánh hơn/nhất, I think…).", "sample": "I think hiking is the best way to spend a day off, because the air in the mountains is fresh. Shopping is more boring for me. I don't really like museums, but they're good when it rains."}
+   ],
+   "checklist_vi": ["Trả lời đủ ý, không chỉ yes/no", "Quá khứ đơn đúng khi kể chuyện", "Có lý do (because) và so sánh (better, more … than)", "Phát âm rõ đuôi -ed, -s", "Nói trôi chảy, không dừng quá lâu"]
+  }
+ ]
+}

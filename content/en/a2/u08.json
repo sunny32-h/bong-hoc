@@ -1,0 +1,156 @@
+{
+ "id": "en-a2-u08", "level": "A2", "order": 8,
+ "title": "Rules & advice", "title_vi": "Quy định, lời khuyên",
+ "can_do_vi": ["Tôi có thể nhắc khách quy định khi vào chùa, bảo tàng, lên thuyền.", "Tôi dùng must, mustn't, have to, don't have to, should, shouldn't đúng nghĩa.", "Tôi khuyên khách lịch sự: You should…"],
+ "vocab": [
+  {"noun": "rule", "art": "a", "pl": "rules", "ps": "z", "vi": "quy định, luật lệ", "ex": "There are some rules in the temple.", "exvi": "Trong chùa có một số quy định.", "col": ["follow the rules", "break a rule"]},
+  {"noun": "sign", "art": "a", "pl": "signs", "ps": "z", "vi": "biển báo", "ex": "The sign says you mustn't smoke here.", "exvi": "Biển báo ghi không được hút thuốc ở đây.", "tip": "g câm: /saɪn/."},
+  {"noun": "temple", "art": "a", "pl": "temples", "ps": "z", "vi": "đền, chùa", "ex": "You should cover your shoulders in the temple.", "exvi": "Trong chùa nên che vai.", "tip": "Chùa Phật giáo hay gọi pagoda; đền thờ (như Văn Miếu) gọi temple."},
+  {"noun": "helmet", "art": "a", "pl": "helmets", "ps": "s", "vi": "mũ bảo hiểm", "ex": "You have to wear a helmet on a motorbike.", "exvi": "Đi xe máy phải đội mũ bảo hiểm."},
+  {"noun": "uniform", "art": "a", "pl": "uniforms", "ps": "z", "vi": "đồng phục", "ex": "Hotel staff have to wear a uniform.", "exvi": "Nhân viên khách sạn phải mặc đồng phục.", "tip": "u đọc /j/ → a uniform."},
+  {"noun": "shoe", "art": "a", "pl": "shoes", "ps": "z", "vi": "giày", "ex": "Please take off your shoes before you go in.", "exvi": "Vui lòng cởi giày trước khi vào.", "forms": ["shoes"]},
+  {"verb": "allow", "s3": "allows", "past": "allowed", "vi": "cho phép", "ex": "Photos are not allowed in this room.", "exvi": "Không được chụp ảnh trong phòng này.", "tip": "allow đọc /əˈlaʊ/, vần với how."},
+  {"verb": "smoke", "s3": "smokes", "past": "smoked", "vi": "hút thuốc", "ex": "You mustn't smoke on the boat.", "exvi": "Không được hút thuốc trên thuyền."},
+  {"verb": "touch", "s3": "touches", "past": "touched", "vi": "chạm, sờ", "ex": "Please don't touch the statues.", "exvi": "Vui lòng không chạm vào tượng."},
+  {"verb": "follow", "s3": "follows", "past": "followed", "vi": "đi theo; tuân theo", "ex": "Please follow me and stay together.", "exvi": "Mọi người đi theo tôi và đi cùng nhau nhé."},
+  {"verb": "cover", "s3": "covers", "past": "covered", "vi": "che, phủ", "ex": "You should cover your knees in the pagoda.", "exvi": "Ở chùa nên che đầu gối."},
+  {"verb": "respect", "s3": "respects", "past": "respected", "vi": "tôn trọng", "ex": "We should respect local customs.", "exvi": "Chúng ta nên tôn trọng phong tục địa phương."},
+  {"verb": "remember", "s3": "remembers", "past": "remembered", "vi": "nhớ", "ex": "Remember to drink a lot of water.", "exvi": "Nhớ uống nhiều nước nhé."},
+  {"word": "should", "pos": "modal", "vi": "nên", "ex": "You should try the local food.", "exvi": "Bạn nên thử món địa phương.", "tip": "should + nguyên mẫu (không có to); l câm: /ʃʊd/."},
+  {"word": "must", "pos": "modal", "vi": "phải", "ex": "You must show your ticket at the gate.", "exvi": "Phải xuất trình vé ở cổng."},
+  {"word": "polite", "pos": "adj", "vi": "lịch sự", "ex": "It's polite to use both hands.", "exvi": "Dùng cả hai tay là lịch sự."}
+ ],
+ "grammar": {
+  "id": "en-g-should-must-have-to",
+  "title_vi": "must / have to / should — và dạng phủ định",
+  "explain_vi": [
+   "must + nguyên mẫu: bắt buộc (thường do người nói, biển báo, quy định viết): You must show your passport.",
+   "have to + nguyên mẫu: bắt buộc do hoàn cảnh/luật lệ; dùng nhiều trong văn nói Mỹ: I have to work tomorrow. She has to wear a uniform. Quá khứ: had to.",
+   "mustn't = CẤM: You mustn't smoke here. don't have to = KHÔNG CẦN (không bắt buộc): You don't have to pay; it's free. Hai câu này nghĩa rất khác!",
+   "should / shouldn't + nguyên mẫu: lời khuyên: You should bring a jacket. You shouldn't drink tap water.",
+   "Câu hỏi: Do I have to…? Should I…? (Must I… ít dùng, nghe trang trọng).",
+   "Sau must, should không có to và không thêm -s: She must go. He should rest."
+  ],
+  "table": {
+   "head": ["", "nghĩa", "ví dụ"],
+   "rows": [
+    ["must / have to", "phải", "You have to wear a helmet."], ["mustn't", "cấm", "You mustn't touch the statues."],
+    ["don't have to", "không cần", "You don't have to tip, but it's nice."], ["should", "nên", "You should drink a lot of water."],
+    ["shouldn't", "không nên", "You shouldn't walk alone at night."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"phải\", \"không được\", \"không cần\", \"nên\" rất rõ ràng. Bẫy lớn nhất: dịch \"không phải\" (không cần) thành mustn't. \"Bạn không phải trả tiền\" = You don't have to pay (không cần), còn You mustn't pay = cấm trả tiền! Và \"phải\" không có to sau must: You must go (không nói must to go).",
+  "correct": ["You have to wear a helmet.", "You mustn't smoke here.", "You don't have to pay. It's free.", "You should bring a jacket."],
+  "wrong": [
+   {"text": "You must to show your ticket.", "fix": "You must show your ticket.", "why_vi": "Sau must không có to."},
+   {"text": "It's free. You mustn't pay.", "fix": "It's free. You don't have to pay.", "why_vi": "Không cần → don't have to (mustn't = cấm)."},
+   {"text": "She have to wear a uniform.", "fix": "She has to wear a uniform.", "why_vi": "she → has to."},
+   {"text": "You should to try it.", "fix": "You should try it.", "why_vi": "Sau should không có to."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Dặn dò trước khi vào chùa",
+  "lines": [
+   {"speaker": "Guide", "text": "Before we go into the pagoda, there are a few rules.", "vi": "Trước khi vào chùa có vài quy định."},
+   {"speaker": "Guide", "text": "You have to take off your shoes at the door. And you should cover your shoulders and knees.", "vi": "Mọi người phải cởi giày ở cửa. Và nên che vai, đầu gối."},
+   {"speaker": "Guest", "text": "Can we take photos inside?", "vi": "Chúng tôi chụp ảnh bên trong được không?"},
+   {"speaker": "Guide", "text": "Yes, but you mustn't use the flash, and please don't touch the statues.", "vi": "Được, nhưng không được dùng đèn flash, và vui lòng không chạm vào tượng."},
+   {"speaker": "Guest", "text": "Do we have to pay to go in?", "vi": "Có phải trả tiền vào không?"},
+   {"speaker": "Guide", "text": "No, you don't have to pay. It's free. But you can give a small donation.", "vi": "Không, không cần trả. Miễn phí. Nhưng có thể công đức một chút."}
+  ],
+  "questions": [
+   {"q_vi": "What do the guests have to do at the door?", "options": ["take off their shoes", "pay money", "show their tickets"], "answer": 0},
+   {"q_vi": "What mustn't they use inside?", "options": ["the flash", "their phones", "their bags"], "answer": 0},
+   {"q_vi": "Do they have to pay?", "options": ["No, it's free.", "Yes, a small fee.", "Yes, by card."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Lời khuyên an toàn khi đi xe máy",
+  "text": "Renting a motorbike is a popular way to see Vietnam, but you should be careful. By law, you have to wear a helmet. You also must have a valid driving license. You mustn't drink alcohol and drive. In big cities the traffic is very busy, so you should drive slowly and use your horn. In the mountains the roads can be dangerous after rain. If you are not sure, you don't have to drive yourself: you can book a driver or join a tour.",
+  "vi": "Thuê xe máy là cách phổ biến để khám phá Việt Nam, nhưng nên cẩn thận. Theo luật, bạn phải đội mũ bảo hiểm. Bạn cũng phải có bằng lái hợp lệ. Không được uống rượu bia rồi lái xe. Ở thành phố lớn giao thông rất đông nên nên đi chậm và dùng còi. Trên núi đường có thể nguy hiểm sau mưa. Nếu không chắc chắn, bạn không cần tự lái: có thể thuê tài xế hoặc đi theo tour.",
+  "questions": [
+   {"q_vi": "What do you have to wear by law?", "options": ["a helmet", "a uniform", "a jacket"], "answer": 0},
+   {"q_vi": "What mustn't you do?", "options": ["drink alcohol and drive", "use your horn", "drive slowly"], "answer": 0},
+   {"q_vi": "If you are not sure, what can you do?", "options": ["book a driver", "drive faster", "rent two motorbikes"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "You have to take off your shoes.", "vi": "Mọi người phải cởi giày."},
+  {"text": "You mustn't touch the statues.", "vi": "Không được chạm vào tượng."},
+  {"text": "You don't have to pay. It's free.", "vi": "Không cần trả tiền. Miễn phí."},
+  {"text": "You should drink a lot of water.", "vi": "Mọi người nên uống nhiều nước."},
+  {"text": "Please follow me and stay together.", "vi": "Mọi người đi theo tôi và đi cùng nhau nhé."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "You have to wear a helmet.", "vi": "Phải đội mũ bảo hiểm."},
+   {"answer": "You mustn't smoke here.", "vi": "Không được hút thuốc ở đây."},
+   {"answer": "You don't have to pay.", "vi": "Không cần trả tiền."},
+   {"answer": "You should try the local food.", "vi": "Bạn nên thử đồ ăn địa phương."},
+   {"answer": "She has to wear a uniform.", "vi": "Cô ấy phải mặc đồng phục."}
+  ],
+  "gap": [
+   {"text": "It's free. You ___ pay.", "vi": "Miễn phí. Không cần trả tiền.", "options": ["don't have to", "mustn't", "should"], "answer": "don't have to", "hint_vi": "không cần → don't have to"},
+   {"text": "You ___ smoke on the boat. It's dangerous.", "vi": "Không được hút thuốc trên thuyền. Nguy hiểm.", "options": ["mustn't", "don't have to", "should"], "answer": "mustn't", "hint_vi": "cấm → mustn't"},
+   {"text": "It's cold in Sa Pa. You ___ bring a jacket.", "vi": "Sa Pa lạnh. Bạn nên mang áo khoác.", "options": ["should", "mustn't", "don't have to"], "answer": "should", "hint_vi": "lời khuyên → should"},
+   {"text": "He ___ to work on Sunday.", "vi": "Anh ấy phải làm việc chủ nhật.", "options": ["has", "have", "must"], "answer": "has", "hint_vi": "he → has to"},
+   {"text": "You must ___ your passport.", "vi": "Bạn phải xuất trình hộ chiếu.", "options": ["show", "to show", "shows"], "answer": "show", "hint_vi": "must + nguyên mẫu"},
+   {"text": "Please don't ___ the statues.", "vi": "Vui lòng không chạm vào tượng.", "options": ["touch", "touches", "to touch"], "answer": "touch", "hint_vi": "don't + nguyên mẫu"}
+  ],
+  "dictation": [
+   {"text": "You have to wear a helmet.", "vi": "Phải đội mũ bảo hiểm."},
+   {"text": "You mustn't smoke here.", "vi": "Không được hút thuốc ở đây."},
+   {"text": "You should rest.", "vi": "Bạn nên nghỉ ngơi."}
+  ],
+  "dialogue": {
+   "title_vi": "Tư vấn khách trước chuyến leo núi", "scene_vi": "Ông Robinson chuẩn bị đi bộ đường dài ở Sa Pa và hỏi mày.",
+   "turns": [
+    {"speaker": "Mr. Robinson", "text": "Do I have to bring my passport on the trek?", "vi": "Đi bộ đường dài tôi có phải mang hộ chiếu không?"},
+    {"choose": [
+     {"text": "You don't have to, but you should bring a copy.", "ok": true, "why_vi": "don't have to = không bắt buộc; should = nên."},
+     {"text": "You mustn't bring it, but you should bring a copy.", "ok": false, "why_vi": "mustn't = cấm mang; sai nghĩa."}
+    ]},
+    {"speaker": "Mr. Robinson", "text": "OK. What else should I bring?", "vi": "Được. Tôi nên mang gì nữa?"},
+    {"choose": [
+     {"text": "You should bring good shoes and a raincoat.", "ok": true, "why_vi": "should + nguyên mẫu."},
+     {"text": "You should to bring good shoes.", "ok": false, "why_vi": "Sau should không có to."}
+    ]},
+    {"speaker": "Mr. Robinson", "text": "Can I go alone?", "vi": "Tôi đi một mình được không?"},
+    {"choose": [
+     {"text": "Sorry, you have to go with a local guide. It's the rule here.", "ok": true, "why_vi": "have to = bắt buộc theo quy định."},
+     {"text": "Sorry, you must to go with a guide.", "ok": false, "why_vi": "Sau must không có to."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["You", "must", "to", "show", "your", "ticket."], "wrong": 2, "fix": "–", "why_vi": "Sau must không có to: bỏ to (gõ –)."},
+   {"words": ["She", "have", "to", "wear", "a", "uniform."], "wrong": 1, "fix": "has", "why_vi": "she → has to."},
+   {"words": ["You", "don't", "has", "to", "pay."], "wrong": 2, "fix": "have", "why_vi": "don't have to (sau don't: nguyên mẫu have)."},
+   {"words": ["You", "should", "drinks", "water."], "wrong": 2, "fix": "drink", "why_vi": "should + nguyên mẫu."}
+  ],
+  "aanthe": [
+   {"word": "uniform", "answer": "a", "why_vi": "u đọc /j/"},
+   {"word": "old temple", "answer": "an", "why_vi": "/oʊ/ là nguyên âm"},
+   {"word": "helmet", "answer": "a", "why_vi": "h đọc rõ"},
+   {"word": "important rule", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "sign", "answer": "a", "why_vi": "/s/ là phụ âm"},
+   {"word": "unusual rule", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "one-way sign", "answer": "a", "why_vi": "one đọc /w/"},
+   {"word": "honest answer", "answer": "an", "why_vi": "h câm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Không cần mang giày\":", "options": ["You don't have to wear shoes.", "You mustn't wear shoes.", "You shouldn't to wear shoes."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Cấm hút thuốc\":", "options": ["You mustn't smoke.", "You don't have to smoke.", "You must smoke."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "She ___ to get up early.", "options": ["has", "have", "must"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "You should ___ some water.", "options": ["drink", "to drink", "drinks"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ I have to pay?", "options": ["Do", "Am", "Must"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"helmet\" nghĩa là gì?", "options": ["mũ bảo hiểm", "đồng phục", "biển báo"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"respect\" nghĩa là gì?", "options": ["tôn trọng", "cho phép", "nhớ"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"quy định\"", "answer": ["rule", "a rule", "rules"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"lịch sự\"", "answer": ["polite"]},
+  {"type": "listen", "skill": "listening", "audio": "You have to take off your shoes at the door.", "q_vi": "Phải làm gì ở cửa?", "options": ["cởi giày", "mua vé", "tắt điện thoại"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "No, you don't have to pay. It's free.", "q_vi": "Có phải trả tiền không?", "options": ["không, miễn phí", "có", "chỉ trả tiền mặt"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "By law, you have to wear a helmet.", "q_vi": "Is wearing a helmet a rule?", "options": ["Yes, it's the law.", "No, it's only advice."], "answer": 0}
+ ]}
+}

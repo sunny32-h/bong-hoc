@@ -1,0 +1,155 @@
+{
+ "id": "en-a2-u09", "level": "A2", "order": 9,
+ "title": "At the hotel", "title_vi": "Ở khách sạn",
+ "can_do_vi": ["Tôi có thể nhận phòng, hỏi tiện ích, báo sự cố ở khách sạn.", "Tôi đưa ra yêu cầu lịch sự với Can I…? Could you…? I'd like…", "Tôi đóng vai lễ tân hoặc giúp khách giao tiếp với lễ tân."],
+ "vocab": [
+  {"noun": "receptionist", "art": "a", "pl": "receptionists", "ps": "s", "vi": "nhân viên lễ tân", "ex": "The receptionist gave us the key.", "exvi": "Lễ tân đưa chìa khóa cho chúng tôi."},
+  {"noun": "towel", "art": "a", "pl": "towels", "ps": "z", "vi": "khăn tắm", "ex": "Could I have two more towels, please?", "exvi": "Cho tôi xin thêm hai cái khăn tắm được không?"},
+  {"noun": "pillow", "art": "a", "pl": "pillows", "ps": "z", "vi": "cái gối", "ex": "I'd like an extra pillow, please.", "exvi": "Cho tôi thêm một cái gối."},
+  {"noun": "blanket", "art": "a", "pl": "blankets", "ps": "s", "vi": "chăn", "ex": "It's cold. Could you bring a blanket?", "exvi": "Lạnh quá. Bạn mang giúp một cái chăn được không?"},
+  {"noun": "elevator", "art": "an", "pl": "elevators", "ps": "z", "vi": "thang máy", "ex": "The elevator is next to the reception desk.", "exvi": "Thang máy ở cạnh quầy lễ tân.", "tip": "Mỹ: elevator; Anh: lift."},
+  {"noun": "floor", "art": "a", "pl": "floors", "ps": "z", "vi": "tầng; sàn nhà", "ex": "Your room is on the fifth floor.", "exvi": "Phòng của anh chị ở tầng năm.", "tip": "Ở Mỹ, first floor là tầng trệt (tầng 1 kiểu Việt Nam)."},
+  {"noun": "view", "art": "a", "pl": "views", "ps": "z", "vi": "tầm nhìn, quang cảnh", "ex": "I'd like a room with a sea view.", "exvi": "Tôi muốn phòng nhìn ra biển."},
+  {"noun": "reservation", "art": "a", "pl": "reservations", "ps": "z", "vi": "sự đặt phòng/chỗ", "ex": "I have a reservation under the name Brown.", "exvi": "Tôi có đặt phòng tên Brown.", "col": ["make a reservation", "have a reservation"]},
+  {"noun": "luggage", "nopl": true, "vi": "hành lý", "ex": "Can I leave my luggage here?", "exvi": "Tôi gửi hành lý ở đây được không?", "tip": "Không đếm được: a piece of luggage, không nói a luggage hay luggages."},
+  {"verb": "borrow", "s3": "borrows", "past": "borrowed", "vi": "mượn", "ex": "Can I borrow an umbrella?", "exvi": "Tôi mượn một cái ô được không?"},
+  {"verb": "order", "s3": "orders", "past": "ordered", "vi": "gọi (món), đặt hàng", "ex": "I'd like to order room service.", "exvi": "Tôi muốn gọi đồ ăn lên phòng."},
+  {"verb": "complain", "s3": "complains", "past": "complained", "vi": "phàn nàn", "ex": "The guest complained about the noise.", "exvi": "Khách phàn nàn về tiếng ồn.", "tip": "complain about something."},
+  {"word": "could", "pos": "modal", "vi": "có thể (lịch sự)", "ex": "Could you call a taxi for me?", "exvi": "Anh/chị gọi giúp tôi một chiếc taxi được không?", "tip": "Could you…? lịch sự hơn Can you…?"},
+  {"word": "would", "pos": "modal", "vi": "sẽ (lịch sự): would like = muốn", "ex": "Would you like some tea?", "exvi": "Anh/chị dùng chút trà nhé?", "tip": "I'd like = I would like: muốn (lịch sự hơn I want)."},
+  {"word": "available", "pos": "adj", "vi": "còn trống, có sẵn", "ex": "Is a double room available tonight?", "exvi": "Tối nay còn phòng đôi không?"},
+  {"word": "comfortable", "pos": "adj", "vi": "thoải mái, êm", "ex": "The bed is very comfortable.", "exvi": "Giường rất êm.", "tip": "Người Mỹ thường đọc 3 âm tiết: /ˈkʌmftərbəl/ hoặc /ˈkʌmftəbəl/."}
+ ],
+ "grammar": {
+  "id": "en-g-requests-can-could-would-like",
+  "title_vi": "Yêu cầu lịch sự: Can / Could / Would you…? · I'd like…",
+  "explain_vi": [
+   "Xin phép làm gì: Can I…? (thân mật) / Could I…? (lịch sự hơn): Could I have a late checkout?",
+   "Nhờ người khác: Can you…? / Could you…? / Would you…? + nguyên mẫu: Could you call a taxi, please?",
+   "Muốn gì (lịch sự): I'd like + danh từ / I'd like to + động từ: I'd like a room with a view. I'd like to check out.",
+   "Mời: Would you like + danh từ / to + động từ? Would you like some tea? — Yes, please. / No, thank you.",
+   "Trả lời yêu cầu: Sure. / Of course. / Certainly. (rất lịch sự) — từ chối: I'm sorry, but…",
+   "I want… nghe khá thẳng; khi làm việc với khách nên dùng I'd like, Could you…, Would you like…"
+  ],
+  "table": {
+   "head": ["mục đích", "mẫu câu", "ví dụ"],
+   "rows": [
+    ["xin phép", "Could I + V?", "Could I leave my luggage here?"], ["nhờ", "Could you + V?", "Could you bring a blanket?"],
+    ["muốn", "I'd like (to)…", "I'd like to order breakfast."], ["mời", "Would you like…?", "Would you like a city map?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt lịch sự nhờ \"ạ\", \"giúp\", \"được không\", \"làm ơn\". Tiếng Anh lịch sự nhờ chọn động từ khuyết thiếu: Could you…? thay vì Give me… Lỗi hay gặp: \"I would like to a room\" (thừa to), \"Could you to help me?\" (thừa to), \"Would you like tea?\" đáp \"Yes, I like\" (đúng phải là Yes, please).",
+  "correct": ["Could you call a taxi for me, please?", "I'd like a room with a sea view.", "Can I borrow an umbrella?", "Would you like some water?"],
+  "wrong": [
+   {"text": "Could you to call a taxi?", "fix": "Could you call a taxi?", "why_vi": "Sau could không có to."},
+   {"text": "I would like to a double room.", "fix": "I would like a double room.", "why_vi": "would like + danh từ (không có to)."},
+   {"text": "Would you like some tea? — Yes, I like.", "fix": "Would you like some tea? — Yes, please.", "why_vi": "Nhận lời mời: Yes, please."},
+   {"text": "Can I have two luggages here?", "fix": "Can I leave two pieces of luggage here?", "why_vi": "luggage không đếm được."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Nhận phòng khách sạn",
+  "lines": [
+   {"speaker": "Receptionist", "text": "Good afternoon. How can I help you?", "vi": "Chào buổi chiều. Tôi có thể giúp gì ạ?"},
+   {"speaker": "Guest", "text": "Hi, I have a reservation under the name Clark.", "vi": "Chào, tôi có đặt phòng tên Clark."},
+   {"speaker": "Receptionist", "text": "Yes, Ms. Clark, a double room for three nights. Could I see your passport, please?", "vi": "Vâng, bà Clark, phòng đôi ba đêm. Cho tôi xem hộ chiếu được không ạ?"},
+   {"speaker": "Guest", "text": "Here you are. Is a room with a sea view available?", "vi": "Đây. Còn phòng nhìn ra biển không?"},
+   {"speaker": "Receptionist", "text": "Yes, room 708 on the seventh floor. The elevator is on your left. Would you like some help with your luggage?", "vi": "Có, phòng 708 tầng bảy. Thang máy bên trái. Bà có cần giúp mang hành lý không?"},
+   {"speaker": "Guest", "text": "Yes, please. And could I have an extra pillow?", "vi": "Có, cảm ơn. Và cho tôi thêm một cái gối được không?"}
+  ],
+  "questions": [
+   {"q_vi": "How many nights is Ms. Clark staying?", "options": ["three", "two", "seven"], "answer": 0},
+   {"q_vi": "Which floor is her room on?", "options": ["the seventh floor", "the third floor", "the eighth floor"], "answer": 0},
+   {"q_vi": "What extra thing does she ask for?", "options": ["a pillow", "a towel", "a blanket"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Thông tin cho khách trong phòng",
+  "text": "Welcome to the Lotus Hotel! Breakfast is served from 6:30 to 10:00 on the second floor. If you would like room service, please call 9 from your room phone. Towels are changed every day; if you need more, please ask the receptionist. Umbrellas are available at the front desk, and you can borrow one for free. Checkout time is 12:00. If you would like a late checkout, please ask us one day before. We hope you have a comfortable stay!",
+  "vi": "Chào mừng đến khách sạn Lotus! Bữa sáng phục vụ từ 6:30 đến 10:00 ở tầng hai. Nếu muốn gọi đồ lên phòng, xin bấm số 9 trên điện thoại phòng. Khăn tắm được thay hằng ngày; nếu cần thêm, xin hỏi lễ tân. Ô có sẵn ở quầy lễ tân và quý khách có thể mượn miễn phí. Giờ trả phòng là 12:00. Nếu muốn trả phòng muộn, xin báo trước một ngày. Chúc quý khách có kỳ lưu trú thoải mái!",
+  "questions": [
+   {"q_vi": "Where is breakfast served?", "options": ["on the second floor", "in your room", "at the front desk"], "answer": 0},
+   {"q_vi": "How much does it cost to borrow an umbrella?", "options": ["nothing", "one dollar", "ten dollars"], "answer": 0},
+   {"q_vi": "When should you ask for a late checkout?", "options": ["one day before", "at 12:00", "at breakfast"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I have a reservation under the name Nguyen.", "vi": "Tôi có đặt phòng tên Nguyễn."},
+  {"text": "Could I have an extra towel, please?", "vi": "Cho tôi xin thêm một cái khăn được không?"},
+  {"text": "I'd like a room with a view.", "vi": "Tôi muốn phòng có tầm nhìn đẹp."},
+  {"text": "Could you call a taxi for me?", "vi": "Anh/chị gọi giúp tôi taxi được không?"},
+  {"text": "Would you like some help with your luggage?", "vi": "Anh/chị có cần giúp mang hành lý không?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Could you call a taxi for me?", "vi": "Bạn gọi giúp tôi taxi được không?"},
+   {"answer": "I'd like a room with a sea view.", "vi": "Tôi muốn phòng nhìn ra biển."},
+   {"answer": "Can I borrow an umbrella?", "vi": "Tôi mượn một cái ô được không?"},
+   {"answer": "Would you like some water?", "vi": "Anh/chị dùng chút nước nhé?"},
+   {"answer": "Is a double room available?", "vi": "Còn phòng đôi không?"}
+  ],
+  "gap": [
+   {"text": "Could you ___ a blanket, please?", "vi": "Bạn mang giúp một cái chăn được không?", "options": ["bring", "to bring", "brings"], "answer": "bring", "hint_vi": "could + nguyên mẫu"},
+   {"text": "I'd like ___ check out, please.", "vi": "Tôi muốn trả phòng.", "options": ["to", "–", "for"], "answer": "to", "hint_vi": "I'd like to + động từ"},
+   {"text": "Would you like some tea? — Yes, ___.", "vi": "Dùng chút trà nhé? — Vâng, cảm ơn.", "options": ["please", "I like", "I would"], "answer": "please", "hint_vi": "Yes, please"},
+   {"text": "Can I ___ an umbrella?", "vi": "Tôi mượn ô được không?", "options": ["borrow", "lend"], "answer": "borrow", "hint_vi": "mượn → borrow"},
+   {"text": "Your room is on the fifth ___.", "vi": "Phòng ở tầng năm.", "options": ["floor", "view", "elevator"], "answer": "floor", "hint_vi": "tầng → floor"},
+   {"text": "Can I leave my ___ here?", "vi": "Tôi gửi hành lý ở đây được không?", "options": ["luggage", "luggages", "a luggage"], "answer": "luggage", "hint_vi": "không đếm được"}
+  ],
+  "dictation": [
+   {"text": "Could I have a towel?", "vi": "Cho tôi xin một cái khăn."},
+   {"text": "I'd like to check out.", "vi": "Tôi muốn trả phòng."},
+   {"text": "The elevator is on the left.", "vi": "Thang máy ở bên trái."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách báo sự cố phòng", "scene_vi": "Mày làm lễ tân ca tối. Ông Evans gọi xuống từ phòng 512.",
+   "turns": [
+    {"speaker": "Mr. Evans", "text": "Hello, this is room 512. The air conditioner isn't working.", "vi": "Alô, phòng 512 đây. Máy lạnh không chạy."},
+    {"choose": [
+     {"text": "I'm sorry to hear that. I'll send someone right away.", "ok": true, "why_vi": "Xin lỗi lịch sự + đề nghị ngay (I'll)."},
+     {"text": "OK. You want someone?", "ok": false, "why_vi": "Cộc lốc; nên xin lỗi và đề nghị giúp."}
+    ]},
+    {"speaker": "Mr. Evans", "text": "Thank you. Could I also have another blanket?", "vi": "Cảm ơn. Cho tôi thêm một cái chăn nữa được không?"},
+    {"choose": [
+     {"text": "Of course. Would you like an extra pillow too?", "ok": true, "why_vi": "Would you like + danh từ: mời lịch sự."},
+     {"text": "Of course. Would you like to an extra pillow?", "ok": false, "why_vi": "Would you like + danh từ (không có to)."}
+    ]},
+    {"speaker": "Mr. Evans", "text": "No, thank you. Just the blanket.", "vi": "Không, cảm ơn. Chỉ cái chăn thôi."},
+    {"choose": [
+     {"text": "Certainly. It'll be there in ten minutes.", "ok": true, "why_vi": "Certainly: rất lịch sự."},
+     {"text": "Certainly. Could you to wait ten minutes?", "ok": false, "why_vi": "Sau could không có to."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Could", "you", "to", "call", "a", "taxi?"], "wrong": 2, "fix": "–", "why_vi": "Sau could không có to: bỏ to (gõ –)."},
+   {"words": ["I", "would", "like", "to", "a", "double", "room."], "wrong": 3, "fix": "–", "why_vi": "would like + danh từ: bỏ to (gõ –)."},
+   {"words": ["Can", "I", "lend", "an", "umbrella?"], "wrong": 2, "fix": "borrow", "why_vi": "Mượn → borrow."},
+   {"words": ["Where", "can", "I", "leave", "my", "luggages?"], "wrong": 5, "fix": "luggage?", "why_vi": "luggage không đếm được."}
+  ],
+  "aanthe": [
+   {"word": "elevator", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "towel", "answer": "a", "why_vi": "/t/ là phụ âm"},
+   {"word": "extra pillow", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "reservation", "answer": "a", "why_vi": "/r/ là phụ âm"},
+   {"word": "hour", "answer": "an", "why_vi": "h câm"},
+   {"word": "ocean view", "answer": "an", "why_vi": "/oʊ/ là nguyên âm"},
+   {"word": "hotel", "answer": "a", "why_vi": "h đọc rõ /h/"},
+   {"word": "uncomfortable bed", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Could you ___ me a taxi?", "options": ["call", "to call", "calling"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I'd like ___ room with a view.", "options": ["a", "to a", "to"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Would you like some coffee? — ___", "options": ["Yes, please.", "Yes, I like.", "Yes, I would like."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu lịch sự nhất:", "options": ["Could you open the window, please?", "Open the window.", "You open the window."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I'd like ___ order breakfast.", "options": ["to", "–", "for"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"elevator\" nghĩa là gì?", "options": ["thang máy", "cầu thang", "tầng"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"available\" nghĩa là gì?", "options": ["còn trống, có sẵn", "thoải mái", "đắt"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"hành lý\"", "answer": ["luggage"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"cái gối\"", "answer": ["pillow", "a pillow"]},
+  {"type": "listen", "skill": "listening", "audio": "Room 708 on the seventh floor.", "q_vi": "Phòng ở tầng mấy?", "options": ["tầng bảy", "tầng tám", "tầng năm"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Could I have an extra pillow?", "q_vi": "Khách xin thêm gì?", "options": ["gối", "khăn", "chăn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Umbrellas are available at the front desk, and you can borrow one for free.", "q_vi": "Do you have to pay for an umbrella?", "options": ["No, it's free.", "Yes, you do."], "answer": 0}
+ ]}
+}

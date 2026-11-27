@@ -1,5 +1,5 @@
 // Bài kiểm tra cuối unit (cũng dùng cho chế độ "Đi nhanh").
-import { h, clear, fill, add } from '../ui/dom.js';
+import { h, clear, fill, add, shuffleChoices } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { store, courseData, findUnit, commit, studied, addXp, skill, mistake, today, startTimer } from '../store.js';
 import { backHeader, feedback, textInput, say, mascotSays, speakButtons } from '../ui/widgets.js';
@@ -36,7 +36,7 @@ export async function testScreen(view, { args, query }) {
   function show() {
     bar.style.width = `${(i / items.length) * 100}%`;
     if (i >= items.length) return end();
-    const it = items[i];
+    const it = shuffleChoices(items[i]);
     const fb = h('div');
     const answer = (ok, given, expected) => {
       if (ok) right++;

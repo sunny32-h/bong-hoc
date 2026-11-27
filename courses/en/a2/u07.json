@@ -1,0 +1,979 @@
+{
+ "id": "en-a2-u07",
+ "course": "en",
+ "level": "A2",
+ "order": 7,
+ "title": "Experiences",
+ "title_vi": "Trải nghiệm",
+ "can_do_vi": [
+  "Tôi có thể hỏi và kể những trải nghiệm đã từng có.",
+  "Tôi dùng hiện tại hoàn thành cơ bản với ever, never, already, yet, just.",
+  "Tôi phân biệt hiện tại hoàn thành (đã từng) với quá khứ đơn (lúc nào cụ thể)."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u07-v01",
+   "lemma": "taste",
+   "pos": "verb",
+   "s3": "tastes",
+   "past": "tasted",
+   "meaning_vi": "nếm; có vị",
+   "examples": [
+    {
+     "en": "Have you ever tasted durian?",
+     "vi": "Bạn đã bao giờ ăn thử sầu riêng chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/teɪst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v02",
+   "lemma": "win",
+   "pos": "verb",
+   "s3": "wins",
+   "past": "won",
+   "irregular": true,
+   "meaning_vi": "thắng, đoạt",
+   "examples": [
+    {
+     "en": "She has won two prizes this year.",
+     "vi": "Năm nay cô ấy đã đoạt hai giải."
+    }
+   ],
+   "tip_vi": "win – won – won; won đọc /wʌn/ giống one.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v03",
+   "lemma": "break",
+   "pos": "verb",
+   "s3": "breaks",
+   "past": "broke",
+   "irregular": true,
+   "meaning_vi": "làm vỡ, gãy",
+   "examples": [
+    {
+     "en": "I've broken my sunglasses.",
+     "vi": "Tôi làm vỡ kính râm rồi."
+    }
+   ],
+   "tip_vi": "break – broke – broken.",
+   "forms": [
+    "broken"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/breɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v04",
+   "lemma": "fall",
+   "pos": "verb",
+   "s3": "falls",
+   "past": "fell",
+   "irregular": true,
+   "meaning_vi": "ngã, rơi",
+   "examples": [
+    {
+     "en": "He fell off his bike yesterday.",
+     "vi": "Hôm qua anh ấy ngã xe đạp."
+    }
+   ],
+   "tip_vi": "fall – fell – fallen.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɔl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v05",
+   "lemma": "hear",
+   "pos": "verb",
+   "s3": "hears",
+   "past": "heard",
+   "irregular": true,
+   "meaning_vi": "nghe thấy",
+   "examples": [
+    {
+     "en": "Have you heard about the new night market?",
+     "vi": "Bạn nghe nói về chợ đêm mới chưa?"
+    }
+   ],
+   "tip_vi": "hear – heard – heard; heard đọc /hɝd/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhɪɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v06",
+   "lemma": "choose",
+   "pos": "verb",
+   "s3": "chooses",
+   "past": "chose",
+   "irregular": true,
+   "meaning_vi": "chọn",
+   "examples": [
+    {
+     "en": "Have you chosen a hotel yet?",
+     "vi": "Bạn đã chọn khách sạn chưa?"
+    }
+   ],
+   "tip_vi": "choose – chose – chosen.",
+   "forms": [
+    "chosen"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tʃuz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v07",
+   "lemma": "ever",
+   "pos": "adv",
+   "meaning_vi": "đã từng (câu hỏi)",
+   "examples": [
+    {
+     "en": "Have you ever been to Vietnam?",
+     "vi": "Bạn đã từng đến Việt Nam chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɛvə(r)/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v08",
+   "lemma": "already",
+   "pos": "adv",
+   "meaning_vi": "đã … rồi",
+   "examples": [
+    {
+     "en": "We've already seen the pagoda.",
+     "vi": "Chúng tôi đã xem ngôi chùa rồi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɔlˈrɛdi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v09",
+   "lemma": "yet",
+   "pos": "adv",
+   "meaning_vi": "chưa; … chưa? (cuối câu hỏi, phủ định)",
+   "examples": [
+    {
+     "en": "I haven't packed my bag yet.",
+     "vi": "Tôi chưa xếp đồ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/jɛt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v10",
+   "lemma": "just",
+   "pos": "adv",
+   "meaning_vi": "vừa mới",
+   "examples": [
+    {
+     "en": "The bus has just left.",
+     "vi": "Xe buýt vừa chạy mất."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dʒʌst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v11",
+   "lemma": "experience",
+   "pos": "noun",
+   "article": "an",
+   "plural": "experiences",
+   "plural_sound": "iz",
+   "meaning_vi": "trải nghiệm; kinh nghiệm",
+   "examples": [
+    {
+     "en": "It was an amazing experience.",
+     "vi": "Đó là một trải nghiệm tuyệt vời."
+    }
+   ],
+   "tip_vi": "kinh nghiệm (làm việc) thì không đếm được: work experience.",
+   "cognate_group": null,
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified",
+   "ipa": {
+    "us": "/ɪkˈspɪriəns/"
+   }
+  },
+  {
+   "id": "en-a2-u07-v12",
+   "lemma": "adventure",
+   "pos": "noun",
+   "article": "an",
+   "plural": "adventures",
+   "plural_sound": "z",
+   "meaning_vi": "cuộc phiêu lưu",
+   "examples": [
+    {
+     "en": "Riding a motorbike in Hanoi is an adventure!",
+     "vi": "Đi xe máy ở Hà Nội là cả một cuộc phiêu lưu!"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ədˈvɛntʃɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v13",
+   "lemma": "cave",
+   "pos": "noun",
+   "article": "a",
+   "plural": "caves",
+   "plural_sound": "z",
+   "meaning_vi": "hang động",
+   "examples": [
+    {
+     "en": "Have you visited the caves in Phong Nha?",
+     "vi": "Bạn đã thăm các hang động ở Phong Nha chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/keɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v14",
+   "lemma": "sunrise",
+   "pos": "noun",
+   "article": "a",
+   "plural": "sunrises",
+   "plural_sound": "iz",
+   "meaning_vi": "bình minh",
+   "examples": [
+    {
+     "en": "We've never seen a sunrise on the beach.",
+     "vi": "Chúng tôi chưa bao giờ ngắm bình minh trên biển."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌnraɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v15",
+   "lemma": "boat",
+   "pos": "noun",
+   "article": "a",
+   "plural": "boats",
+   "plural_sound": "s",
+   "meaning_vi": "thuyền",
+   "examples": [
+    {
+     "en": "Have you ever slept on a boat?",
+     "vi": "Bạn đã bao giờ ngủ trên thuyền chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/boʊt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u07-v16",
+   "lemma": "amazing",
+   "pos": "adj",
+   "meaning_vi": "tuyệt vời, kinh ngạc",
+   "examples": [
+    {
+     "en": "The view from the top was amazing.",
+     "vi": "Cảnh từ trên đỉnh thật tuyệt vời."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈmeɪzɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-present-perfect-basic",
+  "title_vi": "Hiện tại hoàn thành cơ bản: have/has + V3",
+  "explain_vi": [
+   "Cấu trúc: have/has + quá khứ phân từ (V3): I have (I've) seen, she has (she's) tried. Động từ có quy tắc: V3 = -ed (tasted, visited). Bất quy tắc phải học: be – been, see – seen, eat – eaten, break – broken, choose – chosen, win – won.",
+   "Dùng để nói về TRẢI NGHIỆM trong đời, không nói lúc nào: I've been to Hue. Have you ever tried durian? I've never seen snow.",
+   "Dùng với just (vừa mới), already (rồi), yet (chưa, trong phủ định/câu hỏi): The bus has just left. I've already eaten. Have you finished yet? — Not yet.",
+   "Nếu có thời điểm cụ thể (yesterday, last year, in 2020) thì dùng QUÁ KHỨ ĐƠN: I went to Hue last year (không nói I've been to Hue last year).",
+   "been to (đã đi và đã về) khác gone to (đã đi, chưa về): She has gone to Hue = cô ấy đang ở Huế."
+  ],
+  "table": {
+   "head": [
+    "",
+    "hiện tại hoàn thành",
+    "quá khứ đơn"
+   ],
+   "rows": [
+    [
+     "ý nghĩa",
+     "trải nghiệm, không nói thời điểm",
+     "việc ở thời điểm cụ thể"
+    ],
+    [
+     "ví dụ",
+     "I've been to Hue.",
+     "I went to Hue last May."
+    ],
+    [
+     "câu hỏi",
+     "Have you ever tried pho?",
+     "When did you try it?"
+    ],
+    [
+     "từ đi kèm",
+     "ever, never, already, yet, just",
+     "yesterday, last…, … ago, in 2020"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"đã từng\", \"chưa bao giờ\", \"rồi\", \"chưa\", \"vừa\" với động từ không đổi. Tiếng Anh cần have/has + V3. Người Việt hay (1) dùng V2 thay V3 (\"I have went\"), (2) dùng hiện tại hoàn thành với mốc thời gian (\"I have visited Hue last year\"). Câu hỏi \"Bạn đã từng…chưa?\" → Have you ever…?",
+  "correct": [
+   "I've been to Hue twice.",
+   "Have you ever tried durian?",
+   "We've already seen the pagoda.",
+   "I went to Hue last year."
+  ],
+  "wrong": [
+   {
+    "text": "I have went to Hue.",
+    "fix": "I have been to Hue.",
+    "why_vi": "have + V3: been (không phải went)."
+   },
+   {
+    "text": "I have visited Hue last year.",
+    "fix": "I visited Hue last year.",
+    "why_vi": "Có mốc thời gian → quá khứ đơn."
+   },
+   {
+    "text": "Did you ever try durian?",
+    "fix": "Have you ever tried durian?",
+    "why_vi": "Hỏi trải nghiệm → Have you ever + V3."
+   },
+   {
+    "text": "She have already eaten.",
+    "fix": "She has already eaten.",
+    "why_vi": "she → has."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách kể trải nghiệm ở Việt Nam",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Have you ever been to Vietnam before?",
+    "vi": "Anh/chị đã từng đến Việt Nam chưa?"
+   },
+   {
+    "speaker": "Anna",
+    "text": "Yes, I've been here once. I visited Hanoi and Ha Long Bay three years ago.",
+    "vi": "Rồi, tôi đến một lần. Ba năm trước tôi thăm Hà Nội và vịnh Hạ Long."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Great! Have you tried durian yet?",
+    "vi": "Tuyệt! Anh/chị đã thử sầu riêng chưa?"
+   },
+   {
+    "speaker": "Anna",
+    "text": "No, not yet. I've heard it smells very strong!",
+    "vi": "Chưa. Tôi nghe nói mùi nó rất nồng!"
+   },
+   {
+    "speaker": "Guide",
+    "text": "It does. And have you ever slept on a boat?",
+    "vi": "Đúng vậy. Thế anh/chị ngủ trên thuyền bao giờ chưa?"
+   },
+   {
+    "speaker": "Anna",
+    "text": "Never. That's going to be a new experience for me.",
+    "vi": "Chưa bao giờ. Đó sẽ là trải nghiệm mới với tôi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When did Anna visit Hanoi?",
+    "options": [
+     "three years ago",
+     "last month",
+     "never"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Has Anna tried durian?",
+    "options": [
+     "No, not yet.",
+     "Yes, once.",
+     "Yes, many times."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Has she ever slept on a boat?",
+    "options": [
+     "No, never.",
+     "Yes, in Ha Long Bay.",
+     "Yes, last year."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Danh sách “những điều phải thử” ở Việt Nam",
+  "text": "Have you ever made a list of things to do in Vietnam? Here is mine. I've already done five things. I've tasted egg coffee, I've seen the lanterns in Hoi An, and I've slept on a boat in Ha Long Bay. I've also explored a cave in Phong Nha. It was an amazing adventure! But I haven't seen the sunrise from Fansipan yet, and I've never ridden a motorbike in Ho Chi Minh City. Maybe next year!",
+  "vi": "Bạn đã bao giờ lập danh sách những việc nên làm ở Việt Nam chưa? Đây là danh sách của tôi. Tôi đã làm được năm việc. Tôi đã uống cà phê trứng, ngắm đèn lồng ở Hội An và ngủ trên thuyền ở vịnh Hạ Long. Tôi cũng đã khám phá một hang động ở Phong Nha. Đó là một chuyến phiêu lưu tuyệt vời! Nhưng tôi chưa ngắm bình minh trên Fansipan, và chưa bao giờ chạy xe máy ở Thành phố Hồ Chí Minh. Có lẽ năm sau!",
+  "questions": [
+   {
+    "q_vi": "Where has the writer slept on a boat?",
+    "options": [
+     "in Ha Long Bay",
+     "in Hoi An",
+     "in Phong Nha"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What hasn't the writer done yet?",
+    "options": [
+     "seen the sunrise from Fansipan",
+     "tasted egg coffee",
+     "explored a cave"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Has the writer ridden a motorbike in Ho Chi Minh City?",
+    "options": [
+     "No, never.",
+     "Yes, once.",
+     "Yes, last year."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Have you ever been to Vietnam?",
+    "vi": "Bạn đã từng đến Việt Nam chưa?"
+   },
+   {
+    "text": "I've never tasted durian.",
+    "vi": "Tôi chưa bao giờ ăn sầu riêng."
+   },
+   {
+    "text": "We've already seen the pagoda.",
+    "vi": "Chúng tôi đã xem chùa rồi."
+   },
+   {
+    "text": "Have you chosen a hotel yet?",
+    "vi": "Bạn đã chọn khách sạn chưa?"
+   },
+   {
+    "text": "The bus has just left.",
+    "vi": "Xe buýt vừa đi mất."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Have you ever tried durian?",
+    "vi": "Bạn đã bao giờ ăn thử sầu riêng chưa?"
+   },
+   {
+    "answer": "I've been to Hue twice.",
+    "vi": "Tôi đã đến Huế hai lần."
+   },
+   {
+    "answer": "We've already seen the cave.",
+    "vi": "Chúng tôi xem hang rồi."
+   },
+   {
+    "answer": "I haven't packed my bag yet.",
+    "vi": "Tôi chưa xếp đồ."
+   },
+   {
+    "answer": "The bus has just left.",
+    "vi": "Xe buýt vừa đi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Have you ___ been to Hue?",
+    "vi": "Bạn từng đến Huế chưa?",
+    "options": [
+     "ever",
+     "yet",
+     "already"
+    ],
+    "answer": "ever",
+    "hint_vi": "câu hỏi trải nghiệm → ever"
+   },
+   {
+    "text": "I haven't finished ___.",
+    "vi": "Tôi chưa xong.",
+    "options": [
+     "yet",
+     "already",
+     "just"
+    ],
+    "answer": "yet",
+    "hint_vi": "phủ định cuối câu → yet"
+   },
+   {
+    "text": "She ___ already eaten.",
+    "vi": "Cô ấy ăn rồi.",
+    "options": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": "has",
+    "hint_vi": "she → has"
+   },
+   {
+    "text": "I've ___ my sunglasses. (break)",
+    "vi": "Tôi làm vỡ kính râm rồi.",
+    "options": [
+     "broken",
+     "broke",
+     "breaked"
+    ],
+    "answer": "broken",
+    "hint_vi": "V3: broken"
+   },
+   {
+    "text": "We ___ to Hoi An last year.",
+    "vi": "Năm ngoái chúng tôi đi Hội An.",
+    "options": [
+     "went",
+     "have been",
+     "have gone"
+    ],
+    "answer": "went",
+    "hint_vi": "có last year → quá khứ đơn"
+   },
+   {
+    "text": "The tour has ___ started. Hurry!",
+    "vi": "Tour vừa bắt đầu. Nhanh lên!",
+    "options": [
+     "just",
+     "yet",
+     "ever"
+    ],
+    "answer": "just",
+    "hint_vi": "vừa mới → just"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Have you ever been to Hue?",
+    "vi": "Bạn đã từng đến Huế chưa?"
+   },
+   {
+    "text": "I've never seen snow.",
+    "vi": "Tôi chưa bao giờ thấy tuyết."
+   },
+   {
+    "text": "Not yet.",
+    "vi": "Chưa."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi khách trước giờ ăn trưa",
+   "scene_vi": "Trước bữa trưa, mày hỏi ông Davis về món ăn Việt.",
+   "turns": [
+    {
+     "speaker": "Mr. Davis",
+     "text": "What are we going to eat today?",
+     "vi": "Hôm nay mình ăn gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Bun cha. Have you ever tried it?",
+       "ok": true,
+       "why_vi": "Have you ever + V3: tried."
+      },
+      {
+       "text": "Bun cha. Did you ever tried it?",
+       "ok": false,
+       "why_vi": "Hỏi trải nghiệm: Have you ever tried…?"
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Davis",
+     "text": "Yes, I had it in Hanoi last week. It was delicious!",
+     "vi": "Rồi, tuần trước tôi ăn ở Hà Nội. Ngon lắm!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Great! And have you tasted egg coffee yet?",
+       "ok": true,
+       "why_vi": "have you … yet?"
+      },
+      {
+       "text": "Great! And have you tasted egg coffee last week?",
+       "ok": false,
+       "why_vi": "Không dùng mốc thời gian với hiện tại hoàn thành."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Davis",
+     "text": "No, I haven't. Is it good?",
+     "vi": "Chưa. Có ngon không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It's amazing. I've just found a nice cafe near here.",
+       "ok": true,
+       "why_vi": "I've just found: vừa mới tìm thấy."
+      },
+      {
+       "text": "It's amazing. I've just find a nice cafe.",
+       "ok": false,
+       "why_vi": "have + V3: found."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "have",
+     "went",
+     "to",
+     "Hue."
+    ],
+    "wrong": 2,
+    "fix": "been",
+    "why_vi": "have + V3: been."
+   },
+   {
+    "words": [
+     "She",
+     "have",
+     "already",
+     "eaten."
+    ],
+    "wrong": 1,
+    "fix": "has",
+    "why_vi": "she → has."
+   },
+   {
+    "words": [
+     "I",
+     "haven't",
+     "finished",
+     "already."
+    ],
+    "wrong": 3,
+    "fix": "yet.",
+    "why_vi": "phủ định → yet."
+   },
+   {
+    "words": [
+     "I've",
+     "broke",
+     "my",
+     "phone."
+    ],
+    "wrong": 1,
+    "fix": "broken",
+    "why_vi": "V3: broken."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "experience",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "adventure",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "cave",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "unforgettable sunrise",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "boat",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "unique experience",
+    "answer": "a",
+    "why_vi": "unique đọc /j/"
+   },
+   {
+    "word": "amazing cave",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "honor",
+    "answer": "an",
+    "why_vi": "h câm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Have you ever ___ pho?",
+    "options": [
+     "tried",
+     "try",
+     "trying"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I ___ to Hue last year.",
+    "options": [
+     "went",
+     "have been",
+     "have gone"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He ___ never seen snow.",
+    "options": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Have you finished ___?",
+    "options": [
+     "yet",
+     "already",
+     "ever"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "V3 của \"eat\":",
+    "options": [
+     "eaten",
+     "ate",
+     "eated"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"sunrise\" nghĩa là gì?",
+    "options": [
+     "bình minh",
+     "hoàng hôn",
+     "ánh nắng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"just\" (The bus has just left) nghĩa là gì?",
+    "options": [
+     "vừa mới",
+     "chưa",
+     "đã từng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "V3 của \"choose\"",
+    "answer": [
+     "chosen"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"hang động\"",
+    "answer": [
+     "cave",
+     "a cave"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I've heard it smells very strong.",
+    "q_vi": "Anna nghe nói sầu riêng thế nào?",
+    "options": [
+     "mùi rất nồng",
+     "rất ngọt",
+     "rất đắt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "That's going to be a new experience for me.",
+    "q_vi": "Ngủ trên thuyền với Anna là gì?",
+    "options": [
+     "trải nghiệm mới",
+     "việc quen thuộc",
+     "điều đáng sợ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "I haven't seen the sunrise from Fansipan yet.",
+    "q_vi": "Has the writer seen the sunrise from Fansipan?",
+    "options": [
+     "No, not yet.",
+     "Yes, already."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

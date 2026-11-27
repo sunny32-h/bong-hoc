@@ -1,0 +1,865 @@
+{
+ "id": "de-a2-u00",
+ "course": "de",
+ "level": "A2",
+ "order": 0,
+ "title": "Erinnerungen",
+ "title_vi": "Kỷ niệm",
+ "can_do_vi": [
+  "Tôi có thể kể chuyện đã xảy ra (hôm qua, ngày xưa).",
+  "Tôi tạo được Partizip II của động từ có quy tắc, bất quy tắc, động từ tách và -ieren.",
+  "Tôi dùng Perfekt với haben đúng vị trí trong câu."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u00-v01",
+   "lemma": "erzählen",
+   "pos": "verb",
+   "praesens_3sg": "erzählt",
+   "perfekt": "hat erzählt",
+   "meaning_vi": "kể",
+   "examples": [
+    {
+     "de": "Meine Oma hat viel erzählt.",
+     "vi": "Bà tôi đã kể rất nhiều chuyện."
+    }
+   ],
+   "tip_vi": "Tiền tố er- không tách → Partizip không có ge-: erzählt.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v02",
+   "lemma": "besuchen",
+   "pos": "verb",
+   "praesens_3sg": "besucht",
+   "perfekt": "hat besucht",
+   "meaning_vi": "thăm",
+   "examples": [
+    {
+     "de": "Ich habe meine Großeltern besucht.",
+     "vi": "Tôi đã đi thăm ông bà."
+    }
+   ],
+   "tip_vi": "be- không tách → không có ge-: besucht.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v03",
+   "lemma": "machen",
+   "pos": "verb",
+   "praesens_3sg": "macht",
+   "perfekt": "hat gemacht",
+   "meaning_vi": "làm",
+   "examples": [
+    {
+     "de": "Was hast du gestern gemacht?",
+     "vi": "Hôm qua bạn đã làm gì?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v04",
+   "lemma": "fotografieren",
+   "pos": "verb",
+   "praesens_3sg": "fotografiert",
+   "perfekt": "hat fotografiert",
+   "meaning_vi": "chụp ảnh",
+   "examples": [
+    {
+     "de": "Wir haben viel fotografiert.",
+     "vi": "Chúng tôi đã chụp rất nhiều ảnh."
+    }
+   ],
+   "tip_vi": "Động từ -ieren không có ge-.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v05",
+   "lemma": "feiern",
+   "pos": "verb",
+   "praesens_3sg": "feiert",
+   "perfekt": "hat gefeiert",
+   "meaning_vi": "ăn mừng, tổ chức tiệc",
+   "examples": [
+    {
+     "de": "Wir haben Geburtstag gefeiert.",
+     "vi": "Chúng tôi đã tổ chức sinh nhật."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v06",
+   "lemma": "vergessen",
+   "pos": "verb",
+   "praesens_3sg": "vergisst",
+   "perfekt": "hat vergessen",
+   "meaning_vi": "quên",
+   "examples": [
+    {
+     "de": "Ich habe den Namen vergessen.",
+     "vi": "Tôi quên mất cái tên rồi."
+    }
+   ],
+   "tip_vi": "Bất quy tắc, Partizip giống hệt nguyên mẫu: vergessen.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v07",
+   "lemma": "gestern",
+   "pos": "adv",
+   "meaning_vi": "hôm qua",
+   "examples": [
+    {
+     "de": "Gestern habe ich lange gearbeitet.",
+     "vi": "Hôm qua tôi làm việc rất lâu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v08",
+   "lemma": "früher",
+   "pos": "adv",
+   "meaning_vi": "trước đây, ngày xưa",
+   "examples": [
+    {
+     "de": "Früher habe ich in Hue gewohnt.",
+     "vi": "Trước đây tôi sống ở Huế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v09",
+   "lemma": "damals",
+   "pos": "adv",
+   "meaning_vi": "hồi đó",
+   "examples": [
+    {
+     "de": "Damals hatte ich kein Handy.",
+     "vi": "Hồi đó tôi không có điện thoại di động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v10",
+   "lemma": "Kindheit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "tuổi thơ",
+   "examples": [
+    {
+     "de": "Ich hatte eine schöne Kindheit.",
+     "vi": "Tôi đã có một tuổi thơ đẹp."
+    }
+   ],
+   "tip_vi": "Thường không dùng số nhiều.",
+   "rule": "heit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v11",
+   "lemma": "Schule",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Schulen",
+   "meaning_vi": "trường học",
+   "examples": [
+    {
+     "de": "In der Schule habe ich Englisch gelernt.",
+     "vi": "Ở trường tôi đã học tiếng Anh."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v12",
+   "lemma": "Klasse",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Klassen",
+   "meaning_vi": "lớp học",
+   "examples": [
+    {
+     "de": "Wir waren vierzig Kinder in der Klasse.",
+     "vi": "Lớp chúng tôi có bốn mươi đứa trẻ."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v13",
+   "lemma": "Foto",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Fotos",
+   "meaning_vi": "tấm ảnh",
+   "examples": [
+    {
+     "de": "Das Foto ist schon alt.",
+     "vi": "Tấm ảnh này cũ rồi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v14",
+   "lemma": "Erinnerung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Erinnerungen",
+   "meaning_vi": "kỷ niệm, ký ức",
+   "examples": [
+    {
+     "de": "Das ist eine schöne Erinnerung.",
+     "vi": "Đó là một kỷ niệm đẹp."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v15",
+   "lemma": "Spielzeug",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Spielzeuge",
+   "meaning_vi": "đồ chơi",
+   "examples": [
+    {
+     "de": "Mein Lieblingsspielzeug war ein Ball.",
+     "vi": "Món đồ chơi tôi thích nhất là một quả bóng."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u00-v16",
+   "lemma": "Album",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Alben",
+   "meaning_vi": "cuốn album",
+   "examples": [
+    {
+     "de": "Im Album sind viele alte Fotos.",
+     "vi": "Trong album có nhiều ảnh cũ."
+    }
+   ],
+   "tip_vi": "Số nhiều: die Alben.",
+   "rule": "um",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-perfekt-haben",
+  "title_vi": "Perfekt (thì quá khứ khi nói) với haben",
+  "explain_vi": [
+   "Người Đức kể chuyện quá khứ khi NÓI chủ yếu dùng Perfekt: haben (chia, ở vị trí 2) + Partizip II (ở CUỐI câu). Ich habe Fußball gespielt.",
+   "Động từ có quy tắc: ge- + gốc + -t: machen → gemacht, spielen → gespielt, arbeiten → gearbeitet.",
+   "Động từ bất quy tắc: ge- + gốc (có thể đổi nguyên âm) + -en: essen → gegessen, trinken → getrunken, sehen → gesehen, schreiben → geschrieben. Phải học thuộc.",
+   "Động từ tách: ge- chen vào giữa: einkaufen → eingekauft, fernsehen → ferngesehen.",
+   "KHÔNG có ge-: động từ -ieren (fotografiert, studiert) và động từ có tiền tố không tách be-, ver-, er-, ent-, emp-, ge-, zer- (besucht, vergessen, erzählt).",
+   "sein và haben thường dùng Präteritum (war, hatte) thay cho Perfekt."
+  ],
+  "table": {
+   "head": [
+    "loại",
+    "nguyên mẫu",
+    "Partizip II"
+   ],
+   "rows": [
+    [
+     "có quy tắc",
+     "machen",
+     "gemacht"
+    ],
+    [
+     "bất quy tắc",
+     "essen",
+     "gegessen"
+    ],
+    [
+     "tách",
+     "einkaufen",
+     "eingekauft"
+    ],
+    [
+     "-ieren",
+     "fotografieren",
+     "fotografiert"
+    ],
+    [
+     "be-/ver-/er-",
+     "besuchen",
+     "besucht"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt thêm \"đã\" trước động từ: \"Tôi đã ăn\". Tiếng Đức chia làm hai phần như cái khung: Ich HABE … GEGESSEN, phần thứ hai chạy xuống cuối câu. Người Việt hay quên đẩy Partizip xuống cuối (Ich habe gegessen Reis) hoặc quên ge-.",
+  "correct": [
+   "Ich habe gestern Fußball gespielt.",
+   "Wir haben viel fotografiert.",
+   "Hast du schon eingekauft?",
+   "Ich habe meine Oma besucht."
+  ],
+  "wrong": [
+   {
+    "text": "Ich habe gespielt Fußball.",
+    "fix": "Ich habe Fußball gespielt.",
+    "why_vi": "Partizip II đứng cuối câu."
+   },
+   {
+    "text": "Wir haben gefotografiert.",
+    "fix": "Wir haben fotografiert.",
+    "why_vi": "-ieren không có ge-."
+   },
+   {
+    "text": "Ich habe geeinkauft.",
+    "fix": "Ich habe eingekauft.",
+    "why_vi": "Động từ tách: ge- chen vào giữa."
+   },
+   {
+    "text": "Ich habe meine Oma gebesucht.",
+    "fix": "Ich habe meine Oma besucht.",
+    "why_vi": "be- không tách → không có ge-."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể về cuối tuần",
+  "lines": [
+   {
+    "speaker": "Jonas",
+    "text": "Was hast du am Wochenende gemacht?",
+    "vi": "Cuối tuần cậu làm gì?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Am Samstag habe ich meine Freundin Mai besucht. Wir haben zusammen gekocht.",
+    "vi": "Thứ bảy mình đi thăm bạn Mai. Bọn mình nấu ăn cùng nhau."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Und am Sonntag?",
+    "vi": "Còn chủ nhật?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Am Sonntag habe ich alte Fotos angesehen und meiner Mutter eine lange Nachricht geschrieben.",
+    "vi": "Chủ nhật mình xem ảnh cũ và viết cho mẹ một tin nhắn dài."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Schön! Ich habe nur geschlafen und ferngesehen.",
+    "vi": "Hay thế! Mình chỉ ngủ với xem ti vi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was hat Lan am Samstag gemacht?",
+    "options": [
+     "Sie hat Mai besucht und gekocht.",
+     "Sie hat geschlafen.",
+     "Sie hat Fotos gemacht."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hat Lan am Sonntag geschrieben?",
+    "options": [
+     "eine Nachricht an ihre Mutter",
+     "einen Brief an Mai",
+     "eine E-Mail an Jonas"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hat Jonas gemacht?",
+    "options": [
+     "geschlafen und ferngesehen",
+     "gekocht",
+     "Fotos angesehen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Kỷ niệm tuổi thơ",
+  "text": "Meine Kindheit war sehr schön. Ich habe mit meiner Familie in einem kleinen Dorf in der Nähe von Hue gewohnt. Damals hatten wir keinen Fernseher. Nach der Schule habe ich mit meinen Freunden am Fluss gespielt. Am Abend hat meine Großmutter Geschichten erzählt. Ich habe ihre Geschichten nie vergessen.",
+  "vi": "Tuổi thơ của tôi rất đẹp. Tôi sống cùng gia đình ở một ngôi làng nhỏ gần Huế. Hồi đó nhà không có ti vi. Sau giờ học tôi chơi với bạn bè bên sông. Buổi tối bà tôi kể chuyện. Tôi chưa bao giờ quên những câu chuyện của bà.",
+  "questions": [
+   {
+    "q_vi": "Wo hat die Person als Kind gewohnt?",
+    "options": [
+     "in einem Dorf bei Hue",
+     "in Hanoi",
+     "in Berlin"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo hat sie mit Freunden gespielt?",
+    "options": [
+     "am Fluss",
+     "in der Schule",
+     "im Park"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wer hat Geschichten erzählt?",
+    "options": [
+     "die Großmutter",
+     "der Lehrer",
+     "die Mutter"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Was hast du gestern gemacht?",
+    "vi": "Hôm qua bạn đã làm gì?"
+   },
+   {
+    "text": "Ich habe meine Großeltern besucht.",
+    "vi": "Tôi đã đi thăm ông bà."
+   },
+   {
+    "text": "Wir haben viel fotografiert.",
+    "vi": "Chúng tôi đã chụp nhiều ảnh."
+   },
+   {
+    "text": "Früher habe ich in Hue gewohnt.",
+    "vi": "Trước đây tôi sống ở Huế."
+   },
+   {
+    "text": "Ich habe den Namen vergessen.",
+    "vi": "Tôi quên mất cái tên."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich habe gestern Fußball gespielt.",
+    "vi": "Hôm qua tôi đã chơi bóng đá."
+   },
+   {
+    "answer": "Was hast du gemacht?",
+    "vi": "Bạn đã làm gì?"
+   },
+   {
+    "answer": "Wir haben viel fotografiert.",
+    "vi": "Chúng tôi đã chụp nhiều ảnh."
+   },
+   {
+    "answer": "Ich habe meine Oma besucht.",
+    "vi": "Tôi đã đi thăm bà."
+   },
+   {
+    "answer": "Hast du schon eingekauft?",
+    "vi": "Bạn đã đi chợ chưa?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich habe Pizza ___.",
+    "vi": "Tôi đã ăn pizza. (essen)",
+    "answer": "gegessen",
+    "hint_vi": "bất quy tắc: gegessen"
+   },
+   {
+    "text": "Wir haben Musik ___.",
+    "vi": "Chúng tôi đã nghe nhạc. (hören)",
+    "answer": "gehört",
+    "hint_vi": "có quy tắc: ge- + hör + -t"
+   },
+   {
+    "text": "Sie hat in Berlin ___.",
+    "vi": "Cô ấy đã học đại học ở Berlin. (studieren)",
+    "answer": "studiert",
+    "hint_vi": "-ieren không có ge-"
+   },
+   {
+    "text": "Hast du schon ___?",
+    "vi": "Bạn đã đi chợ chưa? (einkaufen)",
+    "answer": "eingekauft",
+    "hint_vi": "tách: ein-ge-kauft"
+   },
+   {
+    "text": "Ich ___ meinen Pass vergessen.",
+    "vi": "Tôi đã quên hộ chiếu.",
+    "options": [
+     "habe",
+     "bin",
+     "hat"
+    ],
+    "answer": "habe",
+    "hint_vi": "ich habe"
+   },
+   {
+    "text": "Er hat einen Brief ___.",
+    "vi": "Anh ấy đã viết một lá thư. (schreiben)",
+    "answer": "geschrieben",
+    "hint_vi": "bất quy tắc: geschrieben"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich habe meine Oma besucht.",
+    "vi": "Tôi đã đi thăm bà."
+   },
+   {
+    "text": "Was hast du gestern gemacht?",
+    "vi": "Hôm qua bạn đã làm gì?"
+   },
+   {
+    "text": "Wir haben viel fotografiert.",
+    "vi": "Chúng tôi đã chụp nhiều ảnh."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi khách về ngày hôm qua",
+   "scene_vi": "Buổi sáng mày hỏi bà Vogel trong đoàn về buổi chiều tự do hôm qua (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Vogel",
+     "text": "Guten Morgen!",
+     "vi": "Chào buổi sáng!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Guten Morgen! Was haben Sie gestern Nachmittag gemacht?",
+       "ok": true,
+       "why_vi": "Perfekt đúng: haben … gemacht."
+      },
+      {
+       "text": "Guten Morgen! Was haben Sie gemacht gestern Nachmittag?",
+       "ok": false,
+       "why_vi": "Partizip gemacht phải ở cuối câu."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Vogel",
+     "text": "Wir haben den Markt besucht und viel fotografiert.",
+     "vi": "Chúng tôi đi thăm chợ và chụp rất nhiều ảnh."
+    },
+    {
+     "choose": [
+      {
+       "text": "Toll! Haben Sie auch etwas gekauft?",
+       "ok": true,
+       "why_vi": "kaufen → gekauft."
+      },
+      {
+       "text": "Toll! Haben Sie auch etwas gekauften?",
+       "ok": false,
+       "why_vi": "Partizip của kaufen là gekauft."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Vogel",
+     "text": "Ja, ein Bild für meine Tochter.",
+     "vi": "Có, một bức tranh cho con gái tôi."
+    },
+    {
+     "choose": [
+      {
+       "text": "Schön! Haben Sie auch Phở gegessen?",
+       "ok": true,
+       "why_vi": "essen → gegessen."
+      },
+      {
+       "text": "Schön! Haben Sie auch Phở geesst?",
+       "ok": false,
+       "why_vi": "essen bất quy tắc: gegessen."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "Musik",
+     "gehören."
+    ],
+    "wrong": 3,
+    "fix": "gehört.",
+    "why_vi": "hören có quy tắc: gehört."
+   },
+   {
+    "words": [
+     "Wir",
+     "haben",
+     "gefotografiert."
+    ],
+    "wrong": 2,
+    "fix": "fotografiert.",
+    "why_vi": "-ieren không có ge-."
+   },
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "meine",
+     "Oma",
+     "gebesucht."
+    ],
+    "wrong": 4,
+    "fix": "besucht.",
+    "why_vi": "be- không tách → không có ge-."
+   },
+   {
+    "words": [
+     "Er",
+     "hat",
+     "Pizza",
+     "geesst."
+    ],
+    "wrong": 3,
+    "fix": "gegessen.",
+    "why_vi": "essen → gegessen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"machen\":",
+    "options": [
+     "gemacht",
+     "gemachen",
+     "machte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"trinken\":",
+    "options": [
+     "getrinkt",
+     "getrunken",
+     "getrankt"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"besuchen\":",
+    "options": [
+     "gebesucht",
+     "besucht",
+     "besuchen"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "Ich habe gekauft ein Buch.",
+     "Ich habe ein Buch gekauft.",
+     "Ich gekauft habe ein Buch."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"einkaufen\":",
+    "options": [
+     "geeinkauft",
+     "eingekauft",
+     "einkauft"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"damals\" nghĩa là gì?",
+    "options": [
+     "hồi đó",
+     "hôm qua",
+     "ngày mai"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Erinnerung\" nghĩa là gì?",
+    "options": [
+     "kỷ niệm",
+     "tuổi thơ",
+     "đồ chơi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Partizip II của \"schreiben\"",
+    "answer": [
+     "geschrieben"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tuổi thơ\"",
+    "answer": [
+     "die Kindheit"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Am Samstag habe ich meine Freundin besucht.",
+    "q_vi": "Was hat die Person am Samstag gemacht?",
+    "options": [
+     "eine Freundin besucht",
+     "eingekauft",
+     "gearbeitet"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Gestern habe ich nur geschlafen.",
+    "q_vi": "Hôm qua người nói làm gì?",
+    "options": [
+     "chỉ ngủ",
+     "đi làm",
+     "đi chơi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Am Abend hat meine Großmutter Geschichten erzählt.",
+    "q_vi": "Wer hat Geschichten erzählt?",
+    "options": [
+     "die Großmutter",
+     "die Mutter",
+     "der Vater"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

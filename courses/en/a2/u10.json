@@ -1,0 +1,976 @@
+{
+ "id": "en-a2-u10",
+ "course": "en",
+ "level": "A2",
+ "order": 10,
+ "title": "Telling a story",
+ "title_vi": "Kể chuyện",
+ "can_do_vi": [
+  "Tôi có thể kể một câu chuyện ngắn có mở đầu, diễn biến, kết thúc.",
+  "Tôi nối câu bằng and, but, so, because và sắp xếp bằng first, then, after that, finally.",
+  "Tôi viết được đoạn kể chuyện 35–50 từ (dạng bài thi A2)."
+ ],
+ "vocab": [
+  {
+   "id": "en-a2-u10-v01",
+   "lemma": "because",
+   "pos": "conj",
+   "meaning_vi": "bởi vì",
+   "examples": [
+    {
+     "en": "We stayed inside because it was raining.",
+     "vi": "Chúng tôi ở trong nhà vì trời mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪkəz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v02",
+   "lemma": "so",
+   "pos": "conj",
+   "meaning_vi": "nên, vì vậy",
+   "examples": [
+    {
+     "en": "It was late, so we took a taxi.",
+     "vi": "Muộn rồi nên chúng tôi đi taxi."
+    }
+   ],
+   "tip_vi": "because + nguyên nhân; so + kết quả.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/soʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v03",
+   "lemma": "then",
+   "pos": "adv",
+   "meaning_vi": "rồi, sau đó",
+   "examples": [
+    {
+     "en": "We had lunch, and then we visited the museum.",
+     "vi": "Chúng tôi ăn trưa rồi đi bảo tàng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ðɛn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v04",
+   "lemma": "after",
+   "pos": "prep",
+   "meaning_vi": "sau (khi)",
+   "collocations": [
+    "after that",
+    "after lunch"
+   ],
+   "examples": [
+    {
+     "en": "After dinner, we walked along the river.",
+     "vi": "Sau bữa tối chúng tôi đi dạo dọc bờ sông."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈæftər/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v05",
+   "lemma": "before",
+   "pos": "prep",
+   "meaning_vi": "trước (khi)",
+   "examples": [
+    {
+     "en": "Before the trip, I bought a new camera.",
+     "vi": "Trước chuyến đi tôi mua một chiếc máy ảnh mới."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪˈfor/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v06",
+   "lemma": "finally",
+   "pos": "adv",
+   "meaning_vi": "cuối cùng",
+   "examples": [
+    {
+     "en": "Finally, we arrived at the hotel.",
+     "vi": "Cuối cùng chúng tôi cũng đến khách sạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfaɪnəli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v07",
+   "lemma": "suddenly",
+   "pos": "adv",
+   "meaning_vi": "đột nhiên",
+   "examples": [
+    {
+     "en": "Suddenly, it started to rain.",
+     "vi": "Đột nhiên trời đổ mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌdənli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v08",
+   "lemma": "later",
+   "pos": "adv",
+   "meaning_vi": "sau đó, lát sau",
+   "examples": [
+    {
+     "en": "Two hours later, the bus came.",
+     "vi": "Hai tiếng sau xe buýt mới đến."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈleɪtɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v09",
+   "lemma": "story",
+   "pos": "noun",
+   "article": "a",
+   "plural": "stories",
+   "plural_sound": "z",
+   "meaning_vi": "câu chuyện",
+   "examples": [
+    {
+     "en": "Let me tell you a funny story.",
+     "vi": "Để tôi kể bạn nghe một chuyện vui."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈstɔri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v10",
+   "lemma": "end",
+   "pos": "noun",
+   "article": "an",
+   "plural": "ends",
+   "plural_sound": "z",
+   "meaning_vi": "phần cuối, kết thúc",
+   "collocations": [
+    "at the end",
+    "in the end"
+   ],
+   "examples": [
+    {
+     "en": "At the end of the day, we were very tired.",
+     "vi": "Cuối ngày chúng tôi rất mệt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v11",
+   "lemma": "beginning",
+   "pos": "noun",
+   "article": "a",
+   "plural": "beginnings",
+   "plural_sound": "z",
+   "meaning_vi": "phần đầu, lúc bắt đầu",
+   "examples": [
+    {
+     "en": "At the beginning, I didn't understand anything.",
+     "vi": "Lúc đầu tôi chẳng hiểu gì."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪˈɡɪnɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v12",
+   "lemma": "accident",
+   "pos": "noun",
+   "article": "an",
+   "plural": "accidents",
+   "plural_sound": "s",
+   "meaning_vi": "tai nạn",
+   "examples": [
+    {
+     "en": "There was a small accident on the road.",
+     "vi": "Có một vụ tai nạn nhỏ trên đường."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈæksədənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v13",
+   "lemma": "happen",
+   "pos": "verb",
+   "s3": "happens",
+   "past": "happened",
+   "meaning_vi": "xảy ra",
+   "examples": [
+    {
+     "en": "What happened next?",
+     "vi": "Rồi chuyện gì xảy ra?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhæpən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v14",
+   "lemma": "begin",
+   "pos": "verb",
+   "s3": "begins",
+   "past": "began",
+   "irregular": true,
+   "meaning_vi": "bắt đầu",
+   "examples": [
+    {
+     "en": "The story began on a rainy night.",
+     "vi": "Câu chuyện bắt đầu vào một đêm mưa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪˈɡɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v15",
+   "lemma": "tell",
+   "pos": "verb",
+   "s3": "tells",
+   "past": "told",
+   "irregular": true,
+   "meaning_vi": "kể, bảo",
+   "examples": [
+    {
+     "en": "My grandfather told us an old story.",
+     "vi": "Ông kể cho chúng tôi một câu chuyện xưa."
+    }
+   ],
+   "tip_vi": "tell + người: tell me; say + điều nói: say hello.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tɛl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a2-u10-v16",
+   "lemma": "become",
+   "pos": "verb",
+   "s3": "becomes",
+   "past": "became",
+   "irregular": true,
+   "meaning_vi": "trở thành",
+   "examples": [
+    {
+     "en": "Later, they became good friends.",
+     "vi": "Sau đó họ trở thành bạn tốt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bɪˈkʌm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-connectives-sequencing",
+  "title_vi": "Liên từ và từ sắp xếp trình tự",
+  "explain_vi": [
+   "and (và) nối hai ý cùng chiều; but (nhưng) nối hai ý trái ngược: The hotel was old, but it was clean.",
+   "because + nguyên nhân: We were late because the bus was slow. so + kết quả: The bus was slow, so we were late. Có dấu phẩy trước so.",
+   "Trình tự: First, … Then, … After that, … Finally, … Dùng để kể chuyện và viết bài thi A2.",
+   "before / after + danh từ hoặc mệnh đề: after lunch, before the trip; After we had lunch, we left.",
+   "suddenly (đột nhiên), later / two hours later (sau đó, hai tiếng sau), in the end (rốt cuộc) giúp câu chuyện sinh động.",
+   "Đừng dùng cả because và so trong một câu: \"Because it rained, so we stayed\" là sai."
+  ],
+  "table": {
+   "head": [
+    "chức năng",
+    "từ",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "cộng thêm",
+     "and",
+     "We swam and relaxed."
+    ],
+    [
+     "đối lập",
+     "but",
+     "It was hot, but we were happy."
+    ],
+    [
+     "nguyên nhân",
+     "because",
+     "I stayed home because I was sick."
+    ],
+    [
+     "kết quả",
+     "so",
+     "I was sick, so I stayed home."
+    ],
+    [
+     "trình tự",
+     "first, then, after that, finally",
+     "First we ate. Then we left."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hay dùng cặp \"vì … nên …\" trong một câu. Tiếng Anh chỉ chọn MỘT: because hoặc so. Ngoài ra tiếng Việt nối nhiều ý chỉ bằng dấu phẩy; tiếng Anh cần liên từ hoặc tách thành câu riêng. Khi kể chuyện bằng tiếng Anh, nhớ giữ động từ ở quá khứ đơn suốt câu chuyện.",
+  "correct": [
+   "We stayed inside because it was raining.",
+   "It was raining, so we stayed inside.",
+   "First we had breakfast. Then we took a boat.",
+   "The room was small, but it was clean."
+  ],
+  "wrong": [
+   {
+    "text": "Because it was raining, so we stayed inside.",
+    "fix": "Because it was raining, we stayed inside.",
+    "why_vi": "Không dùng because và so cùng lúc."
+   },
+   {
+    "text": "I was tired so I go to bed.",
+    "fix": "I was tired, so I went to bed.",
+    "why_vi": "Giữ quá khứ: went; có dấu phẩy trước so."
+   },
+   {
+    "text": "The hotel was old and it was clean.",
+    "fix": "The hotel was old, but it was clean.",
+    "why_vi": "Hai ý trái ngược → but."
+   },
+   {
+    "text": "After that we arrive at the beach.",
+    "fix": "After that, we arrived at the beach.",
+    "why_vi": "Kể chuyện quá khứ → arrived."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chuyện lạc đường ở Huế",
+  "lines": [
+   {
+    "speaker": "Lan",
+    "text": "Let me tell you a funny story from my first tour.",
+    "vi": "Để mình kể chuyện vui ở tour đầu tiên."
+   },
+   {
+    "speaker": "Lan",
+    "text": "At the beginning, everything was fine. First, we visited the Imperial City. Then we had lunch.",
+    "vi": "Lúc đầu mọi thứ ổn. Đầu tiên bọn mình thăm Đại Nội. Rồi ăn trưa."
+   },
+   {
+    "speaker": "Lan",
+    "text": "After lunch, one guest went to buy a hat, but she didn't come back.",
+    "vi": "Sau bữa trưa, một vị khách đi mua nón nhưng không quay lại."
+   },
+   {
+    "speaker": "Friend",
+    "text": "Oh no! What happened?",
+    "vi": "Ôi! Rồi sao?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "I was very worried, so I called her. She was lost because all the streets looked the same!",
+    "vi": "Mình lo lắm nên gọi cho bà. Bà bị lạc vì phố nào cũng giống nhau!"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Finally, I found her at a cafe. She was drinking coffee and she was very happy.",
+    "vi": "Cuối cùng mình tìm thấy bà ở một quán cà phê. Bà đang uống cà phê và rất vui vẻ."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What did they do first?",
+    "options": [
+     "visited the Imperial City",
+     "had lunch",
+     "bought hats"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why was the guest lost?",
+    "options": [
+     "All the streets looked the same.",
+     "Her phone was broken.",
+     "It was dark."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where did Lan find her?",
+    "options": [
+     "at a cafe",
+     "at the hotel",
+     "at a hat shop"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài kể chuyện theo tranh (mẫu A2)",
+  "text": "Last Saturday Minh went to the beach with his friends. First, they swam in the sea, and then they played volleyball. Suddenly, the sky became dark and it started to rain. They ran to a small restaurant because they didn't have umbrellas. They ordered hot soup and waited. An hour later, the rain stopped, so they went back to the beach. In the end, they saw a beautiful sunset.",
+  "vi": "Thứ bảy tuần trước Minh đi biển với bạn bè. Đầu tiên họ bơi, rồi chơi bóng chuyền. Đột nhiên trời tối sầm và mưa. Họ chạy vào một quán nhỏ vì không có ô. Họ gọi súp nóng và chờ. Một tiếng sau mưa tạnh nên họ quay lại bãi biển. Cuối cùng họ ngắm một hoàng hôn tuyệt đẹp.",
+  "questions": [
+   {
+    "q_vi": "What did they do after swimming?",
+    "options": [
+     "played volleyball",
+     "had soup",
+     "went home"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why did they run to a restaurant?",
+    "options": [
+     "They didn't have umbrellas.",
+     "They were hungry.",
+     "It was late."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did they see in the end?",
+    "options": [
+     "a beautiful sunset",
+     "a storm",
+     "a boat"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Let me tell you a funny story.",
+    "vi": "Để tôi kể một chuyện vui."
+   },
+   {
+    "text": "First, we visited the museum. Then we had lunch.",
+    "vi": "Đầu tiên chúng tôi đi bảo tàng. Rồi ăn trưa."
+   },
+   {
+    "text": "It was raining, so we took a taxi.",
+    "vi": "Trời mưa nên chúng tôi đi taxi."
+   },
+   {
+    "text": "Suddenly, the lights went out.",
+    "vi": "Đột nhiên đèn tắt."
+   },
+   {
+    "text": "In the end, everything was fine.",
+    "vi": "Rốt cuộc mọi thứ đều ổn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "We stayed inside because it was raining.",
+    "vi": "Chúng tôi ở trong vì trời mưa."
+   },
+   {
+    "answer": "It was late, so we took a taxi.",
+    "vi": "Muộn rồi nên chúng tôi đi taxi."
+   },
+   {
+    "answer": "The room was small, but it was clean.",
+    "vi": "Phòng nhỏ nhưng sạch."
+   },
+   {
+    "answer": "After dinner, we walked along the river.",
+    "vi": "Sau bữa tối chúng tôi đi dạo bờ sông."
+   },
+   {
+    "answer": "Finally, we arrived at the hotel.",
+    "vi": "Cuối cùng chúng tôi đến khách sạn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I was hungry, ___ I ate a sandwich.",
+    "vi": "Tôi đói nên ăn một cái bánh mì kẹp.",
+    "options": [
+     "so",
+     "because",
+     "but"
+    ],
+    "answer": "so",
+    "hint_vi": "kết quả → so"
+   },
+   {
+    "text": "We left early ___ the traffic was bad.",
+    "vi": "Chúng tôi đi sớm vì đường đông.",
+    "options": [
+     "because",
+     "so",
+     "and"
+    ],
+    "answer": "because",
+    "hint_vi": "nguyên nhân → because"
+   },
+   {
+    "text": "The food was cheap, ___ it was delicious.",
+    "vi": "Đồ ăn rẻ nhưng ngon.",
+    "options": [
+     "but",
+     "so",
+     "because"
+    ],
+    "answer": "but",
+    "hint_vi": "Ý bất ngờ (rẻ mà ngon) → but"
+   },
+   {
+    "text": "___, we had breakfast. Then we left.",
+    "vi": "Đầu tiên chúng tôi ăn sáng. Rồi xuất phát.",
+    "options": [
+     "First",
+     "Finally",
+     "Later"
+    ],
+    "answer": "First",
+    "hint_vi": "mở đầu → First"
+   },
+   {
+    "text": "What ___ next? (happen)",
+    "vi": "Rồi chuyện gì xảy ra?",
+    "options": [
+     "happened",
+     "happens",
+     "happen"
+    ],
+    "answer": "happened",
+    "hint_vi": "kể chuyện quá khứ"
+   },
+   {
+    "text": "My grandmother ___ us a story. (tell)",
+    "vi": "Bà kể chúng tôi nghe một câu chuyện.",
+    "answer": "told",
+    "hint_vi": "tell → told"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "What happened next?",
+    "vi": "Rồi chuyện gì xảy ra?"
+   },
+   {
+    "text": "Suddenly, it started to rain.",
+    "vi": "Đột nhiên trời mưa."
+   },
+   {
+    "text": "It was late, so we left.",
+    "vi": "Muộn rồi nên chúng tôi về."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Kể lại sự cố cho trưởng đoàn",
+   "scene_vi": "Chị Jones (trưởng đoàn) hỏi vì sao xe đến muộn sáng nay.",
+   "turns": [
+    {
+     "speaker": "Ms. Jones",
+     "text": "Why was the bus late this morning?",
+     "vi": "Sao sáng nay xe đến muộn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "There was an accident on the road, so the traffic was very slow.",
+       "ok": true,
+       "why_vi": "so + kết quả; quá khứ đúng."
+      },
+      {
+       "text": "Because there was an accident, so the traffic was slow.",
+       "ok": false,
+       "why_vi": "Không dùng because và so cùng lúc."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Jones",
+     "text": "I see. What happened after that?",
+     "vi": "Ra vậy. Sau đó thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "The driver took another road, and finally we arrived at nine.",
+       "ok": true,
+       "why_vi": "Trình tự rõ, quá khứ đúng."
+      },
+      {
+       "text": "The driver takes another road and finally we arrive at nine.",
+       "ok": false,
+       "why_vi": "Kể chuyện quá khứ → took, arrived."
+      }
+     ]
+    },
+    {
+     "speaker": "Ms. Jones",
+     "text": "Were the guests angry?",
+     "vi": "Khách có bực không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "A little at the beginning, but later they were fine.",
+       "ok": true,
+       "why_vi": "but nối ý trái ngược."
+      },
+      {
+       "text": "A little at the beginning, so later they were fine.",
+       "ok": false,
+       "why_vi": "Ý trái ngược → but, không phải so."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "was",
+     "tired,",
+     "because",
+     "I",
+     "went",
+     "to",
+     "bed."
+    ],
+    "wrong": 3,
+    "fix": "so",
+    "why_vi": "Kết quả → so."
+   },
+   {
+    "words": [
+     "The",
+     "hotel",
+     "was",
+     "old,",
+     "so",
+     "it",
+     "was",
+     "clean."
+    ],
+    "wrong": 4,
+    "fix": "but",
+    "why_vi": "Trái ngược → but."
+   },
+   {
+    "words": [
+     "What",
+     "happen",
+     "next?"
+    ],
+    "wrong": 1,
+    "fix": "happened",
+    "why_vi": "Quá khứ → happened."
+   },
+   {
+    "words": [
+     "My",
+     "teacher",
+     "telled",
+     "us",
+     "a",
+     "story."
+    ],
+    "wrong": 2,
+    "fix": "told",
+    "why_vi": "tell → told."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "accident",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "story",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "end",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "funny story",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "unhappy ending",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "hour later",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "usual day",
+    "answer": "a",
+    "why_vi": "usual đọc /j/"
+   },
+   {
+    "word": "interesting beginning",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "It was hot, ___ we went swimming.",
+    "options": [
+     "so",
+     "because",
+     "but"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I didn't go out ___ I was sick.",
+    "options": [
+     "because",
+     "so",
+     "and"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Because it rained, we stayed home.",
+     "Because it rained, so we stayed home."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The hotel was cheap, ___ the room was nice.",
+    "options": [
+     "but",
+     "so",
+     "because"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Từ đặt ở câu cuối câu chuyện:",
+    "options": [
+     "Finally",
+     "First",
+     "Then"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"suddenly\" nghĩa là gì?",
+    "options": [
+     "đột nhiên",
+     "cuối cùng",
+     "sau đó"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"accident\" nghĩa là gì?",
+    "options": [
+     "tai nạn",
+     "câu chuyện",
+     "kết thúc"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"begin\"",
+    "answer": [
+     "began"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"câu chuyện\"",
+    "answer": [
+     "story",
+     "a story"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "She was lost because all the streets looked the same.",
+    "q_vi": "Vì sao bà khách bị lạc?",
+    "options": [
+     "phố nào cũng giống nhau",
+     "điện thoại hỏng",
+     "trời tối"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Finally, I found her at a cafe.",
+    "q_vi": "Lan tìm thấy khách ở đâu?",
+    "options": [
+     "quán cà phê",
+     "khách sạn",
+     "chợ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "An hour later, the rain stopped, so they went back to the beach.",
+    "q_vi": "Why did they go back to the beach?",
+    "options": [
+     "The rain stopped.",
+     "They were bored."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

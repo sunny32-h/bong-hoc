@@ -1,0 +1,910 @@
+{
+ "id": "de-a2-u13",
+ "course": "de",
+ "level": "A2",
+ "order": 13,
+ "title": "Natur & Umwelt",
+ "title_vi": "Thiên nhiên và môi trường",
+ "can_do_vi": [
+  "Tôi có thể nói về thiên nhiên, rác, tiết kiệm năng lượng.",
+  "Tôi dùng động từ đi với giới từ cố định (warten auf, denken an…).",
+  "Tôi hỏi và trả lời bằng wo-/da-: Worauf wartest du? – Darauf."
+ ],
+ "vocab": [
+  {
+   "id": "de-a2-u13-v01",
+   "lemma": "Natur",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "thiên nhiên",
+   "examples": [
+    {
+     "de": "Ich bin gern in der Natur.",
+     "vi": "Tôi thích ở giữa thiên nhiên."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v02",
+   "lemma": "Umwelt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "môi trường",
+   "examples": [
+    {
+     "de": "Wir müssen die Umwelt schützen.",
+     "vi": "Chúng ta phải bảo vệ môi trường."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v03",
+   "lemma": "Wald",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Wälder",
+   "meaning_vi": "khu rừng",
+   "examples": [
+    {
+     "de": "Am Wochenende wandern wir im Wald.",
+     "vi": "Cuối tuần chúng tôi đi bộ trong rừng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v04",
+   "lemma": "Baum",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Bäume",
+   "meaning_vi": "cái cây",
+   "examples": [
+    {
+     "de": "Vor dem Haus steht ein alter Baum.",
+     "vi": "Trước nhà có một cái cây già."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v05",
+   "lemma": "Tier",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Tiere",
+   "meaning_vi": "con vật",
+   "examples": [
+    {
+     "de": "In Cuc Phuong gibt es viele Tiere.",
+     "vi": "Ở Cúc Phương có nhiều loài động vật."
+    }
+   ],
+   "forms": [
+    "tiere"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v06",
+   "lemma": "Müll",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "rác",
+   "examples": [
+    {
+     "de": "Bitte werfen Sie den Müll nicht ins Wasser.",
+     "vi": "Vui lòng không vứt rác xuống nước."
+    }
+   ],
+   "tip_vi": "Ở Đức rác được phân loại kỹ: Papier, Plastik, Bio, Restmüll.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v07",
+   "lemma": "Luft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Lüfte",
+   "meaning_vi": "không khí",
+   "examples": [
+    {
+     "de": "Die Luft in den Bergen ist sauber.",
+     "vi": "Không khí trên núi trong lành."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v08",
+   "lemma": "Energie",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Energien",
+   "meaning_vi": "năng lượng",
+   "examples": [
+    {
+     "de": "Wir sparen Energie und machen das Licht aus.",
+     "vi": "Chúng tôi tiết kiệm năng lượng và tắt đèn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v09",
+   "lemma": "schützen",
+   "pos": "verb",
+   "praesens_3sg": "schützt",
+   "perfekt": "hat geschützt",
+   "meaning_vi": "bảo vệ",
+   "examples": [
+    {
+     "de": "Der Nationalpark schützt seltene Tiere.",
+     "vi": "Vườn quốc gia bảo vệ các loài vật quý hiếm."
+    }
+   ],
+   "forms": [
+    "schützt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v10",
+   "lemma": "trennen",
+   "pos": "verb",
+   "praesens_3sg": "trennt",
+   "perfekt": "hat getrennt",
+   "meaning_vi": "tách, phân loại",
+   "examples": [
+    {
+     "de": "In Deutschland trennt man den Müll.",
+     "vi": "Ở Đức người ta phân loại rác."
+    }
+   ],
+   "forms": [
+    "trennt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v11",
+   "lemma": "sparen",
+   "pos": "verb",
+   "praesens_3sg": "spart",
+   "perfekt": "hat gespart",
+   "meaning_vi": "tiết kiệm",
+   "examples": [
+    {
+     "de": "Mit dem Fahrrad spart man Geld.",
+     "vi": "Đi xe đạp thì tiết kiệm tiền."
+    }
+   ],
+   "forms": [
+    "spart"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v12",
+   "lemma": "warten",
+   "pos": "verb",
+   "praesens_3sg": "wartet",
+   "perfekt": "hat gewartet",
+   "meaning_vi": "chờ (warten auf + Akk)",
+   "examples": [
+    {
+     "de": "Wir warten auf den Bus.",
+     "vi": "Chúng tôi đang chờ xe buýt."
+    }
+   ],
+   "tip_vi": "du wartest, er wartet (thêm -e- vì gốc tận cùng -t).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v13",
+   "lemma": "denken",
+   "pos": "verb",
+   "praesens_3sg": "denkt",
+   "perfekt": "hat gedacht",
+   "meaning_vi": "nghĩ (denken an + Akk)",
+   "examples": [
+    {
+     "de": "Ich denke oft an meine Familie.",
+     "vi": "Tôi hay nghĩ về gia đình."
+    }
+   ],
+   "forms": [
+    "denke"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v14",
+   "lemma": "ärgern",
+   "pos": "verb",
+   "praesens_3sg": "ärgert",
+   "perfekt": "hat geärgert",
+   "reflexive": true,
+   "meaning_vi": "bực mình (sich ärgern über + Akk)",
+   "examples": [
+    {
+     "de": "Ich ärgere mich über den Müll am Strand.",
+     "vi": "Tôi bực mình vì rác trên bãi biển."
+    }
+   ],
+   "forms": [
+    "ärgere"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v15",
+   "lemma": "sauber",
+   "pos": "adj",
+   "meaning_vi": "sạch",
+   "examples": [
+    {
+     "de": "Der Strand ist sehr sauber.",
+     "vi": "Bãi biển rất sạch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a2-u13-v16",
+   "lemma": "schmutzig",
+   "pos": "adj",
+   "meaning_vi": "bẩn",
+   "examples": [
+    {
+     "de": "Das Wasser im Fluss ist schmutzig.",
+     "vi": "Nước sông bẩn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-verben-praeposition-da-wo",
+  "title_vi": "Động từ đi với giới từ · da- và wo-",
+  "explain_vi": [
+   "Nhiều động từ luôn đi với một giới từ cố định, phải học kèm: warten auf (+Akk), denken an (+Akk), sich freuen auf (+Akk), sich interessieren für (+Akk), sich ärgern über (+Akk), sprechen über (+Akk), träumen von (+Dat).",
+   "Hỏi về vật/sự việc: wo + giới từ: Worauf wartest du? Woran denkst du? Wofür interessierst du dich? (thêm -r- khi giới từ bắt đầu bằng nguyên âm: wo-r-auf).",
+   "Trả lời thay vật/sự việc: da + giới từ: Ich warte darauf. Ich denke daran. (da-r-an, da-r-über).",
+   "Hỏi và trả lời về người: giới từ + đại từ: Auf wen wartest du? – Auf ihn. An wen denkst du? – An meine Mutter / an sie.",
+   "da- cũng dùng để nối câu phụ: Ich freue mich darauf, dass du kommst."
+  ],
+  "table": {
+   "head": [
+    "động từ + giới từ",
+    "hỏi (vật)",
+    "trả lời (vật)",
+    "hỏi (người)"
+   ],
+   "rows": [
+    [
+     "warten auf",
+     "Worauf?",
+     "darauf",
+     "Auf wen?"
+    ],
+    [
+     "denken an",
+     "Woran?",
+     "daran",
+     "An wen?"
+    ],
+    [
+     "sich interessieren für",
+     "Wofür?",
+     "dafür",
+     "Für wen?"
+    ],
+    [
+     "sich ärgern über",
+     "Worüber?",
+     "darüber",
+     "Über wen?"
+    ],
+    [
+     "träumen von",
+     "Wovon?",
+     "davon",
+     "Von wem?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"chờ xe buýt\", \"nghĩ về gia đình\" — giới từ ít và linh hoạt. Tiếng Đức mỗi động từ có giới từ riêng và không đoán được từ tiếng Việt (chờ → auf, nghĩ về → an). Học như một cụm: warten auf, denken an. Đừng dịch từng chữ \"nghĩ về\" thành denken über.",
+  "correct": [
+   "Wir warten auf den Bus.",
+   "Ich denke oft an meine Familie.",
+   "Worauf freust du dich? – Auf den Urlaub.",
+   "Ich ärgere mich darüber."
+  ],
+  "wrong": [
+   {
+    "text": "Wir warten für den Bus.",
+    "fix": "Wir warten auf den Bus.",
+    "why_vi": "warten auf."
+   },
+   {
+    "text": "Ich denke über meine Familie.",
+    "fix": "Ich denke an meine Familie.",
+    "why_vi": "nghĩ đến ai → denken an."
+   },
+   {
+    "text": "Was wartest du auf?",
+    "fix": "Worauf wartest du?",
+    "why_vi": "Hỏi vật đi với giới từ → wo(r) + giới từ."
+   },
+   {
+    "text": "Ich interessiere mich für es.",
+    "fix": "Ich interessiere mich dafür.",
+    "why_vi": "Thay vật bằng da(r) + giới từ."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chuyến đi vườn quốc gia",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Willkommen im Nationalpark Cuc Phuong! Hier schützt man den Wald und viele Tiere.",
+    "vi": "Chào mừng đến vườn quốc gia Cúc Phương! Ở đây người ta bảo vệ rừng và nhiều loài động vật."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Wie schön! Die Luft ist so sauber.",
+    "vi": "Đẹp quá! Không khí trong lành thật."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Ja. Aber bitte nehmen Sie Ihren Müll wieder mit.",
+    "vi": "Vâng. Nhưng xin mọi người mang rác của mình về."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Natürlich. Ich ärgere mich immer über Plastik im Wald.",
+    "vi": "Tất nhiên. Tôi luôn bực mình vì rác nhựa trong rừng."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Ich auch. Jetzt warten wir noch auf die zweite Gruppe, dann gehen wir los.",
+    "vi": "Tôi cũng vậy. Giờ mình chờ nhóm thứ hai rồi xuất phát."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was schützt man im Nationalpark?",
+    "options": [
+     "den Wald und die Tiere",
+     "die Hotels",
+     "den Fluss"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Worüber ärgert sich der Gast?",
+    "options": [
+     "über Plastik im Wald",
+     "über das Wetter",
+     "über den Bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Worauf warten sie?",
+    "options": [
+     "auf die zweite Gruppe",
+     "auf den Bus",
+     "auf das Essen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Du lịch xanh",
+  "text": "Immer mehr Touristen interessieren sich für grünen Tourismus. Sie wollen die Natur sehen, aber die Umwelt nicht kaputt machen. In Hoi An fahren viele Gäste mit dem Fahrrad. So sparen sie Energie und sehen mehr von der Stadt. Einige Hotels geben keine Plastikflaschen mehr; die Gäste bekommen Wasser in Glasflaschen. Denken Sie auch daran: Ein sauberer Strand ist schöner für alle!",
+  "vi": "Ngày càng nhiều du khách quan tâm đến du lịch xanh. Họ muốn ngắm thiên nhiên nhưng không làm hại môi trường. Ở Hội An nhiều khách đi xe đạp. Như vậy họ tiết kiệm năng lượng và ngắm được nhiều hơn. Một số khách sạn không phát chai nhựa nữa; khách được nhận nước trong chai thủy tinh. Bạn cũng nhớ nhé: một bãi biển sạch thì đẹp hơn cho tất cả mọi người!",
+  "questions": [
+   {
+    "q_vi": "Wofür interessieren sich immer mehr Touristen?",
+    "options": [
+     "für grünen Tourismus",
+     "für große Hotels",
+     "für Autos"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie fahren viele Gäste in Hoi An?",
+    "options": [
+     "mit dem Fahrrad",
+     "mit dem Taxi",
+     "mit dem Bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bekommen die Gäste in einigen Hotels?",
+    "options": [
+     "Wasser in Glasflaschen",
+     "Plastikflaschen",
+     "nichts"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Bitte nehmen Sie Ihren Müll mit.",
+    "vi": "Xin mang rác của mình về."
+   },
+   {
+    "text": "Wir warten auf die zweite Gruppe.",
+    "vi": "Chúng ta chờ nhóm thứ hai."
+   },
+   {
+    "text": "Worauf freuen Sie sich am meisten?",
+    "vi": "Anh/chị mong điều gì nhất?"
+   },
+   {
+    "text": "Ich denke oft an meine Familie.",
+    "vi": "Tôi hay nghĩ đến gia đình."
+   },
+   {
+    "text": "Die Luft hier ist sehr sauber.",
+    "vi": "Không khí ở đây rất trong lành."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Wir warten auf den Bus.",
+    "vi": "Chúng tôi đang chờ xe buýt."
+   },
+   {
+    "answer": "Ich denke oft an meine Familie.",
+    "vi": "Tôi hay nghĩ đến gia đình."
+   },
+   {
+    "answer": "Worauf wartest du?",
+    "vi": "Bạn đang chờ gì?"
+   },
+   {
+    "answer": "Wir müssen die Umwelt schützen.",
+    "vi": "Chúng ta phải bảo vệ môi trường."
+   },
+   {
+    "answer": "In Deutschland trennt man den Müll.",
+    "vi": "Ở Đức người ta phân loại rác."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Wir warten ___ den Bus.",
+    "vi": "Chúng tôi chờ xe buýt.",
+    "options": [
+     "auf",
+     "für",
+     "an"
+    ],
+    "answer": "auf",
+    "hint_vi": "warten auf"
+   },
+   {
+    "text": "Ich denke ___ dich.",
+    "vi": "Mình nghĩ đến bạn.",
+    "options": [
+     "an",
+     "über",
+     "von"
+    ],
+    "answer": "an",
+    "hint_vi": "denken an"
+   },
+   {
+    "text": "___ wartest du? – Auf den Zug.",
+    "vi": "Bạn chờ gì? – Chờ tàu.",
+    "options": [
+     "Worauf",
+     "Was",
+     "Auf was"
+    ],
+    "answer": "Worauf",
+    "hint_vi": "hỏi vật → wo(r) + giới từ"
+   },
+   {
+    "text": "Freust du dich auf den Urlaub? – Ja, ich freue mich ___.",
+    "vi": "Bạn có mong kỳ nghỉ không? – Có, mình rất mong.",
+    "options": [
+     "darauf",
+     "auf es",
+     "worauf"
+    ],
+    "answer": "darauf",
+    "hint_vi": "thay vật → da(r) + giới từ"
+   },
+   {
+    "text": "Ich ärgere mich ___ den Müll.",
+    "vi": "Tôi bực vì rác.",
+    "options": [
+     "über",
+     "auf",
+     "für"
+    ],
+    "answer": "über",
+    "hint_vi": "sich ärgern über"
+   },
+   {
+    "text": "___ wen denkst du? – An meine Mutter.",
+    "vi": "Bạn nghĩ đến ai? – Đến mẹ mình.",
+    "options": [
+     "An",
+     "Woran",
+     "Daran"
+    ],
+    "answer": "An",
+    "hint_vi": "hỏi người → giới từ + wen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Wir warten auf den Bus.",
+    "vi": "Chúng tôi chờ xe buýt."
+   },
+   {
+    "text": "Die Luft ist sauber.",
+    "vi": "Không khí trong lành."
+   },
+   {
+    "text": "Ich denke daran.",
+    "vi": "Tôi sẽ nhớ việc đó."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Nhắc khách giữ vệ sinh trên vịnh",
+   "scene_vi": "Trên tàu ở vịnh Hạ Long, bà Wolf trò chuyện với mày (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Wolf",
+     "text": "Das Wasser ist so schön! Aber da schwimmt eine Plastikflasche.",
+     "vi": "Nước đẹp quá! Nhưng kia có một cái chai nhựa đang trôi."
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, darüber ärgere ich mich auch. Viele Leute denken nicht an die Umwelt.",
+       "ok": true,
+       "why_vi": "darüber (sich ärgern über), denken an."
+      },
+      {
+       "text": "Ja, ich ärgere mich auf das auch.",
+       "ok": false,
+       "why_vi": "sich ärgern über; thay vật → darüber."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Wolf",
+     "text": "Was kann man dagegen machen?",
+     "vi": "Mình làm gì được để chống lại chuyện đó?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir trennen den Müll auf dem Schiff und sparen Plastik.",
+       "ok": true,
+       "why_vi": "Câu đơn giản, đúng từ vựng của bài."
+      },
+      {
+       "text": "Wir trennt den Müll auf dem Schiff.",
+       "ok": false,
+       "why_vi": "wir → trennen."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Wolf",
+     "text": "Sehr gut. Worauf warten wir jetzt?",
+     "vi": "Hay lắm. Bây giờ mình đang chờ gì vậy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir warten auf das kleine Boot. Dann fahren wir zur Höhle.",
+       "ok": true,
+       "why_vi": "warten auf + Akk: auf das kleine Boot."
+      },
+      {
+       "text": "Wir warten für das kleine Boot.",
+       "ok": false,
+       "why_vi": "warten auf, không phải für."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Wir",
+     "warten",
+     "für",
+     "den",
+     "Bus."
+    ],
+    "wrong": 2,
+    "fix": "auf",
+    "why_vi": "warten auf."
+   },
+   {
+    "words": [
+     "Ich",
+     "denke",
+     "über",
+     "meine",
+     "Familie."
+    ],
+    "wrong": 2,
+    "fix": "an",
+    "why_vi": "denken an."
+   },
+   {
+    "words": [
+     "Ich",
+     "freue",
+     "mich",
+     "worauf."
+    ],
+    "wrong": 3,
+    "fix": "darauf.",
+    "why_vi": "Trả lời → da(r) + giới từ."
+   },
+   {
+    "words": [
+     "Ich",
+     "interessiere",
+     "mich",
+     "auf",
+     "Natur."
+    ],
+    "wrong": 3,
+    "fix": "für",
+    "why_vi": "sich interessieren für."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich warte ___ meinen Freund.",
+    "options": [
+     "auf",
+     "für",
+     "an"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ denkst du? – An die Prüfung.",
+    "options": [
+     "Woran",
+     "Was",
+     "Daran"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Interessierst du dich für Musik? – Ja, ich interessiere mich ___.",
+    "options": [
+     "dafür",
+     "für es",
+     "wofür"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er ärgert sich ___ das Wetter.",
+    "options": [
+     "über",
+     "auf",
+     "an"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ wen wartest du? – Auf meine Schwester.",
+    "options": [
+     "Auf",
+     "Worauf",
+     "Darauf"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Umwelt\" nghĩa là gì?",
+    "options": [
+     "môi trường",
+     "thiên nhiên",
+     "thế giới"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"sparen\" nghĩa là gì?",
+    "options": [
+     "tiết kiệm",
+     "bảo vệ",
+     "phân loại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"khu rừng\"",
+    "answer": [
+     "der Wald"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"rác\"",
+    "answer": [
+     "der Müll"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wir warten noch auf die zweite Gruppe.",
+    "q_vi": "Họ đang chờ ai?",
+    "options": [
+     "nhóm thứ hai",
+     "xe buýt",
+     "hướng dẫn viên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Luft ist so sauber.",
+    "q_vi": "Không khí thế nào?",
+    "options": [
+     "trong lành",
+     "bẩn",
+     "nóng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "In Hoi An fahren viele Gäste mit dem Fahrrad. So sparen sie Energie.",
+    "q_vi": "Warum fahren sie mit dem Fahrrad?",
+    "options": [
+     "Sie sparen Energie.",
+     "Es ist schneller."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
