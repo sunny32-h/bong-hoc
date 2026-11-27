@@ -1,0 +1,147 @@
+{
+ "id": "de-a1-u08", "level": "A1", "order": 8,
+ "title": "Termine", "title_vi": "Lịch hẹn",
+ "can_do_vi": ["Tôi có thể hẹn ngày giờ, đồng ý hoặc từ chối lịch sự.", "Tôi biết các thứ trong tuần và cách nói ngày tháng.", "Tôi dùng được können, müssen, wollen với động từ chính ở cuối câu."],
+ "vocab": [
+  {"verb": "können", "p3": "kann", "pf": "hat gekonnt", "vi": "có thể, biết (làm gì)", "ex": "Kannst du am Montag?", "exvi": "Thứ hai bạn được không?", "forms": ["kannst"], "tip": "ich kann, du kannst, er kann (ich và er giống nhau, không có -t)."},
+  {"verb": "müssen", "p3": "muss", "pf": "hat gemusst", "vi": "phải", "ex": "Ich muss heute arbeiten.", "exvi": "Hôm nay tôi phải làm việc."},
+  {"verb": "wollen", "p3": "will", "pf": "hat gewollt", "vi": "muốn (dứt khoát)", "ex": "Wir wollen ins Kino gehen.", "exvi": "Chúng tôi muốn đi xem phim.", "tip": "wollen mạnh hơn möchte. Khi gọi món hay nhờ vả, dùng möchte cho lịch sự."},
+  {"noun": "Termin", "g": "m", "pl": "Termine", "vi": "cuộc hẹn, lịch hẹn", "ex": "Ich habe einen Termin.", "exvi": "Tôi có một cuộc hẹn.", "tip": "Termin là hẹn công việc, bác sĩ, cơ quan. Hẹn hò bạn bè thường nói: sich treffen."},
+  {"noun": "Montag", "g": "m", "pl": "Montage", "vi": "thứ hai", "ex": "Am Montag arbeite ich.", "exvi": "Thứ hai tôi làm việc.", "rule": "tag"},
+  {"noun": "Dienstag", "g": "m", "pl": "Dienstage", "vi": "thứ ba", "ex": "Der Kurs ist am Dienstag.", "exvi": "Khóa học vào thứ ba.", "rule": "tag"},
+  {"noun": "Mittwoch", "g": "m", "pl": "Mittwoche", "vi": "thứ tư", "ex": "Am Mittwoch habe ich Zeit.", "exvi": "Thứ tư tôi rảnh.", "rule": "tag", "tip": "Mittwoch = \"giữa tuần\" (Mitte + Woche), nhưng vẫn là der."},
+  {"noun": "Donnerstag", "g": "m", "pl": "Donnerstage", "vi": "thứ năm", "ex": "Am Donnerstag muss ich arbeiten.", "exvi": "Thứ năm tôi phải làm việc.", "rule": "tag"},
+  {"noun": "Freitag", "g": "m", "pl": "Freitage", "vi": "thứ sáu", "ex": "Am Freitag gehen wir tanzen.", "exvi": "Thứ sáu chúng tôi đi nhảy.", "rule": "tag"},
+  {"noun": "Samstag", "g": "m", "pl": "Samstage", "vi": "thứ bảy", "ex": "Am Samstag kaufe ich ein.", "exvi": "Thứ bảy tôi đi chợ.", "rule": "tag"},
+  {"noun": "Sonntag", "g": "m", "pl": "Sonntage", "vi": "chủ nhật", "ex": "Am Sonntag schlafe ich lange.", "exvi": "Chủ nhật tôi ngủ muộn.", "rule": "tag", "tip": "Ở Đức, chủ nhật hầu hết cửa hàng đóng cửa."},
+  {"noun": "Woche", "g": "f", "pl": "Wochen", "vi": "tuần", "ex": "Die Woche hat sieben Tage.", "exvi": "Một tuần có bảy ngày.", "rule": "e"},
+  {"noun": "Tag", "g": "m", "pl": "Tage", "vi": "ngày", "ex": "Guten Tag!", "exvi": "Xin chào! (ban ngày)"},
+  {"noun": "Monat", "g": "m", "pl": "Monate", "vi": "tháng", "ex": "Der Kurs dauert einen Monat.", "exvi": "Khóa học kéo dài một tháng.", "rule": "tag"},
+  {"noun": "Datum", "g": "n", "pl": "Daten", "vi": "ngày tháng (trên lịch)", "ex": "Welches Datum ist heute?", "exvi": "Hôm nay là ngày bao nhiêu?", "rule": "um", "tip": "Số nhiều đặc biệt: die Daten."},
+  {"noun": "Zeit", "g": "f", "pl": "Zeiten", "vi": "thời gian", "ex": "Hast du Zeit?", "exvi": "Bạn có rảnh không?", "tip": "Zeit haben = rảnh."},
+  {"word": "leider", "pos": "adv", "vi": "tiếc là", "ex": "Leider kann ich nicht.", "exvi": "Tiếc là tôi không được.", "tip": "Từ chối lịch sự: Leider kann ich nicht. Ich muss arbeiten."}
+ ],
+ "grammar": {
+  "id": "de-g-modalverben",
+  "title_vi": "Động từ khuyết thiếu (können, müssen, wollen) · khung câu · ngày tháng",
+  "explain_vi": [
+   "können (có thể), müssen (phải), wollen (muốn) là động từ khuyết thiếu. ich và er/sie/es giống nhau và KHÔNG có đuôi -t: ich kann, er kann; ich muss, er muss; ich will, er will.",
+   "Khung câu: động từ khuyết thiếu ở vị trí 2, động từ chính (nguyên mẫu) chạy xuống CUỐI câu: Ich muss heute arbeiten. Kannst du am Montag kommen?",
+   "Thứ trong tuần dùng am: am Montag, am Wochenende. Từ thứ… đến thứ…: von Montag bis Freitag.",
+   "Ngày tháng dùng số thứ tự: am ersten Mai (ngày 1/5), am zweiten Mai, am dritten Mai, am siebten Mai, am zwanzigsten Mai. 1 đến 19 thêm -ten, từ 20 thêm -sten. Viết tắt: am 1. Mai (có dấu chấm sau số).",
+   "Hẹn: Hast du am Freitag Zeit? Đồng ý: Ja, gern! / Das passt. Từ chối: Leider kann ich nicht. Ich muss arbeiten."
+  ],
+  "table": {
+   "head": ["", "können", "müssen", "wollen"],
+   "rows": [
+    ["ich", "kann", "muss", "will"], ["du", "kannst", "musst", "willst"], ["er/sie/es", "kann", "muss", "will"],
+    ["wir", "können", "müssen", "wollen"], ["ihr", "könnt", "müsst", "wollt"], ["sie/Sie", "können", "müssen", "wollen"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Tôi phải làm việc hôm nay\", hai động từ đứng sát nhau. Tiếng Đức tách ra như cái khung: Ich MUSS heute ARBEITEN, động từ chính bị đẩy xuống cuối câu. Người Việt hay quên đẩy động từ xuống cuối, hoặc chia luôn động từ chính (Ich muss arbeite).",
+  "correct": ["Ich muss heute arbeiten.", "Kannst du am Montag kommen?", "Er will Deutsch lernen.", "Der Termin ist am dritten Mai."],
+  "wrong": [
+   {"text": "Ich muss arbeiten heute.", "fix": "Ich muss heute arbeiten.", "why_vi": "Động từ chính đứng cuối câu."},
+   {"text": "Er kannt gut kochen.", "fix": "Er kann gut kochen.", "why_vi": "er kann: không có -t."},
+   {"text": "Ich muss arbeite.", "fix": "Ich muss arbeiten.", "why_vi": "Động từ chính giữ nguyên mẫu."},
+   {"text": "Im Montag habe ich Zeit.", "fix": "Am Montag habe ich Zeit.", "why_vi": "Thứ trong tuần dùng am."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hẹn ngày đi chơi",
+  "lines": [
+   {"speaker": "Jonas", "text": "Hast du am Freitag Zeit?", "vi": "Thứ sáu cậu có rảnh không?"},
+   {"speaker": "Lan", "text": "Leider nicht. Am Freitag muss ich arbeiten.", "vi": "Tiếc là không. Thứ sáu mình phải làm."},
+   {"speaker": "Jonas", "text": "Und am Samstag? Wir wollen schwimmen gehen.", "vi": "Thế thứ bảy? Bọn mình muốn đi bơi."},
+   {"speaker": "Lan", "text": "Am Samstag kann ich. Um wie viel Uhr?", "vi": "Thứ bảy thì được. Mấy giờ?"},
+   {"speaker": "Jonas", "text": "Um zehn Uhr.", "vi": "Mười giờ."},
+   {"speaker": "Lan", "text": "Super, das passt!", "vi": "Tuyệt, được đấy!"}
+  ],
+  "questions": [
+   {"q_vi": "Vì sao thứ sáu Lan không đi được?", "options": ["phải làm việc", "bị ốm", "có khóa học"], "answer": 0},
+   {"q_vi": "Họ hẹn ngày nào?", "options": ["thứ sáu", "thứ bảy", "chủ nhật"], "answer": 1},
+   {"q_vi": "Họ định làm gì?", "options": ["đi bơi", "xem phim", "đi chợ"], "answer": 0},
+   {"q_vi": "Mấy giờ?", "options": ["9 giờ", "10 giờ", "12 giờ"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Lịch làm việc của tuần",
+  "text": "Meine Woche: Von Montag bis Donnerstag arbeite ich im Hotel. Am Dienstag habe ich um 15 Uhr einen Termin beim Arzt. Am Mittwochabend lerne ich Deutsch. Am Freitag muss ich nicht arbeiten. Am Wochenende will ich nach Hamburg fahren. Der Zug fährt am Samstag um 8 Uhr.",
+  "vi": "Tuần của tôi: Từ thứ hai đến thứ năm tôi làm ở khách sạn. Thứ ba lúc 15 giờ tôi có hẹn bác sĩ. Tối thứ tư tôi học tiếng Đức. Thứ sáu tôi không phải làm. Cuối tuần tôi muốn đi Hamburg. Tàu chạy thứ bảy lúc 8 giờ.",
+  "questions": [
+   {"q_vi": "Người viết có hẹn bác sĩ vào ngày nào?", "options": ["thứ hai", "thứ ba", "thứ tư"], "answer": 1},
+   {"q_vi": "Thứ sáu người viết có phải làm không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Cuối tuần người viết muốn đi đâu?", "options": ["Berlin", "Hamburg", "München"], "answer": 1},
+   {"q_vi": "Tàu chạy lúc mấy giờ?", "options": ["8 giờ", "15 giờ", "10 giờ"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Hast du am Freitag Zeit?", "vi": "Thứ sáu bạn có rảnh không?"},
+  {"text": "Leider kann ich nicht.", "vi": "Tiếc là tôi không được."},
+  {"text": "Ich muss am Montag arbeiten.", "vi": "Thứ hai tôi phải làm việc."},
+  {"text": "Der Termin ist am ersten Juni.", "vi": "Cuộc hẹn vào ngày 1 tháng 6."},
+  {"text": "Das passt mir gut.", "vi": "Lúc đó tôi tiện."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich muss heute arbeiten.", "vi": "Hôm nay tôi phải làm việc."},
+   {"answer": "Kannst du am Montag kommen?", "vi": "Thứ hai bạn đến được không?"},
+   {"answer": "Wir wollen ins Kino gehen.", "vi": "Chúng tôi muốn đi xem phim."},
+   {"answer": "Leider kann ich nicht.", "vi": "Tiếc là tôi không được."},
+   {"answer": "Am Sonntag habe ich Zeit.", "vi": "Chủ nhật tôi rảnh."}
+  ],
+  "gap": [
+   {"text": "Er ___ gut kochen.", "vi": "Anh ấy nấu ăn giỏi.", "options": ["kann", "kannt", "können"], "answer": "kann", "hint_vi": "er kann (không có -t)"},
+   {"text": "Ich muss heute ___.", "vi": "Hôm nay tôi phải làm việc.", "options": ["arbeiten", "arbeite"], "answer": "arbeiten", "hint_vi": "động từ chính giữ nguyên mẫu, ở cuối"},
+   {"text": "___ Montag habe ich einen Termin.", "vi": "Thứ hai tôi có một cuộc hẹn.", "options": ["Am", "Um", "Im"], "answer": "Am", "hint_vi": "thứ trong tuần → am"},
+   {"text": "Du ___ Deutsch lernen.", "vi": "Bạn muốn học tiếng Đức.", "options": ["willst", "will", "wollt"], "answer": "willst", "hint_vi": "du willst"},
+   {"text": "Wir ___ am Freitag arbeiten.", "vi": "Thứ sáu chúng tôi phải làm việc.", "options": ["müssen", "muss", "müsst"], "answer": "müssen", "hint_vi": "wir müssen"},
+   {"text": "Hast du am Samstag ___?", "vi": "Thứ bảy bạn có rảnh không?", "options": ["Zeit", "Tag"], "answer": "Zeit", "hint_vi": "Zeit haben = rảnh"}
+  ],
+  "dictation": [
+   {"text": "Ich muss am Montag arbeiten.", "vi": "Thứ hai tôi phải làm việc."},
+   {"text": "Hast du am Freitag Zeit?", "vi": "Thứ sáu bạn có rảnh không?"},
+   {"text": "Leider kann ich nicht.", "vi": "Tiếc là tôi không được."}
+  ],
+  "dialogue": {
+   "title_vi": "Đặt lịch tour với khách", "scene_vi": "Bà Fischer gọi điện muốn đặt tour phố cổ (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Fischer", "text": "Ich möchte eine Stadtführung machen. Können Sie am Mittwoch?", "vi": "Tôi muốn đi một tour tham quan thành phố. Thứ tư cô dẫn được không?"},
+    {"choose": [
+     {"text": "Leider kann ich am Mittwoch nicht. Ich muss arbeiten.", "ok": true, "why_vi": "Từ chối lịch sự, đúng khung câu."},
+     {"text": "Leider ich kann nicht am Mittwoch.", "ok": false, "why_vi": "Sau Leider, động từ kann phải đứng ngay vị trí 2."}
+    ]},
+    {"speaker": "Frau Fischer", "text": "Schade. Und am Donnerstag?", "vi": "Tiếc thật. Thế thứ năm?"},
+    {"choose": [
+     {"text": "Am Donnerstag kann ich gern. Um neun Uhr?", "ok": true, "why_vi": "Đồng ý và đề nghị giờ."},
+     {"text": "Im Donnerstag kann ich.", "ok": false, "why_vi": "Thứ trong tuần dùng am."}
+    ]},
+    {"speaker": "Frau Fischer", "text": "Ja, das passt. Muss ich etwas mitbringen?", "vi": "Được. Tôi có cần mang theo gì không?"},
+    {"choose": [
+     {"text": "Sie müssen nur gute Schuhe tragen.", "ok": true, "why_vi": "Chỉ cần đi giày tốt: khung câu đúng."},
+     {"text": "Sie müssen gute Schuhe tragt.", "ok": false, "why_vi": "Động từ chính giữ nguyên mẫu: tragen."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Er", "kannt", "gut", "kochen."], "wrong": 1, "fix": "kann", "why_vi": "er kann."},
+   {"words": ["Ich", "muss", "heute", "arbeite."], "wrong": 3, "fix": "arbeiten.", "why_vi": "Động từ chính giữ nguyên mẫu."},
+   {"words": ["Im", "Montag", "habe", "ich", "Zeit."], "wrong": 0, "fix": "Am", "why_vi": "Thứ trong tuần → am."},
+   {"words": ["Wir", "muss", "am", "Freitag", "arbeiten."], "wrong": 1, "fix": "müssen", "why_vi": "wir müssen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie (cô ấy) ___ gut tanzen.", "options": ["kann", "kannt", "können"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu nào đúng?", "options": ["Ich muss arbeiten heute.", "Ich muss heute arbeiten.", "Ich heute muss arbeiten."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ Sonntag schlafe ich lange.", "options": ["Um", "Am", "Im"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"am dritten Mai\" là ngày nào?", "options": ["3/5", "30/5", "13/5"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Từ chối lịch sự:", "options": ["Nein!", "Leider kann ich nicht.", "Ich will nicht."], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der Mittwoch\" là thứ mấy?", "options": ["thứ ba", "thứ tư", "thứ năm"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"der Termin\" nghĩa là gì?", "options": ["cuộc hẹn", "thời gian", "tháng"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tuần\"", "answer": ["die Woche"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Chia động từ: du ___ (müssen)", "answer": ["musst"]},
+  {"type": "listen", "skill": "listening", "audio": "Am Freitag muss ich arbeiten.", "q_vi": "Ngày nào người nói phải làm việc?", "options": ["thứ năm", "thứ sáu", "thứ bảy"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "Hast du am Sonntag Zeit?", "q_vi": "Câu này hỏi gì?", "options": ["chủ nhật có rảnh không", "mấy giờ rồi", "hôm nay thứ mấy"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Am Dienstag habe ich um 15 Uhr einen Termin beim Arzt.", "q_vi": "Cuộc hẹn với ai?", "options": ["bác sĩ", "giáo viên", "bạn bè"], "answer": 0}
+ ]}
+}

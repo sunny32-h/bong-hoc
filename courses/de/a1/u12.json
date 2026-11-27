@@ -1,0 +1,894 @@
+{
+ "id": "de-a1-u12",
+ "course": "de",
+ "level": "A1",
+ "order": 12,
+ "title": "Körper & Gesundheit",
+ "title_vi": "Cơ thể và sức khỏe",
+ "can_do_vi": [
+  "Tôi có thể nói chỗ nào bị đau.",
+  "Tôi có thể đặt lịch khám và hiểu lời khuyên đơn giản của bác sĩ.",
+  "Tôi có thể giúp khách du lịch bị ốm tìm bác sĩ, hiệu thuốc."
+ ],
+ "vocab": [
+  {
+   "id": "de-a1-u12-v01",
+   "lemma": "Kopf",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Köpfe",
+   "meaning_vi": "cái đầu",
+   "examples": [
+    {
+     "de": "Mein Kopf tut weh.",
+     "vi": "Tôi bị đau đầu."
+    }
+   ],
+   "tip_vi": "Đau đầu cũng nói: Ich habe Kopfschmerzen.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v02",
+   "lemma": "Bauch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Bäuche",
+   "meaning_vi": "cái bụng",
+   "examples": [
+    {
+     "de": "Mein Bauch tut weh.",
+     "vi": "Tôi bị đau bụng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v03",
+   "lemma": "Arm",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Arme",
+   "meaning_vi": "cánh tay",
+   "examples": [
+    {
+     "de": "Der Arm tut weh.",
+     "vi": "Cánh tay bị đau."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v04",
+   "lemma": "Bein",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Beine",
+   "meaning_vi": "cái chân (cả chân)",
+   "examples": [
+    {
+     "de": "Mein Bein tut weh.",
+     "vi": "Chân tôi bị đau."
+    }
+   ],
+   "tip_vi": "das Bein = cả chân; der Fuß = bàn chân.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v05",
+   "lemma": "Hand",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Hände",
+   "meaning_vi": "bàn tay",
+   "examples": [
+    {
+     "de": "Die Hand ist kalt.",
+     "vi": "Bàn tay lạnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v06",
+   "lemma": "Fuß",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Füße",
+   "meaning_vi": "bàn chân",
+   "examples": [
+    {
+     "de": "Meine Füße tun weh.",
+     "vi": "Hai bàn chân tôi bị đau."
+    }
+   ],
+   "tip_vi": "Nhiều thứ đau → tun weh (số nhiều).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v07",
+   "lemma": "Auge",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Augen",
+   "meaning_vi": "con mắt",
+   "examples": [
+    {
+     "de": "Sie hat blaue Augen.",
+     "vi": "Cô ấy có đôi mắt xanh."
+    }
+   ],
+   "rule": "e_ex",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v08",
+   "lemma": "Zahn",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zähne",
+   "meaning_vi": "cái răng",
+   "examples": [
+    {
+     "de": "Der Zahn tut weh.",
+     "vi": "Cái răng bị đau."
+    }
+   ],
+   "tip_vi": "Nha sĩ: der Zahnarzt.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v09",
+   "lemma": "Arzt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ärzte",
+   "meaning_vi": "bác sĩ (nam)",
+   "examples": [
+    {
+     "de": "Ich gehe zum Arzt.",
+     "vi": "Tôi đi khám bác sĩ."
+    }
+   ],
+   "tip_vi": "Đi khám: zum Arzt gehen (dùng như cụm cố định).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v10",
+   "lemma": "Ärztin",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ärztinnen",
+   "meaning_vi": "bác sĩ (nữ)",
+   "examples": [
+    {
+     "de": "Die Ärztin ist sehr nett.",
+     "vi": "Bác sĩ (nữ) rất dễ mến."
+    }
+   ],
+   "rule": "in",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v11",
+   "lemma": "Medikament",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Medikamente",
+   "meaning_vi": "thuốc",
+   "examples": [
+    {
+     "de": "Nehmen Sie das Medikament dreimal am Tag.",
+     "vi": "Ông/bà uống thuốc ba lần một ngày."
+    }
+   ],
+   "rule": "ment",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v12",
+   "lemma": "Praxis",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Praxen",
+   "meaning_vi": "phòng khám",
+   "examples": [
+    {
+     "de": "Die Praxis ist am Montag geschlossen.",
+     "vi": "Phòng khám đóng cửa thứ hai."
+    }
+   ],
+   "tip_vi": "Số nhiều đặc biệt: die Praxen.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v13",
+   "lemma": "Fieber",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "sốt",
+   "examples": [
+    {
+     "de": "Ich habe Fieber.",
+     "vi": "Tôi bị sốt."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v14",
+   "lemma": "wehtun",
+   "pos": "verb",
+   "praesens_3sg": "tut weh",
+   "perfekt": "hat wehgetan",
+   "separable": true,
+   "meaning_vi": "đau",
+   "examples": [
+    {
+     "de": "Mein Kopf tut weh.",
+     "vi": "Đầu tôi đau."
+    }
+   ],
+   "tip_vi": "Bộ phận cơ thể là chủ ngữ: Der Bauch tut weh. Die Füße tun weh.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v15",
+   "lemma": "krank",
+   "pos": "adj",
+   "meaning_vi": "ốm, bệnh",
+   "examples": [
+    {
+     "de": "Ich bin krank.",
+     "vi": "Tôi bị ốm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u12-v16",
+   "lemma": "gesund",
+   "pos": "adj",
+   "meaning_vi": "khỏe mạnh; tốt cho sức khỏe",
+   "examples": [
+    {
+     "de": "Obst ist gesund.",
+     "vi": "Hoa quả tốt cho sức khỏe."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-gesundheit-imperativ",
+  "title_vi": "Nói chỗ đau · lời khuyên của bác sĩ (Imperativ, sollen)",
+  "explain_vi": [
+   "Bộ phận cơ thể làm chủ ngữ: Mein Kopf tut weh. Meine Füße tun weh (số nhiều → tun).",
+   "Hoặc dùng haben + bệnh: Ich habe Fieber. Ich habe Kopfschmerzen / Bauchschmerzen / Halsschmerzen. Ich habe Husten (ho), Schnupfen (sổ mũi).",
+   "Bác sĩ hỏi: Was fehlt Ihnen? (Ông/bà bị sao?) Wo tut es weh? (Đau ở đâu?) Hai câu này học như cụm cố định.",
+   "Lời khuyên dạng mệnh lệnh: Nehmen Sie das Medikament. Bleiben Sie im Bett. Trinken Sie viel Wasser.",
+   "Kể lại lời bác sĩ dùng sollen: Der Arzt sagt, ich soll im Bett bleiben."
+  ],
+  "table": {
+   "head": [
+    "tiếng Đức",
+    "nghĩa"
+   ],
+   "rows": [
+    [
+     "Mein Kopf tut weh.",
+     "Tôi đau đầu."
+    ],
+    [
+     "Meine Füße tun weh.",
+     "Tôi đau chân."
+    ],
+    [
+     "Ich habe Fieber.",
+     "Tôi bị sốt."
+    ],
+    [
+     "Ich habe Bauchschmerzen.",
+     "Tôi đau bụng."
+    ],
+    [
+     "Was fehlt Ihnen?",
+     "Ông/bà bị sao?"
+    ],
+    [
+     "Gute Besserung!",
+     "Chúc mau khỏe!"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nói \"Tôi đau đầu\" (tôi là chủ ngữ). Tiếng Đức hay để bộ phận đau làm chủ ngữ: \"Đầu của tôi đau\" = Mein Kopf tut weh. Tiếng Việt \"chân\" có thể là cả chân hoặc bàn chân, tiếng Đức tách: das Bein và der Fuß.",
+  "correct": [
+   "Mein Kopf tut weh.",
+   "Meine Füße tun weh.",
+   "Ich habe Fieber.",
+   "Nehmen Sie das Medikament dreimal am Tag."
+  ],
+  "wrong": [
+   {
+    "text": "Ich tue Kopf weh.",
+    "fix": "Mein Kopf tut weh.",
+    "why_vi": "Bộ phận đau là chủ ngữ."
+   },
+   {
+    "text": "Meine Füße tut weh.",
+    "fix": "Meine Füße tun weh.",
+    "why_vi": "Số nhiều → tun."
+   },
+   {
+    "text": "Ich bin Fieber.",
+    "fix": "Ich habe Fieber.",
+    "why_vi": "Bị sốt: Fieber haben."
+   },
+   {
+    "text": "Ich gehe zu Arzt.",
+    "fix": "Ich gehe zum Arzt.",
+    "why_vi": "Cụm cố định: zum Arzt."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi điện đặt lịch khám",
+  "lines": [
+   {
+    "speaker": "Praxis",
+    "text": "Praxis Doktor Braun, guten Morgen!",
+    "vi": "Phòng khám bác sĩ Braun, xin chào!"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Guten Morgen! Ich bin krank. Ich habe Fieber und mein Kopf tut weh.",
+    "vi": "Chào chị! Tôi bị ốm. Tôi bị sốt và đau đầu."
+   },
+   {
+    "speaker": "Praxis",
+    "text": "Können Sie heute um elf Uhr kommen?",
+    "vi": "Hôm nay 11 giờ chị đến được không?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ja, das geht. Muss ich etwas mitbringen?",
+    "vi": "Vâng, được ạ. Tôi có cần mang gì không?"
+   },
+   {
+    "speaker": "Praxis",
+    "text": "Bitte bringen Sie Ihre Versicherungskarte mit. Wie ist Ihr Name?",
+    "vi": "Chị mang theo thẻ bảo hiểm nhé. Chị tên gì?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Lan Nguyen. Vielen Dank!",
+    "vi": "Lan Nguyễn. Cảm ơn chị!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Lan bị sao?",
+    "options": [
+     "sốt và đau đầu",
+     "đau bụng",
+     "đau chân"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lịch khám lúc mấy giờ?",
+    "options": [
+     "10 giờ",
+     "11 giờ",
+     "12 giờ"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Lan cần mang theo gì?",
+    "options": [
+     "thẻ bảo hiểm",
+     "thuốc",
+     "hộ chiếu"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hướng dẫn dùng thuốc",
+  "text": "Ibuprofen 400: Nehmen Sie bei Kopfschmerzen oder Fieber eine Tablette. Nehmen Sie das Medikament nicht mehr als dreimal am Tag. Trinken Sie viel Wasser. Kinder unter 12 Jahren dürfen das Medikament nicht nehmen. Haben Sie nach drei Tagen noch Fieber? Dann gehen Sie bitte zum Arzt.",
+  "vi": "Ibuprofen 400: Khi đau đầu hoặc sốt, uống một viên. Không uống quá ba lần một ngày. Uống nhiều nước. Trẻ em dưới 12 tuổi không được dùng thuốc này. Sau ba ngày vẫn còn sốt? Hãy đi khám bác sĩ.",
+  "questions": [
+   {
+    "q_vi": "Tối đa uống mấy lần một ngày?",
+    "options": [
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Ai không được dùng thuốc?",
+    "options": [
+     "trẻ em dưới 12 tuổi",
+     "người già",
+     "phụ nữ"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Sau ba ngày còn sốt thì làm gì?",
+    "options": [
+     "uống thêm thuốc",
+     "đi khám bác sĩ",
+     "đi ngủ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich bin krank.",
+    "vi": "Tôi bị ốm."
+   },
+   {
+    "text": "Mein Bauch tut weh.",
+    "vi": "Tôi đau bụng."
+   },
+   {
+    "text": "Ich habe Fieber.",
+    "vi": "Tôi bị sốt."
+   },
+   {
+    "text": "Wo ist die nächste Apotheke?",
+    "vi": "Hiệu thuốc gần nhất ở đâu?"
+   },
+   {
+    "text": "Gute Besserung!",
+    "vi": "Chúc mau khỏe!"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Mein Kopf tut weh.",
+    "vi": "Tôi đau đầu."
+   },
+   {
+    "answer": "Ich habe Fieber.",
+    "vi": "Tôi bị sốt."
+   },
+   {
+    "answer": "Meine Füße tun weh.",
+    "vi": "Hai bàn chân tôi đau."
+   },
+   {
+    "answer": "Nehmen Sie das Medikament.",
+    "vi": "Ông/bà uống thuốc nhé."
+   },
+   {
+    "answer": "Ich gehe zum Arzt.",
+    "vi": "Tôi đi khám bác sĩ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Mein Bauch ___ weh.",
+    "vi": "Tôi đau bụng.",
+    "options": [
+     "tut",
+     "tun",
+     "tue"
+    ],
+    "answer": "tut",
+    "hint_vi": "der Bauch (số ít) → tut"
+   },
+   {
+    "text": "Meine Augen ___ weh.",
+    "vi": "Mắt tôi đau.",
+    "options": [
+     "tun",
+     "tut"
+    ],
+    "answer": "tun",
+    "hint_vi": "die Augen (số nhiều) → tun"
+   },
+   {
+    "text": "Ich ___ Fieber.",
+    "vi": "Tôi bị sốt.",
+    "options": [
+     "habe",
+     "bin"
+    ],
+    "answer": "habe",
+    "hint_vi": "Fieber haben"
+   },
+   {
+    "text": "___ Sie viel Wasser!",
+    "vi": "Ông/bà uống nhiều nước nhé!",
+    "options": [
+     "Trinken",
+     "Trinkt",
+     "Trink"
+    ],
+    "answer": "Trinken",
+    "hint_vi": "Sie → Trinken Sie"
+   },
+   {
+    "text": "Der Arzt sagt, ich ___ im Bett bleiben.",
+    "vi": "Bác sĩ bảo tôi nên nằm nghỉ.",
+    "options": [
+     "soll",
+     "sollst",
+     "sollen"
+    ],
+    "answer": "soll",
+    "hint_vi": "ich soll"
+   },
+   {
+    "text": "Ich bin nicht krank, ich bin ___.",
+    "vi": "Tôi không ốm, tôi khỏe.",
+    "options": [
+     "gesund",
+     "krank"
+    ],
+    "answer": "gesund",
+    "hint_vi": "khỏe = gesund"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich bin krank.",
+    "vi": "Tôi bị ốm."
+   },
+   {
+    "text": "Mein Kopf tut weh.",
+    "vi": "Tôi đau đầu."
+   },
+   {
+    "text": "Ich habe Fieber.",
+    "vi": "Tôi bị sốt."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách bị ốm trong tour",
+   "scene_vi": "Ông Schulz trong đoàn trông mệt. Mày hỏi thăm (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Schulz",
+     "text": "Mir geht es nicht gut.",
+     "vi": "Tôi thấy không khỏe."
+    },
+    {
+     "choose": [
+      {
+       "text": "Oh, was fehlt Ihnen?",
+       "ok": true,
+       "why_vi": "Hỏi thăm lịch sự: Ông bị sao?"
+      },
+      {
+       "text": "Oh, was fehlt dir?",
+       "ok": false,
+       "why_vi": "Với khách dùng Sie → Ihnen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schulz",
+     "text": "Mein Bauch tut weh und ich habe Fieber.",
+     "vi": "Tôi đau bụng và bị sốt."
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir gehen jetzt zum Arzt. Die Praxis ist ganz nah.",
+       "ok": true,
+       "why_vi": "Đưa khách đi khám, phòng khám gần."
+      },
+      {
+       "text": "Ihr Bauch tun weh?",
+       "ok": false,
+       "why_vi": "der Bauch số ít → tut. Và nên hành động giúp khách."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Schulz",
+     "text": "Danke. Brauche ich auch Medikamente?",
+     "vi": "Cảm ơn. Tôi có cần thuốc không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das sagt der Arzt. Danach gehen wir zur Apotheke.",
+       "ok": true,
+       "why_vi": "Bác sĩ sẽ quyết; sau đó đi hiệu thuốc."
+      },
+      {
+       "text": "Ja, nehmen Sie zehn Tabletten!",
+       "ok": false,
+       "why_vi": "Hướng dẫn viên không được tự kê thuốc, nhất là liều nguy hiểm."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Meine",
+     "Füße",
+     "tut",
+     "weh."
+    ],
+    "wrong": 2,
+    "fix": "tun",
+    "why_vi": "Số nhiều → tun."
+   },
+   {
+    "words": [
+     "Ich",
+     "bin",
+     "Fieber."
+    ],
+    "wrong": 1,
+    "fix": "habe",
+    "why_vi": "Fieber haben."
+   },
+   {
+    "words": [
+     "Ich",
+     "gehe",
+     "zu",
+     "Arzt."
+    ],
+    "wrong": 2,
+    "fix": "zum",
+    "why_vi": "Cụm cố định: zum Arzt."
+   },
+   {
+    "words": [
+     "Trinkt",
+     "Sie",
+     "viel",
+     "Wasser!"
+    ],
+    "wrong": 0,
+    "fix": "Trinken",
+    "why_vi": "Mệnh lệnh với Sie: Trinken Sie."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Mein Zahn ___ weh.",
+    "options": [
+     "tut",
+     "tun",
+     "tust"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Meine Beine ___ weh.",
+    "options": [
+     "tut",
+     "tun"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Tôi bị sốt\":",
+    "options": [
+     "Ich bin Fieber.",
+     "Ich habe Fieber.",
+     "Ich tue Fieber."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Bác sĩ khuyên: \"Hãy nằm nghỉ\" (Sie)",
+    "options": [
+     "Bleib im Bett!",
+     "Bleiben Sie im Bett!",
+     "Sie bleiben im Bett?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Fuß\" nghĩa là gì?",
+    "options": [
+     "bàn chân",
+     "cả chân",
+     "bàn tay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Praxis\" nghĩa là gì?",
+    "options": [
+     "phòng khám",
+     "hiệu thuốc",
+     "bệnh viện"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"Gute Besserung!\" nghĩa là gì?",
+    "options": [
+     "Chúc mau khỏe!",
+     "Chúc ngon miệng!",
+     "Chúc ngủ ngon!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cái đầu\"",
+    "answer": [
+     "der Kopf"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"der Zahn\" (gõ cả mạo từ)",
+    "answer": [
+     "die Zähne"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Mein Bauch tut weh.",
+    "q_vi": "Đau ở đâu?",
+    "options": [
+     "bụng",
+     "đầu",
+     "chân"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Nehmen Sie das Medikament zweimal am Tag.",
+    "q_vi": "Uống thuốc mấy lần một ngày?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Kinder unter 12 Jahren dürfen das Medikament nicht nehmen.",
+    "q_vi": "Ai không được dùng thuốc?",
+    "options": [
+     "trẻ dưới 12 tuổi",
+     "người trên 12 tuổi",
+     "mọi người"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

@@ -1,0 +1,148 @@
+{
+ "id": "de-a1-u06", "level": "A1", "order": 6,
+ "title": "Tagesablauf", "title_vi": "Một ngày của tôi",
+ "can_do_vi": ["Tôi có thể nói giờ và hẹn giờ.", "Tôi có thể kể một ngày bình thường của mình.", "Tôi dùng được động từ tách (aufstehen, einkaufen…) và đảo động từ lên vị trí thứ hai."],
+ "vocab": [
+  {"verb": "aufstehen", "p3": "steht auf", "pf": "ist aufgestanden", "sep": true, "vi": "thức dậy, đứng dậy", "ex": "Ich stehe um sechs Uhr auf.", "exvi": "Tôi dậy lúc sáu giờ.", "forms": ["stehe"], "tip": "Động từ tách: phần auf chạy về cuối câu."},
+  {"verb": "frühstücken", "p3": "frühstückt", "pf": "hat gefrühstückt", "vi": "ăn sáng", "ex": "Wir frühstücken um sieben.", "exvi": "Chúng tôi ăn sáng lúc bảy giờ.", "tip": "Không tách: ich frühstücke."},
+  {"verb": "arbeiten", "p3": "arbeitet", "pf": "hat gearbeitet", "vi": "làm việc", "ex": "Er arbeitet von neun bis fünf.", "exvi": "Anh ấy làm việc từ chín giờ đến năm giờ.", "tip": "Gốc tận cùng t → thêm e: du arbeitest, er arbeitet."},
+  {"verb": "einkaufen", "p3": "kauft ein", "pf": "hat eingekauft", "sep": true, "vi": "đi mua sắm, đi chợ", "ex": "Heute kaufe ich ein.", "exvi": "Hôm nay tôi đi chợ.", "forms": ["kaufe"]},
+  {"verb": "fernsehen", "p3": "sieht fern", "pf": "hat ferngesehen", "sep": true, "vi": "xem ti vi", "ex": "Am Abend sehe ich fern.", "exvi": "Buổi tối tôi xem ti vi.", "forms": ["sehe"], "tip": "e → ie ở du và er: du siehst fern, er sieht fern."},
+  {"verb": "schlafen", "p3": "schläft", "pf": "hat geschlafen", "vi": "ngủ", "ex": "Das Kind schläft.", "exvi": "Đứa bé đang ngủ.", "tip": "a → ä: du schläfst, er schläft."},
+  {"noun": "Morgen", "g": "m", "pl": "Morgen", "vi": "buổi sáng", "ex": "Am Morgen trinke ich Kaffee.", "exvi": "Buổi sáng tôi uống cà phê.", "tip": "der Morgen (buổi sáng) viết hoa; morgen (ngày mai) viết thường."},
+  {"noun": "Mittag", "g": "m", "pl": "Mittage", "vi": "buổi trưa", "ex": "Am Mittag esse ich Reis.", "exvi": "Buổi trưa tôi ăn cơm.", "rule": "tag", "tip": "Các buổi trong ngày đều là der (trừ die Nacht)."},
+  {"noun": "Abend", "g": "m", "pl": "Abende", "vi": "buổi tối", "ex": "Guten Abend!", "exvi": "Chào buổi tối!", "rule": "tag"},
+  {"noun": "Nacht", "g": "f", "pl": "Nächte", "vi": "ban đêm", "ex": "Gute Nacht!", "exvi": "Chúc ngủ ngon!", "tip": "Ngoại lệ: die Nacht. Lời chúc: Gute Nacht (không có n)."},
+  {"noun": "Stunde", "g": "f", "pl": "Stunden", "vi": "giờ (khoảng 60 phút)", "ex": "Ich arbeite acht Stunden.", "exvi": "Tôi làm việc tám tiếng.", "rule": "e", "tip": "Stunde = khoảng thời gian; Uhr = giờ trên đồng hồ (acht Uhr)."},
+  {"noun": "Minute", "g": "f", "pl": "Minuten", "vi": "phút", "ex": "Der Bus kommt in fünf Minuten.", "exvi": "Năm phút nữa xe buýt đến.", "rule": "e"},
+  {"word": "heute", "pos": "adv", "vi": "hôm nay", "ex": "Heute arbeite ich nicht.", "exvi": "Hôm nay tôi không làm việc."},
+  {"word": "morgen", "pos": "adv", "vi": "ngày mai", "ex": "Morgen kaufe ich ein.", "exvi": "Ngày mai tôi đi chợ."},
+  {"word": "früh", "pos": "adj", "vi": "sớm", "ex": "Ich stehe früh auf.", "exvi": "Tôi dậy sớm."},
+  {"word": "spät", "pos": "adj", "vi": "muộn, trễ", "ex": "Es ist spät.", "exvi": "Muộn rồi.", "tip": "Hỏi giờ: Wie spät ist es? = Mấy giờ rồi?"},
+  {"word": "dann", "pos": "adv", "vi": "sau đó", "ex": "Ich frühstücke, dann arbeite ich.", "exvi": "Tôi ăn sáng, sau đó làm việc.", "tip": "Sau dann, động từ đứng ngay sau: dann arbeite ich."},
+  {"word": "immer", "pos": "adv", "vi": "luôn luôn", "ex": "Er kommt immer spät.", "exvi": "Anh ấy luôn đến muộn."}
+ ],
+ "grammar": {
+  "id": "de-g-trennbar-v2-uhrzeit",
+  "title_vi": "Giờ giấc · động từ tách · động từ ở vị trí thứ hai",
+  "explain_vi": [
+   "Giờ chính thức (tàu xe, lịch hẹn): 7:30 = sieben Uhr dreißig, 19:15 = neunzehn Uhr fünfzehn.",
+   "Giờ nói hằng ngày: Viertel nach sieben (7:15), halb acht (7:30, nghĩa là \"nửa tiếng tới tám\"), Viertel vor acht (7:45), fünf nach acht (8:05), zehn vor neun (8:50). CẨN THẬN: halb acht là 7:30, không phải 8:30!",
+   "Giới từ thời gian: um + giờ (um acht Uhr), am + buổi/ngày (am Morgen, am Abend; riêng in der Nacht), von … bis … (von neun bis fünf).",
+   "Động từ tách: aufstehen, einkaufen, fernsehen… Ở câu thường, phần đầu (auf, ein, fern) chạy xuống CUỐI câu: Ich stehe um sieben Uhr auf.",
+   "Động từ luôn đứng ở VỊ TRÍ THỨ HAI. Nếu đưa giờ lên đầu câu thì chủ ngữ phải lùi ra sau động từ: Ich stehe um sieben auf. → Um sieben stehe ich auf."
+  ],
+  "table": {
+   "head": ["vị trí 1", "vị trí 2 (động từ)", "phần giữa", "cuối câu"],
+   "rows": [
+    ["Ich", "stehe", "um sieben Uhr", "auf."], ["Um sieben Uhr", "stehe", "ich", "auf."],
+    ["Am Abend", "sehe", "ich", "fern."], ["Heute", "kaufe", "ich", "ein."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt giữ nguyên thứ tự \"Tôi dậy lúc bảy giờ\" và \"Bảy giờ tôi dậy\". Tiếng Đức thì động từ không được rời vị trí thứ hai, nên khi đưa giờ lên đầu, ich phải đổi chỗ: Um sieben stehe ich auf. Động từ tách giống kiểu \"bật … lên\" trong tiếng Việt: một phần chạy ra cuối.",
+  "correct": ["Ich stehe um sechs Uhr auf.", "Am Abend sehe ich fern.", "Es ist halb acht.", "Wir arbeiten von neun bis fünf."],
+  "wrong": [
+   {"text": "Am Abend ich sehe fern.", "fix": "Am Abend sehe ich fern.", "why_vi": "Động từ phải ở vị trí thứ hai."},
+   {"text": "Ich aufstehe um sieben.", "fix": "Ich stehe um sieben auf.", "why_vi": "Động từ tách: auf chạy về cuối câu."},
+   {"text": "Ich arbeite am neun Uhr.", "fix": "Ich arbeite um neun Uhr.", "why_vi": "Giờ đồng hồ dùng um."},
+   {"text": "Es ist halb acht. (= 8:30)", "fix": "Es ist halb neun. (= 8:30)", "why_vi": "halb neun = 8:30, halb acht = 7:30."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Một ngày của Lan",
+  "lines": [
+   {"speaker": "Paul", "text": "Wann stehst du auf, Lan?", "vi": "Lan dậy lúc mấy giờ?"},
+   {"speaker": "Lan", "text": "Um halb sieben.", "vi": "Sáu rưỡi."},
+   {"speaker": "Paul", "text": "So früh!", "vi": "Sớm thế!"},
+   {"speaker": "Lan", "text": "Ja. Ich frühstücke, dann arbeite ich von acht bis vier.", "vi": "Ừ. Mình ăn sáng, rồi làm việc từ tám giờ đến bốn giờ."},
+   {"speaker": "Paul", "text": "Und am Abend?", "vi": "Còn buổi tối?"},
+   {"speaker": "Lan", "text": "Am Abend kaufe ich ein und sehe fern. Um elf Uhr schlafe ich.", "vi": "Buổi tối mình đi chợ và xem ti vi. Mười một giờ mình đi ngủ."}
+  ],
+  "questions": [
+   {"q_vi": "Lan dậy lúc mấy giờ?", "options": ["7:30", "6:30", "6:00"], "answer": 1},
+   {"q_vi": "Lan làm việc từ mấy giờ đến mấy giờ?", "options": ["8–4", "9–5", "8–6"], "answer": 0},
+   {"q_vi": "Buổi tối Lan làm gì?", "options": ["đi chợ và xem ti vi", "nấu ăn", "đi làm"], "answer": 0},
+   {"q_vi": "Lan đi ngủ lúc mấy giờ?", "options": ["10 giờ", "11 giờ", "12 giờ"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Một ngày của hướng dẫn viên ở Hà Nội",
+  "text": "Ich heiße Mai und ich arbeite als Reiseführerin in Hanoi. Um fünf Uhr stehe ich auf. Um sechs frühstücke ich. Von sieben bis zwölf zeige ich Touristen die Altstadt. Am Mittag esse ich Phở. Am Nachmittag habe ich frei. Am Abend arbeite ich wieder, dann schlafe ich früh.",
+  "vi": "Tôi tên Mai và tôi làm hướng dẫn viên du lịch ở Hà Nội. Năm giờ tôi dậy. Sáu giờ tôi ăn sáng. Từ bảy đến mười hai giờ tôi dẫn khách tham quan phố cổ. Buổi trưa tôi ăn phở. Buổi chiều tôi được nghỉ. Buổi tối tôi làm việc tiếp, rồi đi ngủ sớm.",
+  "questions": [
+   {"q_vi": "Mai dậy lúc mấy giờ?", "options": ["5 giờ", "6 giờ", "7 giờ"], "answer": 0},
+   {"q_vi": "Buổi trưa Mai ăn gì?", "options": ["Brötchen", "Phở", "Kuchen"], "answer": 1},
+   {"q_vi": "Buổi chiều Mai làm gì?", "options": ["làm việc", "nghỉ", "đi chợ"], "answer": 1},
+   {"q_vi": "Mai dẫn khách đi đâu buổi sáng?", "options": ["phố cổ (Altstadt)", "biển", "chợ đêm"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich stehe um sieben Uhr auf.", "vi": "Tôi dậy lúc bảy giờ."},
+  {"text": "Es ist halb acht.", "vi": "Bây giờ là bảy rưỡi."},
+  {"text": "Am Abend sehe ich fern.", "vi": "Buổi tối tôi xem ti vi."},
+  {"text": "Wann frühstückst du?", "vi": "Bạn ăn sáng lúc nào?"},
+  {"text": "Wie spät ist es?", "vi": "Mấy giờ rồi?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich stehe um sechs Uhr auf.", "vi": "Tôi dậy lúc sáu giờ."},
+   {"answer": "Am Abend sehe ich fern.", "vi": "Buổi tối tôi xem ti vi."},
+   {"answer": "Heute kaufe ich ein.", "vi": "Hôm nay tôi đi chợ."},
+   {"answer": "Um acht Uhr frühstücke ich.", "vi": "Tám giờ tôi ăn sáng."},
+   {"answer": "Wann stehst du auf?", "vi": "Bạn dậy lúc mấy giờ?"}
+  ],
+  "gap": [
+   {"text": "Ich stehe um sieben Uhr ___.", "vi": "Tôi dậy lúc bảy giờ.", "options": ["auf", "ein", "fern"], "answer": "auf", "hint_vi": "aufstehen → auf ở cuối câu"},
+   {"text": "Am Morgen ___ ich Kaffee.", "vi": "Buổi sáng tôi uống cà phê.", "options": ["trinke", "trinkt", "trinken"], "answer": "trinke", "hint_vi": "ich → trinke; động từ ở vị trí 2, ich đứng sau"},
+   {"text": "Heute kaufe ich ___.", "vi": "Hôm nay tôi đi chợ.", "options": ["ein", "auf"], "answer": "ein", "hint_vi": "einkaufen"},
+   {"text": "Es ist ___ acht.", "vi": "Bây giờ là 7:30.", "options": ["halb", "Viertel nach"], "answer": "halb", "hint_vi": "halb acht = 7:30"},
+   {"text": "Er ___ fern.", "vi": "Anh ấy xem ti vi.", "options": ["sieht", "seht", "sehe"], "answer": "sieht", "hint_vi": "er sieht (e → ie)"},
+   {"text": "Wir arbeiten ___ neun bis fünf.", "vi": "Chúng tôi làm từ chín đến năm giờ.", "options": ["von", "um", "am"], "answer": "von", "hint_vi": "von … bis …"}
+  ],
+  "dictation": [
+   {"text": "Ich stehe früh auf.", "vi": "Tôi dậy sớm."},
+   {"text": "Es ist halb sieben.", "vi": "Bây giờ là sáu rưỡi."},
+   {"text": "Am Abend sehe ich fern.", "vi": "Buổi tối tôi xem ti vi."}
+  ],
+  "dialogue": {
+   "title_vi": "Chốt giờ cho đoàn khách", "scene_vi": "Mày là hướng dẫn viên, đang thống nhất lịch ngày mai với tài xế người Đức.",
+   "turns": [
+    {"speaker": "Fahrer", "text": "Wann frühstücken die Gäste morgen?", "vi": "Ngày mai khách ăn sáng lúc mấy giờ?"},
+    {"choose": [
+     {"text": "Um halb sieben.", "ok": true, "why_vi": "Giờ đồng hồ dùng um. halb sieben = 6:30."},
+     {"text": "Am halb sieben.", "ok": false, "why_vi": "Giờ đồng hồ dùng um, không dùng am."}
+    ]},
+    {"speaker": "Fahrer", "text": "Und wann fahren wir los?", "vi": "Thế mấy giờ mình xuất phát?"},
+    {"choose": [
+     {"text": "Um Viertel nach sieben.", "ok": true, "why_vi": "7:15, nói kiểu hằng ngày."},
+     {"text": "Um sieben fünfzehn Uhr.", "ok": false, "why_vi": "Kiểu chính thức phải là sieben Uhr fünfzehn."}
+    ]},
+    {"speaker": "Fahrer", "text": "Gut. Und am Abend?", "vi": "Được. Còn buổi tối?"},
+    {"choose": [
+     {"text": "Am Abend essen wir zusammen.", "ok": true, "why_vi": "Động từ essen đứng vị trí thứ hai."},
+     {"text": "Am Abend wir essen zusammen.", "ok": false, "why_vi": "Sau Am Abend phải là động từ, rồi mới tới wir."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "stehe", "um", "sieben", "Uhr", "an."], "wrong": 5, "fix": "auf.", "why_vi": "aufstehen → auf."},
+   {"words": ["Er", "schlaft", "bis", "acht."], "wrong": 1, "fix": "schläft", "why_vi": "schlafen: er schläft."},
+   {"words": ["Ich", "arbeite", "am", "neun", "Uhr."], "wrong": 2, "fix": "um", "why_vi": "Giờ đồng hồ dùng um."},
+   {"words": ["Gute", "Abend!"], "wrong": 0, "fix": "Guten", "why_vi": "Lời chào: Guten Abend (nhưng Gute Nacht)."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "\"halb neun\" là mấy giờ?", "options": ["8:30", "9:30", "9:00"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Viertel vor zehn\" là mấy giờ?", "options": ["10:15", "9:45", "9:15"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu nào đúng?", "options": ["Um acht Uhr ich frühstücke.", "Um acht Uhr frühstücke ich.", "Um acht Uhr frühstücken ich."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu nào đúng?", "options": ["Ich aufstehe früh.", "Ich stehe früh auf.", "Ich stehe auf früh."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich komme ___ zehn Uhr.", "options": ["um", "am", "in"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"morgen\" (viết thường) nghĩa là gì?", "options": ["buổi sáng", "ngày mai", "hôm nay"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"fernsehen\" nghĩa là gì?", "options": ["xem ti vi", "đi xa", "ngủ"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"ban đêm\"", "answer": ["die Nacht"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Chia động từ: er ___ (schlafen)", "answer": ["schläft"]},
+  {"type": "listen", "skill": "listening", "audio": "Es ist Viertel nach acht.", "q_vi": "Mấy giờ?", "options": ["8:15", "7:45", "8:30"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Am Abend sehe ich fern.", "q_vi": "Buổi tối người nói làm gì?", "options": ["xem ti vi", "đi chợ", "ăn sáng"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Um fünf Uhr stehe ich auf. Um sechs frühstücke ich.", "q_vi": "Người viết ăn sáng lúc mấy giờ?", "options": ["5 giờ", "6 giờ", "7 giờ"], "answer": 1}
+ ]}
+}

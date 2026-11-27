@@ -1,0 +1,699 @@
+{
+ "id": "de-a1-u14",
+ "level": "A1",
+ "order": 14,
+ "title": "Formulare & Nachrichten",
+ "title_vi": "Điền phiếu, viết tin nhắn",
+ "can_do_vi": [
+  "Tôi có thể điền phiếu thông tin cá nhân (khách sạn, đăng ký học).",
+  "Tôi có thể viết tin nhắn ngắn: mời, nhận lời, từ chối, xin lỗi.",
+  "Tôi nối câu được bằng und, aber, oder, denn."
+ ],
+ "vocab": [
+  {
+   "noun": "Formular",
+   "g": "n",
+   "pl": "Formulare",
+   "vi": "tờ khai, phiếu",
+   "ex": "Bitte füllen Sie das Formular aus.",
+   "exvi": "Ông/bà vui lòng điền vào phiếu."
+  },
+  {
+   "noun": "Vorname",
+   "g": "m",
+   "pl": "Vornamen",
+   "vi": "tên (tên gọi)",
+   "ex": "Mein Vorname ist Lan.",
+   "exvi": "Tên tôi là Lan.",
+   "rule": "compound",
+   "tip": "Người Việt ghi tên gọi vào Vorname: Lan, Minh…"
+  },
+  {
+   "noun": "Familienname",
+   "g": "m",
+   "pl": "Familiennamen",
+   "vi": "họ",
+   "ex": "Mein Familienname ist Nguyen.",
+   "exvi": "Họ của tôi là Nguyễn.",
+   "rule": "compound",
+   "tip": "Còn gọi là Nachname."
+  },
+  {
+   "noun": "Geburtsdatum",
+   "g": "n",
+   "pl": "Geburtsdaten",
+   "vi": "ngày sinh",
+   "ex": "Ihr Geburtsdatum, bitte.",
+   "exvi": "Cho tôi xin ngày sinh của ông/bà.",
+   "rule": "compound"
+  },
+  {
+   "noun": "Geburtsort",
+   "g": "m",
+   "pl": "Geburtsorte",
+   "vi": "nơi sinh",
+   "ex": "Mein Geburtsort ist Hanoi.",
+   "exvi": "Nơi sinh của tôi là Hà Nội.",
+   "rule": "compound"
+  },
+  {
+   "noun": "Unterschrift",
+   "g": "f",
+   "pl": "Unterschriften",
+   "vi": "chữ ký",
+   "ex": "Hier fehlt Ihre Unterschrift.",
+   "exvi": "Ở đây còn thiếu chữ ký của ông/bà."
+  },
+  {
+   "noun": "Nachricht",
+   "g": "f",
+   "pl": "Nachrichten",
+   "vi": "tin nhắn; tin tức",
+   "ex": "Ich schreibe dir eine Nachricht.",
+   "exvi": "Tôi viết cho bạn một tin nhắn.",
+   "tip": "die Nachrichten (số nhiều) còn là chương trình thời sự."
+  },
+  {
+   "noun": "Brief",
+   "g": "m",
+   "pl": "Briefe",
+   "vi": "lá thư",
+   "ex": "Der Brief ist von Oma.",
+   "exvi": "Lá thư là của bà."
+  },
+  {
+   "noun": "Gruß",
+   "g": "m",
+   "pl": "Grüße",
+   "vi": "lời chào",
+   "ex": "Viele Grüße aus Hanoi!",
+   "exvi": "Gửi lời chào từ Hà Nội!",
+   "tip": "Kết thư thân mật: Viele Grüße / Liebe Grüße. Trang trọng: Mit freundlichen Grüßen."
+  },
+  {
+   "verb": "schreiben",
+   "p3": "schreibt",
+   "pf": "hat geschrieben",
+   "vi": "viết",
+   "ex": "Ich schreibe eine E-Mail.",
+   "exvi": "Tôi viết một email.",
+   "forms": [
+    "schreibe"
+   ]
+  },
+  {
+   "verb": "antworten",
+   "p3": "antwortet",
+   "pf": "hat geantwortet",
+   "vi": "trả lời",
+   "ex": "Bitte antworten Sie bis Freitag.",
+   "exvi": "Vui lòng trả lời trước thứ sáu."
+  },
+  {
+   "verb": "ausfüllen",
+   "p3": "füllt aus",
+   "pf": "hat ausgefüllt",
+   "sep": true,
+   "vi": "điền (phiếu)",
+   "ex": "Ich fülle das Formular aus.",
+   "exvi": "Tôi điền phiếu.",
+   "forms": [
+    "fülle"
+   ]
+  },
+  {
+   "word": "aber",
+   "pos": "conj",
+   "vi": "nhưng",
+   "ex": "Das Hotel ist klein, aber schön.",
+   "exvi": "Khách sạn nhỏ nhưng đẹp."
+  },
+  {
+   "word": "oder",
+   "pos": "conj",
+   "vi": "hoặc, hay là",
+   "ex": "Kaffee oder Tee?",
+   "exvi": "Cà phê hay trà?"
+  },
+  {
+   "word": "denn",
+   "pos": "conj",
+   "vi": "vì",
+   "ex": "Ich komme nicht, denn ich bin krank.",
+   "exvi": "Tôi không đến vì tôi bị ốm.",
+   "tip": "Sau denn, câu giữ thứ tự bình thường (động từ ở vị trí 2)."
+  }
+ ],
+ "grammar": {
+  "id": "de-g-konnektoren-pos0",
+  "title_vi": "und, aber, oder, denn · viết tin nhắn ngắn",
+  "explain_vi": [
+   "und (và), aber (nhưng), oder (hoặc), denn (vì) nối hai câu mà KHÔNG làm đổi thứ tự từ. Chúng đứng ở \"vị trí 0\", sau đó câu bắt đầu bình thường: Ich komme nicht, denn ich bin krank.",
+   "Trước aber và denn thường có dấu phẩy. Trước und, oder không cần dấu phẩy khi nối hai câu ngắn.",
+   "Tin nhắn ngắn (giống phần Viết của đề A1) thường có: lời chào (Liebe Anna, / Lieber Tom,), lý do viết, 2–3 ý được yêu cầu, lời kết (Viele Grüße) và tên.",
+   "Điền phiếu: Vorname (tên), Familienname (họ), Geburtsdatum (ngày sinh, viết kiểu 03.05.2003), Geburtsort (nơi sinh), Staatsangehörigkeit (quốc tịch), Unterschrift (chữ ký).",
+   "Liebe dùng cho nữ (Liebe Anna), Lieber cho nam (Lieber Tom). Trang trọng: Sehr geehrte Frau Weber, / Sehr geehrter Herr Weber,"
+  ],
+  "table": {
+   "head": [
+    "vị trí 0",
+    "vị trí 1",
+    "vị trí 2 (động từ)",
+    "phần còn lại"
+   ],
+   "rows": [
+    [
+     "… denn",
+     "ich",
+     "bin",
+     "krank."
+    ],
+    [
+     "… aber",
+     "ich",
+     "habe",
+     "keine Zeit."
+    ],
+    [
+     "… und",
+     "wir",
+     "gehen",
+     "ins Kino."
+    ],
+    [
+     "… oder",
+     "du",
+     "kommst",
+     "am Sonntag."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt \"vì\" và \"nhưng\" không đổi thứ tự câu, giống denn và aber của Đức, nên dễ dùng. Ở A2 mày sẽ gặp weil (cũng là \"vì\") làm động từ chạy xuống cuối câu, lúc đó mới khác. Thư tiếng Đức luôn mở đầu bằng lời gọi có dấu phẩy và dòng sau viết thường: Liebe Anna, / danke für …",
+  "correct": [
+   "Ich komme nicht, denn ich bin krank.",
+   "Das Zimmer ist klein, aber schön.",
+   "Kommst du am Samstag oder am Sonntag?",
+   "Viele Grüße, Lan"
+  ],
+  "wrong": [
+   {
+    "text": "Ich komme nicht, denn bin ich krank.",
+    "fix": "Ich komme nicht, denn ich bin krank.",
+    "why_vi": "Sau denn, thứ tự bình thường: ich bin."
+   },
+   {
+    "text": "Lieber Anna,",
+    "fix": "Liebe Anna,",
+    "why_vi": "Anna là nữ → Liebe."
+   },
+   {
+    "text": "Ich komme nicht, weil ich bin krank.",
+    "fix": "Ich komme nicht, denn ich bin krank.",
+    "why_vi": "Sau weil động từ phải xuống cuối câu (học ở A2). Ở A1 dùng denn để giữ thứ tự bình thường."
+   },
+   {
+    "text": "Ich ausfülle das Formular.",
+    "fix": "Ich fülle das Formular aus.",
+    "why_vi": "Động từ tách: aus chạy về cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Lời nhắn thoại",
+  "lines": [
+   {
+    "speaker": "Anna",
+    "text": "Hallo Lan, hier ist Anna. Am Samstag habe ich Geburtstag und ich mache eine Party.",
+    "vi": "Chào Lan, Anna đây. Thứ bảy là sinh nhật mình và mình tổ chức tiệc."
+   },
+   {
+    "speaker": "Anna",
+    "text": "Die Party beginnt um acht Uhr bei mir zu Hause. Kommst du?",
+    "vi": "Tiệc bắt đầu lúc tám giờ ở nhà mình. Cậu đến không?"
+   },
+   {
+    "speaker": "Anna",
+    "text": "Bring bitte keinen Kuchen mit, denn ich habe schon zwei!",
+    "vi": "Đừng mang bánh nhé, vì mình có hai cái rồi!"
+   },
+   {
+    "speaker": "Anna",
+    "text": "Bitte antworte bis Donnerstag. Tschüss!",
+    "vi": "Trả lời mình trước thứ năm nhé. Tạm biệt!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Tiệc vào ngày nào?",
+    "options": [
+     "thứ năm",
+     "thứ bảy",
+     "chủ nhật"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Tiệc bắt đầu lúc mấy giờ?",
+    "options": [
+     "7 giờ",
+     "8 giờ",
+     "9 giờ"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Vì sao không cần mang bánh?",
+    "options": [
+     "Anna đã có hai cái",
+     "Anna không thích bánh",
+     "tiệm đóng cửa"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Phải trả lời trước ngày nào?",
+    "options": [
+     "thứ năm",
+     "thứ sáu",
+     "thứ bảy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tin nhắn trả lời lời mời",
+  "text": "Liebe Anna, vielen Dank für die Einladung! Ich komme gern, aber ich habe bis sieben Uhr Deutschkurs. Ich komme also etwas später, um halb neun. Ich bringe Saft mit, denn Kuchen hast du ja schon. Bis Samstag! Viele Grüße, Lan",
+  "vi": "Anna thân mến, cảm ơn cậu đã mời! Mình rất muốn đến, nhưng mình học tiếng Đức đến bảy giờ. Vậy mình sẽ đến muộn một chút, lúc tám rưỡi. Mình mang nước ép nhé, vì bánh thì cậu có rồi. Hẹn thứ bảy! Thân, Lan",
+  "questions": [
+   {
+    "q_vi": "Lan có đi tiệc không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Vì sao Lan đến muộn?",
+    "options": [
+     "có lớp tiếng Đức",
+     "phải đi làm",
+     "bị ốm"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lan đến lúc mấy giờ?",
+    "options": [
+     "7:00",
+     "8:30",
+     "9:30"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Lan mang gì đến?",
+    "options": [
+     "nước ép",
+     "bánh ngọt",
+     "hoa"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Mein Vorname ist Lan, mein Familienname ist Nguyen.",
+    "vi": "Tên tôi là Lan, họ là Nguyễn."
+   },
+   {
+    "text": "Ich komme gern, aber ich habe wenig Zeit.",
+    "vi": "Tôi rất muốn đến nhưng ít thời gian."
+   },
+   {
+    "text": "Leider kann ich nicht kommen, denn ich bin krank.",
+    "vi": "Tiếc là tôi không đến được vì tôi bị ốm."
+   },
+   {
+    "text": "Wo muss ich unterschreiben?",
+    "vi": "Tôi phải ký ở đâu?"
+   },
+   {
+    "text": "Viele Grüße aus Hanoi!",
+    "vi": "Gửi lời chào từ Hà Nội!"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich komme nicht, denn ich bin krank.",
+    "vi": "Tôi không đến vì tôi bị ốm."
+   },
+   {
+    "answer": "Das Hotel ist klein, aber schön.",
+    "vi": "Khách sạn nhỏ nhưng đẹp."
+   },
+   {
+    "answer": "Bitte füllen Sie das Formular aus.",
+    "vi": "Ông/bà vui lòng điền phiếu."
+   },
+   {
+    "answer": "Kaffee oder Tee?",
+    "vi": "Cà phê hay trà?"
+   },
+   {
+    "answer": "Viele Grüße aus Hanoi!",
+    "vi": "Gửi lời chào từ Hà Nội!"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich komme nicht, ___ ich bin krank.",
+    "vi": "Tôi không đến vì tôi bị ốm.",
+    "options": [
+     "denn",
+     "aber",
+     "oder"
+    ],
+    "answer": "denn",
+    "hint_vi": "vì = denn"
+   },
+   {
+    "text": "Das Zimmer ist klein, ___ schön.",
+    "vi": "Phòng nhỏ nhưng đẹp.",
+    "options": [
+     "aber",
+     "denn",
+     "und"
+    ],
+    "answer": "aber",
+    "hint_vi": "nhưng = aber"
+   },
+   {
+    "text": "Möchtest du Kaffee ___ Tee?",
+    "vi": "Bạn muốn cà phê hay trà?",
+    "options": [
+     "oder",
+     "und",
+     "aber"
+    ],
+    "answer": "oder",
+    "hint_vi": "hay là = oder"
+   },
+   {
+    "text": "___ Anna,",
+    "vi": "Anna thân mến,",
+    "options": [
+     "Liebe",
+     "Lieber"
+    ],
+    "answer": "Liebe",
+    "hint_vi": "nữ → Liebe"
+   },
+   {
+    "text": "___ Tom,",
+    "vi": "Tom thân mến,",
+    "options": [
+     "Lieber",
+     "Liebe"
+    ],
+    "answer": "Lieber",
+    "hint_vi": "nam → Lieber"
+   },
+   {
+    "text": "Ich fülle das Formular ___.",
+    "vi": "Tôi điền phiếu.",
+    "options": [
+     "aus",
+     "an",
+     "ab"
+    ],
+    "answer": "aus",
+    "hint_vi": "ausfüllen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Mein Vorname ist Lan.",
+    "vi": "Tên tôi là Lan."
+   },
+   {
+    "text": "Ich komme gern, aber später.",
+    "vi": "Tôi sẽ đến, nhưng muộn hơn."
+   },
+   {
+    "text": "Viele Grüße, Anna",
+    "vi": "Thân, Anna"
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Làm thủ tục nhận phòng cho khách",
+   "scene_vi": "Mày giúp một khách người Đức điền phiếu nhận phòng ở khách sạn (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Krause",
+     "text": "Muss ich dieses Formular ausfüllen?",
+     "vi": "Tôi phải điền phiếu này à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, bitte. Schreiben Sie hier Ihren Vornamen und Familiennamen.",
+       "ok": true,
+       "why_vi": "Hướng dẫn rõ: tên và họ."
+      },
+      {
+       "text": "Ja, bitte. Schreib hier deinen Namen.",
+       "ok": false,
+       "why_vi": "Với khách dùng Sie: Schreiben Sie … Ihren Namen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Und was schreibe ich hier?",
+     "vi": "Còn chỗ này tôi ghi gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Hier schreiben Sie Ihr Geburtsdatum.",
+       "ok": true,
+       "why_vi": "Ngày sinh: đúng."
+      },
+      {
+       "text": "Hier Sie schreiben Ihr Geburtsdatum.",
+       "ok": false,
+       "why_vi": "Sau Hier, động từ schreiben đứng vị trí 2."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krause",
+     "text": "Fertig! Ist alles richtig?",
+     "vi": "Xong rồi! Đúng hết chưa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Fast. Hier fehlt noch Ihre Unterschrift.",
+       "ok": true,
+       "why_vi": "Còn thiếu chữ ký: lịch sự, chính xác."
+      },
+      {
+       "text": "Fast. Hier fehlt noch Ihr Unterschrift.",
+       "ok": false,
+       "why_vi": "die Unterschrift → Ihre."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "komme",
+     "nicht,",
+     "aber",
+     "ich",
+     "bin",
+     "krank."
+    ],
+    "wrong": 3,
+    "fix": "denn",
+    "why_vi": "Nêu lý do → denn (vì)."
+   },
+   {
+    "words": [
+     "Lieber",
+     "Anna,"
+    ],
+    "wrong": 0,
+    "fix": "Liebe",
+    "why_vi": "Anna là nữ → Liebe."
+   },
+   {
+    "words": [
+     "Ich",
+     "fülle",
+     "das",
+     "Formular",
+     "an."
+    ],
+    "wrong": 4,
+    "fix": "aus.",
+    "why_vi": "ausfüllen → aus."
+   },
+   {
+    "words": [
+     "Hier",
+     "fehlt",
+     "Ihr",
+     "Unterschrift."
+    ],
+    "wrong": 2,
+    "fix": "Ihre",
+    "why_vi": "die Unterschrift → Ihre."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich bleibe zu Hause, ___ ich bin müde.",
+    "options": [
+     "denn",
+     "aber",
+     "oder"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "…, denn ich habe keine Zeit.",
+     "…, denn habe ich keine Zeit.",
+     "…, denn keine Zeit ich habe."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Mở đầu thư cho Tom:",
+    "options": [
+     "Liebe Tom,",
+     "Lieber Tom,",
+     "Lieben Tom,"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Kết thư thân mật:",
+    "options": [
+     "Viele Grüße",
+     "Guten Tag",
+     "Hallo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Familienname\" là gì?",
+    "options": [
+     "họ",
+     "tên gọi",
+     "biệt danh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Unterschrift\" là gì?",
+    "options": [
+     "chữ ký",
+     "địa chỉ",
+     "ngày sinh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Geburtsort\" là gì?",
+    "options": [
+     "nơi sinh",
+     "ngày sinh",
+     "quốc tịch"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tin nhắn\"",
+    "answer": [
+     "die Nachricht"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"nhưng\"",
+    "answer": [
+     "aber"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Party beginnt um acht Uhr.",
+    "q_vi": "Tiệc bắt đầu lúc mấy giờ?",
+    "options": [
+     "8 giờ",
+     "18 giờ",
+     "6 giờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich komme nicht, denn ich bin krank.",
+    "q_vi": "Vì sao người nói không đến?",
+    "options": [
+     "bị ốm",
+     "bận việc",
+     "không thích"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ich komme gern, aber ich habe bis sieben Uhr Deutschkurs.",
+    "q_vi": "Người viết học đến mấy giờ?",
+    "options": [
+     "7 giờ",
+     "8 giờ",
+     "6 giờ"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,954 @@
+{
+ "id": "en-a1-u07",
+ "course": "en",
+ "level": "A1",
+ "order": 7,
+ "title": "His/her day",
+ "title_vi": "Một ngày của anh ấy/cô ấy",
+ "can_do_vi": [
+  "Tôi có thể kể thói quen của người khác.",
+  "Tôi thêm đúng -s/-es/-ies ở ngôi thứ ba và ĐỌC RÕ đuôi /s/, /z/, /ɪz/.",
+  "Tôi dùng does / doesn't trong câu hỏi và phủ định."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u07-v01",
+   "lemma": "wash",
+   "pos": "verb",
+   "s3": "washes",
+   "past": "washed",
+   "meaning_vi": "rửa, giặt",
+   "examples": [
+    {
+     "en": "She washes her face.",
+     "vi": "Cô ấy rửa mặt."
+    }
+   ],
+   "tip_vi": "-sh → -es, đọc /ɪz/: washes.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wɑʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v02",
+   "lemma": "watch",
+   "pos": "verb",
+   "s3": "watches",
+   "past": "watched",
+   "meaning_vi": "xem",
+   "examples": [
+    {
+     "en": "He watches TV in the evening.",
+     "vi": "Buổi tối anh ấy xem ti vi."
+    }
+   ],
+   "tip_vi": "-ch → -es, đọc /ɪz/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɑtʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v03",
+   "lemma": "teach",
+   "pos": "verb",
+   "s3": "teaches",
+   "past": "taught",
+   "irregular": true,
+   "meaning_vi": "dạy",
+   "examples": [
+    {
+     "en": "My mother teaches English.",
+     "vi": "Mẹ tôi dạy tiếng Anh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tiːtʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v04",
+   "lemma": "study",
+   "pos": "verb",
+   "s3": "studies",
+   "past": "studied",
+   "meaning_vi": "học",
+   "examples": [
+    {
+     "en": "She studies tourism.",
+     "vi": "Cô ấy học ngành du lịch."
+    }
+   ],
+   "tip_vi": "Phụ âm + y → -ies: studies.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈstʌdi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v05",
+   "lemma": "do",
+   "pos": "verb",
+   "s3": "does",
+   "past": "did",
+   "irregular": true,
+   "meaning_vi": "làm",
+   "examples": [
+    {
+     "en": "He does his homework.",
+     "vi": "Anh ấy làm bài tập."
+    }
+   ],
+   "tip_vi": "does đọc /dʌz/, không phải \"đu-ét\".",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/duː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v06",
+   "lemma": "play",
+   "pos": "verb",
+   "s3": "plays",
+   "past": "played",
+   "meaning_vi": "chơi",
+   "examples": [
+    {
+     "en": "He plays football on Sundays.",
+     "vi": "Chủ nhật anh ấy chơi bóng đá."
+    }
+   ],
+   "tip_vi": "Nguyên âm + y → chỉ thêm -s: plays /z/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/pleɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v07",
+   "lemma": "read",
+   "pos": "verb",
+   "s3": "reads",
+   "past": "read",
+   "irregular": true,
+   "meaning_vi": "đọc",
+   "examples": [
+    {
+     "en": "She reads the news every morning.",
+     "vi": "Sáng nào cô ấy cũng đọc tin tức."
+    }
+   ],
+   "tip_vi": "Quá khứ read đọc /rɛd/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rid/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v08",
+   "lemma": "cook",
+   "pos": "verb",
+   "s3": "cooks",
+   "past": "cooked",
+   "meaning_vi": "nấu ăn",
+   "examples": [
+    {
+     "en": "My father cooks dinner.",
+     "vi": "Bố tôi nấu bữa tối."
+    }
+   ],
+   "tip_vi": "cooks: /s/ sau /k/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kʊk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v09",
+   "lemma": "listen",
+   "pos": "verb",
+   "s3": "listens",
+   "past": "listened",
+   "meaning_vi": "nghe",
+   "collocations": [
+    "listen to music"
+   ],
+   "examples": [
+    {
+     "en": "She listens to music.",
+     "vi": "Cô ấy nghe nhạc."
+    }
+   ],
+   "tip_vi": "listen TO (cần to). t câm: /ˈlɪsən/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlɪsən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v10",
+   "lemma": "write",
+   "pos": "verb",
+   "s3": "writes",
+   "past": "wrote",
+   "irregular": true,
+   "meaning_vi": "viết",
+   "examples": [
+    {
+     "en": "He writes emails to customers.",
+     "vi": "Anh ấy viết email cho khách hàng."
+    }
+   ],
+   "tip_vi": "w câm: /raɪt/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/raɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v11",
+   "lemma": "drive",
+   "pos": "verb",
+   "s3": "drives",
+   "past": "drove",
+   "irregular": true,
+   "meaning_vi": "lái xe",
+   "examples": [
+    {
+     "en": "My brother drives a taxi.",
+     "vi": "Anh trai tôi lái taxi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/draɪv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v12",
+   "lemma": "fly",
+   "pos": "verb",
+   "s3": "flies",
+   "past": "flew",
+   "irregular": true,
+   "meaning_vi": "bay",
+   "examples": [
+    {
+     "en": "She flies to Da Nang every week.",
+     "vi": "Tuần nào cô ấy cũng bay đi Đà Nẵng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/flaɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v13",
+   "lemma": "relax",
+   "pos": "verb",
+   "s3": "relaxes",
+   "past": "relaxed",
+   "meaning_vi": "thư giãn",
+   "examples": [
+    {
+     "en": "He relaxes at the weekend.",
+     "vi": "Cuối tuần anh ấy thư giãn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈlæks/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v14",
+   "lemma": "miss",
+   "pos": "verb",
+   "s3": "misses",
+   "past": "missed",
+   "meaning_vi": "lỡ; nhớ (ai)",
+   "examples": [
+    {
+     "en": "She often misses the bus.",
+     "vi": "Cô ấy hay lỡ xe buýt."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v15",
+   "lemma": "fix",
+   "pos": "verb",
+   "s3": "fixes",
+   "past": "fixed",
+   "meaning_vi": "sửa",
+   "examples": [
+    {
+     "en": "He fixes bikes.",
+     "vi": "Anh ấy sửa xe đạp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɪks/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v16",
+   "lemma": "catch",
+   "pos": "verb",
+   "s3": "catches",
+   "past": "caught",
+   "irregular": true,
+   "meaning_vi": "bắt (xe), bắt lấy",
+   "collocations": [
+    "catch a bus",
+    "catch a train"
+   ],
+   "examples": [
+    {
+     "en": "He catches the bus at seven.",
+     "vi": "Anh ấy bắt xe buýt lúc bảy giờ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kætʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u07-v17",
+   "lemma": "brush",
+   "pos": "verb",
+   "s3": "brushes",
+   "past": "brushed",
+   "meaning_vi": "chải, đánh (răng)",
+   "collocations": [
+    "brush your teeth"
+   ],
+   "examples": [
+    {
+     "en": "She brushes her teeth.",
+     "vi": "Cô ấy đánh răng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/brʌʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-present-simple-3rd",
+  "title_vi": "Hiện tại đơn ngôi thứ ba: -s, -es, -ies · does / doesn't",
+  "explain_vi": [
+   "Với he, she, it (và một người/vật): động từ thêm -s. He works. She plays.",
+   "Thêm -es sau s, ss, sh, ch, x, o: misses, washes, watches, fixes, goes, does. Phụ âm + y → -ies: study → studies, fly → flies. Bất quy tắc: have → has.",
+   "ĐỌC đuôi: /s/ sau âm vô thanh p, t, k, f (works, cooks); /ɪz/ sau âm xì s, z, sh, ch, x (washes, watches, fixes); /z/ còn lại (plays, reads, listens). Tiếng Việt không có âm cuối này nên rất dễ bỏ: hãy đọc to và rõ.",
+   "Phủ định: doesn't + động từ nguyên mẫu (KHÔNG thêm -s): She doesn't work on Sundays.",
+   "Câu hỏi: Does + chủ ngữ + động từ nguyên mẫu? Does he cook? — Yes, he does. / No, he doesn't. What time does she get up?"
+  ],
+  "table": {
+   "head": [
+    "đuôi",
+    "khi nào",
+    "ví dụ",
+    "đọc"
+   ],
+   "rows": [
+    [
+     "-s",
+     "đa số",
+     "works, plays",
+     "/s/, /z/"
+    ],
+    [
+     "-es",
+     "sau s, sh, ch, x, o",
+     "watches, goes",
+     "/ɪz/ (goes /z/)"
+    ],
+    [
+     "-ies",
+     "phụ âm + y",
+     "studies, flies",
+     "/z/"
+    ],
+    [
+     "bất quy tắc",
+     "have, do",
+     "has, does",
+     "/hæz/, /dʌz/"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không chia động từ: \"anh ấy làm\", \"tôi làm\". Tiếng Anh phải thêm -s với he/she/it, và người Việt thường quên cả khi viết lẫn khi nói (\"She work in a hotel\"). Lỗi thứ hai: thêm -s sau doesn't (\"She doesn't works\"). Nhớ: có does/doesn't thì động từ chính trở về nguyên mẫu.",
+  "correct": [
+   "She works in a hotel.",
+   "He watches TV every evening.",
+   "Does she cook? — Yes, she does.",
+   "He doesn't drive."
+  ],
+  "wrong": [
+   {
+    "text": "She work in a hotel.",
+    "fix": "She works in a hotel.",
+    "why_vi": "she → works."
+   },
+   {
+    "text": "He doesn't drives.",
+    "fix": "He doesn't drive.",
+    "why_vi": "Sau doesn't dùng nguyên mẫu."
+   },
+   {
+    "text": "She studys tourism.",
+    "fix": "She studies tourism.",
+    "why_vi": "Phụ âm + y → -ies."
+   },
+   {
+    "text": "Do she play tennis?",
+    "fix": "Does she play tennis?",
+    "why_vi": "she → Does."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể về một ngày của chị Hoa",
+  "lines": [
+   {
+    "speaker": "Lan",
+    "text": "My sister Hoa is a chef. She gets up at five and catches the bus at six.",
+    "vi": "Chị Hoa của tôi là đầu bếp. Chị dậy lúc năm giờ và bắt xe buýt lúc sáu giờ."
+   },
+   {
+    "speaker": "Tom",
+    "text": "Wow, early! Does she cook breakfast for the hotel?",
+    "vi": "Sớm thế! Chị ấy nấu bữa sáng cho khách sạn à?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Yes, she does. She works until two. Then she goes home and relaxes.",
+    "vi": "Đúng. Chị làm đến hai giờ. Sau đó về nhà nghỉ ngơi."
+   },
+   {
+    "speaker": "Tom",
+    "text": "Does she cook at home too?",
+    "vi": "Ở nhà chị ấy cũng nấu à?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "No, she doesn't! Her husband cooks dinner, and she watches TV.",
+    "vi": "Không! Chồng chị nấu bữa tối, còn chị xem ti vi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Chị Hoa làm nghề gì?",
+    "options": [
+     "đầu bếp",
+     "giáo viên",
+     "tài xế"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Chị bắt xe buýt lúc mấy giờ?",
+    "options": [
+     "5 giờ",
+     "6 giờ",
+     "2 giờ"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Ở nhà ai nấu bữa tối?",
+    "options": [
+     "chị Hoa",
+     "chồng chị Hoa",
+     "Lan"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Một ngày của hướng dẫn viên Nam",
+  "text": "Nam is a tour guide in Hoi An. He gets up at six and has breakfast with his family. He meets his tourists at eight. He shows them the old town and teaches them some Vietnamese words. He doesn't drive, so a driver takes the group by bus. In the evening Nam writes emails and studies Japanese. He goes to bed at eleven.",
+  "vi": "Nam là hướng dẫn viên du lịch ở Hội An. Anh dậy lúc sáu giờ và ăn sáng với gia đình. Tám giờ anh gặp khách. Anh dẫn họ đi phố cổ và dạy họ vài từ tiếng Việt. Anh không lái xe, nên có tài xế chở đoàn bằng xe buýt. Buổi tối Nam viết email và học tiếng Nhật. Anh đi ngủ lúc mười một giờ.",
+  "questions": [
+   {
+    "q_vi": "Nam làm việc ở đâu?",
+    "options": [
+     "Hội An",
+     "Huế",
+     "Hà Nội"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Nam có lái xe không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Buổi tối Nam học tiếng gì?",
+    "options": [
+     "tiếng Anh",
+     "tiếng Nhật",
+     "tiếng Đức"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "She works in a hotel.",
+    "vi": "Cô ấy làm ở khách sạn. (works /s/)"
+   },
+   {
+    "text": "He watches TV every evening.",
+    "vi": "Tối nào anh ấy cũng xem ti vi. (watches /ɪz/)"
+   },
+   {
+    "text": "My sister studies tourism.",
+    "vi": "Em gái tôi học du lịch. (studies /z/)"
+   },
+   {
+    "text": "Does he drive?",
+    "vi": "Anh ấy có lái xe không?"
+   },
+   {
+    "text": "She doesn't eat meat.",
+    "vi": "Cô ấy không ăn thịt."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "She works in a hotel.",
+    "vi": "Cô ấy làm ở khách sạn."
+   },
+   {
+    "answer": "He doesn't drive.",
+    "vi": "Anh ấy không lái xe."
+   },
+   {
+    "answer": "Does she cook dinner?",
+    "vi": "Cô ấy có nấu bữa tối không?"
+   },
+   {
+    "answer": "My brother watches TV.",
+    "vi": "Anh trai tôi xem ti vi."
+   },
+   {
+    "answer": "What time does he get up?",
+    "vi": "Anh ấy dậy lúc mấy giờ?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "She ___ in a bank.",
+    "vi": "Cô ấy làm ở ngân hàng. (work)",
+    "answer": "works",
+    "hint_vi": "she → -s"
+   },
+   {
+    "text": "He ___ TV every night.",
+    "vi": "Tối nào anh ấy cũng xem ti vi. (watch)",
+    "answer": "watches",
+    "hint_vi": "-ch → -es"
+   },
+   {
+    "text": "My sister ___ English.",
+    "vi": "Em gái tôi học tiếng Anh. (study)",
+    "answer": "studies",
+    "hint_vi": "phụ âm + y → -ies"
+   },
+   {
+    "text": "He doesn't ___ meat.",
+    "vi": "Anh ấy không ăn thịt.",
+    "options": [
+     "eat",
+     "eats"
+    ],
+    "answer": "eat",
+    "hint_vi": "sau doesn't → nguyên mẫu"
+   },
+   {
+    "text": "___ she speak French?",
+    "vi": "Cô ấy có nói tiếng Pháp không?",
+    "options": [
+     "Does",
+     "Do",
+     "Is"
+    ],
+    "answer": "Does",
+    "hint_vi": "she → Does"
+   },
+   {
+    "text": "He ___ two children.",
+    "vi": "Anh ấy có hai con.",
+    "options": [
+     "has",
+     "haves",
+     "have"
+    ],
+    "answer": "has",
+    "hint_vi": "have → has"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "She works every day.",
+    "vi": "Cô ấy làm việc hằng ngày."
+   },
+   {
+    "text": "He watches TV.",
+    "vi": "Anh ấy xem ti vi."
+   },
+   {
+    "text": "Does she cook?",
+    "vi": "Cô ấy có nấu ăn không?"
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giới thiệu tài xế cho đoàn",
+   "scene_vi": "Mày giới thiệu bác tài xế với đoàn khách.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "Who is the driver?",
+     "vi": "Tài xế là ai vậy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "This is Mr Hung. He drives for our company.",
+       "ok": true,
+       "why_vi": "he → drives."
+      },
+      {
+       "text": "This is Mr Hung. He drive for our company.",
+       "ok": false,
+       "why_vi": "Ngôi thứ ba phải thêm -s: drives."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Does he speak English?",
+     "vi": "Bác ấy có nói tiếng Anh không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "A little. He doesn't speak much English, but he knows the roads very well.",
+       "ok": true,
+       "why_vi": "doesn't + speak (nguyên mẫu), knows có -s."
+      },
+      {
+       "text": "A little. He doesn't speaks much English.",
+       "ok": false,
+       "why_vi": "Sau doesn't không thêm -s."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Great. And what time does the bus leave?",
+     "vi": "Tốt quá. Thế mấy giờ xe chạy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It leaves at eight thirty.",
+       "ok": true,
+       "why_vi": "it → leaves."
+      },
+      {
+       "text": "It leave at eight thirty.",
+       "ok": false,
+       "why_vi": "it → leaves."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "She",
+     "work",
+     "in",
+     "a",
+     "hotel."
+    ],
+    "wrong": 1,
+    "fix": "works",
+    "why_vi": "she → works."
+   },
+   {
+    "words": [
+     "He",
+     "doesn't",
+     "drives."
+    ],
+    "wrong": 2,
+    "fix": "drive.",
+    "why_vi": "Sau doesn't → nguyên mẫu."
+   },
+   {
+    "words": [
+     "My",
+     "sister",
+     "studys",
+     "English."
+    ],
+    "wrong": 2,
+    "fix": "studies",
+    "why_vi": "Phụ âm + y → -ies."
+   },
+   {
+    "words": [
+     "Do",
+     "he",
+     "cook?"
+    ],
+    "wrong": 0,
+    "fix": "Does",
+    "why_vi": "he → Does."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "My father ___ in a bank.",
+    "options": [
+     "work",
+     "works",
+     "working"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ TV every evening.",
+    "options": [
+     "watchs",
+     "watches",
+     "watch"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He doesn't ___ coffee.",
+    "options": [
+     "drink",
+     "drinks",
+     "drinking"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ your sister live in Hanoi?",
+    "options": [
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Đuôi -es trong \"washes\" đọc là?",
+    "options": [
+     "/s/",
+     "/z/",
+     "/ɪz/"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"catch the bus\" nghĩa là gì?",
+    "options": [
+     "bắt xe buýt",
+     "lỡ xe buýt",
+     "lái xe buýt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"relax\" nghĩa là gì?",
+    "options": [
+     "thư giãn",
+     "sửa",
+     "dạy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ngôi thứ ba số ít của \"fly\"",
+    "answer": [
+     "flies"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Ngôi thứ ba số ít của \"go\"",
+    "answer": [
+     "goes"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "She catches the bus at six.",
+    "q_vi": "Cô ấy bắt xe buýt lúc mấy giờ?",
+    "options": [
+     "6 giờ",
+     "7 giờ",
+     "8 giờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "He doesn't drive.",
+    "q_vi": "Anh ấy có lái xe không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "In the evening Nam writes emails and studies Japanese.",
+    "q_vi": "Buổi tối Nam làm gì?",
+    "options": [
+     "viết email và học tiếng Nhật",
+     "xem ti vi",
+     "lái xe"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

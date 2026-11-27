@@ -28,8 +28,11 @@
    "tip_vi": "Đọc fa-MI-li-ơ.",
    "rule": "e",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v02",
@@ -46,8 +49,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v03",
@@ -65,8 +71,11 @@
    ],
    "tip_vi": "v đọc như f: Vater ≈ \"fa-tơ\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v04",
@@ -84,8 +93,11 @@
    ],
    "tip_vi": "Tiếng Đức không phân biệt anh hay em. Muốn rõ: älterer Bruder (anh), jüngerer Bruder (em).",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v05",
@@ -102,8 +114,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v06",
@@ -121,8 +136,11 @@
    ],
    "tip_vi": "h sau nguyên âm không đọc, chỉ làm o dài: Sohn ≈ \"zôôn\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v07",
@@ -140,8 +158,11 @@
    ],
    "tip_vi": "ch sau o đọc khàn: Tochter.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v08",
@@ -158,8 +179,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v09",
@@ -177,8 +201,11 @@
    ],
    "tip_vi": "mein Mann = chồng tôi; meine Frau = vợ tôi.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v10",
@@ -197,8 +224,11 @@
    "tip_vi": "Nói thân mật: Oma.",
    "rule": "compound",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v11",
@@ -217,8 +247,11 @@
    "tip_vi": "Nói thân mật: Opa.",
    "rule": "compound",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v12",
@@ -236,8 +269,11 @@
    ],
    "tip_vi": "mein Freund thường hiểu là \"bạn trai\". Bạn bình thường: ein Freund von mir.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v13",
@@ -256,8 +292,11 @@
    "tip_vi": "Đuôi -in chỉ người nữ, luôn là die. Số nhiều gấp đôi n: Freundinnen.",
    "rule": "in",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v14",
@@ -271,8 +310,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u03-v15",
@@ -287,8 +329,11 @@
    ],
    "tip_vi": "Hay gặp trong tờ khai: Familienstand: ledig / verheiratet.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "grammar": {

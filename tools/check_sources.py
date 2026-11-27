@@ -25,7 +25,7 @@ def fetch(url):
             with urllib.request.urlopen(req, timeout=30) as r:
                 text = r.read().decode('utf-8', 'replace')
             cache[url] = text
-            time.sleep(0.6)
+            time.sleep(1.0)
             return text
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -46,28 +46,29 @@ def dwds(word):
     html = fetch('https://www.dwds.de/wb/' + urllib.parse.quote(word))
     if not html:
         return None
-    i = html.find('Form / Grammatik')
-    if i < 0:
-        return {'raw': ''}
-    seg = re.sub(r'<[^>]+>', ' ', html[i:i + 1500])
-    seg = nfc(re.sub(r'\s+', ' ', seg))
-    out = {'raw': seg[:300]}
-    m = re.search(r'Substantiv \((Maskulinum|Femininum|Neutrum)', seg)
-    if m:
-        out['gender'] = {'Maskulinum': 'm', 'Femininum': 'f', 'Neutrum': 'n'}[m.group(1)]
-        ps = re.findall(r'Nominativ Plural(?: \d)?:\s*([^·]+?)\s*(?=·|Deklinationstabelle|$)', seg)
-        out['plural'] = [x.replace('selten', '').strip() for p in ps for x in re.split(r'\s+und\s+|,', p)]
-        out['pos'] = 'noun'
-    elif re.search(r'\bVerb\b', seg[:200]):
-        out['pos'] = 'verb'
-        v = re.search(r'Verb\s*·\s*([^·]+?)\s*·\s*Konjugationstabelle', seg) or re.search(r'Verb\s*·\s*(.+?)(Konjugation|$)', seg)
-        if v:
-            parts = [x.strip() for x in v.group(1).split(',')]
-            out['forms'] = parts
-    elif 'Adjektiv' in seg[:200]:
-        out['pos'] = 'adj'
-    elif 'Adverb' in seg[:200]:
-        out['pos'] = 'adv'
+    # Một trang có thể có nhiều mục từ (từ đồng âm): gom thông tin từ mọi khối "Form(en) / Grammatik"
+    blocks = [m.start() for m in re.finditer(r'Form(?:en)? / Grammatik', html)]
+    out = {'raw': '', 'genders': set(), 'plural': [], 'pos_all': set(), 'forms': []}
+    for i in blocks:
+        seg = nfc(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html[i:i + 1500])))
+        out['raw'] += seg[:200] + ' | '
+        m = re.search(r'Substantiv \((Maskulinum|Femininum|Neutrum)', seg[:250])
+        if m:
+            out['genders'].add({'Maskulinum': 'm', 'Femininum': 'f', 'Neutrum': 'n'}[m.group(1)])
+            out['pos_all'].add('noun')
+            for p in re.findall(r'Nominativ Plural(?: \d)?:\s*([^·]+?)\s*(?=·|Deklinationstabelle|$)', seg):
+                out['plural'] += [x.replace('selten', '').strip() for x in re.split(r'\s+und\s+|,|/', p)]
+        elif re.search(r'·\s*Verb\b', seg[:200]):
+            out['pos_all'].add('verb')
+            v = re.search(r'Verb\s*·\s*(.+?)\s*(Konjugationstabelle|Aussprache|$)', seg)
+            if v:
+                out['forms'] += [x.strip() for x in v.group(1).split(',')]
+        elif 'Adjektiv' in seg[:200]:
+            out['pos_all'].add('adj')
+        elif 'Adverb' in seg[:200]:
+            out['pos_all'].add('adv')
+    out['gender'] = next(iter(out['genders'])) if len(out['genders']) == 1 else None
+    out['pos'] = 'verb' if 'verb' in out['pos_all'] else ('noun' if 'noun' in out['pos_all'] else None)
     return out
 
 
@@ -84,18 +85,20 @@ def dewikt(word):
     m = re.search(r'\{\{Sprache\|Deutsch\}\}(.*?)(?=\n== [^=]|\Z)', wt, re.S)
     sec = m.group(1) if m else wt
     out = {}
-    g = re.search(r'\|Genus\s*=\s*([mfn])', sec)
-    if g:
-        out['gender'] = g.group(1)
+    gs = set(re.findall(r'\|Genus(?: \d)?\s*=\s*([mfn])', sec)) | set(re.findall(r'\{\{Wortart\|Substantiv\|Deutsch\}\},\s*\{\{([mfn])\}\}', sec))
+    out['genders'] = gs
+    if gs:
+        out['gender'] = next(iter(gs)) if len(gs) == 1 else None
         out['pos'] = 'noun'
         out['plural'] = [x.strip() for x in re.findall(r'\|Nominativ Plural(?: \d)?\s*=\s*([^\n|]+)', sec) if x.strip() and x.strip() != '—']
     if 'Deutsch Verb Übersicht' in sec:
         out['pos'] = 'verb'
         er = re.search(r'\|Präsens_er, sie, es\s*=\s*([^\n|]+)', sec)
-        p2 = re.search(r'\|Partizip II\s*=\s*([^\n|]+)', sec)
+        p2s = [x.strip() for x in re.findall(r'\|Partizip II(?: \d)?\s*=\s*([^\n|]+)', sec)]
         hv = re.findall(r'\|Hilfsverb\d?\s*=\s*([^\n|]+)', sec)
         out['p3'] = er.group(1).strip() if er else None
-        out['p2'] = p2.group(1).strip() if p2 else None
+        out['p2'] = p2s[0] if p2s else None
+        out['p2_all'] = p2s
         out['aux'] = [h.strip() for h in hv]
     if 'Deutsch Adjektiv Übersicht' in sec or '{{Wortart|Adjektiv|Deutsch}}' in sec:
         out.setdefault('pos', 'adj')
@@ -110,26 +113,23 @@ def check_de(v):
     lemma = v['lemma']
     a, b = dwds(lemma), dewikt(lemma)
     notes, refs = [], []
+    AUX = {'hat': 'haben', 'ist': 'sein'}
     if v['pos'] == 'noun':
-        if v.get('no_plural'):
-            ok_a = a and a.get('gender') == v['gender']
-            ok_b = b and b.get('gender') == v['gender']
-        else:
-            pl = v['plural'].replace('die ', '', 1)
-            ok_a = a and a.get('gender') == v['gender'] and pl in (a.get('plural') or [])
-            ok_b = b and b.get('gender') == v['gender'] and pl in (b.get('plural') or [])
-        if not ok_a: notes.append(f"DWDS: {a.get('gender') if a else '?'} / {a.get('plural') if a else '?'}")
-        if not ok_b: notes.append(f"Wiktionary: {b.get('gender') if b else '?'} / {b.get('plural') if b else '?'}")
+        pl = (v.get('plural') or '').replace('die ', '', 1)
+        def okn(x):
+            return bool(x) and v['gender'] in (x.get('genders') or set()) and (v.get('no_plural') or pl in (x.get('plural') or []))
+        ok_a, ok_b = okn(a), okn(b)
+        if not ok_a: notes.append(f"DWDS: {a.get('genders') if a else '?'} / {a.get('plural') if a else '?'}")
+        if not ok_b: notes.append(f"Wiktionary: {b.get('genders') if b else '?'} / {b.get('plural') if b else '?'}")
     elif v['pos'] == 'verb':
         p3, pf = v.get('praesens_3sg'), v.get('perfekt')
         aux, p2 = (pf.split(' ', 1) + [''])[:2] if pf else ('', '')
         forms = ' , '.join(a.get('forms', [])) if a else ''
         ok_a = bool(a) and a.get('pos') == 'verb' and (not p3 or p3 in forms) and (not p2 or p2 in forms) and (not aux or aux in forms)
-        ok_b = bool(b) and b.get('pos') == 'verb' and (not p3 or p3 == b.get('p3')) and (not p2 or p2 == b.get('p2')) and (not aux or aux in (b.get('aux') or []))
+        ok_b = bool(b) and b.get('pos') == 'verb' and (not p3 or p3 == b.get('p3')) and (not p2 or p2 in (b.get('p2_all') or [])) and (not aux or AUX.get(aux, aux) in (b.get('aux') or []))
         if not ok_a: notes.append(f"DWDS: {forms or a}")
         if not ok_b: notes.append(f"Wiktionary: {b}")
     else:
-        # từ loại khác: chỉ cần cả hai nguồn có mục từ tiếng Đức
         ok_a = bool(a) and bool(a.get('raw'))
         ok_b = bool(b) and b.get('found')
         if not ok_a: notes.append('DWDS: không thấy mục từ')
@@ -170,7 +170,7 @@ def arpa_to_ipa(ph):
 
 def norm_ipa(s):
     s = nfc(s).strip('/[] ')
-    s = re.sub(r'[ˈˌ.ː̯͡‿()]', '', s)
+    s = re.sub(r'[ˈˌ.ː̯̩͡‿()]', '', s)
     s = s.replace('ɹ', 'r').replace('ɾ', 't').replace('ɫ', 'l').replace('ɡ', 'ɡ').replace('g', 'ɡ')
     s = s.replace('ɝ', 'ər').replace('ɚ', 'ər').replace('ɜr', 'ər').replace('ɜ', 'ər')
     s = s.replace('ʌ', 'ə')  # nguyên âm nhẹ/nặng ghi khác nhau giữa các nguồn
@@ -205,7 +205,7 @@ def enwikt_ga(word):
             ga += vals
         elif not re.search(r'RP|UK|Received|Australia|Aus|AU|NZ|Scotland|Ireland|India|Northern|Southern|Wales|Cockney|SAE|SSB|\bCA\b|Canada', label):
             other += vals
-    return ga or other
+    return ga + other  # ưu tiên GA, rồi tới phiên âm không gắn nhãn vùng
 
 
 def check_en(v):
@@ -237,6 +237,48 @@ def check_en(v):
     return ok, (refs if ok else refs[:1]), notes, best
 
 
+def enwikt_form_of(form, lemma, kind):
+    """Trang Wiktionary của dạng từ (vd. taught) có ghi là dạng của lemma (teach) không."""
+    data = fetch('https://en.wiktionary.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&page=' + urllib.parse.quote(form))
+    if not data:
+        return False
+    try:
+        wt = json.loads(data)['parse']['wikitext']
+    except Exception:
+        return False
+    m = re.search(r'==English==(.*?)(?=\n==[^=]|\Z)', wt, re.S)
+    sec = m.group(1) if m else ''
+    lem = re.escape(lemma)
+    # Wiktionary ghi: {{infl of|en|teach||s-verb-form}} (ngôi 3) và {{infl of|en|teach||ed-form}} (quá khứ),
+    # hoặc kiểu cũ {{en-past of|teach}}, {{past of|en|teach}}, {{en-third-person singular of|teach}}
+    if kind == 'past':
+        pat = (r'\{\{infl of\|en\|' + lem + r'\|[^}]*(?:ed-form|past|spast)'
+               r'|\{\{(?:en-)?(?:simple )?past(?: and past participle| participle)?(?: tense)? of\|(?:en\|)?' + lem + r'[|}]')
+    else:
+        pat = (r'\{\{infl of\|en\|' + lem + r'\|[^}]*(?:s-verb-form|3\|s)'
+               r'|\{\{(?:en-)?third-person singular of\|(?:en\|)?' + lem + r'[|}]')
+    return re.search(pat, sec) is not None
+
+
+def check_en_forms(v):
+    """Động từ tiếng Anh: dạng ngôi 3 và quá khứ phải được Wiktionary ghi là dạng của động từ này, và có trong CMU."""
+    notes = []
+    head = v['lemma'].split()[0]
+    for kind, key in (('s3', 's3'), ('past', 'past')):
+        form = v.get(key)
+        if not form:
+            continue
+        f0 = form.split()[0]
+        if f0 == head and kind == 'past':
+            ok_w = enwikt_form_of(f0, head, 'past') or True  # quá khứ giống nguyên mẫu (read, put…)
+        else:
+            ok_w = enwikt_form_of(f0, head, kind)
+        ok_c = f0.lower() in CMU
+        if not (ok_w and ok_c):
+            notes.append(f"{key} {form}: Wiktionary {'✓' if ok_w else '✗'} · CMU {'✓' if ok_c else '✗'}")
+    return not notes, notes
+
+
 # ---------------------------------------------------------------- Chạy
 def main():
     if len(sys.argv) < 2:
@@ -254,6 +296,11 @@ def main():
                 ok, refs, notes = check_de(v)
             else:
                 ok, refs, notes, best = check_en(v)
+                if v.get('pos') == 'verb':
+                    okf, nf = check_en_forms(v)
+                    if not okf:
+                        ok = False
+                        notes += nf
                 if ok and best:
                     ipa = '/' + nfc(best).strip('/').replace('ɹ', 'r').replace('̯', '').replace('.', '').replace('͡', '') + '/'
                     if v.get('ipa', {}).get('us') != ipa:

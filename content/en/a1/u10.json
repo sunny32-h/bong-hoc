@@ -1,0 +1,144 @@
+{
+ "id": "en-a1-u10", "level": "A1", "order": 10,
+ "title": "Abilities", "title_vi": "Khả năng",
+ "can_do_vi": ["Tôi có thể nói mình làm được gì, không làm được gì.", "Tôi nghe phân biệt được can và can't.", "Tôi hỏi được: Can you…? và trả lời ngắn."],
+ "vocab": [
+  {"word": "can", "pos": "modal", "vi": "có thể, biết (làm gì)", "ex": "I can swim.", "exvi": "Tôi biết bơi.", "tip": "Trong câu, can đọc nhẹ /kən/; can't đọc mạnh /kænt/ (Mỹ). Nghe trọng âm để phân biệt!"},
+  {"verb": "swim", "s3": "swims", "past": "swam", "irr": true, "vi": "bơi", "ex": "Can you swim?", "exvi": "Bạn biết bơi không?"},
+  {"verb": "sing", "s3": "sings", "past": "sang", "irr": true, "vi": "hát", "ex": "She can sing very well.", "exvi": "Cô ấy hát rất hay.", "tip": "ng cuối: /sɪŋ/, không đọc thành \"sin\"."},
+  {"verb": "dance", "s3": "dances", "past": "danced", "vi": "nhảy, múa", "ex": "I can't dance.", "exvi": "Tôi không biết nhảy."},
+  {"verb": "speak", "s3": "speaks", "past": "spoke", "irr": true, "vi": "nói (ngôn ngữ)", "ex": "She can speak three languages.", "exvi": "Cô ấy nói được ba thứ tiếng.", "tip": "speak + ngôn ngữ (speak English); nói chuyện với ai: talk to."},
+  {"verb": "ride", "s3": "rides", "past": "rode", "irr": true, "vi": "cưỡi, đi (xe đạp, xe máy)", "ex": "Can you ride a motorbike?", "exvi": "Bạn đi được xe máy không?", "col": ["ride a bike", "ride a motorbike"]},
+  {"verb": "paint", "s3": "paints", "past": "painted", "vi": "vẽ (bằng màu), sơn", "ex": "My sister can paint.", "exvi": "Chị tôi biết vẽ tranh."},
+  {"verb": "run", "s3": "runs", "past": "ran", "irr": true, "vi": "chạy", "ex": "He can run very fast.", "exvi": "Anh ấy chạy rất nhanh."},
+  {"verb": "jump", "s3": "jumps", "past": "jumped", "vi": "nhảy (bật lên)", "ex": "The children jump into the water.", "exvi": "Bọn trẻ nhảy xuống nước."},
+  {"verb": "climb", "s3": "climbs", "past": "climbed", "vi": "leo, trèo", "ex": "Can you climb Fansipan?", "exvi": "Bạn leo được Fansipan không?", "tip": "b cuối câm: /klaɪm/."},
+  {"verb": "use", "s3": "uses", "past": "used", "vi": "dùng, sử dụng", "ex": "Can you use chopsticks?", "exvi": "Bạn dùng đũa được không?", "tip": "Động từ use đọc /juz/; danh từ use đọc /jus/."},
+  {"word": "well", "pos": "adv", "vi": "giỏi, tốt", "ex": "He speaks English well.", "exvi": "Anh ấy nói tiếng Anh giỏi.", "tip": "well là trạng từ của good: a good singer / sing well."},
+  {"noun": "language", "art": "a", "pl": "languages", "ps": "iz", "vi": "ngôn ngữ", "ex": "How many languages can you speak?", "exvi": "Bạn nói được mấy thứ tiếng?"},
+  {"noun": "piano", "art": "a", "pl": "pianos", "ps": "z", "vi": "đàn piano", "ex": "She can play the piano.", "exvi": "Cô ấy biết chơi piano.", "tip": "Chơi nhạc cụ: play THE piano, play the guitar."},
+  {"noun": "guitar", "art": "a", "pl": "guitars", "ps": "z", "vi": "đàn ghi-ta", "ex": "I can play the guitar a little.", "exvi": "Tôi chơi ghi-ta được một chút.", "tip": "Trọng âm sau: gi-TAR."},
+  {"noun": "bike", "art": "a", "pl": "bikes", "ps": "s", "vi": "xe đạp", "ex": "Can you ride a bike?", "exvi": "Bạn biết đi xe đạp không?"}
+ ],
+ "grammar": {
+  "id": "en-g-can",
+  "title_vi": "can / can't",
+  "explain_vi": [
+   "can + động từ nguyên mẫu: diễn tả khả năng hoặc xin phép. I can swim. Can I take a photo?",
+   "can giống nhau cho mọi ngôi, KHÔNG thêm -s: he can (không phải he cans), và động từ sau không thêm -s: she can sing.",
+   "Phủ định: can't (cannot). Câu hỏi: Can you…? — Yes, I can. / No, I can't.",
+   "Phát âm: trong câu khẳng định can đọc rất nhẹ /kən/ (I can swim ≈ \"ai-kần-swim\"). can't đọc rõ và mạnh /kænt/ (Mỹ) hoặc /kɑnt/ (Anh). Nghe được trọng âm là phân biệt được.",
+   "Mức độ: well (giỏi), very well (rất giỏi), a little (một chút), not at all (hoàn toàn không)."
+  ],
+  "table": {
+   "head": ["", "ví dụ"],
+   "rows": [
+    ["khẳng định", "She can swim."], ["phủ định", "She can't swim."], ["câu hỏi", "Can she swim?"],
+    ["trả lời", "Yes, she can. / No, she can't."], ["xin phép", "Can I sit here?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có hai chữ: \"biết\" (biết bơi) và \"có thể\" (có thể đến). Tiếng Anh dùng can cho cả hai. Người Việt hay thêm to (\"I can to swim\") hoặc thêm -s (\"She can sings\"). Khi nghe, người Việt thường không phân biệt can/can't vì hay nuốt âm t cuối: hãy chú ý trọng âm.",
+  "correct": ["I can swim.", "She can't dance.", "Can you speak English? — Yes, I can.", "He can play the guitar very well."],
+  "wrong": [
+   {"text": "I can to swim.", "fix": "I can swim.", "why_vi": "Sau can không dùng to."},
+   {"text": "She can sings.", "fix": "She can sing.", "why_vi": "Sau can dùng nguyên mẫu."},
+   {"text": "He cans speak English.", "fix": "He can speak English.", "why_vi": "can không thêm -s."},
+   {"text": "Do you can swim?", "fix": "Can you swim?", "why_vi": "Câu hỏi đảo can lên đầu, không dùng do."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi về hoạt động trong tour",
+  "lines": [
+   {"speaker": "Guide", "text": "Tomorrow we go kayaking in Ha Long Bay. Can everyone swim?", "vi": "Ngày mai chúng ta chèo thuyền kayak ở vịnh Hạ Long. Mọi người biết bơi cả chứ?"},
+   {"speaker": "Tourist 1", "text": "I can swim, but not very well.", "vi": "Tôi biết bơi nhưng không giỏi lắm."},
+   {"speaker": "Tourist 2", "text": "I can't swim at all.", "vi": "Tôi hoàn toàn không biết bơi."},
+   {"speaker": "Guide", "text": "No problem. Everyone gets a life jacket. Can you use a paddle?", "vi": "Không sao. Ai cũng có áo phao. Chị dùng mái chèo được không?"},
+   {"speaker": "Tourist 2", "text": "Yes, I can. And can I take photos from the kayak?", "vi": "Được. Tôi chụp ảnh từ thuyền được không?"},
+   {"speaker": "Guide", "text": "Yes, you can, but please use a waterproof bag for your phone.", "vi": "Được, nhưng chị nhớ dùng túi chống nước cho điện thoại nhé."}
+  ],
+  "questions": [
+   {"q_vi": "Khách thứ nhất bơi thế nào?", "options": ["bơi giỏi", "biết bơi nhưng không giỏi", "không biết bơi"], "answer": 1},
+   {"q_vi": "Khách thứ hai có biết bơi không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Có được chụp ảnh trên thuyền không?", "options": ["Được, nhưng dùng túi chống nước", "Không được"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Hồ sơ hướng dẫn viên",
+  "text": "Meet our guide, Hung! Hung can speak four languages: Vietnamese, English, French and a little Japanese. He can ride a motorbike and he can cook very well. He can't sing, but he can tell great stories about Vietnamese history. Book a tour with Hung today!",
+  "vi": "Giới thiệu hướng dẫn viên Hùng! Hùng nói được bốn thứ tiếng: Việt, Anh, Pháp và một chút tiếng Nhật. Anh biết đi xe máy và nấu ăn rất giỏi. Anh không biết hát, nhưng kể chuyện lịch sử Việt Nam rất hay. Đặt tour với Hùng ngay hôm nay!",
+  "questions": [
+   {"q_vi": "Hùng nói được mấy thứ tiếng?", "options": ["3", "4", "5"], "answer": 1},
+   {"q_vi": "Hùng không làm được gì?", "options": ["hát", "nấu ăn", "đi xe máy"], "answer": 0},
+   {"q_vi": "Hùng kể chuyện về gì?", "options": ["lịch sử Việt Nam", "ẩm thực Pháp", "Nhật Bản"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I can swim.", "vi": "Tôi biết bơi. (can đọc nhẹ)"},
+  {"text": "I can't dance.", "vi": "Tôi không biết nhảy. (can't đọc mạnh)"},
+  {"text": "Can you use chopsticks?", "vi": "Bạn dùng đũa được không?"},
+  {"text": "Can I take a photo?", "vi": "Tôi chụp ảnh được không?"},
+  {"text": "She can speak three languages.", "vi": "Cô ấy nói được ba thứ tiếng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I can swim very well.", "vi": "Tôi bơi rất giỏi."},
+   {"answer": "She can't ride a bike.", "vi": "Cô ấy không biết đi xe đạp."},
+   {"answer": "Can you use chopsticks?", "vi": "Bạn dùng đũa được không?"},
+   {"answer": "He can play the guitar.", "vi": "Anh ấy biết chơi ghi-ta."},
+   {"answer": "Can I take a photo?", "vi": "Tôi chụp ảnh được không?"}
+  ],
+  "gap": [
+   {"text": "She can ___ three languages.", "vi": "Cô ấy nói được ba thứ tiếng.", "options": ["speak", "speaks", "to speak"], "answer": "speak", "hint_vi": "can + nguyên mẫu"},
+   {"text": "___ you swim?", "vi": "Bạn biết bơi không?", "options": ["Can", "Do", "Are"], "answer": "Can", "hint_vi": "câu hỏi: Can you…?"},
+   {"text": "Can you cook? — No, I ___.", "vi": "Bạn biết nấu ăn không? — Không.", "options": ["can't", "don't", "not"], "answer": "can't", "hint_vi": "trả lời ngắn: No, I can't"},
+   {"text": "He plays ___ piano.", "vi": "Anh ấy chơi piano.", "options": ["the", "a", "–"], "answer": "the", "hint_vi": "play the + nhạc cụ"},
+   {"text": "He sings very ___.", "vi": "Anh ấy hát rất hay.", "options": ["well", "good"], "answer": "well", "hint_vi": "trạng từ bổ nghĩa cho động từ → well"},
+   {"text": "Can you ___ a motorbike?", "vi": "Bạn đi được xe máy không?", "options": ["ride", "drive", "run"], "answer": "ride", "hint_vi": "ride a motorbike"}
+  ],
+  "dictation": [
+   {"text": "I can swim.", "vi": "Tôi biết bơi."},
+   {"text": "She can't sing.", "vi": "Cô ấy không biết hát."},
+   {"text": "Can you ride a bike?", "vi": "Bạn biết đi xe đạp không?"}
+  ],
+  "dialogue": {
+   "title_vi": "Lớp học nấu ăn", "scene_vi": "Mày dẫn khách đến một lớp học nấu món Việt.",
+   "turns": [
+    {"speaker": "Tourist", "text": "I'm not a good cook. Can I really make spring rolls?", "vi": "Tôi nấu ăn không giỏi. Tôi thật sự làm được nem không?"},
+    {"choose": [
+     {"text": "Yes, you can! It's easy.", "ok": true, "why_vi": "Trả lời ngắn Yes, you can."},
+     {"text": "Yes, you do! It's easy.", "ok": false, "why_vi": "Câu hỏi với can → trả lời bằng can."}
+    ]},
+    {"speaker": "Tourist", "text": "Can you show me?", "vi": "Cô chỉ tôi được không?"},
+    {"choose": [
+     {"text": "Of course. Can you use chopsticks?", "ok": true, "why_vi": "Đồng ý và hỏi tiếp bằng Can you…?"},
+     {"text": "Of course. Do you can use chopsticks?", "ok": false, "why_vi": "Không dùng do với can."}
+    ]},
+    {"speaker": "Tourist", "text": "A little. My wife can use them very well.", "vi": "Một chút. Vợ tôi dùng rất thạo."},
+    {"choose": [
+     {"text": "Great! She can help you.", "ok": true, "why_vi": "can + nguyên mẫu help."},
+     {"text": "Great! She can helps you.", "ok": false, "why_vi": "Sau can không thêm -s."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "can", "to", "swim."], "wrong": 2, "fix": "–", "why_vi": "Sau can không có to: bỏ to (gõ –)."},
+   {"words": ["She", "can", "sings."], "wrong": 2, "fix": "sing.", "why_vi": "can + nguyên mẫu."},
+   {"words": ["He", "cans", "cook."], "wrong": 1, "fix": "can", "why_vi": "can không thêm -s."},
+   {"words": ["He", "sings", "very", "good."], "wrong": 3, "fix": "well.", "why_vi": "Bổ nghĩa cho động từ → well."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "She can ___ the piano.", "options": ["play", "plays", "to play"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu hỏi nào đúng?", "options": ["Do you can swim?", "Can you swim?", "You can swim?"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Can he drive? — No, he ___.", "options": ["can't", "doesn't", "isn't"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He speaks English very ___.", "options": ["good", "well"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Xin phép chụp ảnh:", "options": ["Can I take a photo?", "Can I to take a photo?", "I can take photo?"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"climb\" nghĩa là gì?", "options": ["leo", "bơi", "chạy"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"language\" nghĩa là gì?", "options": ["ngôn ngữ", "bài hát", "đất nước"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"bơi\"", "answer": ["swim"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"đàn ghi-ta\"", "answer": ["guitar", "a guitar", "the guitar"]},
+  {"type": "listen", "skill": "listening", "audio": "I can't swim at all.", "q_vi": "Người nói có biết bơi không?", "options": ["Có", "Không"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "She can speak four languages.", "q_vi": "Cô ấy nói được mấy thứ tiếng?", "options": ["3", "4", "14"], "answer": 1},
+  {"type": "mc", "skill": "reading", "passage": "He can't sing, but he can tell great stories.", "q_vi": "Anh ấy không làm được gì?", "options": ["hát", "kể chuyện"], "answer": 0}
+ ]}
+}

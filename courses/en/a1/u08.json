@@ -1,0 +1,1019 @@
+{
+ "id": "en-a1-u08",
+ "course": "en",
+ "level": "A1",
+ "order": 8,
+ "title": "Food & drink",
+ "title_vi": "Ăn uống",
+ "can_do_vi": [
+  "Tôi có thể gọi món ở nhà hàng, quán cà phê.",
+  "Tôi dùng would like để gọi món, mời lịch sự.",
+  "Tôi hỏi được về món ăn và xin hóa đơn."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u08-v01",
+   "lemma": "water",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "nước",
+   "examples": [
+    {
+     "en": "A bottle of water, please.",
+     "vi": "Cho tôi một chai nước."
+    }
+   ],
+   "tip_vi": "Không đếm được: a bottle of water, some water.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɔtɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v02",
+   "lemma": "coffee",
+   "pos": "noun",
+   "article": "a",
+   "plural": "coffees",
+   "plural_sound": "z",
+   "meaning_vi": "cà phê",
+   "examples": [
+    {
+     "en": "I'd like a coffee, please.",
+     "vi": "Cho tôi một ly cà phê."
+    }
+   ],
+   "tip_vi": "Gọi món được nói a coffee (= một ly cà phê).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkɔfi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v03",
+   "lemma": "tea",
+   "pos": "noun",
+   "article": "a",
+   "plural": "teas",
+   "plural_sound": "z",
+   "meaning_vi": "trà",
+   "examples": [
+    {
+     "en": "Would you like some tea?",
+     "vi": "Ông/bà dùng chút trà không?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v04",
+   "lemma": "juice",
+   "pos": "noun",
+   "article": "a",
+   "plural": "juices",
+   "plural_sound": "iz",
+   "meaning_vi": "nước ép",
+   "examples": [
+    {
+     "en": "An orange juice, please.",
+     "vi": "Cho tôi một ly nước cam."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dʒus/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v05",
+   "lemma": "milk",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sữa",
+   "examples": [
+    {
+     "en": "Coffee with milk, please.",
+     "vi": "Cà phê sữa nhé."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mɪlk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v06",
+   "lemma": "bread",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "bánh mì",
+   "examples": [
+    {
+     "en": "We have bread for breakfast.",
+     "vi": "Bữa sáng chúng tôi ăn bánh mì."
+    }
+   ],
+   "tip_vi": "Không đếm được: some bread, a piece of bread. Bánh mì Việt Nam người nước ngoài gọi luôn là bánh mì.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/brɛd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v07",
+   "lemma": "rice",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "cơm, gạo",
+   "examples": [
+    {
+     "en": "Rice is very important in Vietnam.",
+     "vi": "Gạo rất quan trọng ở Việt Nam."
+    }
+   ],
+   "tip_vi": "Không đếm được, không nói rices.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/raɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v08",
+   "lemma": "noodles",
+   "pos": "noun",
+   "article": "a",
+   "plural": "noodles",
+   "plural_sound": "z",
+   "meaning_vi": "mì, phở, bún (sợi)",
+   "examples": [
+    {
+     "en": "Pho is a noodle soup.",
+     "vi": "Phở là món súp có sợi."
+    }
+   ],
+   "tip_vi": "Thường dùng số nhiều: noodles.",
+   "forms": [
+    "noodle"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnuːd(ə)lz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v09",
+   "lemma": "chicken",
+   "pos": "noun",
+   "article": "a",
+   "plural": "chickens",
+   "plural_sound": "z",
+   "meaning_vi": "gà; thịt gà",
+   "examples": [
+    {
+     "en": "I'd like the chicken, please.",
+     "vi": "Cho tôi món gà."
+    }
+   ],
+   "tip_vi": "Thịt gà (món ăn) không đếm được: some chicken.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtʃɪkən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v10",
+   "lemma": "fish",
+   "pos": "noun",
+   "article": "a",
+   "plural": "fish",
+   "plural_sound": "irregular",
+   "irregular": true,
+   "meaning_vi": "cá",
+   "examples": [
+    {
+     "en": "Do you eat fish?",
+     "vi": "Bạn có ăn cá không?"
+    }
+   ],
+   "tip_vi": "Số nhiều thường vẫn là fish.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɪʃ/",
+    "us_plural": "/fɪʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v11",
+   "lemma": "beef",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "thịt bò",
+   "examples": [
+    {
+     "en": "Pho with beef is very popular.",
+     "vi": "Phở bò rất phổ biến."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/bif/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v12",
+   "lemma": "vegetable",
+   "pos": "noun",
+   "article": "a",
+   "plural": "vegetables",
+   "plural_sound": "z",
+   "meaning_vi": "rau củ",
+   "examples": [
+    {
+     "en": "Vietnamese food has a lot of vegetables.",
+     "vi": "Món Việt có nhiều rau."
+    }
+   ],
+   "tip_vi": "Đọc 3 âm tiết: /ˈvɛdʒtəbəl/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvɛdʒtəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v13",
+   "lemma": "menu",
+   "pos": "noun",
+   "article": "a",
+   "plural": "menus",
+   "plural_sound": "z",
+   "meaning_vi": "thực đơn",
+   "examples": [
+    {
+     "en": "Can I see the menu, please?",
+     "vi": "Cho tôi xem thực đơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmɛnju/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v14",
+   "lemma": "bill",
+   "pos": "noun",
+   "article": "a",
+   "plural": "bills",
+   "plural_sound": "z",
+   "meaning_vi": "hóa đơn",
+   "examples": [
+    {
+     "en": "Can we have the bill, please?",
+     "vi": "Cho chúng tôi hóa đơn."
+    }
+   ],
+   "tip_vi": "Giọng Mỹ hay nói the check.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbɪl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v15",
+   "lemma": "hungry",
+   "pos": "adj",
+   "meaning_vi": "đói",
+   "examples": [
+    {
+     "en": "I'm hungry.",
+     "vi": "Tôi đói."
+    }
+   ],
+   "tip_vi": "Đói/khát dùng be: I'm hungry (không nói I hungry).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhʌŋɡri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v16",
+   "lemma": "thirsty",
+   "pos": "adj",
+   "meaning_vi": "khát",
+   "examples": [
+    {
+     "en": "Are you thirsty?",
+     "vi": "Bạn có khát không?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈθɝsti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v17",
+   "lemma": "delicious",
+   "pos": "adj",
+   "meaning_vi": "ngon",
+   "examples": [
+    {
+     "en": "This soup is delicious!",
+     "vi": "Món súp này ngon quá!"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dɪˈlɪʃəs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u08-v18",
+   "lemma": "spicy",
+   "pos": "adj",
+   "meaning_vi": "cay",
+   "examples": [
+    {
+     "en": "Is it spicy?",
+     "vi": "Món này có cay không?"
+    }
+   ],
+   "tip_vi": "Câu rất hay cần với khách nước ngoài: Not too spicy, please.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈspaɪsi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-would-like",
+  "title_vi": "would like · gọi món lịch sự · đếm được / không đếm được (làm quen)",
+  "explain_vi": [
+   "would like = muốn (lịch sự), dùng khi gọi món hoặc mời. Rút gọn: I'd like. I'd like a coffee, please.",
+   "Mời: Would you like some tea? — Yes, please. / No, thank you.",
+   "would like + to + động từ: I'd like to see the menu.",
+   "Gọi món cũng có thể nói: Can I have …, please? / I'll have …",
+   "Làm quen đếm được / không đếm được: một số danh từ không đếm được (water, milk, bread, rice, beef), không dùng a/an, không thêm -s: some water, some rice. Muốn đếm thì dùng đơn vị: a bottle of water, a bowl of rice. (Học kỹ ở A2.)"
+  ],
+  "table": {
+   "head": [
+    "mục đích",
+    "câu mẫu"
+   ],
+   "rows": [
+    [
+     "gọi món",
+     "I'd like the chicken, please. / Can I have a juice?"
+    ],
+    [
+     "mời",
+     "Would you like some water?"
+    ],
+    [
+     "nhận lời / từ chối",
+     "Yes, please. / No, thank you."
+    ],
+    [
+     "xin hóa đơn",
+     "Can we have the bill, please?"
+    ],
+    [
+     "hỏi món",
+     "Is it spicy? / What's in this dish?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt gọi món rất ngắn: \"Cho em một cà phê\". Tiếng Anh nên thêm please và dùng would like hoặc can I have, nói \"I want coffee\" nghe hơi trống không. Người Việt hay nói \"I'd like eat\" (thiếu to) hoặc \"two rices\" (rice không đếm được, nói two bowls of rice).",
+  "correct": [
+   "I'd like a coffee, please.",
+   "Would you like some water?",
+   "Can we have the bill, please?",
+   "Two bowls of rice, please."
+  ],
+  "wrong": [
+   {
+    "text": "I'd like eat pho.",
+    "fix": "I'd like to eat pho.",
+    "why_vi": "would like + to + động từ."
+   },
+   {
+    "text": "Would you like some tea? — Yes, I would like.",
+    "fix": "Yes, please.",
+    "why_vi": "Trả lời mời: Yes, please."
+   },
+   {
+    "text": "Two rices, please.",
+    "fix": "Two bowls of rice, please.",
+    "why_vi": "rice không đếm được."
+   },
+   {
+    "text": "I hungry.",
+    "fix": "I'm hungry.",
+    "why_vi": "Đói dùng be: I'm hungry."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở quán phở",
+  "lines": [
+   {
+    "speaker": "Waiter",
+    "text": "Hello! Would you like something to drink?",
+    "vi": "Xin chào! Anh chị uống gì ạ?"
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Yes, please. I'd like an iced tea and my wife would like a coffee with milk.",
+    "vi": "Vâng. Tôi uống trà đá, còn vợ tôi cà phê sữa."
+   },
+   {
+    "speaker": "Waiter",
+    "text": "And to eat?",
+    "vi": "Còn đồ ăn?"
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Two bowls of pho, please. One with beef and one with chicken. Is it spicy?",
+    "vi": "Cho hai bát phở. Một bò, một gà. Có cay không?"
+   },
+   {
+    "speaker": "Waiter",
+    "text": "No, it isn't. The chili is on the table.",
+    "vi": "Không ạ. Ớt để trên bàn."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Great! And can we have the bill later, please?",
+    "vi": "Tuyệt! Lát nữa cho chúng tôi hóa đơn nhé."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Người vợ uống gì?",
+    "options": [
+     "trà đá",
+     "cà phê sữa",
+     "nước cam"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Họ gọi mấy bát phở?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Phở có cay không?",
+    "options": [
+     "Có",
+     "Không, ớt để trên bàn"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thực đơn quán ăn",
+  "text": "Hoa's Kitchen – Menu. Pho with beef: 60,000 VND. Chicken noodle soup: 55,000 VND. Fried rice with vegetables: 45,000 VND. Grilled fish with rice: 80,000 VND (a little spicy). Drinks: water 10,000 VND, iced tea 5,000 VND, coffee with milk 25,000 VND, orange juice 30,000 VND.",
+  "vi": "Bếp nhà Hoa – Thực đơn. Phở bò: 60.000đ. Phở gà: 55.000đ. Cơm rang rau: 45.000đ. Cá nướng ăn cơm: 80.000đ (hơi cay). Đồ uống: nước 10.000đ, trà đá 5.000đ, cà phê sữa 25.000đ, nước cam 30.000đ.",
+  "questions": [
+   {
+    "q_vi": "Món nào hơi cay?",
+    "options": [
+     "phở bò",
+     "cá nướng",
+     "cơm rang"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Đồ uống nào rẻ nhất?",
+    "options": [
+     "trà đá",
+     "nước",
+     "cà phê sữa"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Cơm rang rau giá bao nhiêu?",
+    "options": [
+     "45.000đ",
+     "55.000đ",
+     "60.000đ"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I'd like a coffee, please.",
+    "vi": "Cho tôi một ly cà phê."
+   },
+   {
+    "text": "Would you like some water?",
+    "vi": "Ông/bà dùng chút nước không?"
+   },
+   {
+    "text": "Is it spicy?",
+    "vi": "Món này có cay không?"
+   },
+   {
+    "text": "Not too spicy, please.",
+    "vi": "Đừng cay quá nhé."
+   },
+   {
+    "text": "Can we have the bill, please?",
+    "vi": "Cho chúng tôi hóa đơn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I'd like a coffee, please.",
+    "vi": "Cho tôi một ly cà phê."
+   },
+   {
+    "answer": "Would you like some tea?",
+    "vi": "Ông/bà dùng chút trà không?"
+   },
+   {
+    "answer": "Can I see the menu, please?",
+    "vi": "Cho tôi xem thực đơn."
+   },
+   {
+    "answer": "This soup is delicious!",
+    "vi": "Món súp này ngon quá!"
+   },
+   {
+    "answer": "Can we have the bill, please?",
+    "vi": "Cho chúng tôi hóa đơn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I'd ___ a juice, please.",
+    "vi": "Cho tôi một ly nước ép.",
+    "options": [
+     "like",
+     "want",
+     "liked"
+    ],
+    "answer": "like",
+    "hint_vi": "I'd like"
+   },
+   {
+    "text": "I'd like ___ order now.",
+    "vi": "Tôi muốn gọi món bây giờ.",
+    "options": [
+     "to",
+     "for",
+     "–"
+    ],
+    "answer": "to",
+    "hint_vi": "would like + to + động từ"
+   },
+   {
+    "text": "Would you like some water? — Yes, ___.",
+    "vi": "Ông dùng nước không? — Vâng.",
+    "options": [
+     "please",
+     "I like",
+     "I would"
+    ],
+    "answer": "please",
+    "hint_vi": "nhận lời mời: Yes, please"
+   },
+   {
+    "text": "Two ___ of rice, please.",
+    "vi": "Cho hai bát cơm.",
+    "options": [
+     "bowls",
+     "rices"
+    ],
+    "answer": "bowls",
+    "hint_vi": "rice không đếm được → bowls of rice"
+   },
+   {
+    "text": "I'm ___. Can I have some water?",
+    "vi": "Tôi khát. Cho tôi ít nước.",
+    "options": [
+     "thirsty",
+     "hungry"
+    ],
+    "answer": "thirsty",
+    "hint_vi": "khát = thirsty"
+   },
+   {
+    "text": "Can we have the ___, please?",
+    "vi": "Cho chúng tôi hóa đơn.",
+    "options": [
+     "bill",
+     "menu"
+    ],
+    "answer": "bill",
+    "hint_vi": "hóa đơn = bill"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I'd like a coffee, please.",
+    "vi": "Cho tôi một ly cà phê."
+   },
+   {
+    "text": "Is it spicy?",
+    "vi": "Món này có cay không?"
+   },
+   {
+    "text": "Can we have the bill, please?",
+    "vi": "Cho chúng tôi hóa đơn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách gọi món",
+   "scene_vi": "Mày ngồi ăn trưa cùng đoàn khách và giúp họ gọi món.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "What do you recommend?",
+     "vi": "Cô gợi ý món gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Would you like to try bun cha? It's delicious.",
+       "ok": true,
+       "why_vi": "Mời lịch sự bằng Would you like to…"
+      },
+      {
+       "text": "Would you like try bun cha?",
+       "ok": false,
+       "why_vi": "Thiếu to: Would you like to try…"
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Is it spicy? I don't eat spicy food.",
+     "vi": "Có cay không? Tôi không ăn cay."
+    },
+    {
+     "choose": [
+      {
+       "text": "No, it isn't. But I can ask for no chili.",
+       "ok": true,
+       "why_vi": "Trả lời rõ và đề nghị giúp."
+      },
+      {
+       "text": "No, it doesn't.",
+       "ok": false,
+       "why_vi": "Câu hỏi Is it…? → trả lời No, it isn't."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Perfect. And to drink?",
+     "vi": "Tuyệt. Còn đồ uống?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Would you like some iced tea?",
+       "ok": true,
+       "why_vi": "Mời lịch sự."
+      },
+      {
+       "text": "You want drink tea?",
+       "ok": false,
+       "why_vi": "Trống không và sai ngữ pháp. Dùng Would you like…?"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I'd",
+     "like",
+     "eat",
+     "pho."
+    ],
+    "wrong": 2,
+    "fix": "to eat",
+    "why_vi": "would like + to + động từ."
+   },
+   {
+    "words": [
+     "Two",
+     "rices,",
+     "please."
+    ],
+    "wrong": 1,
+    "fix": "bowls of rice,",
+    "why_vi": "rice không đếm được."
+   },
+   {
+    "words": [
+     "I",
+     "hungry."
+    ],
+    "wrong": 0,
+    "fix": "I'm",
+    "why_vi": "Đói: I'm hungry."
+   },
+   {
+    "words": [
+     "Can",
+     "we",
+     "have",
+     "the",
+     "menu",
+     "to",
+     "pay?"
+    ],
+    "wrong": 4,
+    "fix": "bill",
+    "why_vi": "Thanh toán → the bill."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "orange juice",
+    "answer": "an",
+    "why_vi": "orange bắt đầu bằng /ɔ/"
+   },
+   {
+    "word": "iced tea",
+    "answer": "an",
+    "why_vi": "iced bắt đầu bằng /aɪ/"
+   },
+   {
+    "word": "egg",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "apple",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "coffee",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "menu",
+    "answer": "a",
+    "why_vi": "/m/ là phụ âm"
+   },
+   {
+    "word": "bowl of rice",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "hot dog",
+    "answer": "a",
+    "why_vi": "h đọc rõ /h/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Gọi món lịch sự:",
+    "options": [
+     "I want coffee.",
+     "I'd like a coffee, please.",
+     "Give coffee."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I'd like ___ the menu.",
+    "options": [
+     "see",
+     "to see",
+     "seeing"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Would you like some tea? — ___",
+    "options": [
+     "Yes, please.",
+     "Yes, I like.",
+     "Yes, I'd."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Cách nói đúng:",
+    "options": [
+     "two rices",
+     "two bowls of rice",
+     "two rice"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Tôi khát\":",
+    "options": [
+     "I thirsty.",
+     "I'm thirsty.",
+     "I have thirsty."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"spicy\" nghĩa là gì?",
+    "options": [
+     "cay",
+     "mặn",
+     "ngọt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"the bill\" (ở nhà hàng) là gì?",
+    "options": [
+     "hóa đơn",
+     "thực đơn",
+     "tiền boa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"thịt bò\"",
+    "answer": [
+     "beef"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"ngon\"",
+    "answer": [
+     "delicious"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Two bowls of pho, please. One with beef and one with chicken.",
+    "q_vi": "Gọi những món gì?",
+    "options": [
+     "phở bò và phở gà",
+     "hai phở bò",
+     "cơm gà"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Can we have the bill, please?",
+    "q_vi": "Khách muốn gì?",
+    "options": [
+     "hóa đơn",
+     "thực đơn",
+     "thêm nước"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Grilled fish with rice: 80,000 VND (a little spicy).",
+    "q_vi": "Món cá nướng thế nào?",
+    "options": [
+     "hơi cay",
+     "rất ngọt",
+     "không cay"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

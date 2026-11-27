@@ -51,7 +51,8 @@ def build_vocab(course, uid, items, old):
                     v['irregular'] = True
                 if s.get('nopl'):
                     v['no_plural'] = True
-                    v.pop('plural'); v.pop('plural_sound')
+                    for k in ('plural', 'plural_sound', 'article'):
+                        v.pop(k, None)
         elif 'verb' in s:
             v.update(lemma=s['verb'], pos='verb')
             if course == 'de':
@@ -110,6 +111,9 @@ def main():
         cpath = os.path.join(ROOT, 'courses', course, 'course.json')
         cj = json.load(open(cpath, encoding='utf-8'))
         for lv in cj['levels']:
+            lt = os.path.join(ROOT, 'courses', course, lv['id'].lower(), 'level-test.json')
+            if os.path.exists(lt):
+                lv['levelTest'] = f"{lv['id'].lower()}/level-test.json"
             for u in lv['units']:
                 f = os.path.join(ROOT, 'courses', course, lv['id'].lower(), f"u{u['order']:02d}.json")
                 if os.path.exists(f):

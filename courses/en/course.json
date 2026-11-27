@@ -11,28 +11,32 @@
      "order": 0,
      "title": "Sounds of English",
      "title_vi": "Âm tiếng Anh",
-     "grammar_vi": "Âm cuối, /θ/ /ð/, IPA"
+     "grammar_vi": "Âm cuối, /θ/ /ð/, IPA",
+     "file": "a1/u00.json"
     },
     {
      "id": "en-a1-u01",
      "order": 1,
      "title": "Hello",
      "title_vi": "Chào hỏi",
-     "grammar_vi": "to be; đại từ"
+     "grammar_vi": "to be; đại từ",
+     "file": "a1/u01.json"
     },
     {
      "id": "en-a1-u02",
      "order": 2,
      "title": "Personal info",
      "title_vi": "Thông tin cá nhân",
-     "grammar_vi": "my/your/his/her; câu hỏi Wh-"
+     "grammar_vi": "my/your/his/her; câu hỏi Wh-",
+     "file": "a1/u02.json"
     },
     {
      "id": "en-a1-u03",
      "order": 3,
      "title": "Family",
      "title_vi": "Gia đình",
-     "grammar_vi": "'s; have got / have"
+     "grammar_vi": "'s; have got / have",
+     "file": "a1/u03.json"
     },
     {
      "id": "en-a1-u04",
@@ -47,58 +51,67 @@
      "order": 5,
      "title": "Home & town",
      "title_vi": "Nhà và phố",
-     "grammar_vi": "there is/are; giới từ nơi chốn"
+     "grammar_vi": "there is/are; giới từ nơi chốn",
+     "file": "a1/u05.json"
     },
     {
      "id": "en-a1-u06",
      "order": 6,
      "title": "Daily routine",
      "title_vi": "Một ngày",
-     "grammar_vi": "Present simple"
+     "grammar_vi": "Present simple",
+     "file": "a1/u06.json"
     },
     {
      "id": "en-a1-u07",
      "order": 7,
      "title": "His/her day",
      "title_vi": "Ngày của anh ấy/cô ấy",
-     "grammar_vi": "-s ngôi thứ ba; do/does"
+     "grammar_vi": "-s ngôi thứ ba; do/does",
+     "file": "a1/u07.json"
     },
     {
      "id": "en-a1-u08",
      "order": 8,
      "title": "Food & drink",
      "title_vi": "Ăn uống",
-     "grammar_vi": "would like"
+     "grammar_vi": "would like",
+     "file": "a1/u08.json"
     },
     {
      "id": "en-a1-u09",
      "order": 9,
      "title": "Dates",
      "title_vi": "Ngày tháng",
-     "grammar_vi": "in/on/at"
+     "grammar_vi": "in/on/at",
+     "file": "a1/u09.json"
     },
     {
      "id": "en-a1-u10",
      "order": 10,
      "title": "Abilities",
      "title_vi": "Khả năng",
-     "grammar_vi": "can/can't"
+     "grammar_vi": "can/can't",
+     "file": "a1/u10.json"
     },
     {
      "id": "en-a1-u11",
      "order": 11,
      "title": "Right now",
      "title_vi": "Ngay lúc này",
-     "grammar_vi": "Present continuous"
+     "grammar_vi": "Present continuous",
+     "file": "a1/u11.json"
     },
     {
      "id": "en-a1-u12",
      "order": 12,
      "title": "Getting around",
      "title_vi": "Đi lại",
-     "grammar_vi": "Câu mệnh lệnh; was/were"
+     "grammar_vi": "Câu mệnh lệnh; was/were",
+     "file": "a1/u12.json"
     }
-   ]
+   ],
+   "levelTest": "a1/level-test.json"
   },
   {
    "id": "A2",

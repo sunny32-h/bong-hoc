@@ -42,6 +42,20 @@ export const de = {
   specialKeys: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
   gradeOne,
   extraGames: ['derdiedas'],
+  // Gợi ý quy tắc giống cho game Der-Die-Das (khóa "rule" trong từ vựng). Quy tắc nào có ngoại lệ thì ghi rõ.
+  genderRules: {
+    ung: 'Tận cùng -ung → luôn là die.',
+    e: 'Tận cùng -e → thường là die. Cẩn thận ngoại lệ: der Name, der Käse, das Auge.',
+    e_ex: 'Tận cùng -e nhưng KHÔNG phải die: đây là ngoại lệ, phải học thuộc.',
+    compound: 'Từ ghép → giống theo từ cuối cùng.',
+    in: 'Đuôi -in chỉ người nữ → luôn là die.',
+    chen: 'Đuôi -chen (nhỏ, xinh) → luôn là das.',
+    heit: 'Đuôi -heit, -keit → luôn là die.',
+    ment: 'Đuôi -ment → thường là das.',
+    tag: 'Ngày trong tuần, tháng, mùa, buổi trong ngày → der (ngoại lệ: die Nacht).',
+    um: 'Đuôi -um (gốc La-tinh) → thường là das.',
+    none: 'Không có quy tắc chắc chắn, phải học thuộc.',
+  },
   // Câu mascot nói: [câu tiếng Đức, nghĩa tiếng Việt]
   cheers: [
     ['Super gemacht!', 'Làm tốt lắm!'],

@@ -1,0 +1,62 @@
+{
+ "id": "en-a1-level",
+ "course": "en",
+ "level": "A1",
+ "title_vi": "Thi thử cuối cấp A1",
+ "note_vi": "Cambridge không có kỳ thi riêng cho người lớn ở cấp A1, nên bài thi thử này do app tự thiết kế theo mô tả CEFR A1, gồm 4 kỹ năng. Nghe và Đọc chấm tự động; Viết và Nói tự chấm theo checklist. Từ cấp A2, bài thi cuối cấp sẽ mô phỏng cấu trúc Cambridge A2 Key.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "listening", "title": "Listening (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe từng đoạn ngắn (nghe lại tối đa 2 lần) rồi chọn đáp án.",
+   "items": [
+    {"audio": "The bus to the airport leaves at a quarter past nine.", "q_vi": "Xe buýt ra sân bay chạy lúc mấy giờ?", "options": ["9:15", "9:45", "8:15"], "answer": 0},
+    {"audio": "Hi, it's Mike. I'm at the hotel now. My room number is thirty-four.", "q_vi": "Phòng số mấy?", "options": ["14", "34", "43"], "answer": 1},
+    {"audio": "A: Can I help you? B: Yes, I'd like two tickets for the water puppet show, please.", "q_vi": "Khách muốn gì?", "options": ["hai vé xem múa rối nước", "hai vé tàu", "hai phòng"], "answer": 0},
+    {"audio": "Go straight on, then turn left at the traffic light. The museum is on the right.", "q_vi": "Bảo tàng ở đâu?", "options": ["rẽ trái ở đèn, bảo tàng bên phải", "rẽ phải ở đèn, bảo tàng bên trái"], "answer": 0},
+    {"audio": "My sister can't swim, but she can ride a motorbike very well.", "q_vi": "Chị/em gái không làm được gì?", "options": ["bơi", "đi xe máy"], "answer": 0},
+    {"audio": "It's raining now, so we're visiting the museum this afternoon.", "q_vi": "Chiều nay họ làm gì?", "options": ["tham quan bảo tàng", "đi biển", "đi bộ trong công viên"], "answer": 0}
+   ]
+  },
+  {
+   "id": "reading", "title": "Reading (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc tin nhắn, biển báo, quảng cáo ngắn rồi chọn đáp án.",
+   "items": [
+    {"passage": "Hi Lan, I can't come to dinner tonight. I'm at work until nine. Can we meet on Friday? Anna", "q_vi": "Vì sao Anna không đến được?", "options": ["Anna làm việc đến 9 giờ", "Anna bị ốm", "Anna đi du lịch"], "answer": 0},
+    {"passage": "Hi Lan, I can't come to dinner tonight. I'm at work until nine. Can we meet on Friday? Anna", "q_vi": "Anna muốn gặp khi nào?", "options": ["tối nay", "thứ sáu", "chủ nhật"], "answer": 1},
+    {"passage": "HOAN KIEM BIKE RENTAL. Bikes: 50,000 VND a day. Open every day 7 a.m. – 7 p.m. Please bring your passport.", "q_vi": "Thuê xe phải mang theo gì?", "options": ["hộ chiếu", "ảnh", "bản đồ"], "answer": 0},
+    {"passage": "HOAN KIEM BIKE RENTAL. Bikes: 50,000 VND a day. Open every day 7 a.m. – 7 p.m. Please bring your passport.", "q_vi": "Cửa hàng mở cửa lúc mấy giờ?", "options": ["7 giờ sáng", "9 giờ sáng", "7 giờ tối"], "answer": 0},
+    {"passage": "My name is Tom. I'm a teacher. I live in a small apartment near the river. I get up at six and I go to work by bike.", "q_vi": "Tom đi làm bằng gì?", "options": ["xe đạp", "xe buýt", "ô tô"], "answer": 0},
+    {"passage": "Please do not take photos inside the temple.", "q_vi": "Biển báo nói gì?", "options": ["không chụp ảnh trong đền", "được chụp ảnh miễn phí", "đền đóng cửa"], "answer": 0}
+   ]
+  },
+  {
+   "id": "writing", "title": "Writing (Viết)", "skill": "writing",
+   "intro_vi": "Phần 1: điền phiếu (chấm tự động). Phần 2: viết tin nhắn ngắn rồi tự chấm theo checklist.",
+   "form": {
+    "intro_vi": "Điền phiếu nhận phòng cho vị khách: David Brown, đến từ Australia, số điện thoại 0412 345 678, ở 3 đêm.",
+    "fields": [
+     {"label": "First name", "answer": ["David"]},
+     {"label": "Surname", "answer": ["Brown"]},
+     {"label": "Country", "answer": ["Australia"]},
+     {"label": "Number of nights", "answer": ["3", "three"]}
+    ]
+   },
+   "task": {
+    "prompt_vi": "Viết email ngắn (khoảng 30 từ) cho một người bạn nước ngoài: giới thiệu tên, nghề, nơi sống, và một việc mày thích làm cuối tuần.",
+    "checklist_vi": ["Có lời chào (Hi …,)", "Có tên và nghề (với a/an)", "Có nơi sống", "Có một sở thích cuối tuần", "Có lời kết (Best wishes / See you)", "Động từ ngôi thứ ba có -s nếu có he/she", "Viết hoa tên riêng, quốc tịch"],
+    "sample": "Hi Emma, my name is Lan. I'm a tour guide and I live in Hanoi. At the weekend I like reading and I often go swimming with my friends. Best wishes, Lan"
+   }
+  },
+  {
+   "id": "speaking", "title": "Speaking (Nói)", "skill": "speaking",
+   "intro_vi": "Đọc yêu cầu, thu âm câu trả lời, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Phần 1: Giới thiệu bản thân", "prompt": "Name? From? Job? Family? Hobbies?", "prompt_vi": "Nói 5–7 câu giới thiệu bản thân.", "sample": "My name is Lan. I'm from Hue, but I live in Hanoi. I'm a tour guide. I have two brothers and one sister. I like reading and swimming."},
+    {"title_vi": "Phần 2: Tả một ngày của mày", "prompt": "Your day: get up? work? lunch? evening?", "prompt_vi": "Kể một ngày bình thường, dùng thì hiện tại đơn và giờ giấc.", "sample": "I get up at six. I have breakfast at half past six. I start work at eight. I have lunch at twelve. In the evening I watch TV."},
+    {"title_vi": "Phần 3: Chỉ đường cho khách", "prompt": "A tourist asks: How can I get to the station?", "prompt_vi": "Chỉ đường 3–4 câu bằng câu mệnh lệnh.", "sample": "Go straight on. Turn left at the traffic light. Cross the bridge. The station is on the right."}
+   ],
+   "checklist_vi": ["Nói đủ ý được yêu cầu", "Đọc rõ âm cuối (-s, -ed, t, d, k)", "Dùng đúng am/is/are, do/does", "Phát âm /θ/ /ð/ đúng (think, this)", "Nói trôi chảy, không dừng quá lâu"]
+  }
+ ]
+}

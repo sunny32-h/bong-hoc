@@ -1,0 +1,158 @@
+{
+ "id": "en-a1-u03", "level": "A1", "order": 3,
+ "title": "Family", "title_vi": "Gia đình",
+ "can_do_vi": ["Tôi có thể giới thiệu các thành viên trong gia đình.", "Tôi dùng 's để nói \"của ai\" (Lan's brother).", "Tôi dùng đúng have / has (và biết have got)."],
+ "vocab": [
+  {"noun": "family", "art": "a", "pl": "families", "ps": "z", "vi": "gia đình", "ex": "This is my family.", "exvi": "Đây là gia đình tôi."},
+  {"noun": "mother", "art": "a", "pl": "mothers", "ps": "z", "vi": "mẹ", "ex": "My mother is a doctor.", "exvi": "Mẹ tôi là bác sĩ.", "tip": "Thân mật: mom (Mỹ), mum (Anh)."},
+  {"noun": "father", "art": "a", "pl": "fathers", "ps": "z", "vi": "bố", "ex": "My father is fifty.", "exvi": "Bố tôi năm mươi tuổi.", "tip": "/ð/ ở giữa: fa-ther, lưỡi giữa hai răng. Thân mật: dad."},
+  {"noun": "parent", "art": "a", "pl": "parents", "ps": "s", "vi": "bố hoặc mẹ", "ex": "My parents live in Hue.", "exvi": "Bố mẹ tôi sống ở Huế.", "tip": "parents = bố mẹ (không phải \"họ hàng\")."},
+  {"noun": "brother", "art": "a", "pl": "brothers", "ps": "z", "vi": "anh trai, em trai", "ex": "I have one brother.", "exvi": "Tôi có một anh/em trai.", "tip": "Nói rõ hơn: older brother (anh), younger brother (em)."},
+  {"noun": "sister", "art": "a", "pl": "sisters", "ps": "z", "vi": "chị gái, em gái", "ex": "My sister is a student.", "exvi": "Em gái tôi là sinh viên."},
+  {"noun": "son", "art": "a", "pl": "sons", "ps": "z", "vi": "con trai", "ex": "They have a son.", "exvi": "Họ có một con trai.", "tip": "son đọc giống sun /sʌn/."},
+  {"noun": "daughter", "art": "a", "pl": "daughters", "ps": "z", "vi": "con gái", "ex": "Her daughter is ten.", "exvi": "Con gái cô ấy mười tuổi.", "tip": "gh câm: /ˈdɔtər/."},
+  {"noun": "husband", "art": "a", "pl": "husbands", "ps": "z", "vi": "chồng", "ex": "Her husband is from Australia.", "exvi": "Chồng cô ấy đến từ Úc."},
+  {"noun": "wife", "art": "a", "pl": "wives", "ps": "irregular", "irr": true, "vi": "vợ", "ex": "This is my wife, Mai.", "exvi": "Đây là vợ tôi, Mai.", "tip": "-fe → -ves: wife → wives."},
+  {"noun": "grandmother", "art": "a", "pl": "grandmothers", "ps": "z", "vi": "bà", "ex": "My grandmother is eighty.", "exvi": "Bà tôi tám mươi tuổi.", "tip": "Thân mật: grandma."},
+  {"noun": "grandfather", "art": "a", "pl": "grandfathers", "ps": "z", "vi": "ông", "ex": "My grandfather lives with us.", "exvi": "Ông tôi sống cùng chúng tôi."},
+  {"noun": "aunt", "art": "an", "pl": "aunts", "ps": "s", "vi": "cô, dì, bác gái", "ex": "I have an aunt in Canada.", "exvi": "Tôi có một người dì ở Canada.", "tip": "Tiếng Anh gộp cô, dì, thím, mợ, bác gái thành aunt."},
+  {"noun": "uncle", "art": "an", "pl": "uncles", "ps": "z", "vi": "chú, bác, cậu", "ex": "My uncle is a tour guide.", "exvi": "Chú tôi là hướng dẫn viên du lịch."},
+  {"noun": "cousin", "art": "a", "pl": "cousins", "ps": "z", "vi": "anh chị em họ", "ex": "My cousin is my best friend.", "exvi": "Em họ tôi là bạn thân nhất của tôi.", "tip": "/ˈkʌzən/: ou đọc như \"ă\"."},
+  {"verb": "have", "s3": "has", "past": "had", "irr": true, "vi": "có", "ex": "I have two sisters.", "exvi": "Tôi có hai chị em gái.", "tip": "he/she/it → has."},
+  {"word": "young", "pos": "adj", "vi": "trẻ", "ex": "My mother is young.", "exvi": "Mẹ tôi còn trẻ."},
+  {"word": "old", "pos": "adj", "vi": "già; cũ", "ex": "How old is your brother?", "exvi": "Anh trai bạn bao nhiêu tuổi?", "tip": "How old…? = bao nhiêu tuổi?"}
+ ],
+ "grammar": {
+  "id": "en-g-possessive-s-have",
+  "title_vi": "Sở hữu 's · have / has (have got)",
+  "explain_vi": [
+   "\"Của ai\": tên người + 's + vật: Lan's brother (anh trai của Lan), my mother's car.",
+   "Danh từ số nhiều tận cùng -s thì chỉ thêm dấu ': my parents' house (nhà của bố mẹ tôi).",
+   "have (có): I/you/we/they have, he/she/it has. Phủ định: I don't have, she doesn't have. Câu hỏi: Do you have…? Does she have…?",
+   "Giọng Anh-Anh hay dùng have got / has got với cùng nghĩa: I've got two sisters. Has she got a brother? Giọng Mỹ dùng have nhiều hơn.",
+   "Đừng nhầm 's sở hữu với 's = is: Lan's brother (của Lan) / Lan's tired (Lan is tired)."
+  ],
+  "table": {
+   "head": ["", "khẳng định", "phủ định", "câu hỏi"],
+   "rows": [
+    ["I / you / we / they", "have", "don't have", "Do you have…?"], ["he / she / it", "has", "doesn't have", "Does she have…?"],
+    ["(Anh-Anh)", "I've got / she's got", "haven't got / hasn't got", "Have you got…?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nói \"anh trai của Lan\", tiếng Anh đảo lại: Lan's brother. Tiếng Việt phân biệt rất kỹ chú, bác, cậu, cô, dì; tiếng Anh chỉ có uncle và aunt. Tiếng Anh phải đổi have → has với he/she: \"She have\" là lỗi người Việt rất hay gặp.",
+  "correct": ["Lan's brother is a doctor.", "She has two children.", "Do you have a sister?", "My parents' house is in Hue."],
+  "wrong": [
+   {"text": "She have a brother.", "fix": "She has a brother.", "why_vi": "she → has."},
+   {"text": "the brother of Lan", "fix": "Lan's brother", "why_vi": "Tự nhiên hơn khi dùng 's với người."},
+   {"text": "Does she has a son?", "fix": "Does she have a son?", "why_vi": "Sau does dùng have."},
+   {"text": "I have two wifes.", "fix": "I have two wives.", "why_vi": "wife → wives."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách hỏi hướng dẫn viên về gia đình",
+  "lines": [
+   {"speaker": "Tourist", "text": "Do you have a big family, Lan?", "vi": "Gia đình cô có đông không, Lan?"},
+   {"speaker": "Lan", "text": "Yes! I have two brothers and one sister.", "vi": "Có! Tôi có hai anh em trai và một em gái."},
+   {"speaker": "Tourist", "text": "Wow. Are you the oldest?", "vi": "Ồ. Cô là con cả à?"},
+   {"speaker": "Lan", "text": "No, my brother Nam is the oldest. He has a wife and a daughter.", "vi": "Không, anh Nam là con cả. Anh ấy có vợ và một con gái."},
+   {"speaker": "Tourist", "text": "And your parents?", "vi": "Còn bố mẹ cô?"},
+   {"speaker": "Lan", "text": "They live in Hue with my grandmother. She's eighty-five!", "vi": "Họ sống ở Huế với bà tôi. Bà tám mươi lăm tuổi rồi!"}
+  ],
+  "questions": [
+   {"q_vi": "Lan có mấy anh em trai?", "options": ["1", "2", "3"], "answer": 1},
+   {"q_vi": "Ai là con cả?", "options": ["Lan", "Nam", "em gái"], "answer": 1},
+   {"q_vi": "Nam có con gì?", "options": ["một con gái", "một con trai", "chưa có con"], "answer": 0},
+   {"q_vi": "Bà của Lan bao nhiêu tuổi?", "options": ["58", "85", "80"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết về gia đình",
+  "text": "My name is Tom. I'm from Sydney. I have a small family. My wife's name is Linh. She's Vietnamese. We have one son, Ben. He's six. My parents live in Melbourne. My father's name is David, and my mother's name is Sue. I don't have brothers or sisters, but I have three cousins.",
+  "vi": "Tôi tên Tom. Tôi đến từ Sydney. Gia đình tôi nhỏ. Vợ tôi tên Linh. Cô ấy là người Việt. Chúng tôi có một con trai, Ben. Thằng bé sáu tuổi. Bố mẹ tôi sống ở Melbourne. Bố tôi tên David, mẹ tôi tên Sue. Tôi không có anh chị em ruột, nhưng có ba anh chị em họ.",
+  "questions": [
+   {"q_vi": "Vợ của Tom là người nước nào?", "options": ["Úc", "Việt Nam", "Anh"], "answer": 1},
+   {"q_vi": "Ben là ai?", "options": ["con trai Tom", "bố Tom", "em họ Tom"], "answer": 0},
+   {"q_vi": "Tom có anh chị em ruột không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Tom có mấy anh chị em họ?", "options": ["2", "3", "6"], "answer": 1}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "This is my family.", "vi": "Đây là gia đình tôi."},
+  {"text": "I have two brothers.", "vi": "Tôi có hai anh em trai."},
+  {"text": "My sister's name is Mai.", "vi": "Em gái tôi tên Mai."},
+  {"text": "Do you have any children?", "vi": "Ông/bà có con không?"},
+  {"text": "My parents live in Hue.", "vi": "Bố mẹ tôi sống ở Huế."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "This is my family.", "vi": "Đây là gia đình tôi."},
+   {"answer": "She has two daughters.", "vi": "Cô ấy có hai con gái."},
+   {"answer": "Lan's brother is a doctor.", "vi": "Anh trai của Lan là bác sĩ."},
+   {"answer": "Do you have a sister?", "vi": "Bạn có chị/em gái không?"},
+   {"answer": "My parents live in Hue.", "vi": "Bố mẹ tôi sống ở Huế."}
+  ],
+  "gap": [
+   {"text": "She ___ three children.", "vi": "Cô ấy có ba con.", "options": ["has", "have"], "answer": "has", "hint_vi": "she → has"},
+   {"text": "___ you have a brother?", "vi": "Bạn có anh/em trai không?", "options": ["Do", "Does"], "answer": "Do", "hint_vi": "you → Do"},
+   {"text": "This is ___ car.", "vi": "Đây là xe của bố tôi.", "options": ["my father's", "my father", "of my father"], "answer": "my father's", "hint_vi": "của bố tôi → my father's"},
+   {"text": "He has two ___.", "vi": "Anh ấy có hai vợ (trong truyện cổ).", "answer": "wives", "hint_vi": "wife → wives"},
+   {"text": "My ___ is my mother's sister.", "vi": "Dì tôi là em gái của mẹ tôi.", "options": ["aunt", "uncle", "cousin"], "answer": "aunt", "hint_vi": "dì = aunt"},
+   {"text": "Does he ___ a car?", "vi": "Anh ấy có xe hơi không?", "options": ["have", "has"], "answer": "have", "hint_vi": "sau does → have"}
+  ],
+  "dictation": [
+   {"text": "I have one sister.", "vi": "Tôi có một chị/em gái."},
+   {"text": "My mother is a teacher.", "vi": "Mẹ tôi là giáo viên."},
+   {"text": "She has two sons.", "vi": "Cô ấy có hai con trai."}
+  ],
+  "dialogue": {
+   "title_vi": "Trò chuyện với khách trên xe", "scene_vi": "Một vị khách lớn tuổi người Anh kể về gia đình.",
+   "turns": [
+    {"speaker": "Mrs Brown", "text": "This is a photo of my family.", "vi": "Đây là ảnh gia đình tôi."},
+    {"choose": [
+     {"text": "What a lovely family! Is this your husband?", "ok": true, "why_vi": "Khen và hỏi lịch sự."},
+     {"text": "What a lovely family! Is this you husband?", "ok": false, "why_vi": "của bà = your."}
+    ]},
+    {"speaker": "Mrs Brown", "text": "Yes, that's John. And these are our grandchildren.", "vi": "Đúng, đó là John. Còn đây là các cháu của chúng tôi."},
+    {"choose": [
+     {"text": "How many grandchildren do you have?", "ok": true, "why_vi": "Hỏi số lượng: đúng."},
+     {"text": "How many grandchildren does you have?", "ok": false, "why_vi": "you → do."}
+    ]},
+    {"speaker": "Mrs Brown", "text": "Five! And you? Do you have children?", "vi": "Năm đứa! Còn cô? Cô có con chưa?"},
+    {"choose": [
+     {"text": "Not yet. But my sister has a baby.", "ok": true, "why_vi": "Chưa, nhưng chị tôi có một em bé: dùng has đúng."},
+     {"text": "Not yet. But my sister have a baby.", "ok": false, "why_vi": "my sister (she) → has."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["She", "have", "a", "son."], "wrong": 1, "fix": "has", "why_vi": "she → has."},
+   {"words": ["Does", "he", "has", "a", "car?"], "wrong": 2, "fix": "have", "why_vi": "Sau does → have."},
+   {"words": ["I", "have", "two", "wifes."], "wrong": 3, "fix": "wives.", "why_vi": "wife → wives."},
+   {"words": ["This", "is", "Lan", "brother."], "wrong": 2, "fix": "Lan's", "why_vi": "Của Lan → Lan's."}
+  ],
+  "aanthe": [
+   {"word": "aunt", "answer": "an", "why_vi": "/æ/ là nguyên âm"},
+   {"word": "uncle", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "only child", "answer": "an", "why_vi": "only bắt đầu bằng /oʊ/"},
+   {"word": "older sister", "answer": "an", "why_vi": "older bắt đầu bằng /oʊ/"},
+   {"word": "cousin", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "husband", "answer": "a", "why_vi": "h đọc rõ /h/, là phụ âm"},
+   {"word": "young brother", "answer": "a", "why_vi": "y đọc /j/, là phụ âm"},
+   {"word": "big family", "answer": "a", "why_vi": "/b/ là phụ âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "My brother ___ two children.", "options": ["have", "has", "haves"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Xe của mẹ tôi\":", "options": ["my mother car", "my mother's car", "the car my mother"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "___ your sister have a job?", "options": ["Do", "Does", "Is"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Nhà của bố mẹ tôi\":", "options": ["my parents' house", "my parent's house", "my parents house's"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Số nhiều của \"wife\":", "options": ["wifes", "wives", "wife"], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"cousin\" nghĩa là gì?", "options": ["anh chị em họ", "cháu", "chú"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"parents\" nghĩa là gì?", "options": ["bố mẹ", "họ hàng", "ông bà"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"con gái\"", "answer": ["daughter", "a daughter"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"chồng\"", "answer": ["husband", "a husband"]},
+  {"type": "listen", "skill": "listening", "audio": "I have two brothers and one sister.", "q_vi": "Người nói có mấy anh chị em?", "options": ["2", "3", "4"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "She has a son and a daughter.", "q_vi": "Cô ấy có những con gì?", "options": ["một trai một gái", "hai con gái", "hai con trai"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "My wife's name is Linh. We have one son, Ben.", "q_vi": "Ben là ai?", "options": ["con trai", "anh trai", "bố"], "answer": 0}
+ ]}
+}

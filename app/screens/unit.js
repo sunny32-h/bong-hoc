@@ -71,13 +71,17 @@ export async function unitScreen(view, { args, onCleanup }) {
       const card = h('div', { class: 'card' }, h('p', { class: 'muted small' }, course === 'de' ? 'Bấm loa để nghe. Danh từ tiếng Đức luôn học kèm der/die/das và số nhiều.' : 'Bấm loa để nghe. Chú ý a/an, đuôi số nhiều và đọc rõ âm cuối.'));
       for (const v of unit.vocab) {
         const meta = [];
-        if (course === 'de' && v.pos === 'noun') meta.push(`số nhiều: ${v.plural}`);
-        if (course === 'en') {
-          meta.push(v.pos === 'noun' ? 'danh từ' : v.pos);
+        const POS_VI = { noun: 'danh từ', verb: 'động từ', adj: 'tính từ', adv: 'trạng từ', prep: 'giới từ', num: 'số', det: 'từ hạn định',
+          conj: 'liên từ', interj: 'thán từ', modal: 'động từ khuyết thiếu', particle: 'tiểu từ', phrase: 'cụm từ', pron: 'đại từ' };
+        if (!(course === 'de' && v.pos === 'noun')) meta.push(POS_VI[v.pos] || v.pos);
+        if (course === 'de' && v.pos === 'noun') meta.push(v.no_plural ? 'không có số nhiều' : `số nhiều: ${v.plural}`);
+        if (course === 'de' && v.pos === 'verb') meta.push(`er/sie ${v.praesens_3sg}`, `Perfekt: ${v.perfekt}`, ...(v.separable ? ['động từ tách'] : []));
+        if (course === 'en' && v.pos === 'noun') {
           if (v.plural) meta.push(`số nhiều: ${v.plural}${v.irregular ? ' (bất quy tắc)' : ''}`);
-          meta.push(`${v.article} ${v.lemma}`);
+          if (v.no_plural) meta.push('không đếm được');
+          if (v.article) meta.push(`${v.article} ${v.lemma}`);
         }
-        if (course === 'de' && v.pos === 'adj') meta.push('tính từ');
+        if (course === 'en' && v.pos === 'verb') meta.push(`he/she ${v.s3}`, `quá khứ: ${v.past}${v.irregular ? ' (bất quy tắc)' : ''}`);
         add(card, h('div', { class: 'vocab-item' },
           speakButtons(L.speakText(v), course, { compact: true }),
           h('div', { style: { flex: 1 } },

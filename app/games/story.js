@@ -77,6 +77,15 @@ export function fix(ctx) {
       }
       for (const b of words.children) b.disabled = true;
       btn.classList.add('picked');
+      // fix = "–": từ này thừa, chỉ cần tìm ra là đúng
+      if (it.fix === '–') {
+        if (first) ctx.report(true, { prompt: it.words.join(' '), skill: 'grammar' });
+        const fixed = it.words.filter((_, j) => j !== it.wrong).join(' ');
+        fill(fb, feedback('right', h('span', {}, 'Đúng! Từ này thừa, bỏ đi. ', it.why_vi.replace(/\s*\(gõ –[^)]*\)/, ''), h('br'), h('b', { lang: course }, fixed))),
+          next('Tiếp', () => { i++; show(); }));
+        say(fixed, course);
+        return;
+      }
       const check = () => {
         const r = grade(getLang(course), t.input.value, it.fix, { ignorePunctuation: true });
         const ok = r.score >= 1;

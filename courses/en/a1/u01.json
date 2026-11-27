@@ -1,0 +1,963 @@
+{
+ "id": "en-a1-u01",
+ "course": "en",
+ "level": "A1",
+ "order": 1,
+ "title": "Hello",
+ "title_vi": "Chào hỏi",
+ "can_do_vi": [
+  "Tôi có thể chào hỏi, giới thiệu tên và quê quán.",
+  "Tôi dùng đúng am, is, are và dạng rút gọn (I'm, you're…).",
+  "Tôi hỏi được: Where are you from? How are you?"
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u01-v01",
+   "lemma": "hello",
+   "pos": "interj",
+   "meaning_vi": "xin chào",
+   "examples": [
+    {
+     "en": "Hello, I'm Lan.",
+     "vi": "Xin chào, tôi là Lan."
+    }
+   ],
+   "tip_vi": "Thân mật hơn: hi.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/hɛˈloʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v02",
+   "lemma": "goodbye",
+   "pos": "interj",
+   "meaning_vi": "tạm biệt",
+   "examples": [
+    {
+     "en": "Goodbye, see you tomorrow.",
+     "vi": "Tạm biệt, mai gặp lại."
+    }
+   ],
+   "tip_vi": "Thân mật: bye, see you.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɡʊdˈbaɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v03",
+   "lemma": "name",
+   "pos": "noun",
+   "article": "a",
+   "plural": "names",
+   "plural_sound": "z",
+   "meaning_vi": "tên",
+   "collocations": [
+    "first name",
+    "last name"
+   ],
+   "examples": [
+    {
+     "en": "My name is Lan.",
+     "vi": "Tên tôi là Lan."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/neɪm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v04",
+   "lemma": "friend",
+   "pos": "noun",
+   "article": "a",
+   "plural": "friends",
+   "plural_sound": "z",
+   "meaning_vi": "bạn bè",
+   "collocations": [
+    "best friend"
+   ],
+   "examples": [
+    {
+     "en": "Tom is my friend.",
+     "vi": "Tom là bạn tôi."
+    }
+   ],
+   "tip_vi": "friends: đọc rõ /dz/ cuối.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/frɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v05",
+   "lemma": "teacher",
+   "pos": "noun",
+   "article": "a",
+   "plural": "teachers",
+   "plural_sound": "z",
+   "meaning_vi": "giáo viên",
+   "examples": [
+    {
+     "en": "She is a teacher.",
+     "vi": "Cô ấy là giáo viên."
+    }
+   ],
+   "tip_vi": "Nói nghề phải có a/an: She is a teacher (khác tiếng Việt).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtitʃɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v06",
+   "lemma": "student",
+   "pos": "noun",
+   "article": "a",
+   "plural": "students",
+   "plural_sound": "s",
+   "meaning_vi": "học sinh, sinh viên",
+   "examples": [
+    {
+     "en": "I'm a student.",
+     "vi": "Tôi là sinh viên."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈstudn̩t/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v07",
+   "lemma": "country",
+   "pos": "noun",
+   "article": "a",
+   "plural": "countries",
+   "plural_sound": "z",
+   "meaning_vi": "đất nước",
+   "examples": [
+    {
+     "en": "Vietnam is a beautiful country.",
+     "vi": "Việt Nam là một đất nước đẹp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkʌntri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v08",
+   "lemma": "English",
+   "pos": "adj",
+   "meaning_vi": "thuộc nước Anh; tiếng Anh",
+   "examples": [
+    {
+     "en": "Do you speak English?",
+     "vi": "Bạn có nói tiếng Anh không?"
+    }
+   ],
+   "tip_vi": "Quốc tịch, ngôn ngữ luôn viết hoa: English, Vietnamese.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɪŋ(ɡ)lɪʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v09",
+   "lemma": "French",
+   "pos": "adj",
+   "meaning_vi": "người/thuộc Pháp; tiếng Pháp",
+   "examples": [
+    {
+     "en": "Many French tourists visit Hoi An.",
+     "vi": "Nhiều khách du lịch Pháp đến Hội An."
+    }
+   ],
+   "tip_vi": "Khách Pháp rất đông ở Việt Nam. Người Việt Nam = Vietnamese (cũng viết hoa).",
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "ipa": {
+    "us": "/frɛntʃ/"
+   }
+  },
+  {
+   "id": "en-a1-u01-v10",
+   "lemma": "American",
+   "pos": "adj",
+   "meaning_vi": "người/thuộc Mỹ",
+   "examples": [
+    {
+     "en": "He is American.",
+     "vi": "Anh ấy là người Mỹ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈmɛrɪkən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v11",
+   "lemma": "German",
+   "pos": "adj",
+   "meaning_vi": "người/thuộc Đức; tiếng Đức",
+   "examples": [
+    {
+     "en": "Anna is German.",
+     "vi": "Anna là người Đức."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdʒɝmən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v12",
+   "lemma": "nice",
+   "pos": "adj",
+   "meaning_vi": "dễ chịu, tốt, đẹp",
+   "examples": [
+    {
+     "en": "Nice to meet you.",
+     "vi": "Rất vui được gặp bạn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/naɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v13",
+   "lemma": "meet",
+   "pos": "verb",
+   "s3": "meets",
+   "past": "met",
+   "irregular": true,
+   "meaning_vi": "gặp",
+   "examples": [
+    {
+     "en": "Nice to meet you.",
+     "vi": "Rất vui được gặp bạn."
+    }
+   ],
+   "tip_vi": "Đáp lại: Nice to meet you too.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mit/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v14",
+   "lemma": "from",
+   "pos": "prep",
+   "meaning_vi": "từ",
+   "examples": [
+    {
+     "en": "I'm from Hanoi.",
+     "vi": "Tôi đến từ Hà Nội."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfrʌm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v15",
+   "lemma": "where",
+   "pos": "adv",
+   "meaning_vi": "ở đâu",
+   "examples": [
+    {
+     "en": "Where are you from?",
+     "vi": "Bạn đến từ đâu?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɜː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u01-v16",
+   "lemma": "how",
+   "pos": "adv",
+   "meaning_vi": "thế nào",
+   "examples": [
+    {
+     "en": "How are you?",
+     "vi": "Bạn khỏe không?"
+    }
+   ],
+   "tip_vi": "Trả lời: I'm fine, thanks. And you?",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/haʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-to-be",
+  "title_vi": "Động từ to be: am, is, are",
+  "explain_vi": [
+   "to be (là, thì, ở) đổi theo chủ ngữ: I am, you are, he/she/it is, we are, they are.",
+   "Khi nói thường rút gọn: I'm, you're, he's, she's, it's, we're, they're.",
+   "Phủ định thêm not: I'm not, he isn't (is not), they aren't (are not).",
+   "Câu hỏi đảo be lên trước: Are you a student? — Yes, I am. / No, I'm not. Is she German? — Yes, she is.",
+   "Câu hỏi có từ để hỏi: Where are you from? How are you? What's your name?",
+   "Nói nghề có a/an: I'm a student. She's an English teacher."
+  ],
+  "table": {
+   "head": [
+    "",
+    "khẳng định",
+    "phủ định",
+    "câu hỏi"
+   ],
+   "rows": [
+    [
+     "I",
+     "I'm (I am)",
+     "I'm not",
+     "Am I…?"
+    ],
+    [
+     "you / we / they",
+     "you're / we're / they're",
+     "aren't",
+     "Are you…?"
+    ],
+    [
+     "he / she / it",
+     "he's / she's / it's",
+     "isn't",
+     "Is she…?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hay bỏ \"là\" với tính từ: \"Tôi mệt\", \"Cô ấy đẹp\". Tiếng Anh không được bỏ: I'm tired, She is beautiful. Người Việt cũng hay quên a/an khi nói nghề: \"I am student\" là sai, phải là I am a student.",
+  "correct": [
+   "I'm a student.",
+   "She is from Germany.",
+   "Are you Vietnamese?",
+   "We aren't teachers."
+  ],
+  "wrong": [
+   {
+    "text": "I student.",
+    "fix": "I'm a student.",
+    "why_vi": "Không được bỏ am, và cần a."
+   },
+   {
+    "text": "She are German.",
+    "fix": "She is German.",
+    "why_vi": "she → is."
+   },
+   {
+    "text": "Where you are from?",
+    "fix": "Where are you from?",
+    "why_vi": "Câu hỏi: đảo are lên trước you."
+   },
+   {
+    "text": "I am teacher.",
+    "fix": "I am a teacher.",
+    "why_vi": "Nói nghề cần a/an."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Làm quen trên tour",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Hello everyone! My name is Lan. I'm your tour guide today.",
+    "vi": "Chào mọi người! Tôi tên Lan. Hôm nay tôi là hướng dẫn viên của các bạn."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Hi Lan! I'm Mike. Nice to meet you.",
+    "vi": "Chào Lan! Tôi là Mike. Rất vui được gặp cô."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Nice to meet you too, Mike. Where are you from?",
+    "vi": "Tôi cũng rất vui được gặp anh, Mike. Anh đến từ đâu?"
+   },
+   {
+    "speaker": "Tourist",
+    "text": "I'm from Chicago. I'm American. And this is my friend Anna. She's German.",
+    "vi": "Tôi đến từ Chicago. Tôi là người Mỹ. Còn đây là bạn tôi, Anna. Cô ấy là người Đức."
+   },
+   {
+    "speaker": "Anna",
+    "text": "Hello! Are you from Hanoi?",
+    "vi": "Xin chào! Cô là người Hà Nội à?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "No, I'm not. I'm from Hue, but I live in Hanoi.",
+    "vi": "Không. Tôi đến từ Huế, nhưng tôi sống ở Hà Nội."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Mike đến từ đâu?",
+    "options": [
+     "Chicago",
+     "Berlin",
+     "Hanoi"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Anna là người nước nào?",
+    "options": [
+     "Mỹ",
+     "Đức",
+     "Anh"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Lan quê ở đâu?",
+    "options": [
+     "Hà Nội",
+     "Huế",
+     "Đà Nẵng"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hồ sơ trên ứng dụng tìm bạn trao đổi ngôn ngữ",
+  "text": "Hi! My name is Emma. I'm twenty-two and I'm a student. I'm from Toronto, Canada. I'm not American! My teacher is Vietnamese, and she is very nice. I'm here to find a friend in Vietnam.",
+  "vi": "Chào! Mình tên Emma. Mình 22 tuổi và là sinh viên. Mình đến từ Toronto, Canada. Mình không phải người Mỹ! Cô giáo mình là người Việt, cô rất dễ mến. Mình ở đây để tìm một người bạn ở Việt Nam.",
+  "questions": [
+   {
+    "q_vi": "Emma làm gì?",
+    "options": [
+     "sinh viên",
+     "giáo viên",
+     "hướng dẫn viên"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Emma đến từ nước nào?",
+    "options": [
+     "Mỹ",
+     "Canada",
+     "Việt Nam"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Cô giáo của Emma là người nước nào?",
+    "options": [
+     "Canada",
+     "Việt Nam",
+     "Đức"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Hello, my name is Lan.",
+    "vi": "Xin chào, tôi tên Lan."
+   },
+   {
+    "text": "I'm from Vietnam.",
+    "vi": "Tôi đến từ Việt Nam."
+   },
+   {
+    "text": "Nice to meet you.",
+    "vi": "Rất vui được gặp bạn."
+   },
+   {
+    "text": "Where are you from?",
+    "vi": "Bạn đến từ đâu?"
+   },
+   {
+    "text": "I'm your tour guide today.",
+    "vi": "Hôm nay tôi là hướng dẫn viên của các bạn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "My name is Lan.",
+    "vi": "Tôi tên Lan."
+   },
+   {
+    "answer": "Where are you from?",
+    "vi": "Bạn đến từ đâu?"
+   },
+   {
+    "answer": "I'm a student.",
+    "vi": "Tôi là sinh viên."
+   },
+   {
+    "answer": "She is German.",
+    "vi": "Cô ấy là người Đức."
+   },
+   {
+    "answer": "Nice to meet you.",
+    "vi": "Rất vui được gặp bạn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ from Vietnam.",
+    "vi": "Tôi đến từ Việt Nam.",
+    "options": [
+     "am",
+     "is",
+     "are"
+    ],
+    "answer": "am",
+    "hint_vi": "I → am"
+   },
+   {
+    "text": "She ___ a teacher.",
+    "vi": "Cô ấy là giáo viên.",
+    "options": [
+     "is",
+     "am",
+     "are"
+    ],
+    "answer": "is",
+    "hint_vi": "she → is"
+   },
+   {
+    "text": "We ___ students.",
+    "vi": "Chúng tôi là sinh viên.",
+    "options": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": "are",
+    "hint_vi": "we → are"
+   },
+   {
+    "text": "___ you American?",
+    "vi": "Bạn là người Mỹ à?",
+    "options": [
+     "Are",
+     "Is",
+     "Am"
+    ],
+    "answer": "Are",
+    "hint_vi": "câu hỏi: Are you…?"
+   },
+   {
+    "text": "He is ___ English teacher.",
+    "vi": "Anh ấy là giáo viên tiếng Anh.",
+    "options": [
+     "an",
+     "a"
+    ],
+    "answer": "an",
+    "hint_vi": "English bắt đầu bằng nguyên âm → an"
+   },
+   {
+    "text": "___ are you from?",
+    "vi": "Bạn đến từ đâu?",
+    "options": [
+     "Where",
+     "How"
+    ],
+    "answer": "Where",
+    "hint_vi": "ở đâu = where"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "My name is Mike.",
+    "vi": "Tôi tên Mike."
+   },
+   {
+    "text": "I'm from Hanoi.",
+    "vi": "Tôi đến từ Hà Nội."
+   },
+   {
+    "text": "Nice to meet you.",
+    "vi": "Rất vui được gặp bạn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Đón khách ở sân bay",
+   "scene_vi": "Mày đón một vị khách ở sân bay Nội Bài.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "Hi! Are you from Lotus Travel?",
+     "vi": "Chào! Cô là người của Lotus Travel à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, I am. I'm Lan, your guide.",
+       "ok": true,
+       "why_vi": "Trả lời ngắn Yes, I am rồi giới thiệu."
+      },
+      {
+       "text": "Yes, I'm. I'm Lan.",
+       "ok": false,
+       "why_vi": "Câu trả lời ngắn không rút gọn: Yes, I am."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Great! I'm David. Nice to meet you.",
+     "vi": "Tuyệt! Tôi là David. Rất vui được gặp cô."
+    },
+    {
+     "choose": [
+      {
+       "text": "Nice to meet you too, David.",
+       "ok": true,
+       "why_vi": "Đáp lại đúng kiểu."
+      },
+      {
+       "text": "Me too nice.",
+       "ok": false,
+       "why_vi": "Sai ngữ pháp. Nói: Nice to meet you too."
+      }
+     ]
+    },
+    {
+     "speaker": "David",
+     "text": "How are you today?",
+     "vi": "Hôm nay cô khỏe không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm fine, thank you. And you?",
+       "ok": true,
+       "why_vi": "Trả lời và hỏi lại."
+      },
+      {
+       "text": "I fine, thank you.",
+       "ok": false,
+       "why_vi": "Không được bỏ am: I'm fine."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "She",
+     "are",
+     "German."
+    ],
+    "wrong": 1,
+    "fix": "is",
+    "why_vi": "she → is."
+   },
+   {
+    "words": [
+     "Where",
+     "is",
+     "you",
+     "from?"
+    ],
+    "wrong": 1,
+    "fix": "are",
+    "why_vi": "you → are."
+   },
+   {
+    "words": [
+     "They",
+     "is",
+     "my",
+     "friends."
+    ],
+    "wrong": 1,
+    "fix": "are",
+    "why_vi": "they → are."
+   },
+   {
+    "words": [
+     "He",
+     "is",
+     "a",
+     "English",
+     "teacher."
+    ],
+    "wrong": 2,
+    "fix": "an",
+    "why_vi": "English bắt đầu bằng nguyên âm → an."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "teacher",
+    "answer": "a",
+    "why_vi": "/t/ là phụ âm"
+   },
+   {
+    "word": "English teacher",
+    "answer": "an",
+    "why_vi": "English bắt đầu bằng âm /ɪ/"
+   },
+   {
+    "word": "student",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "American student",
+    "answer": "an",
+    "why_vi": "American bắt đầu bằng âm /ə/"
+   },
+   {
+    "word": "German friend",
+    "answer": "a",
+    "why_vi": "German bắt đầu bằng /dʒ/"
+   },
+   {
+    "word": "old friend",
+    "answer": "an",
+    "why_vi": "old bắt đầu bằng âm /oʊ/"
+   },
+   {
+    "word": "nice country",
+    "answer": "a",
+    "why_vi": "/n/ là phụ âm"
+   },
+   {
+    "word": "Italian name",
+    "answer": "an",
+    "why_vi": "Italian bắt đầu bằng âm /ɪ/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They ___ from Japan.",
+    "options": [
+     "is",
+     "are",
+     "am"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "I student.",
+     "I'm a student.",
+     "I am student."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu hỏi nào đúng?",
+    "options": [
+     "Where you are from?",
+     "Where are you from?",
+     "Where from you are?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Is he German? — No, he ___.",
+    "options": [
+     "isn't",
+     "aren't",
+     "not"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She's ___ English teacher.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"country\" nghĩa là gì?",
+    "options": [
+     "đất nước",
+     "thành phố",
+     "làng quê"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "Đáp lại \"Nice to meet you\":",
+    "options": [
+     "Nice to meet you too.",
+     "Goodbye.",
+     "I'm fine."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"người Việt Nam\" (tính từ quốc tịch)",
+    "answer": [
+     "Vietnamese"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Rút gọn \"they are\"",
+    "answer": [
+     "they're"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I'm from Chicago. I'm American.",
+    "q_vi": "Người nói là người nước nào?",
+    "options": [
+     "Mỹ",
+     "Canada",
+     "Anh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "How are you today?",
+    "q_vi": "Câu này hỏi gì?",
+    "options": [
+     "khỏe không",
+     "tên gì",
+     "ở đâu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "I'm from Toronto, Canada. I'm not American!",
+    "q_vi": "Người viết có phải người Mỹ không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "review_from": []
+}

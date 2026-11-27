@@ -1,0 +1,63 @@
+{
+ "id": "de-a1-level",
+ "course": "de",
+ "level": "A1",
+ "title_vi": "Thi thử cuối cấp A1 (mô phỏng Start Deutsch 1)",
+ "note_vi": "Bài thi thử này mô phỏng CẤU TRÚC 4 phần của Goethe-Zertifikat A1: Start Deutsch 1 (Hören, Lesen, Schreiben, Sprechen), ở dạng rút gọn. Câu hỏi do app tự viết, không phải đề thật. Nghe và Đọc chấm tự động; Viết và Nói tự chấm theo checklist. Đề thật tham khảo ở trang luyện thi của Goethe-Institut.",
+ "pass": 0.6,
+ "sections": [
+  {
+   "id": "hoeren", "title": "Hören (Nghe)", "skill": "listening",
+   "intro_vi": "Nghe từng đoạn ngắn (được nghe lại tối đa 2 lần như đề thật) rồi chọn đáp án.",
+   "items": [
+    {"audio": "Achtung, eine Durchsage: Der Zug nach Hamburg fährt heute von Gleis sechs ab.", "q_vi": "Tàu đi Hamburg chạy từ đường ray số mấy?", "options": ["6", "16", "7"], "answer": 0},
+    {"audio": "Hallo Lan, hier ist Paul. Wir treffen uns am Samstag um halb drei vor dem Kino. Bis dann!", "q_vi": "Họ gặp nhau lúc mấy giờ?", "options": ["3:30", "2:30", "3:00"], "answer": 1},
+    {"audio": "Guten Tag, Praxis Doktor Weber. Die Praxis ist bis Montag geschlossen. In dringenden Fällen rufen Sie bitte die Nummer eins eins sechs, eins eins sieben an.", "q_vi": "Phòng khám đóng cửa đến khi nào?", "options": ["thứ hai", "thứ sáu", "chủ nhật"], "answer": 0},
+    {"audio": "Im Supermarkt: Heute sind die Tomaten billig. Ein Kilo kostet nur ein Euro fünfzig.", "q_vi": "Một ký cà chua giá bao nhiêu?", "options": ["1,15 €", "1,50 €", "5,10 €"], "answer": 1},
+    {"audio": "A: Entschuldigung, wo ist die Apotheke? B: Gehen Sie geradeaus und dann die zweite Straße rechts.", "q_vi": "Đến hiệu thuốc phải rẽ hướng nào?", "options": ["con đường thứ hai bên phải", "con đường thứ nhất bên trái", "đi thẳng mãi"], "answer": 0},
+    {"audio": "A: Was möchten Sie trinken? B: Einen Tee mit Milch, bitte. Keinen Kaffee.", "q_vi": "Khách gọi gì?", "options": ["cà phê", "trà sữa", "nước ép"], "answer": 1}
+   ]
+  },
+  {
+   "id": "lesen", "title": "Lesen (Đọc)", "skill": "reading",
+   "intro_vi": "Đọc tin nhắn, biển báo, quảng cáo ngắn rồi chọn đáp án.",
+   "items": [
+    {"passage": "Liebe Anna, ich kann heute nicht zum Deutschkurs kommen. Ich bin krank und habe Fieber. Kannst du mir die Hausaufgaben schicken? Danke! Lan", "q_vi": "Vì sao Lan không đi học?", "options": ["Lan bị ốm", "Lan phải đi làm", "Lan đi du lịch"], "answer": 0},
+    {"passage": "Liebe Anna, ich kann heute nicht zum Deutschkurs kommen. Ich bin krank und habe Fieber. Kannst du mir die Hausaufgaben schicken? Danke! Lan", "q_vi": "Lan nhờ Anna việc gì?", "options": ["gửi bài tập về nhà", "mua thuốc", "gọi bác sĩ"], "answer": 0},
+    {"passage": "Museum für Kunst – Öffnungszeiten: Dienstag bis Sonntag 10 bis 18 Uhr. Montag geschlossen. Eintritt: 8 Euro, Studenten 5 Euro.", "q_vi": "Bảo tàng đóng cửa ngày nào?", "options": ["thứ hai", "thứ ba", "chủ nhật"], "answer": 0},
+    {"passage": "Museum für Kunst – Öffnungszeiten: Dienstag bis Sonntag 10 bis 18 Uhr. Montag geschlossen. Eintritt: 8 Euro, Studenten 5 Euro.", "q_vi": "Sinh viên trả bao nhiêu tiền vé?", "options": ["8 €", "5 €", "18 €"], "answer": 1},
+    {"passage": "Wohnung zu vermieten: 2 Zimmer, Küche, Bad, Balkon. 55 m², nah am Bahnhof. 650 Euro im Monat. Telefon: 0171 2345678", "q_vi": "Căn hộ có mấy phòng?", "options": ["1", "2", "5"], "answer": 1},
+    {"passage": "Bitte hier nicht parken! Ausfahrt Feuerwehr.", "q_vi": "Biển báo này nói gì?", "options": ["không được đỗ xe ở đây", "bãi đỗ xe miễn phí", "trạm cứu hỏa mở cửa"], "answer": 0}
+   ]
+  },
+  {
+   "id": "schreiben", "title": "Schreiben (Viết)", "skill": "writing",
+   "intro_vi": "Phần 1: điền phiếu (chấm tự động). Phần 2: viết tin nhắn ngắn rồi tự chấm theo checklist.",
+   "form": {
+    "intro_vi": "Đọc thông tin rồi điền phiếu đăng ký khóa học cho bạn mày: Mai Tran, sinh ngày 14.02.2002 ở Hanoi, người Việt Nam, sống ở Berlin, muốn học khóa buổi tối.",
+    "fields": [
+     {"label": "Vorname", "answer": ["Mai"]},
+     {"label": "Familienname", "answer": ["Tran"]},
+     {"label": "Geburtsort", "answer": ["Hanoi"]},
+     {"label": "Wohnort", "answer": ["Berlin"]},
+     {"label": "Kurs (Vormittag / Abend)", "answer": ["Abend"]}
+    ]
+   },
+   "task": {
+    "prompt_vi": "Mày muốn đi xem phim với bạn mày Jonas vào cuối tuần. Viết tin nhắn cho Jonas (khoảng 30 từ): rủ đi xem phim, nói ngày giờ, hỏi Jonas có thời gian không.",
+    "checklist_vi": ["Có lời gọi đầu thư (Lieber Jonas,)", "Có rủ đi xem phim", "Có ngày và giờ", "Có hỏi Jonas có rảnh không", "Có lời kết và tên (Viele Grüße, …)", "Động từ ở vị trí thứ hai trong mỗi câu", "Danh từ viết hoa"],
+    "sample": "Lieber Jonas, am Samstag läuft ein neuer Film im Kino. Möchtest du mitkommen? Der Film beginnt um 19 Uhr. Hast du Zeit? Viele Grüße, Lan"
+   }
+  },
+  {
+   "id": "sprechen", "title": "Sprechen (Nói)", "skill": "speaking",
+   "intro_vi": "Đề thật thi theo nhóm. Ở đây mày tự luyện: đọc yêu cầu, thu âm câu trả lời, nghe lại và tự chấm.",
+   "parts": [
+    {"title_vi": "Phần 1: Giới thiệu bản thân", "prompt": "Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby?", "prompt_vi": "Nói 5–7 câu giới thiệu: tên, tuổi, quê, nơi ở, ngôn ngữ, nghề, sở thích.", "sample": "Ich heiße Lan. Ich bin zweiundzwanzig Jahre alt. Ich komme aus Vietnam und wohne in Hanoi. Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch. Ich studiere Tourismus. Mein Hobby ist Lesen."},
+    {"title_vi": "Phần 2: Hỏi và trả lời theo chủ đề \"Essen und Trinken\"", "prompt": "Thema: Essen und Trinken – Frühstück? / Lieblingsessen? / Getränke?", "prompt_vi": "Tự đặt 3 câu hỏi về chủ đề ăn uống rồi tự trả lời.", "sample": "Was isst du zum Frühstück? – Ich esse Brot und trinke Kaffee. Was ist dein Lieblingsessen? – Mein Lieblingsessen ist Phở."},
+    {"title_vi": "Phần 3: Đề nghị / nhờ vả", "prompt": "Karten: Fenster 🪟 / Kaffee ☕ / Stift ✏️", "prompt_vi": "Với mỗi thẻ, nói một câu nhờ vả lịch sự (Können Sie …? / Ich möchte …, bitte.) và một câu đáp lại.", "sample": "Können Sie bitte das Fenster öffnen? – Ja, gern. Ich möchte einen Kaffee, bitte. – Hier, bitte."}
+   ],
+   "checklist_vi": ["Nói đủ ý được yêu cầu", "Động từ chia đúng ngôi", "Phát âm rõ các chữ ä ö ü, ch, z", "Dùng Sie/du phù hợp", "Nói trôi chảy, không dừng quá lâu"]
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "id": "en-a1-u09",
+ "course": "en",
+ "level": "A1",
+ "order": 9,
+ "title": "Dates",
+ "title_vi": "Ngày tháng",
+ "can_do_vi": [
+  "Tôi có thể nói thứ, ngày tháng, sinh nhật.",
+  "Tôi dùng đúng in, on, at với thời gian.",
+  "Tôi đọc được số thứ tự (first, second, third…)."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u09-v01",
+   "lemma": "Monday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Mondays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ hai",
+   "examples": [
+    {
+     "en": "The tour starts on Monday.",
+     "vi": "Tour bắt đầu vào thứ hai."
+    }
+   ],
+   "tip_vi": "Thứ trong tuần luôn viết hoa và đi với on.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmʌndeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v02",
+   "lemma": "Tuesday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Tuesdays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ ba",
+   "examples": [
+    {
+     "en": "I have English class on Tuesday.",
+     "vi": "Thứ ba tôi có lớp tiếng Anh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtuzdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v03",
+   "lemma": "Wednesday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Wednesdays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ tư",
+   "examples": [
+    {
+     "en": "The museum is closed on Wednesday.",
+     "vi": "Bảo tàng đóng cửa vào thứ tư."
+    }
+   ],
+   "tip_vi": "d đầu câm: /ˈwɛnzdeɪ/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwɛnzdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v04",
+   "lemma": "Thursday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Thursdays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ năm",
+   "examples": [
+    {
+     "en": "We fly to Hue on Thursday.",
+     "vi": "Thứ năm chúng ta bay đi Huế."
+    }
+   ],
+   "tip_vi": "/θ/ đầu từ: Thursday, khác Tuesday.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈθɝzdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v05",
+   "lemma": "Friday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Fridays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ sáu",
+   "examples": [
+    {
+     "en": "See you on Friday!",
+     "vi": "Hẹn gặp thứ sáu!"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfraɪdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v06",
+   "lemma": "Saturday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Saturdays",
+   "plural_sound": "z",
+   "meaning_vi": "thứ bảy",
+   "examples": [
+    {
+     "en": "I don't work on Saturday.",
+     "vi": "Thứ bảy tôi không làm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsætɚdi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v07",
+   "lemma": "Sunday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "Sundays",
+   "plural_sound": "z",
+   "meaning_vi": "chủ nhật",
+   "examples": [
+    {
+     "en": "The market is open on Sunday.",
+     "vi": "Chợ mở cửa vào chủ nhật."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsʌndeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v08",
+   "lemma": "week",
+   "pos": "noun",
+   "article": "a",
+   "plural": "weeks",
+   "plural_sound": "s",
+   "meaning_vi": "tuần",
+   "collocations": [
+    "next week",
+    "last week"
+   ],
+   "examples": [
+    {
+     "en": "The tour is one week long.",
+     "vi": "Tour kéo dài một tuần."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wiːk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v09",
+   "lemma": "month",
+   "pos": "noun",
+   "article": "a",
+   "plural": "months",
+   "plural_sound": "s",
+   "meaning_vi": "tháng",
+   "examples": [
+    {
+     "en": "I visit my parents every month.",
+     "vi": "Tháng nào tôi cũng về thăm bố mẹ."
+    }
+   ],
+   "tip_vi": "months /mʌnθs/: cụm phụ âm khó, đọc chậm cho rõ.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mʌnθ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v10",
+   "lemma": "year",
+   "pos": "noun",
+   "article": "a",
+   "plural": "years",
+   "plural_sound": "z",
+   "meaning_vi": "năm",
+   "examples": [
+    {
+     "en": "Tet is in the first month of the lunar year.",
+     "vi": "Tết vào tháng đầu tiên của năm âm lịch."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈjɪɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v11",
+   "lemma": "birthday",
+   "pos": "noun",
+   "article": "a",
+   "plural": "birthdays",
+   "plural_sound": "z",
+   "meaning_vi": "sinh nhật",
+   "examples": [
+    {
+     "en": "My birthday is on the third of May.",
+     "vi": "Sinh nhật tôi là ngày 3 tháng 5."
+    }
+   ],
+   "tip_vi": "Happy birthday! = Chúc mừng sinh nhật!",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbɝθˌdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v12",
+   "lemma": "weekend",
+   "pos": "noun",
+   "article": "a",
+   "plural": "weekends",
+   "plural_sound": "z",
+   "meaning_vi": "cuối tuần",
+   "examples": [
+    {
+     "en": "What do you do at the weekend?",
+     "vi": "Cuối tuần bạn làm gì?"
+    }
+   ],
+   "tip_vi": "Anh-Anh: at the weekend; Anh-Mỹ: on the weekend.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈwiˌkɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v13",
+   "lemma": "today",
+   "pos": "adv",
+   "meaning_vi": "hôm nay",
+   "examples": [
+    {
+     "en": "What day is it today?",
+     "vi": "Hôm nay là thứ mấy?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/təˈdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v14",
+   "lemma": "tomorrow",
+   "pos": "adv",
+   "meaning_vi": "ngày mai",
+   "examples": [
+    {
+     "en": "See you tomorrow!",
+     "vi": "Mai gặp lại!"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/təˈmɑroʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v15",
+   "lemma": "yesterday",
+   "pos": "adv",
+   "meaning_vi": "hôm qua",
+   "examples": [
+    {
+     "en": "Yesterday was Sunday.",
+     "vi": "Hôm qua là chủ nhật."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈjɛstrdeɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v16",
+   "lemma": "first",
+   "pos": "num",
+   "meaning_vi": "thứ nhất",
+   "examples": [
+    {
+     "en": "Today is the first of June.",
+     "vi": "Hôm nay là ngày 1 tháng 6."
+    }
+   ],
+   "tip_vi": "Viết tắt: 1st.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/fɚst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v17",
+   "lemma": "second",
+   "pos": "num",
+   "meaning_vi": "thứ hai (số thứ tự)",
+   "examples": [
+    {
+     "en": "Turn left at the second street.",
+     "vi": "Rẽ trái ở con phố thứ hai."
+    }
+   ],
+   "tip_vi": "Viết tắt: 2nd. second cũng là \"giây\".",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɛkənd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u09-v18",
+   "lemma": "third",
+   "pos": "num",
+   "meaning_vi": "thứ ba (số thứ tự)",
+   "examples": [
+    {
+     "en": "Her birthday is on the third.",
+     "vi": "Sinh nhật cô ấy vào ngày mùng 3."
+    }
+   ],
+   "tip_vi": "Viết tắt: 3rd. /θɝd/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/θɝd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-prepositions-time",
+  "title_vi": "in, on, at với thời gian · số thứ tự · ngày tháng",
+  "explain_vi": [
+   "at + giờ, thời điểm: at 7 o'clock, at night, at the weekend (Anh-Anh).",
+   "on + thứ, ngày cụ thể: on Monday, on the third of May, on my birthday.",
+   "in + tháng, năm, mùa, buổi: in May, in 2025, in summer, in the morning.",
+   "Không dùng giới từ trước today, tomorrow, yesterday, next/last/every: I work tomorrow. See you next week.",
+   "Số thứ tự: first (1st), second (2nd), third (3rd), từ 4 thêm -th: fourth, fifth (5th), ninth, twelfth, twentieth (20th), twenty-first (21st).",
+   "Đọc ngày: May 3 đọc là \"May third\" (Mỹ) hoặc \"the third of May\" (Anh)."
+  ],
+  "table": {
+   "head": [
+    "giới từ",
+    "dùng với",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "at",
+     "giờ, at night",
+     "at 8:30, at night"
+    ],
+    [
+     "on",
+     "thứ, ngày",
+     "on Friday, on 2nd September"
+    ],
+    [
+     "in",
+     "tháng, năm, mùa, buổi",
+     "in July, in 2026, in the evening"
+    ],
+    [
+     "(không)",
+     "today, tomorrow, next…",
+     "next Monday"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"vào\" cho mọi trường hợp: \"vào thứ hai\", \"vào tháng năm\", \"vào lúc 8 giờ\". Tiếng Anh tách ba giới từ: on Monday, in May, at 8. Người Việt hay viết \"in Monday\" hoặc \"on next week\". Cách ghi ngày Việt (3/5) là ngày trước tháng, giống Anh-Anh nhưng NGƯỢC với Mỹ (5/3 = May 3).",
+  "correct": [
+   "The tour starts on Monday.",
+   "My birthday is in May.",
+   "The bus leaves at 8 o'clock.",
+   "See you next week."
+  ],
+  "wrong": [
+   {
+    "text": "in Monday",
+    "fix": "on Monday",
+    "why_vi": "Thứ trong tuần → on."
+   },
+   {
+    "text": "on May",
+    "fix": "in May",
+    "why_vi": "Tháng → in."
+   },
+   {
+    "text": "See you on next week.",
+    "fix": "See you next week.",
+    "why_vi": "Trước next không dùng giới từ."
+   },
+   {
+    "text": "the two of May",
+    "fix": "the second of May",
+    "why_vi": "Ngày dùng số thứ tự."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi điện đặt tour",
+  "lines": [
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'd like to book the Ha Long Bay tour.",
+    "vi": "Chào, tôi muốn đặt tour vịnh Hạ Long."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Sure. When would you like to go?",
+    "vi": "Vâng. Anh muốn đi khi nào?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "On Thursday, the twelfth of June.",
+    "vi": "Thứ năm, ngày 12 tháng 6."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Sorry, we're full on Thursday. Is Friday the thirteenth OK?",
+    "vi": "Xin lỗi, thứ năm kín chỗ rồi. Thứ sáu ngày 13 được không ạ?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, that's fine. What time does the bus leave?",
+    "vi": "Được. Mấy giờ xe chạy?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "At seven thirty in the morning from your hotel.",
+    "vi": "Bảy rưỡi sáng, đón tại khách sạn của anh."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Ban đầu khách muốn đi ngày nào?",
+    "options": [
+     "thứ năm 12/6",
+     "thứ sáu 13/6",
+     "thứ năm 13/6"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Cuối cùng khách đi ngày nào?",
+    "options": [
+     "thứ năm",
+     "thứ sáu",
+     "thứ bảy"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Xe chạy lúc mấy giờ?",
+    "options": [
+     "7:00",
+     "7:30",
+     "8:30"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Lịch các ngày lễ",
+  "text": "Holidays in Vietnam: Tet, the Lunar New Year, is in January or February. Reunification Day is on the thirtieth of April, and Labour Day is on the first of May. National Day is on the second of September. Many Vietnamese people travel at these times, so hotels are often full.",
+  "vi": "Các ngày lễ ở Việt Nam: Tết Nguyên đán vào tháng Một hoặc tháng Hai. Ngày Thống nhất là 30 tháng 4, Quốc tế Lao động là 1 tháng 5. Quốc khánh là 2 tháng 9. Nhiều người Việt đi du lịch vào những dịp này nên khách sạn thường kín phòng.",
+  "questions": [
+   {
+    "q_vi": "Tết vào tháng nào?",
+    "options": [
+     "tháng 1 hoặc 2",
+     "tháng 4",
+     "tháng 9"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Quốc khánh là ngày nào?",
+    "options": [
+     "30/4",
+     "1/5",
+     "2/9"
+    ],
+    "answer": 2
+   },
+   {
+    "q_vi": "Vì sao khách sạn thường kín phòng vào dịp lễ?",
+    "options": [
+     "nhiều người đi du lịch",
+     "khách sạn đóng cửa",
+     "trời mưa"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "What day is it today?",
+    "vi": "Hôm nay là thứ mấy?"
+   },
+   {
+    "text": "My birthday is on the third of May.",
+    "vi": "Sinh nhật tôi là ngày 3 tháng 5."
+   },
+   {
+    "text": "The tour starts on Monday at eight.",
+    "vi": "Tour bắt đầu thứ hai lúc tám giờ."
+   },
+   {
+    "text": "Wednesday, Thursday",
+    "vi": "thứ tư, thứ năm (chú ý d câm và /θ/)"
+   },
+   {
+    "text": "See you next week!",
+    "vi": "Hẹn tuần sau!"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The tour starts on Monday.",
+    "vi": "Tour bắt đầu thứ hai."
+   },
+   {
+    "answer": "My birthday is in May.",
+    "vi": "Sinh nhật tôi vào tháng năm."
+   },
+   {
+    "answer": "See you next week.",
+    "vi": "Hẹn tuần sau."
+   },
+   {
+    "answer": "Today is the first of June.",
+    "vi": "Hôm nay là ngày 1 tháng 6."
+   },
+   {
+    "answer": "What day is it today?",
+    "vi": "Hôm nay thứ mấy?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "The museum is closed ___ Monday.",
+    "vi": "Bảo tàng đóng cửa thứ hai.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "hint_vi": "thứ → on"
+   },
+   {
+    "text": "My birthday is ___ October.",
+    "vi": "Sinh nhật tôi vào tháng mười.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "hint_vi": "tháng → in"
+   },
+   {
+    "text": "The bus leaves ___ 6:30.",
+    "vi": "Xe chạy lúc 6:30.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": "at",
+    "hint_vi": "giờ → at"
+   },
+   {
+    "text": "See you ___ Friday!",
+    "vi": "Hẹn thứ sáu!",
+    "options": [
+     "on",
+     "in"
+    ],
+    "answer": "on",
+    "hint_vi": "thứ → on"
+   },
+   {
+    "text": "Today is the ___ of May. (3)",
+    "vi": "Hôm nay là ngày 3 tháng 5.",
+    "options": [
+     "third",
+     "three",
+     "thirth"
+    ],
+    "answer": "third",
+    "hint_vi": "số thứ tự của 3 là third"
+   },
+   {
+    "text": "I'm free ___ weekend.",
+    "vi": "Cuối tuần này tôi rảnh.",
+    "options": [
+     "this",
+     "on this"
+    ],
+    "answer": "this",
+    "hint_vi": "trước this/next không có giới từ"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "See you on Monday.",
+    "vi": "Hẹn thứ hai."
+   },
+   {
+    "text": "My birthday is in June.",
+    "vi": "Sinh nhật tôi vào tháng sáu."
+   },
+   {
+    "text": "Today is Wednesday.",
+    "vi": "Hôm nay là thứ tư."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Xác nhận lịch tour với khách",
+   "scene_vi": "Một vị khách muốn biết lịch trình.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "When do we go to Hue?",
+     "vi": "Khi nào mình đi Huế?"
+    },
+    {
+     "choose": [
+      {
+       "text": "On Thursday morning.",
+       "ok": true,
+       "why_vi": "Thứ → on (cả \"on Thursday morning\")."
+      },
+      {
+       "text": "In Thursday morning.",
+       "ok": false,
+       "why_vi": "Thứ → on."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "And what's the date?",
+     "vi": "Ngày bao nhiêu nhỉ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It's the fifth of March.",
+       "ok": true,
+       "why_vi": "Ngày dùng số thứ tự: fifth."
+      },
+      {
+       "text": "It's the five of March.",
+       "ok": false,
+       "why_vi": "Ngày phải dùng số thứ tự: fifth."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Great. When do we come back?",
+     "vi": "Tốt. Khi nào mình về?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We come back next Sunday.",
+       "ok": true,
+       "why_vi": "Trước next không dùng giới từ."
+      },
+      {
+       "text": "We come back on next Sunday.",
+       "ok": false,
+       "why_vi": "Bỏ on trước next."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "See",
+     "you",
+     "in",
+     "Monday."
+    ],
+    "wrong": 2,
+    "fix": "on",
+    "why_vi": "Thứ → on."
+   },
+   {
+    "words": [
+     "My",
+     "birthday",
+     "is",
+     "on",
+     "May."
+    ],
+    "wrong": 3,
+    "fix": "in",
+    "why_vi": "Tháng → in."
+   },
+   {
+    "words": [
+     "Today",
+     "is",
+     "the",
+     "two",
+     "of",
+     "May."
+    ],
+    "wrong": 3,
+    "fix": "second",
+    "why_vi": "Ngày dùng số thứ tự."
+   },
+   {
+    "words": [
+     "The",
+     "bus",
+     "leaves",
+     "on",
+     "7:30."
+    ],
+    "wrong": 3,
+    "fix": "at",
+    "why_vi": "Giờ → at."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "hour",
+    "answer": "an",
+    "why_vi": "h câm, đọc /aʊ/"
+   },
+   {
+    "word": "eight-day tour",
+    "answer": "an",
+    "why_vi": "eight bắt đầu bằng /eɪ/"
+   },
+   {
+    "word": "one-week trip",
+    "answer": "a",
+    "why_vi": "one đọc /wʌn/, là phụ âm /w/"
+   },
+   {
+    "word": "early flight",
+    "answer": "an",
+    "why_vi": "early bắt đầu bằng /ɝ/"
+   },
+   {
+    "word": "afternoon",
+    "answer": "an",
+    "why_vi": "/æ/ là nguyên âm"
+   },
+   {
+    "word": "evening",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   },
+   {
+    "word": "birthday party",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "university holiday",
+    "answer": "a",
+    "why_vi": "university đọc /ju/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The tour starts ___ Tuesday.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "My birthday is ___ August.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The museum opens ___ 9 a.m.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "See you on next week.",
+     "See you next week.",
+     "See you in next week."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Số thứ tự của 5:",
+    "options": [
+     "fiveth",
+     "fifth",
+     "fifeth"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"Wednesday\" là thứ mấy?",
+    "options": [
+     "thứ ba",
+     "thứ tư",
+     "thứ năm"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"yesterday\" nghĩa là gì?",
+    "options": [
+     "hôm qua",
+     "ngày mai",
+     "hôm nay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"thứ năm\"",
+    "answer": [
+     "Thursday"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"sinh nhật\"",
+    "answer": [
+     "birthday",
+     "a birthday"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "On Thursday, the twelfth of June.",
+    "q_vi": "Ngày nào?",
+    "options": [
+     "thứ ba 12/6",
+     "thứ năm 12/6",
+     "thứ năm 20/6"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The bus leaves at seven thirty in the morning.",
+    "q_vi": "Xe chạy lúc mấy giờ?",
+    "options": [
+     "7:30 sáng",
+     "7:30 tối",
+     "3:30 sáng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "National Day is on the second of September.",
+    "q_vi": "Quốc khánh ngày nào?",
+    "options": [
+     "2/9",
+     "9/2",
+     "2/10"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

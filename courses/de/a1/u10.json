@@ -1,0 +1,964 @@
+{
+ "id": "de-a1-u10",
+ "course": "de",
+ "level": "A1",
+ "order": 10,
+ "title": "Unterwegs",
+ "title_vi": "Đi lại",
+ "can_do_vi": [
+  "Tôi có thể mua vé tàu xe và hỏi giờ chạy.",
+  "Tôi hiểu thông báo ngắn ở nhà ga, sân bay.",
+  "Tôi dùng được dürfen, sollen và đại từ mich, dich, ihn…"
+ ],
+ "vocab": [
+  {
+   "id": "de-a1-u10-v01",
+   "lemma": "Auto",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Autos",
+   "meaning_vi": "ô tô",
+   "examples": [
+    {
+     "de": "Das Auto ist neu.",
+     "vi": "Chiếc ô tô mới."
+    }
+   ],
+   "tip_vi": "au đọc \"ao\": Auto ≈ \"ao-tô\".",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v02",
+   "lemma": "Bus",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Busse",
+   "meaning_vi": "xe buýt",
+   "examples": [
+    {
+     "de": "Der Bus kommt um acht.",
+     "vi": "Xe buýt đến lúc tám giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v03",
+   "lemma": "U-Bahn",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die U-Bahnen",
+   "meaning_vi": "tàu điện ngầm",
+   "examples": [
+    {
+     "de": "Ich fahre mit der U-Bahn.",
+     "vi": "Tôi đi tàu điện ngầm."
+    }
+   ],
+   "tip_vi": "U = Untergrund (dưới mặt đất). Đi bằng phương tiện gì: mit dem Bus, mit der U-Bahn.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v04",
+   "lemma": "Flugzeug",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Flugzeuge",
+   "meaning_vi": "máy bay",
+   "examples": [
+    {
+     "de": "Das Flugzeug ist pünktlich.",
+     "vi": "Máy bay đúng giờ."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v05",
+   "lemma": "Taxi",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Taxis",
+   "meaning_vi": "taxi",
+   "examples": [
+    {
+     "de": "Nehmen wir ein Taxi!",
+     "vi": "Mình đi taxi đi!"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v06",
+   "lemma": "Fahrkarte",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Fahrkarten",
+   "meaning_vi": "vé tàu xe",
+   "examples": [
+    {
+     "de": "Ich brauche eine Fahrkarte.",
+     "vi": "Tôi cần một vé."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v07",
+   "lemma": "Ticket",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Tickets",
+   "meaning_vi": "vé (máy bay, vé xem…)",
+   "examples": [
+    {
+     "de": "Hast du das Ticket?",
+     "vi": "Bạn có vé chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v08",
+   "lemma": "Flughafen",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Flughäfen",
+   "meaning_vi": "sân bay",
+   "examples": [
+    {
+     "de": "Der Flughafen ist weit.",
+     "vi": "Sân bay xa."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v09",
+   "lemma": "Gleis",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Gleise",
+   "meaning_vi": "đường ray, sân ga số…",
+   "examples": [
+    {
+     "de": "Der Zug fährt von Gleis drei.",
+     "vi": "Tàu chạy từ đường ray số ba."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v10",
+   "lemma": "Abfahrt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Abfahrten",
+   "meaning_vi": "giờ khởi hành",
+   "examples": [
+    {
+     "de": "Die Abfahrt ist um neun Uhr.",
+     "vi": "Khởi hành lúc chín giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v11",
+   "lemma": "Ankunft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Ankünfte",
+   "meaning_vi": "giờ đến",
+   "examples": [
+    {
+     "de": "Die Ankunft ist um zehn Uhr.",
+     "vi": "Đến nơi lúc mười giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v12",
+   "lemma": "Verspätung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Verspätungen",
+   "meaning_vi": "sự trễ giờ",
+   "examples": [
+    {
+     "de": "Der Zug hat Verspätung.",
+     "vi": "Tàu bị trễ."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v13",
+   "lemma": "dürfen",
+   "pos": "verb",
+   "praesens_3sg": "darf",
+   "perfekt": "hat gedurft",
+   "meaning_vi": "được phép",
+   "examples": [
+    {
+     "de": "Hier darf man nicht rauchen.",
+     "vi": "Ở đây không được hút thuốc."
+    }
+   ],
+   "tip_vi": "man = người ta: Hier darf man… (ở đây người ta được…).",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v14",
+   "lemma": "sollen",
+   "pos": "verb",
+   "praesens_3sg": "soll",
+   "perfekt": "hat gesollt",
+   "meaning_vi": "nên, được yêu cầu (làm gì)",
+   "examples": [
+    {
+     "de": "Wir sollen pünktlich sein.",
+     "vi": "Chúng tôi được yêu cầu phải đúng giờ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v15",
+   "lemma": "abfahren",
+   "pos": "verb",
+   "praesens_3sg": "fährt ab",
+   "perfekt": "ist abgefahren",
+   "separable": true,
+   "meaning_vi": "khởi hành, rời bến",
+   "examples": [
+    {
+     "de": "Der Zug fährt um acht ab.",
+     "vi": "Tàu rời ga lúc tám giờ."
+    }
+   ],
+   "forms": [
+    "fährt"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v16",
+   "lemma": "ankommen",
+   "pos": "verb",
+   "praesens_3sg": "kommt an",
+   "perfekt": "ist angekommen",
+   "separable": true,
+   "meaning_vi": "đến nơi",
+   "examples": [
+    {
+     "de": "Wir kommen um zehn an.",
+     "vi": "Chúng tôi đến nơi lúc mười giờ."
+    }
+   ],
+   "forms": [
+    "kommen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v17",
+   "lemma": "fliegen",
+   "pos": "verb",
+   "praesens_3sg": "fliegt",
+   "perfekt": "ist geflogen",
+   "meaning_vi": "bay, đi máy bay",
+   "examples": [
+    {
+     "de": "Ich fliege nach Berlin.",
+     "vi": "Tôi bay đến Berlin."
+    }
+   ],
+   "tip_vi": "Đến thành phố, đất nước: nach Berlin, nach Vietnam.",
+   "forms": [
+    "fliege"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u10-v18",
+   "lemma": "pünktlich",
+   "pos": "adj",
+   "meaning_vi": "đúng giờ",
+   "examples": [
+    {
+     "de": "Der Zug ist pünktlich.",
+     "vi": "Tàu đúng giờ."
+    }
+   ],
+   "tip_vi": "Người Đức rất coi trọng đúng giờ.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-duerfen-sollen-akk-pronomen",
+  "title_vi": "dürfen, sollen · đại từ ở Akkusativ (mich, dich, ihn…)",
+  "explain_vi": [
+   "dürfen (được phép) và sollen (nên, được yêu cầu) chia giống können: ich darf, du darfst, er darf; ich soll, du sollst, er soll. Động từ chính ở cuối câu.",
+   "Hỏi xin phép lịch sự: Darf ich hier sitzen? (Tôi ngồi đây được không?). Cấm: Hier darf man nicht rauchen.",
+   "Đại từ làm tân ngữ (Akkusativ): ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie.",
+   "Chú ý er → ihn (giống đực đổi, giống như der → den): Der Bus? Ich sehe ihn nicht.",
+   "Đi đâu: nach + thành phố / đất nước (nach Berlin), bằng gì: mit dem Bus, mit dem Zug, mit der U-Bahn (cụm cố định, Dativ học ở A2)."
+  ],
+  "table": {
+   "head": [
+    "chủ ngữ",
+    "tân ngữ (Akk)",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "ich",
+     "mich",
+     "Holst du mich ab?"
+    ],
+    [
+     "du",
+     "dich",
+     "Ich rufe dich an."
+    ],
+    [
+     "er",
+     "ihn",
+     "Ich sehe ihn."
+    ],
+    [
+     "sie",
+     "sie",
+     "Ich frage sie."
+    ],
+    [
+     "wir",
+     "uns",
+     "Er besucht uns."
+    ],
+    [
+     "Sie",
+     "Sie",
+     "Ich bringe Sie zum Hotel."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng cùng một chữ cho chủ ngữ và tân ngữ: \"Anh ấy thấy tôi\", \"Tôi thấy anh ấy\". Tiếng Đức đổi: ich → mich, er → ihn. Câu hướng dẫn viên hay dùng: Ich bringe Sie zum Hotel (Tôi đưa quý khách về khách sạn), Folgen Sie mir bitte (Mời quý khách đi theo tôi; mir là Dativ, dùng như cụm cố định).",
+  "correct": [
+   "Darf ich hier sitzen?",
+   "Der Bus? Ich sehe ihn nicht.",
+   "Wir sollen um acht Uhr da sein.",
+   "Der Zug fährt um zehn Uhr ab."
+  ],
+  "wrong": [
+   {
+    "text": "Der Bus? Ich sehe er nicht.",
+    "fix": "Der Bus? Ich sehe ihn nicht.",
+    "why_vi": "er làm tân ngữ → ihn."
+   },
+   {
+    "text": "Darfst ich hier sitzen?",
+    "fix": "Darf ich hier sitzen?",
+    "why_vi": "ich → darf."
+   },
+   {
+    "text": "Ich fliege in Berlin.",
+    "fix": "Ich fliege nach Berlin.",
+    "why_vi": "Đi đến thành phố → nach."
+   },
+   {
+    "text": "Der Zug abfährt um acht.",
+    "fix": "Der Zug fährt um acht ab.",
+    "why_vi": "Động từ tách: ab chạy về cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thông báo ở nhà ga",
+  "lines": [
+   {
+    "speaker": "Durchsage",
+    "text": "Achtung an Gleis fünf! Der Zug nach München fährt heute von Gleis sieben ab.",
+    "vi": "Chú ý tại đường ray số năm! Tàu đi München hôm nay khởi hành từ đường ray số bảy."
+   },
+   {
+    "speaker": "Durchsage",
+    "text": "Der Zug hat circa fünfzehn Minuten Verspätung. Wir bitten um Entschuldigung.",
+    "vi": "Tàu trễ khoảng mười lăm phút. Xin quý khách thông cảm."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Entschuldigung, wo kann ich eine Fahrkarte kaufen?",
+    "vi": "Xin lỗi, tôi mua vé ở đâu được ạ?"
+   },
+   {
+    "speaker": "Mann",
+    "text": "Dort am Automaten. Oder Sie kaufen das Ticket online.",
+    "vi": "Ở máy bán vé đằng kia. Hoặc cô mua vé trên mạng."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Darf ich im Zug ein Ticket kaufen?",
+    "vi": "Tôi mua vé trên tàu được không?"
+   },
+   {
+    "speaker": "Mann",
+    "text": "Nein, das dürfen Sie nicht. Sie brauchen das Ticket vorher.",
+    "vi": "Không, không được đâu. Cô cần có vé trước."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Tàu đi München chạy từ đường ray số mấy?",
+    "options": [
+     "5",
+     "7",
+     "15"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Tàu trễ bao lâu?",
+    "options": [
+     "5 phút",
+     "15 phút",
+     "50 phút"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Mua vé ở đâu?",
+    "options": [
+     "máy bán vé hoặc trên mạng",
+     "trên tàu",
+     "ở khách sạn"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Có được mua vé trên tàu không?",
+    "options": [
+     "Được",
+     "Không được"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bảng giờ tàu",
+  "text": "Abfahrt Berlin Hauptbahnhof. ICE nach Hamburg: Abfahrt 9.15 Uhr, Gleis 3, Ankunft 11.00 Uhr. RE nach Potsdam: Abfahrt 9.40 Uhr, Gleis 12, heute 10 Minuten Verspätung. ICE nach München: Abfahrt 10.05 Uhr, Gleis 7, pünktlich.",
+  "vi": "Giờ khởi hành ga chính Berlin. ICE đi Hamburg: khởi hành 9:15, đường ray 3, đến lúc 11:00. RE đi Potsdam: khởi hành 9:40, đường ray 12, hôm nay trễ 10 phút. ICE đi München: khởi hành 10:05, đường ray 7, đúng giờ.",
+  "questions": [
+   {
+    "q_vi": "Tàu đi Hamburg chạy từ đường ray số mấy?",
+    "options": [
+     "3",
+     "7",
+     "12"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Tàu nào bị trễ?",
+    "options": [
+     "đi Hamburg",
+     "đi Potsdam",
+     "đi München"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Tàu đi Hamburg đến nơi lúc mấy giờ?",
+    "options": [
+     "9:15",
+     "10:05",
+     "11:00"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Eine Fahrkarte nach Hamburg, bitte.",
+    "vi": "Cho tôi một vé đi Hamburg."
+   },
+   {
+    "text": "Wann fährt der Zug ab?",
+    "vi": "Mấy giờ tàu chạy?"
+   },
+   {
+    "text": "Von welchem Gleis?",
+    "vi": "Từ đường ray số mấy?"
+   },
+   {
+    "text": "Darf ich hier sitzen?",
+    "vi": "Tôi ngồi đây được không?"
+   },
+   {
+    "text": "Ich bringe Sie zum Hotel.",
+    "vi": "Tôi đưa quý khách về khách sạn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Der Zug hat Verspätung.",
+    "vi": "Tàu bị trễ."
+   },
+   {
+    "answer": "Wann kommt der Bus an?",
+    "vi": "Mấy giờ xe buýt đến?"
+   },
+   {
+    "answer": "Darf ich hier sitzen?",
+    "vi": "Tôi ngồi đây được không?"
+   },
+   {
+    "answer": "Ich fliege nach Berlin.",
+    "vi": "Tôi bay đến Berlin."
+   },
+   {
+    "answer": "Wir sollen pünktlich sein.",
+    "vi": "Chúng tôi được yêu cầu đúng giờ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ ich hier rauchen?",
+    "vi": "Tôi hút thuốc ở đây được không?",
+    "options": [
+     "Darf",
+     "Darfst",
+     "Dürfen"
+    ],
+    "answer": "Darf",
+    "hint_vi": "ich darf"
+   },
+   {
+    "text": "Der Bus? Ich sehe ___ nicht.",
+    "vi": "Xe buýt à? Tôi không thấy nó.",
+    "options": [
+     "ihn",
+     "er",
+     "ihm"
+    ],
+    "answer": "ihn",
+    "hint_vi": "der Bus → er → làm tân ngữ: ihn"
+   },
+   {
+    "text": "Der Zug fährt um acht ___.",
+    "vi": "Tàu rời ga lúc tám giờ.",
+    "options": [
+     "ab",
+     "an"
+    ],
+    "answer": "ab",
+    "hint_vi": "abfahren"
+   },
+   {
+    "text": "Ich fliege ___ Vietnam.",
+    "vi": "Tôi bay về Việt Nam.",
+    "options": [
+     "nach",
+     "in",
+     "zu"
+    ],
+    "answer": "nach",
+    "hint_vi": "đến đất nước → nach"
+   },
+   {
+    "text": "Du ___ hier nicht parken.",
+    "vi": "Bạn không được đỗ xe ở đây.",
+    "options": [
+     "darfst",
+     "darf",
+     "dürft"
+    ],
+    "answer": "darfst",
+    "hint_vi": "du darfst"
+   },
+   {
+    "text": "Holst du ___ ab?",
+    "vi": "Bạn đón tôi nhé?",
+    "options": [
+     "mich",
+     "ich",
+     "mir"
+    ],
+    "answer": "mich",
+    "hint_vi": "ich làm tân ngữ → mich"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Der Zug hat Verspätung.",
+    "vi": "Tàu bị trễ."
+   },
+   {
+    "text": "Wann fährt der Bus ab?",
+    "vi": "Mấy giờ xe buýt chạy?"
+   },
+   {
+    "text": "Ich brauche eine Fahrkarte.",
+    "vi": "Tôi cần một vé."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Mua vé ở quầy",
+   "scene_vi": "Mày mua vé tàu ở quầy bán vé ga Berlin.",
+   "turns": [
+    {
+     "speaker": "Mitarbeiterin",
+     "text": "Guten Tag! Wohin möchten Sie fahren?",
+     "vi": "Xin chào! Quý khách muốn đi đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Eine Fahrkarte nach Hamburg, bitte.",
+       "ok": true,
+       "why_vi": "Đi đến thành phố → nach."
+      },
+      {
+       "text": "Eine Fahrkarte in Hamburg, bitte.",
+       "ok": false,
+       "why_vi": "Hướng tới thành phố dùng nach."
+      }
+     ]
+    },
+    {
+     "speaker": "Mitarbeiterin",
+     "text": "Der nächste Zug fährt um 9.15 Uhr ab.",
+     "vi": "Chuyến tàu tiếp theo khởi hành lúc 9:15."
+    },
+    {
+     "choose": [
+      {
+       "text": "Von welchem Gleis fährt der Zug ab?",
+       "ok": true,
+       "why_vi": "Hỏi đường ray: đúng."
+      },
+      {
+       "text": "Wann der Zug abfährt?",
+       "ok": false,
+       "why_vi": "Câu hỏi: động từ fährt ở vị trí 2, ab về cuối. Và giờ thì người ta vừa nói rồi."
+      }
+     ]
+    },
+    {
+     "speaker": "Mitarbeiterin",
+     "text": "Von Gleis drei. Das macht neunundvierzig Euro.",
+     "vi": "Đường ray số ba. Tổng cộng 49 euro."
+    },
+    {
+     "choose": [
+      {
+       "text": "Darf ich mit Karte bezahlen?",
+       "ok": true,
+       "why_vi": "Xin phép trả bằng thẻ: lịch sự."
+      },
+      {
+       "text": "Darfst ich mit Karte bezahlen?",
+       "ok": false,
+       "why_vi": "ich → darf."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "sehe",
+     "er",
+     "nicht."
+    ],
+    "wrong": 2,
+    "fix": "ihn",
+    "why_vi": "er làm tân ngữ → ihn."
+   },
+   {
+    "words": [
+     "Darfst",
+     "ich",
+     "hier",
+     "sitzen?"
+    ],
+    "wrong": 0,
+    "fix": "Darf",
+    "why_vi": "ich → darf."
+   },
+   {
+    "words": [
+     "Ich",
+     "fliege",
+     "in",
+     "Berlin."
+    ],
+    "wrong": 2,
+    "fix": "nach",
+    "why_vi": "Đến thành phố → nach."
+   },
+   {
+    "words": [
+     "Der",
+     "Zug",
+     "hat",
+     "Verspätungen",
+     "heute."
+    ],
+    "wrong": 3,
+    "fix": "Verspätung",
+    "why_vi": "Cụm cố định: Verspätung haben (số ít)."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Hier ___ man nicht rauchen.",
+    "options": [
+     "darf",
+     "darfst",
+     "dürfen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Der Bus? Ich sehe ___ nicht.",
+    "options": [
+     "er",
+     "ihn",
+     "ihm"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "Der Zug abfährt um acht.",
+     "Der Zug fährt um acht ab.",
+     "Der Zug fährt ab um acht."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wir fliegen ___ Hanoi.",
+    "options": [
+     "nach",
+     "in",
+     "an"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Kannst du ___ abholen? (đón tôi)",
+    "options": [
+     "ich",
+     "mich",
+     "mir"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Verspätung\" nghĩa là gì?",
+    "options": [
+     "sự trễ giờ",
+     "giờ đến",
+     "vé"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Flughafen\" nghĩa là gì?",
+    "options": [
+     "sân bay",
+     "máy bay",
+     "bến cảng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"vé tàu xe\"",
+    "answer": [
+     "die Fahrkarte"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Chia động từ: du ___ (dürfen)",
+    "answer": [
+     "darfst"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Der Zug nach Köln fährt von Gleis acht ab.",
+    "q_vi": "Đường ray số mấy?",
+    "options": [
+     "6",
+     "8",
+     "18"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Der Bus hat zehn Minuten Verspätung.",
+    "q_vi": "Xe buýt trễ bao lâu?",
+    "options": [
+     "10 phút",
+     "2 phút",
+     "12 phút"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "RE nach Potsdam: Abfahrt 9.40 Uhr, Gleis 12, heute 10 Minuten Verspätung.",
+    "q_vi": "Tàu đi Potsdam thế nào?",
+    "options": [
+     "đúng giờ",
+     "trễ 10 phút",
+     "bị hủy"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "review_from": []
+}

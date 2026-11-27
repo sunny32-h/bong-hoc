@@ -15,6 +15,8 @@ import { progressScreen } from './screens/progress.js';
 import { calendarScreen } from './screens/calendar.js';
 import { settingsScreen } from './screens/settings.js';
 import { mistakesScreen } from './screens/mistakes.js';
+import { placementScreen } from './screens/placement.js';
+import { leveltestScreen } from './screens/leveltest.js';
 
 const TABS = [
   { id: 'home', label: 'Hôm nay', icon: 'home' },
@@ -27,6 +29,7 @@ const TABS = [
 const ROUTES = {
   home: homeScreen, path: pathScreen, unit: unitScreen, game: gameScreen, test: testScreen,
   review: reviewScreen, progress: progressScreen, calendar: calendarScreen, settings: settingsScreen, mistakes: mistakesScreen,
+  placement: placementScreen, leveltest: leveltestScreen,
 };
 
 let main, tabbar, switcher, cleanup = [];
@@ -72,7 +75,7 @@ async function route() {
   window.speechSynthesis?.cancel();
   const r = parseHash();
   const screen = ROUTES[r.name] || homeScreen;
-  const tabId = TABS.some((t) => t.id === r.name) ? r.name : (r.name === 'unit' || r.name === 'game' || r.name === 'test' ? 'path' : '');
+  const tabId = TABS.some((t) => t.id === r.name) ? r.name : (['unit', 'game', 'test', 'leveltest', 'placement'].includes(r.name) ? 'path' : '');
   // Mở unit/game/kiểm tra của khóa nào thì khóa đó thành khóa đang học
   if (['unit', 'game', 'test'].includes(r.name) && r.args[0] && LANGS[r.args[0].split('-')[0]]) {
     store.state.activeCourse = r.args[0].split('-')[0];

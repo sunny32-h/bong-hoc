@@ -1,0 +1,140 @@
+{
+ "id": "en-a1-u00", "level": "A1", "order": 0,
+ "title": "Sounds of English", "title_vi": "Âm tiếng Anh",
+ "can_do_vi": ["Tôi phân biệt được các cặp âm người Việt hay nhầm: ship/sheep, think/sink, light/right.", "Tôi đọc rõ âm cuối, không nuốt chữ.", "Tôi đọc được phiên âm IPA cơ bản."],
+ "vocab": [
+  {"noun": "ship", "art": "a", "pl": "ships", "ps": "s", "vi": "con tàu", "ex": "The ship is very big.", "exvi": "Con tàu rất lớn.", "tip": "/ɪ/ ngắn, gọn: ship. Đừng kéo dài thành sheep."},
+  {"noun": "sheep", "art": "a", "pl": "sheep", "ps": "irregular", "irr": true, "vi": "con cừu", "ex": "There is a sheep in the field.", "exvi": "Có một con cừu trên cánh đồng.", "tip": "/i/ dài, căng miệng như cười. Số nhiều vẫn là sheep."},
+  {"verb": "live", "s3": "lives", "past": "lived", "vi": "sống", "ex": "I live in Hanoi.", "exvi": "Tôi sống ở Hà Nội.", "tip": "live /ɪ/ ngắn khác leave /i/ dài."},
+  {"verb": "leave", "s3": "leaves", "past": "left", "irr": true, "vi": "rời đi, khởi hành", "ex": "The bus leaves at six.", "exvi": "Xe buýt khởi hành lúc sáu giờ."},
+  {"verb": "think", "s3": "thinks", "past": "thought", "irr": true, "vi": "nghĩ", "ex": "I think so.", "exvi": "Tôi nghĩ vậy.", "tip": "/θ/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi. Không đọc thành \"s\" hay \"th\" tiếng Việt."},
+  {"noun": "sink", "art": "a", "pl": "sinks", "ps": "s", "vi": "bồn rửa", "ex": "The sink is in the kitchen.", "exvi": "Bồn rửa ở trong bếp.", "tip": "sink /s/ khác think /θ/."},
+  {"word": "three", "pos": "num", "vi": "ba", "ex": "I have three sisters.", "exvi": "Tôi có ba chị em gái.", "tip": "three /θr/ khác tree /tr/."},
+  {"noun": "tree", "art": "a", "pl": "trees", "ps": "z", "vi": "cái cây", "ex": "The tree is very tall.", "exvi": "Cái cây rất cao."},
+  {"word": "this", "pos": "det", "vi": "cái này", "ex": "This is my bag.", "exvi": "Đây là túi của tôi.", "tip": "/ð/: lưỡi giữa hai răng nhưng rung cổ họng (có tiếng). Không đọc thành \"d\" hay \"z\"."},
+  {"noun": "light", "art": "a", "pl": "lights", "ps": "s", "vi": "ánh sáng, đèn", "ex": "Turn on the light, please.", "exvi": "Bật đèn lên giúp tôi.", "tip": "/l/: đầu lưỡi chạm lợi trên. /r/ (right): lưỡi cong lên, không chạm."},
+  {"word": "right", "pos": "adj", "vi": "đúng; bên phải", "ex": "That's right!", "exvi": "Đúng rồi!"},
+  {"word": "bad", "pos": "adj", "vi": "tệ, xấu", "ex": "The weather is bad today.", "exvi": "Hôm nay thời tiết xấu.", "tip": "/æ/ (bad): mở miệng rộng, khác /ɛ/ (bed)."},
+  {"noun": "bed", "art": "a", "pl": "beds", "ps": "z", "vi": "cái giường", "ex": "The bed is big.", "exvi": "Cái giường to.", "tip": "Âm cuối /d/ phải có tiếng: bed, không phải \"bét\"."},
+  {"noun": "cap", "art": "a", "pl": "caps", "ps": "s", "vi": "mũ lưỡi trai", "ex": "This is my cap.", "exvi": "Đây là mũ của tôi.", "tip": "cap /æ/ khác cup /ʌ/."},
+  {"noun": "cup", "art": "a", "pl": "cups", "ps": "s", "vi": "cái tách", "ex": "A cup of tea, please.", "exvi": "Cho tôi một tách trà.", "tip": "/ʌ/ ngắn, giống \"ă\" tiếng Việt."}
+ ],
+ "grammar": {
+  "id": "en-g-sounds",
+  "title_vi": "Những âm người Việt hay sai",
+  "explain_vi": [
+   "Âm cuối: tiếng Việt nuốt âm cuối (cát, cạp), còn tiếng Anh phải bật rõ: cat /t/, cap /p/, bed /d/, bag /ɡ/. Thiếu âm cuối, người nghe có thể hiểu sai từ.",
+   "Nguyên âm dài và ngắn: ship /ɪ/ – sheep /i/, live /ɪ/ – leave /i/, full /ʊ/ – fool /u/. Âm dài căng miệng, kéo dài hơn.",
+   "/θ/ (think, three) và /ð/ (this, the): lưỡi đặt giữa hai hàm răng. /θ/ chỉ có hơi, /ð/ có rung cổ họng. Đừng thay bằng \"s\", \"t\" hay \"d\".",
+   "/l/ và /r/: light – right. /l/ đầu lưỡi chạm lợi trên; /r/ lưỡi cong lên, không chạm vào đâu.",
+   "/æ/ – /ɛ/ – /ʌ/: bad – bed – bud, cap – cup. /æ/ mở miệng rộng như vừa nói \"a\" vừa nói \"e\".",
+   "Cụm phụ âm: tiếng Việt không có, nên hay chêm \"ơ\": street không phải \"sơ-tờ-rít\". Đọc liền: /striːt/.",
+   "IPA là bộ ký hiệu phiên âm. App hiện IPA giọng Mỹ dưới mỗi từ (tắt được trong Cài đặt)."
+  ],
+  "table": {
+   "head": ["cặp âm", "ví dụ", "mẹo"],
+   "rows": [
+    ["/ɪ/ – /i/", "ship – sheep", "ngắn – dài, căng miệng"], ["/θ/ – /s/", "think – sink", "lưỡi giữa răng – lưỡi sau răng"],
+    ["/θ/ – /t/", "three – tree", "thổi hơi – bật"], ["/l/ – /r/", "light – right", "chạm lợi – cong lưỡi"],
+    ["/æ/ – /ɛ/", "bad – bed", "mở rộng – mở vừa"], ["/æ/ – /ʌ/", "cap – cup", "mở rộng – ngắn như ă"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có 6 thanh điệu và âm cuối không bật hơi. Tiếng Anh không có thanh điệu nhưng có trọng âm (PHO-to, ho-TEL) và âm cuối phải rõ. Người Việt hay: nuốt âm cuối (book thành \"búc\"), bỏ đuôi -s, đọc \"th\" thành \"t\" hoặc \"s\", và thêm thanh dấu khi đọc từ tiếng Anh.",
+  "correct": ["I think so.", "This is a ship.", "Three trees.", "That's right."],
+  "wrong": [
+   {"text": "I sink so. (định nói \"I think so\")", "fix": "I think so.", "why_vi": "/θ/ không phải /s/: sink = bồn rửa."},
+   {"text": "Tree sisters (định nói 3 chị em)", "fix": "Three sisters", "why_vi": "three /θr/, tree /tr/ là cái cây."},
+   {"text": "I want to leave in Hanoi.", "fix": "I want to live in Hanoi.", "why_vi": "live /ɪ/ = sống; leave /i/ = rời đi."},
+   {"text": "Turn on the right.", "fix": "Turn on the light.", "why_vi": "light = đèn; right = bên phải."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở quầy lễ tân",
+  "lines": [
+   {"speaker": "Guest", "text": "Hi! I think this is my room key.", "vi": "Chào! Tôi nghĩ đây là chìa khóa phòng tôi."},
+   {"speaker": "Receptionist", "text": "That's right. Room three oh three.", "vi": "Đúng rồi. Phòng 303."},
+   {"speaker": "Guest", "text": "Thanks. Is there a light in the bathroom? It's very dark.", "vi": "Cảm ơn. Phòng tắm có đèn không? Tối quá."},
+   {"speaker": "Receptionist", "text": "Yes, the switch is on the right.", "vi": "Có, công tắc ở bên phải."},
+   {"speaker": "Guest", "text": "And can I have a cup of tea?", "vi": "Cho tôi một tách trà được không?"},
+   {"speaker": "Receptionist", "text": "Of course!", "vi": "Tất nhiên!"}
+  ],
+  "questions": [
+   {"q_vi": "Phòng số mấy?", "options": ["203", "303", "313"], "answer": 1},
+   {"q_vi": "Công tắc đèn ở đâu?", "options": ["bên trái", "bên phải", "ngoài cửa"], "answer": 1},
+   {"q_vi": "Khách xin gì?", "options": ["một tách trà", "một cái mũ", "một cái giường"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Câu luyện miệng",
+  "text": "Three thin sheep sleep under a tree. This ship is big, but that ship is small. I think the light on the right is bad. A cap and a cup are on the bed.",
+  "vi": "Ba con cừu gầy ngủ dưới gốc cây. Con tàu này to, nhưng con tàu kia nhỏ. Tôi nghĩ cái đèn bên phải bị hỏng. Một cái mũ và một cái tách ở trên giường.",
+  "questions": [
+   {"q_vi": "Có mấy con cừu?", "options": ["2", "3", "4"], "answer": 1},
+   {"q_vi": "Cừu ngủ ở đâu?", "options": ["dưới gốc cây", "trên tàu", "trên giường"], "answer": 0},
+   {"q_vi": "Cái gì ở trên giường?", "options": ["mũ và tách", "cừu", "đèn"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "I think so.", "vi": "Tôi nghĩ vậy. (/θ/)"},
+  {"text": "Three trees.", "vi": "Ba cái cây. (/θr/ và /tr/)"},
+  {"text": "A ship and a sheep.", "vi": "Một con tàu và một con cừu. (/ɪ/ và /i/)"},
+  {"text": "The light is on the right.", "vi": "Đèn ở bên phải. (/l/ và /r/)"},
+  {"text": "This bed is bad.", "vi": "Cái giường này tệ. (/ð/, /ɛ/, /æ/, âm cuối /d/)"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "I think so.", "vi": "Tôi nghĩ vậy."},
+   {"answer": "This is my cap.", "vi": "Đây là mũ của tôi."},
+   {"answer": "I live in Hanoi.", "vi": "Tôi sống ở Hà Nội."},
+   {"answer": "The light is on the right.", "vi": "Đèn ở bên phải."}
+  ],
+  "gap": [
+   {"text": "I ___ in Da Nang.", "vi": "Tôi sống ở Đà Nẵng.", "options": ["live", "leave"], "answer": "live", "hint_vi": "sống = live /ɪ/"},
+   {"text": "I ___ you are right.", "vi": "Tôi nghĩ bạn đúng.", "options": ["think", "sink"], "answer": "think", "hint_vi": "nghĩ = think /θ/"},
+   {"text": "I have ___ brothers.", "vi": "Tôi có ba anh em trai.", "options": ["three", "tree"], "answer": "three", "hint_vi": "ba = three"},
+   {"text": "Turn on the ___.", "vi": "Bật đèn lên.", "options": ["light", "right"], "answer": "light", "hint_vi": "đèn = light"},
+   {"text": "A ___ of coffee, please.", "vi": "Cho tôi một tách cà phê.", "options": ["cup", "cap"], "answer": "cup", "hint_vi": "tách = cup /ʌ/"},
+   {"text": "The ___ is in the bedroom.", "vi": "Cái giường ở trong phòng ngủ.", "options": ["bed", "bad"], "answer": "bed", "hint_vi": "giường = bed /ɛ/"}
+  ],
+  "dictation": [
+   {"text": "I think so.", "vi": "Tôi nghĩ vậy."},
+   {"text": "This is my bed.", "vi": "Đây là giường của tôi."},
+   {"text": "Three cups of tea.", "vi": "Ba tách trà."}
+  ],
+  "dialogue": {
+   "title_vi": "Nhờ khách nhắc lại", "scene_vi": "Mày không nghe rõ một vị khách nói gì.",
+   "turns": [
+    {"speaker": "Tourist", "text": "Is the ship leaving at three?", "vi": "Tàu khởi hành lúc ba giờ phải không?"},
+    {"choose": [
+     {"text": "Sorry, the ship or the sheep?", "ok": true, "why_vi": "Hỏi lại cho rõ: lịch sự và vui."},
+     {"text": "Sorry, I sink so.", "ok": false, "why_vi": "sink = bồn rửa. Phải là think /θ/."}
+    ]},
+    {"speaker": "Tourist", "text": "The ship! The boat to Ha Long.", "vi": "Con tàu! Tàu đi Hạ Long ấy."},
+    {"choose": [
+     {"text": "Yes, that's right. It leaves at three.", "ok": true, "why_vi": "Đúng rồi, khởi hành lúc ba giờ."},
+     {"text": "Yes, that's light. It lives at tree.", "ok": false, "why_vi": "Nhầm l/r, live/leave và three/tree: câu thành vô nghĩa."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "sink", "so."], "wrong": 1, "fix": "think", "why_vi": "nghĩ = think /θ/."},
+   {"words": ["I", "leave", "in", "Hanoi."], "wrong": 1, "fix": "live", "why_vi": "sống ở = live in."},
+   {"words": ["I", "have", "tree", "sisters."], "wrong": 2, "fix": "three", "why_vi": "ba = three."},
+   {"words": ["Turn", "on", "the", "right."], "wrong": 3, "fix": "light.", "why_vi": "đèn = light."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "listen", "skill": "listening", "audio": "sheep", "q_vi": "Nghe và chọn từ đúng", "options": ["ship", "sheep"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "think", "q_vi": "Nghe và chọn từ đúng", "options": ["think", "sink"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "right", "q_vi": "Nghe và chọn từ đúng", "options": ["light", "right"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "cup", "q_vi": "Nghe và chọn từ đúng", "options": ["cap", "cup"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "three", "q_vi": "Nghe và chọn từ đúng", "options": ["three", "tree"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Âm /θ/ trong \"think\" đọc thế nào?", "options": ["lưỡi giữa hai răng, thổi hơi", "như chữ s", "như chữ t"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Từ nào có nguyên âm DÀI?", "options": ["ship", "sheep", "live"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Đọc \"bed\" đúng là?", "options": ["bật rõ /d/ cuối", "nuốt âm cuối như \"bét\""], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sink\" nghĩa là gì?", "options": ["bồn rửa", "suy nghĩ", "con tàu"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"leave\" nghĩa là gì?", "options": ["rời đi", "sống", "lá cây (số nhiều)"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"con cừu\"", "answer": ["sheep", "a sheep"]},
+  {"type": "mc", "skill": "reading", "passage": "Three thin sheep sleep under a tree.", "q_vi": "Cừu ngủ ở đâu?", "options": ["dưới gốc cây", "trên tàu"], "answer": 0}
+ ]}
+}

@@ -2,9 +2,10 @@
 import { h, clear, shuffle, fill } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { feedback, say, mascotSays } from '../ui/widgets.js';
+import { getLang } from '../lang/index.js';
 
 export function derdiedasPool(unit) {
-  const rules = unit.grammar.rules_vi || {};
+  const rules = { ...getLang('de').genderRules, ...(unit.grammar.rules_vi || {}) };
   return shuffle(unit.vocab.filter((v) => v.pos === 'noun')).map((v) => ({
     prompt: `___ ${v.lemma}`, word: v.lemma, options: ['der', 'die', 'das'], answer: v.article,
     hint: rules[v.rule || 'none'] || '', speak: `${v.article} ${v.lemma}`,

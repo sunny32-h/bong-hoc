@@ -1,0 +1,717 @@
+{
+ "id": "de-a1-u13",
+ "level": "A1",
+ "order": 13,
+ "title": "Arbeit & Beruf",
+ "title_vi": "Công việc và nghề nghiệp",
+ "can_do_vi": [
+  "Tôi có thể nói nghề của mình và hỏi nghề người khác.",
+  "Tôi biết dạng nam/nữ của tên nghề (Lehrer – Lehrerin).",
+  "Tôi có thể kể ngắn về quá khứ với war và hatte."
+ ],
+ "vocab": [
+  {
+   "noun": "Beruf",
+   "g": "m",
+   "pl": "Berufe",
+   "vi": "nghề nghiệp",
+   "ex": "Was sind Sie von Beruf?",
+   "exvi": "Ông/bà làm nghề gì?",
+   "tip": "Hỏi nghề: Was sind Sie von Beruf? / Was machst du beruflich?"
+  },
+  {
+   "noun": "Arbeit",
+   "g": "f",
+   "pl": "Arbeiten",
+   "vi": "công việc",
+   "ex": "Die Arbeit ist interessant.",
+   "exvi": "Công việc thú vị."
+  },
+  {
+   "noun": "Lehrer",
+   "g": "m",
+   "pl": "Lehrer",
+   "vi": "giáo viên (nam)",
+   "ex": "Mein Vater ist Lehrer.",
+   "exvi": "Bố tôi là giáo viên.",
+   "tip": "Nói nghề KHÔNG dùng mạo từ: Er ist Lehrer."
+  },
+  {
+   "noun": "Lehrerin",
+   "g": "f",
+   "pl": "Lehrerinnen",
+   "vi": "giáo viên (nữ)",
+   "ex": "Sie ist Lehrerin.",
+   "exvi": "Cô ấy là giáo viên.",
+   "rule": "in"
+  },
+  {
+   "noun": "Student",
+   "g": "m",
+   "pl": "Studenten",
+   "vi": "sinh viên (nam)",
+   "ex": "Er ist Student.",
+   "exvi": "Anh ấy là sinh viên."
+  },
+  {
+   "noun": "Studentin",
+   "g": "f",
+   "pl": "Studentinnen",
+   "vi": "sinh viên (nữ)",
+   "ex": "Ich bin Studentin.",
+   "exvi": "Tôi là sinh viên.",
+   "rule": "in"
+  },
+  {
+   "noun": "Kellner",
+   "g": "m",
+   "pl": "Kellner",
+   "vi": "bồi bàn (nam)",
+   "ex": "Der Kellner bringt den Kaffee.",
+   "exvi": "Anh bồi bàn mang cà phê ra."
+  },
+  {
+   "noun": "Kellnerin",
+   "g": "f",
+   "pl": "Kellnerinnen",
+   "vi": "bồi bàn (nữ)",
+   "ex": "Sie arbeitet als Kellnerin.",
+   "exvi": "Cô ấy làm bồi bàn.",
+   "rule": "in",
+   "tip": "arbeiten als + nghề (không mạo từ)."
+  },
+  {
+   "noun": "Koch",
+   "g": "m",
+   "pl": "Köche",
+   "vi": "đầu bếp (nam)",
+   "ex": "Der Koch kocht sehr gut.",
+   "exvi": "Đầu bếp nấu rất ngon."
+  },
+  {
+   "noun": "Köchin",
+   "g": "f",
+   "pl": "Köchinnen",
+   "vi": "đầu bếp (nữ)",
+   "ex": "Meine Mutter war Köchin.",
+   "exvi": "Mẹ tôi từng là đầu bếp.",
+   "rule": "in",
+   "tip": "Đổi nguyên âm khi thêm -in: Koch → Köchin, Arzt → Ärztin."
+  },
+  {
+   "noun": "Büro",
+   "g": "n",
+   "pl": "Büros",
+   "vi": "văn phòng",
+   "ex": "Ich arbeite im Büro.",
+   "exvi": "Tôi làm việc ở văn phòng.",
+   "tip": "Trọng âm cuối: bü-RO."
+  },
+  {
+   "noun": "Firma",
+   "g": "f",
+   "pl": "Firmen",
+   "vi": "công ty",
+   "ex": "Die Firma ist groß.",
+   "exvi": "Công ty lớn.",
+   "tip": "Số nhiều đặc biệt: die Firmen."
+  },
+  {
+   "noun": "Reiseführer",
+   "g": "m",
+   "pl": "Reiseführer",
+   "vi": "hướng dẫn viên du lịch (nam); sách hướng dẫn du lịch",
+   "ex": "Er arbeitet als Reiseführer.",
+   "exvi": "Anh ấy làm hướng dẫn viên du lịch.",
+   "rule": "compound",
+   "tip": "Hai nghĩa: người dẫn tour và cuốn sách hướng dẫn. Người dẫn đoàn cũng gọi là Reiseleiter."
+  },
+  {
+   "noun": "Reiseführerin",
+   "g": "f",
+   "pl": "Reiseführerinnen",
+   "vi": "hướng dẫn viên du lịch (nữ)",
+   "ex": "Ich möchte Reiseführerin werden.",
+   "exvi": "Tôi muốn trở thành hướng dẫn viên du lịch.",
+   "rule": "in"
+  },
+  {
+   "verb": "studieren",
+   "p3": "studiert",
+   "pf": "hat studiert",
+   "vi": "học đại học, nghiên cứu",
+   "ex": "Ich studiere Tourismus.",
+   "exvi": "Tôi học ngành du lịch.",
+   "forms": [
+    "studiere"
+   ],
+   "tip": "Động từ -ieren không có ge- ở Perfekt: hat studiert. studieren = học ở đại học; lernen = học nói chung."
+  },
+  {
+   "word": "arbeitslos",
+   "pos": "adj",
+   "vi": "thất nghiệp",
+   "ex": "Er ist zurzeit arbeitslos.",
+   "exvi": "Hiện anh ấy thất nghiệp."
+  }
+ ],
+ "grammar": {
+  "id": "de-g-berufe-praeteritum-sein-haben",
+  "title_vi": "Tên nghề nam/nữ · nói nghề không dùng mạo từ · war và hatte",
+  "explain_vi": [
+   "Phần lớn tên nghề có dạng nữ thêm -in (luôn là die): der Lehrer → die Lehrerin, der Student → die Studentin. Số nhiều của dạng nữ: -innen (Lehrerinnen).",
+   "Có từ đổi nguyên âm khi thêm -in: der Koch → die Köchin, der Arzt → die Ärztin.",
+   "Nói nghề của ai đó KHÔNG dùng mạo từ: Ich bin Studentin. Er ist Koch. Hoặc: Sie arbeitet als Kellnerin.",
+   "Kể quá khứ với sein và haben dùng Präteritum: ich war, du warst, er/sie war, wir waren, ihr wart, sie/Sie waren; ich hatte, du hattest, er/sie hatte, wir hatten, ihr hattet, sie/Sie hatten.",
+   "Ví dụ: Früher war ich Kellnerin. Gestern hatte ich keine Zeit."
+  ],
+  "table": {
+   "head": [
+    "",
+    "sein (quá khứ)",
+    "haben (quá khứ)"
+   ],
+   "rows": [
+    [
+     "ich",
+     "war",
+     "hatte"
+    ],
+    [
+     "du",
+     "warst",
+     "hattest"
+    ],
+    [
+     "er/sie/es",
+     "war",
+     "hatte"
+    ],
+    [
+     "wir",
+     "waren",
+     "hatten"
+    ],
+    [
+     "ihr",
+     "wart",
+     "hattet"
+    ],
+    [
+     "sie/Sie",
+     "waren",
+     "hatten"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt nói \"Tôi là một giáo viên\" hoặc \"Tôi là giáo viên\" đều được. Tiếng Đức nói nghề thì bỏ mạo từ: Ich bin Lehrerin (không nói eine Lehrerin). Tiếng Việt chỉ cần thêm \"đã, từng\" để nói quá khứ, tiếng Đức phải đổi động từ: bin → war, habe → hatte.",
+  "correct": [
+   "Ich bin Studentin.",
+   "Er arbeitet als Koch.",
+   "Früher war ich Kellnerin.",
+   "Gestern hatte ich keine Zeit."
+  ],
+  "wrong": [
+   {
+    "text": "Ich bin eine Studentin.",
+    "fix": "Ich bin Studentin.",
+    "why_vi": "Nói nghề không dùng mạo từ."
+   },
+   {
+    "text": "Sie ist Lehrer.",
+    "fix": "Sie ist Lehrerin.",
+    "why_vi": "Nữ → dạng -in."
+   },
+   {
+    "text": "Gestern ich war krank.",
+    "fix": "Gestern war ich krank.",
+    "why_vi": "Động từ ở vị trí 2."
+   },
+   {
+    "text": "Wir war im Büro.",
+    "fix": "Wir waren im Büro.",
+    "why_vi": "wir → waren."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi nghề trong buổi giao lưu",
+  "lines": [
+   {
+    "speaker": "Herr Koch",
+    "text": "Was sind Sie von Beruf, Frau Tran?",
+    "vi": "Bà Trần làm nghề gì?"
+   },
+   {
+    "speaker": "Frau Tran",
+    "text": "Ich bin Reiseführerin. Ich zeige Touristen Hanoi und Ha Long.",
+    "vi": "Tôi là hướng dẫn viên du lịch. Tôi dẫn khách đi Hà Nội và Hạ Long."
+   },
+   {
+    "speaker": "Herr Koch",
+    "text": "Interessant! Und früher?",
+    "vi": "Thú vị quá! Còn trước đây?"
+   },
+   {
+    "speaker": "Frau Tran",
+    "text": "Früher war ich Lehrerin. Aber ich hatte wenig Zeit für Reisen.",
+    "vi": "Trước đây tôi là giáo viên. Nhưng tôi có ít thời gian đi du lịch."
+   },
+   {
+    "speaker": "Frau Tran",
+    "text": "Und Sie? Was machen Sie beruflich?",
+    "vi": "Còn ông? Ông làm nghề gì?"
+   },
+   {
+    "speaker": "Herr Koch",
+    "text": "Ich heiße Koch, aber ich bin kein Koch! Ich arbeite in einer Firma in Hamburg.",
+    "vi": "Tôi tên là Koch, nhưng tôi không phải đầu bếp! Tôi làm ở một công ty ở Hamburg."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Bây giờ bà Trần làm nghề gì?",
+    "options": [
+     "hướng dẫn viên du lịch",
+     "giáo viên",
+     "đầu bếp"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Trước đây bà Trần làm nghề gì?",
+    "options": [
+     "bồi bàn",
+     "giáo viên",
+     "sinh viên"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Ông Koch có phải đầu bếp không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Ông Koch làm việc ở đâu?",
+    "options": [
+     "ở một công ty ở Hamburg",
+     "ở nhà hàng",
+     "ở trường học"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Hồ sơ trên trang tìm việc",
+  "text": "Name: Minh Pham. Ich bin 26 Jahre alt. Ich habe in Hue Tourismus studiert. Von 2021 bis 2023 war ich Kellner in einem Hotel in Da Nang. Jetzt arbeite ich als Reiseführer. Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch. Ich suche Arbeit bei einer Reisefirma in Deutschland.",
+  "vi": "Tên: Phạm Minh. Tôi 26 tuổi. Tôi học ngành du lịch ở Huế. Từ 2021 đến 2023 tôi làm bồi bàn ở một khách sạn ở Đà Nẵng. Hiện tôi làm hướng dẫn viên du lịch. Tôi nói tiếng Việt, tiếng Anh và một chút tiếng Đức. Tôi tìm việc ở một công ty du lịch tại Đức.",
+  "questions": [
+   {
+    "q_vi": "Minh học ngành gì?",
+    "options": [
+     "du lịch",
+     "y khoa",
+     "nấu ăn"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "2021–2023 Minh làm gì?",
+    "options": [
+     "bồi bàn ở khách sạn",
+     "giáo viên",
+     "sinh viên"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Bây giờ Minh làm gì?",
+    "options": [
+     "hướng dẫn viên du lịch",
+     "đầu bếp",
+     "thất nghiệp"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Minh muốn làm việc ở đâu?",
+    "options": [
+     "Việt Nam",
+     "Đức",
+     "Anh"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Was sind Sie von Beruf?",
+    "vi": "Ông/bà làm nghề gì?"
+   },
+   {
+    "text": "Ich bin Studentin.",
+    "vi": "Tôi là sinh viên (nữ)."
+   },
+   {
+    "text": "Ich studiere Tourismus.",
+    "vi": "Tôi học ngành du lịch."
+   },
+   {
+    "text": "Ich möchte Reiseführerin werden.",
+    "vi": "Tôi muốn trở thành hướng dẫn viên du lịch."
+   },
+   {
+    "text": "Früher war ich Kellnerin.",
+    "vi": "Trước đây tôi làm bồi bàn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich bin Studentin.",
+    "vi": "Tôi là sinh viên (nữ)."
+   },
+   {
+    "answer": "Er arbeitet als Koch.",
+    "vi": "Anh ấy làm đầu bếp."
+   },
+   {
+    "answer": "Was sind Sie von Beruf?",
+    "vi": "Ông/bà làm nghề gì?"
+   },
+   {
+    "answer": "Früher war ich Lehrerin.",
+    "vi": "Trước đây tôi là giáo viên."
+   },
+   {
+    "answer": "Gestern hatte ich keine Zeit.",
+    "vi": "Hôm qua tôi không có thời gian."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Sie ist ___.",
+    "vi": "Cô ấy là giáo viên.",
+    "options": [
+     "Lehrerin",
+     "eine Lehrerin",
+     "Lehrer"
+    ],
+    "answer": "Lehrerin",
+    "hint_vi": "nữ → -in, không mạo từ"
+   },
+   {
+    "text": "Früher ___ ich Kellner.",
+    "vi": "Trước đây tôi là bồi bàn.",
+    "options": [
+     "war",
+     "bin",
+     "hatte"
+    ],
+    "answer": "war",
+    "hint_vi": "sein ở quá khứ: war"
+   },
+   {
+    "text": "Wir ___ gestern keine Zeit.",
+    "vi": "Hôm qua chúng tôi không có thời gian.",
+    "options": [
+     "hatten",
+     "hatte",
+     "waren"
+    ],
+    "answer": "hatten",
+    "hint_vi": "wir hatten"
+   },
+   {
+    "text": "Er arbeitet ___ Reiseführer.",
+    "vi": "Anh ấy làm hướng dẫn viên.",
+    "options": [
+     "als",
+     "wie"
+    ],
+    "answer": "als",
+    "hint_vi": "arbeiten als + nghề"
+   },
+   {
+    "text": "Dạng nữ của \"der Koch\": die ___",
+    "vi": "đầu bếp nữ",
+    "answer": "Köchin",
+    "hint_vi": "o → ö + -in"
+   },
+   {
+    "text": "Du ___ gestern krank.",
+    "vi": "Hôm qua bạn bị ốm.",
+    "options": [
+     "warst",
+     "war",
+     "wart"
+    ],
+    "answer": "warst",
+    "hint_vi": "du warst"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich bin Reiseführerin.",
+    "vi": "Tôi là hướng dẫn viên du lịch."
+   },
+   {
+    "text": "Er war Lehrer.",
+    "vi": "Ông ấy từng là giáo viên."
+   },
+   {
+    "text": "Ich arbeite im Büro.",
+    "vi": "Tôi làm việc ở văn phòng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về nghề hướng dẫn viên",
+   "scene_vi": "Một vị khách tò mò về công việc của mày (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Berg",
+     "text": "Sind Sie schon lange Reiseführerin?",
+     "vi": "Cô làm hướng dẫn viên lâu chưa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Nein, erst zwei Jahre. Früher war ich Studentin.",
+       "ok": true,
+       "why_vi": "Mới hai năm, trước đó là sinh viên: dùng war đúng."
+      },
+      {
+       "text": "Nein, erst zwei Jahre. Früher ich war Studentin.",
+       "ok": false,
+       "why_vi": "Sau Früher, động từ war phải đứng vị trí 2."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Berg",
+     "text": "Was haben Sie studiert?",
+     "vi": "Cô học ngành gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich habe Tourismus studiert.",
+       "ok": true,
+       "why_vi": "Đúng (studiert không có ge-)."
+      },
+      {
+       "text": "Ich habe Tourismus gestudiert.",
+       "ok": false,
+       "why_vi": "Động từ -ieren không có ge-: studiert."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Berg",
+     "text": "Und Ihr Mann? Ist er auch Reiseführer?",
+     "vi": "Còn chồng cô? Anh ấy cũng là hướng dẫn viên à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Nein, er ist Koch.",
+       "ok": true,
+       "why_vi": "Nói nghề không mạo từ."
+      },
+      {
+       "text": "Nein, er ist ein Köchin.",
+       "ok": false,
+       "why_vi": "Chồng (nam) → Koch, và bỏ mạo từ."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Er",
+     "ist",
+     "Köchin."
+    ],
+    "wrong": 2,
+    "fix": "Koch.",
+    "why_vi": "Nam → Koch (dạng nữ mới là Köchin)."
+   },
+   {
+    "words": [
+     "Sie",
+     "ist",
+     "Lehrer."
+    ],
+    "wrong": 2,
+    "fix": "Lehrerin.",
+    "why_vi": "Nữ → Lehrerin."
+   },
+   {
+    "words": [
+     "Wir",
+     "war",
+     "im",
+     "Büro."
+    ],
+    "wrong": 1,
+    "fix": "waren",
+    "why_vi": "wir → waren."
+   },
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "Tourismus",
+     "gestudiert."
+    ],
+    "wrong": 3,
+    "fix": "studiert.",
+    "why_vi": "-ieren không có ge-."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Tôi là sinh viên (nữ)\":",
+    "options": [
+     "Ich bin eine Studentin.",
+     "Ich bin Studentin.",
+     "Ich bin Student."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Gestern ___ ich krank.",
+    "options": [
+     "war",
+     "bin",
+     "hatte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Sie (họ) ___ keine Zeit.",
+    "options": [
+     "hatte",
+     "hatten",
+     "hattet"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Dạng nữ của \"der Arzt\":",
+    "options": [
+     "die Arztin",
+     "die Ärztin",
+     "die Ärzte"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "Früher war ich Kellnerin.",
+     "Früher ich war Kellnerin.",
+     "Früher war Kellnerin ich."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Firma\" nghĩa là gì?",
+    "options": [
+     "công ty",
+     "văn phòng",
+     "nghề"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"arbeitslos\" nghĩa là gì?",
+    "options": [
+     "thất nghiệp",
+     "chăm chỉ",
+     "bận rộn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"hướng dẫn viên du lịch (nữ)\"",
+    "answer": [
+     "die Reiseführerin"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của sein: wir ___",
+    "answer": [
+     "waren"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Früher war ich Lehrerin.",
+    "q_vi": "Trước đây người nói làm nghề gì?",
+    "options": [
+     "giáo viên",
+     "bồi bàn",
+     "đầu bếp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich arbeite als Reiseführer.",
+    "q_vi": "Người nói làm nghề gì?",
+    "options": [
+     "hướng dẫn viên du lịch",
+     "tài xế",
+     "sinh viên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Von 2021 bis 2023 war ich Kellner in einem Hotel.",
+    "q_vi": "Từ 2021 đến 2023 người viết làm gì?",
+    "options": [
+     "bồi bàn",
+     "hướng dẫn viên",
+     "đầu bếp"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

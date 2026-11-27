@@ -11,6 +11,8 @@ export function defaultCourseState() {
     streak: 0,
     xp: 0,
     skills: {},         // kỹ năng → { right, total }
+    levels: {},         // cấp → { best, passed, attempts, last } (thi thử cuối cấp)
+    placement: null,    // kết quả kiểm tra đầu vào { date, mastered: [unitId], start }
   };
 }
 

@@ -1,0 +1,942 @@
+{
+ "id": "de-a1-u11",
+ "course": "de",
+ "level": "A1",
+ "order": 11,
+ "title": "Kleidung & Wetter",
+ "title_vi": "Quần áo và thời tiết",
+ "can_do_vi": [
+  "Tôi có thể nói về thời tiết hôm nay.",
+  "Tôi có thể mua quần áo, nói màu sắc và nói cái gì quá to, quá đắt.",
+  "Tôi có thể nói mình thấy một món đồ thế nào."
+ ],
+ "vocab": [
+  {
+   "id": "de-a1-u11-v01",
+   "lemma": "Hose",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Hosen",
+   "meaning_vi": "cái quần",
+   "examples": [
+    {
+     "de": "Die Hose ist zu lang.",
+     "vi": "Cái quần dài quá."
+    }
+   ],
+   "tip_vi": "Tiếng Đức coi quần là MỘT cái: die Hose (số ít).",
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v02",
+   "lemma": "Hemd",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Hemden",
+   "meaning_vi": "áo sơ mi",
+   "examples": [
+    {
+     "de": "Das Hemd ist weiß.",
+     "vi": "Áo sơ mi màu trắng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v03",
+   "lemma": "Kleid",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Kleider",
+   "meaning_vi": "váy liền, đầm",
+   "examples": [
+    {
+     "de": "Das Kleid ist rot.",
+     "vi": "Chiếc đầm màu đỏ."
+    }
+   ],
+   "tip_vi": "die Kleider còn nghĩa là quần áo nói chung (cũ). Quần áo: die Kleidung.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v04",
+   "lemma": "Rock",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Röcke",
+   "meaning_vi": "chân váy",
+   "examples": [
+    {
+     "de": "Der Rock ist zu kurz.",
+     "vi": "Chân váy ngắn quá."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v05",
+   "lemma": "Jacke",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Jacken",
+   "meaning_vi": "áo khoác",
+   "examples": [
+    {
+     "de": "Ich brauche eine Jacke.",
+     "vi": "Tôi cần một chiếc áo khoác."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v06",
+   "lemma": "Schuh",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Schuhe",
+   "meaning_vi": "chiếc giày",
+   "examples": [
+    {
+     "de": "Die Schuhe sind schwarz.",
+     "vi": "Đôi giày màu đen."
+    }
+   ],
+   "tip_vi": "Một đôi giày: ein Paar Schuhe.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v07",
+   "lemma": "T-Shirt",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die T-Shirts",
+   "meaning_vi": "áo phông",
+   "examples": [
+    {
+     "de": "Das T-Shirt kostet zehn Euro.",
+     "vi": "Áo phông giá mười euro."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v08",
+   "lemma": "Wetter",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "thời tiết",
+   "examples": [
+    {
+     "de": "Wie ist das Wetter?",
+     "vi": "Thời tiết thế nào?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v09",
+   "lemma": "Regen",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "mưa",
+   "examples": [
+    {
+     "de": "Der Regen ist stark.",
+     "vi": "Mưa to."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v10",
+   "lemma": "Schnee",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "tuyết",
+   "examples": [
+    {
+     "de": "Der Schnee ist weiß.",
+     "vi": "Tuyết màu trắng."
+    }
+   ],
+   "rule": "e_ex",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v11",
+   "lemma": "regnen",
+   "pos": "verb",
+   "praesens_3sg": "regnet",
+   "perfekt": "hat geregnet",
+   "meaning_vi": "mưa (trời mưa)",
+   "examples": [
+    {
+     "de": "Es regnet.",
+     "vi": "Trời mưa."
+    }
+   ],
+   "tip_vi": "Chủ ngữ luôn là es: es regnet, es schneit.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v12",
+   "lemma": "finden",
+   "pos": "verb",
+   "praesens_3sg": "findet",
+   "perfekt": "hat gefunden",
+   "meaning_vi": "tìm thấy; thấy (đánh giá)",
+   "examples": [
+    {
+     "de": "Ich finde das Kleid schön.",
+     "vi": "Tôi thấy chiếc đầm đẹp."
+    }
+   ],
+   "tip_vi": "Wie findest du …? = Bạn thấy … thế nào?",
+   "forms": [
+    "finde"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v13",
+   "lemma": "kalt",
+   "pos": "adj",
+   "meaning_vi": "lạnh",
+   "examples": [
+    {
+     "de": "Es ist kalt.",
+     "vi": "Trời lạnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v14",
+   "lemma": "warm",
+   "pos": "adj",
+   "meaning_vi": "ấm",
+   "examples": [
+    {
+     "de": "Heute ist es warm.",
+     "vi": "Hôm nay trời ấm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v15",
+   "lemma": "rot",
+   "pos": "adj",
+   "meaning_vi": "màu đỏ",
+   "examples": [
+    {
+     "de": "Die Jacke ist rot.",
+     "vi": "Áo khoác màu đỏ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v16",
+   "lemma": "blau",
+   "pos": "adj",
+   "meaning_vi": "màu xanh dương",
+   "examples": [
+    {
+     "de": "Der Himmel ist blau.",
+     "vi": "Bầu trời xanh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v17",
+   "lemma": "schwarz",
+   "pos": "adj",
+   "meaning_vi": "màu đen",
+   "examples": [
+    {
+     "de": "Ich trinke den Kaffee schwarz.",
+     "vi": "Tôi uống cà phê đen."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-a1-u11-v18",
+   "lemma": "weiß",
+   "pos": "adj",
+   "meaning_vi": "màu trắng",
+   "examples": [
+    {
+     "de": "Mein Auto ist weiß.",
+     "vi": "Xe của tôi màu trắng."
+    }
+   ],
+   "tip_vi": "weiß (trắng) cũng là dạng của wissen (biết): ich weiß.",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "de-g-wetter-adjektiv-praedikativ",
+  "title_vi": "Thời tiết với es · tính từ sau sein · zu · finden",
+  "explain_vi": [
+   "Nói thời tiết dùng es: Es regnet. Es schneit. Es ist kalt / warm / heiß. Die Sonne scheint.",
+   "Tính từ đứng SAU sein hay finden thì giữ nguyên, không thêm đuôi: Der Rock ist rot. Die Schuhe sind schwarz. Ich finde das Kleid schön.",
+   "zu + tính từ = quá (mang ý chê): Die Hose ist zu lang. Das ist zu teuer.",
+   "finden + tân ngữ (Akkusativ) + tính từ = thấy cái gì thế nào: Ich finde den Rock schön. Wie findest du die Jacke? — Ich finde sie toll.",
+   "Hỏi màu: Welche Farbe hat das Kleid? — Es ist blau."
+  ],
+  "table": {
+   "head": [
+    "câu tiếng Đức",
+    "nghĩa"
+   ],
+   "rows": [
+    [
+     "Es regnet.",
+     "Trời mưa."
+    ],
+    [
+     "Es schneit.",
+     "Tuyết rơi."
+    ],
+    [
+     "Die Sonne scheint.",
+     "Trời nắng."
+    ],
+    [
+     "Es ist kalt / warm / heiß.",
+     "Trời lạnh / ấm / nóng."
+    ],
+    [
+     "Es sind 30 Grad.",
+     "Trời 30 độ."
+    ],
+    [
+     "Die Hose ist zu lang.",
+     "Quần dài quá."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Trời mưa\", \"Trời lạnh\". Tiếng Đức dùng chủ ngữ giả es thay cho \"trời\": Es regnet, Es ist kalt, không được bỏ es. Chữ \"quá\" tiếng Việt có hai nghĩa (rất / quá mức), còn zu của Đức chỉ nghĩa quá mức, hơi chê: zu teuer = đắt quá (không mua được).",
+  "correct": [
+   "Es regnet heute.",
+   "Die Jacke ist zu groß.",
+   "Ich finde den Rock schön.",
+   "Die Schuhe sind schwarz."
+  ],
+  "wrong": [
+   {
+    "text": "Regnet heute.",
+    "fix": "Es regnet heute.",
+    "why_vi": "Không được bỏ es."
+   },
+   {
+    "text": "Der Rock ist rote.",
+    "fix": "Der Rock ist rot.",
+    "why_vi": "Tính từ sau sein không thêm đuôi."
+   },
+   {
+    "text": "Ich finde der Rock schön.",
+    "fix": "Ich finde den Rock schön.",
+    "why_vi": "finden + Akkusativ: der → den."
+   },
+   {
+    "text": "Ich bin kalt.",
+    "fix": "Mir ist kalt.",
+    "why_vi": "Nói \"tôi thấy lạnh\" dùng Mir ist kalt (cụm cố định)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Mua áo khoác",
+  "lines": [
+   {
+    "speaker": "Verkäuferin",
+    "text": "Kann ich Ihnen helfen?",
+    "vi": "Tôi giúp gì được cho quý khách?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ja, ich suche eine Jacke. In Deutschland ist es so kalt!",
+    "vi": "Vâng, tôi tìm một chiếc áo khoác. Ở Đức lạnh quá!"
+   },
+   {
+    "speaker": "Verkäuferin",
+    "text": "Wie finden Sie die Jacke hier? Sie ist warm.",
+    "vi": "Chị thấy chiếc này thế nào? Nó ấm lắm."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Die Farbe ist schön, aber die Jacke ist zu groß.",
+    "vi": "Màu đẹp, nhưng áo rộng quá."
+   },
+   {
+    "speaker": "Verkäuferin",
+    "text": "Wir haben sie auch in Blau und kleiner.",
+    "vi": "Bên tôi có màu xanh dương và cỡ nhỏ hơn."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Super! Was kostet sie?",
+    "vi": "Tuyệt! Giá bao nhiêu?"
+   },
+   {
+    "speaker": "Verkäuferin",
+    "text": "Neunundfünfzig Euro.",
+    "vi": "Năm mươi chín euro."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Lan tìm gì?",
+    "options": [
+     "áo khoác",
+     "giày",
+     "đầm"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Chiếc áo đầu tiên có vấn đề gì?",
+    "options": [
+     "rộng quá",
+     "đắt quá",
+     "màu xấu"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Còn màu gì khác?",
+    "options": [
+     "đỏ",
+     "xanh dương",
+     "đen"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Giá bao nhiêu?",
+    "options": [
+     "49 €",
+     "59 €",
+     "95 €"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Dự báo thời tiết",
+  "text": "Das Wetter am Wochenende: Am Samstag ist es in Berlin kalt, nur 5 Grad, und es regnet. Nehmen Sie eine Jacke mit! Am Sonntag scheint die Sonne, es ist warm und trocken. In München schneit es am Samstag.",
+  "vi": "Thời tiết cuối tuần: Thứ bảy ở Berlin trời lạnh, chỉ 5 độ, và có mưa. Hãy mang theo áo khoác! Chủ nhật trời nắng, ấm và khô ráo. Ở München thứ bảy có tuyết.",
+  "questions": [
+   {
+    "q_vi": "Thứ bảy ở Berlin thế nào?",
+    "options": [
+     "lạnh và mưa",
+     "nắng và ấm",
+     "có tuyết"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Chủ nhật ở Berlin thế nào?",
+    "options": [
+     "mưa",
+     "nắng, ấm",
+     "tuyết"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Ở đâu có tuyết?",
+    "options": [
+     "Berlin",
+     "München",
+     "Hamburg"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Es regnet heute.",
+    "vi": "Hôm nay trời mưa."
+   },
+   {
+    "text": "Es ist sehr kalt.",
+    "vi": "Trời rất lạnh."
+   },
+   {
+    "text": "Die Hose ist zu lang.",
+    "vi": "Cái quần dài quá."
+   },
+   {
+    "text": "Wie finden Sie das Kleid?",
+    "vi": "Chị thấy chiếc đầm thế nào?"
+   },
+   {
+    "text": "Ich nehme die blaue Jacke.",
+    "vi": "Tôi lấy chiếc áo khoác màu xanh."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Es regnet heute.",
+    "vi": "Hôm nay trời mưa."
+   },
+   {
+    "answer": "Die Jacke ist zu groß.",
+    "vi": "Áo khoác rộng quá."
+   },
+   {
+    "answer": "Ich finde den Rock schön.",
+    "vi": "Tôi thấy chân váy đẹp."
+   },
+   {
+    "answer": "Wie ist das Wetter?",
+    "vi": "Thời tiết thế nào?"
+   },
+   {
+    "answer": "Die Schuhe sind schwarz.",
+    "vi": "Đôi giày màu đen."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ regnet.",
+    "vi": "Trời mưa.",
+    "options": [
+     "Es",
+     "Er",
+     "Das"
+    ],
+    "answer": "Es",
+    "hint_vi": "thời tiết → es"
+   },
+   {
+    "text": "Der Rock ist ___.",
+    "vi": "Chân váy màu đỏ.",
+    "options": [
+     "rot",
+     "rote",
+     "roter"
+    ],
+    "answer": "rot",
+    "hint_vi": "sau sein không thêm đuôi"
+   },
+   {
+    "text": "Die Hose ist ___ lang.",
+    "vi": "Quần dài quá.",
+    "options": [
+     "zu",
+     "sehr"
+    ],
+    "answer": "zu",
+    "hint_vi": "quá mức → zu"
+   },
+   {
+    "text": "Ich finde ___ Hemd schön.",
+    "vi": "Tôi thấy áo sơ mi đẹp.",
+    "options": [
+     "das",
+     "den",
+     "der"
+    ],
+    "answer": "das",
+    "hint_vi": "das Hemd (giống trung không đổi)"
+   },
+   {
+    "text": "Ich finde ___ Schuh toll.",
+    "vi": "Tôi thấy chiếc giày tuyệt.",
+    "options": [
+     "den",
+     "der",
+     "das"
+    ],
+    "answer": "den",
+    "hint_vi": "der Schuh làm tân ngữ → den"
+   },
+   {
+    "text": "Im Winter ist es ___.",
+    "vi": "Mùa đông trời lạnh.",
+    "options": [
+     "kalt",
+     "warm"
+    ],
+    "answer": "kalt",
+    "hint_vi": "lạnh = kalt"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Es ist kalt.",
+    "vi": "Trời lạnh."
+   },
+   {
+    "text": "Das Kleid ist blau.",
+    "vi": "Chiếc đầm màu xanh."
+   },
+   {
+    "text": "Die Jacke ist zu teuer.",
+    "vi": "Áo khoác đắt quá."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Dặn khách chuẩn bị quần áo",
+   "scene_vi": "Mai đoàn khách Đức đi Sa Pa. Một vị khách hỏi mày về thời tiết (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Lange",
+     "text": "Wie ist das Wetter morgen in Sapa?",
+     "vi": "Ngày mai thời tiết ở Sa Pa thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Es ist kalt und es regnet.",
+       "ok": true,
+       "why_vi": "Thời tiết luôn có es."
+      },
+      {
+       "text": "Ist kalt und regnet.",
+       "ok": false,
+       "why_vi": "Không được bỏ es."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lange",
+     "text": "Oh! Brauche ich eine Jacke?",
+     "vi": "Ồ! Tôi có cần áo khoác không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, nehmen Sie bitte eine warme Jacke mit.",
+       "ok": true,
+       "why_vi": "Lời khuyên lịch sự với Sie."
+      },
+      {
+       "text": "Ja, nimm bitte eine Jacke mit.",
+       "ok": false,
+       "why_vi": "Với khách dùng dạng Sie: nehmen Sie."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Lange",
+     "text": "Und meine Schuhe hier? Wie finden Sie die?",
+     "vi": "Còn đôi giày này? Cô thấy thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Die sind schön, aber zu dünn für die Berge.",
+       "ok": true,
+       "why_vi": "Đẹp nhưng mỏng quá để đi núi: lịch sự mà rõ."
+      },
+      {
+       "text": "Die sind schöne.",
+       "ok": false,
+       "why_vi": "Tính từ sau sein không thêm đuôi."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Es",
+     "regnet",
+     "heute",
+     "sehr."
+    ],
+    "wrong": 3,
+    "fix": "stark.",
+    "why_vi": "Mưa to: es regnet stark (không nói sehr)."
+   },
+   {
+    "words": [
+     "Der",
+     "Rock",
+     "ist",
+     "rote."
+    ],
+    "wrong": 3,
+    "fix": "rot.",
+    "why_vi": "Sau sein không thêm đuôi."
+   },
+   {
+    "words": [
+     "Ich",
+     "finde",
+     "der",
+     "Schuh",
+     "schön."
+    ],
+    "wrong": 2,
+    "fix": "den",
+    "why_vi": "finden + Akkusativ: den Schuh."
+   },
+   {
+    "words": [
+     "Die",
+     "Hose",
+     "sind",
+     "zu",
+     "lang."
+    ],
+    "wrong": 2,
+    "fix": "ist",
+    "why_vi": "die Hose là số ít → ist."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Trời mưa\":",
+    "options": [
+     "Regnet.",
+     "Es regnet.",
+     "Er regnet."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Schuhe sind ___.",
+    "options": [
+     "schwarz",
+     "schwarze",
+     "schwarzen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich finde ___ Rock schön.",
+    "options": [
+     "der",
+     "den",
+     "die"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Đắt quá (không mua được)\":",
+    "options": [
+     "Das ist zu teuer.",
+     "Das ist sehr billig.",
+     "Das ist teuer zu."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Hose ___ zu lang.",
+    "options": [
+     "ist",
+     "sind"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Jacke\" nghĩa là gì?",
+    "options": [
+     "áo khoác",
+     "cái quần",
+     "chân váy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"blau\" là màu gì?",
+    "options": [
+     "xanh dương",
+     "đỏ",
+     "trắng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thời tiết\"",
+    "answer": [
+     "das Wetter"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"das Kleid\" (gõ cả mạo từ)",
+    "answer": [
+     "die Kleider"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Heute ist es warm und die Sonne scheint.",
+    "q_vi": "Hôm nay trời thế nào?",
+    "options": [
+     "ấm, nắng",
+     "lạnh, mưa",
+     "có tuyết"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Jacke ist zu groß.",
+    "q_vi": "Áo khoác thế nào?",
+    "options": [
+     "rộng quá",
+     "đắt quá",
+     "nhỏ quá"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Am Samstag ist es in Berlin kalt und es regnet. Nehmen Sie eine Jacke mit!",
+    "q_vi": "Nên mang theo gì?",
+    "options": [
+     "áo khoác",
+     "kính râm",
+     "ô tô"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

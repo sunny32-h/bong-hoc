@@ -1,0 +1,981 @@
+{
+ "id": "en-a1-u11",
+ "course": "en",
+ "level": "A1",
+ "order": 11,
+ "title": "Right now",
+ "title_vi": "Ngay lúc này",
+ "can_do_vi": [
+  "Tôi có thể tả việc đang xảy ra ngay lúc nói.",
+  "Tôi chia đúng thì hiện tại tiếp diễn (am/is/are + -ing) và viết đúng chính tả -ing.",
+  "Tôi phân biệt được hiện tại đơn (thói quen) và hiện tại tiếp diễn (đang làm)."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u11-v01",
+   "lemma": "wait",
+   "pos": "verb",
+   "s3": "waits",
+   "past": "waited",
+   "meaning_vi": "chờ đợi",
+   "collocations": [
+    "wait for"
+   ],
+   "examples": [
+    {
+     "en": "We are waiting for the bus.",
+     "vi": "Chúng tôi đang đợi xe buýt."
+    }
+   ],
+   "tip_vi": "wait FOR someone/something.",
+   "forms": [
+    "waiting"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/weɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v02",
+   "lemma": "look",
+   "pos": "verb",
+   "s3": "looks",
+   "past": "looked",
+   "meaning_vi": "nhìn",
+   "collocations": [
+    "look at"
+   ],
+   "examples": [
+    {
+     "en": "Look! The sun is coming out.",
+     "vi": "Nhìn kìa! Mặt trời đang ló ra."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/lʊk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v03",
+   "lemma": "talk",
+   "pos": "verb",
+   "s3": "talks",
+   "past": "talked",
+   "meaning_vi": "nói chuyện",
+   "examples": [
+    {
+     "en": "She is talking to a tourist.",
+     "vi": "Cô ấy đang nói chuyện với một du khách."
+    }
+   ],
+   "tip_vi": "l câm: /tɔk/.",
+   "forms": [
+    "talking"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/tɔk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v04",
+   "lemma": "rain",
+   "pos": "verb",
+   "s3": "rains",
+   "past": "rained",
+   "meaning_vi": "mưa",
+   "examples": [
+    {
+     "en": "It's raining.",
+     "vi": "Trời đang mưa."
+    }
+   ],
+   "forms": [
+    "raining"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/reɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v05",
+   "lemma": "wear",
+   "pos": "verb",
+   "s3": "wears",
+   "past": "wore",
+   "irregular": true,
+   "meaning_vi": "mặc, đội, đeo",
+   "examples": [
+    {
+     "en": "He is wearing a hat.",
+     "vi": "Anh ấy đang đội mũ."
+    }
+   ],
+   "tip_vi": "wear dùng cho quần áo, mũ, kính, đồng hồ…",
+   "forms": [
+    "wearing"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wɛ(ə)r/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v06",
+   "lemma": "stand",
+   "pos": "verb",
+   "s3": "stands",
+   "past": "stood",
+   "irregular": true,
+   "meaning_vi": "đứng",
+   "examples": [
+    {
+     "en": "The guide is standing near the gate.",
+     "vi": "Hướng dẫn viên đang đứng gần cổng."
+    }
+   ],
+   "forms": [
+    "standing"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/stænd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v07",
+   "lemma": "sit",
+   "pos": "verb",
+   "s3": "sits",
+   "past": "sat",
+   "irregular": true,
+   "meaning_vi": "ngồi",
+   "examples": [
+    {
+     "en": "They are sitting in a cafe.",
+     "vi": "Họ đang ngồi trong quán cà phê."
+    }
+   ],
+   "tip_vi": "Gấp đôi t: sitting.",
+   "forms": [
+    "sitting"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v08",
+   "lemma": "shop",
+   "pos": "verb",
+   "s3": "shops",
+   "past": "shopped",
+   "meaning_vi": "mua sắm",
+   "examples": [
+    {
+     "en": "My wife is shopping at the market.",
+     "vi": "Vợ tôi đang mua sắm ở chợ."
+    }
+   ],
+   "tip_vi": "Gấp đôi p: shopping. Cụm: go shopping.",
+   "forms": [
+    "shopping"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʃɑp/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v09",
+   "lemma": "visit",
+   "pos": "verb",
+   "s3": "visits",
+   "past": "visited",
+   "meaning_vi": "thăm, tham quan",
+   "examples": [
+    {
+     "en": "We are visiting the Old Quarter.",
+     "vi": "Chúng tôi đang tham quan phố cổ."
+    }
+   ],
+   "forms": [
+    "visiting"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvɪzɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v10",
+   "lemma": "carry",
+   "pos": "verb",
+   "s3": "carries",
+   "past": "carried",
+   "meaning_vi": "mang, xách",
+   "examples": [
+    {
+     "en": "He is carrying a big bag.",
+     "vi": "Anh ấy đang xách một cái túi to."
+    }
+   ],
+   "forms": [
+    "carrying"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkæri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v11",
+   "lemma": "smile",
+   "pos": "verb",
+   "s3": "smiles",
+   "past": "smiled",
+   "meaning_vi": "mỉm cười",
+   "examples": [
+    {
+     "en": "Everyone is smiling.",
+     "vi": "Mọi người đang cười."
+    }
+   ],
+   "tip_vi": "Bỏ e rồi thêm -ing: smiling.",
+   "forms": [
+    "smiling"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsmaɪl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v12",
+   "lemma": "walk",
+   "pos": "verb",
+   "s3": "walks",
+   "past": "walked",
+   "meaning_vi": "đi bộ",
+   "examples": [
+    {
+     "en": "We are walking to the lake.",
+     "vi": "Chúng tôi đang đi bộ ra hồ."
+    }
+   ],
+   "tip_vi": "l câm: /wɔk/, khác work /wɝk/.",
+   "forms": [
+    "walking"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/wɔk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v13",
+   "lemma": "call",
+   "pos": "verb",
+   "s3": "calls",
+   "past": "called",
+   "meaning_vi": "gọi (điện)",
+   "examples": [
+    {
+     "en": "I'm calling the hotel now.",
+     "vi": "Tôi đang gọi cho khách sạn."
+    }
+   ],
+   "forms": [
+    "calling"
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kɔl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v14",
+   "lemma": "now",
+   "pos": "adv",
+   "meaning_vi": "bây giờ",
+   "examples": [
+    {
+     "en": "Where are you now?",
+     "vi": "Bây giờ bạn đang ở đâu?"
+    }
+   ],
+   "tip_vi": "Hay đi với hiện tại tiếp diễn: now, right now, at the moment.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/naʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v15",
+   "lemma": "tourist",
+   "pos": "noun",
+   "article": "a",
+   "plural": "tourists",
+   "plural_sound": "s",
+   "meaning_vi": "khách du lịch",
+   "examples": [
+    {
+     "en": "The tourists are taking photos.",
+     "vi": "Các du khách đang chụp ảnh."
+    }
+   ],
+   "tip_vi": "tourists: cụm /sts/ cuối, đọc chậm cho rõ.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtʊrɪst/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v16",
+   "lemma": "museum",
+   "pos": "noun",
+   "article": "a",
+   "plural": "museums",
+   "plural_sound": "z",
+   "meaning_vi": "bảo tàng",
+   "examples": [
+    {
+     "en": "We are visiting a museum.",
+     "vi": "Chúng tôi đang tham quan một bảo tàng."
+    }
+   ],
+   "tip_vi": "Trọng âm giữa: mu-SE-um.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/mjuˈziəm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u11-v17",
+   "lemma": "hat",
+   "pos": "noun",
+   "article": "a",
+   "plural": "hats",
+   "plural_sound": "s",
+   "meaning_vi": "cái mũ",
+   "examples": [
+    {
+     "en": "She is wearing a red hat.",
+     "vi": "Cô ấy đang đội một chiếc mũ đỏ."
+    }
+   ],
+   "tip_vi": "Mũ nón Việt Nam người nước ngoài hay gọi: conical hat.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/hæt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-present-continuous",
+  "title_vi": "Hiện tại tiếp diễn · so với hiện tại đơn",
+  "explain_vi": [
+   "Hiện tại tiếp diễn = việc ĐANG xảy ra lúc nói: am/is/are + động từ-ing. I'm waiting. She's talking. They're sitting.",
+   "Phủ định: I'm not / isn't / aren't + -ing. Câu hỏi: Are you waiting? What are you doing?",
+   "Chính tả -ing: đa số thêm -ing (wait → waiting); bỏ e cuối (smile → smiling); một nguyên âm + một phụ âm ở âm tiết nhấn → gấp đôi phụ âm (sit → sitting, shop → shopping, run → running).",
+   "Hiện tại đơn = thói quen, việc thường xuyên: I work every day. Hiện tại tiếp diễn = đang làm: I'm working now.",
+   "Một số động từ chỉ trạng thái thường không dùng -ing: like, love, want, know, need. Nói I want a coffee (không nói I'm wanting)."
+  ],
+  "table": {
+   "head": [
+    "",
+    "hiện tại đơn (thói quen)",
+    "hiện tại tiếp diễn (đang làm)"
+   ],
+   "rows": [
+    [
+     "ví dụ",
+     "She works in a hotel.",
+     "She is working now."
+    ],
+    [
+     "phủ định",
+     "She doesn't work on Sundays.",
+     "She isn't working today."
+    ],
+    [
+     "câu hỏi",
+     "Does she work here?",
+     "Is she working?"
+    ],
+    [
+     "từ đi kèm",
+     "every day, usually, often",
+     "now, at the moment, look!"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"đang\": \"tôi đang chờ\". Tiếng Anh cần CẢ HAI phần: am/is/are VÀ -ing. Người Việt hay quên am/is/are (\"I waiting\") hoặc dùng -ing cho thói quen (\"I am working in a hotel every day\").",
+  "correct": [
+   "I'm waiting for the bus.",
+   "It's raining now.",
+   "What are you doing?",
+   "She works every day, but today she isn't working."
+  ],
+  "wrong": [
+   {
+    "text": "I waiting for you.",
+    "fix": "I'm waiting for you.",
+    "why_vi": "Thiếu am."
+   },
+   {
+    "text": "They are siting in a cafe.",
+    "fix": "They are sitting in a cafe.",
+    "why_vi": "sit → sitting (gấp đôi t)."
+   },
+   {
+    "text": "I'm wanting a coffee.",
+    "fix": "I want a coffee.",
+    "why_vi": "want không dùng -ing."
+   },
+   {
+    "text": "Look! It rains.",
+    "fix": "Look! It's raining.",
+    "why_vi": "Đang xảy ra → hiện tại tiếp diễn."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi điện tìm khách lạc đoàn",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Hi Mark, it's Lan. Where are you now? We're waiting for you at the bus.",
+    "vi": "Chào Mark, Lan đây. Anh đang ở đâu? Bọn em đang đợi anh ở xe."
+   },
+   {
+    "speaker": "Mark",
+    "text": "Sorry! I'm shopping at the market. My wife is buying a hat.",
+    "vi": "Xin lỗi! Tôi đang ở chợ. Vợ tôi đang mua mũ."
+   },
+   {
+    "speaker": "Guide",
+    "text": "OK. What can you see? I'm coming to get you.",
+    "vi": "Vâng. Anh nhìn thấy gì? Em đang đến đón anh."
+   },
+   {
+    "speaker": "Mark",
+    "text": "I'm standing near a big red gate. A man is selling coconuts.",
+    "vi": "Tôi đang đứng gần một cái cổng đỏ lớn. Có một người đang bán dừa."
+   },
+   {
+    "speaker": "Guide",
+    "text": "I know that place. Please wait there. I'm walking to you now.",
+    "vi": "Em biết chỗ đó. Anh đợi ở đó nhé. Em đang đi bộ tới đây."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Mark đang ở đâu?",
+    "options": [
+     "ở chợ",
+     "trên xe",
+     "ở khách sạn"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Vợ Mark đang làm gì?",
+    "options": [
+     "mua mũ",
+     "chụp ảnh",
+     "uống nước dừa"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Mark đang đứng gần cái gì?",
+    "options": [
+     "cổng đỏ lớn",
+     "bảo tàng",
+     "hồ"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tin nhắn gửi bạn từ Hội An",
+  "text": "Hi Emma! I'm in Hoi An now and it's beautiful. It's evening and I'm sitting by the river. The tourists are taking photos of the lanterns, and some people are walking on the bridge. My friend is eating a banh mi. It isn't raining today, so we're very happy!",
+  "vi": "Chào Emma! Giờ mình đang ở Hội An, đẹp lắm. Đang là buổi tối và mình đang ngồi bên sông. Du khách đang chụp ảnh đèn lồng, vài người đang đi bộ trên cầu. Bạn mình đang ăn bánh mì. Hôm nay trời không mưa nên tụi mình rất vui!",
+  "questions": [
+   {
+    "q_vi": "Người viết đang ngồi ở đâu?",
+    "options": [
+     "bên sông",
+     "trong bảo tàng",
+     "trên xe"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Du khách đang chụp ảnh gì?",
+    "options": [
+     "đèn lồng",
+     "cầu",
+     "bánh mì"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Hôm nay trời có mưa không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I'm waiting for you.",
+    "vi": "Tôi đang đợi bạn."
+   },
+   {
+    "text": "Where are you now?",
+    "vi": "Bây giờ bạn đang ở đâu?"
+   },
+   {
+    "text": "It's raining.",
+    "vi": "Trời đang mưa."
+   },
+   {
+    "text": "We're visiting the museum.",
+    "vi": "Chúng tôi đang tham quan bảo tàng."
+   },
+   {
+    "text": "Please wait here. I'm coming.",
+    "vi": "Ông/bà đợi ở đây nhé. Tôi đang đến."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I'm waiting for the bus.",
+    "vi": "Tôi đang đợi xe buýt."
+   },
+   {
+    "answer": "What are you doing?",
+    "vi": "Bạn đang làm gì?"
+   },
+   {
+    "answer": "It's raining now.",
+    "vi": "Trời đang mưa."
+   },
+   {
+    "answer": "They are sitting in a cafe.",
+    "vi": "Họ đang ngồi trong quán cà phê."
+   },
+   {
+    "answer": "She isn't working today.",
+    "vi": "Hôm nay cô ấy không làm việc."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ waiting for my friend.",
+    "vi": "Tôi đang đợi bạn.",
+    "options": [
+     "am",
+     "is",
+     "are"
+    ],
+    "answer": "am",
+    "hint_vi": "I → am"
+   },
+   {
+    "text": "They are ___ in the park.",
+    "vi": "Họ đang ngồi trong công viên. (sit)",
+    "answer": "sitting",
+    "hint_vi": "sit → sitting"
+   },
+   {
+    "text": "She is ___ at the camera.",
+    "vi": "Cô ấy đang cười trước ống kính. (smile)",
+    "answer": "smiling",
+    "hint_vi": "bỏ e: smiling"
+   },
+   {
+    "text": "Look! It ___.",
+    "vi": "Nhìn kìa! Trời đang mưa.",
+    "options": [
+     "is raining",
+     "rains"
+    ],
+    "answer": "is raining",
+    "hint_vi": "đang xảy ra → is raining"
+   },
+   {
+    "text": "He ___ in a bank. (thói quen)",
+    "vi": "Anh ấy làm ở ngân hàng.",
+    "options": [
+     "works",
+     "is working"
+    ],
+    "answer": "works",
+    "hint_vi": "thói quen, công việc thường xuyên → works"
+   },
+   {
+    "text": "I ___ a coffee, please.",
+    "vi": "Tôi muốn một ly cà phê.",
+    "options": [
+     "want",
+     "am wanting"
+    ],
+    "answer": "want",
+    "hint_vi": "want không dùng -ing"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I'm waiting for you.",
+    "vi": "Tôi đang đợi bạn."
+   },
+   {
+    "text": "It's raining.",
+    "vi": "Trời đang mưa."
+   },
+   {
+    "text": "We are walking to the lake.",
+    "vi": "Chúng tôi đang đi bộ ra hồ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Báo tình hình cho văn phòng",
+   "scene_vi": "Văn phòng công ty gọi hỏi tình hình đoàn của mày.",
+   "turns": [
+    {
+     "speaker": "Office",
+     "text": "Hi Lan! What are you doing now?",
+     "vi": "Chào Lan! Em đang làm gì đó?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We're visiting the Temple of Literature.",
+       "ok": true,
+       "why_vi": "Đang làm → we're visiting."
+      },
+      {
+       "text": "We visit the Temple of Literature now.",
+       "ok": false,
+       "why_vi": "Đang xảy ra lúc nói → hiện tại tiếp diễn."
+      }
+     ]
+    },
+    {
+     "speaker": "Office",
+     "text": "Is the weather OK?",
+     "vi": "Thời tiết ổn không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Not really. It's raining a little.",
+       "ok": true,
+       "why_vi": "Đang mưa → it's raining."
+      },
+      {
+       "text": "Not really. It raining a little.",
+       "ok": false,
+       "why_vi": "Thiếu is: it's raining."
+      }
+     ]
+    },
+    {
+     "speaker": "Office",
+     "text": "Are the guests happy?",
+     "vi": "Khách có vui không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, they are. They're taking lots of photos.",
+       "ok": true,
+       "why_vi": "Trả lời ngắn và tả việc đang làm."
+      },
+      {
+       "text": "Yes, they do. They taking photos.",
+       "ok": false,
+       "why_vi": "Are…? → Yes, they are; và thiếu are trước taking."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "waiting",
+     "for",
+     "you."
+    ],
+    "wrong": 1,
+    "fix": "am waiting",
+    "why_vi": "Thiếu am."
+   },
+   {
+    "words": [
+     "They",
+     "are",
+     "siting",
+     "here."
+    ],
+    "wrong": 2,
+    "fix": "sitting",
+    "why_vi": "sit → sitting."
+   },
+   {
+    "words": [
+     "She",
+     "is",
+     "smileing."
+    ],
+    "wrong": 2,
+    "fix": "smiling.",
+    "why_vi": "Bỏ e: smiling."
+   },
+   {
+    "words": [
+     "I",
+     "am",
+     "wanting",
+     "tea."
+    ],
+    "wrong": 2,
+    "fix": "want",
+    "why_vi": "want không dùng -ing: I want tea (bỏ am)."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ talking to a tourist now.",
+    "options": [
+     "is",
+     "are",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chính tả đúng:",
+    "options": [
+     "runing",
+     "running",
+     "runnin"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Look! The children ___.",
+    "options": [
+     "dance",
+     "are dancing",
+     "dances"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "My father ___ in a hotel. (công việc thường ngày)",
+    "options": [
+     "works",
+     "is working"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu nào đúng?",
+    "options": [
+     "I'm needing help.",
+     "I need help."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"wait for\" nghĩa là gì?",
+    "options": [
+     "chờ đợi",
+     "đi bộ",
+     "gọi điện"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"wear\" nghĩa là gì?",
+    "options": [
+     "mặc, đội, đeo",
+     "mang, xách",
+     "ngồi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Dạng -ing của \"shop\"",
+    "answer": [
+     "shopping"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Dạng -ing của \"smile\"",
+    "answer": [
+     "smiling"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I'm shopping at the market.",
+    "q_vi": "Người nói đang làm gì?",
+    "options": [
+     "mua sắm ở chợ",
+     "đợi xe",
+     "ăn trưa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "It isn't raining today.",
+    "q_vi": "Hôm nay trời có mưa không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "The tourists are taking photos of the lanterns.",
+    "q_vi": "Du khách đang làm gì?",
+    "options": [
+     "chụp ảnh đèn lồng",
+     "mua đèn lồng",
+     "đi bộ"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

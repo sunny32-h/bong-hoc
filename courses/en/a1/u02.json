@@ -1,0 +1,982 @@
+{
+ "id": "en-a1-u02",
+ "course": "en",
+ "level": "A1",
+ "order": 2,
+ "title": "Personal info",
+ "title_vi": "Thông tin cá nhân",
+ "can_do_vi": [
+  "Tôi có thể đánh vần tên, đọc số điện thoại, email.",
+  "Tôi phân biệt được thirteen/thirty, fifteen/fifty khi nghe và nói.",
+  "Tôi dùng đúng my, your, his, her, our, their."
+ ],
+ "vocab": [
+  {
+   "id": "en-a1-u02-v01",
+   "lemma": "number",
+   "pos": "noun",
+   "article": "a",
+   "plural": "numbers",
+   "plural_sound": "z",
+   "meaning_vi": "con số",
+   "collocations": [
+    "phone number",
+    "room number"
+   ],
+   "examples": [
+    {
+     "en": "What's your phone number?",
+     "vi": "Số điện thoại của bạn là gì?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified",
+   "ipa": {
+    "us": "/ˈnʌmbər/"
+   }
+  },
+  {
+   "id": "en-a1-u02-v02",
+   "lemma": "address",
+   "pos": "noun",
+   "article": "an",
+   "plural": "addresses",
+   "plural_sound": "iz",
+   "meaning_vi": "địa chỉ",
+   "collocations": [
+    "email address",
+    "home address"
+   ],
+   "examples": [
+    {
+     "en": "What's your address?",
+     "vi": "Địa chỉ của bạn là gì?"
+    }
+   ],
+   "tip_vi": "Hai chữ d, hai chữ s. Số nhiều đọc thêm âm tiết: addresses /ɪz/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈdrɛs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v03",
+   "lemma": "email",
+   "pos": "noun",
+   "article": "an",
+   "plural": "emails",
+   "plural_sound": "z",
+   "meaning_vi": "email, thư điện tử",
+   "examples": [
+    {
+     "en": "I write an email.",
+     "vi": "Tôi viết một email."
+    }
+   ],
+   "tip_vi": "Đọc email address: @ = at, . = dot. lan@mail.com = lan at mail dot com.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈiˌmeɪl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v04",
+   "lemma": "age",
+   "pos": "noun",
+   "article": "an",
+   "plural": "ages",
+   "plural_sound": "iz",
+   "meaning_vi": "tuổi",
+   "examples": [
+    {
+     "en": "Name, age and address, please.",
+     "vi": "Xin cho biết tên, tuổi và địa chỉ."
+    }
+   ],
+   "tip_vi": "Hỏi tuổi: How old are you? Trả lời: I'm 21 (years old).",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/eɪdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v05",
+   "lemma": "job",
+   "pos": "noun",
+   "article": "a",
+   "plural": "jobs",
+   "plural_sound": "z",
+   "meaning_vi": "công việc, nghề",
+   "examples": [
+    {
+     "en": "What's your job?",
+     "vi": "Bạn làm nghề gì?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dʒɑb/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v06",
+   "lemma": "surname",
+   "pos": "noun",
+   "article": "a",
+   "plural": "surnames",
+   "plural_sound": "z",
+   "meaning_vi": "họ",
+   "examples": [
+    {
+     "en": "My surname is Nguyen.",
+     "vi": "Họ của tôi là Nguyễn."
+    }
+   ],
+   "tip_vi": "Còn gọi là last name hoặc family name. Tên gọi: first name.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɝˌneɪm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v07",
+   "lemma": "zero",
+   "pos": "num",
+   "meaning_vi": "số không",
+   "examples": [
+    {
+     "en": "My number starts with zero.",
+     "vi": "Số của tôi bắt đầu bằng số không."
+    }
+   ],
+   "tip_vi": "Đọc số điện thoại, 0 thường đọc là \"oh\" /oʊ/.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈzɪroʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v08",
+   "lemma": "thirteen",
+   "pos": "num",
+   "meaning_vi": "mười ba",
+   "examples": [
+    {
+     "en": "I'm thirteen.",
+     "vi": "Tôi mười ba tuổi."
+    }
+   ],
+   "tip_vi": "Trọng âm CUỐI: thir-TEEN, âm /n/ cuối rõ.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈθɝtin/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v09",
+   "lemma": "thirty",
+   "pos": "num",
+   "meaning_vi": "ba mươi",
+   "examples": [
+    {
+     "en": "She is thirty.",
+     "vi": "Cô ấy ba mươi tuổi."
+    }
+   ],
+   "tip_vi": "Trọng âm ĐẦU: THIR-ty. Đây là cặp dễ nhầm nhất khi nghe giá tiền, số phòng.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈθɝti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v10",
+   "lemma": "fifteen",
+   "pos": "num",
+   "meaning_vi": "mười lăm",
+   "examples": [
+    {
+     "en": "The bus leaves in fifteen minutes.",
+     "vi": "Mười lăm phút nữa xe buýt chạy."
+    }
+   ],
+   "tip_vi": "fif-TEEN.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfɪftiːn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v11",
+   "lemma": "fifty",
+   "pos": "num",
+   "meaning_vi": "năm mươi",
+   "examples": [
+    {
+     "en": "It costs fifty dollars.",
+     "vi": "Nó giá năm mươi đô."
+    }
+   ],
+   "tip_vi": "FIF-ty.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfɪfti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v12",
+   "lemma": "hundred",
+   "pos": "num",
+   "meaning_vi": "trăm",
+   "examples": [
+    {
+     "en": "Room one hundred and five.",
+     "vi": "Phòng một trăm linh năm."
+    }
+   ],
+   "tip_vi": "Giọng Anh-Anh hay thêm and: one hundred and five; giọng Mỹ thường bỏ: one hundred five.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈhʌndrəd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v13",
+   "lemma": "spell",
+   "pos": "verb",
+   "s3": "spells",
+   "past": "spelled",
+   "meaning_vi": "đánh vần",
+   "examples": [
+    {
+     "en": "How do you spell your name?",
+     "vi": "Tên bạn đánh vần thế nào?"
+    }
+   ],
+   "tip_vi": "Giọng Anh-Anh còn dùng quá khứ spelt.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/spɛl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v14",
+   "lemma": "married",
+   "pos": "adj",
+   "meaning_vi": "đã kết hôn",
+   "examples": [
+    {
+     "en": "Are you married?",
+     "vi": "Bạn đã kết hôn chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmɛrid/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v15",
+   "lemma": "single",
+   "pos": "adj",
+   "meaning_vi": "độc thân",
+   "examples": [
+    {
+     "en": "No, I'm single.",
+     "vi": "Chưa, tôi độc thân."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈsɪŋɡəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-a1-u02-v16",
+   "lemma": "their",
+   "pos": "det",
+   "meaning_vi": "của họ",
+   "examples": [
+    {
+     "en": "Their names are Tom and Anna.",
+     "vi": "Tên của họ là Tom và Anna."
+    }
+   ],
+   "tip_vi": "their, there, they're đọc giống nhau /ðɛr/ nhưng nghĩa khác.",
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ðɛɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "grammar": {
+  "id": "en-g-possessive-adjectives",
+  "title_vi": "my, your, his, her, its, our, their · hỏi thông tin",
+  "explain_vi": [
+   "Từ sở hữu đứng TRƯỚC danh từ: my name (tên tôi), your phone (điện thoại của bạn).",
+   "I → my, you → your, he → his, she → her, it → its, we → our, they → their.",
+   "his hay her chọn theo NGƯỜI sở hữu: Tom and his sister (Tom và chị gái anh ấy), Anna and her brother.",
+   "Hỏi thông tin: What's your name? What's your phone number? Where do you live? How old are you? How do you spell that?",
+   "Đánh vần tên: dùng bảng chữ cái tiếng Anh. Chữ dễ nhầm với người Việt: A /eɪ/, E /i/, I /aɪ/, G /dʒi/, J /dʒeɪ/, R /ɑr/, Y /waɪ/."
+  ],
+  "table": {
+   "head": [
+    "chủ ngữ",
+    "sở hữu",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "I",
+     "my",
+     "my name"
+    ],
+    [
+     "you",
+     "your",
+     "your address"
+    ],
+    [
+     "he",
+     "his",
+     "his job"
+    ],
+    [
+     "she",
+     "her",
+     "her email"
+    ],
+    [
+     "it",
+     "its",
+     "its number"
+    ],
+    [
+     "we",
+     "our",
+     "our teacher"
+    ],
+    [
+     "they",
+     "their",
+     "their phone numbers"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt đặt \"của tôi\" sau danh từ: \"tên tôi\". Tiếng Anh đặt trước: my name. Người Việt hay nhầm his/her vì tiếng Việt nói chung chung \"của anh ấy/cô ấy\" ít khi cần. Số: tiếng Việt \"mười ba\" và \"ba mươi\" khác hẳn, còn tiếng Anh thirteen/thirty nghe gần giống, phải nghe trọng âm và âm /n/ cuối.",
+  "correct": [
+   "What's your name?",
+   "Tom and his sister live in London.",
+   "Anna and her brother are students.",
+   "Their address is 30 Green Street."
+  ],
+  "wrong": [
+   {
+    "text": "Anna and his brother",
+    "fix": "Anna and her brother",
+    "why_vi": "Người sở hữu là Anna (nữ) → her."
+   },
+   {
+    "text": "What's you name?",
+    "fix": "What's your name?",
+    "why_vi": "của bạn = your."
+   },
+   {
+    "text": "They name is Tom and Anna.",
+    "fix": "Their names are Tom and Anna.",
+    "why_vi": "của họ = their; hai tên → names are."
+   },
+   {
+    "text": "I have 30 years.",
+    "fix": "I'm 30 (years old).",
+    "why_vi": "Nói tuổi dùng be: I'm 30."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Đặt phòng qua điện thoại",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "text": "Lotus Hotel, good morning. Can I have your name, please?",
+    "vi": "Khách sạn Lotus, xin chào. Cho tôi xin tên của quý khách."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Yes, it's Peter Clark.",
+    "vi": "Vâng, Peter Clark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "How do you spell your surname?",
+    "vi": "Họ của ông đánh vần thế nào ạ?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "C-L-A-R-K.",
+    "vi": "C-L-A-R-K."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thank you. And your phone number?",
+    "vi": "Cảm ơn ông. Còn số điện thoại?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "It's oh nine one three, fifty, thirteen.",
+    "vi": "0913 50 13."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Your room is number thirty.",
+    "vi": "Vâng. Phòng của ông số 30."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Họ của khách là gì?",
+    "options": [
+     "Peter",
+     "Clark",
+     "Clerk"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Số điện thoại kết thúc bằng?",
+    "options": [
+     "50 13",
+     "15 30",
+     "50 30"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Phòng số mấy?",
+    "options": [
+     "13",
+     "30",
+     "33"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Phiếu đăng ký khóa học",
+  "text": "First name: Minh. Surname: Tran. Age: 25. Job: tour guide. Address: 15 Hang Bac Street, Hanoi. Phone number: 0987 654 321. Email: minh.tran@example.com. Married or single? Single.",
+  "vi": "Tên: Minh. Họ: Trần. Tuổi: 25. Nghề: hướng dẫn viên du lịch. Địa chỉ: 15 phố Hàng Bạc, Hà Nội. Số điện thoại: 0987 654 321. Email: minh.tran@example.com. Kết hôn hay độc thân? Độc thân.",
+  "questions": [
+   {
+    "q_vi": "Minh làm nghề gì?",
+    "options": [
+     "hướng dẫn viên",
+     "sinh viên",
+     "giáo viên"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Minh bao nhiêu tuổi?",
+    "options": [
+     "15",
+     "25",
+     "52"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Minh đã kết hôn chưa?",
+    "options": [
+     "Rồi",
+     "Chưa"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "My surname is Nguyen. N-G-U-Y-E-N.",
+    "vi": "Họ của tôi là Nguyễn. N-G-U-Y-E-N."
+   },
+   {
+    "text": "My phone number is oh nine eight seven.",
+    "vi": "Số điện thoại của tôi là 0987…"
+   },
+   {
+    "text": "thirteen, thirty, fifteen, fifty",
+    "vi": "13, 30, 15, 50 (chú ý trọng âm)"
+   },
+   {
+    "text": "How do you spell that?",
+    "vi": "Cái đó đánh vần thế nào?"
+   },
+   {
+    "text": "What's your email address?",
+    "vi": "Địa chỉ email của bạn là gì?"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "What's your phone number?",
+    "vi": "Số điện thoại của bạn là gì?"
+   },
+   {
+    "answer": "How do you spell your name?",
+    "vi": "Tên bạn đánh vần thế nào?"
+   },
+   {
+    "answer": "Her surname is Tran.",
+    "vi": "Họ của cô ấy là Trần."
+   },
+   {
+    "answer": "Their address is 15 Hang Bac Street.",
+    "vi": "Địa chỉ của họ là 15 phố Hàng Bạc."
+   },
+   {
+    "answer": "I'm thirty years old.",
+    "vi": "Tôi ba mươi tuổi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Anna and ___ brother are here.",
+    "vi": "Anna và anh trai cô ấy ở đây.",
+    "options": [
+     "her",
+     "his",
+     "their"
+    ],
+    "answer": "her",
+    "hint_vi": "Anna là nữ → her"
+   },
+   {
+    "text": "Tom and ___ wife live in Hue.",
+    "vi": "Tom và vợ anh ấy sống ở Huế.",
+    "options": [
+     "his",
+     "her"
+    ],
+    "answer": "his",
+    "hint_vi": "Tom là nam → his"
+   },
+   {
+    "text": "What's ___ name?",
+    "vi": "Tên bạn là gì?",
+    "options": [
+     "your",
+     "you",
+     "yours"
+    ],
+    "answer": "your",
+    "hint_vi": "của bạn (trước danh từ) → your"
+   },
+   {
+    "text": "We love ___ teacher.",
+    "vi": "Chúng tôi yêu quý giáo viên của mình.",
+    "options": [
+     "our",
+     "their",
+     "us"
+    ],
+    "answer": "our",
+    "hint_vi": "we → our"
+   },
+   {
+    "text": "13 = ___",
+    "vi": "Viết số 13 bằng chữ",
+    "answer": "thirteen",
+    "hint_vi": "thir + teen"
+   },
+   {
+    "text": "Please send me an ___.",
+    "vi": "Gửi cho tôi một email nhé.",
+    "options": [
+     "email",
+     "address"
+    ],
+    "answer": "email",
+    "hint_vi": "gửi email"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "What's your surname?",
+    "vi": "Họ của bạn là gì?"
+   },
+   {
+    "text": "I'm thirty years old.",
+    "vi": "Tôi ba mươi tuổi."
+   },
+   {
+    "text": "My room number is fifteen.",
+    "vi": "Số phòng của tôi là 15."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Làm thủ tục nhận phòng",
+   "scene_vi": "Mày làm lễ tân, giúp một vị khách nhận phòng.",
+   "turns": [
+    {
+     "speaker": "Guest",
+     "text": "Hi, I have a reservation. My name is Sarah Lee.",
+     "vi": "Chào, tôi có đặt phòng trước. Tôi tên Sarah Lee."
+    },
+    {
+     "choose": [
+      {
+       "text": "Welcome! How do you spell your surname, please?",
+       "ok": true,
+       "why_vi": "Chào mừng và hỏi đánh vần lịch sự."
+      },
+      {
+       "text": "Welcome! How do you spell you surname?",
+       "ok": false,
+       "why_vi": "của bạn = your, không phải you."
+      }
+     ]
+    },
+    {
+     "speaker": "Guest",
+     "text": "L-E-E.",
+     "vi": "L-E-E."
+    },
+    {
+     "choose": [
+      {
+       "text": "Thank you. Can I have your phone number?",
+       "ok": true,
+       "why_vi": "Xin số điện thoại: lịch sự."
+      },
+      {
+       "text": "Thank you. What is she phone number?",
+       "ok": false,
+       "why_vi": "Đang nói với khách → your; và she phải là her."
+      }
+     ]
+    },
+    {
+     "speaker": "Guest",
+     "text": "Sure, it's oh nine oh, fifty, thirteen.",
+     "vi": "Được, 090 50 13."
+    },
+    {
+     "choose": [
+      {
+       "text": "Thank you. Your room is number thirteen.",
+       "ok": true,
+       "why_vi": "Báo số phòng rõ ràng (thir-TEEN)."
+      },
+      {
+       "text": "Thank you. You room is number thirteen.",
+       "ok": false,
+       "why_vi": "phòng của bạn = your room."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Anna",
+     "and",
+     "his",
+     "brother."
+    ],
+    "wrong": 2,
+    "fix": "her",
+    "why_vi": "Anna là nữ → her."
+   },
+   {
+    "words": [
+     "What's",
+     "you",
+     "address?"
+    ],
+    "wrong": 1,
+    "fix": "your",
+    "why_vi": "của bạn = your."
+   },
+   {
+    "words": [
+     "They",
+     "phone",
+     "number",
+     "is",
+     "new."
+    ],
+    "wrong": 0,
+    "fix": "Their",
+    "why_vi": "của họ = their."
+   },
+   {
+    "words": [
+     "I",
+     "have",
+     "thirty",
+     "years."
+    ],
+    "wrong": 1,
+    "fix": "am",
+    "why_vi": "Nói tuổi: I am thirty (years old)."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "email",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   },
+   {
+    "word": "address",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "age",
+    "answer": "an",
+    "why_vi": "/eɪ/ là nguyên âm"
+   },
+   {
+    "word": "office",
+    "answer": "an",
+    "why_vi": "/ɔ/ là nguyên âm"
+   },
+   {
+    "word": "job",
+    "answer": "a",
+    "why_vi": "/dʒ/ là phụ âm"
+   },
+   {
+    "word": "surname",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "uniform",
+    "answer": "a",
+    "why_vi": "u đọc /ju/, là phụ âm"
+   },
+   {
+    "word": "ID card",
+    "answer": "an",
+    "why_vi": "I đọc /aɪ/, là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Lan and ___ mother are here.",
+    "options": [
+     "his",
+     "her",
+     "their"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "What's ___ address?",
+    "options": [
+     "you",
+     "your",
+     "yours"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Tom and Anna: ___ house is big.",
+    "options": [
+     "Their",
+     "There",
+     "They"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Tôi 25 tuổi\":",
+    "options": [
+     "I have 25 years.",
+     "I'm 25.",
+     "I'm 25 years."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Đọc địa chỉ email \"a@b.com\":",
+    "options": [
+     "a at b dot com",
+     "a and b point com"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"surname\" là gì?",
+    "options": [
+     "họ",
+     "tên gọi",
+     "biệt danh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"single\" nghĩa là gì?",
+    "options": [
+     "độc thân",
+     "đã kết hôn",
+     "một mình đi du lịch"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ số 50 bằng chữ tiếng Anh",
+    "answer": [
+     "fifty"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ số 15 bằng chữ tiếng Anh",
+    "answer": [
+     "fifteen"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Your room is number thirty.",
+    "q_vi": "Phòng số mấy?",
+    "options": [
+     "13",
+     "30"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "It costs fifteen dollars.",
+    "q_vi": "Giá bao nhiêu?",
+    "options": [
+     "15 đô",
+     "50 đô"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Job: tour guide. Age: 25. Married or single? Single.",
+    "q_vi": "Người này đã kết hôn chưa?",
+    "options": [
+     "Rồi",
+     "Chưa"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "review_from": []
+}

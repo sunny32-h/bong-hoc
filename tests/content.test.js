@@ -48,6 +48,26 @@ group('Nội dung khóa học', () => {
       assert(!d.length, d.join('\n'));
     });
   }
+  for (const c of ['de', 'en']) {
+    test(`${c}: đề thi thử cuối cấp hợp lệ`, async () => {
+      const cj = await json(`courses/${c}/course.json`);
+      const errs = [];
+      for (const lv of cj.levels.filter((l) => l.levelTest)) {
+        const t = await json(`courses/${c}/${lv.levelTest}`);
+        if (!(t.pass > 0 && t.pass <= 1)) errs.push(`${lv.id}: ngưỡng đạt lạ`);
+        const kinds = t.sections.map((x) => x.skill);
+        for (const k of ['listening', 'reading', 'writing', 'speaking']) if (!kinds.includes(k)) errs.push(`${lv.id}: thiếu phần ${k}`);
+        for (const sec of t.sections) {
+          for (const [i, q] of (sec.items || []).entries()) {
+            if (!(q.answer >= 0 && q.answer < q.options.length)) errs.push(`${lv.id} ${sec.id} câu ${i + 1}: đáp án ngoài lựa chọn`);
+            if (sec.skill === 'listening' && !q.audio) errs.push(`${lv.id} ${sec.id} câu ${i + 1}: thiếu audio`);
+          }
+          if (sec.form) for (const f of sec.form.fields) if (!f.answer?.length) errs.push(`${lv.id}: ô ${f.label} thiếu đáp án`);
+        }
+      }
+      assert(!errs.length, errs.join('\n'));
+    });
+  }
   test('mỗi khóa có đủ 7 dạng game chung + ít nhất 1 game riêng', () => {
     for (const L of Object.values(LANGS)) {
       const g = gamesFor(L);  // không truyền unit: liệt kê mọi game của khóa

@@ -1,25 +1,172 @@
 {
- "id": "de-a1-u01", "level": "A1", "order": 1,
- "title": "Hallo!", "title_vi": "Chào hỏi",
- "can_do_vi": ["Tôi có thể chào hỏi và nói tên mình.", "Tôi có thể nói mình đến từ đâu, nói được ngôn ngữ nào.", "Tôi biết khi nào dùng du, khi nào dùng Sie."],
+ "id": "de-a1-u01",
+ "level": "A1",
+ "order": 1,
+ "title": "Hallo!",
+ "title_vi": "Chào hỏi",
+ "can_do_vi": [
+  "Tôi có thể chào hỏi và nói tên mình.",
+  "Tôi có thể nói mình đến từ đâu, nói được ngôn ngữ nào.",
+  "Tôi biết khi nào dùng du, khi nào dùng Sie."
+ ],
  "vocab": [
-  {"verb": "sein", "p3": "ist", "pf": "ist gewesen", "vi": "là, thì, ở", "ex": "Ich bin Lan.", "exvi": "Tôi là Lan.", "forms": ["bin"], "tip": "Động từ bất quy tắc quan trọng nhất: bin, bist, ist, sind, seid."},
-  {"verb": "heißen", "p3": "heißt", "pf": "hat geheißen", "vi": "tên là", "ex": "Ich heiße Lan.", "exvi": "Tôi tên là Lan.", "forms": ["heiße"], "tip": "du heißt (không thêm s nữa vì đã có ß)."},
-  {"verb": "kommen", "p3": "kommt", "pf": "ist gekommen", "vi": "đến, đến từ", "ex": "Ich komme aus Vietnam.", "exvi": "Tôi đến từ Việt Nam.", "forms": ["komme"], "tip": "Nói quê quán: kommen aus + tên nước."},
-  {"verb": "sprechen", "p3": "spricht", "pf": "hat gesprochen", "vi": "nói (một ngôn ngữ)", "ex": "Ich spreche Deutsch.", "exvi": "Tôi nói tiếng Đức.", "forms": ["spreche"], "tip": "Đổi e → i ở du và er/sie: du sprichst, er spricht."},
-  {"noun": "Name", "g": "m", "pl": "Namen", "vi": "tên", "ex": "Mein Name ist Lan.", "exvi": "Tên tôi là Lan.", "tip": "Ngoại lệ: tận cùng -e nhưng là der Name."},
-  {"noun": "Herr", "g": "m", "pl": "Herren", "vi": "ông (cách gọi lịch sự)", "ex": "Das ist Herr Weber.", "exvi": "Đây là ông Weber.", "tip": "Herr + họ, dùng với Sie."},
-  {"noun": "Frau", "g": "f", "pl": "Frauen", "vi": "bà, cô (cách gọi lịch sự); người phụ nữ", "ex": "Das ist Frau Schmidt.", "exvi": "Đây là bà Schmidt.", "tip": "Frau + họ dùng cho mọi phụ nữ trưởng thành, có chồng hay chưa."},
-  {"noun": "Sprache", "g": "f", "pl": "Sprachen", "vi": "ngôn ngữ", "ex": "Deutsch ist eine Sprache.", "exvi": "Tiếng Đức là một ngôn ngữ.", "rule": "e"},
-  {"noun": "Stadt", "g": "f", "pl": "Städte", "vi": "thành phố", "ex": "Berlin ist eine Stadt.", "exvi": "Berlin là một thành phố.", "tip": "dt đọc như t: Stadt ≈ \"schtat\"."},
-  {"noun": "Entschuldigung", "g": "f", "pl": "Entschuldigungen", "vi": "xin lỗi (gọi ai đó, hoặc xin lỗi)", "ex": "Entschuldigung, wie heißen Sie?", "exvi": "Xin lỗi, ông tên là gì ạ?", "rule": "ung"},
-  {"noun": "Deutsch", "g": "n", "nopl": true, "vi": "tiếng Đức", "ex": "Ich lerne Deutsch.", "exvi": "Tôi học tiếng Đức.", "tip": "Tên ngôn ngữ viết hoa khi là danh từ."},
-  {"noun": "Englisch", "g": "n", "nopl": true, "vi": "tiếng Anh", "ex": "Sprichst du Englisch?", "exvi": "Bạn nói tiếng Anh không?"},
-  {"word": "wie", "pos": "adv", "vi": "như thế nào, gì (hỏi tên)", "ex": "Wie heißt du?", "exvi": "Bạn tên là gì?", "tip": "Hỏi tên dùng wie (không dùng was)."},
-  {"word": "woher", "pos": "adv", "vi": "từ đâu", "ex": "Woher kommen Sie?", "exvi": "Ông/bà đến từ đâu?"},
-  {"word": "wo", "pos": "adv", "vi": "ở đâu", "ex": "Wo ist Hanoi?", "exvi": "Hà Nội ở đâu?", "tip": "wo đọc \"vô\", không phải \"who\"."},
-  {"word": "aus", "pos": "prep", "vi": "từ (nơi chốn)", "ex": "Ich komme aus Hanoi.", "exvi": "Tôi đến từ Hà Nội."},
-  {"word": "und", "pos": "conj", "vi": "và", "ex": "Ich spreche Deutsch und Englisch.", "exvi": "Tôi nói tiếng Đức và tiếng Anh."}
+  {
+   "verb": "sein",
+   "p3": "ist",
+   "pf": "ist gewesen",
+   "vi": "là, thì, ở",
+   "ex": "Ich bin Lan.",
+   "exvi": "Tôi là Lan.",
+   "forms": [
+    "bin"
+   ],
+   "tip": "Động từ bất quy tắc quan trọng nhất: bin, bist, ist, sind, seid."
+  },
+  {
+   "verb": "heißen",
+   "p3": "heißt",
+   "pf": "hat geheißen",
+   "vi": "tên là",
+   "ex": "Ich heiße Lan.",
+   "exvi": "Tôi tên là Lan.",
+   "forms": [
+    "heiße"
+   ],
+   "tip": "du heißt (không thêm s nữa vì đã có ß)."
+  },
+  {
+   "verb": "kommen",
+   "p3": "kommt",
+   "pf": "ist gekommen",
+   "vi": "đến, đến từ",
+   "ex": "Ich komme aus Vietnam.",
+   "exvi": "Tôi đến từ Việt Nam.",
+   "forms": [
+    "komme"
+   ],
+   "tip": "Nói quê quán: kommen aus + tên nước."
+  },
+  {
+   "verb": "sprechen",
+   "p3": "spricht",
+   "pf": "hat gesprochen",
+   "vi": "nói (một ngôn ngữ)",
+   "ex": "Ich spreche Deutsch.",
+   "exvi": "Tôi nói tiếng Đức.",
+   "forms": [
+    "spreche"
+   ],
+   "tip": "Đổi e → i ở du và er/sie: du sprichst, er spricht."
+  },
+  {
+   "noun": "Name",
+   "g": "m",
+   "pl": "Namen",
+   "vi": "tên",
+   "ex": "Mein Name ist Lan.",
+   "exvi": "Tên tôi là Lan.",
+   "tip": "Ngoại lệ: tận cùng -e nhưng là der Name.",
+   "rule": "e_ex"
+  },
+  {
+   "noun": "Herr",
+   "g": "m",
+   "pl": "Herren",
+   "vi": "ông (cách gọi lịch sự)",
+   "ex": "Das ist Herr Weber.",
+   "exvi": "Đây là ông Weber.",
+   "tip": "Herr + họ, dùng với Sie."
+  },
+  {
+   "noun": "Frau",
+   "g": "f",
+   "pl": "Frauen",
+   "vi": "bà, cô (cách gọi lịch sự); người phụ nữ",
+   "ex": "Das ist Frau Schmidt.",
+   "exvi": "Đây là bà Schmidt.",
+   "tip": "Frau + họ dùng cho mọi phụ nữ trưởng thành, có chồng hay chưa."
+  },
+  {
+   "noun": "Sprache",
+   "g": "f",
+   "pl": "Sprachen",
+   "vi": "ngôn ngữ",
+   "ex": "Deutsch ist eine Sprache.",
+   "exvi": "Tiếng Đức là một ngôn ngữ.",
+   "rule": "e"
+  },
+  {
+   "noun": "Stadt",
+   "g": "f",
+   "pl": "Städte",
+   "vi": "thành phố",
+   "ex": "Berlin ist eine Stadt.",
+   "exvi": "Berlin là một thành phố.",
+   "tip": "dt đọc như t: Stadt ≈ \"schtat\"."
+  },
+  {
+   "noun": "Entschuldigung",
+   "g": "f",
+   "pl": "Entschuldigungen",
+   "vi": "xin lỗi (gọi ai đó, hoặc xin lỗi)",
+   "ex": "Entschuldigung, wie heißen Sie?",
+   "exvi": "Xin lỗi, ông tên là gì ạ?",
+   "rule": "ung"
+  },
+  {
+   "noun": "Deutsch",
+   "g": "n",
+   "nopl": true,
+   "vi": "tiếng Đức",
+   "ex": "Ich lerne Deutsch.",
+   "exvi": "Tôi học tiếng Đức.",
+   "tip": "Tên ngôn ngữ viết hoa khi là danh từ."
+  },
+  {
+   "noun": "Englisch",
+   "g": "n",
+   "nopl": true,
+   "vi": "tiếng Anh",
+   "ex": "Sprichst du Englisch?",
+   "exvi": "Bạn nói tiếng Anh không?"
+  },
+  {
+   "word": "wie",
+   "pos": "adv",
+   "vi": "như thế nào, gì (hỏi tên)",
+   "ex": "Wie heißt du?",
+   "exvi": "Bạn tên là gì?",
+   "tip": "Hỏi tên dùng wie (không dùng was)."
+  },
+  {
+   "word": "woher",
+   "pos": "adv",
+   "vi": "từ đâu",
+   "ex": "Woher kommen Sie?",
+   "exvi": "Ông/bà đến từ đâu?"
+  },
+  {
+   "word": "wo",
+   "pos": "adv",
+   "vi": "ở đâu",
+   "ex": "Wo ist Hanoi?",
+   "exvi": "Hà Nội ở đâu?",
+   "tip": "wo đọc \"vô\", không phải \"who\"."
+  },
+  {
+   "word": "aus",
+   "pos": "prep",
+   "vi": "từ (nơi chốn)",
+   "ex": "Ich komme aus Hanoi.",
+   "exvi": "Tôi đến từ Hà Nội."
+  },
+  {
+   "word": "und",
+   "pos": "conj",
+   "vi": "và",
+   "ex": "Ich spreche Deutsch und Englisch.",
+   "exvi": "Tôi nói tiếng Đức và tiếng Anh."
+  }
  ],
  "grammar": {
   "id": "de-g-sein-wfragen",
@@ -33,35 +180,143 @@
    "Chào hỏi: Guten Morgen (sáng), Guten Tag (ban ngày), Guten Abend (tối), Auf Wiedersehen (tạm biệt, lịch sự), Tschüss (tạm biệt, thân mật). Gặp lần đầu: Freut mich! (Rất vui được gặp)."
   ],
   "table": {
-   "head": ["", "sein", "heißen", "kommen"],
+   "head": [
+    "",
+    "sein",
+    "heißen",
+    "kommen"
+   ],
    "rows": [
-    ["ich", "bin", "heiße", "komme"], ["du", "bist", "heißt", "kommst"], ["er/sie/es", "ist", "heißt", "kommt"],
-    ["wir", "sind", "heißen", "kommen"], ["ihr", "seid", "heißt", "kommt"], ["sie/Sie", "sind", "heißen", "kommen"]
+    [
+     "ich",
+     "bin",
+     "heiße",
+     "komme"
+    ],
+    [
+     "du",
+     "bist",
+     "heißt",
+     "kommst"
+    ],
+    [
+     "er/sie/es",
+     "ist",
+     "heißt",
+     "kommt"
+    ],
+    [
+     "wir",
+     "sind",
+     "heißen",
+     "kommen"
+    ],
+    [
+     "ihr",
+     "seid",
+     "heißt",
+     "kommt"
+    ],
+    [
+     "sie/Sie",
+     "sind",
+     "heißen",
+     "kommen"
+    ]
    ]
   },
   "compare_vi": "Tiếng Việt không chia động từ: \"tôi là\", \"bạn là\", \"anh ấy là\" đều dùng \"là\". Tiếng Đức phải đổi: ich bin, du bist, er ist. Xưng hô tiếng Việt rất nhiều (anh, chị, em, cô, chú…), tiếng Đức chỉ có hai mức: du (thân) và Sie (lịch sự). Gặp khách du lịch người Đức, mặc định dùng Sie.",
-  "correct": ["Ich bin Lan.", "Woher kommen Sie?", "Wie heißt du?", "Ich komme aus Vietnam."],
+  "correct": [
+   "Ich bin Lan.",
+   "Woher kommen Sie?",
+   "Wie heißt du?",
+   "Ich komme aus Vietnam."
+  ],
   "wrong": [
-   {"text": "Ich bist Lan.", "fix": "Ich bin Lan.", "why_vi": "ich đi với bin."},
-   {"text": "Woher du kommst?", "fix": "Woher kommst du?", "why_vi": "Câu hỏi W-: động từ đứng thứ hai."},
-   {"text": "Ich komme von Vietnam.", "fix": "Ich komme aus Vietnam.", "why_vi": "Nói quê quán dùng aus."},
-   {"text": "Was heißt du?", "fix": "Wie heißt du?", "why_vi": "Hỏi tên dùng wie."}
+   {
+    "text": "Ich bist Lan.",
+    "fix": "Ich bin Lan.",
+    "why_vi": "ich đi với bin."
+   },
+   {
+    "text": "Woher du kommst?",
+    "fix": "Woher kommst du?",
+    "why_vi": "Câu hỏi W-: động từ đứng thứ hai."
+   },
+   {
+    "text": "Ich komme von Vietnam.",
+    "fix": "Ich komme aus Vietnam.",
+    "why_vi": "Nói quê quán dùng aus."
+   },
+   {
+    "text": "Was heißt du?",
+    "fix": "Wie heißt du?",
+    "why_vi": "Hỏi tên dùng wie."
+   }
   ]
  },
  "listening": {
   "title_vi": "Ngày đầu ở lớp tiếng Đức",
   "lines": [
-   {"speaker": "Frau Weber", "text": "Guten Tag! Ich bin Frau Weber. Wie heißen Sie?", "vi": "Xin chào! Tôi là cô Weber. Bạn tên là gì?"},
-   {"speaker": "Lan", "text": "Guten Tag! Ich heiße Lan.", "vi": "Xin chào cô! Em tên là Lan."},
-   {"speaker": "Frau Weber", "text": "Woher kommen Sie?", "vi": "Bạn đến từ đâu?"},
-   {"speaker": "Lan", "text": "Ich komme aus Vietnam, aus Hanoi.", "vi": "Em đến từ Việt Nam, từ Hà Nội."},
-   {"speaker": "Frau Weber", "text": "Und Sie?", "vi": "Còn bạn?"},
-   {"speaker": "Tom", "text": "Ich heiße Tom. Ich komme aus England. Ich spreche Englisch und ein bisschen Deutsch.", "vi": "Em tên là Tom. Em đến từ Anh. Em nói tiếng Anh và một chút tiếng Đức."}
+   {
+    "speaker": "Frau Weber",
+    "text": "Guten Tag! Ich bin Frau Weber. Wie heißen Sie?",
+    "vi": "Xin chào! Tôi là cô Weber. Bạn tên là gì?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Guten Tag! Ich heiße Lan.",
+    "vi": "Xin chào cô! Em tên là Lan."
+   },
+   {
+    "speaker": "Frau Weber",
+    "text": "Woher kommen Sie?",
+    "vi": "Bạn đến từ đâu?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Ich komme aus Vietnam, aus Hanoi.",
+    "vi": "Em đến từ Việt Nam, từ Hà Nội."
+   },
+   {
+    "speaker": "Frau Weber",
+    "text": "Und Sie?",
+    "vi": "Còn bạn?"
+   },
+   {
+    "speaker": "Tom",
+    "text": "Ich heiße Tom. Ich komme aus England. Ich spreche Englisch und ein bisschen Deutsch.",
+    "vi": "Em tên là Tom. Em đến từ Anh. Em nói tiếng Anh và một chút tiếng Đức."
+   }
   ],
   "questions": [
-   {"q_vi": "Cô giáo tên gì?", "options": ["Frau Weber", "Frau Lan", "Herr Tom"], "answer": 0},
-   {"q_vi": "Lan đến từ thành phố nào?", "options": ["Berlin", "Hanoi", "London"], "answer": 1},
-   {"q_vi": "Tom nói những tiếng gì?", "options": ["chỉ tiếng Anh", "tiếng Anh và một chút tiếng Đức", "tiếng Việt"], "answer": 1}
+   {
+    "q_vi": "Cô giáo tên gì?",
+    "options": [
+     "Frau Weber",
+     "Frau Lan",
+     "Herr Tom"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lan đến từ thành phố nào?",
+    "options": [
+     "Berlin",
+     "Hanoi",
+     "London"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Tom nói những tiếng gì?",
+    "options": [
+     "chỉ tiếng Anh",
+     "tiếng Anh và một chút tiếng Đức",
+     "tiếng Việt"
+    ],
+    "answer": 1
+   }
   ]
  },
  "reading": {
@@ -69,80 +324,411 @@
   "text": "Hallo! Ich heiße Minh. Ich komme aus Vietnam. Ich wohne in Berlin. Ich spreche Vietnamesisch, Englisch und Deutsch. Und du? Wie heißt du? Woher kommst du?",
   "vi": "Xin chào! Mình tên là Minh. Mình đến từ Việt Nam. Mình sống ở Berlin. Mình nói tiếng Việt, tiếng Anh và tiếng Đức. Còn bạn? Bạn tên gì? Bạn đến từ đâu?",
   "questions": [
-   {"q_vi": "Minh đang sống ở đâu?", "options": ["in Vietnam", "in Berlin", "in Hanoi"], "answer": 1},
-   {"q_vi": "Minh nói mấy ngôn ngữ?", "options": ["hai", "ba", "bốn"], "answer": 1},
-   {"q_vi": "Minh xưng hô với người đọc thế nào?", "options": ["du (thân mật)", "Sie (lịch sự)"], "answer": 0}
+   {
+    "q_vi": "Minh đang sống ở đâu?",
+    "options": [
+     "in Vietnam",
+     "in Berlin",
+     "in Hanoi"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Minh nói mấy ngôn ngữ?",
+    "options": [
+     "hai",
+     "ba",
+     "bốn"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Minh xưng hô với người đọc thế nào?",
+    "options": [
+     "du (thân mật)",
+     "Sie (lịch sự)"
+    ],
+    "answer": 0
+   }
   ]
  },
- "speaking": {"sentences": [
-  {"text": "Ich heiße Lan.", "vi": "Tôi tên là Lan. (thay bằng tên mày)"},
-  {"text": "Ich komme aus Vietnam.", "vi": "Tôi đến từ Việt Nam."},
-  {"text": "Wie heißen Sie?", "vi": "Ông/bà tên là gì?"},
-  {"text": "Woher kommst du?", "vi": "Bạn đến từ đâu?"},
-  {"text": "Freut mich!", "vi": "Rất vui được gặp!"}
- ]},
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich heiße Lan.",
+    "vi": "Tôi tên là Lan. (thay bằng tên mày)"
+   },
+   {
+    "text": "Ich komme aus Vietnam.",
+    "vi": "Tôi đến từ Việt Nam."
+   },
+   {
+    "text": "Wie heißen Sie?",
+    "vi": "Ông/bà tên là gì?"
+   },
+   {
+    "text": "Woher kommst du?",
+    "vi": "Bạn đến từ đâu?"
+   },
+   {
+    "text": "Freut mich!",
+    "vi": "Rất vui được gặp!"
+   }
+  ]
+ },
  "practice": {
   "build": [
-   {"answer": "Ich heiße Lan.", "vi": "Tôi tên là Lan."},
-   {"answer": "Woher kommst du?", "vi": "Bạn đến từ đâu?"},
-   {"answer": "Ich komme aus Vietnam.", "vi": "Tôi đến từ Việt Nam."},
-   {"answer": "Wie heißen Sie?", "vi": "Ông/bà tên là gì?"},
-   {"answer": "Ich spreche Deutsch und Englisch.", "vi": "Tôi nói tiếng Đức và tiếng Anh."}
+   {
+    "answer": "Ich heiße Lan.",
+    "vi": "Tôi tên là Lan."
+   },
+   {
+    "answer": "Woher kommst du?",
+    "vi": "Bạn đến từ đâu?"
+   },
+   {
+    "answer": "Ich komme aus Vietnam.",
+    "vi": "Tôi đến từ Việt Nam."
+   },
+   {
+    "answer": "Wie heißen Sie?",
+    "vi": "Ông/bà tên là gì?"
+   },
+   {
+    "answer": "Ich spreche Deutsch und Englisch.",
+    "vi": "Tôi nói tiếng Đức và tiếng Anh."
+   }
   ],
   "gap": [
-   {"text": "Ich ___ Lan.", "vi": "Tôi là Lan.", "options": ["bin", "bist", "ist"], "answer": "bin", "hint_vi": "ich → bin"},
-   {"text": "Du ___ aus Berlin.", "vi": "Bạn đến từ Berlin.", "options": ["bin", "bist", "sind"], "answer": "bist", "hint_vi": "du → bist"},
-   {"text": "Wie ___ du?", "vi": "Bạn tên gì?", "options": ["heiße", "heißt", "heißen"], "answer": "heißt", "hint_vi": "du → heißt"},
-   {"text": "___ kommen Sie?", "vi": "Ông/bà đến từ đâu?", "options": ["Woher", "Wo", "Wie"], "answer": "Woher", "hint_vi": "từ đâu = woher"},
-   {"text": "Wir ___ aus Vietnam.", "vi": "Chúng tôi đến từ Việt Nam.", "options": ["sind", "seid", "ist"], "answer": "sind", "hint_vi": "wir → sind"},
-   {"text": "Ich komme ___ Hanoi.", "vi": "Tôi đến từ Hà Nội.", "options": ["aus", "in", "von"], "answer": "aus", "hint_vi": "quê quán → aus"}
+   {
+    "text": "Ich ___ Lan.",
+    "vi": "Tôi là Lan.",
+    "options": [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    "answer": "bin",
+    "hint_vi": "ich → bin"
+   },
+   {
+    "text": "Du ___ aus Berlin.",
+    "vi": "Bạn đến từ Berlin.",
+    "options": [
+     "bin",
+     "bist",
+     "sind"
+    ],
+    "answer": "bist",
+    "hint_vi": "du → bist"
+   },
+   {
+    "text": "Wie ___ du?",
+    "vi": "Bạn tên gì?",
+    "options": [
+     "heiße",
+     "heißt",
+     "heißen"
+    ],
+    "answer": "heißt",
+    "hint_vi": "du → heißt"
+   },
+   {
+    "text": "___ kommen Sie?",
+    "vi": "Ông/bà đến từ đâu?",
+    "options": [
+     "Woher",
+     "Wo",
+     "Wie"
+    ],
+    "answer": "Woher",
+    "hint_vi": "từ đâu = woher"
+   },
+   {
+    "text": "Wir ___ aus Vietnam.",
+    "vi": "Chúng tôi đến từ Việt Nam.",
+    "options": [
+     "sind",
+     "seid",
+     "ist"
+    ],
+    "answer": "sind",
+    "hint_vi": "wir → sind"
+   },
+   {
+    "text": "Ich komme ___ Hanoi.",
+    "vi": "Tôi đến từ Hà Nội.",
+    "options": [
+     "aus",
+     "in",
+     "von"
+    ],
+    "answer": "aus",
+    "hint_vi": "quê quán → aus"
+   }
   ],
   "dictation": [
-   {"text": "Ich heiße Anna.", "vi": "Tôi tên là Anna."},
-   {"text": "Woher kommen Sie?", "vi": "Ông/bà đến từ đâu?"},
-   {"text": "Ich komme aus Vietnam.", "vi": "Tôi đến từ Việt Nam."}
+   {
+    "text": "Ich heiße Anna.",
+    "vi": "Tôi tên là Anna."
+   },
+   {
+    "text": "Woher kommen Sie?",
+    "vi": "Ông/bà đến từ đâu?"
+   },
+   {
+    "text": "Ich komme aus Vietnam.",
+    "vi": "Tôi đến từ Việt Nam."
+   }
   ],
   "dialogue": {
-   "title_vi": "Làm quen ở nhà nghỉ thanh niên", "scene_vi": "Một bạn trẻ người Đức bắt chuyện với mày (dùng du).",
+   "title_vi": "Làm quen ở nhà nghỉ thanh niên",
+   "scene_vi": "Một bạn trẻ người Đức bắt chuyện với mày (dùng du).",
    "turns": [
-    {"speaker": "Paul", "text": "Hallo! Ich bin Paul. Und du?", "vi": "Chào! Mình là Paul. Còn bạn?"},
-    {"choose": [
-     {"text": "Hallo! Ich bin Lan.", "ok": true, "why_vi": "Đúng: ich bin."},
-     {"text": "Hallo! Ich bist Lan.", "ok": false, "why_vi": "ich đi với bin, không phải bist."},
-     {"text": "Hallo! Du bist Lan.", "ok": false, "why_vi": "Câu này nghĩa là \"Bạn là Lan\"."}
-    ]},
-    {"speaker": "Paul", "text": "Woher kommst du?", "vi": "Bạn đến từ đâu?"},
-    {"choose": [
-     {"text": "Ich komme aus Vietnam.", "ok": true, "why_vi": "Đúng: kommen aus."},
-     {"text": "Ich komme in Vietnam.", "ok": false, "why_vi": "Quê quán dùng aus."},
-     {"text": "Wo ist Vietnam?", "ok": false, "why_vi": "Câu này hỏi \"Việt Nam ở đâu?\"."}
-    ]},
-    {"speaker": "Paul", "text": "Cool! Sprichst du Deutsch?", "vi": "Hay quá! Bạn nói tiếng Đức không?"},
-    {"choose": [
-     {"text": "Ja, ein bisschen.", "ok": true, "why_vi": "Có, một chút: tự nhiên."},
-     {"text": "Ja, ich bin Deutsch.", "ok": false, "why_vi": "Câu này kiểu \"tôi là tiếng Đức\", sai nghĩa."}
-    ]}
+    {
+     "speaker": "Paul",
+     "text": "Hallo! Ich bin Paul. Und du?",
+     "vi": "Chào! Mình là Paul. Còn bạn?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Hallo! Ich bin Lan.",
+       "ok": true,
+       "why_vi": "Đúng: ich bin."
+      },
+      {
+       "text": "Hallo! Ich bist Lan.",
+       "ok": false,
+       "why_vi": "ich đi với bin, không phải bist."
+      },
+      {
+       "text": "Hallo! Du bist Lan.",
+       "ok": false,
+       "why_vi": "Câu này nghĩa là \"Bạn là Lan\"."
+      }
+     ]
+    },
+    {
+     "speaker": "Paul",
+     "text": "Woher kommst du?",
+     "vi": "Bạn đến từ đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich komme aus Vietnam.",
+       "ok": true,
+       "why_vi": "Đúng: kommen aus."
+      },
+      {
+       "text": "Ich komme in Vietnam.",
+       "ok": false,
+       "why_vi": "Quê quán dùng aus."
+      },
+      {
+       "text": "Wo ist Vietnam?",
+       "ok": false,
+       "why_vi": "Câu này hỏi \"Việt Nam ở đâu?\"."
+      }
+     ]
+    },
+    {
+     "speaker": "Paul",
+     "text": "Cool! Sprichst du Deutsch?",
+     "vi": "Hay quá! Bạn nói tiếng Đức không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, ein bisschen.",
+       "ok": true,
+       "why_vi": "Có, một chút: tự nhiên."
+      },
+      {
+       "text": "Ja, ich bin Deutsch.",
+       "ok": false,
+       "why_vi": "Câu này kiểu \"tôi là tiếng Đức\", sai nghĩa."
+      }
+     ]
+    }
    ]
   },
   "fix": [
-   {"words": ["Ich", "bist", "Lan."], "wrong": 1, "fix": "bin", "why_vi": "ich → bin."},
-   {"words": ["Wie", "heiße", "du?"], "wrong": 1, "fix": "heißt", "why_vi": "du → heißt."},
-   {"words": ["Ich", "komme", "von", "Vietnam."], "wrong": 2, "fix": "aus", "why_vi": "Quê quán dùng aus."},
-   {"words": ["Wir", "ist", "aus", "Hanoi."], "wrong": 1, "fix": "sind", "why_vi": "wir → sind."}
+   {
+    "words": [
+     "Ich",
+     "bist",
+     "Lan."
+    ],
+    "wrong": 1,
+    "fix": "bin",
+    "why_vi": "ich → bin."
+   },
+   {
+    "words": [
+     "Wie",
+     "heiße",
+     "du?"
+    ],
+    "wrong": 1,
+    "fix": "heißt",
+    "why_vi": "du → heißt."
+   },
+   {
+    "words": [
+     "Ich",
+     "komme",
+     "von",
+     "Vietnam."
+    ],
+    "wrong": 2,
+    "fix": "aus",
+    "why_vi": "Quê quán dùng aus."
+   },
+   {
+    "words": [
+     "Wir",
+     "ist",
+     "aus",
+     "Hanoi."
+    ],
+    "wrong": 1,
+    "fix": "sind",
+    "why_vi": "wir → sind."
+   }
   ]
  },
- "test": {"pass": 0.8, "items": [
-  {"type": "mc", "skill": "grammar", "q_vi": "Ich ___ Minh.", "options": ["bin", "bist", "ist"], "answer": 0},
-  {"type": "mc", "skill": "grammar", "q_vi": "Er ___ aus Berlin.", "options": ["kommt", "komme", "kommst"], "answer": 0},
-  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu hỏi đúng:", "options": ["Woher du kommst?", "Woher kommst du?", "Du kommst woher kommen?"], "answer": 1},
-  {"type": "mc", "skill": "grammar", "q_vi": "Gặp một vị khách lớn tuổi lần đầu, hỏi tên thế nào?", "options": ["Wie heißt du?", "Wie heißen Sie?"], "answer": 1},
-  {"type": "mc", "skill": "grammar", "q_vi": "Ihr ___ aus Vietnam.", "options": ["sind", "seid", "bist"], "answer": 1},
-  {"type": "mc", "skill": "vocab", "q_vi": "\"woher\" nghĩa là gì?", "options": ["từ đâu", "ở đâu", "như thế nào"], "answer": 0},
-  {"type": "mc", "skill": "vocab", "q_vi": "\"die Sprache\" nghĩa là gì?", "options": ["ngôn ngữ", "thành phố", "cái tên"], "answer": 0},
-  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thành phố\"", "answer": ["die Stadt"]},
-  {"type": "type", "skill": "grammar", "q_vi": "Chia động từ: du ___ (sprechen)", "answer": ["sprichst"]},
-  {"type": "listen", "skill": "listening", "audio": "Ich komme aus Vietnam.", "q_vi": "Nghe và chọn nghĩa đúng", "options": ["Tôi sống ở Việt Nam.", "Tôi đến từ Việt Nam.", "Tôi nói tiếng Việt."], "answer": 1},
-  {"type": "listen", "skill": "listening", "audio": "Wie heißen Sie?", "q_vi": "Câu này hỏi gì?", "options": ["tên", "quê quán", "ngôn ngữ"], "answer": 0},
-  {"type": "mc", "skill": "reading", "passage": "Ich heiße Minh. Ich komme aus Vietnam. Ich wohne in Berlin.", "q_vi": "Minh sống ở đâu?", "options": ["Vietnam", "Berlin"], "answer": 1}
- ]}
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich ___ Minh.",
+    "options": [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er ___ aus Berlin.",
+    "options": [
+     "kommt",
+     "komme",
+     "kommst"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu hỏi đúng:",
+    "options": [
+     "Woher du kommst?",
+     "Woher kommst du?",
+     "Du kommst woher kommen?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Gặp một vị khách lớn tuổi lần đầu, hỏi tên thế nào?",
+    "options": [
+     "Wie heißt du?",
+     "Wie heißen Sie?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ihr ___ aus Vietnam.",
+    "options": [
+     "sind",
+     "seid",
+     "bist"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"woher\" nghĩa là gì?",
+    "options": [
+     "từ đâu",
+     "ở đâu",
+     "như thế nào"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Sprache\" nghĩa là gì?",
+    "options": [
+     "ngôn ngữ",
+     "thành phố",
+     "cái tên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"thành phố\"",
+    "answer": [
+     "die Stadt"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Chia động từ: du ___ (sprechen)",
+    "answer": [
+     "sprichst"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich komme aus Vietnam.",
+    "q_vi": "Nghe và chọn nghĩa đúng",
+    "options": [
+     "Tôi sống ở Việt Nam.",
+     "Tôi đến từ Việt Nam.",
+     "Tôi nói tiếng Việt."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Wie heißen Sie?",
+    "q_vi": "Câu này hỏi gì?",
+    "options": [
+     "tên",
+     "quê quán",
+     "ngôn ngữ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Ich heiße Minh. Ich komme aus Vietnam. Ich wohne in Berlin.",
+    "q_vi": "Minh sống ở đâu?",
+    "options": [
+     "Vietnam",
+     "Berlin"
+    ],
+    "answer": 1
+   }
+  ]
+ }
 }

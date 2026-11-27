@@ -1,0 +1,146 @@
+{
+ "id": "de-a1-u07", "level": "A1", "order": 7,
+ "title": "Freizeit", "title_vi": "Thời gian rảnh",
+ "can_do_vi": ["Tôi có thể nói về sở thích và việc mình thích làm.", "Tôi chia được động từ đổi nguyên âm (fahren → fährt, lesen → liest).", "Tôi phân biệt được nicht và kein."],
+ "vocab": [
+  {"verb": "fahren", "p3": "fährt", "pf": "ist gefahren", "vi": "đi (bằng xe), lái xe", "ex": "Am Wochenende fahre ich Fahrrad.", "exvi": "Cuối tuần tôi đạp xe.", "forms": ["fahre"], "tip": "a → ä: du fährst, er fährt."},
+  {"verb": "lesen", "p3": "liest", "pf": "hat gelesen", "vi": "đọc", "ex": "Sie liest ein Buch.", "exvi": "Cô ấy đọc một quyển sách.", "tip": "e → ie: du liest, er liest."},
+  {"verb": "sehen", "p3": "sieht", "pf": "hat gesehen", "vi": "nhìn, xem", "ex": "Wir sehen einen Film.", "exvi": "Chúng tôi xem một bộ phim.", "tip": "e → ie: du siehst, er sieht."},
+  {"verb": "spielen", "p3": "spielt", "pf": "hat gespielt", "vi": "chơi", "ex": "Spielst du Fußball?", "exvi": "Bạn có chơi bóng đá không?", "forms": ["spielst"]},
+  {"verb": "schwimmen", "p3": "schwimmt", "pf": "ist geschwommen", "vi": "bơi", "ex": "Ich schwimme gern.", "exvi": "Tôi thích bơi.", "forms": ["schwimme"]},
+  {"verb": "tanzen", "p3": "tanzt", "pf": "hat getanzt", "vi": "nhảy, khiêu vũ", "ex": "Wir tanzen gern.", "exvi": "Chúng tôi thích nhảy.", "tip": "du tanzt (gốc tận cùng z, chỉ thêm t)."},
+  {"verb": "kochen", "p3": "kocht", "pf": "hat gekocht", "vi": "nấu ăn", "ex": "Mein Vater kocht gut.", "exvi": "Bố tôi nấu ăn ngon."},
+  {"word": "gern", "pos": "adv", "vi": "thích (làm gì), một cách vui thích", "ex": "Ich lese gern.", "exvi": "Tôi thích đọc sách.", "tip": "Động từ + gern = thích làm việc đó. Không thích: nicht gern."},
+  {"noun": "Hobby", "g": "n", "pl": "Hobbys", "vi": "sở thích", "ex": "Mein Hobby ist Fußball.", "exvi": "Sở thích của tôi là bóng đá.", "tip": "Số nhiều: Hobbys (không phải Hobbies)."},
+  {"noun": "Film", "g": "m", "pl": "Filme", "vi": "bộ phim", "ex": "Der Film ist gut.", "exvi": "Bộ phim hay."},
+  {"noun": "Spiel", "g": "n", "pl": "Spiele", "vi": "trò chơi; trận đấu", "ex": "Das Spiel beginnt um acht.", "exvi": "Trận đấu bắt đầu lúc tám giờ.", "tip": "sp đầu từ đọc \"schp\"."},
+  {"noun": "Fußball", "g": "m", "pl": "Fußbälle", "vi": "bóng đá; quả bóng đá", "ex": "Ich spiele gern Fußball.", "exvi": "Tôi thích chơi bóng đá.", "rule": "compound"},
+  {"noun": "Fahrrad", "g": "n", "pl": "Fahrräder", "vi": "xe đạp", "ex": "Mein Fahrrad ist neu.", "exvi": "Xe đạp của tôi mới.", "rule": "compound", "tip": "fahren + das Rad → das Fahrrad."},
+  {"noun": "Kino", "g": "n", "pl": "Kinos", "vi": "rạp chiếu phim", "ex": "Das Kino ist groß.", "exvi": "Rạp chiếu phim lớn.", "tip": "Đi xem phim: ins Kino gehen."},
+  {"noun": "Park", "g": "m", "pl": "Parks", "vi": "công viên", "ex": "Der Park ist schön.", "exvi": "Công viên đẹp."},
+  {"noun": "Wochenende", "g": "n", "pl": "Wochenenden", "vi": "cuối tuần", "ex": "Am Wochenende schlafe ich lange.", "exvi": "Cuối tuần tôi ngủ dậy muộn.", "rule": "compound", "tip": "die Woche + das Ende → das Wochenende (theo từ cuối)."}
+ ],
+ "grammar": {
+  "id": "de-g-vokalwechsel-nicht-kein",
+  "title_vi": "Động từ đổi nguyên âm · gern · nicht và kein",
+  "explain_vi": [
+   "Một số động từ đổi nguyên âm, CHỈ ở du và er/sie/es: a → ä (fahren: du fährst, er fährt; schlafen: er schläft), e → i (sprechen: er spricht; essen: er isst), e → ie (lesen: er liest; sehen: er sieht). Các ngôi khác giữ nguyên: ich fahre, wir fahren.",
+   "Thích làm gì: động từ + gern. Ich spiele gern Fußball. Không thích: Ich tanze nicht gern.",
+   "kein phủ định danh từ đi với ein hoặc không có mạo từ: Ich habe ein Hobby → Ich habe kein Hobby. Ich trinke Kaffee → Ich trinke keinen Kaffee.",
+   "nicht phủ định động từ, tính từ, hoặc danh từ có der/die/das: Ich tanze nicht. Der Film ist nicht gut. Ich sehe den Film nicht.",
+   "nicht thường đứng cuối câu, hoặc trước tính từ / trước phần cuối câu (nicht gern, nicht gut)."
+  ],
+  "table": {
+   "head": ["", "fahren", "lesen", "sprechen"],
+   "rows": [
+    ["ich", "fahre", "lese", "spreche"], ["du", "fährst", "liest", "sprichst"], ["er/sie/es", "fährt", "liest", "spricht"],
+    ["wir", "fahren", "lesen", "sprechen"], ["ihr", "fahrt", "lest", "sprecht"], ["sie/Sie", "fahren", "lesen", "sprechen"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ có một chữ \"không\". Tiếng Đức có hai: kein (trước danh từ: không có cái gì) và nicht (cho hành động, tính chất). \"Tôi không có xe đạp\" = Ich habe kein Fahrrad. \"Tôi không bơi\" = Ich schwimme nicht. Chữ \"thích\" trong tiếng Việt là động từ, còn gern của Đức là trạng từ đi kèm động từ khác.",
+  "correct": ["Er fährt gern Fahrrad.", "Ich habe kein Hobby.", "Der Film ist nicht gut.", "Sie liest gern."],
+  "wrong": [
+   {"text": "Er fahrt Fahrrad.", "fix": "Er fährt Fahrrad.", "why_vi": "er → fährt (a → ä)."},
+   {"text": "Ich habe nicht ein Fahrrad.", "fix": "Ich habe kein Fahrrad.", "why_vi": "nicht ein → kein."},
+   {"text": "Ich tanze kein.", "fix": "Ich tanze nicht.", "why_vi": "Phủ định động từ dùng nicht."},
+   {"text": "Ich gern lese.", "fix": "Ich lese gern.", "why_vi": "Động từ ở vị trí 2, gern đứng sau."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Rủ nhau đi chơi cuối tuần",
+  "lines": [
+   {"speaker": "Jonas", "text": "Was machst du am Wochenende?", "vi": "Cuối tuần cậu làm gì?"},
+   {"speaker": "Lan", "text": "Ich lese gern. Und am Sonntag fahre ich Fahrrad im Park.", "vi": "Mình thích đọc sách. Chủ nhật mình đạp xe ở công viên."},
+   {"speaker": "Jonas", "text": "Spielst du auch Fußball?", "vi": "Cậu có chơi bóng đá không?"},
+   {"speaker": "Lan", "text": "Nein, ich spiele nicht gern Fußball. Aber ich schwimme gern.", "vi": "Không, mình không thích chơi bóng đá. Nhưng mình thích bơi."},
+   {"speaker": "Jonas", "text": "Und Kino? Am Samstag läuft ein neuer Film.", "vi": "Còn xem phim? Thứ bảy có phim mới."},
+   {"speaker": "Lan", "text": "Gute Idee! Ich habe am Samstag kein Programm.", "vi": "Ý hay đấy! Thứ bảy mình không có kế hoạch gì."}
+  ],
+  "questions": [
+   {"q_vi": "Lan thích làm gì?", "options": ["đọc sách và bơi", "chơi bóng đá", "nấu ăn"], "answer": 0},
+   {"q_vi": "Chủ nhật Lan làm gì?", "options": ["đạp xe ở công viên", "xem phim", "đi bơi"], "answer": 0},
+   {"q_vi": "Lan có thích bóng đá không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Thứ bảy họ định làm gì?", "options": ["đi xem phim", "chơi bóng", "đọc sách"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Diễn đàn tìm bạn cùng sở thích",
+  "text": "Hallo! Ich bin Ben, 24 Jahre alt. Meine Hobbys sind Kochen und Tanzen. Ich koche gern vietnamesisch! Ich spiele nicht gern Fußball, aber ich fahre gern Fahrrad. Am Wochenende habe ich Zeit. Wer tanzt mit mir am Samstag?",
+  "vi": "Xin chào! Mình là Ben, 24 tuổi. Sở thích của mình là nấu ăn và nhảy. Mình thích nấu món Việt! Mình không thích chơi bóng đá nhưng thích đạp xe. Cuối tuần mình rảnh. Ai nhảy cùng mình thứ bảy này?",
+  "questions": [
+   {"q_vi": "Sở thích của Ben là gì?", "options": ["nấu ăn và nhảy", "bóng đá", "xem phim"], "answer": 0},
+   {"q_vi": "Ben thích nấu món gì?", "options": ["món Việt", "món Đức", "bánh ngọt"], "answer": 0},
+   {"q_vi": "Ben có thích bóng đá không?", "options": ["Có", "Không"], "answer": 1}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Mein Hobby ist Lesen.", "vi": "Sở thích của tôi là đọc sách."},
+  {"text": "Ich schwimme gern.", "vi": "Tôi thích bơi."},
+  {"text": "Ich spiele nicht gern Fußball.", "vi": "Tôi không thích chơi bóng đá."},
+  {"text": "Was machst du am Wochenende?", "vi": "Cuối tuần bạn làm gì?"},
+  {"text": "Er fährt gern Fahrrad.", "vi": "Anh ấy thích đạp xe."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich spiele gern Fußball.", "vi": "Tôi thích chơi bóng đá."},
+   {"answer": "Sie liest ein Buch.", "vi": "Cô ấy đọc một quyển sách."},
+   {"answer": "Ich habe kein Fahrrad.", "vi": "Tôi không có xe đạp."},
+   {"answer": "Der Film ist nicht gut.", "vi": "Bộ phim không hay."},
+   {"answer": "Fährst du gern Fahrrad?", "vi": "Bạn có thích đạp xe không?"}
+  ],
+  "gap": [
+   {"text": "Er ___ gern Fahrrad.", "vi": "Anh ấy thích đạp xe.", "options": ["fährt", "fahrt", "fahre"], "answer": "fährt", "hint_vi": "er → fährt"},
+   {"text": "Du ___ ein Buch.", "vi": "Bạn đọc một quyển sách.", "options": ["liest", "lest", "lese"], "answer": "liest", "hint_vi": "du → liest"},
+   {"text": "Ich habe ___ Hobby.", "vi": "Tôi không có sở thích nào.", "options": ["kein", "nicht"], "answer": "kein", "hint_vi": "danh từ với ein → kein"},
+   {"text": "Ich tanze ___.", "vi": "Tôi không nhảy.", "options": ["nicht", "kein"], "answer": "nicht", "hint_vi": "phủ định động từ → nicht"},
+   {"text": "Das Kino ist ___ groß.", "vi": "Rạp phim không lớn.", "options": ["nicht", "kein"], "answer": "nicht", "hint_vi": "tính từ → nicht"},
+   {"text": "Ich koche ___.", "vi": "Tôi thích nấu ăn.", "options": ["gern", "Hobby"], "answer": "gern", "hint_vi": "thích làm gì → động từ + gern"}
+  ],
+  "dictation": [
+   {"text": "Ich lese gern.", "vi": "Tôi thích đọc sách."},
+   {"text": "Er fährt Fahrrad.", "vi": "Anh ấy đạp xe."},
+   {"text": "Ich habe kein Hobby.", "vi": "Tôi không có sở thích nào."}
+  ],
+  "dialogue": {
+   "title_vi": "Hỏi khách về sở thích", "scene_vi": "Trên xe tour, mày trò chuyện với ông Becker, một vị khách (dùng Sie).",
+   "turns": [
+    {"speaker": "Herr Becker", "text": "Was machen Sie gern in der Freizeit?", "vi": "Lúc rảnh cô thích làm gì?"},
+    {"choose": [
+     {"text": "Ich lese gern und ich schwimme gern.", "ok": true, "why_vi": "Đúng: động từ + gern."},
+     {"text": "Ich gern lese.", "ok": false, "why_vi": "Động từ phải đứng vị trí 2: Ich lese gern."}
+    ]},
+    {"speaker": "Herr Becker", "text": "Spielen Sie auch Fußball?", "vi": "Cô có chơi bóng đá không?"},
+    {"choose": [
+     {"text": "Nein, ich spiele nicht gern Fußball.", "ok": true, "why_vi": "Không thích → nicht gern."},
+     {"text": "Nein, ich spiele kein gern Fußball.", "ok": false, "why_vi": "Phủ định hành động dùng nicht."}
+    ]},
+    {"speaker": "Herr Becker", "text": "Und Ihr Mann? Was macht er gern?", "vi": "Còn chồng cô? Anh ấy thích làm gì?"},
+    {"choose": [
+     {"text": "Er fährt gern Fahrrad.", "ok": true, "why_vi": "er → fährt."},
+     {"text": "Er fahrt gern Fahrrad.", "ok": false, "why_vi": "fahren đổi a → ä: er fährt."},
+     {"text": "Ich habe kein Mann.", "ok": false, "why_vi": "der Mann làm tân ngữ phải là keinen Mann; và câu này cũng không trả lời câu hỏi."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Er", "fahrt", "gern", "Fahrrad."], "wrong": 1, "fix": "fährt", "why_vi": "er → fährt."},
+   {"words": ["Ich", "habe", "nicht", "Fahrrad."], "wrong": 2, "fix": "kein", "why_vi": "Không có cái gì → kein."},
+   {"words": ["Ich", "tanze", "kein."], "wrong": 2, "fix": "nicht.", "why_vi": "Phủ định động từ → nicht."},
+   {"words": ["Sie", "lest", "gern."], "wrong": 1, "fix": "liest", "why_vi": "sie (cô ấy) → liest."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Er ___ gern Bücher.", "options": ["liest", "lest", "lesen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Du ___ zu schnell! (lái xe)", "options": ["fahrst", "fährst", "fahren"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich habe ___ Fahrrad.", "options": ["nicht", "kein", "keine"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Der Film ist ___ gut.", "options": ["nicht", "kein"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Tôi thích nấu ăn\":", "options": ["Ich koche gern.", "Ich gern koche.", "Ich mag kochen gern."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"das Wochenende\" nghĩa là gì?", "options": ["cuối tuần", "ngày thường", "kỳ nghỉ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"das Kino\" nghĩa là gì?", "options": ["rạp chiếu phim", "công viên", "bộ phim"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"xe đạp\"", "answer": ["das Fahrrad"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Chia động từ: sie (cô ấy) ___ (sehen)", "answer": ["sieht"]},
+  {"type": "listen", "skill": "listening", "audio": "Ich spiele nicht gern Fußball.", "q_vi": "Người nói có thích bóng đá không?", "options": ["Có", "Không"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "Am Wochenende fahre ich Fahrrad.", "q_vi": "Cuối tuần người nói làm gì?", "options": ["đạp xe", "bơi", "xem phim"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Meine Hobbys sind Kochen und Tanzen.", "q_vi": "Sở thích là gì?", "options": ["nấu ăn và nhảy", "đọc và bơi", "bóng đá"], "answer": 0}
+ ]}
+}

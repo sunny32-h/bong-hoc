@@ -1,0 +1,160 @@
+{
+ "id": "en-a1-u05", "level": "A1", "order": 5,
+ "title": "Home & town", "title_vi": "Nhà và phố",
+ "can_do_vi": ["Tôi có thể tả nhà mình và khu phố.", "Tôi dùng đúng there is / there are.", "Tôi dùng giới từ chỉ nơi chốn: in, on, under, next to, behind, near."],
+ "vocab": [
+  {"noun": "house", "art": "a", "pl": "houses", "ps": "iz", "vi": "ngôi nhà", "ex": "My house is small.", "exvi": "Nhà tôi nhỏ.", "tip": "Số nhiều đọc đặc biệt: houses /ˈhaʊzɪz/ (s thành z)."},
+  {"noun": "apartment", "art": "an", "pl": "apartments", "ps": "s", "vi": "căn hộ", "ex": "I live in an apartment.", "exvi": "Tôi sống trong một căn hộ.", "tip": "Giọng Anh-Anh hay nói flat."},
+  {"noun": "room", "art": "a", "pl": "rooms", "ps": "z", "vi": "căn phòng", "ex": "There are three rooms.", "exvi": "Có ba phòng."},
+  {"noun": "kitchen", "art": "a", "pl": "kitchens", "ps": "z", "vi": "nhà bếp", "ex": "The kitchen is next to the bathroom.", "exvi": "Nhà bếp ở cạnh phòng tắm."},
+  {"noun": "bedroom", "art": "a", "pl": "bedrooms", "ps": "z", "vi": "phòng ngủ", "ex": "There are two bedrooms.", "exvi": "Có hai phòng ngủ."},
+  {"noun": "bathroom", "art": "a", "pl": "bathrooms", "ps": "z", "vi": "phòng tắm", "ex": "Where is the bathroom?", "exvi": "Phòng tắm ở đâu?", "tip": "Ở nơi công cộng, người Mỹ hỏi nhà vệ sinh: Where is the restroom?"},
+  {"noun": "garden", "art": "a", "pl": "gardens", "ps": "z", "vi": "khu vườn", "ex": "There is a small garden.", "exvi": "Có một khu vườn nhỏ."},
+  {"noun": "table", "art": "a", "pl": "tables", "ps": "z", "vi": "cái bàn", "ex": "The keys are on the table.", "exvi": "Chìa khóa ở trên bàn."},
+  {"noun": "chair", "art": "a", "pl": "chairs", "ps": "z", "vi": "cái ghế", "ex": "The cat is under the chair.", "exvi": "Con mèo ở dưới ghế."},
+  {"noun": "sofa", "art": "a", "pl": "sofas", "ps": "z", "vi": "ghế sofa", "ex": "There is a big sofa in the living room.", "exvi": "Có một ghế sofa lớn trong phòng khách."},
+  {"noun": "door", "art": "a", "pl": "doors", "ps": "z", "vi": "cửa ra vào", "ex": "Please close the door.", "exvi": "Làm ơn đóng cửa."},
+  {"noun": "window", "art": "a", "pl": "windows", "ps": "z", "vi": "cửa sổ", "ex": "The table is near the window.", "exvi": "Cái bàn ở gần cửa sổ."},
+  {"noun": "street", "art": "a", "pl": "streets", "ps": "s", "vi": "con phố", "ex": "My street is very quiet.", "exvi": "Phố nhà tôi rất yên tĩnh.", "tip": "Cụm /str/ đọc liền, không chêm \"ơ\": /strit/."},
+  {"noun": "park", "art": "a", "pl": "parks", "ps": "s", "vi": "công viên", "ex": "There is a park near my house.", "exvi": "Có một công viên gần nhà tôi."},
+  {"noun": "shop", "art": "a", "pl": "shops", "ps": "s", "vi": "cửa hàng", "ex": "There are many shops in the Old Quarter.", "exvi": "Có nhiều cửa hàng ở phố cổ.", "tip": "Giọng Mỹ hay nói store."},
+  {"word": "near", "pos": "prep", "vi": "gần", "ex": "The hotel is near the lake.", "exvi": "Khách sạn ở gần hồ."},
+  {"word": "behind", "pos": "prep", "vi": "phía sau", "ex": "The garden is behind the house.", "exvi": "Khu vườn ở phía sau nhà."},
+  {"word": "under", "pos": "prep", "vi": "bên dưới", "ex": "The bag is under the bed.", "exvi": "Cái túi ở dưới giường."}
+ ],
+ "grammar": {
+  "id": "en-g-there-is-are-prepositions",
+  "title_vi": "there is / there are · giới từ nơi chốn",
+  "explain_vi": [
+   "\"Có\" (tồn tại ở đâu đó): there is + danh từ số ít, there are + danh từ số nhiều. There is a park. There are two bedrooms.",
+   "Phủ định: There isn't a garden. There aren't any shops. Câu hỏi: Is there a bank near here? Are there any restaurants?",
+   "Rút gọn khi nói: there's. Không rút gọn there are.",
+   "Giới từ nơi chốn: in (trong), on (trên, có tiếp xúc), under (dưới), next to (cạnh), behind (sau), in front of (trước), near (gần), between … and … (giữa).",
+   "Đừng dùng have để nói \"có\" ở một nơi: \"In my street has a park\" là sai, phải nói There is a park in my street."
+  ],
+  "table": {
+   "head": ["", "số ít", "số nhiều"],
+   "rows": [
+    ["khẳng định", "There is (There's) a sofa.", "There are two chairs."],
+    ["phủ định", "There isn't a garden.", "There aren't any shops."],
+    ["câu hỏi", "Is there a bank near here?", "Are there any parks?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"có\" cho cả hai nghĩa: \"Tôi có xe\" (sở hữu) và \"Ở đây có công viên\" (tồn tại). Tiếng Anh tách ra: sở hữu dùng have, tồn tại dùng there is/are. Lỗi rất hay gặp của người Việt: \"Hanoi has many lakes\" thì đúng (Hà Nội sở hữu), nhưng \"In Hanoi has many lakes\" là sai; phải nói There are many lakes in Hanoi.",
+  "correct": ["There is a park near my house.", "There are three rooms.", "Is there a bank near here?", "The keys are on the table."],
+  "wrong": [
+   {"text": "In my street has a park.", "fix": "There is a park in my street.", "why_vi": "Tồn tại ở đâu → there is."},
+   {"text": "There is two bedrooms.", "fix": "There are two bedrooms.", "why_vi": "Số nhiều → there are."},
+   {"text": "The cat is in under the chair.", "fix": "The cat is under the chair.", "why_vi": "Chỉ dùng một giới từ: under."},
+   {"text": "The picture is in the wall.", "fix": "The picture is on the wall.", "why_vi": "Treo trên tường → on."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Giới thiệu homestay",
+  "lines": [
+   {"speaker": "Host", "text": "Welcome to our homestay! This is the living room. There's a big sofa and a TV.", "vi": "Chào mừng đến homestay! Đây là phòng khách. Có một ghế sofa lớn và một ti vi."},
+   {"speaker": "Guest", "text": "Nice! Where is my bedroom?", "vi": "Đẹp quá! Phòng ngủ của tôi ở đâu?"},
+   {"speaker": "Host", "text": "It's upstairs, next to the bathroom. There are two beds in the room.", "vi": "Ở tầng trên, cạnh phòng tắm. Trong phòng có hai giường."},
+   {"speaker": "Guest", "text": "Is there a kitchen?", "vi": "Có bếp không?"},
+   {"speaker": "Host", "text": "Yes, it's behind the living room. And there's a small garden behind the house.", "vi": "Có, ở phía sau phòng khách. Và có một khu vườn nhỏ sau nhà."},
+   {"speaker": "Guest", "text": "Are there any shops near here?", "vi": "Gần đây có cửa hàng nào không?"},
+   {"speaker": "Host", "text": "Yes, there are two shops on our street.", "vi": "Có, phố mình có hai cửa hàng."}
+  ],
+  "questions": [
+   {"q_vi": "Phòng ngủ ở cạnh đâu?", "options": ["phòng tắm", "nhà bếp", "vườn"], "answer": 0},
+   {"q_vi": "Phòng ngủ có mấy giường?", "options": ["1", "2", "3"], "answer": 1},
+   {"q_vi": "Khu vườn ở đâu?", "options": ["trước nhà", "sau nhà", "trên tầng"], "answer": 1},
+   {"q_vi": "Phố có mấy cửa hàng?", "options": ["không có", "2", "nhiều"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Quảng cáo cho thuê căn hộ",
+  "text": "Apartment for rent in Hoan Kiem, Hanoi. There are two bedrooms, a kitchen and a bathroom. There is a balcony with a view of the lake. The apartment is near a park and there are many shops and cafes on the street. There isn't a garden. 600 dollars a month.",
+  "vi": "Cho thuê căn hộ ở Hoàn Kiếm, Hà Nội. Có hai phòng ngủ, một bếp và một phòng tắm. Có ban công nhìn ra hồ. Căn hộ ở gần công viên và trên phố có nhiều cửa hàng, quán cà phê. Không có vườn. 600 đô một tháng.",
+  "questions": [
+   {"q_vi": "Căn hộ có mấy phòng ngủ?", "options": ["1", "2", "3"], "answer": 1},
+   {"q_vi": "Từ ban công nhìn thấy gì?", "options": ["hồ", "công viên", "chợ"], "answer": 0},
+   {"q_vi": "Căn hộ có vườn không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Giá thuê bao nhiêu?", "options": ["600 đô/tháng", "60 đô/tháng", "600 đô/năm"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "There is a park near my house.", "vi": "Có một công viên gần nhà tôi."},
+  {"text": "There are two bedrooms.", "vi": "Có hai phòng ngủ."},
+  {"text": "Is there a bank near here?", "vi": "Gần đây có ngân hàng không?"},
+  {"text": "The bathroom is next to the kitchen.", "vi": "Phòng tắm ở cạnh bếp."},
+  {"text": "There are many shops on this street.", "vi": "Phố này có nhiều cửa hàng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "There is a park near my house.", "vi": "Có một công viên gần nhà tôi."},
+   {"answer": "There are two bedrooms.", "vi": "Có hai phòng ngủ."},
+   {"answer": "Is there a bank near here?", "vi": "Gần đây có ngân hàng không?"},
+   {"answer": "The cat is under the table.", "vi": "Con mèo ở dưới bàn."},
+   {"answer": "The garden is behind the house.", "vi": "Vườn ở sau nhà."}
+  ],
+  "gap": [
+   {"text": "There ___ a sofa in the room.", "vi": "Trong phòng có một ghế sofa.", "options": ["is", "are"], "answer": "is", "hint_vi": "a sofa (số ít) → is"},
+   {"text": "There ___ three windows.", "vi": "Có ba cửa sổ.", "options": ["are", "is"], "answer": "are", "hint_vi": "số nhiều → are"},
+   {"text": "___ there a garden?", "vi": "Có vườn không?", "options": ["Is", "Are", "Does"], "answer": "Is", "hint_vi": "Is there…?"},
+   {"text": "The picture is ___ the wall.", "vi": "Bức tranh ở trên tường.", "options": ["on", "in", "under"], "answer": "on", "hint_vi": "trên bề mặt → on"},
+   {"text": "The kitchen is ___ to the bathroom.", "vi": "Bếp ở cạnh phòng tắm.", "options": ["next", "near", "behind"], "answer": "next", "hint_vi": "cạnh = next to"},
+   {"text": "I live in ___ apartment.", "vi": "Tôi sống trong một căn hộ.", "options": ["an", "a"], "answer": "an", "hint_vi": "apartment bắt đầu bằng nguyên âm"}
+  ],
+  "dictation": [
+   {"text": "There is a big kitchen.", "vi": "Có một bếp lớn."},
+   {"text": "Is there a park near here?", "vi": "Gần đây có công viên không?"},
+   {"text": "The keys are on the table.", "vi": "Chìa khóa ở trên bàn."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về khu quanh khách sạn", "scene_vi": "Mày giới thiệu khu phố quanh khách sạn cho một vị khách.",
+   "turns": [
+    {"speaker": "Tourist", "text": "Is there an ATM near the hotel?", "vi": "Gần khách sạn có cây ATM không?"},
+    {"choose": [
+     {"text": "Yes, there is. It's next to the bank on Hang Bai Street.", "ok": true, "why_vi": "Trả lời ngắn Yes, there is rồi chỉ chỗ."},
+     {"text": "Yes, it has. Next the bank.", "ok": false, "why_vi": "Trả lời Is there…? bằng Yes, there is; và phải là next to."}
+    ]},
+    {"speaker": "Tourist", "text": "Great. Are there any good restaurants?", "vi": "Tốt quá. Có nhà hàng nào ngon không?"},
+    {"choose": [
+     {"text": "Yes, there are many restaurants in the Old Quarter.", "ok": true, "why_vi": "Số nhiều → there are."},
+     {"text": "Yes, in the Old Quarter has many restaurants.", "ok": false, "why_vi": "Tồn tại ở đâu → there are, không dùng has."}
+    ]},
+    {"speaker": "Tourist", "text": "And where is the lake?", "vi": "Còn hồ ở đâu?"},
+    {"choose": [
+     {"text": "It's behind the hotel, only five minutes away.", "ok": true, "why_vi": "Ở phía sau khách sạn, đi năm phút."},
+     {"text": "There is behind the hotel.", "ok": false, "why_vi": "Chỉ vị trí của một vật đã biết → It's behind…"}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["There", "is", "two", "bedrooms."], "wrong": 1, "fix": "are", "why_vi": "Số nhiều → are."},
+   {"words": ["The", "picture", "is", "in", "the", "wall."], "wrong": 3, "fix": "on", "why_vi": "Trên tường → on."},
+   {"words": ["I", "live", "in", "a", "apartment."], "wrong": 3, "fix": "an", "why_vi": "apartment → an."},
+   {"words": ["Are", "there", "a", "bank", "near", "here?"], "wrong": 0, "fix": "Is", "why_vi": "a bank (số ít) → Is there."}
+  ],
+  "aanthe": [
+   {"word": "apartment", "answer": "an", "why_vi": "/ə/ là nguyên âm"},
+   {"word": "armchair", "answer": "an", "why_vi": "/ɑ/ là nguyên âm"},
+   {"word": "old house", "answer": "an", "why_vi": "old bắt đầu bằng /oʊ/"},
+   {"word": "empty room", "answer": "an", "why_vi": "empty bắt đầu bằng /ɛ/"},
+   {"word": "kitchen", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "garden", "answer": "a", "why_vi": "/ɡ/ là phụ âm"},
+   {"word": "hotel", "answer": "a", "why_vi": "h đọc rõ /h/"},
+   {"word": "ATM", "answer": "an", "why_vi": "A đọc /eɪ/, là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "There ___ many shops on my street.", "options": ["is", "are", "has"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Ở Hà Nội có nhiều hồ\":", "options": ["In Hanoi has many lakes.", "There are many lakes in Hanoi.", "There is many lakes in Hanoi."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Is there a garden? — Yes, ___.", "options": ["there is", "it is", "it has"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The bag is ___ the bed. (dưới)", "options": ["on", "under", "behind"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "The lamp is ___ the table. (trên)", "options": ["on", "in", "under"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"behind\" nghĩa là gì?", "options": ["phía sau", "phía trước", "bên cạnh"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"bathroom\" nghĩa là gì?", "options": ["phòng tắm", "phòng ngủ", "nhà bếp"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"nhà bếp\"", "answer": ["kitchen", "a kitchen"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"house\"", "answer": ["houses"]},
+  {"type": "listen", "skill": "listening", "audio": "There are two bedrooms and one bathroom.", "q_vi": "Có mấy phòng ngủ?", "options": ["1", "2", "3"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "The garden is behind the house.", "q_vi": "Vườn ở đâu?", "options": ["sau nhà", "trước nhà", "cạnh nhà"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "There is a balcony with a view of the lake. There isn't a garden.", "q_vi": "Căn hộ không có gì?", "options": ["ban công", "vườn", "hồ"], "answer": 1}
+ ]}
+}

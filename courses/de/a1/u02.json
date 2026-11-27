@@ -29,8 +29,11 @@
     "habe"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v02",
@@ -50,8 +53,11 @@
     "wohne"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v03",
@@ -67,8 +73,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v04",
@@ -85,8 +94,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v05",
@@ -105,8 +117,11 @@
    "tip_vi": "das Telefon + die Nummer → theo từ cuối: die Telefonnummer.",
    "rule": "compound",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v06",
@@ -125,8 +140,11 @@
    "tip_vi": "Hai chữ d, hai chữ s: Adresse.",
    "rule": "e",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v07",
@@ -144,8 +162,11 @@
    ],
    "tip_vi": "Viết có gạch nối: E-Mail.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v08",
@@ -163,8 +184,11 @@
    ],
    "tip_vi": "Trọng âm cuối: te-le-FON.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v09",
@@ -182,8 +206,11 @@
    ],
    "tip_vi": "Nói tuổi dùng sein: Ich bin … Jahre alt (không dùng haben).",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v10",
@@ -198,8 +225,11 @@
    ],
    "tip_vi": "Khi đếm là eins; trong số ghép là ein-: einundzwanzig.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v11",
@@ -214,8 +244,11 @@
    ],
    "tip_vi": "Qua điện thoại người Đức hay nói zwo thay cho zwei để khỏi nhầm với drei.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v12",
@@ -229,8 +262,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v13",
@@ -245,8 +281,11 @@
    ],
    "tip_vi": "z = ts: zehn ≈ \"tsên\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v14",
@@ -260,8 +299,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v15",
@@ -276,8 +318,11 @@
    ],
    "tip_vi": "Hàng chục tận cùng -zig, riêng 30 là dreißig.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u02-v16",
@@ -291,8 +336,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "grammar": {

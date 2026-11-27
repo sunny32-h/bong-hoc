@@ -62,6 +62,12 @@ export async function homeScreen(view) {
       h('div', {}, `Hôm nay ôn nhẹ ${LANGS[n.course].name.toLowerCase()} nhé, ${n.days} ngày rồi chưa gặp.`)));
   }
 
+  // Gợi ý kiểm tra đầu vào (tiếng Anh: mày đã có nền)
+  if (!s.courses.en.placement) {
+    add(view, h('a', { class: 'banner', href: '#/placement/en', style: { textDecoration: 'none', color: 'inherit' } }, icon('target'),
+      h('div', {}, h('b', {}, 'Kiểm tra đầu vào tiếng Anh (khoảng 5 phút)'), h('div', { class: 'small' }, 'Biết unit nào mày đã nắm để đi nhanh, không học lại cái đã biết.'))));
+  }
+
   // Nhiệm vụ hôm nay
   const blocks = todayBlocks(s.settings, t, Object.keys(LANGS));
   add(view, h('h2', { style: { marginTop: '8px' } }, 'Nhiệm vụ hôm nay'));

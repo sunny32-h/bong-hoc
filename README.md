@@ -2,7 +2,7 @@
 
 App web học **tiếng Đức** và **tiếng Anh** song song, từ cơ bản tới B2. Dùng cá nhân: không tài khoản, không server, không quảng cáo, không theo dõi. Chạy trên điện thoại như một app (PWA) và dùng được khi không có mạng sau lần mở đầu.
 
-> Trạng thái: **giai đoạn 1**. Đã có khung app, bộ máy chung và 1 unit mẫu cho mỗi khóa (Đức A1 Unit 4, Anh A1 Unit 4). Các unit khác hiện "sắp có".
+> Trạng thái: **giai đoạn 2**. Đủ cấp A1 cho cả hai khóa (Đức 15 unit, Anh 13 unit), kiểm tra đầu vào và thi thử cuối cấp A1. Các cấp A2–B2 hiện "sắp có".
 
 ---
 
@@ -25,7 +25,13 @@ Khi chạy trên máy (localhost), chế độ offline được tắt để mày
 
 ---
 
-## 2. Đưa lên mạng bằng GitHub Pages (miễn phí)
+## 2. Code trên GitHub
+
+Code đã ở repo **riêng tư** `sunny32-h/bong-hoc`. Mỗi giai đoạn, sau khi commit sẽ đẩy lên bằng `git push`.
+
+Lưu ý: GitHub Pages với repo riêng tư cần gói GitHub trả phí, và trang Pages luôn công khai (ai có link đều mở được). Phần dưới đây giữ lại để tham khảo nếu sau này mày muốn bật.
+
+### Đưa lên mạng bằng GitHub Pages
 
 Làm một lần, sau đó mỗi lần cập nhật chỉ cần đẩy code lên.
 
@@ -98,6 +104,8 @@ app/games/     9 dạng game
 app/screens/   các màn hình
 app/ui/        thành phần giao diện, mascot gấu Bông, icon
 courses/de/, courses/en/   nội dung: course.json (lộ trình) + mỗi unit một file JSON
+content/de/, content/en/   nội dung viết gọn (nguồn), dựng ra courses/ bằng tools/build_units.py
+tools/check_sources.py     đối chiếu từ vựng với 2 nguồn (cần file cmudict.dict)
 tools/validate.js          script kiểm tra nội dung
 tools/serve.py             server chạy thử
 tests/, tests.html         kiểm thử tự động
@@ -111,3 +119,10 @@ SOURCES.md, CHANGELOG.md
 
 - Nội dung được viết dựa trên nguồn tham khảo (ghi trong `SOURCES.md`). Chỗ chưa kiểm chứng đủ 2 nguồn sẽ hiện ở mục "Cảnh báo nội dung" trên trang kiểm thử.
 - Font chữ (Baloo 2, Nunito) được lưu sẵn trong `assets/fonts/` (giấy phép SIL Open Font License), app không gọi tới Google Fonts.
+
+## 7. Thêm hoặc sửa nội dung (cho người viết)
+
+1. Sửa file trong `content/<khóa>/<cấp>/uXX.json` (từ vựng viết gọn, xem hướng dẫn đầu file `tools/build_units.py`).
+2. Dựng lại: `python3 tools/build_units.py`
+3. Đối chiếu 2 nguồn (cần mạng và file từ điển CMU `cmudict.dict` tải từ GitHub cmusphinx/cmudict): `python3 tools/check_sources.py đường-dẫn/cmudict.dict`
+4. Mở `tests.html` xem mọi test có qua không.

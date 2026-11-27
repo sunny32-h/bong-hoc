@@ -1,5 +1,15 @@
 # Nhật ký thay đổi
 
+## Giai đoạn 2 — 2026-11-27
+- Hoàn thiện cấp khởi điểm của cả hai khóa: **Đức A1 đủ 15 unit** (U0 Phát âm → U14 Điền phiếu, viết tin nhắn) và **Anh A1 đủ 13 unit** (U0 Âm tiếng Anh → U12 Đi lại).
+- Script đối chiếu 2 nguồn `tools/check_sources.py`: tiếng Đức so DWDS với de.wiktionary (giống, số nhiều, ngôi 3, Perfekt), tiếng Anh so Wiktionary với từ điển phát âm CMU (IPA giọng Mỹ). Từ nào chưa khớp 2 nguồn thì không vào bài chính thức.
+- Script dựng unit `tools/build_units.py`: viết nội dung gọn trong `content/`, tự dựng ra `courses/`.
+- Kiểm tra đầu vào cho từng khóa (2 câu mỗi unit), đánh dấu "Gợi ý: Đi nhanh" trên Lộ trình.
+- Thi thử cuối cấp A1 cho từng khóa: Nghe, Đọc, điền phiếu (chấm tự động), Viết và Nói (thu âm, tự chấm theo checklist). Tiếng Đức mô phỏng cấu trúc Start Deutsch 1.
+- Game Der-Die-Das dùng chung bộ quy tắc giống (-ung, -e, -in, -chen, từ ghép…, có ghi ngoại lệ). Game riêng tự ẩn khi unit thiếu dữ liệu. Game Bắt lỗi hỗ trợ câu có từ thừa.
+- Font Baloo 2 và Nunito lưu trong dự án, không gọi Google Fonts.
+- Repo riêng tư trên GitHub.
+
 ## Giai đoạn 1 — 2026-11-27
 - Khung app PWA (HTML/CSS/JS thuần, không cần build), chạy offline bằng service worker, cài được lên màn hình chính.
 - Bộ máy chung: ôn lặp lại SM-2 (bước học, thẻ "khó", giới hạn thẻ mới/thẻ ôn), chấm điểm theo mô-đun ngôn ngữ, mở khóa unit ở 80%, chuỗi ngày chung + riêng từng khóa + đóng băng, cognate guard, kế hoạch hôm nay theo 3 chế độ, "Hôm nay bận", Sổ lỗi, sao lưu/khôi phục, xuất lịch .ics.

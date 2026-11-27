@@ -283,3 +283,39 @@ group('Kế hoạch hôm nay và lịch', () => {
     assert(ics.startsWith('BEGIN:VCALENDAR') && ics.includes('\r\n'));
   });
 });
+
+import { pickPlacementItems, placementResult } from '../app/screens/placement.js';
+import { levelScore } from '../app/screens/leveltest.js';
+import { gamesFor } from '../app/games/index.js';
+import { LANGS } from '../app/lang/index.js';
+
+group('Kiểm tra đầu vào và thi cuối cấp', () => {
+  const mk = (id) => ({ id, title: id, test: { items: [
+    { type: 'mc', skill: 'listening', q_vi: 'x', options: ['a', 'b'], answer: 0 },
+    { type: 'mc', skill: 'grammar', q_vi: 'g', options: ['a', 'b'], answer: 0 },
+    { type: 'mc', skill: 'vocab', q_vi: 'v', options: ['a', 'b'], answer: 1 },
+  ] } });
+  test('lấy 1 câu ngữ pháp + 1 câu từ vựng mỗi unit', () => {
+    const items = pickPlacementItems([mk('u1'), mk('u2')]);
+    eq(items.map((x) => `${x.unit}:${x.skill}`), ['u1:grammar', 'u1:vocab', 'u2:grammar', 'u2:vocab']);
+  });
+  test('unit đúng hết → đã nắm; unit bắt đầu = unit đầu tiên chưa nắm', () => {
+    const items = pickPlacementItems([mk('u1'), mk('u2'), mk('u3')]);
+    const r = placementResult(items, [true, true, true, false, true, true], ['u1', 'u2', 'u3']);
+    eq(r.mastered, ['u1', 'u3']); eq(r.start, 'u2');
+  });
+  test('đúng hết mọi unit → không có unit bắt đầu', () => {
+    const items = pickPlacementItems([mk('u1')]);
+    eq(placementResult(items, [true, true], ['u1']).start, null);
+  });
+  test('điểm thi cuối cấp = tổng phần chấm tự động', () => {
+    eq(levelScore([{ right: 5, total: 6 }, { right: 4, total: 6 }, { right: 3, total: 5 }]), 12 / 17);
+    eq(levelScore([]), 0);
+  });
+  test('game riêng tự ẩn khi unit thiếu dữ liệu', () => {
+    const unit = { vocab: [{ pos: 'noun' }, { pos: 'verb' }], practice: { build: [1], gap: [1], dictation: [1], dialogue: {}, fix: [1] } };
+    assert(!gamesFor(LANGS.de, unit).includes('derdiedas'));
+    assert(!gamesFor(LANGS.en, unit).includes('aanthe'));
+    assert(!gamesFor(LANGS.de, unit).includes('match'), 'ít hơn 6 từ thì ẩn Ghép cặp');
+  });
+});

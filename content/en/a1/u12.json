@@ -1,0 +1,153 @@
+{
+ "id": "en-a1-u12", "level": "A1", "order": 12,
+ "title": "Getting around", "title_vi": "Đi lại",
+ "can_do_vi": ["Tôi có thể hỏi đường và chỉ đường cho khách.", "Tôi dùng câu mệnh lệnh lịch sự (Turn left, please).", "Tôi dùng was / were để nói về hôm qua (làm quen quá khứ)."],
+ "vocab": [
+  {"verb": "turn", "s3": "turns", "past": "turned", "vi": "rẽ, quay", "ex": "Turn left at the corner.", "exvi": "Rẽ trái ở góc phố.", "col": ["turn left", "turn right"]},
+  {"verb": "cross", "s3": "crosses", "past": "crossed", "vi": "băng qua", "ex": "Cross the street carefully.", "exvi": "Băng qua đường cẩn thận nhé.", "tip": "Câu quan trọng với khách ở Việt Nam: đi chậm, đều, đừng chạy khi qua đường."},
+  {"verb": "stop", "s3": "stops", "past": "stopped", "vi": "dừng lại", "ex": "The bus stops here.", "exvi": "Xe buýt dừng ở đây."},
+  {"word": "left", "pos": "adv", "vi": "bên trái", "ex": "The bank is on the left.", "exvi": "Ngân hàng ở bên trái.", "tip": "on the left = ở bên trái; turn left = rẽ trái (không có the)."},
+  {"word": "straight", "pos": "adv", "vi": "thẳng", "ex": "Go straight on.", "exvi": "Đi thẳng.", "tip": "gh câm: /streɪt/."},
+  {"noun": "corner", "art": "a", "pl": "corners", "ps": "z", "vi": "góc phố", "ex": "The cafe is on the corner.", "exvi": "Quán cà phê ở góc phố."},
+  {"noun": "bridge", "art": "a", "pl": "bridges", "ps": "iz", "vi": "cây cầu", "ex": "Walk across the bridge.", "exvi": "Đi bộ qua cầu."},
+  {"noun": "station", "art": "a", "pl": "stations", "ps": "z", "vi": "nhà ga, bến", "ex": "Where is the train station?", "exvi": "Ga tàu ở đâu?", "col": ["train station", "bus station"]},
+  {"noun": "airport", "art": "an", "pl": "airports", "ps": "s", "vi": "sân bay", "ex": "The airport is far from the city.", "exvi": "Sân bay xa thành phố."},
+  {"noun": "taxi", "art": "a", "pl": "taxis", "ps": "z", "vi": "taxi", "ex": "Let's take a taxi.", "exvi": "Mình đi taxi đi.", "col": ["take a taxi"]},
+  {"noun": "train", "art": "a", "pl": "trains", "ps": "z", "vi": "tàu hỏa", "ex": "The train leaves at nine.", "exvi": "Tàu chạy lúc chín giờ."},
+  {"noun": "ticket", "art": "a", "pl": "tickets", "ps": "s", "vi": "vé", "ex": "Two tickets to Hue, please.", "exvi": "Cho hai vé đi Huế."},
+  {"noun": "map", "art": "a", "pl": "maps", "ps": "s", "vi": "bản đồ", "ex": "Can you show me on the map?", "exvi": "Bạn chỉ trên bản đồ giúp tôi được không?"},
+  {"noun": "traffic light", "art": "a", "pl": "traffic lights", "ps": "s", "vi": "đèn giao thông", "ex": "Turn right at the traffic light.", "exvi": "Rẽ phải ở đèn giao thông."},
+  {"word": "far", "pos": "adj", "vi": "xa", "ex": "Is it far?", "exvi": "Có xa không?", "tip": "Hỏi khoảng cách: How far is it?"},
+  {"word": "lost", "pos": "adj", "vi": "lạc đường", "ex": "Excuse me, I'm lost.", "exvi": "Xin lỗi, tôi bị lạc."}
+ ],
+ "grammar": {
+  "id": "en-g-imperatives-was-were",
+  "title_vi": "Câu mệnh lệnh · chỉ đường · was / were",
+  "explain_vi": [
+   "Câu mệnh lệnh: bắt đầu bằng động từ nguyên mẫu: Turn left. Go straight on. Phủ định: Don't + động từ: Don't cross here.",
+   "Thêm please cho lịch sự: Please wait here. / Wait here, please.",
+   "Chỉ đường: go straight on (đi thẳng), turn left/right (rẽ trái/phải), take the second street on the left (đi vào con đường thứ hai bên trái), cross the street (qua đường), it's on the left/right (ở bên trái/phải), it's on the corner (ở góc phố), next to, opposite (đối diện).",
+   "Quá khứ của be: I/he/she/it was; you/we/they were. Phủ định: wasn't, weren't. Câu hỏi: Was it far? Were you lost? — Yes, I was. / No, we weren't.",
+   "Từ đi kèm quá khứ: yesterday, last night, last week, two days ago."
+  ],
+  "table": {
+   "head": ["", "be (hiện tại)", "be (quá khứ)"],
+   "rows": [
+    ["I", "am", "was"], ["he / she / it", "is", "was"], ["you / we / they", "are", "were"],
+    ["phủ định", "isn't / aren't", "wasn't / weren't"], ["câu hỏi", "Is it far?", "Was it far?"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt ra lệnh lịch sự bằng \"nhé, ạ, vui lòng\". Tiếng Anh dùng please và giọng nhẹ nhàng; nói \"You go left\" nghe như ra lệnh. Quá khứ tiếng Việt chỉ cần thêm \"hôm qua\": \"Hôm qua tôi mệt\". Tiếng Anh phải đổi am → was: Yesterday I was tired.",
+  "correct": ["Turn left at the traffic light.", "Don't cross here, please.", "The museum was very interesting.", "Were you lost yesterday?"],
+  "wrong": [
+   {"text": "You go straight and you turn left.", "fix": "Go straight on and turn left.", "why_vi": "Chỉ đường dùng câu mệnh lệnh."},
+   {"text": "No cross here!", "fix": "Don't cross here!", "why_vi": "Mệnh lệnh phủ định: Don't + động từ."},
+   {"text": "Yesterday I am tired.", "fix": "Yesterday I was tired.", "why_vi": "Quá khứ → was."},
+   {"text": "We was at the museum.", "fix": "We were at the museum.", "why_vi": "we → were."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Khách hỏi đường về khách sạn",
+  "lines": [
+   {"speaker": "Tourist", "text": "Excuse me, I'm lost. How can I get to the Lotus Hotel?", "vi": "Xin lỗi, tôi bị lạc. Làm sao đến khách sạn Lotus?"},
+   {"speaker": "Guide", "text": "Go straight on to the traffic light. Then turn right.", "vi": "Đi thẳng đến đèn giao thông. Rồi rẽ phải."},
+   {"speaker": "Guide", "text": "Cross the bridge and take the first street on the left.", "vi": "Qua cầu rồi rẽ vào con phố đầu tiên bên trái."},
+   {"speaker": "Tourist", "text": "Is it far?", "vi": "Có xa không?"},
+   {"speaker": "Guide", "text": "No, it's about ten minutes on foot. The hotel is on the corner, next to a bank.", "vi": "Không, đi bộ khoảng mười phút. Khách sạn ở góc phố, cạnh một ngân hàng."}
+  ],
+  "questions": [
+   {"q_vi": "Đến đèn giao thông thì làm gì?", "options": ["rẽ trái", "rẽ phải", "quay lại"], "answer": 1},
+   {"q_vi": "Sau khi qua cầu?", "options": ["con phố đầu tiên bên trái", "con phố thứ hai bên phải", "đi thẳng"], "answer": 0},
+   {"q_vi": "Khách sạn ở cạnh gì?", "options": ["ngân hàng", "nhà ga", "bảo tàng"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Nhật ký ngày hôm qua của du khách",
+  "text": "Yesterday was a great day. We were in Hanoi. In the morning it was sunny and warm. The Temple of Literature was beautiful but very busy. In the afternoon we were lost in the Old Quarter for an hour! A kind woman showed us the way on a map. The street food was delicious.",
+  "vi": "Hôm qua là một ngày tuyệt vời. Chúng tôi ở Hà Nội. Buổi sáng trời nắng và ấm. Văn Miếu đẹp nhưng rất đông. Buổi chiều chúng tôi bị lạc ở phố cổ cả tiếng đồng hồ! Một chị tốt bụng chỉ đường cho chúng tôi trên bản đồ. Đồ ăn đường phố rất ngon.",
+  "questions": [
+   {"q_vi": "Buổi sáng thời tiết thế nào?", "options": ["nắng và ấm", "mưa", "lạnh"], "answer": 0},
+   {"q_vi": "Văn Miếu thế nào?", "options": ["đẹp nhưng rất đông", "đóng cửa", "vắng vẻ"], "answer": 0},
+   {"q_vi": "Họ bị lạc ở đâu?", "options": ["phố cổ", "Văn Miếu", "sân bay"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Excuse me, how can I get to the station?", "vi": "Xin lỗi, làm sao đến nhà ga?"},
+  {"text": "Go straight on and turn left.", "vi": "Đi thẳng rồi rẽ trái."},
+  {"text": "It's on the corner, next to the bank.", "vi": "Ở góc phố, cạnh ngân hàng."},
+  {"text": "Please cross the street slowly.", "vi": "Mời quý khách qua đường từ từ."},
+  {"text": "Yesterday was a long day.", "vi": "Hôm qua là một ngày dài."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Turn left at the traffic light.", "vi": "Rẽ trái ở đèn giao thông."},
+   {"answer": "Go straight on.", "vi": "Đi thẳng."},
+   {"answer": "Don't cross here.", "vi": "Đừng qua đường ở đây."},
+   {"answer": "The station is on the right.", "vi": "Nhà ga ở bên phải."},
+   {"answer": "We were at the museum yesterday.", "vi": "Hôm qua chúng tôi ở bảo tàng."}
+  ],
+  "gap": [
+   {"text": "___ left at the corner.", "vi": "Rẽ trái ở góc phố.", "options": ["Turn", "Turns", "You turn"], "answer": "Turn", "hint_vi": "mệnh lệnh → động từ nguyên mẫu"},
+   {"text": "___ cross the street here!", "vi": "Đừng qua đường ở đây!", "options": ["Don't", "No", "Not"], "answer": "Don't", "hint_vi": "phủ định mệnh lệnh → Don't"},
+   {"text": "The bank is ___ the left.", "vi": "Ngân hàng ở bên trái.", "options": ["on", "in", "at"], "answer": "on", "hint_vi": "on the left"},
+   {"text": "Yesterday I ___ very tired.", "vi": "Hôm qua tôi rất mệt.", "options": ["was", "were", "am"], "answer": "was", "hint_vi": "I → was"},
+   {"text": "___ you lost yesterday?", "vi": "Hôm qua bạn có bị lạc không?", "options": ["Were", "Was", "Did"], "answer": "Were", "hint_vi": "you → were"},
+   {"text": "Is the airport ___?", "vi": "Sân bay có xa không?", "options": ["far", "lost", "straight"], "answer": "far", "hint_vi": "xa = far"}
+  ],
+  "dictation": [
+   {"text": "Turn right at the corner.", "vi": "Rẽ phải ở góc phố."},
+   {"text": "Is it far?", "vi": "Có xa không?"},
+   {"text": "We were lost.", "vi": "Chúng tôi bị lạc."}
+  ],
+  "dialogue": {
+   "title_vi": "Đưa khách qua đường ở Hà Nội", "scene_vi": "Đoàn khách chuẩn bị qua một con đường đông xe máy.",
+   "turns": [
+    {"speaker": "Tourist", "text": "There are so many motorbikes! How do we cross?", "vi": "Nhiều xe máy quá! Mình qua đường thế nào?"},
+    {"choose": [
+     {"text": "Walk slowly and don't stop. Please follow me.", "ok": true, "why_vi": "Mệnh lệnh rõ ràng, lịch sự, đúng kinh nghiệm qua đường ở Việt Nam."},
+     {"text": "You run fast, OK?", "ok": false, "why_vi": "Vừa sai cách ra lệnh vừa nguy hiểm: không nên chạy khi qua đường."}
+    ]},
+    {"speaker": "Tourist", "text": "OK. And where is the restaurant?", "vi": "Được. Thế nhà hàng ở đâu?"},
+    {"choose": [
+     {"text": "It's on the corner, opposite the lake.", "ok": true, "why_vi": "Chỉ vị trí rõ: ở góc phố, đối diện hồ."},
+     {"text": "It's in the corner of opposite lake.", "ok": false, "why_vi": "Ngoài phố → on the corner; và opposite the lake."}
+    ]},
+    {"speaker": "Tourist", "text": "That was easy! Thank you.", "vi": "Dễ quá! Cảm ơn cô."},
+    {"choose": [
+     {"text": "You're welcome. You were very brave!", "ok": true, "why_vi": "you → were."},
+     {"text": "You're welcome. You was very brave!", "ok": false, "why_vi": "you → were, không dùng was."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["No", "cross", "here!"], "wrong": 0, "fix": "Don't", "why_vi": "Mệnh lệnh phủ định: Don't."},
+   {"words": ["The", "bank", "is", "in", "the", "left."], "wrong": 3, "fix": "on", "why_vi": "on the left."},
+   {"words": ["Yesterday", "I", "am", "lost."], "wrong": 2, "fix": "was", "why_vi": "Quá khứ → was."},
+   {"words": ["We", "was", "at", "the", "station."], "wrong": 1, "fix": "were", "why_vi": "we → were."}
+  ],
+  "aanthe": [
+   {"word": "airport", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "old bridge", "answer": "an", "why_vi": "old bắt đầu bằng /oʊ/"},
+   {"word": "easy way", "answer": "an", "why_vi": "easy bắt đầu bằng /i/"},
+   {"word": "underground station", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "taxi", "answer": "a", "why_vi": "/t/ là phụ âm"},
+   {"word": "map", "answer": "a", "why_vi": "/m/ là phụ âm"},
+   {"word": "one-way street", "answer": "a", "why_vi": "one đọc /wʌn/"},
+   {"word": "hotel", "answer": "a", "why_vi": "h đọc rõ /h/"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Chỉ đường đúng cách:", "options": ["You go straight.", "Go straight on.", "Going straight."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Đừng qua đường ở đây\":", "options": ["No cross here.", "Don't cross here.", "Not cross here."], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "The station is ___ the right.", "options": ["on", "in", "at"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Yesterday they ___ at the beach.", "options": ["was", "were", "are"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Was the tour good? — Yes, it ___.", "options": ["was", "were", "did"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"corner\" nghĩa là gì?", "options": ["góc phố", "cây cầu", "ngã tư"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"I'm lost\" nghĩa là gì?", "options": ["Tôi bị lạc", "Tôi mất đồ", "Tôi thua"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"sân bay\"", "answer": ["airport", "an airport"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"vé\"", "answer": ["ticket", "a ticket"]},
+  {"type": "listen", "skill": "listening", "audio": "Go straight on to the traffic light. Then turn right.", "q_vi": "Đến đèn giao thông thì làm gì?", "options": ["rẽ phải", "rẽ trái", "dừng lại"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "The hotel is on the corner, next to a bank.", "q_vi": "Khách sạn ở đâu?", "options": ["ở góc phố, cạnh ngân hàng", "đối diện ga"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "In the afternoon we were lost in the Old Quarter for an hour!", "q_vi": "Họ bị lạc bao lâu?", "options": ["một tiếng", "cả ngày", "mười phút"], "answer": 0}
+ ]}
+}

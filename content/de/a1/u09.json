@@ -1,0 +1,719 @@
+{
+ "id": "de-a1-u09",
+ "level": "A1",
+ "order": 9,
+ "title": "In der Stadt",
+ "title_vi": "Trong thành phố",
+ "can_do_vi": [
+  "Tôi có thể hỏi đường và hiểu chỉ đường đơn giản.",
+  "Tôi có thể chỉ đường cho khách bằng câu mệnh lệnh lịch sự.",
+  "Tôi biết tên các địa điểm quen thuộc trong thành phố."
+ ],
+ "vocab": [
+  {
+   "noun": "Bahnhof",
+   "g": "m",
+   "pl": "Bahnhöfe",
+   "vi": "nhà ga",
+   "ex": "Wo ist der Bahnhof?",
+   "exvi": "Nhà ga ở đâu?",
+   "rule": "compound",
+   "tip": "die Bahn + der Hof → der Bahnhof. Ga chính: der Hauptbahnhof (Hbf)."
+  },
+  {
+   "noun": "Bank",
+   "g": "f",
+   "pl": "Banken",
+   "vi": "ngân hàng",
+   "ex": "Die Bank ist links.",
+   "exvi": "Ngân hàng ở bên trái.",
+   "tip": "die Bank còn nghĩa là cái ghế băng, nhưng số nhiều khác: die Bänke."
+  },
+  {
+   "noun": "Hotel",
+   "g": "n",
+   "pl": "Hotels",
+   "vi": "khách sạn",
+   "ex": "Das Hotel ist nicht weit.",
+   "exvi": "Khách sạn không xa.",
+   "tip": "h đầu từ đọc rõ, trọng âm cuối: ho-TEL."
+  },
+  {
+   "noun": "Supermarkt",
+   "g": "m",
+   "pl": "Supermärkte",
+   "vi": "siêu thị",
+   "ex": "Der Supermarkt ist geradeaus.",
+   "exvi": "Siêu thị ở phía thẳng trước mặt.",
+   "rule": "compound"
+  },
+  {
+   "noun": "Museum",
+   "g": "n",
+   "pl": "Museen",
+   "vi": "bảo tàng",
+   "ex": "Das Museum ist neu.",
+   "exvi": "Bảo tàng mới.",
+   "rule": "um",
+   "tip": "Số nhiều đặc biệt: die Museen."
+  },
+  {
+   "noun": "Apotheke",
+   "g": "f",
+   "pl": "Apotheken",
+   "vi": "hiệu thuốc",
+   "ex": "Gibt es hier eine Apotheke?",
+   "exvi": "Ở đây có hiệu thuốc không?",
+   "rule": "e"
+  },
+  {
+   "noun": "Kirche",
+   "g": "f",
+   "pl": "Kirchen",
+   "vi": "nhà thờ",
+   "ex": "Die Kirche ist sehr alt.",
+   "exvi": "Nhà thờ rất cổ.",
+   "rule": "e"
+  },
+  {
+   "noun": "Platz",
+   "g": "m",
+   "pl": "Plätze",
+   "vi": "quảng trường; chỗ ngồi",
+   "ex": "Der Platz ist schön.",
+   "exvi": "Quảng trường đẹp.",
+   "tip": "Ist der Platz frei? = Chỗ này còn trống không?"
+  },
+  {
+   "noun": "Ampel",
+   "g": "f",
+   "pl": "Ampeln",
+   "vi": "đèn giao thông",
+   "ex": "Die Ampel ist rot.",
+   "exvi": "Đèn đang đỏ.",
+   "tip": "Chỉ đường hay nói: an der Ampel (ở chỗ đèn giao thông)."
+  },
+  {
+   "word": "links",
+   "pos": "adv",
+   "vi": "bên trái",
+   "ex": "Gehen Sie links.",
+   "exvi": "Ông/bà đi bên trái."
+  },
+  {
+   "word": "rechts",
+   "pos": "adv",
+   "vi": "bên phải",
+   "ex": "Das Hotel ist rechts.",
+   "exvi": "Khách sạn ở bên phải."
+  },
+  {
+   "word": "geradeaus",
+   "pos": "adv",
+   "vi": "đi thẳng",
+   "ex": "Gehen Sie geradeaus.",
+   "exvi": "Ông/bà đi thẳng."
+  },
+  {
+   "verb": "gehen",
+   "p3": "geht",
+   "pf": "ist gegangen",
+   "vi": "đi (bộ)",
+   "ex": "Gehen Sie die zweite Straße rechts.",
+   "exvi": "Ông/bà rẽ phải ở con đường thứ hai.",
+   "tip": "gehen = đi bộ; đi bằng xe dùng fahren."
+  },
+  {
+   "verb": "nehmen",
+   "p3": "nimmt",
+   "pf": "hat genommen",
+   "vi": "lấy, đi (phương tiện)",
+   "ex": "Nehmen Sie den Bus.",
+   "exvi": "Ông/bà đi xe buýt nhé.",
+   "tip": "e → i: du nimmst, er nimmt. Mệnh lệnh với du: Nimm!"
+  },
+  {
+   "verb": "suchen",
+   "p3": "sucht",
+   "pf": "hat gesucht",
+   "vi": "tìm",
+   "ex": "Ich suche den Bahnhof.",
+   "exvi": "Tôi đang tìm nhà ga.",
+   "forms": [
+    "suche"
+   ]
+  },
+  {
+   "word": "weit",
+   "pos": "adj",
+   "vi": "xa",
+   "ex": "Ist das weit?",
+   "exvi": "Có xa không?"
+  },
+  {
+   "word": "nah",
+   "pos": "adj",
+   "vi": "gần",
+   "ex": "Der Park ist ganz nah.",
+   "exvi": "Công viên ở rất gần."
+  }
+ ],
+ "grammar": {
+  "id": "de-g-imperativ",
+  "title_vi": "Câu mệnh lệnh (Imperativ) · chỉ đường",
+  "explain_vi": [
+   "Với Sie (lịch sự): động từ nguyên mẫu đứng đầu + Sie: Gehen Sie geradeaus! Nehmen Sie den Bus!",
+   "Với du: lấy gốc động từ, bỏ du: gehen → Geh! kommen → Komm! Động từ đổi e → i giữ đổi: nehmen → Nimm! Riêng a → ä thì KHÔNG đổi: fahren → Fahr!",
+   "Với ihr: giống chia ihr, bỏ ihr: Geht! Nehmt!",
+   "sein đặc biệt: Seien Sie pünktlich! / Sei pünktlich!",
+   "Thêm bitte cho lịch sự: Gehen Sie bitte links.",
+   "Cụm chỉ đường dùng nguyên như cụm cố định (học kỹ ngữ pháp ở A2): die erste / zweite Straße links, an der Ampel rechts, über den Platz, bis zur Kreuzung, gegenüber vom Bahnhof."
+  ],
+  "table": {
+   "head": [
+    "động từ",
+    "Sie",
+    "du",
+    "ihr"
+   ],
+   "rows": [
+    [
+     "gehen",
+     "Gehen Sie!",
+     "Geh!",
+     "Geht!"
+    ],
+    [
+     "nehmen",
+     "Nehmen Sie!",
+     "Nimm!",
+     "Nehmt!"
+    ],
+    [
+     "fahren",
+     "Fahren Sie!",
+     "Fahr!",
+     "Fahrt!"
+    ],
+    [
+     "sein",
+     "Seien Sie!",
+     "Sei!",
+     "Seid!"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt ra lệnh lịch sự bằng cách thêm \"nhé, ạ, vui lòng\": \"Anh đi thẳng nhé\". Tiếng Đức đưa động từ lên đầu: Gehen Sie geradeaus. Với khách du lịch luôn dùng dạng Sie và thêm bitte. Đừng dùng dạng du với khách, nghe như ra lệnh trẻ con.",
+  "correct": [
+   "Gehen Sie bitte geradeaus.",
+   "Nehmen Sie die erste Straße links.",
+   "Nimm den Bus!",
+   "Entschuldigung, wo ist der Bahnhof?"
+  ],
+  "wrong": [
+   {
+    "text": "Sie gehen geradeaus!",
+    "fix": "Gehen Sie geradeaus!",
+    "why_vi": "Mệnh lệnh: động từ đứng đầu."
+   },
+   {
+    "text": "Nehm den Bus!",
+    "fix": "Nimm den Bus!",
+    "why_vi": "nehmen đổi e → i ở dạng du: Nimm!"
+   },
+   {
+    "text": "Fähr langsam!",
+    "fix": "Fahr langsam!",
+    "why_vi": "Dạng mệnh lệnh không đổi a → ä."
+   },
+   {
+    "text": "Geh geradeaus, Frau Weber!",
+    "fix": "Gehen Sie geradeaus, Frau Weber!",
+    "why_vi": "Với Frau Weber (Sie) dùng Gehen Sie."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi đường đến bảo tàng",
+  "lines": [
+   {
+    "speaker": "Tourist",
+    "text": "Entschuldigung, wo ist das Museum?",
+    "vi": "Xin lỗi, bảo tàng ở đâu ạ?"
+   },
+   {
+    "speaker": "Frau",
+    "text": "Das Museum? Gehen Sie hier geradeaus bis zur Ampel.",
+    "vi": "Bảo tàng à? Ông đi thẳng đến chỗ đèn giao thông."
+   },
+   {
+    "speaker": "Frau",
+    "text": "An der Ampel gehen Sie rechts. Dann nehmen Sie die zweite Straße links.",
+    "vi": "Đến đèn thì rẽ phải. Rồi rẽ trái ở con đường thứ hai."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Ist das weit?",
+    "vi": "Có xa không ạ?"
+   },
+   {
+    "speaker": "Frau",
+    "text": "Nein, nur zehn Minuten zu Fuß. Das Museum ist neben der Kirche.",
+    "vi": "Không, đi bộ chỉ mười phút. Bảo tàng ở cạnh nhà thờ."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Vielen Dank!",
+    "vi": "Cảm ơn nhiều!"
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Đến đèn giao thông thì đi hướng nào?",
+    "options": [
+     "rẽ trái",
+     "rẽ phải",
+     "đi thẳng"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Sau đó rẽ trái ở con đường thứ mấy?",
+    "options": [
+     "thứ nhất",
+     "thứ hai",
+     "thứ ba"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Đi bộ mất bao lâu?",
+    "options": [
+     "5 phút",
+     "10 phút",
+     "20 phút"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Bảo tàng ở cạnh cái gì?",
+    "options": [
+     "nhà ga",
+     "nhà thờ",
+     "ngân hàng"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tin nhắn chỉ đường đến khách sạn",
+  "text": "Hallo Paul! Mein Hotel ist ganz nah am Bahnhof. Geh aus dem Bahnhof und dann links. An der Ampel geh geradeaus. Das Hotel ist rechts, neben dem Supermarkt. Es heißt Hotel Lotus. Bis gleich! Lan",
+  "vi": "Chào Paul! Khách sạn của mình rất gần nhà ga. Cậu ra khỏi ga rồi rẽ trái. Đến đèn giao thông thì đi thẳng. Khách sạn ở bên phải, cạnh siêu thị. Tên là Hotel Lotus. Lát gặp nhé! Lan",
+  "questions": [
+   {
+    "q_vi": "Khách sạn có xa nhà ga không?",
+    "options": [
+     "rất gần",
+     "rất xa"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Ra khỏi ga thì rẽ hướng nào?",
+    "options": [
+     "trái",
+     "phải"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Khách sạn ở cạnh cái gì?",
+    "options": [
+     "siêu thị",
+     "ngân hàng",
+     "hiệu thuốc"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lan dùng du hay Sie với Paul?",
+    "options": [
+     "du",
+     "Sie"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "vi": "Xin lỗi, nhà ga ở đâu ạ?"
+   },
+   {
+    "text": "Gehen Sie bitte geradeaus.",
+    "vi": "Ông/bà vui lòng đi thẳng."
+   },
+   {
+    "text": "Nehmen Sie die erste Straße rechts.",
+    "vi": "Ông/bà rẽ phải ở con đường đầu tiên."
+   },
+   {
+    "text": "Gibt es hier eine Apotheke?",
+    "vi": "Ở đây có hiệu thuốc không?"
+   },
+   {
+    "text": "Das ist nicht weit.",
+    "vi": "Không xa đâu."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Gehen Sie bitte geradeaus.",
+    "vi": "Ông/bà vui lòng đi thẳng."
+   },
+   {
+    "answer": "Wo ist der Bahnhof?",
+    "vi": "Nhà ga ở đâu?"
+   },
+   {
+    "answer": "Nehmen Sie den Bus.",
+    "vi": "Ông/bà đi xe buýt nhé."
+   },
+   {
+    "answer": "Das Hotel ist rechts.",
+    "vi": "Khách sạn ở bên phải."
+   },
+   {
+    "answer": "Gibt es hier eine Bank?",
+    "vi": "Ở đây có ngân hàng không?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ Sie geradeaus!",
+    "vi": "Ông/bà đi thẳng!",
+    "options": [
+     "Gehen",
+     "Geht",
+     "Geh"
+    ],
+    "answer": "Gehen",
+    "hint_vi": "Sie → Gehen Sie"
+   },
+   {
+    "text": "___ den Bus, Tom!",
+    "vi": "Đi xe buýt đi, Tom!",
+    "options": [
+     "Nimm",
+     "Nehm",
+     "Nehmen"
+    ],
+    "answer": "Nimm",
+    "hint_vi": "du: nehmen → Nimm!"
+   },
+   {
+    "text": "Das Hotel ist ___.",
+    "vi": "Khách sạn ở bên trái.",
+    "options": [
+     "links",
+     "rechts"
+    ],
+    "answer": "links",
+    "hint_vi": "trái = links"
+   },
+   {
+    "text": "Ist das ___?",
+    "vi": "Có xa không?",
+    "options": [
+     "weit",
+     "nah"
+    ],
+    "answer": "weit",
+    "hint_vi": "xa = weit"
+   },
+   {
+    "text": "___ langsam, Paul!",
+    "vi": "Lái chậm thôi, Paul!",
+    "options": [
+     "Fahr",
+     "Fähr"
+    ],
+    "answer": "Fahr",
+    "hint_vi": "mệnh lệnh không đổi a → ä"
+   },
+   {
+    "text": "Ich ___ die Apotheke.",
+    "vi": "Tôi đang tìm hiệu thuốc.",
+    "options": [
+     "suche",
+     "sucht"
+    ],
+    "answer": "suche",
+    "hint_vi": "ich suche"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Gehen Sie geradeaus.",
+    "vi": "Ông/bà đi thẳng."
+   },
+   {
+    "text": "Wo ist das Museum?",
+    "vi": "Bảo tàng ở đâu?"
+   },
+   {
+    "text": "Die Bank ist rechts.",
+    "vi": "Ngân hàng ở bên phải."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Chỉ đường cho khách",
+   "scene_vi": "Một khách người Đức trong đoàn hỏi mày đường đến hiệu thuốc (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Wolf",
+     "text": "Entschuldigung, gibt es hier eine Apotheke?",
+     "vi": "Xin lỗi, ở đây có hiệu thuốc không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, gehen Sie hier geradeaus.",
+       "ok": true,
+       "why_vi": "Mệnh lệnh lịch sự với Sie."
+      },
+      {
+       "text": "Ja, geh hier geradeaus.",
+       "ok": false,
+       "why_vi": "Với khách dùng Sie: gehen Sie."
+      },
+      {
+       "text": "Ja, Sie gehen hier geradeaus?",
+       "ok": false,
+       "why_vi": "Đây là câu hỏi, không phải chỉ đường."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Wolf",
+     "text": "Und dann?",
+     "vi": "Rồi sao nữa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Dann nehmen Sie die erste Straße links.",
+       "ok": true,
+       "why_vi": "Rẽ trái ở đường thứ nhất."
+      },
+      {
+       "text": "Dann Sie nehmen die erste Straße links.",
+       "ok": false,
+       "why_vi": "Sau dann, động từ phải đứng trước Sie."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Wolf",
+     "text": "Ist das weit?",
+     "vi": "Có xa không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Nein, das ist ganz nah. Nur fünf Minuten.",
+       "ok": true,
+       "why_vi": "Không xa, chỉ năm phút."
+      },
+      {
+       "text": "Nein, das ist ganz weit.",
+       "ok": false,
+       "why_vi": "Câu này nói \"rất xa\", mâu thuẫn với \"không\"."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Nehm",
+     "den",
+     "Bus!"
+    ],
+    "wrong": 0,
+    "fix": "Nimm",
+    "why_vi": "nehmen → Nimm!"
+   },
+   {
+    "words": [
+     "Fähr",
+     "bitte",
+     "langsam!"
+    ],
+    "wrong": 0,
+    "fix": "Fahr",
+    "why_vi": "Mệnh lệnh không đổi a → ä."
+   },
+   {
+    "words": [
+     "Gehen",
+     "du",
+     "geradeaus!"
+    ],
+    "wrong": 1,
+    "fix": "Sie",
+    "why_vi": "Gehen + Sie (hoặc dạng du: Geh geradeaus!)."
+   },
+   {
+    "words": [
+     "Die",
+     "Apotheke",
+     "ist",
+     "link."
+    ],
+    "wrong": 3,
+    "fix": "links.",
+    "why_vi": "Bên trái viết là links (có s)."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chỉ đường cho khách (Sie):",
+    "options": [
+     "Geh links!",
+     "Gehen Sie links!",
+     "Sie gehen links!"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Mệnh lệnh với du của \"nehmen\":",
+    "options": [
+     "Nehm!",
+     "Nimm!",
+     "Nehmen!"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Mệnh lệnh với du của \"fahren\":",
+    "options": [
+     "Fahr!",
+     "Fähr!",
+     "Fahrt du!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Hỏi có hiệu thuốc không:",
+    "options": [
+     "Gibt es hier eine Apotheke?",
+     "Ist hier Apotheke?",
+     "Haben Apotheke?"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"geradeaus\" nghĩa là gì?",
+    "options": [
+     "đi thẳng",
+     "rẽ trái",
+     "quay lại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Ampel\" nghĩa là gì?",
+    "options": [
+     "đèn giao thông",
+     "quảng trường",
+     "ngã tư"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"weit\" nghĩa là gì?",
+    "options": [
+     "xa",
+     "gần",
+     "rộng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nhà ga\"",
+    "answer": [
+     "der Bahnhof"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Số nhiều của \"das Museum\" (gõ cả mạo từ)",
+    "answer": [
+     "die Museen"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Gehen Sie die zweite Straße links.",
+    "q_vi": "Rẽ hướng nào, đường thứ mấy?",
+    "options": [
+     "trái, đường thứ hai",
+     "phải, đường thứ hai",
+     "trái, đường thứ nhất"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Das Hotel ist ganz nah.",
+    "q_vi": "Khách sạn thế nào?",
+    "options": [
+     "rất gần",
+     "rất xa",
+     "rất lớn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Das Hotel ist rechts, neben dem Supermarkt.",
+    "q_vi": "Khách sạn ở đâu?",
+    "options": [
+     "bên phải, cạnh siêu thị",
+     "bên trái, cạnh ngân hàng"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

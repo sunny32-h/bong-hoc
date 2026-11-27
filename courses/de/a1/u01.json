@@ -29,8 +29,11 @@
     "bin"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v02",
@@ -50,8 +53,11 @@
     "heiße"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v03",
@@ -71,8 +77,11 @@
     "komme"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v04",
@@ -92,8 +101,11 @@
     "spreche"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v05",
@@ -110,9 +122,13 @@
     }
    ],
    "tip_vi": "Ngoại lệ: tận cùng -e nhưng là der Name.",
+   "rule": "e_ex",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v06",
@@ -130,8 +146,11 @@
    ],
    "tip_vi": "Herr + họ, dùng với Sie.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v07",
@@ -149,8 +168,11 @@
    ],
    "tip_vi": "Frau + họ dùng cho mọi phụ nữ trưởng thành, có chồng hay chưa.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v08",
@@ -168,8 +190,11 @@
    ],
    "rule": "e",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v09",
@@ -187,8 +212,11 @@
    ],
    "tip_vi": "dt đọc như t: Stadt ≈ \"schtat\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v10",
@@ -206,8 +234,11 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v11",
@@ -225,8 +256,11 @@
    ],
    "tip_vi": "Tên ngôn ngữ viết hoa khi là danh từ.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v12",
@@ -243,8 +277,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v13",
@@ -259,8 +296,11 @@
    ],
    "tip_vi": "Hỏi tên dùng wie (không dùng was).",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v14",
@@ -274,8 +314,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v15",
@@ -290,8 +333,11 @@
    ],
    "tip_vi": "wo đọc \"vô\", không phải \"who\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v16",
@@ -305,8 +351,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u01-v17",
@@ -320,8 +369,11 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "grammar": {

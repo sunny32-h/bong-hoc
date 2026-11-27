@@ -1,0 +1,152 @@
+{
+ "id": "de-a1-u05", "level": "A1", "order": 5,
+ "title": "Essen & Einkaufen", "title_vi": "Ăn uống và mua sắm",
+ "can_do_vi": ["Tôi có thể gọi đồ ăn, đồ uống ở quán cà phê, tiệm bánh.", "Tôi có thể hỏi giá và hiểu giá tiền.", "Tôi biết dùng den/einen/keinen cho tân ngữ giống đực."],
+ "vocab": [
+  {"noun": "Kaffee", "g": "m", "pl": "Kaffees", "vi": "cà phê", "ex": "Ich trinke einen Kaffee.", "exvi": "Tôi uống một ly cà phê.", "tip": "Trọng âm: KA-ffee hoặc ka-FFEE đều được."},
+  {"noun": "Tee", "g": "m", "pl": "Tees", "vi": "trà", "ex": "Möchten Sie einen Tee?", "exvi": "Ông/bà có muốn dùng trà không?", "rule": "e_ex"},
+  {"noun": "Saft", "g": "m", "pl": "Säfte", "vi": "nước ép", "ex": "Ein Saft kostet drei Euro.", "exvi": "Một ly nước ép giá ba euro."},
+  {"noun": "Bier", "g": "n", "pl": "Biere", "vi": "bia", "ex": "Er trinkt ein Bier.", "exvi": "Anh ấy uống một cốc bia."},
+  {"noun": "Kartoffel", "g": "f", "pl": "Kartoffeln", "vi": "khoai tây", "ex": "Die Kartoffeln sind billig.", "exvi": "Khoai tây rẻ."},
+  {"noun": "Tomate", "g": "f", "pl": "Tomaten", "vi": "cà chua", "ex": "Ich kaufe Tomaten.", "exvi": "Tôi mua cà chua.", "rule": "e"},
+  {"noun": "Banane", "g": "f", "pl": "Bananen", "vi": "quả chuối", "ex": "Ich esse eine Banane.", "exvi": "Tôi ăn một quả chuối.", "rule": "e"},
+  {"noun": "Brötchen", "g": "n", "pl": "Brötchen", "vi": "bánh mì nhỏ (ổ tròn)", "ex": "Ich möchte zwei Brötchen.", "exvi": "Tôi muốn hai ổ bánh mì nhỏ.", "rule": "chen", "tip": "Bữa sáng kiểu Đức: Brötchen với bơ, mứt, phô mai."},
+  {"noun": "Kuchen", "g": "m", "pl": "Kuchen", "vi": "bánh ngọt", "ex": "Der Kuchen ist gut.", "exvi": "Bánh ngọt ngon."},
+  {"noun": "Käse", "g": "m", "pl": "Käse", "vi": "phô mai", "ex": "Ich kaufe Käse.", "exvi": "Tôi mua phô mai.", "rule": "e_ex"},
+  {"noun": "Wurst", "g": "f", "pl": "Würste", "vi": "xúc xích", "ex": "Die Wurst ist teuer.", "exvi": "Xúc xích đắt."},
+  {"noun": "Euro", "g": "m", "pl": "Euros", "vi": "đồng euro", "ex": "Das kostet fünf Euro.", "exvi": "Cái này giá năm euro.", "tip": "Khi nói giá không thêm -s: fünf Euro. 2,50 € đọc là zwei Euro fünfzig."},
+  {"verb": "kaufen", "p3": "kauft", "pf": "hat gekauft", "vi": "mua", "ex": "Wir kaufen Brot.", "exvi": "Chúng tôi mua bánh mì."},
+  {"verb": "essen", "p3": "isst", "pf": "hat gegessen", "vi": "ăn", "ex": "Ich esse einen Apfel.", "exvi": "Tôi ăn một quả táo.", "forms": ["esse"], "tip": "e → i: du isst, er isst."},
+  {"verb": "trinken", "p3": "trinkt", "pf": "hat getrunken", "vi": "uống", "ex": "Trinkst du Kaffee?", "exvi": "Bạn có uống cà phê không?", "forms": ["trinkst"]},
+  {"verb": "mögen", "p3": "mag", "pf": "hat gemocht", "vi": "thích", "ex": "Ich mag Kuchen.", "exvi": "Tôi thích bánh ngọt.", "tip": "möchte (muốn, lịch sự) là một dạng của mögen: ich möchte, du möchtest, er möchte."},
+  {"verb": "kosten", "p3": "kostet", "pf": "hat gekostet", "vi": "có giá, tốn", "ex": "Was kostet das?", "exvi": "Cái này giá bao nhiêu?"},
+  {"word": "teuer", "pos": "adj", "vi": "đắt", "ex": "Der Käse ist teuer.", "exvi": "Phô mai đắt."},
+  {"word": "billig", "pos": "adj", "vi": "rẻ", "ex": "Das Brot ist billig.", "exvi": "Bánh mì rẻ."}
+ ],
+ "grammar": {
+  "id": "de-g-akkusativ",
+  "title_vi": "Akkusativ (tân ngữ) · möchte",
+  "explain_vi": [
+   "Danh từ làm tân ngữ (bị mua, bị ăn, bị uống…) đứng ở cách Akkusativ.",
+   "Tin vui: CHỈ giống đực đổi. der → den, ein → einen, kein → keinen. Giống cái, giống trung, số nhiều giữ nguyên.",
+   "Những động từ hay đi với Akkusativ: haben, kaufen, essen, trinken, möchten, mögen, nehmen, sehen.",
+   "möchte = muốn (lịch sự), dùng khi gọi món: Ich möchte einen Kaffee. Chia: ich möchte, du möchtest, er/sie möchte, wir möchten, ihr möchtet, sie/Sie möchten. Cũng có thể nói: Ich hätte gern einen Kaffee.",
+   "Hỏi giá: Was kostet das? / Was kosten die Tomaten? Trả lời: Das kostet 2,50 € (zwei Euro fünfzig)."
+  ],
+  "table": {
+   "head": ["", "giống đực", "giống cái", "giống trung", "số nhiều"],
+   "rows": [
+    ["chủ ngữ (Nominativ)", "der / ein / kein Kaffee", "die / eine Banane", "das / ein Bier", "die / – Tomaten"],
+    ["tân ngữ (Akkusativ)", "den / einen / keinen Kaffee", "die / eine Banane", "das / ein Bier", "die / – Tomaten"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không đổi từ theo vai trò trong câu: \"Cà phê ngon\" và \"Tôi uống cà phê\" đều là \"cà phê\". Tiếng Đức đổi mạo từ giống đực khi nó là tân ngữ: Der Kaffee ist gut → Ich trinke den Kaffee. Mẹo nhớ: chỉ cần canh giống đực.",
+  "correct": ["Ich möchte einen Kaffee.", "Ich kaufe eine Banane.", "Er isst ein Brötchen.", "Wir haben keinen Saft."],
+  "wrong": [
+   {"text": "Ich möchte ein Kaffee.", "fix": "Ich möchte einen Kaffee.", "why_vi": "der Kaffee làm tân ngữ → einen."},
+   {"text": "Ich kaufe der Käse.", "fix": "Ich kaufe den Käse.", "why_vi": "der → den khi làm tân ngữ."},
+   {"text": "Du esst Kuchen.", "fix": "Du isst Kuchen.", "why_vi": "essen đổi e → i: du isst."},
+   {"text": "Er möchtet einen Tee.", "fix": "Er möchte einen Tee.", "why_vi": "er möchte, không có -t."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Gọi món ở quán cà phê",
+  "lines": [
+   {"speaker": "Kellnerin", "text": "Guten Tag! Was möchten Sie?", "vi": "Xin chào! Quý khách muốn dùng gì?"},
+   {"speaker": "Gast 1", "text": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.", "vi": "Cho tôi một cà phê và một miếng bánh ngọt."},
+   {"speaker": "Kellnerin", "text": "Mit Milch?", "vi": "Có sữa không ạ?"},
+   {"speaker": "Gast 1", "text": "Nein, danke. Ohne Milch.", "vi": "Không, cảm ơn. Không sữa."},
+   {"speaker": "Kellnerin", "text": "Und Sie?", "vi": "Còn anh?"},
+   {"speaker": "Gast 2", "text": "Ich hätte gern einen Tee und zwei Brötchen mit Käse.", "vi": "Cho tôi một trà và hai bánh mì nhỏ kẹp phô mai."},
+   {"speaker": "Gast 1", "text": "Was kostet das zusammen?", "vi": "Tất cả bao nhiêu tiền?"},
+   {"speaker": "Kellnerin", "text": "Das macht neun Euro achtzig.", "vi": "Tổng cộng chín euro tám mươi."}
+  ],
+  "questions": [
+   {"q_vi": "Khách thứ nhất gọi gì?", "options": ["Kaffee und Kuchen", "Tee und Brötchen", "Saft und Kuchen"], "answer": 0},
+   {"q_vi": "Cà phê có sữa không?", "options": ["Có", "Không"], "answer": 1},
+   {"q_vi": "Khách thứ hai gọi mấy bánh mì nhỏ?", "options": ["1", "2", "3"], "answer": 1},
+   {"q_vi": "Tổng cộng bao nhiêu tiền?", "options": ["8,90 €", "9,80 €", "19,80 €"], "answer": 1}
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẩu giấy nhắn đi chợ",
+  "text": "Hallo Tom, wir brauchen Kartoffeln, Tomaten und Käse. Wir haben keinen Saft und keinen Kaffee. Bier haben wir noch. Kaufst du bitte auch vier Brötchen? Danke! Anna",
+  "vi": "Chào Tom, nhà mình cần khoai tây, cà chua và phô mai. Nhà hết nước ép và hết cà phê. Bia thì vẫn còn. Anh mua giúp em bốn bánh mì nhỏ nữa nhé? Cảm ơn! Anna",
+  "questions": [
+   {"q_vi": "Nhà Anna hết gì?", "options": ["Saft und Kaffee", "Bier", "Käse und Brot"], "answer": 0},
+   {"q_vi": "Cái gì vẫn còn?", "options": ["Kaffee", "Bier", "Saft"], "answer": 1},
+   {"q_vi": "Tom cần mua mấy Brötchen?", "options": ["2", "4", "6"], "answer": 1}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich möchte einen Kaffee, bitte.", "vi": "Cho tôi một cà phê."},
+  {"text": "Was kostet das?", "vi": "Cái này giá bao nhiêu?"},
+  {"text": "Ich hätte gern zwei Brötchen.", "vi": "Cho tôi hai bánh mì nhỏ."},
+  {"text": "Das ist zu teuer.", "vi": "Cái này đắt quá."},
+  {"text": "Ich mag Käse.", "vi": "Tôi thích phô mai."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich möchte einen Kaffee.", "vi": "Tôi muốn một ly cà phê."},
+   {"answer": "Was kostet der Käse?", "vi": "Phô mai giá bao nhiêu?"},
+   {"answer": "Wir kaufen zwei Brötchen.", "vi": "Chúng tôi mua hai bánh mì nhỏ."},
+   {"answer": "Ich habe keinen Saft.", "vi": "Tôi không có nước ép."},
+   {"answer": "Möchten Sie einen Tee?", "vi": "Ông/bà có muốn dùng trà không?"}
+  ],
+  "gap": [
+   {"text": "Ich trinke ___ Tee.", "vi": "Tôi uống một ly trà.", "options": ["einen", "ein", "eine"], "answer": "einen", "hint_vi": "der Tee làm tân ngữ → einen"},
+   {"text": "Ich esse ___ Banane.", "vi": "Tôi ăn một quả chuối.", "options": ["einen", "ein", "eine"], "answer": "eine", "hint_vi": "die Banane → eine (giống cái không đổi)"},
+   {"text": "Er kauft ___ Brötchen.", "vi": "Anh ấy mua một bánh mì nhỏ.", "options": ["ein", "einen"], "answer": "ein", "hint_vi": "das Brötchen → ein (giống trung không đổi)"},
+   {"text": "Ich habe ___ Saft.", "vi": "Tôi không có nước ép.", "options": ["keinen", "kein", "keine"], "answer": "keinen", "hint_vi": "der Saft → keinen"},
+   {"text": "Du ___ einen Apfel.", "vi": "Bạn ăn một quả táo.", "options": ["isst", "esst", "esse"], "answer": "isst", "hint_vi": "essen: du isst"},
+   {"text": "Was ___ die Tomaten?", "vi": "Cà chua giá bao nhiêu?", "options": ["kostet", "kosten"], "answer": "kosten", "hint_vi": "die Tomaten (số nhiều) → kosten"},
+   {"text": "___ Sie einen Kaffee?", "vi": "Ông/bà có muốn cà phê không?", "options": ["Möchten", "Möchtest", "Möchte"], "answer": "Möchten", "hint_vi": "Sie → möchten"}
+  ],
+  "dictation": [
+   {"text": "Ich möchte einen Tee.", "vi": "Tôi muốn một ly trà."},
+   {"text": "Was kostet das?", "vi": "Cái này giá bao nhiêu?"},
+   {"text": "Der Käse ist sehr teuer.", "vi": "Phô mai rất đắt."}
+  ],
+  "dialogue": {
+   "title_vi": "Ở tiệm bánh buổi sáng", "scene_vi": "Mày mua đồ ăn sáng ở một tiệm bánh ở Đức.",
+   "turns": [
+    {"speaker": "Verkäufer", "text": "Guten Morgen! Was möchten Sie?", "vi": "Chào buổi sáng! Quý khách muốn mua gì?"},
+    {"choose": [
+     {"text": "Ich möchte zwei Brötchen, bitte.", "ok": true, "why_vi": "Đúng: số nhiều của Brötchen vẫn là Brötchen."},
+     {"text": "Ich möchte zwei Brötchens, bitte.", "ok": false, "why_vi": "Brötchen không thêm -s ở số nhiều."},
+     {"text": "Ich möchten zwei Brötchen, bitte.", "ok": false, "why_vi": "ich → möchte."}
+    ]},
+    {"speaker": "Verkäufer", "text": "Noch etwas?", "vi": "Còn gì nữa không ạ?"},
+    {"choose": [
+     {"text": "Ja, einen Kuchen, bitte.", "ok": true, "why_vi": "der Kuchen làm tân ngữ → einen."},
+     {"text": "Ja, ein Kuchen, bitte.", "ok": false, "why_vi": "Đang gọi món (tân ngữ của möchte) nên der Kuchen → einen."}
+    ]},
+    {"speaker": "Verkäufer", "text": "Das macht vier Euro zwanzig.", "vi": "Tổng cộng bốn euro hai mươi."},
+    {"choose": [
+     {"text": "Hier, bitte.", "ok": true, "why_vi": "Đưa tiền: \"Đây ạ\"."},
+     {"text": "Was kostet das?", "ok": false, "why_vi": "Người bán vừa nói giá rồi."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "möchte", "ein", "Kaffee."], "wrong": 2, "fix": "einen", "why_vi": "der Kaffee làm tân ngữ → einen."},
+   {"words": ["Du", "esst", "Kuchen."], "wrong": 1, "fix": "isst", "why_vi": "essen: du isst."},
+   {"words": ["Ich", "kaufe", "der", "Käse."], "wrong": 2, "fix": "den", "why_vi": "der → den khi làm tân ngữ."},
+   {"words": ["Wir", "haben", "kein", "Saft."], "wrong": 2, "fix": "keinen", "why_vi": "der Saft → keinen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich kaufe ___ Kuchen. (một)", "options": ["ein", "einen", "eine"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Er trinkt ___ Bier. (một)", "options": ["ein", "einen", "eine"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wir haben ___ Käse. (không có)", "options": ["kein", "keinen", "keine"], "answer": 1},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie (cô ấy) ___ eine Banane.", "options": ["isst", "esst", "essen"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Gọi món lịch sự:", "options": ["Ich will Kaffee!", "Ich möchte einen Kaffee, bitte.", "Kaffee ich möchte."], "answer": 1},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"billig\" nghĩa là gì?", "options": ["rẻ", "đắt", "ngon"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Wurst\" nghĩa là gì?", "options": ["xúc xích", "phô mai", "khoai tây"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"bánh ngọt\"", "answer": ["der Kuchen"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Số nhiều của \"das Brötchen\" (gõ cả mạo từ)", "answer": ["die Brötchen"]},
+  {"type": "listen", "skill": "listening", "audio": "Das macht sieben Euro fünfzig.", "q_vi": "Giá bao nhiêu?", "options": ["5,70 €", "7,50 €", "7,15 €"], "answer": 1},
+  {"type": "listen", "skill": "listening", "audio": "Ich hätte gern einen Tee.", "q_vi": "Người nói muốn gì?", "options": ["trà", "cà phê", "nước ép"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Wir haben keinen Saft und keinen Kaffee. Bier haben wir noch.", "q_vi": "Cái gì vẫn còn?", "options": ["Saft", "Kaffee", "Bier"], "answer": 2}
+ ]}
+}

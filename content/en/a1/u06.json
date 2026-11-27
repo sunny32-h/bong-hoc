@@ -1,0 +1,723 @@
+{
+ "id": "en-a1-u06",
+ "level": "A1",
+ "order": 6,
+ "title": "Daily routine",
+ "title_vi": "Một ngày",
+ "can_do_vi": [
+  "Tôi có thể kể thói quen hằng ngày của mình.",
+  "Tôi nói và hỏi được giờ.",
+  "Tôi dùng thì hiện tại đơn với I, you, we, they (khẳng định, phủ định, câu hỏi)."
+ ],
+ "vocab": [
+  {
+   "verb": "get up",
+   "s3": "gets up",
+   "past": "got up",
+   "irr": true,
+   "vi": "thức dậy",
+   "ex": "I get up at six.",
+   "exvi": "Tôi dậy lúc sáu giờ.",
+   "tip": "get up = rời giường; wake up = tỉnh giấc."
+  },
+  {
+   "noun": "breakfast",
+   "art": "a",
+   "pl": "breakfasts",
+   "ps": "s",
+   "vi": "bữa sáng",
+   "ex": "We have breakfast at seven.",
+   "exvi": "Chúng tôi ăn sáng lúc bảy giờ.",
+   "col": [
+    "have breakfast"
+   ],
+   "tip": "Nói \"ăn sáng\": have breakfast (không dùng a)."
+  },
+  {
+   "noun": "lunch",
+   "art": "a",
+   "pl": "lunches",
+   "ps": "iz",
+   "vi": "bữa trưa",
+   "ex": "I have lunch at twelve.",
+   "exvi": "Tôi ăn trưa lúc mười hai giờ.",
+   "col": [
+    "have lunch"
+   ]
+  },
+  {
+   "noun": "dinner",
+   "art": "a",
+   "pl": "dinners",
+   "ps": "z",
+   "vi": "bữa tối",
+   "ex": "They have dinner at seven.",
+   "exvi": "Họ ăn tối lúc bảy giờ.",
+   "col": [
+    "have dinner"
+   ]
+  },
+  {
+   "verb": "work",
+   "s3": "works",
+   "past": "worked",
+   "vi": "làm việc",
+   "ex": "I work in a hotel.",
+   "exvi": "Tôi làm việc ở một khách sạn.",
+   "tip": "/ɝ/: work khác walk /ɔ/."
+  },
+  {
+   "verb": "start",
+   "s3": "starts",
+   "past": "started",
+   "vi": "bắt đầu",
+   "ex": "Classes start at eight.",
+   "exvi": "Lớp học bắt đầu lúc tám giờ."
+  },
+  {
+   "verb": "finish",
+   "s3": "finishes",
+   "past": "finished",
+   "vi": "kết thúc, làm xong",
+   "ex": "We finish work at five.",
+   "exvi": "Chúng tôi xong việc lúc năm giờ."
+  },
+  {
+   "verb": "go",
+   "s3": "goes",
+   "past": "went",
+   "irr": true,
+   "vi": "đi",
+   "ex": "We go to work by bus.",
+   "exvi": "Chúng tôi đi làm bằng xe buýt.",
+   "col": [
+    "go to work",
+    "go to bed",
+    "go home"
+   ],
+   "tip": "go home, go to bed (không có the)."
+  },
+  {
+   "verb": "sleep",
+   "s3": "sleeps",
+   "past": "slept",
+   "irr": true,
+   "vi": "ngủ",
+   "ex": "I sleep seven hours a night.",
+   "exvi": "Mỗi đêm tôi ngủ bảy tiếng."
+  },
+  {
+   "noun": "morning",
+   "art": "a",
+   "pl": "mornings",
+   "ps": "z",
+   "vi": "buổi sáng",
+   "ex": "I drink coffee in the morning.",
+   "exvi": "Buổi sáng tôi uống cà phê.",
+   "tip": "in the morning / in the afternoon / in the evening, nhưng at night."
+  },
+  {
+   "noun": "afternoon",
+   "art": "an",
+   "pl": "afternoons",
+   "ps": "z",
+   "vi": "buổi chiều",
+   "ex": "I study in the afternoon.",
+   "exvi": "Buổi chiều tôi học."
+  },
+  {
+   "noun": "evening",
+   "art": "an",
+   "pl": "evenings",
+   "ps": "z",
+   "vi": "buổi tối",
+   "ex": "We watch TV in the evening.",
+   "exvi": "Buổi tối chúng tôi xem ti vi."
+  },
+  {
+   "noun": "night",
+   "art": "a",
+   "pl": "nights",
+   "ps": "s",
+   "vi": "ban đêm",
+   "ex": "I read at night.",
+   "exvi": "Ban đêm tôi đọc sách.",
+   "tip": "gh câm: /naɪt/."
+  },
+  {
+   "word": "early",
+   "pos": "adj",
+   "vi": "sớm",
+   "ex": "I get up early.",
+   "exvi": "Tôi dậy sớm."
+  },
+  {
+   "word": "late",
+   "pos": "adj",
+   "vi": "muộn, trễ",
+   "ex": "Don't be late!",
+   "exvi": "Đừng đến muộn nhé!"
+  },
+  {
+   "word": "o'clock",
+   "pos": "adv",
+   "vi": "giờ (đúng)",
+   "ex": "It's seven o'clock.",
+   "exvi": "Bây giờ là bảy giờ đúng.",
+   "tip": "Chỉ dùng cho giờ đúng: seven o'clock, không nói seven thirty o'clock."
+  },
+  {
+   "word": "every",
+   "pos": "det",
+   "vi": "mỗi, mọi",
+   "ex": "I go to work every day.",
+   "exvi": "Ngày nào tôi cũng đi làm.",
+   "tip": "every day = hằng ngày (hai chữ); everyday (một chữ) là tính từ."
+  }
+ ],
+ "grammar": {
+  "id": "en-g-present-simple-1",
+  "title_vi": "Hiện tại đơn (I, you, we, they) · nói giờ",
+  "explain_vi": [
+   "Hiện tại đơn dùng cho thói quen, việc lặp lại: I get up at six. We go to work by bus.",
+   "Với I, you, we, they: giữ nguyên động từ. Phủ định: don't + động từ (I don't work on Sundays). Câu hỏi: Do + chủ ngữ + động từ? (Do you work on Sundays? — Yes, I do. / No, I don't.)",
+   "Hỏi có từ để hỏi: What time do you get up? Where do you work?",
+   "Nói giờ: 7:00 seven o'clock, 7:15 seven fifteen / a quarter past seven, 7:30 seven thirty / half past seven, 7:45 seven forty-five / a quarter to eight.",
+   "Giới từ thời gian: at + giờ (at six), in + buổi (in the morning), at night, on + thứ (on Monday)."
+  ],
+  "table": {
+   "head": [
+    "",
+    "ví dụ"
+   ],
+   "rows": [
+    [
+     "khẳng định",
+     "I get up at six."
+    ],
+    [
+     "phủ định",
+     "I don't get up at six."
+    ],
+    [
+     "câu hỏi",
+     "Do you get up at six?"
+    ],
+    [
+     "trả lời",
+     "Yes, I do. / No, I don't."
+    ],
+    [
+     "hỏi giờ",
+     "What time do you get up?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt không có trợ động từ: \"Bạn làm việc chủ nhật không?\". Tiếng Anh cần do ở câu hỏi và don't ở phủ định: Do you work on Sundays? I don't work on Sundays. Người Việt hay nói \"I not work\" hoặc \"You work on Sunday?\" (chỉ nên dùng khi nói chuyện rất thân mật).",
+  "correct": [
+   "I get up at six o'clock.",
+   "We don't work on Sundays.",
+   "What time do you have lunch?",
+   "They go to bed at eleven."
+  ],
+  "wrong": [
+   {
+    "text": "I not work on Sundays.",
+    "fix": "I don't work on Sundays.",
+    "why_vi": "Phủ định cần don't."
+   },
+   {
+    "text": "What time you get up?",
+    "fix": "What time do you get up?",
+    "why_vi": "Câu hỏi cần do."
+   },
+   {
+    "text": "I get up at the morning.",
+    "fix": "I get up in the morning.",
+    "why_vi": "Buổi trong ngày → in the morning."
+   },
+   {
+    "text": "I go to the bed at eleven.",
+    "fix": "I go to bed at eleven.",
+    "why_vi": "go to bed không có the."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi về lịch làm việc",
+  "lines": [
+   {
+    "speaker": "Tourist",
+    "text": "What time do you start work, Lan?",
+    "vi": "Lan bắt đầu làm việc lúc mấy giờ?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "I usually start at seven thirty. Tours start early in Vietnam!",
+    "vi": "Thường là bảy rưỡi. Ở Việt Nam tour bắt đầu sớm!"
+   },
+   {
+    "speaker": "Tourist",
+    "text": "Do you get up very early?",
+    "vi": "Cô có dậy rất sớm không?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Yes, I do. I get up at five o'clock and have breakfast at six.",
+    "vi": "Có. Tôi dậy lúc năm giờ và ăn sáng lúc sáu giờ."
+   },
+   {
+    "speaker": "Tourist",
+    "text": "And when do you finish?",
+    "vi": "Thế mấy giờ cô xong việc?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "At about four in the afternoon. In the evening I relax.",
+    "vi": "Khoảng bốn giờ chiều. Buổi tối tôi nghỉ ngơi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Lan bắt đầu làm lúc mấy giờ?",
+    "options": [
+     "7:00",
+     "7:30",
+     "8:30"
+    ],
+    "answer": 1
+   },
+   {
+    "q_vi": "Lan dậy lúc mấy giờ?",
+    "options": [
+     "5:00",
+     "6:00",
+     "7:00"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Lan xong việc khoảng mấy giờ?",
+    "options": [
+     "4 giờ chiều",
+     "6 giờ chiều",
+     "8 giờ tối"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Lịch trình ngày đầu của tour",
+  "text": "Day 1 – Hanoi. 6:30 Breakfast at the hotel. 8:00 We start our city tour. 12:00 We have lunch at a local restaurant. 2:00 in the afternoon: visit the Temple of Literature. 5:00 We go back to the hotel. 7:00 in the evening: dinner and water puppet show.",
+  "vi": "Ngày 1 – Hà Nội. 6:30 ăn sáng ở khách sạn. 8:00 bắt đầu tham quan thành phố. 12:00 ăn trưa ở một nhà hàng địa phương. 2 giờ chiều: tham quan Văn Miếu. 5:00 về khách sạn. 7 giờ tối: ăn tối và xem múa rối nước.",
+  "questions": [
+   {
+    "q_vi": "Ăn sáng lúc mấy giờ?",
+    "options": [
+     "6:30",
+     "8:00",
+     "7:00"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Buổi chiều tham quan đâu?",
+    "options": [
+     "Văn Miếu",
+     "Hồ Gươm",
+     "chợ"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Buổi tối có gì?",
+    "options": [
+     "ăn tối và múa rối nước",
+     "đi chợ đêm",
+     "nghỉ ở khách sạn"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I get up at six o'clock.",
+    "vi": "Tôi dậy lúc sáu giờ."
+   },
+   {
+    "text": "What time do you have breakfast?",
+    "vi": "Bạn ăn sáng lúc mấy giờ?"
+   },
+   {
+    "text": "We start the tour at eight.",
+    "vi": "Chúng ta bắt đầu tour lúc tám giờ."
+   },
+   {
+    "text": "I don't work on Sundays.",
+    "vi": "Tôi không làm việc vào chủ nhật."
+   },
+   {
+    "text": "It's a quarter past seven.",
+    "vi": "Bây giờ là bảy giờ mười lăm."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I get up at six o'clock.",
+    "vi": "Tôi dậy lúc sáu giờ."
+   },
+   {
+    "answer": "What time do you start work?",
+    "vi": "Bạn bắt đầu làm việc lúc mấy giờ?"
+   },
+   {
+    "answer": "We have lunch at twelve.",
+    "vi": "Chúng tôi ăn trưa lúc mười hai giờ."
+   },
+   {
+    "answer": "I don't work on Sundays.",
+    "vi": "Tôi không làm chủ nhật."
+   },
+   {
+    "answer": "They go to bed at eleven.",
+    "vi": "Họ đi ngủ lúc mười một giờ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I ___ work on Saturdays.",
+    "vi": "Tôi không làm thứ bảy.",
+    "options": [
+     "don't",
+     "not",
+     "doesn't"
+    ],
+    "answer": "don't",
+    "hint_vi": "I → don't"
+   },
+   {
+    "text": "___ you have breakfast at home?",
+    "vi": "Bạn có ăn sáng ở nhà không?",
+    "options": [
+     "Do",
+     "Are",
+     "Does"
+    ],
+    "answer": "Do",
+    "hint_vi": "you → Do"
+   },
+   {
+    "text": "I study ___ the afternoon.",
+    "vi": "Buổi chiều tôi học.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "in",
+    "hint_vi": "in the afternoon"
+   },
+   {
+    "text": "I read ___ night.",
+    "vi": "Ban đêm tôi đọc sách.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "hint_vi": "at night"
+   },
+   {
+    "text": "The tour starts ___ eight.",
+    "vi": "Tour bắt đầu lúc tám giờ.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "hint_vi": "giờ → at"
+   },
+   {
+    "text": "We go to ___ at eleven.",
+    "vi": "Chúng tôi đi ngủ lúc 11 giờ.",
+    "options": [
+     "bed",
+     "the bed"
+    ],
+    "answer": "bed",
+    "hint_vi": "go to bed (không có the)"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I get up early.",
+    "vi": "Tôi dậy sớm."
+   },
+   {
+    "text": "What time is it?",
+    "vi": "Mấy giờ rồi?"
+   },
+   {
+    "text": "We have dinner at seven.",
+    "vi": "Chúng tôi ăn tối lúc bảy giờ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Thông báo lịch trình cho đoàn",
+   "scene_vi": "Mày thông báo kế hoạch ngày mai cho đoàn khách.",
+   "turns": [
+    {
+     "speaker": "Tourist",
+     "text": "What time do we have breakfast tomorrow?",
+     "vi": "Mai mình ăn sáng lúc mấy giờ?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Breakfast is at half past six.",
+       "ok": true,
+       "why_vi": "6:30 = half past six."
+      },
+      {
+       "text": "Breakfast is at six thirty o'clock.",
+       "ok": false,
+       "why_vi": "o'clock chỉ dùng cho giờ đúng."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "And what time do we leave?",
+     "vi": "Thế mấy giờ mình xuất phát?"
+    },
+    {
+     "choose": [
+      {
+       "text": "We leave at a quarter past seven.",
+       "ok": true,
+       "why_vi": "7:15 = a quarter past seven."
+      },
+      {
+       "text": "We leave in seven fifteen.",
+       "ok": false,
+       "why_vi": "Giờ → at, không dùng in."
+      }
+     ]
+    },
+    {
+     "speaker": "Tourist",
+     "text": "Do we have lunch on the boat?",
+     "vi": "Mình ăn trưa trên thuyền à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, we do. Lunch is at twelve.",
+       "ok": true,
+       "why_vi": "Trả lời Do…? bằng Yes, we do."
+      },
+      {
+       "text": "Yes, we are. Lunch is at twelve.",
+       "ok": false,
+       "why_vi": "Câu hỏi với Do → trả lời we do, không phải we are."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "not",
+     "work",
+     "on",
+     "Sundays."
+    ],
+    "wrong": 1,
+    "fix": "don't",
+    "why_vi": "Phủ định → don't."
+   },
+   {
+    "words": [
+     "I",
+     "get",
+     "up",
+     "at",
+     "the",
+     "morning."
+    ],
+    "wrong": 3,
+    "fix": "in",
+    "why_vi": "in the morning."
+   },
+   {
+    "words": [
+     "What",
+     "time",
+     "does",
+     "you",
+     "start?"
+    ],
+    "wrong": 2,
+    "fix": "do",
+    "why_vi": "you → do."
+   },
+   {
+    "words": [
+     "I",
+     "get",
+     "up",
+     "on",
+     "six",
+     "o'clock."
+    ],
+    "wrong": 3,
+    "fix": "at",
+    "why_vi": "Giờ → at."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They ___ work on Sundays.",
+    "options": [
+     "don't",
+     "doesn't",
+     "not"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu hỏi nào đúng?",
+    "options": [
+     "What time you get up?",
+     "What time do you get up?",
+     "What time are you get up?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I drink coffee ___ the morning.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "7:45 là?",
+    "options": [
+     "a quarter past seven",
+     "a quarter to eight",
+     "half past seven"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Do you get up early? — Yes, I ___.",
+    "options": [
+     "do",
+     "am",
+     "get"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"lunch\" là bữa nào?",
+    "options": [
+     "bữa sáng",
+     "bữa trưa",
+     "bữa tối"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"finish\" nghĩa là gì?",
+    "options": [
+     "kết thúc",
+     "bắt đầu",
+     "nghỉ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"thức dậy\" (2 từ)",
+    "answer": [
+     "get up"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"buổi tối\"",
+    "answer": [
+     "evening",
+     "an evening"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I get up at five o'clock.",
+    "q_vi": "Người nói dậy lúc mấy giờ?",
+    "options": [
+     "5 giờ",
+     "9 giờ",
+     "7 giờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The tour starts at half past eight.",
+    "q_vi": "Tour bắt đầu lúc mấy giờ?",
+    "options": [
+     "8:30",
+     "7:30",
+     "8:00"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "12:00 We have lunch at a local restaurant.",
+    "q_vi": "Ăn trưa ở đâu?",
+    "options": [
+     "nhà hàng địa phương",
+     "khách sạn",
+     "trên thuyền"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

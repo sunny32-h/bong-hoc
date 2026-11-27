@@ -24,8 +24,11 @@
    ],
    "tip_vi": "j đọc như \"i\" nhẹ: ja ≈ \"ia\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v02",
@@ -40,8 +43,11 @@
    ],
    "tip_vi": "ei đọc là \"ai\": nein ≈ \"nain\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v03",
@@ -56,8 +62,11 @@
    ],
    "tip_vi": "e ở cuối từ vẫn đọc, nhẹ như \"ơ\": dan-kơ.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v04",
@@ -72,8 +81,11 @@
    ],
    "tip_vi": "Một chữ ba nghĩa: xin cái gì (làm ơn), đáp lời cảm ơn (không có gì), đưa cái gì (mời).",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v05",
@@ -88,8 +100,11 @@
    ],
    "tip_vi": "u đọc dài: guut.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v06",
@@ -104,8 +119,11 @@
    ],
    "tip_vi": "Dùng với bạn bè, người quen.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v07",
@@ -120,8 +138,11 @@
    ],
    "tip_vi": "tsch đọc như \"tr\" uốn lưỡi + sh. ü môi tròn, lưỡi như nói \"i\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v08",
@@ -139,8 +160,11 @@
    ],
    "tip_vi": "Ei ≈ \"ai\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v09",
@@ -158,8 +182,11 @@
    ],
    "tip_vi": "t cuối phải bật rõ, không nuốt như tiếng Việt.",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v10",
@@ -177,8 +204,11 @@
    ],
    "tip_vi": "pf đọc liền: môi mím \"p\" rồi bật ra \"f\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v11",
@@ -200,8 +230,11 @@
     "Straße"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v12",
@@ -219,8 +252,11 @@
    ],
    "tip_vi": "z đọc \"ts\". g cuối từ đọc như k: Zug ≈ \"tsuuk\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v13",
@@ -238,8 +274,11 @@
    ],
    "tip_vi": "sch đọc như \"s\" uốn lưỡi (giống sh tiếng Anh).",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v14",
@@ -258,8 +297,11 @@
    "tip_vi": "s đầu từ, trước nguyên âm, đọc như \"z\": Sonne ≈ \"zon-nơ\".",
    "rule": "e",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-a1-u00-v15",
@@ -277,8 +319,11 @@
    ],
    "tip_vi": "d cuối đọc như t: Land ≈ \"lant\".",
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "grammar": {
