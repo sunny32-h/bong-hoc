@@ -1,0 +1,881 @@
+{
+ "id": "en-b1-u05",
+ "course": "en",
+ "level": "B1",
+ "order": 5,
+ "title": "He said…",
+ "title_vi": "Anh ấy nói…",
+ "can_do_vi": [
+  "Tôi có thể thuật lại lời người khác nói.",
+  "Tôi đổi được thì và đại từ trong câu tường thuật.",
+  "Tôi thuật lại được câu hỏi và lời nhờ: She asked if … / He told me to …"
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u05-v01",
+   "lemma": "explain",
+   "pos": "verb",
+   "s3": "explains",
+   "past": "explained",
+   "meaning_vi": "giải thích",
+   "examples": [
+    {
+     "en": "The guide explained that the temple was very old.",
+     "vi": "Hướng dẫn viên giải thích rằng ngôi đền rất cổ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v02",
+   "lemma": "mention",
+   "pos": "verb",
+   "s3": "mentions",
+   "past": "mentioned",
+   "meaning_vi": "nhắc đến",
+   "examples": [
+    {
+     "en": "She mentioned that she had a food allergy.",
+     "vi": "Bà ấy có nhắc là bị dị ứng thực phẩm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v03",
+   "lemma": "announce",
+   "pos": "verb",
+   "s3": "announces",
+   "past": "announced",
+   "meaning_vi": "thông báo",
+   "examples": [
+    {
+     "en": "The airline announced that the flight was canceled.",
+     "vi": "Hãng bay thông báo chuyến bay bị hủy."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v04",
+   "lemma": "reply",
+   "pos": "verb",
+   "s3": "replies",
+   "past": "replied",
+   "meaning_vi": "trả lời, đáp",
+   "examples": [
+    {
+     "en": "He replied that he was too tired.",
+     "vi": "Anh ấy đáp rằng anh quá mệt."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v05",
+   "lemma": "admit",
+   "pos": "verb",
+   "s3": "admits",
+   "past": "admitted",
+   "meaning_vi": "thừa nhận",
+   "examples": [
+    {
+     "en": "The driver admitted that he had made a mistake.",
+     "vi": "Tài xế thừa nhận đã nhầm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v06",
+   "lemma": "suggest",
+   "pos": "verb",
+   "s3": "suggests",
+   "past": "suggested",
+   "meaning_vi": "gợi ý, đề nghị",
+   "examples": [
+    {
+     "en": "Lan suggested taking a taxi.",
+     "vi": "Lan gợi ý đi taxi."
+    }
+   ],
+   "tip_vi": "suggest + V-ing hoặc suggest that …; không nói suggest to do.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v07",
+   "lemma": "warn",
+   "pos": "verb",
+   "s3": "warns",
+   "past": "warned",
+   "meaning_vi": "cảnh báo",
+   "examples": [
+    {
+     "en": "The guide warned us not to swim there.",
+     "vi": "Hướng dẫn viên cảnh báo chúng tôi không được bơi ở đó."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v08",
+   "lemma": "apologize",
+   "pos": "verb",
+   "s3": "apologizes",
+   "past": "apologized",
+   "meaning_vi": "xin lỗi (apologize for)",
+   "examples": [
+    {
+     "en": "The manager apologized for the delay.",
+     "vi": "Quản lý xin lỗi vì sự chậm trễ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v09",
+   "lemma": "message",
+   "pos": "noun",
+   "article": "a",
+   "plural": "messages",
+   "plural_sound": "iz",
+   "meaning_vi": "tin nhắn",
+   "examples": [
+    {
+     "en": "He left a message saying he would be late.",
+     "vi": "Anh ấy để lại tin nhắn nói sẽ đến muộn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v10",
+   "lemma": "rumor",
+   "pos": "noun",
+   "article": "a",
+   "plural": "rumors",
+   "plural_sound": "z",
+   "meaning_vi": "tin đồn",
+   "examples": [
+    {
+     "en": "There's a rumor that the hotel will close.",
+     "vi": "Có tin đồn khách sạn sẽ đóng cửa."
+    }
+   ],
+   "tip_vi": "Mỹ: rumor; Anh: rumour.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v11",
+   "lemma": "announcement",
+   "pos": "noun",
+   "article": "an",
+   "plural": "announcements",
+   "plural_sound": "s",
+   "meaning_vi": "lời thông báo",
+   "examples": [
+    {
+     "en": "Did you hear the announcement?",
+     "vi": "Bạn có nghe thông báo không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v12",
+   "lemma": "interview",
+   "pos": "noun",
+   "article": "an",
+   "plural": "interviews",
+   "plural_sound": "z",
+   "meaning_vi": "cuộc phỏng vấn",
+   "examples": [
+    {
+     "en": "In the interview, she said she loved her job.",
+     "vi": "Trong cuộc phỏng vấn, cô ấy nói rất yêu công việc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v13",
+   "lemma": "news",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tin tức",
+   "examples": [
+    {
+     "en": "The news is good today.",
+     "vi": "Hôm nay có tin tốt."
+    }
+   ],
+   "tip_vi": "news là danh từ không đếm được, dùng với is: The news is …",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v14",
+   "lemma": "opinion",
+   "pos": "noun",
+   "article": "an",
+   "plural": "opinions",
+   "plural_sound": "z",
+   "meaning_vi": "ý kiến",
+   "examples": [
+    {
+     "en": "He asked for my opinion.",
+     "vi": "Anh ấy hỏi ý kiến tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v15",
+   "lemma": "apparently",
+   "pos": "adv",
+   "meaning_vi": "nghe nói, hình như",
+   "examples": [
+    {
+     "en": "Apparently, the museum is closed today.",
+     "vi": "Nghe nói hôm nay bảo tàng đóng cửa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u05-v16",
+   "lemma": "whether",
+   "pos": "conj",
+   "meaning_vi": "liệu, có … hay không",
+   "examples": [
+    {
+     "en": "She asked whether breakfast was included.",
+     "vi": "Bà ấy hỏi bữa sáng có bao gồm không."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can report what other people said.",
+  "I can change tenses and pronouns in reported speech.",
+  "I can report questions and requests: She asked if … / He told me to …"
+ ],
+ "grammar": {
+  "id": "en-g-reported-speech",
+  "title": "Reported speech",
+  "title_vi": "Câu tường thuật",
+  "explain": [
+   "When the reporting verb is in the past (said, told, asked), we usually move the tense back: \"I am tired.\" → He said (that) he was tired. \"We will come.\" → They said they would come. \"I have finished.\" → She said she had finished.",
+   "Change pronouns and time words: today → that day, tomorrow → the next day, here → there.",
+   "say vs tell: say (something) — He said he was late. tell + person — He told me he was late.",
+   "Reported questions use statement word order and no do/does/did: \"Where do you live?\" → She asked where I lived. Yes/no questions use if or whether: \"Is it far?\" → He asked if it was far.",
+   "Requests and orders: tell/ask + person + (not) to + infinitive: \"Please wait here.\" → She asked us to wait there. \"Don't swim!\" → He told us not to swim."
+  ],
+  "explain_vi": [
+   "Khi động từ tường thuật ở quá khứ (said, told, asked), thường lùi thì: am → was, will → would, have finished → had finished.",
+   "Đổi đại từ và từ chỉ thời gian: today → that day, tomorrow → the next day, here → there.",
+   "say và tell: say + điều nói; tell + người: He told me he was late.",
+   "Câu hỏi tường thuật: trật tự như câu kể, không có do/does/did: She asked where I lived. Câu hỏi có/không dùng if/whether.",
+   "Lời nhờ, mệnh lệnh: tell/ask + người + (not) to + V: He told us not to swim."
+  ],
+  "table": {
+   "head": [
+    "direct",
+    "reported"
+   ],
+   "rows": [
+    [
+     "\"I'm tired.\"",
+     "He said he was tired."
+    ],
+    [
+     "\"I'll call you.\"",
+     "She said she would call me."
+    ],
+    [
+     "\"I've lost my key.\"",
+     "He said he had lost his key."
+    ],
+    [
+     "\"Where do you live?\"",
+     "She asked where I lived."
+    ],
+    [
+     "\"Is breakfast included?\"",
+     "He asked if breakfast was included."
+    ],
+    [
+     "\"Don't touch it.\"",
+     "She told me not to touch it."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt thuật lại rất đơn giản: \"Anh ấy nói anh ấy mệt\" — không đổi gì. Tiếng Anh thường lùi thì (is → was) và câu hỏi tường thuật phải đổi về trật tự câu kể. Lỗi hay gặp: \"She asked me where did I live\", \"He said me that…\" (say không đi với người), và quên lùi thì.",
+  "correct": [
+   "He said he was tired.",
+   "She told me she would call later.",
+   "The guest asked if breakfast was included.",
+   "The guide told us not to swim there."
+  ],
+  "wrong": [
+   {
+    "text": "She asked me where did I live.",
+    "fix": "She asked me where I lived.",
+    "why_vi": "Câu hỏi tường thuật: không có did, trật tự câu kể."
+   },
+   {
+    "text": "He said me that he was late.",
+    "fix": "He told me that he was late.",
+    "why_vi": "Có người nghe → tell me."
+   },
+   {
+    "text": "The guide told us don't swim.",
+    "fix": "The guide told us not to swim.",
+    "why_vi": "told + người + not to + V."
+   },
+   {
+    "text": "He asked is it far.",
+    "fix": "He asked if it was far.",
+    "why_vi": "Có/không → if/whether + trật tự câu kể."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Báo lại tin nhắn cho trưởng đoàn",
+  "lines": [
+   {
+    "speaker": "Leader",
+    "text": "Did the hotel call?",
+    "vi": "Khách sạn có gọi không?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Yes. The receptionist said our rooms would be ready at two.",
+    "vi": "Có. Lễ tân nói phòng sẽ sẵn sàng lúc hai giờ."
+   },
+   {
+    "speaker": "Lan",
+    "text": "She also told me that the pool was closed for repairs.",
+    "vi": "Cô ấy cũng nói hồ bơi đang đóng cửa để sửa."
+   },
+   {
+    "speaker": "Leader",
+    "text": "And what about Mr. Green?",
+    "vi": "Thế còn ông Green?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "He asked if he could have a room on a higher floor. The receptionist said she would try.",
+    "vi": "Ông ấy hỏi có thể lấy phòng tầng cao hơn không. Lễ tân nói sẽ cố gắng."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When would the rooms be ready?",
+    "options": [
+     "at two",
+     "at noon",
+     "at four"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why was the pool closed?",
+    "options": [
+     "for repairs",
+     "because of the weather",
+     "it was too late"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did Mr. Green ask for?",
+    "options": [
+     "a room on a higher floor",
+     "a bigger bed",
+     "a late checkout"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Đánh giá tour trên mạng",
+  "text": "We took a cooking class in Hoi An last week. When we arrived, the teacher asked if anyone had a food allergy. My friend mentioned that she couldn't eat peanuts, so the teacher said he would make her a special sauce. First, he took us to the market and explained how to choose fresh herbs. He warned us not to buy fish that smelled too strong. Back in the kitchen, he told us to work in pairs. At the end, he asked us what our favorite dish was. Everyone said the spring rolls were the best!",
+  "vi": "Tuần trước chúng tôi học lớp nấu ăn ở Hội An. Khi đến, thầy hỏi có ai dị ứng thực phẩm không. Bạn tôi nói cô ấy không ăn được đậu phộng, nên thầy nói sẽ làm nước chấm riêng cho cô. Đầu tiên thầy dẫn chúng tôi ra chợ và giải thích cách chọn rau thơm tươi. Thầy dặn không mua cá có mùi quá nặng. Về bếp, thầy bảo chúng tôi làm theo cặp. Cuối buổi, thầy hỏi chúng tôi thích món nào nhất. Ai cũng nói nem là ngon nhất!",
+  "questions": [
+   {
+    "q_vi": "What did the teacher ask first?",
+    "options": [
+     "if anyone had a food allergy",
+     "where they lived",
+     "how old they were"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did he warn them about?",
+    "options": [
+     "not to buy fish that smelled too strong",
+     "not to be late",
+     "not to eat peanuts"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Which dish did everyone say was the best?",
+    "options": [
+     "the spring rolls",
+     "the fish",
+     "the soup"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "He said he was tired.",
+    "vi": "Anh ấy nói anh ấy mệt."
+   },
+   {
+    "text": "She told me she would call later.",
+    "vi": "Cô ấy nói với tôi sẽ gọi sau."
+   },
+   {
+    "text": "The guest asked if breakfast was included.",
+    "vi": "Khách hỏi bữa sáng có bao gồm không."
+   },
+   {
+    "text": "The guide told us not to swim there.",
+    "vi": "Hướng dẫn viên dặn không bơi ở đó."
+   },
+   {
+    "text": "Apparently, the museum is closed today.",
+    "vi": "Nghe nói hôm nay bảo tàng đóng cửa."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "She said she was hungry.",
+    "vi": "Cô ấy nói cô ấy đói."
+   },
+   {
+    "answer": "He told me he would come.",
+    "vi": "Anh ấy nói với tôi sẽ đến."
+   },
+   {
+    "answer": "They asked where we lived.",
+    "vi": "Họ hỏi chúng tôi sống ở đâu."
+   },
+   {
+    "answer": "She asked us to wait there.",
+    "vi": "Cô ấy bảo chúng tôi đợi ở đó."
+   },
+   {
+    "answer": "The news is good today.",
+    "vi": "Hôm nay có tin tốt."
+   }
+  ],
+  "gap": [
+   {
+    "text": "\"I'm tired.\" → He said he ___ tired.",
+    "vi": "Anh ấy nói anh ấy mệt.",
+    "options": [
+     "was",
+     "is",
+     "were"
+    ],
+    "answer": "was",
+    "hint_vi": "lùi thì: am → was"
+   },
+   {
+    "text": "\"I'll help you.\" → She said she ___ help me.",
+    "vi": "Cô ấy nói sẽ giúp tôi.",
+    "options": [
+     "would",
+     "will",
+     "can"
+    ],
+    "answer": "would",
+    "hint_vi": "will → would"
+   },
+   {
+    "text": "He ___ me that he was late.",
+    "vi": "Anh ấy nói với tôi là anh ấy đến muộn.",
+    "options": [
+     "told",
+     "said",
+     "spoke"
+    ],
+    "answer": "told",
+    "hint_vi": "có người nghe → told"
+   },
+   {
+    "text": "She asked me where I ___.",
+    "vi": "Cô ấy hỏi tôi sống ở đâu.",
+    "options": [
+     "lived",
+     "did live",
+     "do live"
+    ],
+    "answer": "lived",
+    "hint_vi": "trật tự câu kể, lùi thì"
+   },
+   {
+    "text": "He asked ___ the hotel was far.",
+    "vi": "Anh ấy hỏi khách sạn có xa không.",
+    "options": [
+     "if",
+     "that",
+     "what"
+    ],
+    "answer": "if",
+    "hint_vi": "có/không → if"
+   },
+   {
+    "text": "The guide told us ___ swim there.",
+    "vi": "Hướng dẫn viên dặn không bơi ở đó.",
+    "options": [
+     "not to",
+     "don't",
+     "to not"
+    ],
+    "answer": "not to",
+    "hint_vi": "told + người + not to"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "He said he was tired.",
+    "vi": "Anh ấy nói anh ấy mệt."
+   },
+   {
+    "text": "She asked if it was far.",
+    "vi": "Cô ấy hỏi có xa không."
+   },
+   {
+    "text": "He told us to wait.",
+    "vi": "Anh ấy bảo chúng tôi đợi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Chuyển lời giữa khách và lễ tân",
+   "scene_vi": "Mày giúp bà White giao tiếp với lễ tân nói tiếng Việt.",
+   "turns": [
+    {
+     "speaker": "Mrs. White",
+     "text": "What did the receptionist say?",
+     "vi": "Lễ tân nói gì vậy?"
+    },
+    {
+     "choose": [
+      {
+       "text": "She said that the air conditioner would be fixed this afternoon.",
+       "ok": true,
+       "why_vi": "Lùi thì: will → would."
+      },
+      {
+       "text": "She said me the air conditioner is fixed.",
+       "ok": false,
+       "why_vi": "say không đi với người (said me sai)."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. White",
+     "text": "Did you ask her about the laundry?",
+     "vi": "Cô có hỏi về giặt là không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, I asked her when the laundry would be ready. She said tomorrow morning.",
+       "ok": true,
+       "why_vi": "Câu hỏi tường thuật: trật tự câu kể."
+      },
+      {
+       "text": "Yes, I asked her when will the laundry be ready.",
+       "ok": false,
+       "why_vi": "Không đảo trợ động từ trong câu hỏi tường thuật."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. White",
+     "text": "Anything else?",
+     "vi": "Còn gì nữa không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "She told us not to leave valuables in the room.",
+       "ok": true,
+       "why_vi": "told + người + not to + V."
+      },
+      {
+       "text": "She told us don't leave valuables in the room.",
+       "ok": false,
+       "why_vi": "Cần not to leave."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "She",
+     "asked",
+     "me",
+     "where",
+     "I",
+     "live."
+    ],
+    "wrong": 5,
+    "fix": "lived.",
+    "why_vi": "Lùi thì: live → lived."
+   },
+   {
+    "words": [
+     "He",
+     "said",
+     "me",
+     "that",
+     "he",
+     "was",
+     "late."
+    ],
+    "wrong": 1,
+    "fix": "told",
+    "why_vi": "Có người nghe → told me."
+   },
+   {
+    "words": [
+     "She",
+     "told",
+     "us",
+     "don't",
+     "touch",
+     "it."
+    ],
+    "wrong": 3,
+    "fix": "not to",
+    "why_vi": "told + not to + V."
+   },
+   {
+    "words": [
+     "The",
+     "news",
+     "are",
+     "good."
+    ],
+    "wrong": 2,
+    "fix": "is",
+    "why_vi": "news không đếm được → is."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "announcement",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "interview",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "opinion",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "message",
+    "answer": "a",
+    "why_vi": "/m/ là phụ âm"
+   },
+   {
+    "word": "rumor",
+    "answer": "a",
+    "why_vi": "/r/ là phụ âm"
+   },
+   {
+    "word": "honest reply",
+    "answer": "an",
+    "why_vi": "h câm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"I like pho.\" → She said she ___ pho.",
+    "options": [
+     "liked",
+     "likes",
+     "like"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"We have arrived.\" → They said they ___.",
+    "options": [
+     "had arrived",
+     "have arrived",
+     "arrive"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He asked me ___.",
+    "options": [
+     "where I worked",
+     "where did I work",
+     "where do I work"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ us to be on time.",
+    "options": [
+     "told",
+     "said",
+     "say"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Is it expensive?\" → He asked ___ it was expensive.",
+    "options": [
+     "if",
+     "that",
+     "what"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"warn\" nghĩa là gì?",
+    "options": [
+     "cảnh báo",
+     "thừa nhận",
+     "gợi ý"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"apparently\" nghĩa là gì?",
+    "options": [
+     "nghe nói, hình như",
+     "chắc chắn",
+     "đột nhiên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"lời thông báo\"",
+    "answer": [
+     "announcement",
+     "an announcement"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "\"will\" trong câu tường thuật thành:",
+    "answer": [
+     "would"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The receptionist said our rooms would be ready at two.",
+    "q_vi": "Phòng sẵn sàng lúc mấy giờ?",
+    "options": [
+     "2 giờ",
+     "12 giờ",
+     "4 giờ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "She also told me that the pool was closed for repairs.",
+    "q_vi": "Hồ bơi thế nào?",
+    "options": [
+     "đóng cửa để sửa",
+     "mở cả ngày",
+     "miễn phí"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "He warned us not to buy fish that smelled too strong.",
+    "q_vi": "What did the teacher warn them about?",
+    "options": [
+     "fish that smelled too strong",
+     "the price of vegetables"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

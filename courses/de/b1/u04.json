@@ -27,8 +27,11 @@
    ],
    "rule": "compound",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v02",
@@ -49,8 +52,11 @@
     "marketingabteilung"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v03",
@@ -68,8 +74,11 @@
    ],
    "rule": "e",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v04",
@@ -87,8 +96,11 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v05",
@@ -105,8 +117,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v06",
@@ -124,8 +139,11 @@
    ],
    "tip_vi": "n-Deklination: den Kunden, dem Kunden (học kỹ ở U12).",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v07",
@@ -142,8 +160,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v08",
@@ -160,8 +181,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v09",
@@ -179,8 +203,11 @@
    ],
    "rule": "e",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v10",
@@ -200,8 +227,11 @@
     "hergestellt"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v11",
@@ -220,8 +250,11 @@
     "geliefert"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v12",
@@ -240,8 +273,11 @@
     "geprüft"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v13",
@@ -257,8 +293,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v14",
@@ -274,8 +313,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v15",
@@ -291,8 +333,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u04-v16",
@@ -306,8 +351,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

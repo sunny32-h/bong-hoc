@@ -1,0 +1,880 @@
+{
+ "id": "en-b1-u04",
+ "course": "en",
+ "level": "B1",
+ "order": 4,
+ "title": "Made in…",
+ "title_vi": "Được làm ở…",
+ "can_do_vi": [
+  "Tôi có thể giải thích một thứ được làm thế nào, từ đâu ra.",
+  "Tôi dùng được câu bị động hiện tại và quá khứ: is made, was built.",
+  "Tôi giới thiệu được thông tin về địa danh nổi tiếng cho khách."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u04-v01",
+   "lemma": "grow",
+   "pos": "verb",
+   "s3": "grows",
+   "past": "grew",
+   "irregular": true,
+   "meaning_vi": "trồng; lớn lên",
+   "examples": [
+    {
+     "en": "A lot of coffee is grown in the Central Highlands.",
+     "vi": "Rất nhiều cà phê được trồng ở Tây Nguyên."
+    }
+   ],
+   "tip_vi": "grow – grew – grown.",
+   "forms": [
+    "grown"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v02",
+   "lemma": "produce",
+   "pos": "verb",
+   "s3": "produces",
+   "past": "produced",
+   "meaning_vi": "sản xuất",
+   "examples": [
+    {
+     "en": "Silk is produced in this village.",
+     "vi": "Lụa được sản xuất ở làng này."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v03",
+   "lemma": "export",
+   "pos": "verb",
+   "s3": "exports",
+   "past": "exported",
+   "meaning_vi": "xuất khẩu",
+   "examples": [
+    {
+     "en": "Vietnamese coffee is exported all over the world.",
+     "vi": "Cà phê Việt Nam được xuất khẩu khắp thế giới."
+    }
+   ],
+   "tip_vi": "Động từ nhấn âm 2: ex-PORT; danh từ nhấn âm 1: EX-port.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v04",
+   "lemma": "invent",
+   "pos": "verb",
+   "s3": "invents",
+   "past": "invented",
+   "meaning_vi": "phát minh",
+   "examples": [
+    {
+     "en": "The telephone was invented in the nineteenth century.",
+     "vi": "Điện thoại được phát minh vào thế kỷ mười chín."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v05",
+   "lemma": "design",
+   "pos": "verb",
+   "s3": "designs",
+   "past": "designed",
+   "meaning_vi": "thiết kế",
+   "examples": [
+    {
+     "en": "The bridge was designed by a French company.",
+     "vi": "Cây cầu được một công ty Pháp thiết kế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v06",
+   "lemma": "discover",
+   "pos": "verb",
+   "s3": "discovers",
+   "past": "discovered",
+   "meaning_vi": "phát hiện",
+   "examples": [
+    {
+     "en": "The cave was discovered by a local man.",
+     "vi": "Hang động được một người dân địa phương phát hiện."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v07",
+   "lemma": "translate",
+   "pos": "verb",
+   "s3": "translates",
+   "past": "translated",
+   "meaning_vi": "dịch",
+   "examples": [
+    {
+     "en": "The menu has been translated into English.",
+     "vi": "Thực đơn đã được dịch sang tiếng Anh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v08",
+   "lemma": "destroy",
+   "pos": "verb",
+   "s3": "destroys",
+   "past": "destroyed",
+   "meaning_vi": "phá hủy",
+   "examples": [
+    {
+     "en": "The pagoda was destroyed in 1954 and later rebuilt.",
+     "vi": "Ngôi chùa bị phá năm 1954 và sau đó được dựng lại."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v09",
+   "lemma": "factory",
+   "pos": "noun",
+   "article": "a",
+   "plural": "factories",
+   "plural_sound": "z",
+   "meaning_vi": "nhà máy",
+   "examples": [
+    {
+     "en": "These shoes are made in a factory near Hanoi.",
+     "vi": "Những đôi giày này được làm ở một nhà máy gần Hà Nội."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v10",
+   "lemma": "silk",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "lụa",
+   "examples": [
+    {
+     "en": "This scarf is made of silk.",
+     "vi": "Chiếc khăn này làm bằng lụa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v11",
+   "lemma": "material",
+   "pos": "noun",
+   "article": "a",
+   "plural": "materials",
+   "plural_sound": "z",
+   "meaning_vi": "chất liệu, vật liệu",
+   "examples": [
+    {
+     "en": "Bamboo is a cheap and strong material.",
+     "vi": "Tre là vật liệu rẻ và chắc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v12",
+   "lemma": "product",
+   "pos": "noun",
+   "article": "a",
+   "plural": "products",
+   "plural_sound": "s",
+   "meaning_vi": "sản phẩm",
+   "examples": [
+    {
+     "en": "All our products are made by hand.",
+     "vi": "Tất cả sản phẩm của chúng tôi đều làm bằng tay."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v13",
+   "lemma": "engineer",
+   "pos": "noun",
+   "article": "an",
+   "plural": "engineers",
+   "plural_sound": "z",
+   "meaning_vi": "kỹ sư",
+   "examples": [
+    {
+     "en": "The bridge was built by French engineers.",
+     "vi": "Cây cầu do các kỹ sư Pháp xây."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v14",
+   "lemma": "architect",
+   "pos": "noun",
+   "article": "an",
+   "plural": "architects",
+   "plural_sound": "s",
+   "meaning_vi": "kiến trúc sư",
+   "examples": [
+    {
+     "en": "Who was the architect of the Opera House?",
+     "vi": "Ai là kiến trúc sư của Nhà hát Lớn?"
+    }
+   ],
+   "tip_vi": "ch đọc /k/: /ˈɑrkɪtɛkt/.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v15",
+   "lemma": "handmade",
+   "pos": "adj",
+   "meaning_vi": "làm thủ công",
+   "examples": [
+    {
+     "en": "These lanterns are handmade in Hoi An.",
+     "vi": "Những chiếc đèn lồng này được làm thủ công ở Hội An."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u04-v16",
+   "lemma": "traditional",
+   "pos": "adj",
+   "meaning_vi": "truyền thống",
+   "examples": [
+    {
+     "en": "The conical hat is a traditional Vietnamese hat.",
+     "vi": "Nón lá là chiếc nón truyền thống của Việt Nam."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can explain how things are made and where they come from.",
+  "I can use the passive in the present and past: is made, was built.",
+  "I can present facts about famous places to tourists."
+ ],
+ "grammar": {
+  "id": "en-g-passive",
+  "title": "The passive (present and past)",
+  "title_vi": "Câu bị động (hiện tại và quá khứ)",
+  "explain": [
+   "Form: be + past participle. Present: is/are made. Past: was/were built.",
+   "Use the passive when the action or the object is more important than the person who does it, or when we don't know who did it: Coffee is grown in Dak Lak. The temple was built in 1070.",
+   "Use by + person to say who did it, but only when it is important: The bridge was designed by a French company.",
+   "Questions: Where is silk produced? When was the temple built?",
+   "Present perfect passive: has/have been + past participle: The menu has been translated into English."
+  ],
+  "explain_vi": [
+   "Cấu tạo: be + V3 (quá khứ phân từ). Hiện tại: is/are made. Quá khứ: was/were built.",
+   "Dùng khi việc/vật quan trọng hơn người làm, hoặc không biết ai làm: Coffee is grown in Dak Lak. The temple was built in 1070.",
+   "Nêu người làm bằng by …, chỉ khi thông tin đó quan trọng.",
+   "Câu hỏi: Where is silk produced? When was the temple built?",
+   "Hiện tại hoàn thành bị động: has/have been + V3."
+  ],
+  "table": {
+   "head": [
+    "",
+    "active",
+    "passive"
+   ],
+   "rows": [
+    [
+     "present",
+     "They grow coffee here.",
+     "Coffee is grown here."
+    ],
+    [
+     "past",
+     "They built the temple in 1070.",
+     "The temple was built in 1070."
+    ],
+    [
+     "plural",
+     "They make the lanterns by hand.",
+     "The lanterns are made by hand."
+    ],
+    [
+     "present perfect",
+     "They have translated the menu.",
+     "The menu has been translated."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"được\"/\"bị\" và động từ không đổi: \"Ngôi đền được xây năm 1070\". Tiếng Anh cần be + V3 và be phải chia đúng thì, đúng số (was/were, is/are). Lỗi hay gặp: thiếu be (\"The temple built in 1070\"), dùng V2 thay V3 (\"was grew\"), và quên chia số nhiều (\"The lanterns is made\").",
+  "correct": [
+   "The Temple of Literature was built in 1070.",
+   "Coffee is grown in the Central Highlands.",
+   "These lanterns are made by hand.",
+   "The menu has been translated into English."
+  ],
+  "wrong": [
+   {
+    "text": "The temple built in 1070.",
+    "fix": "The temple was built in 1070.",
+    "why_vi": "Bị động cần be: was built."
+   },
+   {
+    "text": "Coffee is grew here.",
+    "fix": "Coffee is grown here.",
+    "why_vi": "V3 của grow là grown."
+   },
+   {
+    "text": "The lanterns is made by hand.",
+    "fix": "The lanterns are made by hand.",
+    "why_vi": "Số nhiều → are."
+   },
+   {
+    "text": "The bridge was designed from a French company.",
+    "fix": "The bridge was designed by a French company.",
+    "why_vi": "Người làm → by."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thăm làng nghề làm nón",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Welcome to the village! Conical hats have been made here for many generations.",
+    "vi": "Chào mừng đến làng! Nón lá đã được làm ở đây qua nhiều thế hệ."
+   },
+   {
+    "speaker": "Guest",
+    "text": "What are they made of?",
+    "vi": "Nón làm bằng gì?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "The frame is made of bamboo, and it is covered with dried palm leaves.",
+    "vi": "Khung làm bằng tre và được phủ bằng lá cọ phơi khô."
+   },
+   {
+    "speaker": "Guest",
+    "text": "How long does it take to make one?",
+    "vi": "Làm một chiếc mất bao lâu?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "About a day. Everything is done by hand. Some hats are exported to Japan and Europe.",
+    "vi": "Khoảng một ngày. Mọi thứ đều làm bằng tay. Một số nón được xuất khẩu sang Nhật và châu Âu."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is the frame made of?",
+    "options": [
+     "bamboo",
+     "plastic",
+     "metal"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How long does it take to make one hat?",
+    "options": [
+     "about a day",
+     "about an hour",
+     "a week"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where are some hats exported to?",
+    "options": [
+     "Japan and Europe",
+     "China and Korea",
+     "the USA"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Văn Miếu và cầu Long Biên",
+  "text": "Hanoi has many historic places. The Temple of Literature was built in 1070 and was dedicated to Confucius. In 1076, the country's first university, the Imperial Academy, was founded there. Today, the temple is visited by thousands of students before their exams. Another famous place is Long Bien Bridge. It was built between 1899 and 1902. Many people believe it was designed by Gustave Eiffel, but in fact it was designed by the French company Daydé & Pillé. The bridge is still used by trains, motorbikes and bicycles.",
+  "vi": "Hà Nội có nhiều di tích. Văn Miếu được xây năm 1070 để thờ Khổng Tử. Năm 1076, trường đại học đầu tiên của đất nước, Quốc Tử Giám, được thành lập ở đây. Ngày nay hàng nghìn học sinh đến thăm Văn Miếu trước kỳ thi. Một địa danh nổi tiếng khác là cầu Long Biên, được xây từ 1899 đến 1902. Nhiều người tin rằng cầu do Gustave Eiffel thiết kế, nhưng thực ra cầu do hãng Pháp Daydé & Pillé thiết kế. Cầu vẫn được tàu hỏa, xe máy và xe đạp sử dụng.",
+  "questions": [
+   {
+    "q_vi": "When was the Imperial Academy founded?",
+    "options": [
+     "1076",
+     "1070",
+     "1902"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who designed Long Bien Bridge?",
+    "options": [
+     "Daydé & Pillé",
+     "Gustave Eiffel",
+     "a Vietnamese king"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who uses the bridge today?",
+    "options": [
+     "trains, motorbikes and bicycles",
+     "only cars",
+     "nobody"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "The Temple of Literature was built in 1070.",
+    "vi": "Văn Miếu được xây năm 1070."
+   },
+   {
+    "text": "These lanterns are made by hand.",
+    "vi": "Những chiếc đèn lồng này được làm bằng tay."
+   },
+   {
+    "text": "Coffee is grown in the Central Highlands.",
+    "vi": "Cà phê được trồng ở Tây Nguyên."
+   },
+   {
+    "text": "The bridge was designed by a French company.",
+    "vi": "Cây cầu được một công ty Pháp thiết kế."
+   },
+   {
+    "text": "When was the temple built?",
+    "vi": "Ngôi đền được xây khi nào?"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The temple was built in 1070.",
+    "vi": "Ngôi đền được xây năm 1070."
+   },
+   {
+    "answer": "Silk is produced in this village.",
+    "vi": "Lụa được sản xuất ở làng này."
+   },
+   {
+    "answer": "The lanterns are made by hand.",
+    "vi": "Đèn lồng được làm bằng tay."
+   },
+   {
+    "answer": "The menu has been translated.",
+    "vi": "Thực đơn đã được dịch."
+   },
+   {
+    "answer": "The cave was discovered by a farmer.",
+    "vi": "Hang động được một nông dân phát hiện."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Coffee ___ grown in the Central Highlands.",
+    "vi": "Cà phê được trồng ở Tây Nguyên.",
+    "options": [
+     "is",
+     "are",
+     "was"
+    ],
+    "answer": "is",
+    "hint_vi": "coffee (không đếm được) → is"
+   },
+   {
+    "text": "The bridge was ___ between 1899 and 1902.",
+    "vi": "Cây cầu được xây từ 1899 đến 1902.",
+    "options": [
+     "built",
+     "build",
+     "builded"
+    ],
+    "answer": "built",
+    "hint_vi": "V3: built"
+   },
+   {
+    "text": "These hats ___ made by hand.",
+    "vi": "Những chiếc nón này được làm bằng tay.",
+    "options": [
+     "are",
+     "is",
+     "was"
+    ],
+    "answer": "are",
+    "hint_vi": "số nhiều → are"
+   },
+   {
+    "text": "When ___ the temple built?",
+    "vi": "Ngôi đền được xây khi nào?",
+    "options": [
+     "was",
+     "did",
+     "is"
+    ],
+    "answer": "was",
+    "hint_vi": "bị động quá khứ → was"
+   },
+   {
+    "text": "The bridge was designed ___ a French company.",
+    "vi": "Cây cầu do một công ty Pháp thiết kế.",
+    "options": [
+     "by",
+     "from",
+     "with"
+    ],
+    "answer": "by",
+    "hint_vi": "người làm → by"
+   },
+   {
+    "text": "This scarf is made ___ silk.",
+    "vi": "Khăn này làm bằng lụa.",
+    "options": [
+     "of",
+     "by",
+     "with"
+    ],
+    "answer": "of",
+    "hint_vi": "chất liệu → made of"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "The temple was built in 1070.",
+    "vi": "Ngôi đền được xây năm 1070."
+   },
+   {
+    "text": "It's made of silk.",
+    "vi": "Nó làm bằng lụa."
+   },
+   {
+    "text": "Everything is done by hand.",
+    "vi": "Mọi thứ đều làm bằng tay."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về lụa",
+   "scene_vi": "Bà Moore xem khăn lụa ở một cửa hàng.",
+   "turns": [
+    {
+     "speaker": "Mrs. Moore",
+     "text": "Is this scarf really made of silk?",
+     "vi": "Khăn này có thật làm bằng lụa không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, it is. It was made in a silk village near Hanoi.",
+       "ok": true,
+       "why_vi": "Bị động quá khứ: was made."
+      },
+      {
+       "text": "Yes. It made in a silk village.",
+       "ok": false,
+       "why_vi": "Thiếu be: It was made."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Moore",
+     "text": "Is everything done by machine?",
+     "vi": "Mọi thứ đều làm bằng máy à?"
+    },
+    {
+     "choose": [
+      {
+       "text": "No, most of the work is still done by hand.",
+       "ok": true,
+       "why_vi": "is done: bị động hiện tại."
+      },
+      {
+       "text": "No, most of the work is still do by hand.",
+       "ok": false,
+       "why_vi": "V3 của do: done."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Moore",
+     "text": "Lovely. Can it be washed?",
+     "vi": "Đẹp quá. Có giặt được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It should be washed by hand in cold water.",
+       "ok": true,
+       "why_vi": "Bị động với modal: should be washed."
+      },
+      {
+       "text": "It should wash by hand.",
+       "ok": false,
+       "why_vi": "Cần bị động: should be washed."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "The",
+     "temple",
+     "built",
+     "in",
+     "1070."
+    ],
+    "wrong": 2,
+    "fix": "was built",
+    "why_vi": "Bị động cần was."
+   },
+   {
+    "words": [
+     "Coffee",
+     "is",
+     "grew",
+     "here."
+    ],
+    "wrong": 2,
+    "fix": "grown",
+    "why_vi": "V3: grown."
+   },
+   {
+    "words": [
+     "The",
+     "lanterns",
+     "is",
+     "made",
+     "by",
+     "hand."
+    ],
+    "wrong": 2,
+    "fix": "are",
+    "why_vi": "Số nhiều → are."
+   },
+   {
+    "words": [
+     "It",
+     "was",
+     "designed",
+     "from",
+     "a",
+     "French",
+     "company."
+    ],
+    "wrong": 3,
+    "fix": "by",
+    "why_vi": "Người làm → by."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "engineer",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "architect",
+    "answer": "an",
+    "why_vi": "/ɑ/ là nguyên âm"
+   },
+   {
+    "word": "factory",
+    "answer": "a",
+    "why_vi": "/f/ là phụ âm"
+   },
+   {
+    "word": "handmade lantern",
+    "answer": "a",
+    "why_vi": "h đọc rõ"
+   },
+   {
+    "word": "old bridge",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "traditional hat",
+    "answer": "a",
+    "why_vi": "/t/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Rice ___ in the Mekong Delta.",
+    "options": [
+     "is grown",
+     "grows by",
+     "is grow"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Long Bien Bridge ___ between 1899 and 1902.",
+    "options": [
+     "was built",
+     "built",
+     "is building"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "These shoes ___ in Vietnam.",
+    "options": [
+     "were made",
+     "was made",
+     "made"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Who ___ the telephone invented by?",
+    "options": [
+     "was",
+     "did",
+     "is"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The menu ___ translated into English.",
+    "options": [
+     "has been",
+     "has",
+     "is been"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"export\" nghĩa là gì?",
+    "options": [
+     "xuất khẩu",
+     "nhập khẩu",
+     "sản xuất"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"handmade\" nghĩa là gì?",
+    "options": [
+     "làm thủ công",
+     "làm bằng máy",
+     "làm ở nhà máy"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"lụa\"",
+    "answer": [
+     "silk"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "V3 của \"grow\"",
+    "answer": [
+     "grown"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The frame is made of bamboo.",
+    "q_vi": "Khung nón làm bằng gì?",
+    "options": [
+     "tre",
+     "nhựa",
+     "gỗ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Some hats are exported to Japan and Europe.",
+    "q_vi": "Nón được xuất khẩu đi đâu?",
+    "options": [
+     "Nhật và châu Âu",
+     "Mỹ",
+     "Trung Quốc"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "The Temple of Literature was built in 1070.",
+    "q_vi": "When was the Temple of Literature built?",
+    "options": [
+     "1070",
+     "1076"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

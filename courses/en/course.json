@@ -273,21 +273,24 @@
      "order": 4,
      "title": "Made in…",
      "title_vi": "Được làm ở…",
-     "grammar_vi": "Bị động"
+     "grammar_vi": "Bị động",
+     "file": "b1/u04.json"
     },
     {
      "id": "en-b1-u05",
      "order": 5,
      "title": "He said…",
      "title_vi": "Anh ấy nói…",
-     "grammar_vi": "Câu tường thuật"
+     "grammar_vi": "Câu tường thuật",
+     "file": "b1/u05.json"
     },
     {
      "id": "en-b1-u06",
      "order": 6,
      "title": "People & places",
      "title_vi": "Người và nơi chốn",
-     "grammar_vi": "Mệnh đề quan hệ"
+     "grammar_vi": "Mệnh đề quan hệ",
+     "file": "b1/u06.json"
     },
     {
      "id": "en-b1-u07",

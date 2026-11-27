@@ -1,0 +1,889 @@
+{
+ "id": "en-b1-u06",
+ "course": "en",
+ "level": "B1",
+ "order": 6,
+ "title": "People & places",
+ "title_vi": "Người và nơi chốn",
+ "can_do_vi": [
+  "Tôi có thể tả người và nơi chốn chi tiết hơn.",
+  "Tôi dùng mệnh đề quan hệ với who, which, that, whose, where.",
+  "Tôi phân biệt mệnh đề quan hệ xác định và không xác định."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u06-v01",
+   "lemma": "who",
+   "pos": "pron",
+   "meaning_vi": "người mà (thay cho người)",
+   "examples": [
+    {
+     "en": "The woman who runs this café is my aunt.",
+     "vi": "Người phụ nữ điều hành quán cà phê này là dì tôi."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v02",
+   "lemma": "which",
+   "pos": "pron",
+   "meaning_vi": "cái mà (thay cho vật)",
+   "examples": [
+    {
+     "en": "The bus which goes to the airport leaves every hour.",
+     "vi": "Chuyến xe buýt ra sân bay chạy mỗi giờ một chuyến."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v03",
+   "lemma": "whose",
+   "pos": "pron",
+   "meaning_vi": "của người mà",
+   "examples": [
+    {
+     "en": "That's the man whose bag was stolen.",
+     "vi": "Đó là người đàn ông bị trộm túi."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v04",
+   "lemma": "neighborhood",
+   "pos": "noun",
+   "article": "a",
+   "plural": "neighborhoods",
+   "plural_sound": "z",
+   "meaning_vi": "khu phố",
+   "examples": [
+    {
+     "en": "This is the neighborhood where I grew up.",
+     "vi": "Đây là khu phố nơi tôi lớn lên."
+    }
+   ],
+   "tip_vi": "Mỹ: neighborhood; Anh: neighbourhood.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v05",
+   "lemma": "landmark",
+   "pos": "noun",
+   "article": "a",
+   "plural": "landmarks",
+   "plural_sound": "s",
+   "meaning_vi": "công trình biểu tượng",
+   "examples": [
+    {
+     "en": "The bridge is a famous landmark.",
+     "vi": "Cây cầu là một công trình biểu tượng nổi tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v06",
+   "lemma": "resident",
+   "pos": "noun",
+   "article": "a",
+   "plural": "residents",
+   "plural_sound": "s",
+   "meaning_vi": "cư dân",
+   "examples": [
+    {
+     "en": "Residents who live near the lake exercise there every morning.",
+     "vi": "Cư dân sống gần hồ tập thể dục ở đó mỗi sáng."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v07",
+   "lemma": "owner",
+   "pos": "noun",
+   "article": "an",
+   "plural": "owners",
+   "plural_sound": "z",
+   "meaning_vi": "chủ",
+   "examples": [
+    {
+     "en": "The owner of the shop speaks good English.",
+     "vi": "Chủ cửa hàng nói tiếng Anh tốt."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v08",
+   "lemma": "local",
+   "pos": "noun",
+   "article": "a",
+   "plural": "locals",
+   "plural_sound": "z",
+   "meaning_vi": "người địa phương",
+   "examples": [
+    {
+     "en": "Ask a local where to eat.",
+     "vi": "Hãy hỏi người địa phương nên ăn ở đâu."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v09",
+   "lemma": "vendor",
+   "pos": "noun",
+   "article": "a",
+   "plural": "vendors",
+   "plural_sound": "z",
+   "meaning_vi": "người bán hàng rong",
+   "collocations": [
+    "street vendor"
+   ],
+   "examples": [
+    {
+     "en": "The vendor who sells banh mi is very friendly.",
+     "vi": "Người bán bánh mì rất thân thiện."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v10",
+   "lemma": "monument",
+   "pos": "noun",
+   "article": "a",
+   "plural": "monuments",
+   "plural_sound": "s",
+   "meaning_vi": "tượng đài",
+   "examples": [
+    {
+     "en": "We visited a monument which was built after the war.",
+     "vi": "Chúng tôi thăm một tượng đài được xây sau chiến tranh."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v11",
+   "lemma": "square",
+   "pos": "noun",
+   "article": "a",
+   "plural": "squares",
+   "plural_sound": "z",
+   "meaning_vi": "quảng trường",
+   "examples": [
+    {
+     "en": "Ba Dinh Square is where many ceremonies take place.",
+     "vi": "Quảng trường Ba Đình là nơi diễn ra nhiều buổi lễ."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v12",
+   "lemma": "describe",
+   "pos": "verb",
+   "s3": "describes",
+   "past": "described",
+   "meaning_vi": "miêu tả",
+   "examples": [
+    {
+     "en": "Can you describe the man who took your bag?",
+     "vi": "Bạn tả được người đã lấy túi của bạn không?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v13",
+   "lemma": "recognize",
+   "pos": "verb",
+   "s3": "recognizes",
+   "past": "recognized",
+   "meaning_vi": "nhận ra",
+   "examples": [
+    {
+     "en": "I didn't recognize the woman who said hello.",
+     "vi": "Tôi không nhận ra người phụ nữ đã chào tôi."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v14",
+   "lemma": "belong",
+   "pos": "verb",
+   "s3": "belongs",
+   "past": "belonged",
+   "meaning_vi": "thuộc về (belong to)",
+   "examples": [
+    {
+     "en": "This bag belongs to the guest who sat here.",
+     "vi": "Cái túi này của vị khách đã ngồi đây."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v15",
+   "lemma": "historic",
+   "pos": "adj",
+   "meaning_vi": "có ý nghĩa lịch sử",
+   "examples": [
+    {
+     "en": "Hoi An is a historic town which is very popular with tourists.",
+     "vi": "Hội An là một đô thị cổ rất được khách du lịch yêu thích."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u06-v16",
+   "lemma": "nearby",
+   "pos": "adj",
+   "meaning_vi": "gần đó",
+   "examples": [
+    {
+     "en": "We had lunch at a nearby restaurant.",
+     "vi": "Chúng tôi ăn trưa ở một nhà hàng gần đó."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "I can describe people and places in more detail.",
+  "I can use relative clauses with who, which, that, whose and where.",
+  "I can tell the difference between defining and non-defining relative clauses."
+ ],
+ "grammar": {
+  "id": "en-g-relative-clauses",
+  "title": "Relative clauses",
+  "title_vi": "Mệnh đề quan hệ",
+  "explain": [
+   "who for people, which for things, that for people or things (in defining clauses), whose for possession, where for places.",
+   "Defining relative clauses give essential information. No commas: The guide who speaks German is on holiday.",
+   "Non-defining relative clauses give extra information. Use commas, and do NOT use that: Hoi An, which is a historic town, is very popular.",
+   "You can leave out who/which/that when it is the object of the clause: The hotel (that) we booked is near the beach.",
+   "Don't repeat the pronoun: The man who he lives next door … → The man who lives next door …"
+  ],
+  "explain_vi": [
+   "who cho người, which cho vật, that cho người hoặc vật (trong mệnh đề xác định), whose chỉ sở hữu, where cho nơi chốn.",
+   "Mệnh đề xác định: thông tin cần thiết để biết là ai/cái gì; không có dấu phẩy.",
+   "Mệnh đề không xác định: thông tin thêm; có dấu phẩy và KHÔNG dùng that: Hoi An, which is a historic town, …",
+   "Có thể bỏ who/which/that khi nó làm tân ngữ: The hotel (that) we booked …",
+   "Không lặp đại từ: The man who he lives … → The man who lives …"
+  ],
+  "table": {
+   "head": [
+    "pronoun",
+    "for",
+    "example"
+   ],
+   "rows": [
+    [
+     "who",
+     "people",
+     "the guide who speaks German"
+    ],
+    [
+     "which",
+     "things",
+     "the bus which goes to Hue"
+    ],
+    [
+     "that",
+     "people/things (defining)",
+     "the hotel that we booked"
+    ],
+    [
+     "whose",
+     "possession",
+     "the man whose bag was stolen"
+    ],
+    [
+     "where",
+     "places",
+     "the village where I grew up"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"mà\", \"nơi\", \"của\" và thường không cần đại từ: \"người đàn ông bị mất túi\". Tiếng Anh phải chọn đúng who/which/whose/where. Lỗi hay gặp: dùng which cho người, lặp đại từ (\"the man who he…\"), và dùng that sau dấu phẩy.",
+  "correct": [
+   "The guide who speaks German is on holiday.",
+   "The hotel that we booked is near the beach.",
+   "That's the man whose bag was stolen.",
+   "Hoi An, which is a historic town, is very popular."
+  ],
+  "wrong": [
+   {
+    "text": "The woman which runs the café is my aunt.",
+    "fix": "The woman who runs the café is my aunt.",
+    "why_vi": "Người → who."
+   },
+   {
+    "text": "The man who he lives next door is a doctor.",
+    "fix": "The man who lives next door is a doctor.",
+    "why_vi": "Không lặp he."
+   },
+   {
+    "text": "Hoi An, that is very old, is beautiful.",
+    "fix": "Hoi An, which is very old, is beautiful.",
+    "why_vi": "Sau dấu phẩy không dùng that."
+   },
+   {
+    "text": "This is the village which I grew up.",
+    "fix": "This is the village where I grew up.",
+    "why_vi": "Nơi chốn → where."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Tìm đồ thất lạc",
+  "lines": [
+   {
+    "speaker": "Guest",
+    "text": "Excuse me, I left my bag on the bus which brought us here.",
+    "vi": "Xin lỗi, tôi để quên túi trên chiếc xe đã chở chúng tôi đến đây."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Don't worry. Can you describe it?",
+    "vi": "Đừng lo. Ông tả được nó không?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "It's a small black bag which has my camera inside.",
+    "vi": "Đó là một cái túi nhỏ màu đen, bên trong có máy ảnh."
+   },
+   {
+    "speaker": "Guide",
+    "text": "I'll call Mr. Hai. He's the driver who drove us this morning.",
+    "vi": "Tôi sẽ gọi anh Hải. Anh ấy là tài xế đã chở chúng ta sáng nay."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Good news! He found a bag that belongs to one of the guests. He's bringing it now.",
+    "vi": "Tin vui! Anh ấy tìm thấy một chiếc túi của một vị khách. Anh ấy đang mang đến."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Where did the guest leave his bag?",
+    "options": [
+     "on the bus",
+     "in the hotel",
+     "at the restaurant"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is inside the bag?",
+    "options": [
+     "his camera",
+     "his passport",
+     "money"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who is Mr. Hai?",
+    "options": [
+     "the driver who drove them this morning",
+     "the hotel manager",
+     "another guest"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Giới thiệu khu phố",
+  "text": "Hang Bac is a street in Hanoi's Old Quarter which is famous for silver. Its name means \"Silver Street\". Many of the people who live here are descendants of silversmiths whose families came from villages outside Hanoi centuries ago. Today, you can still find small shops where craftsmen make jewelry by hand. The owners, who are usually very friendly, often let visitors watch them work. If you want a souvenir that is really local, this is the place to go.",
+  "vi": "Hàng Bạc là một con phố ở phố cổ Hà Nội nổi tiếng về bạc. Tên phố nghĩa là \"phố Bạc\". Nhiều người sống ở đây là con cháu của những người thợ bạc có gia đình đến từ các làng ngoài Hà Nội từ nhiều thế kỷ trước. Ngày nay vẫn còn những cửa hàng nhỏ nơi thợ thủ công làm trang sức bằng tay. Các chủ cửa hàng, thường rất thân thiện, hay cho khách xem họ làm. Nếu muốn một món quà lưu niệm thật sự địa phương, đây là nơi nên đến.",
+  "questions": [
+   {
+    "q_vi": "What is Hang Bac famous for?",
+    "options": [
+     "silver",
+     "silk",
+     "coffee"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Where did the silversmiths' families come from?",
+    "options": [
+     "villages outside Hanoi",
+     "France",
+     "Ho Chi Minh City"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do the owners often let visitors do?",
+    "options": [
+     "watch them work",
+     "make jewelry",
+     "take things for free"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "The guide who speaks German is on holiday.",
+    "vi": "Hướng dẫn viên nói tiếng Đức đang nghỉ phép."
+   },
+   {
+    "text": "This is the village where I grew up.",
+    "vi": "Đây là ngôi làng nơi tôi lớn lên."
+   },
+   {
+    "text": "That's the man whose bag was stolen.",
+    "vi": "Đó là người đàn ông bị trộm túi."
+   },
+   {
+    "text": "The hotel we booked is near the beach.",
+    "vi": "Khách sạn chúng ta đặt ở gần biển."
+   },
+   {
+    "text": "Hoi An, which is a historic town, is very popular.",
+    "vi": "Hội An, một đô thị cổ, rất được yêu thích."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The woman who runs this café is my aunt.",
+    "vi": "Người phụ nữ điều hành quán này là dì tôi."
+   },
+   {
+    "answer": "This is the street where I live.",
+    "vi": "Đây là con phố tôi sống."
+   },
+   {
+    "answer": "The bus which goes to Hue leaves at nine.",
+    "vi": "Xe đi Huế chạy lúc chín giờ."
+   },
+   {
+    "answer": "He's the man whose car broke down.",
+    "vi": "Anh ấy là người bị hỏng xe."
+   },
+   {
+    "answer": "The hotel we booked is very nice.",
+    "vi": "Khách sạn chúng ta đặt rất đẹp."
+   }
+  ],
+  "gap": [
+   {
+    "text": "The man ___ sells banh mi is very kind.",
+    "vi": "Người bán bánh mì rất tốt bụng.",
+    "options": [
+     "who",
+     "which",
+     "where"
+    ],
+    "answer": "who",
+    "hint_vi": "người → who"
+   },
+   {
+    "text": "The museum ___ we visited was closed.",
+    "vi": "Bảo tàng chúng ta thăm đã đóng cửa.",
+    "options": [
+     "which",
+     "who",
+     "whose"
+    ],
+    "answer": "which",
+    "hint_vi": "vật → which/that"
+   },
+   {
+    "text": "This is the café ___ we met.",
+    "vi": "Đây là quán cà phê nơi chúng ta gặp nhau.",
+    "options": [
+     "where",
+     "which",
+     "who"
+    ],
+    "answer": "where",
+    "hint_vi": "nơi chốn → where"
+   },
+   {
+    "text": "She's the guest ___ passport was lost.",
+    "vi": "Bà ấy là vị khách bị mất hộ chiếu.",
+    "options": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": "whose",
+    "hint_vi": "sở hữu → whose"
+   },
+   {
+    "text": "Hanoi, ___ is the capital, has many lakes.",
+    "vi": "Hà Nội, thủ đô, có nhiều hồ.",
+    "options": [
+     "which",
+     "that",
+     "where"
+    ],
+    "answer": "which",
+    "hint_vi": "sau dấu phẩy → which (không dùng that)"
+   },
+   {
+    "text": "This bag ___ to the guest in room 205.",
+    "vi": "Túi này của vị khách phòng 205.",
+    "options": [
+     "belongs",
+     "belong",
+     "belonging"
+    ],
+    "answer": "belongs",
+    "hint_vi": "belong to; this bag → belongs"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "The man who lives here is a doctor.",
+    "vi": "Người đàn ông sống ở đây là bác sĩ."
+   },
+   {
+    "text": "This is the place where I work.",
+    "vi": "Đây là nơi tôi làm việc."
+   },
+   {
+    "text": "Ask a local.",
+    "vi": "Hỏi người địa phương."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giới thiệu người trong đoàn",
+   "scene_vi": "Ông Hall hỏi về những người ông gặp trong tour.",
+   "turns": [
+    {
+     "speaker": "Mr. Hall",
+     "text": "Who's the woman with the red hat?",
+     "vi": "Người phụ nữ đội mũ đỏ là ai?"
+    },
+    {
+     "choose": [
+      {
+       "text": "She's the cook who prepared our lunch yesterday.",
+       "ok": true,
+       "why_vi": "Người → who."
+      },
+      {
+       "text": "She's the cook which prepared our lunch.",
+       "ok": false,
+       "why_vi": "Người → who, không phải which."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hall",
+     "text": "And where are we going after lunch?",
+     "vi": "Ăn trưa xong mình đi đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "To Hang Bac, the street where people make silver jewelry.",
+       "ok": true,
+       "why_vi": "Nơi chốn → where."
+      },
+      {
+       "text": "To Hang Bac, the street which people make jewelry.",
+       "ok": false,
+       "why_vi": "Nơi chốn → where (hoặc in which)."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Hall",
+     "text": "Is it far from here?",
+     "vi": "Có xa không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "No, it's near the hotel that we stayed at last night.",
+       "ok": true,
+       "why_vi": "Mệnh đề xác định với that."
+      },
+      {
+       "text": "No, it's near the hotel that we stayed at it last night.",
+       "ok": false,
+       "why_vi": "Không lặp it."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "The",
+     "woman",
+     "which",
+     "runs",
+     "the",
+     "café",
+     "is",
+     "nice."
+    ],
+    "wrong": 2,
+    "fix": "who",
+    "why_vi": "Người → who."
+   },
+   {
+    "words": [
+     "The",
+     "man",
+     "who",
+     "he",
+     "lives",
+     "here",
+     "is",
+     "kind."
+    ],
+    "wrong": 3,
+    "fix": "–",
+    "why_vi": "Bỏ he (gõ –)."
+   },
+   {
+    "words": [
+     "This",
+     "is",
+     "the",
+     "village",
+     "which",
+     "I",
+     "grew",
+     "up."
+    ],
+    "wrong": 4,
+    "fix": "where",
+    "why_vi": "Nơi chốn → where."
+   },
+   {
+    "words": [
+     "She's",
+     "the",
+     "guest",
+     "who",
+     "passport",
+     "was",
+     "lost."
+    ],
+    "wrong": 3,
+    "fix": "whose",
+    "why_vi": "Sở hữu → whose."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "owner",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "landmark",
+    "answer": "a",
+    "why_vi": "/l/ là phụ âm"
+   },
+   {
+    "word": "historic town",
+    "answer": "a",
+    "why_vi": "h đọc rõ"
+   },
+   {
+    "word": "old monument",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "local vendor",
+    "answer": "a",
+    "why_vi": "/l/ là phụ âm"
+   },
+   {
+    "word": "elegant square",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The guide ___ speaks Korean is busy.",
+    "options": [
+     "who",
+     "which",
+     "whose"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The phone ___ I bought is broken.",
+    "options": [
+     "that",
+     "who",
+     "where"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "That's the hotel ___ we stayed.",
+    "options": [
+     "where",
+     "which",
+     "who"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He's the boy ___ father is a pilot.",
+    "options": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Hue, which was the capital, is beautiful.",
+     "Hue, that was the capital, is beautiful."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"landmark\" nghĩa là gì?",
+    "options": [
+     "công trình biểu tượng",
+     "quảng trường",
+     "khu phố"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"recognize\" nghĩa là gì?",
+    "options": [
+     "nhận ra",
+     "miêu tả",
+     "thuộc về"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"người địa phương\"",
+    "answer": [
+     "local",
+     "a local"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Đại từ quan hệ chỉ sở hữu:",
+    "answer": [
+     "whose"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "It's a small black bag which has my camera inside.",
+    "q_vi": "Trong túi có gì?",
+    "options": [
+     "máy ảnh",
+     "hộ chiếu",
+     "tiền"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "He's the driver who drove us this morning.",
+    "q_vi": "Anh Hải là ai?",
+    "options": [
+     "tài xế sáng nay",
+     "lễ tân",
+     "khách"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Today, you can still find small shops where craftsmen make jewelry by hand.",
+    "q_vi": "What do craftsmen make by hand?",
+    "options": [
+     "jewelry",
+     "furniture"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}
