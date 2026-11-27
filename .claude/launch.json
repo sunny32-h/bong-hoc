@@ -4,7 +4,7 @@
     {
       "name": "bong-hoc",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["tools/serve.py", "8766"],
+      "runtimeArgs": ["/Users/linh/Documents/bong-hoc/tools/serve.py"],
       "port": 8766
     }
   ]

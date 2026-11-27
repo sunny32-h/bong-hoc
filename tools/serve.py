@@ -6,7 +6,7 @@ import http.server
 import os
 import sys
 
-PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
+PORT = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get('PORT', 8765))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -23,5 +23,5 @@ class NoCache(http.server.SimpleHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    print(f'Bông học đang chạy ở http://localhost:{PORT}  (Ctrl+C để dừng)')
+    print(f'Bông học đang chạy ở http://localhost:{PORT}  (Ctrl+C để dừng)', flush=True)
     http.server.ThreadingHTTPServer(('127.0.0.1', PORT), NoCache).serve_forever()
