@@ -27,8 +27,11 @@
    ],
    "rule": "compound",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v02",
@@ -45,8 +48,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v03",
@@ -63,8 +69,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v04",
@@ -82,8 +91,11 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v05",
@@ -104,8 +116,11 @@
     "sorgen"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v06",
@@ -122,8 +137,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v07",
@@ -141,8 +159,11 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v08",
@@ -159,8 +180,11 @@
    ],
    "tip_vi": "raten + Dativ: Ich rate DIR …",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v09",
@@ -180,8 +204,11 @@
     "schlage"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v10",
@@ -197,8 +224,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v11",
@@ -214,8 +244,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v12",
@@ -232,8 +265,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v13",
@@ -250,8 +286,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v14",
@@ -271,8 +310,11 @@
     "kümmere"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v15",
@@ -286,8 +328,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u02-v16",
@@ -301,8 +346,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

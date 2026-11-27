@@ -1,0 +1,881 @@
+{
+ "id": "en-b1-u00",
+ "course": "en",
+ "level": "B1",
+ "order": 0,
+ "title": "Life so far",
+ "title_vi": "Cuộc sống đến giờ",
+ "can_do_vi": [
+  "Tôi có thể nói về trải nghiệm và thành tựu trong đời.",
+  "Tôi chọn đúng giữa hiện tại hoàn thành và quá khứ đơn.",
+  "Tôi dùng for và since để nói khoảng thời gian."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u00-v01",
+   "lemma": "career",
+   "pos": "noun",
+   "article": "a",
+   "plural": "careers",
+   "plural_sound": "z",
+   "meaning_vi": "sự nghiệp",
+   "examples": [
+    {
+     "en": "She has had a long career in tourism.",
+     "vi": "Bà ấy có một sự nghiệp lâu năm trong ngành du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v02",
+   "lemma": "achievement",
+   "pos": "noun",
+   "article": "an",
+   "plural": "achievements",
+   "plural_sound": "s",
+   "meaning_vi": "thành tựu",
+   "examples": [
+    {
+     "en": "Passing the exam was a great achievement.",
+     "vi": "Thi đỗ là một thành tựu lớn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v03",
+   "lemma": "goal",
+   "pos": "noun",
+   "article": "a",
+   "plural": "goals",
+   "plural_sound": "z",
+   "meaning_vi": "mục tiêu",
+   "examples": [
+    {
+     "en": "My goal is to become an international guide.",
+     "vi": "Mục tiêu của tôi là trở thành hướng dẫn viên quốc tế."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v04",
+   "lemma": "skill",
+   "pos": "noun",
+   "article": "a",
+   "plural": "skills",
+   "plural_sound": "z",
+   "meaning_vi": "kỹ năng",
+   "examples": [
+    {
+     "en": "I have improved my speaking skills.",
+     "vi": "Tôi đã cải thiện kỹ năng nói."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v05",
+   "lemma": "knowledge",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "kiến thức",
+   "examples": [
+    {
+     "en": "His knowledge of history is amazing.",
+     "vi": "Kiến thức lịch sử của anh ấy thật đáng kinh ngạc."
+    }
+   ],
+   "tip_vi": "Không đếm được: không nói a knowledge hay knowledges. k câm: /ˈnɑlɪdʒ/.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v06",
+   "lemma": "certificate",
+   "pos": "noun",
+   "article": "a",
+   "plural": "certificates",
+   "plural_sound": "s",
+   "meaning_vi": "chứng chỉ",
+   "examples": [
+    {
+     "en": "I got my English certificate last year.",
+     "vi": "Năm ngoái tôi lấy chứng chỉ tiếng Anh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v07",
+   "lemma": "success",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự thành công",
+   "examples": [
+    {
+     "en": "Hard work is the key to success.",
+     "vi": "Chăm chỉ là chìa khóa của thành công."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v08",
+   "lemma": "opportunity",
+   "pos": "noun",
+   "article": "an",
+   "plural": "opportunities",
+   "plural_sound": "z",
+   "meaning_vi": "cơ hội",
+   "examples": [
+    {
+     "en": "I've never had the opportunity to travel abroad.",
+     "vi": "Tôi chưa bao giờ có cơ hội ra nước ngoài."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v09",
+   "lemma": "graduate",
+   "pos": "verb",
+   "s3": "graduates",
+   "past": "graduated",
+   "meaning_vi": "tốt nghiệp",
+   "examples": [
+    {
+     "en": "She graduated from university in 2022.",
+     "vi": "Cô ấy tốt nghiệp đại học năm 2022."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v10",
+   "lemma": "achieve",
+   "pos": "verb",
+   "s3": "achieves",
+   "past": "achieved",
+   "meaning_vi": "đạt được",
+   "examples": [
+    {
+     "en": "Have you achieved your goals this year?",
+     "vi": "Năm nay bạn đã đạt mục tiêu chưa?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v11",
+   "lemma": "improve",
+   "pos": "verb",
+   "s3": "improves",
+   "past": "improved",
+   "meaning_vi": "cải thiện, tiến bộ",
+   "examples": [
+    {
+     "en": "My English has improved a lot since I started this job.",
+     "vi": "Tiếng Anh của tôi tiến bộ nhiều từ khi bắt đầu công việc này."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v12",
+   "lemma": "manage",
+   "pos": "verb",
+   "s3": "manages",
+   "past": "managed",
+   "meaning_vi": "quản lý; xoay xở được (manage to)",
+   "examples": [
+    {
+     "en": "She manages a small hotel in Hoi An.",
+     "vi": "Cô ấy quản lý một khách sạn nhỏ ở Hội An."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v13",
+   "lemma": "retire",
+   "pos": "verb",
+   "s3": "retires",
+   "past": "retired",
+   "meaning_vi": "nghỉ hưu",
+   "examples": [
+    {
+     "en": "My father retired two years ago.",
+     "vi": "Bố tôi nghỉ hưu hai năm trước."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v14",
+   "lemma": "since",
+   "pos": "prep",
+   "meaning_vi": "từ (mốc thời gian) đến nay",
+   "examples": [
+    {
+     "en": "I've lived in Hanoi since 2020.",
+     "vi": "Tôi sống ở Hà Nội từ năm 2020."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v15",
+   "lemma": "recently",
+   "pos": "adv",
+   "meaning_vi": "gần đây",
+   "examples": [
+    {
+     "en": "Have you read any good books recently?",
+     "vi": "Gần đây bạn có đọc cuốn sách nào hay không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u00-v16",
+   "lemma": "proud",
+   "pos": "adj",
+   "meaning_vi": "tự hào",
+   "collocations": [
+    "proud of"
+   ],
+   "examples": [
+    {
+     "en": "My parents are very proud of me.",
+     "vi": "Bố mẹ rất tự hào về tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can talk about my life experiences and achievements.",
+  "I can choose between the present perfect and the past simple.",
+  "I can use for and since to talk about duration."
+ ],
+ "grammar": {
+  "id": "en-g-pp-vs-ps",
+  "title": "Present perfect vs past simple; for and since",
+  "title_vi": "Hiện tại hoàn thành hay quá khứ đơn; for và since",
+  "explain": [
+   "Use the past simple for finished actions at a specific time in the past: I graduated in 2022. We went to Hue last month.",
+   "Use the present perfect (have/has + past participle) when the time is not important or not finished: I've been to Hue twice. I've worked here for three years (and I still work here).",
+   "Questions about specific past events use the past simple: When did you graduate? — not When have you graduated?",
+   "for + a period of time: for three years, for a long time. since + a point in time: since 2020, since I was a child.",
+   "Typical conversation: Have you ever been to Sa Pa? (present perfect) — Yes, I have. When did you go? (past simple) — I went last winter."
+  ],
+  "explain_vi": [
+   "Quá khứ đơn: việc đã xong ở thời điểm cụ thể trong quá khứ: I graduated in 2022.",
+   "Hiện tại hoàn thành: không nói thời điểm, hoặc khoảng thời gian chưa kết thúc: I've been to Hue twice. I've worked here for three years (đến giờ vẫn làm).",
+   "Hỏi về thời điểm cụ thể → quá khứ đơn: When did you graduate? (không nói When have you graduated?).",
+   "for + khoảng thời gian (for three years); since + mốc thời gian (since 2020, since I was a child).",
+   "Hội thoại hay gặp: hỏi trải nghiệm bằng hiện tại hoàn thành, hỏi chi tiết bằng quá khứ đơn."
+  ],
+  "table": {
+   "head": [
+    "",
+    "present perfect",
+    "past simple"
+   ],
+   "rows": [
+    [
+     "time",
+     "not said / until now",
+     "finished, specific"
+    ],
+    [
+     "example",
+     "I've lived here for 5 years.",
+     "I lived in Hue for 5 years (then moved)."
+    ],
+    [
+     "words",
+     "ever, never, already, yet, for, since, so far",
+     "yesterday, last…, … ago, in 2020, when …?"
+    ],
+    [
+     "question",
+     "Have you ever worked abroad?",
+     "When did you start?"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Tôi sống ở Hà Nội được năm năm rồi\" — chỉ thêm \"được … rồi\". Tiếng Anh phải chọn: vẫn đang sống → I've lived here for five years; đã chuyển đi → I lived there for five years. Lỗi hay gặp: dùng hiện tại đơn (\"I live here for five years\"), nhầm for/since, và dùng hiện tại hoàn thành với mốc thời gian (\"I have graduated in 2022\").",
+  "correct": [
+   "I've lived in Hanoi since 2020.",
+   "I've worked as a guide for three years.",
+   "She graduated in 2022.",
+   "Have you ever been to Sa Pa? — Yes, I went there last winter."
+  ],
+  "wrong": [
+   {
+    "text": "I live in Hanoi for five years.",
+    "fix": "I've lived in Hanoi for five years.",
+    "why_vi": "Kéo dài đến nay → hiện tại hoàn thành."
+   },
+   {
+    "text": "I have graduated in 2022.",
+    "fix": "I graduated in 2022.",
+    "why_vi": "Có mốc thời gian → quá khứ đơn."
+   },
+   {
+    "text": "I've worked here since three years.",
+    "fix": "I've worked here for three years.",
+    "why_vi": "Khoảng thời gian → for."
+   },
+   {
+    "text": "When have you started this job?",
+    "fix": "When did you start this job?",
+    "why_vi": "Hỏi When → quá khứ đơn."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Phỏng vấn tuyển hướng dẫn viên",
+  "lines": [
+   {
+    "speaker": "Manager",
+    "text": "How long have you worked as a tour guide?",
+    "vi": "Bạn làm hướng dẫn viên được bao lâu rồi?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "I've worked as a guide for two years. I started after I graduated in 2023.",
+    "vi": "Tôi làm hướng dẫn viên được hai năm. Tôi bắt đầu sau khi tốt nghiệp năm 2023."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Have you ever led a group from Germany?",
+    "vi": "Bạn đã bao giờ dẫn đoàn khách Đức chưa?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Yes, I have. Last month I took a group of twelve to Ha Long Bay.",
+    "vi": "Rồi ạ. Tháng trước tôi dẫn một đoàn mười hai người đi vịnh Hạ Long."
+   },
+   {
+    "speaker": "Manager",
+    "text": "And what's your biggest achievement so far?",
+    "vi": "Thế thành tựu lớn nhất của bạn đến giờ là gì?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "I've improved my English a lot. I got my B2 certificate last year.",
+    "vi": "Tiếng Anh của tôi tiến bộ nhiều. Năm ngoái tôi lấy chứng chỉ B2."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "How long has Lan worked as a guide?",
+    "options": [
+     "for two years",
+     "since 2020",
+     "for one month"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "When did she take a group to Ha Long Bay?",
+    "options": [
+     "last month",
+     "last year",
+     "in 2023"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did she get last year?",
+    "options": [
+     "a B2 certificate",
+     "a new job",
+     "a degree"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tiểu sử ngắn",
+  "text": "Nguyen Thi Hoa has worked in tourism for more than thirty years. She grew up in a small village near Hue and moved to Hanoi when she was eighteen. In 1995 she started her career as a receptionist. Five years later, she opened her own travel agency. Since then, the company has grown from two to sixty employees. Hoa has received several awards, but she says her greatest achievement is the training program for young guides, which she started in 2010. She retired last year, but she still teaches once a week.",
+  "vi": "Nguyễn Thị Hoa đã làm trong ngành du lịch hơn ba mươi năm. Bà lớn lên ở một ngôi làng nhỏ gần Huế và chuyển ra Hà Nội năm mười tám tuổi. Năm 1995 bà bắt đầu sự nghiệp làm lễ tân. Năm năm sau, bà mở đại lý du lịch riêng. Từ đó đến nay công ty phát triển từ hai lên sáu mươi nhân viên. Bà đã nhận nhiều giải thưởng, nhưng bà nói thành tựu lớn nhất là chương trình đào tạo hướng dẫn viên trẻ, bắt đầu năm 2010. Năm ngoái bà nghỉ hưu nhưng vẫn dạy mỗi tuần một buổi.",
+  "questions": [
+   {
+    "q_vi": "When did Hoa start her career?",
+    "options": [
+     "in 1995",
+     "in 2010",
+     "last year"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How many employees does the company have now?",
+    "options": [
+     "sixty",
+     "two",
+     "thirty"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What does Hoa still do?",
+    "options": [
+     "She teaches once a week.",
+     "She works as a receptionist.",
+     "She manages the company."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "I've lived in Hanoi since 2020.",
+    "vi": "Tôi sống ở Hà Nội từ năm 2020."
+   },
+   {
+    "text": "I've worked as a guide for two years.",
+    "vi": "Tôi làm hướng dẫn viên được hai năm."
+   },
+   {
+    "text": "I graduated from university in 2023.",
+    "vi": "Tôi tốt nghiệp đại học năm 2023."
+   },
+   {
+    "text": "Have you ever been to Germany? When did you go?",
+    "vi": "Bạn từng đến Đức chưa? Bạn đi khi nào?"
+   },
+   {
+    "text": "My English has improved a lot recently.",
+    "vi": "Gần đây tiếng Anh của tôi tiến bộ nhiều."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "I've lived here since 2020.",
+    "vi": "Tôi sống ở đây từ năm 2020."
+   },
+   {
+    "answer": "She has worked here for ten years.",
+    "vi": "Cô ấy làm ở đây được mười năm."
+   },
+   {
+    "answer": "When did you graduate?",
+    "vi": "Bạn tốt nghiệp khi nào?"
+   },
+   {
+    "answer": "My parents are proud of me.",
+    "vi": "Bố mẹ tự hào về tôi."
+   },
+   {
+    "answer": "I've never had the opportunity.",
+    "vi": "Tôi chưa bao giờ có cơ hội."
+   }
+  ],
+  "gap": [
+   {
+    "text": "I've known her ___ ten years.",
+    "vi": "Tôi quen cô ấy được mười năm.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": "for",
+    "hint_vi": "khoảng thời gian → for"
+   },
+   {
+    "text": "He has worked here ___ 2019.",
+    "vi": "Anh ấy làm ở đây từ năm 2019.",
+    "options": [
+     "since",
+     "for",
+     "in"
+    ],
+    "answer": "since",
+    "hint_vi": "mốc thời gian → since"
+   },
+   {
+    "text": "I ___ from university in 2022.",
+    "vi": "Tôi tốt nghiệp năm 2022.",
+    "options": [
+     "graduated",
+     "have graduated",
+     "graduate"
+    ],
+    "answer": "graduated",
+    "hint_vi": "có mốc → quá khứ đơn"
+   },
+   {
+    "text": "___ you ever worked abroad?",
+    "vi": "Bạn đã từng làm việc ở nước ngoài chưa?",
+    "options": [
+     "Have",
+     "Did",
+     "Do"
+    ],
+    "answer": "Have",
+    "hint_vi": "ever → hiện tại hoàn thành"
+   },
+   {
+    "text": "When ___ you start learning English?",
+    "vi": "Bạn bắt đầu học tiếng Anh khi nào?",
+    "options": [
+     "did",
+     "have",
+     "do"
+    ],
+    "answer": "did",
+    "hint_vi": "When → quá khứ đơn"
+   },
+   {
+    "text": "My English ___ a lot since I started this job.",
+    "vi": "Tiếng Anh của tôi tiến bộ nhiều từ khi bắt đầu công việc này.",
+    "options": [
+     "has improved",
+     "improved",
+     "improves"
+    ],
+    "answer": "has improved",
+    "hint_vi": "since + đến nay → hiện tại hoàn thành"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "I've lived here since 2020.",
+    "vi": "Tôi sống ở đây từ năm 2020."
+   },
+   {
+    "text": "When did you graduate?",
+    "vi": "Bạn tốt nghiệp khi nào?"
+   },
+   {
+    "text": "She retired last year.",
+    "vi": "Bà ấy nghỉ hưu năm ngoái."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về mày",
+   "scene_vi": "Trên xe, ông Brown hỏi mày về công việc.",
+   "turns": [
+    {
+     "speaker": "Mr. Brown",
+     "text": "How long have you been a guide?",
+     "vi": "Cô làm hướng dẫn viên bao lâu rồi?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I've been a guide for three years.",
+       "ok": true,
+       "why_vi": "Đến nay → hiện tại hoàn thành + for."
+      },
+      {
+       "text": "I am a guide since three years.",
+       "ok": false,
+       "why_vi": "Cần I've been … for three years."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Brown",
+     "text": "And where did you learn English?",
+     "vi": "Thế cô học tiếng Anh ở đâu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "I studied it at university, and I've improved a lot by talking to guests.",
+       "ok": true,
+       "why_vi": "Việc đã xong → studied; tiến bộ đến nay → I've improved."
+      },
+      {
+       "text": "I have studied it at university in 2019.",
+       "ok": false,
+       "why_vi": "Có mốc 2019 → quá khứ đơn: studied."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Brown",
+     "text": "Have you ever been to England?",
+     "vi": "Cô từng đến Anh chưa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "No, I haven't. But I hope I'll have the opportunity one day.",
+       "ok": true,
+       "why_vi": "Trả lời ngắn đúng: No, I haven't."
+      },
+      {
+       "text": "No, I didn't ever.",
+       "ok": false,
+       "why_vi": "Câu hỏi Have you ever …? → No, I haven't."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "live",
+     "here",
+     "for",
+     "five",
+     "years."
+    ],
+    "wrong": 1,
+    "fix": "'ve lived",
+    "why_vi": "Đến nay → I've lived (gõ 've lived)."
+   },
+   {
+    "words": [
+     "I've",
+     "worked",
+     "here",
+     "since",
+     "three",
+     "years."
+    ],
+    "wrong": 3,
+    "fix": "for",
+    "why_vi": "Khoảng thời gian → for."
+   },
+   {
+    "words": [
+     "I",
+     "have",
+     "graduated",
+     "in",
+     "2022."
+    ],
+    "wrong": 1,
+    "fix": "–",
+    "why_vi": "Có mốc → quá khứ đơn: bỏ have (gõ –)."
+   },
+   {
+    "words": [
+     "When",
+     "have",
+     "you",
+     "started",
+     "this",
+     "job?"
+    ],
+    "wrong": 1,
+    "fix": "did",
+    "why_vi": "When → quá khứ đơn (did … start)."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "achievement",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "opportunity",
+    "answer": "an",
+    "why_vi": "/ɑ/ là nguyên âm"
+   },
+   {
+    "word": "certificate",
+    "answer": "a",
+    "why_vi": "/s/ là phụ âm"
+   },
+   {
+    "word": "useful skill",
+    "answer": "a",
+    "why_vi": "useful đọc /j/"
+   },
+   {
+    "word": "honest answer",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "career",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I ___ in this city since I was a child.",
+    "options": [
+     "have lived",
+     "live",
+     "lived"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ her job in 2021.",
+    "options": [
+     "started",
+     "has started",
+     "starts"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We've been friends ___ ten years.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "When ___ you arrive in Hanoi?",
+    "options": [
+     "did",
+     "have",
+     "has"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Have you ever tried egg coffee? — Yes, I ___.",
+    "options": [
+     "have",
+     "did",
+     "do"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"opportunity\" nghĩa là gì?",
+    "options": [
+     "cơ hội",
+     "thành tựu",
+     "kỹ năng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"retire\" nghĩa là gì?",
+    "options": [
+     "nghỉ hưu",
+     "tốt nghiệp",
+     "quản lý"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"kiến thức\"",
+    "answer": [
+     "knowledge"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "for hay since: ___ 2018",
+    "answer": [
+     "since"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I've worked as a guide for two years.",
+    "q_vi": "Lan làm hướng dẫn viên bao lâu?",
+    "options": [
+     "hai năm",
+     "ba năm",
+     "một năm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I got my B2 certificate last year.",
+    "q_vi": "Lan lấy chứng chỉ B2 khi nào?",
+    "options": [
+     "năm ngoái",
+     "tháng trước",
+     "năm nay"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Since then, the company has grown from two to sixty employees.",
+    "q_vi": "How has the company changed?",
+    "options": [
+     "It has grown.",
+     "It has closed."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

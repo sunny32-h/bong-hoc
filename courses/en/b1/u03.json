@@ -1,0 +1,879 @@
+{
+ "id": "en-b1-u03",
+ "course": "en",
+ "level": "B1",
+ "order": 3,
+ "title": "Imagine",
+ "title_vi": "Tưởng tượng",
+ "can_do_vi": [
+  "Tôi có thể nói về tình huống tưởng tượng hoặc khó xảy ra.",
+  "Tôi dùng được câu điều kiện loại 2: If I had …, I would …",
+  "Tôi khuyên bằng If I were you, I'd …"
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u03-v01",
+   "lemma": "lottery",
+   "pos": "noun",
+   "article": "a",
+   "plural": "lotteries",
+   "plural_sound": "z",
+   "meaning_vi": "xổ số",
+   "examples": [
+    {
+     "en": "If I won the lottery, I'd travel around the world.",
+     "vi": "Nếu trúng xổ số, tôi sẽ đi vòng quanh thế giới."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v02",
+   "lemma": "million",
+   "pos": "noun",
+   "article": "a",
+   "plural": "millions",
+   "plural_sound": "z",
+   "meaning_vi": "một triệu",
+   "examples": [
+    {
+     "en": "What would you do with a million dollars?",
+     "vi": "Bạn sẽ làm gì với một triệu đô?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v03",
+   "lemma": "superpower",
+   "pos": "noun",
+   "article": "a",
+   "plural": "superpowers",
+   "plural_sound": "z",
+   "meaning_vi": "siêu năng lực",
+   "examples": [
+    {
+     "en": "If you could have one superpower, what would it be?",
+     "vi": "Nếu được có một siêu năng lực, bạn chọn gì?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v04",
+   "lemma": "president",
+   "pos": "noun",
+   "article": "a",
+   "plural": "presidents",
+   "plural_sound": "s",
+   "meaning_vi": "tổng thống, chủ tịch",
+   "examples": [
+    {
+     "en": "If I were the president, I'd build more parks.",
+     "vi": "Nếu là tổng thống, tôi sẽ xây thêm công viên."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v05",
+   "lemma": "mansion",
+   "pos": "noun",
+   "article": "a",
+   "plural": "mansions",
+   "plural_sound": "z",
+   "meaning_vi": "biệt thự lớn",
+   "examples": [
+    {
+     "en": "I wouldn't buy a mansion. It's too big.",
+     "vi": "Tôi sẽ không mua biệt thự. To quá."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v06",
+   "lemma": "charity",
+   "pos": "noun",
+   "article": "a",
+   "plural": "charities",
+   "plural_sound": "z",
+   "meaning_vi": "tổ chức từ thiện",
+   "examples": [
+    {
+     "en": "If I were rich, I'd give money to a charity.",
+     "vi": "Nếu giàu, tôi sẽ quyên tiền cho một tổ chức từ thiện."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v07",
+   "lemma": "imagine",
+   "pos": "verb",
+   "s3": "imagines",
+   "past": "imagined",
+   "meaning_vi": "tưởng tượng",
+   "examples": [
+    {
+     "en": "Imagine you lived on an island.",
+     "vi": "Hãy tưởng tượng bạn sống trên một hòn đảo."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v08",
+   "lemma": "donate",
+   "pos": "verb",
+   "s3": "donates",
+   "past": "donated",
+   "meaning_vi": "quyên góp",
+   "examples": [
+    {
+     "en": "I would donate half of the money.",
+     "vi": "Tôi sẽ quyên góp một nửa số tiền."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v09",
+   "lemma": "quit",
+   "pos": "verb",
+   "s3": "quits",
+   "past": "quit",
+   "irregular": true,
+   "meaning_vi": "bỏ (việc, thói quen)",
+   "examples": [
+    {
+     "en": "Would you quit your job if you were rich?",
+     "vi": "Nếu giàu, bạn có bỏ việc không?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v10",
+   "lemma": "afford",
+   "pos": "verb",
+   "s3": "affords",
+   "past": "afforded",
+   "meaning_vi": "đủ tiền (mua, làm)",
+   "examples": [
+    {
+     "en": "If I could afford it, I'd buy a new laptop.",
+     "vi": "Nếu đủ tiền, tôi sẽ mua laptop mới."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v11",
+   "lemma": "own",
+   "pos": "verb",
+   "s3": "owns",
+   "past": "owned",
+   "meaning_vi": "sở hữu",
+   "examples": [
+    {
+     "en": "If I owned a hotel, I'd hire local guides.",
+     "vi": "Nếu sở hữu khách sạn, tôi sẽ thuê hướng dẫn viên địa phương."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v12",
+   "lemma": "wish",
+   "pos": "verb",
+   "s3": "wishes",
+   "past": "wished",
+   "meaning_vi": "ước",
+   "examples": [
+    {
+     "en": "I wish I spoke German fluently.",
+     "vi": "Ước gì tôi nói tiếng Đức trôi chảy."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v13",
+   "lemma": "rich",
+   "pos": "adj",
+   "meaning_vi": "giàu",
+   "examples": [
+    {
+     "en": "If I were rich, I'd help my parents.",
+     "vi": "Nếu giàu, tôi sẽ giúp bố mẹ."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v14",
+   "lemma": "invisible",
+   "pos": "adj",
+   "meaning_vi": "vô hình",
+   "examples": [
+    {
+     "en": "If I were invisible, I'd visit the White House.",
+     "vi": "Nếu vô hình, tôi sẽ vào thăm Nhà Trắng."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v15",
+   "lemma": "abroad",
+   "pos": "adv",
+   "meaning_vi": "ở/ra nước ngoài",
+   "examples": [
+    {
+     "en": "If I had the chance, I'd study abroad.",
+     "vi": "Nếu có cơ hội, tôi sẽ đi du học."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "en-b1-u03-v16",
+   "lemma": "perfect",
+   "pos": "adj",
+   "meaning_vi": "hoàn hảo",
+   "examples": [
+    {
+     "en": "In a perfect world, nobody would be hungry.",
+     "vi": "Trong một thế giới hoàn hảo, không ai bị đói."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "I can talk about imaginary or unlikely situations.",
+  "I can use the second conditional: If I had …, I would …",
+  "I can give advice with If I were you, I'd …"
+ ],
+ "grammar": {
+  "id": "en-g-second-conditional",
+  "title": "Second conditional; If I were you",
+  "title_vi": "Câu điều kiện loại 2; If I were you",
+  "explain": [
+   "Form: If + past simple, would + infinitive: If I had more time, I would learn Japanese.",
+   "Use it for situations that are imaginary, impossible or unlikely NOW or in the future: If I won the lottery … (but I probably won't).",
+   "The past form does NOT mean past time here. If I had a car = I don't have a car now.",
+   "With be, we often use were for all persons: If I were rich … If she were here …",
+   "Advice: If I were you, I'd (= I would) take the train.",
+   "Compare: If it rains tomorrow, we'll stay in. (first: real possibility) / If I lived in Paris, I'd go to museums every day. (second: imaginary)"
+  ],
+  "explain_vi": [
+   "Cấu tạo: If + quá khứ đơn, would + nguyên mẫu: If I had more time, I would learn Japanese.",
+   "Dùng cho tình huống tưởng tượng, không có thật ở HIỆN TẠI hoặc khó xảy ra trong tương lai.",
+   "Dạng quá khứ ở đây KHÔNG chỉ thời gian quá khứ: If I had a car = hiện tại tôi không có xe.",
+   "Với be, thường dùng were cho mọi ngôi: If I were rich …",
+   "Khuyên: If I were you, I'd take the train (nếu là bạn, mình sẽ đi tàu).",
+   "So sánh: loại 1 cho khả năng thật (If it rains tomorrow, we'll …); loại 2 cho điều tưởng tượng (If I lived in Paris, I'd …)."
+  ],
+  "table": {
+   "head": [
+    "",
+    "if-clause",
+    "main clause"
+   ],
+   "rows": [
+    [
+     "second",
+     "If I had more money,",
+     "I would travel more."
+    ],
+    [
+     "be",
+     "If I were you,",
+     "I'd take the bus."
+    ],
+    [
+     "question",
+     "If you could live anywhere,",
+     "where would you live?"
+    ],
+    [
+     "negative",
+     "If I didn't have to work,",
+     "I wouldn't get up early."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"nếu … thì … sẽ\" cho cả điều có thật lẫn tưởng tượng. Tiếng Anh tách: điều có thể xảy ra (loại 1: If it rains, I'll…), điều tưởng tượng (loại 2: If I were rich, I'd…). Lỗi hay gặp: dùng would trong vế if (\"If I would have money\"), và dùng hiện tại cho điều không có thật (\"If I am rich, I will…\").",
+  "correct": [
+   "If I had more time, I'd learn Japanese.",
+   "If I were you, I'd take the night train.",
+   "What would you do if you won the lottery?",
+   "I wouldn't quit my job if I were rich."
+  ],
+  "wrong": [
+   {
+    "text": "If I would have more money, I'd travel.",
+    "fix": "If I had more money, I'd travel.",
+    "why_vi": "Vế if: quá khứ đơn, không có would."
+   },
+   {
+    "text": "If I am rich, I will buy a house.",
+    "fix": "If I were rich, I would buy a house.",
+    "why_vi": "Điều tưởng tượng → loại 2."
+   },
+   {
+    "text": "If I were you, I will take the train.",
+    "fix": "If I were you, I'd take the train.",
+    "why_vi": "Vế chính: would."
+   },
+   {
+    "text": "If I had time, I would to visit you.",
+    "fix": "If I had time, I would visit you.",
+    "why_vi": "would + nguyên mẫu, không có to."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Nếu trúng xổ số…",
+  "lines": [
+   {
+    "speaker": "Host",
+    "text": "Imagine you won a million dollars. What would you do first?",
+    "vi": "Tưởng tượng bạn trúng một triệu đô. Bạn sẽ làm gì đầu tiên?"
+   },
+   {
+    "speaker": "Hoa",
+    "text": "I'd buy my parents a house. They've worked so hard.",
+    "vi": "Mình sẽ mua cho bố mẹ một ngôi nhà. Bố mẹ vất vả lắm rồi."
+   },
+   {
+    "speaker": "Host",
+    "text": "Would you quit your job?",
+    "vi": "Bạn có bỏ việc không?"
+   },
+   {
+    "speaker": "Hoa",
+    "text": "No, I wouldn't. I love being a guide. But I'd take a long vacation and travel abroad.",
+    "vi": "Không. Mình thích làm hướng dẫn viên. Nhưng mình sẽ nghỉ dài ngày và đi nước ngoài."
+   },
+   {
+    "speaker": "Hoa",
+    "text": "And I'd donate some money to a charity for children in the mountains.",
+    "vi": "Và mình sẽ quyên một ít cho tổ chức từ thiện giúp trẻ em vùng núi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What would Hoa do first?",
+    "options": [
+     "buy her parents a house",
+     "quit her job",
+     "buy a car"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Would she quit her job?",
+    "options": [
+     "No, she wouldn't.",
+     "Yes, immediately.",
+     "She doesn't know."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who would she donate money to?",
+    "options": [
+     "a charity for children in the mountains",
+     "a hospital",
+     "her school"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Cột tư vấn: nên chọn việc nào?",
+  "text": "Dear Ask Anna, I've got two job offers. One is at a big hotel in Ho Chi Minh City with a good salary. The other is at a small eco-lodge in the mountains. The pay is lower, but the work sounds more interesting. What should I do? — Tuan\n\nDear Tuan, if I were you, I'd think about your long-term goals. If you wanted to become a hotel manager, the big hotel would give you more experience. But if you dreamed of working with nature, I'd choose the eco-lodge. Money is important, but if you were unhappy every day, the high salary wouldn't help much.",
+  "vi": "Chị Anna thân mến, em có hai lời mời làm việc. Một ở khách sạn lớn ở TP.HCM, lương tốt. Một ở khu nghỉ sinh thái nhỏ trên núi, lương thấp hơn nhưng công việc nghe thú vị hơn. Em nên làm gì? — Tuấn\n\nTuấn thân mến, nếu là em, chị sẽ nghĩ đến mục tiêu lâu dài. Nếu em muốn làm quản lý khách sạn, khách sạn lớn sẽ cho em nhiều kinh nghiệm hơn. Nhưng nếu em mơ làm việc với thiên nhiên, chị sẽ chọn khu nghỉ sinh thái. Tiền quan trọng, nhưng nếu ngày nào em cũng không vui thì lương cao cũng chẳng giúp được nhiều.",
+  "questions": [
+   {
+    "q_vi": "Where is the job with the good salary?",
+    "options": [
+     "at a big hotel in Ho Chi Minh City",
+     "in the mountains",
+     "in Hanoi"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Which job would Anna choose if Tuan dreamed of working with nature?",
+    "options": [
+     "the eco-lodge",
+     "the big hotel",
+     "neither"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What does Anna say about money?",
+    "options": [
+     "It's important, but not if you're unhappy.",
+     "It's the only thing that matters.",
+     "It's not important at all."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "If I won the lottery, I'd travel around the world.",
+    "vi": "Nếu trúng xổ số, tôi sẽ đi vòng quanh thế giới."
+   },
+   {
+    "text": "If I were you, I'd take the night train.",
+    "vi": "Nếu là bạn, mình sẽ đi tàu đêm."
+   },
+   {
+    "text": "What would you do if you were rich?",
+    "vi": "Nếu giàu, bạn sẽ làm gì?"
+   },
+   {
+    "text": "I wish I spoke German fluently.",
+    "vi": "Ước gì tôi nói tiếng Đức trôi chảy."
+   },
+   {
+    "text": "If I could afford it, I'd study abroad.",
+    "vi": "Nếu đủ tiền, tôi sẽ đi du học."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "If I had more time, I'd learn Japanese.",
+    "vi": "Nếu có thêm thời gian, tôi sẽ học tiếng Nhật."
+   },
+   {
+    "answer": "If I were you, I'd take the bus.",
+    "vi": "Nếu là bạn, mình sẽ đi xe buýt."
+   },
+   {
+    "answer": "What would you do with a million dollars?",
+    "vi": "Bạn sẽ làm gì với một triệu đô?"
+   },
+   {
+    "answer": "I wouldn't quit my job.",
+    "vi": "Tôi sẽ không bỏ việc."
+   },
+   {
+    "answer": "I wish I lived near the beach.",
+    "vi": "Ước gì tôi sống gần biển."
+   }
+  ],
+  "gap": [
+   {
+    "text": "If I ___ rich, I'd buy a boat.",
+    "vi": "Nếu giàu, tôi sẽ mua một con thuyền.",
+    "options": [
+     "were",
+     "am",
+     "would be"
+    ],
+    "answer": "were",
+    "hint_vi": "be → were"
+   },
+   {
+    "text": "If she had a car, she ___ drive to work.",
+    "vi": "Nếu có xe, cô ấy sẽ lái xe đi làm.",
+    "options": [
+     "would",
+     "will",
+     "can"
+    ],
+    "answer": "would",
+    "hint_vi": "loại 2 → would"
+   },
+   {
+    "text": "If I ___ more money, I'd travel more.",
+    "vi": "Nếu có nhiều tiền hơn, tôi sẽ đi du lịch nhiều hơn.",
+    "options": [
+     "had",
+     "have",
+     "would have"
+    ],
+    "answer": "had",
+    "hint_vi": "vế if → quá khứ đơn"
+   },
+   {
+    "text": "If I were you, I ___ call her.",
+    "vi": "Nếu là bạn, mình sẽ gọi cô ấy.",
+    "options": [
+     "'d",
+     "'ll",
+     "am"
+    ],
+    "answer": "'d",
+    "hint_vi": "I'd = I would"
+   },
+   {
+    "text": "I can't ___ a new phone right now.",
+    "vi": "Giờ tôi không đủ tiền mua điện thoại mới.",
+    "options": [
+     "afford",
+     "own",
+     "donate"
+    ],
+    "answer": "afford",
+    "hint_vi": "đủ tiền → afford"
+   },
+   {
+    "text": "I wish I ___ the answer.",
+    "vi": "Ước gì tôi biết câu trả lời.",
+    "options": [
+     "knew",
+     "know",
+     "will know"
+    ],
+    "answer": "knew",
+    "hint_vi": "wish + quá khứ đơn"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "If I were you, I'd go.",
+    "vi": "Nếu là bạn, mình sẽ đi."
+   },
+   {
+    "text": "What would you do?",
+    "vi": "Bạn sẽ làm gì?"
+   },
+   {
+    "text": "I wish I had more time.",
+    "vi": "Ước gì tôi có thêm thời gian."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khuyên khách chọn phương tiện",
+   "scene_vi": "Bà Taylor phân vân đi Huế bằng máy bay hay tàu.",
+   "turns": [
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Should I fly to Hue or take the train?",
+     "vi": "Tôi nên bay đi Huế hay đi tàu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "If I were you, I'd take the train. The views along the coast are beautiful.",
+       "ok": true,
+       "why_vi": "If I were you, I'd …"
+      },
+      {
+       "text": "If I am you, I will take the train.",
+       "ok": false,
+       "why_vi": "Không thể là người khác → loại 2: If I were you, I'd."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "But it takes so long!",
+     "vi": "Nhưng đi lâu quá!"
+    },
+    {
+     "choose": [
+      {
+       "text": "That's true. If you had less time, flying would be better.",
+       "ok": true,
+       "why_vi": "Loại 2: had … would be."
+      },
+      {
+       "text": "If you would have less time, flying is better.",
+       "ok": false,
+       "why_vi": "Vế if không có would."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Taylor",
+     "text": "Hmm, I have five days. What would you do?",
+     "vi": "Hừm, tôi có năm ngày. Cô sẽ làm gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "With five days, I'd take the train there and fly back.",
+       "ok": true,
+       "why_vi": "Đưa giải pháp: I'd …"
+      },
+      {
+       "text": "I would to take the train.",
+       "ok": false,
+       "why_vi": "would + nguyên mẫu (không có to)."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "If",
+     "I",
+     "have",
+     "more",
+     "money,",
+     "I'd",
+     "travel."
+    ],
+    "wrong": 2,
+    "fix": "had",
+    "why_vi": "Loại 2: vế if dùng quá khứ đơn."
+   },
+   {
+    "words": [
+     "If",
+     "I",
+     "am",
+     "you,",
+     "I'd",
+     "go."
+    ],
+    "wrong": 2,
+    "fix": "were",
+    "why_vi": "If I were you."
+   },
+   {
+    "words": [
+     "If",
+     "I",
+     "had",
+     "time,",
+     "I",
+     "would",
+     "to",
+     "help."
+    ],
+    "wrong": 6,
+    "fix": "–",
+    "why_vi": "would + nguyên mẫu: bỏ to (gõ –)."
+   },
+   {
+    "words": [
+     "I",
+     "wish",
+     "I",
+     "know",
+     "the",
+     "answer."
+    ],
+    "wrong": 3,
+    "fix": "knew",
+    "why_vi": "wish + quá khứ đơn."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "imaginary world",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "lottery",
+    "answer": "a",
+    "why_vi": "/l/ là phụ âm"
+   },
+   {
+    "word": "invisible man",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "million dollars",
+    "answer": "a",
+    "why_vi": "/m/ là phụ âm"
+   },
+   {
+    "word": "eco-lodge",
+    "answer": "an",
+    "why_vi": "/i/ là nguyên âm"
+   },
+   {
+    "word": "European city",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "If I ___ a car, I'd drive to work.",
+    "options": [
+     "had",
+     "have",
+     "would have"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "If he were here, he ___ help us.",
+    "options": [
+     "would",
+     "will",
+     "is"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "If I ___ you, I'd apologize.",
+    "options": [
+     "were",
+     "am",
+     "be"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Điều tưởng tượng:",
+    "options": [
+     "If I lived in Paris, I'd visit museums.",
+     "If I live in Paris, I'll visit museums."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I wish I ___ taller.",
+    "options": [
+     "were",
+     "am",
+     "will be"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"afford\" nghĩa là gì?",
+    "options": [
+     "đủ tiền (mua)",
+     "quyên góp",
+     "sở hữu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"abroad\" nghĩa là gì?",
+    "options": [
+     "ở nước ngoài",
+     "trong nước",
+     "trên đảo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"xổ số\"",
+    "answer": [
+     "lottery",
+     "the lottery"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"quit\"",
+    "answer": [
+     "quit"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I'd buy my parents a house.",
+    "q_vi": "Hoa sẽ mua gì cho bố mẹ?",
+    "options": [
+     "một ngôi nhà",
+     "một chiếc xe",
+     "một chuyến du lịch"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "No, I wouldn't. I love being a guide.",
+    "q_vi": "Hoa có bỏ việc không?",
+    "options": [
+     "không",
+     "có",
+     "chưa biết"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "If I were you, I'd think about your long-term goals.",
+    "q_vi": "What does Anna advise?",
+    "options": [
+     "think about long-term goals",
+     "take the higher salary"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

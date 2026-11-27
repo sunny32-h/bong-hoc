@@ -1,0 +1,877 @@
+{
+ "id": "en-b1-u02",
+ "course": "en",
+ "level": "B1",
+ "order": 2,
+ "title": "If…",
+ "title_vi": "Nếu…",
+ "can_do_vi": [
+  "Tôi nói được sự thật hiển nhiên với câu điều kiện loại 0.",
+  "Tôi nói được khả năng có thật trong tương lai với câu điều kiện loại 1.",
+  "Tôi đưa ra lời khuyên an toàn, cảnh báo với if và unless."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u02-v01",
+   "lemma": "if",
+   "pos": "conj",
+   "meaning_vi": "nếu",
+   "examples": [
+    {
+     "en": "If it rains, we'll visit the museum.",
+     "vi": "Nếu trời mưa, chúng ta sẽ đi bảo tàng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v02",
+   "lemma": "unless",
+   "pos": "conj",
+   "meaning_vi": "trừ khi (= if … not)",
+   "examples": [
+    {
+     "en": "You can't enter unless you cover your shoulders.",
+     "vi": "Không được vào trừ khi bạn che vai."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v03",
+   "lemma": "otherwise",
+   "pos": "adv",
+   "meaning_vi": "nếu không thì",
+   "examples": [
+    {
+     "en": "Take a jacket, otherwise you'll be cold.",
+     "vi": "Mang áo khoác đi, nếu không bạn sẽ lạnh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v04",
+   "lemma": "emergency",
+   "pos": "noun",
+   "article": "an",
+   "plural": "emergencies",
+   "plural_sound": "z",
+   "meaning_vi": "trường hợp khẩn cấp",
+   "examples": [
+    {
+     "en": "In an emergency, call 115 for an ambulance.",
+     "vi": "Trường hợp khẩn cấp, gọi 115 để có xe cấp cứu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v05",
+   "lemma": "insurance",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "bảo hiểm",
+   "collocations": [
+    "travel insurance"
+   ],
+   "examples": [
+    {
+     "en": "If you get sick, your travel insurance will pay.",
+     "vi": "Nếu bạn ốm, bảo hiểm du lịch sẽ chi trả."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v06",
+   "lemma": "sunscreen",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "kem chống nắng",
+   "examples": [
+    {
+     "en": "If you don't wear sunscreen, you'll get sunburned.",
+     "vi": "Nếu không bôi kem chống nắng, bạn sẽ bị cháy nắng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v07",
+   "lemma": "refund",
+   "pos": "noun",
+   "article": "a",
+   "plural": "refunds",
+   "plural_sound": "z",
+   "meaning_vi": "khoản hoàn tiền",
+   "examples": [
+    {
+     "en": "If the tour is canceled, you'll get a full refund.",
+     "vi": "Nếu tour bị hủy, bạn sẽ được hoàn tiền đầy đủ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v08",
+   "lemma": "discount",
+   "pos": "noun",
+   "article": "a",
+   "plural": "discounts",
+   "plural_sound": "s",
+   "meaning_vi": "giảm giá",
+   "examples": [
+    {
+     "en": "If you book early, you get a ten percent discount.",
+     "vi": "Nếu đặt sớm, bạn được giảm mười phần trăm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v09",
+   "lemma": "warning",
+   "pos": "noun",
+   "article": "a",
+   "plural": "warnings",
+   "plural_sound": "z",
+   "meaning_vi": "lời cảnh báo",
+   "examples": [
+    {
+     "en": "There is a storm warning for tomorrow.",
+     "vi": "Có cảnh báo bão cho ngày mai."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v10",
+   "lemma": "delay",
+   "pos": "verb",
+   "s3": "delays",
+   "past": "delayed",
+   "meaning_vi": "làm chậm, hoãn",
+   "examples": [
+    {
+     "en": "If the flight is delayed, I'll call you.",
+     "vi": "Nếu chuyến bay bị hoãn, tôi sẽ gọi bạn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v11",
+   "lemma": "freeze",
+   "pos": "verb",
+   "s3": "freezes",
+   "past": "froze",
+   "irregular": true,
+   "meaning_vi": "đông lại",
+   "examples": [
+    {
+     "en": "Water freezes at zero degrees Celsius.",
+     "vi": "Nước đông ở không độ C."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v12",
+   "lemma": "boil",
+   "pos": "verb",
+   "s3": "boils",
+   "past": "boiled",
+   "meaning_vi": "sôi, đun sôi",
+   "examples": [
+    {
+     "en": "If you boil water, it turns into steam.",
+     "vi": "Nếu đun sôi nước, nó biến thành hơi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v13",
+   "lemma": "melt",
+   "pos": "verb",
+   "s3": "melts",
+   "past": "melted",
+   "meaning_vi": "tan chảy",
+   "examples": [
+    {
+     "en": "Ice melts if you leave it in the sun.",
+     "vi": "Đá tan nếu để ngoài nắng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v14",
+   "lemma": "protect",
+   "pos": "verb",
+   "s3": "protects",
+   "past": "protected",
+   "meaning_vi": "bảo vệ",
+   "examples": [
+    {
+     "en": "A hat protects you from the sun.",
+     "vi": "Mũ bảo vệ bạn khỏi nắng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v15",
+   "lemma": "recommend",
+   "pos": "verb",
+   "s3": "recommends",
+   "past": "recommended",
+   "meaning_vi": "khuyên, gợi ý",
+   "examples": [
+    {
+     "en": "I recommend the night train if you want to save money.",
+     "vi": "Nếu muốn tiết kiệm, tôi khuyên đi tàu đêm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u02-v16",
+   "lemma": "contact",
+   "pos": "verb",
+   "s3": "contacts",
+   "past": "contacted",
+   "meaning_vi": "liên hệ",
+   "examples": [
+    {
+     "en": "If you have any problems, contact me at any time.",
+     "vi": "Nếu có vấn đề gì, hãy liên hệ tôi bất cứ lúc nào."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can talk about facts and general truths with the zero conditional.",
+  "I can talk about real possibilities in the future with the first conditional.",
+  "I can give safety advice and warnings with if and unless."
+ ],
+ "grammar": {
+  "id": "en-g-conditionals-0-1",
+  "title": "Zero and first conditionals; unless",
+  "title_vi": "Câu điều kiện loại 0 và 1; unless",
+  "explain": [
+   "Zero conditional: If + present simple, present simple. Use it for facts and things that are always true: If you heat ice, it melts.",
+   "First conditional: If + present simple, will + infinitive. Use it for real possibilities in the future: If it rains tomorrow, we'll visit the museum.",
+   "Do NOT use will in the if-clause: If it rains (not If it will rain).",
+   "unless = if … not: We'll miss the train unless we leave now. (= if we don't leave now)",
+   "The if-clause can come first (with a comma) or second (no comma): We'll go to the beach if it's sunny."
+  ],
+  "explain_vi": [
+   "Loại 0: If + hiện tại đơn, hiện tại đơn → sự thật luôn đúng: If you heat ice, it melts.",
+   "Loại 1: If + hiện tại đơn, will + nguyên mẫu → khả năng có thật ở tương lai: If it rains tomorrow, we'll visit the museum.",
+   "KHÔNG dùng will trong vế if: If it rains (không nói If it will rain).",
+   "unless = if … not (trừ khi): We'll miss the train unless we leave now.",
+   "Vế if đứng trước thì có dấu phẩy; đứng sau thì không."
+  ],
+  "table": {
+   "head": [
+    "type",
+    "if-clause",
+    "main clause",
+    "use"
+   ],
+   "rows": [
+    [
+     "zero",
+     "If you heat water,",
+     "it boils.",
+     "facts"
+    ],
+    [
+     "first",
+     "If it rains tomorrow,",
+     "we'll stay inside.",
+     "real future"
+    ],
+    [
+     "unless",
+     "Unless you hurry,",
+     "you'll miss the bus.",
+     "= if you don't"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Nếu mai trời mưa thì mình sẽ ở nhà\" — có \"sẽ\" ở vế sau, vế \"nếu\" không đổi. Người Việt hay dịch \"sẽ\" vào cả vế if: \"If it will rain\" (sai). Nhớ: vế if dùng hiện tại, chỉ vế chính có will. Và unless đã có nghĩa phủ định, không thêm not: \"unless you don't hurry\" là sai.",
+  "correct": [
+   "If you heat ice, it melts.",
+   "If it rains tomorrow, we'll visit the museum.",
+   "We'll miss the train unless we leave now.",
+   "If you need help, call me."
+  ],
+  "wrong": [
+   {
+    "text": "If it will rain, we'll stay at the hotel.",
+    "fix": "If it rains, we'll stay at the hotel.",
+    "why_vi": "Vế if dùng hiện tại đơn."
+   },
+   {
+    "text": "If you will book early, you get a discount.",
+    "fix": "If you book early, you get a discount.",
+    "why_vi": "Không có will trong vế if."
+   },
+   {
+    "text": "Unless you don't hurry, you'll be late.",
+    "fix": "Unless you hurry, you'll be late.",
+    "why_vi": "unless = if not; không thêm don't."
+   },
+   {
+    "text": "If you heat water, it will boils.",
+    "fix": "If you heat water, it boils.",
+    "why_vi": "Sự thật → loại 0; will + nguyên mẫu nếu dùng."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Dặn dò trước chuyến leo Fansipan",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Tomorrow we're going to Fansipan. If the weather is good, we'll take the cable car at eight.",
+    "vi": "Mai chúng ta lên Fansipan. Nếu thời tiết tốt, tám giờ chúng ta đi cáp treo."
+   },
+   {
+    "speaker": "Guide",
+    "text": "It's very cold at the top. If you don't bring a warm jacket, you'll freeze!",
+    "vi": "Trên đỉnh rất lạnh. Nếu không mang áo ấm, các bạn sẽ cóng!"
+   },
+   {
+    "speaker": "Guest",
+    "text": "What happens if it rains?",
+    "vi": "Nếu trời mưa thì sao?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "The cable car doesn't run if there is a storm warning. In that case, we'll visit a village instead.",
+    "vi": "Cáp treo không chạy khi có cảnh báo bão. Khi đó chúng ta sẽ đi thăm một bản làng."
+   },
+   {
+    "speaker": "Guide",
+    "text": "And please don't walk alone unless I'm with you.",
+    "vi": "Và xin đừng đi một mình trừ khi có tôi đi cùng."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When will they take the cable car if the weather is good?",
+    "options": [
+     "at eight",
+     "at ten",
+     "in the afternoon"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What should guests bring?",
+    "options": [
+     "a warm jacket",
+     "sunscreen",
+     "an umbrella"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What will they do if there is a storm warning?",
+    "options": [
+     "visit a village",
+     "stay at the hotel",
+     "walk to the top"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thông tin đặt tour và hủy tour",
+  "text": "Booking information: If you book at least thirty days before the tour, you get a ten percent discount. If you cancel more than seven days before the tour, you'll get a full refund. Unless you cancel at least two days before, we cannot give you any money back. If the tour is canceled because of bad weather, we will offer you another date or a full refund. We strongly recommend travel insurance. If you have any questions, please contact us by email.",
+  "vi": "Thông tin đặt tour: nếu đặt trước ít nhất ba mươi ngày, bạn được giảm mười phần trăm. Nếu hủy trước hơn bảy ngày, bạn được hoàn tiền đầy đủ. Nếu không hủy trước ít nhất hai ngày, chúng tôi không thể hoàn tiền. Nếu tour bị hủy do thời tiết xấu, chúng tôi sẽ đề xuất ngày khác hoặc hoàn tiền đầy đủ. Chúng tôi rất khuyến khích mua bảo hiểm du lịch. Nếu có câu hỏi, vui lòng liên hệ qua email.",
+  "questions": [
+   {
+    "q_vi": "How can you get a discount?",
+    "options": [
+     "Book at least thirty days before.",
+     "Book on the day.",
+     "Bring a friend."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What happens if you cancel one day before?",
+    "options": [
+     "You get no money back.",
+     "You get a full refund.",
+     "You get half."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What happens if the tour is canceled because of the weather?",
+    "options": [
+     "another date or a full refund",
+     "nothing",
+     "a ten percent discount"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "If it rains tomorrow, we'll visit the museum.",
+    "vi": "Nếu mai trời mưa, chúng ta sẽ đi bảo tàng."
+   },
+   {
+    "text": "If you don't wear sunscreen, you'll get sunburned.",
+    "vi": "Nếu không bôi kem chống nắng, bạn sẽ bị cháy nắng."
+   },
+   {
+    "text": "You can't go in unless you take off your shoes.",
+    "vi": "Không được vào trừ khi bạn cởi giày."
+   },
+   {
+    "text": "In an emergency, call me at any time.",
+    "vi": "Khi khẩn cấp, cứ gọi tôi bất cứ lúc nào."
+   },
+   {
+    "text": "If you heat ice, it melts.",
+    "vi": "Nếu làm nóng đá, nó tan."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "If it rains, we'll stay inside.",
+    "vi": "Nếu mưa, chúng ta ở trong nhà."
+   },
+   {
+    "answer": "If you heat ice, it melts.",
+    "vi": "Nếu làm nóng đá, nó tan."
+   },
+   {
+    "answer": "We'll miss the bus unless we hurry.",
+    "vi": "Chúng ta sẽ lỡ xe trừ khi nhanh lên."
+   },
+   {
+    "answer": "If you need help, contact me.",
+    "vi": "Nếu cần giúp, hãy liên hệ tôi."
+   },
+   {
+    "answer": "A hat protects you from the sun.",
+    "vi": "Mũ bảo vệ bạn khỏi nắng."
+   }
+  ],
+  "gap": [
+   {
+    "text": "If it ___ tomorrow, we'll go to the museum.",
+    "vi": "Nếu mai mưa, chúng ta đi bảo tàng.",
+    "options": [
+     "rains",
+     "will rain",
+     "rained"
+    ],
+    "answer": "rains",
+    "hint_vi": "vế if → hiện tại đơn"
+   },
+   {
+    "text": "If you book early, you ___ a discount.",
+    "vi": "Nếu đặt sớm, bạn sẽ được giảm giá.",
+    "options": [
+     "'ll get",
+     "got",
+     "getting"
+    ],
+    "answer": "'ll get",
+    "hint_vi": "vế chính → will"
+   },
+   {
+    "text": "Water ___ at 100 degrees Celsius.",
+    "vi": "Nước sôi ở 100 độ C.",
+    "options": [
+     "boils",
+     "will boil",
+     "boiled"
+    ],
+    "answer": "boils",
+    "hint_vi": "sự thật → hiện tại đơn"
+   },
+   {
+    "text": "You can't enter ___ you have a ticket.",
+    "vi": "Không được vào trừ khi có vé.",
+    "options": [
+     "unless",
+     "if",
+     "otherwise"
+    ],
+    "answer": "unless",
+    "hint_vi": "trừ khi → unless"
+   },
+   {
+    "text": "Hurry up, ___ we'll miss the train.",
+    "vi": "Nhanh lên, nếu không chúng ta lỡ tàu.",
+    "options": [
+     "otherwise",
+     "unless",
+     "if"
+    ],
+    "answer": "otherwise",
+    "hint_vi": "nếu không thì → otherwise"
+   },
+   {
+    "text": "If the flight ___ delayed, I'll call you.",
+    "vi": "Nếu chuyến bay bị hoãn, tôi sẽ gọi bạn.",
+    "options": [
+     "is",
+     "will be",
+     "was"
+    ],
+    "answer": "is",
+    "hint_vi": "vế if → hiện tại"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "If it rains, we'll stay inside.",
+    "vi": "Nếu mưa, chúng ta ở trong nhà."
+   },
+   {
+    "text": "Ice melts in the sun.",
+    "vi": "Đá tan dưới nắng."
+   },
+   {
+    "text": "Call me if you need help.",
+    "vi": "Gọi tôi nếu cần giúp."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi điều kiện hoàn tiền",
+   "scene_vi": "Ông Davis muốn biết có hủy tour được không.",
+   "turns": [
+    {
+     "speaker": "Mr. Davis",
+     "text": "What happens if I cancel the Ha Long tour?",
+     "vi": "Nếu tôi hủy tour Hạ Long thì sao?"
+    },
+    {
+     "choose": [
+      {
+       "text": "If you cancel more than seven days before, you'll get a full refund.",
+       "ok": true,
+       "why_vi": "Loại 1: If + hiện tại, will."
+      },
+      {
+       "text": "If you will cancel early, you get a refund.",
+       "ok": false,
+       "why_vi": "Không có will trong vế if."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Davis",
+     "text": "And if the weather is bad?",
+     "vi": "Thế nếu thời tiết xấu?"
+    },
+    {
+     "choose": [
+      {
+       "text": "If the boats can't go out, we'll offer you another date.",
+       "ok": true,
+       "why_vi": "Loại 1 đúng."
+      },
+      {
+       "text": "If the boats can't go out, we offer you another date yesterday.",
+       "ok": false,
+       "why_vi": "Sai thời gian."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Davis",
+     "text": "Do I need insurance?",
+     "vi": "Tôi có cần bảo hiểm không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It's not required, but I recommend it. If you get sick, it will pay for the doctor.",
+       "ok": true,
+       "why_vi": "Lời khuyên + điều kiện loại 1."
+      },
+      {
+       "text": "Unless you don't have insurance, it's a problem.",
+       "ok": false,
+       "why_vi": "unless + don't là sai; câu khó hiểu."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "If",
+     "it",
+     "will",
+     "rains,",
+     "we'll",
+     "stay",
+     "inside."
+    ],
+    "wrong": 2,
+    "fix": "–",
+    "why_vi": "Vế if không có will: bỏ will (gõ –) → If it rains, …"
+   },
+   {
+    "words": [
+     "Unless",
+     "you",
+     "don't",
+     "hurry,",
+     "you'll",
+     "be",
+     "late."
+    ],
+    "wrong": 2,
+    "fix": "–",
+    "why_vi": "unless đã phủ định: bỏ don't (gõ –)."
+   },
+   {
+    "words": [
+     "Water",
+     "boil",
+     "at",
+     "100",
+     "degrees."
+    ],
+    "wrong": 1,
+    "fix": "boils",
+    "why_vi": "water → boils."
+   },
+   {
+    "words": [
+     "If",
+     "you",
+     "book",
+     "early,",
+     "you",
+     "gets",
+     "a",
+     "discount."
+    ],
+    "wrong": 5,
+    "fix": "'ll get",
+    "why_vi": "Vế chính loại 1 → you'll get."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "emergency",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "warning",
+    "answer": "a",
+    "why_vi": "/w/ là phụ âm"
+   },
+   {
+    "word": "early booking",
+    "answer": "an",
+    "why_vi": "/ɜ/ là nguyên âm"
+   },
+   {
+    "word": "refund",
+    "answer": "a",
+    "why_vi": "/r/ là phụ âm"
+   },
+   {
+    "word": "hour's delay",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "useful discount",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "If you ___ water, it boils.",
+    "options": [
+     "heat",
+     "will heat",
+     "heated"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "If it's sunny tomorrow, we ___ to the beach.",
+    "options": [
+     "'ll go",
+     "go",
+     "went"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "You'll be late ___ you leave now.",
+    "options": [
+     "unless",
+     "if",
+     "when"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "If he calls, I'll tell him.",
+     "If he will call, I'll tell him.",
+     "If he calls, I tell him tomorrow."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"unless\" = ?",
+    "options": [
+     "if … not",
+     "because",
+     "although"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"refund\" nghĩa là gì?",
+    "options": [
+     "hoàn tiền",
+     "giảm giá",
+     "bảo hiểm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"warning\" nghĩa là gì?",
+    "options": [
+     "cảnh báo",
+     "khẩn cấp",
+     "lời khuyên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"kem chống nắng\"",
+    "answer": [
+     "sunscreen"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Quá khứ của \"freeze\"",
+    "answer": [
+     "froze"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "If you don't bring a warm jacket, you'll freeze!",
+    "q_vi": "Cần mang gì?",
+    "options": [
+     "áo ấm",
+     "kem chống nắng",
+     "ô"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The cable car doesn't run if there is a storm warning.",
+    "q_vi": "Khi nào cáp treo không chạy?",
+    "options": [
+     "khi có cảnh báo bão",
+     "buổi tối",
+     "cuối tuần"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "If you book at least thirty days before the tour, you get a ten percent discount.",
+    "q_vi": "How big is the discount?",
+    "options": [
+     "ten percent",
+     "thirty percent"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

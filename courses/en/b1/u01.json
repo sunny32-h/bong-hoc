@@ -1,0 +1,895 @@
+{
+ "id": "en-b1-u01",
+ "course": "en",
+ "level": "B1",
+ "order": 1,
+ "title": "Recent activities",
+ "title_vi": "Gần đây",
+ "can_do_vi": [
+  "Tôi có thể nói về những việc gần đây mình đang làm.",
+  "Tôi dùng hiện tại hoàn thành tiếp diễn cho hoạt động bắt đầu trong quá khứ và còn tiếp diễn.",
+  "Tôi giải thích được vì sao ai đó trông mệt, bận hay lấm lem."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u01-v01",
+   "lemma": "explore",
+   "pos": "verb",
+   "s3": "explores",
+   "past": "explored",
+   "meaning_vi": "khám phá",
+   "examples": [
+    {
+     "en": "We've been exploring the Old Quarter all morning.",
+     "vi": "Cả buổi sáng chúng tôi khám phá phố cổ."
+    }
+   ],
+   "forms": [
+    "exploring"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v02",
+   "lemma": "organize",
+   "pos": "verb",
+   "s3": "organizes",
+   "past": "organized",
+   "meaning_vi": "tổ chức, sắp xếp",
+   "examples": [
+    {
+     "en": "I've been organizing the tour for weeks.",
+     "vi": "Mấy tuần nay tôi lo tổ chức tour."
+    }
+   ],
+   "tip_vi": "Mỹ viết organize; Anh viết organise.",
+   "forms": [
+    "organizing"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v03",
+   "lemma": "research",
+   "pos": "verb",
+   "s3": "researches",
+   "past": "researched",
+   "meaning_vi": "nghiên cứu, tìm hiểu",
+   "examples": [
+    {
+     "en": "She has been researching the history of Hue.",
+     "vi": "Cô ấy đang tìm hiểu lịch sử Huế."
+    }
+   ],
+   "forms": [
+    "researching"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v04",
+   "lemma": "renovate",
+   "pos": "verb",
+   "s3": "renovates",
+   "past": "renovated",
+   "meaning_vi": "cải tạo, sửa sang",
+   "examples": [
+    {
+     "en": "They've been renovating the hotel since January.",
+     "vi": "Họ cải tạo khách sạn từ tháng Một."
+    }
+   ],
+   "forms": [
+    "renovating"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v05",
+   "lemma": "hike",
+   "pos": "verb",
+   "s3": "hikes",
+   "past": "hiked",
+   "meaning_vi": "đi bộ đường dài",
+   "examples": [
+    {
+     "en": "We've been hiking for six hours.",
+     "vi": "Chúng tôi đi bộ được sáu tiếng rồi."
+    }
+   ],
+   "forms": [
+    "hiking"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v06",
+   "lemma": "project",
+   "pos": "noun",
+   "article": "a",
+   "plural": "projects",
+   "plural_sound": "s",
+   "meaning_vi": "dự án",
+   "examples": [
+    {
+     "en": "I've been working on a new project.",
+     "vi": "Tôi đang làm một dự án mới."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v07",
+   "lemma": "schedule",
+   "pos": "noun",
+   "article": "a",
+   "plural": "schedules",
+   "plural_sound": "z",
+   "meaning_vi": "lịch trình",
+   "examples": [
+    {
+     "en": "Our schedule is very full this week.",
+     "vi": "Lịch trình tuần này rất kín."
+    }
+   ],
+   "tip_vi": "Mỹ đọc /ˈskɛdʒul/.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v08",
+   "lemma": "presentation",
+   "pos": "noun",
+   "article": "a",
+   "plural": "presentations",
+   "plural_sound": "z",
+   "meaning_vi": "bài thuyết trình",
+   "examples": [
+    {
+     "en": "I've been preparing my presentation all day.",
+     "vi": "Cả ngày tôi chuẩn bị bài thuyết trình."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v09",
+   "lemma": "report",
+   "pos": "noun",
+   "article": "a",
+   "plural": "reports",
+   "plural_sound": "s",
+   "meaning_vi": "báo cáo",
+   "examples": [
+    {
+     "en": "She has written three reports this week.",
+     "vi": "Tuần này cô ấy đã viết ba bản báo cáo."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v10",
+   "lemma": "traffic",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "giao thông",
+   "collocations": [
+    "heavy traffic",
+    "traffic jam"
+   ],
+   "examples": [
+    {
+     "en": "We've been sitting in traffic for an hour.",
+     "vi": "Chúng tôi kẹt xe một tiếng rồi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v11",
+   "lemma": "deadline",
+   "pos": "noun",
+   "article": "a",
+   "plural": "deadlines",
+   "plural_sound": "z",
+   "meaning_vi": "hạn chót",
+   "examples": [
+    {
+     "en": "The deadline for the report is Friday.",
+     "vi": "Hạn nộp báo cáo là thứ sáu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v12",
+   "lemma": "line",
+   "pos": "noun",
+   "article": "a",
+   "plural": "lines",
+   "plural_sound": "z",
+   "meaning_vi": "hàng (người xếp hàng); dòng",
+   "examples": [
+    {
+     "en": "We've been waiting in line for forty minutes.",
+     "vi": "Chúng tôi xếp hàng bốn mươi phút rồi."
+    }
+   ],
+   "tip_vi": "Mỹ: wait in line; Anh: queue.",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v13",
+   "lemma": "busy",
+   "pos": "adj",
+   "meaning_vi": "bận",
+   "examples": [
+    {
+     "en": "I've been really busy lately.",
+     "vi": "Dạo này tôi bận lắm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v14",
+   "lemma": "tired",
+   "pos": "adj",
+   "meaning_vi": "mệt",
+   "examples": [
+    {
+     "en": "You look tired. Have you been working late?",
+     "vi": "Trông bạn mệt quá. Bạn làm muộn à?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v15",
+   "lemma": "exhausted",
+   "pos": "adj",
+   "meaning_vi": "kiệt sức",
+   "examples": [
+    {
+     "en": "After the trek, everyone was exhausted.",
+     "vi": "Sau chuyến leo núi, ai cũng kiệt sức."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u01-v16",
+   "lemma": "lately",
+   "pos": "adv",
+   "meaning_vi": "dạo này, gần đây",
+   "examples": [
+    {
+     "en": "What have you been doing lately?",
+     "vi": "Dạo này bạn làm gì?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can talk about what I have been doing recently.",
+  "I can use the present perfect continuous for activities that started in the past and continue now.",
+  "I can explain why someone looks tired, busy or dirty."
+ ],
+ "grammar": {
+  "id": "en-g-pp-continuous",
+  "title": "Present perfect continuous",
+  "title_vi": "Hiện tại hoàn thành tiếp diễn",
+  "explain": [
+   "Form: have/has + been + verb-ing: I have been waiting. She has been working.",
+   "Use it for an activity that started in the past and is still happening, often with for, since or How long…?: We've been waiting for an hour. How long have you been learning English?",
+   "Use it to explain a present result we can see: You look tired. — I've been working all day. Your hands are dirty. — I've been painting.",
+   "The present perfect simple focuses on the result or number: I've written three reports. The continuous focuses on the activity: I've been writing reports all morning.",
+   "State verbs (know, like, have = own, believe) are not used in the continuous: I've known her for years (not I've been knowing)."
+  ],
+  "explain_vi": [
+   "Cấu tạo: have/has + been + V-ing: I have been waiting.",
+   "Dùng cho hoạt động bắt đầu trong quá khứ và vẫn đang diễn ra, hay đi với for, since, How long…?: We've been waiting for an hour.",
+   "Dùng để giải thích kết quả nhìn thấy ở hiện tại: You look tired. — I've been working all day (tôi làm việc cả ngày).",
+   "Hiện tại hoàn thành đơn nhấn vào KẾT QUẢ/SỐ LƯỢNG: I've written three reports. Dạng tiếp diễn nhấn vào QUÁ TRÌNH: I've been writing reports all morning.",
+   "Động từ chỉ trạng thái (know, like, have = sở hữu) không dùng tiếp diễn: I've known her for years."
+  ],
+  "table": {
+   "head": [
+    "",
+    "present perfect simple",
+    "present perfect continuous"
+   ],
+   "rows": [
+    [
+     "focus",
+     "result, how many",
+     "activity, how long"
+    ],
+    [
+     "example",
+     "I've read two books.",
+     "I've been reading all afternoon."
+    ],
+    [
+     "question",
+     "How many tours have you led?",
+     "How long have you been working here?"
+    ],
+    [
+     "state verbs",
+     "I've known him for years.",
+     "–"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"Tôi đợi một tiếng rồi\", \"dạo này tôi đang học…\". Tiếng Anh cần have/has been + V-ing. Lỗi hay gặp: dùng hiện tại tiếp diễn (\"I am waiting for an hour\"), quên been (\"I have waiting\"), và dùng tiếp diễn với động từ trạng thái (\"I've been knowing her\").",
+  "correct": [
+   "We've been waiting for an hour.",
+   "How long have you been learning English?",
+   "You look tired. — I've been working all day.",
+   "I've known her since 2019."
+  ],
+  "wrong": [
+   {
+    "text": "I am waiting here for an hour.",
+    "fix": "I've been waiting here for an hour.",
+    "why_vi": "Từ quá khứ đến nay → have been + V-ing."
+   },
+   {
+    "text": "She has been work here since May.",
+    "fix": "She has been working here since May.",
+    "why_vi": "been + V-ing."
+   },
+   {
+    "text": "I've been knowing him for years.",
+    "fix": "I've known him for years.",
+    "why_vi": "know là động từ trạng thái."
+   },
+   {
+    "text": "I've been writing three reports today.",
+    "fix": "I've written three reports today.",
+    "why_vi": "Nói số lượng/kết quả → hiện tại hoàn thành đơn."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Gặp lại bạn cũ",
+  "lines": [
+   {
+    "speaker": "Nam",
+    "text": "Hi Mai! I haven't seen you for ages. What have you been doing?",
+    "vi": "Chào Mai! Lâu lắm không gặp. Dạo này cậu làm gì?"
+   },
+   {
+    "speaker": "Mai",
+    "text": "I've been working at a hotel in Da Nang since March.",
+    "vi": "Mình làm ở một khách sạn ở Đà Nẵng từ tháng Ba."
+   },
+   {
+    "speaker": "Nam",
+    "text": "You look tired. Have you been working long hours?",
+    "vi": "Trông cậu mệt. Cậu làm nhiều giờ à?"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Yes, it's high season, so I've been doing night shifts too.",
+    "vi": "Ừ, đang mùa cao điểm nên mình còn làm cả ca đêm."
+   },
+   {
+    "speaker": "Nam",
+    "text": "I've been studying for the IELTS. I've done six practice tests so far.",
+    "vi": "Mình thì đang ôn IELTS. Đến giờ mình làm được sáu đề luyện rồi."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Where has Mai been working?",
+    "options": [
+     "at a hotel in Da Nang",
+     "at a school",
+     "in Hanoi"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why does Mai look tired?",
+    "options": [
+     "She has been doing night shifts.",
+     "She has been sick.",
+     "She has been traveling."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How many practice tests has Nam done?",
+    "options": [
+     "six",
+     "two",
+     "ten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Email cập nhật công việc",
+  "text": "Hi Tom,\nSorry I haven't written for a while. I've been really busy lately. Since January, my company has been renovating the old hotel near the river, and I've been organizing the opening party. I've also been researching local artists, because we want to show their paintings in the lobby. So far, we've found eight artists. The deadline is next Friday, so I've been working late every evening. But it's exciting! How have you been?\nBest,\nLinh",
+  "vi": "Chào Tom,\nXin lỗi lâu rồi mình không viết. Dạo này mình bận lắm. Từ tháng Một công ty mình đang cải tạo khách sạn cũ gần sông, và mình lo tổ chức tiệc khai trương. Mình cũng đang tìm hiểu các họa sĩ địa phương vì muốn trưng tranh của họ ở sảnh. Đến giờ đã tìm được tám họa sĩ. Hạn chót là thứ sáu tuần sau nên tối nào mình cũng làm muộn. Nhưng thú vị lắm! Cậu dạo này thế nào?\nThân,\nLinh",
+  "questions": [
+   {
+    "q_vi": "What has the company been doing since January?",
+    "options": [
+     "renovating an old hotel",
+     "building a new school",
+     "organizing tours"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "How many artists have they found so far?",
+    "options": [
+     "eight",
+     "eighteen",
+     "three"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why has Linh been working late?",
+    "options": [
+     "The deadline is next Friday.",
+     "She likes the night.",
+     "Her boss is ill."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "What have you been doing lately?",
+    "vi": "Dạo này bạn làm gì?"
+   },
+   {
+    "text": "I've been working at a hotel since March.",
+    "vi": "Tôi làm ở một khách sạn từ tháng Ba."
+   },
+   {
+    "text": "We've been waiting in line for forty minutes.",
+    "vi": "Chúng tôi xếp hàng bốn mươi phút rồi."
+   },
+   {
+    "text": "You look tired. Have you been working late?",
+    "vi": "Trông bạn mệt. Bạn làm muộn à?"
+   },
+   {
+    "text": "I've written three reports today.",
+    "vi": "Hôm nay tôi đã viết ba bản báo cáo."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "We've been waiting for an hour.",
+    "vi": "Chúng tôi đợi một tiếng rồi."
+   },
+   {
+    "answer": "How long have you been learning English?",
+    "vi": "Bạn học tiếng Anh được bao lâu rồi?"
+   },
+   {
+    "answer": "I've been working all day.",
+    "vi": "Tôi làm việc cả ngày."
+   },
+   {
+    "answer": "She has been researching the history of Hue.",
+    "vi": "Cô ấy đang tìm hiểu lịch sử Huế."
+   },
+   {
+    "answer": "I've known him for years.",
+    "vi": "Tôi quen anh ấy nhiều năm rồi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "We've been ___ for two hours.",
+    "vi": "Chúng tôi đi bộ hai tiếng rồi.",
+    "options": [
+     "hiking",
+     "hiked",
+     "hike"
+    ],
+    "answer": "hiking",
+    "hint_vi": "been + V-ing"
+   },
+   {
+    "text": "How long ___ you been living here?",
+    "vi": "Bạn sống ở đây bao lâu rồi?",
+    "options": [
+     "have",
+     "are",
+     "did"
+    ],
+    "answer": "have",
+    "hint_vi": "have … been + V-ing"
+   },
+   {
+    "text": "She ___ been working here since 2021.",
+    "vi": "Cô ấy làm ở đây từ 2021.",
+    "options": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": "has",
+    "hint_vi": "she → has"
+   },
+   {
+    "text": "I've ___ him since we were children.",
+    "vi": "Tôi quen anh ấy từ hồi nhỏ.",
+    "options": [
+     "known",
+     "been knowing",
+     "know"
+    ],
+    "answer": "known",
+    "hint_vi": "know: không dùng tiếp diễn"
+   },
+   {
+    "text": "I've ___ five emails this morning.",
+    "vi": "Sáng nay tôi viết năm email.",
+    "options": [
+     "written",
+     "been writing"
+    ],
+    "answer": "written",
+    "hint_vi": "số lượng → hiện tại hoàn thành đơn"
+   },
+   {
+    "text": "Your hands are dirty. — I've ___ painting.",
+    "vi": "Tay bạn bẩn. — Tôi vừa sơn.",
+    "options": [
+     "been",
+     "be",
+     "being"
+    ],
+    "answer": "been",
+    "hint_vi": "have been + V-ing"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "What have you been doing?",
+    "vi": "Bạn đang làm gì vậy?"
+   },
+   {
+    "text": "We've been waiting for an hour.",
+    "vi": "Chúng tôi đợi một tiếng rồi."
+   },
+   {
+    "text": "I've been really busy lately.",
+    "vi": "Dạo này tôi rất bận."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Xin lỗi khách vì phải chờ",
+   "scene_vi": "Đoàn đã chờ xe ở sảnh khá lâu; bà Clark sốt ruột.",
+   "turns": [
+    {
+     "speaker": "Mrs. Clark",
+     "text": "We've been waiting here for thirty minutes!",
+     "vi": "Chúng tôi đã chờ ở đây ba mươi phút rồi!"
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm so sorry. The bus has been sitting in heavy traffic.",
+       "ok": true,
+       "why_vi": "Xin lỗi + giải thích bằng hiện tại hoàn thành tiếp diễn."
+      },
+      {
+       "text": "Sorry. The bus is sitting in traffic since 8 o'clock.",
+       "ok": false,
+       "why_vi": "since + đến nay → has been sitting."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Clark",
+     "text": "How long will it take?",
+     "vi": "Còn bao lâu nữa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "About ten minutes. I've been talking to the driver, and he's almost here.",
+       "ok": true,
+       "why_vi": "Cập nhật thông tin rõ."
+      },
+      {
+       "text": "I've been talk to the driver.",
+       "ok": false,
+       "why_vi": "been + V-ing: talking."
+      }
+     ]
+    },
+    {
+     "speaker": "Mrs. Clark",
+     "text": "OK. Can we sit somewhere?",
+     "vi": "Được. Có chỗ nào ngồi không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Of course. Please sit in the café. I'll bring you some water.",
+       "ok": true,
+       "why_vi": "Đề nghị chu đáo."
+      },
+      {
+       "text": "You have been sitting already.",
+       "ok": false,
+       "why_vi": "Không lịch sự và không đúng tình huống."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "I",
+     "am",
+     "waiting",
+     "here",
+     "for",
+     "an",
+     "hour."
+    ],
+    "wrong": 1,
+    "fix": "have been",
+    "why_vi": "Đến nay → have been waiting."
+   },
+   {
+    "words": [
+     "She",
+     "has",
+     "been",
+     "work",
+     "here",
+     "since",
+     "May."
+    ],
+    "wrong": 3,
+    "fix": "working",
+    "why_vi": "been + V-ing."
+   },
+   {
+    "words": [
+     "She",
+     "have",
+     "been",
+     "working",
+     "here",
+     "since",
+     "May."
+    ],
+    "wrong": 1,
+    "fix": "has",
+    "why_vi": "she → has."
+   },
+   {
+    "words": [
+     "We've",
+     "been",
+     "waiting",
+     "since",
+     "an",
+     "hour."
+    ],
+    "wrong": 3,
+    "fix": "for",
+    "why_vi": "Khoảng thời gian → for."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "exhausting hike",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "project",
+    "answer": "a",
+    "why_vi": "/p/ là phụ âm"
+   },
+   {
+    "word": "hour-long line",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "busy schedule",
+    "answer": "a",
+    "why_vi": "/b/ là phụ âm"
+   },
+   {
+    "word": "urgent report",
+    "answer": "an",
+    "why_vi": "/ɜ/ là nguyên âm"
+   },
+   {
+    "word": "university project",
+    "answer": "a",
+    "why_vi": "/j/ là phụ âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I ___ English for three years.",
+    "options": [
+     "have been learning",
+     "am learning",
+     "learn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She's tired because she ___ all day.",
+    "options": [
+     "has been working",
+     "is work",
+     "works"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "I ___ this book twice.",
+    "options": [
+     "have read",
+     "have been reading"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We ___ each other since school.",
+    "options": [
+     "have known",
+     "have been knowing",
+     "know"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "How long ___ waiting?",
+    "options": [
+     "have you been",
+     "are you",
+     "did you"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"deadline\" nghĩa là gì?",
+    "options": [
+     "hạn chót",
+     "lịch trình",
+     "dự án"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"exhausted\" nghĩa là gì?",
+    "options": [
+     "kiệt sức",
+     "bận",
+     "vui"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"giao thông\"",
+    "answer": [
+     "traffic"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "I have ___ waiting. (been/being)",
+    "answer": [
+     "been"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I've been working at a hotel in Da Nang since March.",
+    "q_vi": "Mai làm ở khách sạn từ khi nào?",
+    "options": [
+     "tháng Ba",
+     "tháng Năm",
+     "năm ngoái"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "I've done six practice tests so far.",
+    "q_vi": "Nam làm được mấy đề luyện?",
+    "options": [
+     "sáu",
+     "hai",
+     "mười"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "The deadline is next Friday, so I've been working late every evening.",
+    "q_vi": "When is the deadline?",
+    "options": [
+     "next Friday",
+     "today"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

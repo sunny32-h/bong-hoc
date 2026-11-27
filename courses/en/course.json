@@ -241,28 +241,32 @@
      "order": 0,
      "title": "Life so far",
      "title_vi": "Cuộc sống đến giờ",
-     "grammar_vi": "Present perfect vs past simple"
+     "grammar_vi": "Present perfect vs past simple",
+     "file": "b1/u00.json"
     },
     {
      "id": "en-b1-u01",
      "order": 1,
      "title": "Recent activities",
      "title_vi": "Gần đây",
-     "grammar_vi": "Present perfect continuous"
+     "grammar_vi": "Present perfect continuous",
+     "file": "b1/u01.json"
     },
     {
      "id": "en-b1-u02",
      "order": 2,
      "title": "If…",
      "title_vi": "Nếu…",
-     "grammar_vi": "Điều kiện loại 0, 1"
+     "grammar_vi": "Điều kiện loại 0, 1",
+     "file": "b1/u02.json"
     },
     {
      "id": "en-b1-u03",
      "order": 3,
      "title": "Imagine",
      "title_vi": "Tưởng tượng",
-     "grammar_vi": "Điều kiện loại 2"
+     "grammar_vi": "Điều kiện loại 2",
+     "file": "b1/u03.json"
     },
     {
      "id": "en-b1-u04",
