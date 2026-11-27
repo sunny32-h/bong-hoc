@@ -1,0 +1,866 @@
+{
+ "id": "en-b1-u10",
+ "course": "en",
+ "level": "B1",
+ "order": 10,
+ "title": "Must be…",
+ "title_vi": "Chắc là…",
+ "can_do_vi": [
+  "Tôi đoán được về hiện tại với must, might, may, could, can't.",
+  "Tôi nói được mình chắc chắn đến mức nào.",
+  "Tôi giải thích được lý do có thể của một vấn đề."
+ ],
+ "vocab": [
+  {
+   "id": "en-b1-u10-v01",
+   "lemma": "might",
+   "pos": "modal",
+   "meaning_vi": "có thể (không chắc)",
+   "examples": [
+    {
+     "en": "He might be stuck in traffic.",
+     "vi": "Có thể anh ấy bị kẹt xe."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v02",
+   "lemma": "may",
+   "pos": "modal",
+   "meaning_vi": "có thể; được phép",
+   "examples": [
+    {
+     "en": "The museum may be closed on Mondays.",
+     "vi": "Bảo tàng có thể đóng cửa thứ hai."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v03",
+   "lemma": "evidence",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "bằng chứng",
+   "examples": [
+    {
+     "en": "There's no evidence that he took the money.",
+     "vi": "Không có bằng chứng anh ấy lấy tiền."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v04",
+   "lemma": "clue",
+   "pos": "noun",
+   "article": "a",
+   "plural": "clues",
+   "plural_sound": "z",
+   "meaning_vi": "manh mối",
+   "examples": [
+    {
+     "en": "The wet umbrella is a clue: it must be raining.",
+     "vi": "Cái ô ướt là manh mối: chắc trời đang mưa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v05",
+   "lemma": "footprint",
+   "pos": "noun",
+   "article": "a",
+   "plural": "footprints",
+   "plural_sound": "s",
+   "meaning_vi": "dấu chân",
+   "examples": [
+    {
+     "en": "These footprints must be from a big animal.",
+     "vi": "Những dấu chân này chắc của một con vật to."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v06",
+   "lemma": "mystery",
+   "pos": "noun",
+   "article": "a",
+   "plural": "mysteries",
+   "plural_sound": "z",
+   "meaning_vi": "điều bí ẩn",
+   "examples": [
+    {
+     "en": "Where the key went is still a mystery.",
+     "vi": "Chìa khóa đi đâu vẫn là điều bí ẩn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v07",
+   "lemma": "reason",
+   "pos": "noun",
+   "article": "a",
+   "plural": "reasons",
+   "plural_sound": "z",
+   "meaning_vi": "lý do",
+   "examples": [
+    {
+     "en": "There might be a good reason for the delay.",
+     "vi": "Có thể có lý do chính đáng cho sự chậm trễ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v08",
+   "lemma": "explanation",
+   "pos": "noun",
+   "article": "an",
+   "plural": "explanations",
+   "plural_sound": "z",
+   "meaning_vi": "lời giải thích",
+   "examples": [
+    {
+     "en": "There must be a simple explanation.",
+     "vi": "Chắc hẳn có lời giải thích đơn giản."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v09",
+   "lemma": "detective",
+   "pos": "noun",
+   "article": "a",
+   "plural": "detectives",
+   "plural_sound": "z",
+   "meaning_vi": "thám tử",
+   "examples": [
+    {
+     "en": "You'd make a good detective!",
+     "vi": "Bạn có thể làm thám tử giỏi đấy!"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v10",
+   "lemma": "guess",
+   "pos": "verb",
+   "s3": "guesses",
+   "past": "guessed",
+   "meaning_vi": "đoán",
+   "examples": [
+    {
+     "en": "Can you guess where I'm from?",
+     "vi": "Bạn đoán được tôi đến từ đâu không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v11",
+   "lemma": "suppose",
+   "pos": "verb",
+   "s3": "supposes",
+   "past": "supposed",
+   "meaning_vi": "cho rằng",
+   "examples": [
+    {
+     "en": "I suppose she must be tired after the flight.",
+     "vi": "Tôi cho rằng cô ấy chắc mệt sau chuyến bay."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v12",
+   "lemma": "wonder",
+   "pos": "verb",
+   "s3": "wonders",
+   "past": "wondered",
+   "meaning_vi": "tự hỏi",
+   "examples": [
+    {
+     "en": "I wonder why the bus is late.",
+     "vi": "Tôi tự hỏi vì sao xe buýt muộn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v13",
+   "lemma": "notice",
+   "pos": "verb",
+   "s3": "notices",
+   "past": "noticed",
+   "meaning_vi": "để ý, nhận thấy",
+   "examples": [
+    {
+     "en": "Did you notice anything strange?",
+     "vi": "Bạn có để ý điều gì lạ không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v14",
+   "lemma": "possible",
+   "pos": "adj",
+   "meaning_vi": "có thể xảy ra",
+   "examples": [
+    {
+     "en": "It's possible that the shop is closed.",
+     "vi": "Có thể cửa hàng đóng cửa."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v15",
+   "lemma": "impossible",
+   "pos": "adj",
+   "meaning_vi": "không thể",
+   "examples": [
+    {
+     "en": "It's impossible to see everything in one day.",
+     "vi": "Không thể xem hết mọi thứ trong một ngày."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "en-b1-u10-v16",
+   "lemma": "certain",
+   "pos": "adj",
+   "meaning_vi": "chắc chắn",
+   "examples": [
+    {
+     "en": "I'm not certain, but it might be his phone.",
+     "vi": "Tôi không chắc, nhưng có thể là điện thoại của anh ấy."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "I can make guesses about the present using must, might, may, could and can't.",
+  "I can say how sure I am about something.",
+  "I can explain possible reasons for a problem."
+ ],
+ "grammar": {
+  "id": "en-g-modals-deduction",
+  "title": "Modals of deduction (present)",
+  "title_vi": "Động từ khuyết thiếu chỉ phỏng đoán (hiện tại)",
+  "explain": [
+   "must = I'm almost sure it's true: She's been working all day. She must be tired.",
+   "can't = I'm almost sure it's NOT true: He can't be at home. His car isn't there. (Don't use mustn't for this!)",
+   "might / may / could = it's possible: The bus might be late. She may be in the meeting. It could be his.",
+   "Use the base form after the modal: must be, might know, can't have. For actions happening now: must be + -ing: They must be sleeping.",
+   "Compare: must for deduction (I'm sure) vs must for obligation (you have to): You must show your ticket."
+  ],
+  "explain_vi": [
+   "must = gần như chắc chắn đúng: She must be tired (chắc chắn cô ấy mệt).",
+   "can't = gần như chắc chắn KHÔNG đúng: He can't be at home (không thể nào anh ấy ở nhà). Không dùng mustn't cho nghĩa này!",
+   "might / may / could = có thể: The bus might be late.",
+   "Sau modal dùng nguyên mẫu: must be, might know. Việc đang xảy ra: must be + V-ing.",
+   "Phân biệt must (phỏng đoán) với must (bắt buộc) đã học ở A2."
+  ],
+  "table": {
+   "head": [
+    "how sure?",
+    "modal",
+    "example"
+   ],
+   "rows": [
+    [
+     "~95% yes",
+     "must",
+     "He must be at work."
+    ],
+    [
+     "~50%",
+     "might / may / could",
+     "He might be at work."
+    ],
+    [
+     "~95% no",
+     "can't",
+     "He can't be at work. It's Sunday."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"chắc là\", \"có lẽ\", \"không thể nào\". Tiếng Anh: must (chắc là), might/may/could (có lẽ), can't (không thể nào). Lỗi hay gặp: dùng mustn't để nói \"chắc chắn không\" (sai, phải là can't), và \"must to be\".",
+  "correct": [
+   "She must be tired after the long flight.",
+   "He can't be at home. His car isn't there.",
+   "The bus might be stuck in traffic.",
+   "They must be sleeping. The lights are off."
+  ],
+  "wrong": [
+   {
+    "text": "He mustn't be at home. His car is gone.",
+    "fix": "He can't be at home. His car is gone.",
+    "why_vi": "Chắc chắn không → can't."
+   },
+   {
+    "text": "She must to be tired.",
+    "fix": "She must be tired.",
+    "why_vi": "Sau modal không có to."
+   },
+   {
+    "text": "It might is his phone.",
+    "fix": "It might be his phone.",
+    "why_vi": "might + nguyên mẫu: be."
+   },
+   {
+    "text": "They must sleep now. The lights are off.",
+    "fix": "They must be sleeping now. The lights are off.",
+    "why_vi": "Việc đang xảy ra → must be + V-ing."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Một vị khách chưa xuống sảnh",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Everyone is here except Mr. Jones. Where could he be?",
+    "vi": "Mọi người đủ cả trừ ông Jones. Ông ấy có thể ở đâu nhỉ?"
+   },
+   {
+    "speaker": "Guest",
+    "text": "He might be having breakfast. He loves the pho here.",
+    "vi": "Có thể ông ấy đang ăn sáng. Ông ấy mê phở ở đây."
+   },
+   {
+    "speaker": "Guide",
+    "text": "He can't be in the restaurant. I've just been there.",
+    "vi": "Không thể ở nhà hàng được. Tôi vừa ở đó."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Then he must be still sleeping. He was very tired last night.",
+    "vi": "Vậy chắc ông ấy vẫn đang ngủ. Tối qua ông ấy rất mệt."
+   },
+   {
+    "speaker": "Guide",
+    "text": "I'll call his room. If there's no answer, the receptionist may have a key.",
+    "vi": "Tôi sẽ gọi lên phòng. Nếu không ai nghe, lễ tân có thể có chìa khóa."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Who is missing?",
+    "options": [
+     "Mr. Jones",
+     "the driver",
+     "the receptionist"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why can't he be in the restaurant?",
+    "options": [
+     "The guide has just been there.",
+     "It's closed.",
+     "He doesn't like pho."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What does the guest think in the end?",
+    "options": [
+     "He must still be sleeping.",
+     "He must be shopping.",
+     "He might be at the airport."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bí ẩn chiếc chìa khóa",
+  "text": "When Lan arrived at the office, she noticed that the door was open. That's strange, she thought. Someone must be inside. She looked around. There were wet footprints on the floor, so the person must have an umbrella. Her boss can't be here, because he's on vacation in Japan. It might be the cleaner, but she usually comes in the afternoon. Then Lan heard a voice from the kitchen: \"Surprise! Happy birthday!\" It was her colleagues. There was a simple explanation after all.",
+  "vi": "Khi Lan đến văn phòng, cô để ý thấy cửa mở. Lạ thật, cô nghĩ. Chắc có ai ở trong. Cô nhìn quanh. Có những dấu chân ướt trên sàn, nên người đó chắc có ô. Sếp không thể ở đây, vì ông đang nghỉ ở Nhật. Có thể là cô lao công, nhưng cô ấy thường đến buổi chiều. Rồi Lan nghe tiếng từ phòng bếp: \"Bất ngờ chưa! Chúc mừng sinh nhật!\" Đó là các đồng nghiệp. Hóa ra có lời giải thích đơn giản.",
+  "questions": [
+   {
+    "q_vi": "What did Lan notice first?",
+    "options": [
+     "The door was open.",
+     "The lights were off.",
+     "Her bag was missing."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why can't it be her boss?",
+    "options": [
+     "He's on vacation in Japan.",
+     "He's sick.",
+     "He never comes early."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Who was in the office?",
+    "options": [
+     "her colleagues",
+     "a thief",
+     "the cleaner"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "She must be tired after the long flight.",
+    "vi": "Chắc cô ấy mệt sau chuyến bay dài."
+   },
+   {
+    "text": "He can't be at home. His car isn't there.",
+    "vi": "Anh ấy không thể ở nhà. Xe không có ở đó."
+   },
+   {
+    "text": "The bus might be stuck in traffic.",
+    "vi": "Có thể xe buýt bị kẹt xe."
+   },
+   {
+    "text": "There must be a simple explanation.",
+    "vi": "Chắc hẳn có lời giải thích đơn giản."
+   },
+   {
+    "text": "I wonder why the museum is closed.",
+    "vi": "Tôi tự hỏi vì sao bảo tàng đóng cửa."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "She must be tired.",
+    "vi": "Chắc cô ấy mệt."
+   },
+   {
+    "answer": "He can't be at home.",
+    "vi": "Anh ấy không thể ở nhà."
+   },
+   {
+    "answer": "It might be his phone.",
+    "vi": "Có thể là điện thoại của anh ấy."
+   },
+   {
+    "answer": "They must be sleeping.",
+    "vi": "Chắc họ đang ngủ."
+   },
+   {
+    "answer": "I wonder where she is.",
+    "vi": "Tôi tự hỏi cô ấy ở đâu."
+   }
+  ],
+  "gap": [
+   {
+    "text": "You've been walking all day. You ___ be hungry.",
+    "vi": "Bạn đi bộ cả ngày rồi. Chắc bạn đói.",
+    "options": [
+     "must",
+     "can't",
+     "mustn't"
+    ],
+    "answer": "must",
+    "hint_vi": "chắc chắn → must"
+   },
+   {
+    "text": "That ___ be Tom. He's in Australia.",
+    "vi": "Đó không thể là Tom. Anh ấy đang ở Úc.",
+    "options": [
+     "can't",
+     "mustn't",
+     "might"
+    ],
+    "answer": "can't",
+    "hint_vi": "chắc chắn không → can't"
+   },
+   {
+    "text": "I'm not sure. It ___ rain later.",
+    "vi": "Tôi không chắc. Lát nữa có thể mưa.",
+    "options": [
+     "might",
+     "must",
+     "can't"
+    ],
+    "answer": "might",
+    "hint_vi": "có thể → might"
+   },
+   {
+    "text": "The lights are off. They must be ___.",
+    "vi": "Đèn tắt rồi. Chắc họ đang ngủ.",
+    "options": [
+     "sleeping",
+     "sleep",
+     "slept"
+    ],
+    "answer": "sleeping",
+    "hint_vi": "đang xảy ra → must be + V-ing"
+   },
+   {
+    "text": "There must be a simple ___.",
+    "vi": "Chắc có lời giải thích đơn giản.",
+    "options": [
+     "explanation",
+     "evidence",
+     "mystery"
+    ],
+    "answer": "explanation",
+    "hint_vi": "lời giải thích"
+   },
+   {
+    "text": "Did you ___ anything strange?",
+    "vi": "Bạn có để ý điều gì lạ không?",
+    "options": [
+     "notice",
+     "wonder",
+     "guess"
+    ],
+    "answer": "notice",
+    "hint_vi": "để ý → notice"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "She must be tired.",
+    "vi": "Chắc cô ấy mệt."
+   },
+   {
+    "text": "It can't be true.",
+    "vi": "Không thể nào là thật."
+   },
+   {
+    "text": "He might be late.",
+    "vi": "Có thể anh ấy đến muộn."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Đoán lý do xe chưa đến",
+   "scene_vi": "Đoàn chờ xe ở bến tàu Hạ Long; ông Smith hỏi mày.",
+   "turns": [
+    {
+     "speaker": "Mr. Smith",
+     "text": "Why isn't our bus here yet?",
+     "vi": "Sao xe của chúng ta chưa đến?"
+    },
+    {
+     "choose": [
+      {
+       "text": "It might be stuck in traffic. It's a holiday today.",
+       "ok": true,
+       "why_vi": "Không chắc → might."
+      },
+      {
+       "text": "It must to be stuck in traffic.",
+       "ok": false,
+       "why_vi": "Sau must không có to."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Smith",
+     "text": "Could the driver be lost?",
+     "vi": "Tài xế có thể bị lạc không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "He can't be lost. He's driven this road hundreds of times.",
+       "ok": true,
+       "why_vi": "Chắc chắn không → can't."
+      },
+      {
+       "text": "He mustn't be lost. He knows the road.",
+       "ok": false,
+       "why_vi": "Chắc chắn không → can't, không phải mustn't."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Smith",
+     "text": "Look, there's a white bus coming!",
+     "vi": "Nhìn kìa, có xe màu trắng đến!"
+    },
+    {
+     "choose": [
+      {
+       "text": "That must be ours. I can see our company's name on it.",
+       "ok": true,
+       "why_vi": "Có bằng chứng → must."
+      },
+      {
+       "text": "That can't be ours. I can see our company's name.",
+       "ok": false,
+       "why_vi": "Có bằng chứng là của mình → must."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "He",
+     "mustn't",
+     "be",
+     "at",
+     "home.",
+     "His",
+     "car",
+     "is",
+     "gone."
+    ],
+    "wrong": 1,
+    "fix": "can't",
+    "why_vi": "Chắc chắn không → can't."
+   },
+   {
+    "words": [
+     "She",
+     "must",
+     "to",
+     "be",
+     "tired."
+    ],
+    "wrong": 2,
+    "fix": "–",
+    "why_vi": "Bỏ to (gõ –)."
+   },
+   {
+    "words": [
+     "It",
+     "might",
+     "is",
+     "his",
+     "phone."
+    ],
+    "wrong": 2,
+    "fix": "be",
+    "why_vi": "might + be."
+   },
+   {
+    "words": [
+     "They",
+     "must",
+     "be",
+     "sleep."
+    ],
+    "wrong": 3,
+    "fix": "sleeping.",
+    "why_vi": "must be + V-ing."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "explanation",
+    "answer": "an",
+    "why_vi": "/ɛ/ là nguyên âm"
+   },
+   {
+    "word": "unsolved mystery",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "clue",
+    "answer": "a",
+    "why_vi": "/k/ là phụ âm"
+   },
+   {
+    "word": "honest mistake",
+    "answer": "an",
+    "why_vi": "h câm"
+   },
+   {
+    "word": "detective",
+    "answer": "a",
+    "why_vi": "/d/ là phụ âm"
+   },
+   {
+    "word": "obvious reason",
+    "answer": "an",
+    "why_vi": "/ɑ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "He's been running. He ___ be thirsty.",
+    "options": [
+     "must",
+     "can't",
+     "mustn't"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "She ___ be his mother. She's too young.",
+    "options": [
+     "can't",
+     "must",
+     "might"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Không chắc: \"Có thể anh ấy ở văn phòng.\"",
+    "options": [
+     "He might be in the office.",
+     "He must be in the office.",
+     "He can't be in the office."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "They must ___ dinner now.",
+    "options": [
+     "be having",
+     "have having",
+     "having"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "It may be true.",
+     "It may is true.",
+     "It may to be true."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"evidence\" nghĩa là gì?",
+    "options": [
+     "bằng chứng",
+     "manh mối",
+     "lý do"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"wonder\" nghĩa là gì?",
+    "options": [
+     "tự hỏi",
+     "đoán",
+     "để ý"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"lý do\"",
+    "answer": [
+     "reason",
+     "a reason"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "\"Chắc chắn không\" (modal):",
+    "answer": [
+     "can't",
+     "cannot"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "He can't be in the restaurant. I've just been there.",
+    "q_vi": "Vì sao ông Jones không thể ở nhà hàng?",
+    "options": [
+     "hướng dẫn viên vừa ở đó",
+     "nhà hàng đóng cửa",
+     "ông không thích ăn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Then he must be still sleeping.",
+    "q_vi": "Khách đoán ông Jones đang làm gì?",
+    "options": [
+     "vẫn đang ngủ",
+     "đang ăn",
+     "đang mua sắm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Her boss can't be here, because he's on vacation in Japan.",
+    "q_vi": "Where is her boss?",
+    "options": [
+     "in Japan",
+     "in the office"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

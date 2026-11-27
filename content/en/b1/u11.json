@@ -1,0 +1,161 @@
+{
+ "id": "en-b1-u11", "level": "B1", "order": 11,
+ "title": "Polite questions", "title_vi": "Hỏi lịch sự",
+ "can_do": ["I can ask polite indirect questions: Could you tell me where …?", "I can use question tags to check information: It's open today, isn't it?", "I can ask hotel and museum staff for information politely."],
+ "can_do_vi": ["Tôi hỏi được câu hỏi gián tiếp lịch sự: Could you tell me where …?", "Tôi dùng câu hỏi đuôi để kiểm tra thông tin: It's open today, isn't it?", "Tôi hỏi thông tin nhân viên khách sạn, bảo tàng một cách lịch sự."],
+ "vocab": [
+  {"verb": "inform", "s3": "informs", "past": "informed", "vi": "thông báo, báo cho biết", "ex": "Could you inform the guests about the change?", "exvi": "Bạn báo cho khách về sự thay đổi được không?"},
+  {"verb": "confirm", "s3": "confirms", "past": "confirmed", "vi": "xác nhận", "ex": "Could you confirm the time of the tour?", "exvi": "Bạn xác nhận giúp giờ của tour được không?"},
+  {"verb": "require", "s3": "requires", "past": "required", "vi": "yêu cầu, đòi hỏi", "ex": "Do you know if a passport is required?", "exvi": "Bạn có biết có cần hộ chiếu không?"},
+  {"verb": "include", "s3": "includes", "past": "included", "vi": "bao gồm", "ex": "Breakfast is included, isn't it?", "exvi": "Bữa sáng có bao gồm phải không?", "forms": ["included"]},
+  {"verb": "request", "s3": "requests", "past": "requested", "vi": "yêu cầu (trang trọng)", "ex": "The guest requested a room with a view.", "exvi": "Khách yêu cầu phòng có tầm nhìn."},
+  {"noun": "direction", "art": "a", "pl": "directions", "ps": "z", "vi": "hướng; (số nhiều) chỉ đường", "ex": "Could you give me directions to the museum?", "exvi": "Bạn chỉ đường đến bảo tàng giúp tôi được không?"},
+  {"noun": "information", "nopl": true, "vi": "thông tin", "ex": "Do you know where I can get more information?", "exvi": "Bạn có biết tôi lấy thêm thông tin ở đâu không?", "tip": "Không đếm được: không nói an information, informations."},
+  {"noun": "detail", "art": "a", "pl": "details", "ps": "z", "vi": "chi tiết", "ex": "Could you send me the details by email?", "exvi": "Bạn gửi chi tiết qua email giúp tôi được không?"},
+  {"noun": "facility", "art": "a", "pl": "facilities", "ps": "z", "vi": "tiện nghi, cơ sở", "ex": "The hotel has excellent facilities.", "exvi": "Khách sạn có tiện nghi tuyệt vời."},
+  {"noun": "parking", "nopl": true, "vi": "chỗ đỗ xe", "ex": "Is there free parking at the hotel?", "exvi": "Khách sạn có chỗ đỗ xe miễn phí không?"},
+  {"noun": "entrance", "art": "an", "pl": "entrances", "ps": "iz", "vi": "lối vào", "ex": "Could you tell me where the entrance is?", "exvi": "Bạn chỉ giúp lối vào ở đâu được không?"},
+  {"noun": "exit", "art": "an", "pl": "exits", "ps": "s", "vi": "lối ra", "ex": "The exit is on the left, isn't it?", "exvi": "Lối ra ở bên trái phải không?"},
+  {"word": "exactly", "pos": "adv", "vi": "chính xác", "ex": "Do you know exactly what time it closes?", "exvi": "Bạn có biết chính xác mấy giờ đóng cửa không?"},
+  {"word": "actually", "pos": "adv", "vi": "thật ra", "ex": "Actually, the museum is closed on Mondays.", "exvi": "Thật ra bảo tàng đóng cửa thứ hai."},
+  {"word": "convenient", "pos": "adj", "vi": "thuận tiện", "ex": "Would ten o'clock be convenient for you?", "exvi": "Mười giờ có tiện cho anh/chị không?"},
+  {"word": "accessible", "pos": "adj", "vi": "có lối đi cho xe lăn; dễ tiếp cận", "ex": "Is the museum wheelchair accessible?", "exvi": "Bảo tàng có lối cho xe lăn không?"}
+ ],
+ "grammar": {
+  "id": "en-g-indirect-questions-tags",
+  "title": "Indirect questions and question tags",
+  "title_vi": "Câu hỏi gián tiếp và câu hỏi đuôi",
+  "explain": [
+   "Indirect questions are more polite. Start with Could you tell me …? / Do you know …? / I wonder …, then use statement word order (no do/does/did): Where is the station? → Could you tell me where the station is?",
+   "Yes/no questions use if or whether: Is breakfast included? → Do you know if breakfast is included?",
+   "Question tags check information. Positive sentence → negative tag; negative sentence → positive tag: It's open today, isn't it? You don't eat meat, do you?",
+   "The tag uses the same auxiliary as the sentence: You've been here before, haven't you? She can swim, can't she? With no auxiliary, use do/does/did: He lives in Hue, doesn't he?",
+   "Special: I'm right, aren't I? Let's go, shall we?"
+  ],
+  "explain_vi": [
+   "Câu hỏi gián tiếp lịch sự hơn. Bắt đầu bằng Could you tell me …? / Do you know …?, sau đó dùng TRẬT TỰ CÂU KỂ (không có do/does/did): Could you tell me where the station is?",
+   "Câu hỏi có/không dùng if hoặc whether: Do you know if breakfast is included?",
+   "Câu hỏi đuôi để kiểm tra thông tin: câu khẳng định → đuôi phủ định, câu phủ định → đuôi khẳng định: It's open today, isn't it?",
+   "Đuôi dùng cùng trợ động từ: You've been here before, haven't you? Không có trợ động từ thì dùng do/does/did: He lives in Hue, doesn't he?",
+   "Đặc biệt: I'm right, aren't I? Let's go, shall we?"
+  ],
+  "table": {
+   "head": ["direct", "indirect"],
+   "rows": [
+    ["Where is the toilet?", "Could you tell me where the toilet is?"], ["What time does it open?", "Do you know what time it opens?"],
+    ["Is it far?", "Do you know if it's far?"], ["Did the bus leave?", "I wonder if the bus has left."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt hỏi lịch sự bằng \"cho em hỏi …\", \"anh có biết … không?\" và trật tự câu không đổi. Tiếng Anh câu hỏi gián tiếp PHẢI đổi về trật tự câu kể — lỗi kinh điển: \"Could you tell me where is the station?\". Câu hỏi đuôi giống \"…, phải không?\" nhưng phải chọn đúng trợ động từ và đổi dấu.",
+  "correct": ["Could you tell me where the entrance is?", "Do you know what time the museum opens?", "Breakfast is included, isn't it?", "You've been to Hue before, haven't you?"],
+  "wrong": [
+   {"text": "Could you tell me where is the station?", "fix": "Could you tell me where the station is?", "why_vi": "Câu hỏi gián tiếp: trật tự câu kể."},
+   {"text": "Do you know what time does it open?", "fix": "Do you know what time it opens?", "why_vi": "Không có does trong câu hỏi gián tiếp."},
+   {"text": "It's open today, is it?", "fix": "It's open today, isn't it?", "why_vi": "Câu khẳng định → đuôi phủ định."},
+   {"text": "He lives in Hue, isn't he?", "fix": "He lives in Hue, doesn't he?", "why_vi": "Động từ thường → đuôi dùng does."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hỏi thông tin ở quầy bảo tàng",
+  "lines": [
+   {"speaker": "Guide", "text": "Excuse me, could you tell me what time the museum closes today?", "vi": "Xin lỗi, chị cho hỏi hôm nay bảo tàng đóng cửa lúc mấy giờ?"},
+   {"speaker": "Staff", "text": "We close at five, but the last entry is at four thirty.", "vi": "Năm giờ đóng cửa, nhưng lượt vào cuối là bốn rưỡi."},
+   {"speaker": "Guide", "text": "Do you know if there's a discount for groups?", "vi": "Chị có biết có giảm giá cho đoàn không?"},
+   {"speaker": "Staff", "text": "Yes, groups of ten or more get twenty percent off.", "vi": "Có, đoàn từ mười người trở lên được giảm hai mươi phần trăm."},
+   {"speaker": "Guide", "text": "Great. And the museum is wheelchair accessible, isn't it?", "vi": "Tuyệt. Và bảo tàng có lối cho xe lăn phải không?"},
+   {"speaker": "Staff", "text": "Yes, it is. The accessible entrance is on the left side.", "vi": "Đúng vậy. Lối vào cho xe lăn ở bên trái."}
+  ],
+  "questions": [
+   {"q_vi": "When is the last entry?", "options": ["at four thirty", "at five", "at four"], "answer": 0},
+   {"q_vi": "How much discount do groups get?", "options": ["twenty percent", "ten percent", "nothing"], "answer": 0},
+   {"q_vi": "Where is the accessible entrance?", "options": ["on the left side", "at the back", "on the right side"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Email hỏi thông tin khách sạn",
+  "text": "Dear Sir or Madam,\nI am writing on behalf of a group of fifteen tourists from Australia who will stay at your hotel from 3 to 6 May. Could you please confirm that the booking includes breakfast? I would also like to know whether there is parking for a tour bus near the hotel. One of our guests uses a wheelchair, so could you tell me if your rooms and restaurant are accessible? Finally, I wonder if it would be possible to check in early, as our flight arrives at 8 a.m.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Lan",
+  "vi": "Kính gửi Quý khách sạn,\nTôi viết thay mặt một đoàn mười lăm khách du lịch từ Úc sẽ ở khách sạn từ ngày 3 đến 6 tháng 5. Quý khách sạn vui lòng xác nhận đặt phòng có bao gồm bữa sáng không? Tôi cũng muốn biết gần khách sạn có chỗ đỗ cho xe du lịch không. Một vị khách dùng xe lăn, vậy xin cho biết phòng và nhà hàng có lối cho xe lăn không. Cuối cùng, tôi tự hỏi có thể nhận phòng sớm không, vì chuyến bay của chúng tôi đến lúc 8 giờ sáng.\nRất mong nhận được hồi âm.\nTrân trọng,\nNguyễn Lan",
+  "questions": [
+   {"q_vi": "How many tourists are in the group?", "options": ["fifteen", "fifty", "five"], "answer": 0},
+   {"q_vi": "Why does Lan ask about accessibility?", "options": ["One guest uses a wheelchair.", "The hotel is old.", "They have a lot of luggage."], "answer": 0},
+   {"q_vi": "Why does she want to check in early?", "options": ["Their flight arrives at 8 a.m.", "They want to sleep.", "The tour starts early."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Could you tell me where the entrance is?", "vi": "Bạn chỉ giúp lối vào ở đâu được không?"},
+  {"text": "Do you know what time the museum opens?", "vi": "Bạn có biết mấy giờ bảo tàng mở cửa không?"},
+  {"text": "Breakfast is included, isn't it?", "vi": "Bữa sáng có bao gồm phải không?"},
+  {"text": "You don't eat meat, do you?", "vi": "Anh/chị không ăn thịt phải không?"},
+  {"text": "Would ten o'clock be convenient for you?", "vi": "Mười giờ có tiện cho anh/chị không?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Could you tell me where the station is?", "vi": "Bạn chỉ giúp ga ở đâu được không?"},
+   {"answer": "Do you know if breakfast is included?", "vi": "Bạn có biết bữa sáng có bao gồm không?"},
+   {"answer": "It's open today, isn't it?", "vi": "Hôm nay mở cửa phải không?"},
+   {"answer": "You've been here before, haven't you?", "vi": "Bạn từng đến đây rồi phải không?"},
+   {"answer": "Actually, the museum is closed today.", "vi": "Thật ra hôm nay bảo tàng đóng cửa."}
+  ],
+  "gap": [
+   {"text": "Could you tell me where the toilet ___?", "vi": "Bạn chỉ giúp nhà vệ sinh ở đâu được không?", "options": ["is", "are", "does"], "answer": "is", "hint_vi": "trật tự câu kể: the toilet is"},
+   {"text": "Do you know what time the bus ___?", "vi": "Bạn có biết mấy giờ xe buýt chạy không?", "options": ["leaves", "does leave", "leave"], "answer": "leaves", "hint_vi": "không có does; the bus → leaves"},
+   {"text": "Do you know ___ the hotel has parking?", "vi": "Bạn có biết khách sạn có chỗ đỗ xe không?", "options": ["if", "that", "what"], "answer": "if", "hint_vi": "có/không → if"},
+   {"text": "It's hot today, ___ it?", "vi": "Hôm nay nóng nhỉ?", "options": ["isn't", "is", "doesn't"], "answer": "isn't", "hint_vi": "khẳng định → đuôi phủ định"},
+   {"text": "You don't like spicy food, ___ you?", "vi": "Bạn không thích đồ cay phải không?", "options": ["do", "don't", "are"], "answer": "do", "hint_vi": "phủ định → đuôi khẳng định"},
+   {"text": "She can speak German, ___ she?", "vi": "Cô ấy nói được tiếng Đức phải không?", "options": ["can't", "doesn't", "isn't"], "answer": "can't", "hint_vi": "cùng trợ động từ: can → can't"}
+  ],
+  "dictation": [
+   {"text": "Could you tell me where it is?", "vi": "Bạn chỉ giúp nó ở đâu được không?"},
+   {"text": "It's open, isn't it?", "vi": "Mở cửa phải không?"},
+   {"text": "Do you know if it's far?", "vi": "Bạn có biết có xa không?"}
+  ],
+  "dialogue": {
+   "title_vi": "Gọi điện hỏi nhà hàng", "scene_vi": "Mày gọi nhà hàng để đặt bàn cho đoàn.",
+   "turns": [
+    {"speaker": "Restaurant", "text": "Good afternoon, Lotus Restaurant. How can I help you?", "vi": "Chào buổi chiều, nhà hàng Lotus xin nghe."},
+    {"choose": [
+     {"text": "Hello. Could you tell me if you have a table for twelve tonight?", "ok": true, "why_vi": "Câu hỏi gián tiếp với if."},
+     {"text": "Hello. Could you tell me do you have a table for twelve?", "ok": false, "why_vi": "Không có do trong câu hỏi gián tiếp."}
+    ]},
+    {"speaker": "Restaurant", "text": "Yes, we do. What time would you like?", "vi": "Có ạ. Anh chị muốn mấy giờ?"},
+    {"choose": [
+     {"text": "Seven o'clock, please. You have vegetarian dishes, don't you?", "ok": true, "why_vi": "Đuôi đúng: have → don't."},
+     {"text": "Seven o'clock. You have vegetarian dishes, haven't you?", "ok": false, "why_vi": "have là động từ thường ở đây → don't you."}
+    ]},
+    {"speaker": "Restaurant", "text": "Of course. We have a full vegetarian menu.", "vi": "Tất nhiên. Chúng tôi có thực đơn chay đầy đủ."},
+    {"choose": [
+     {"text": "Perfect. Could you send me the details by email?", "ok": true, "why_vi": "Nhờ lịch sự."},
+     {"text": "Perfect. Send me details email.", "ok": false, "why_vi": "Cộc lốc, thiếu từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Do", "you", "know", "what", "time", "it", "open?"], "wrong": 6, "fix": "opens?", "why_vi": "Câu hỏi gián tiếp không có does → động từ chia: it opens."},
+   {"words": ["It's", "open", "today,", "is", "it?"], "wrong": 3, "fix": "isn't", "why_vi": "Khẳng định → đuôi phủ định."},
+   {"words": ["He", "lives", "in", "Hue,", "isn't", "he?"], "wrong": 4, "fix": "doesn't", "why_vi": "lives → doesn't."},
+   {"words": ["Could", "you", "give", "me", "an", "information?"], "wrong": 4, "fix": "some", "why_vi": "information không đếm được → some information."}
+  ],
+  "aanthe": [
+   {"word": "entrance", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "exit", "answer": "an", "why_vi": "/ɛ/ là nguyên âm"},
+   {"word": "facility", "answer": "a", "why_vi": "/f/ là phụ âm"},
+   {"word": "hour's drive", "answer": "an", "why_vi": "h câm"},
+   {"word": "useful detail", "answer": "a", "why_vi": "/j/ là phụ âm"},
+   {"word": "accessible room", "answer": "an", "why_vi": "/æ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Could you tell me where ___?", "options": ["the bank is", "is the bank", "does the bank"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Do you know when the train ___?", "options": ["arrives", "does arrive", "arrive"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "You're from Hanoi, ___?", "options": ["aren't you", "are you", "don't you"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "They didn't call, ___?", "options": ["did they", "didn't they", "do they"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Do you know ___ it's free?", "options": ["if", "that", "what"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"convenient\" nghĩa là gì?", "options": ["thuận tiện", "chính xác", "có sẵn"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"entrance\" nghĩa là gì?", "options": ["lối vào", "lối ra", "chỗ đỗ xe"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thông tin\"", "answer": ["information"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Câu hỏi đuôi: She can swim, ___ she?", "answer": ["can't", "cannot"]},
+  {"type": "listen", "skill": "listening", "audio": "We close at five, but the last entry is at four thirty.", "q_vi": "Lượt vào cuối lúc mấy giờ?", "options": ["4:30", "5:00", "4:00"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Groups of ten or more get twenty percent off.", "q_vi": "Đoàn bao nhiêu người được giảm giá?", "options": ["từ 10 người", "từ 20 người", "từ 5 người"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Could you please confirm that the booking includes breakfast?", "q_vi": "What does Lan want to confirm?", "options": ["that breakfast is included", "the price of parking"], "answer": 0}
+ ]}
+}

@@ -25,8 +25,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v02",
@@ -42,8 +42,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v03",
@@ -60,8 +60,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v04",
@@ -80,8 +80,8 @@
     "pick"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v05",
@@ -100,8 +100,8 @@
     "drop"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v06",
@@ -118,8 +118,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v07",
@@ -136,8 +136,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v08",
@@ -156,8 +156,8 @@
     "looking"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v09",
@@ -173,8 +173,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v10",
@@ -191,8 +191,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v11",
@@ -209,8 +209,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v12",
@@ -226,8 +226,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v13",
@@ -243,8 +243,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v14",
@@ -261,8 +261,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v15",
@@ -279,8 +279,8 @@
     }
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   },
   {
    "id": "en-b1-u09-v16",
@@ -300,8 +300,8 @@
     "run"
    ],
    "cognate_group": null,
-   "status": "needs_check",
-   "refs": []
+   "refs": [],
+   "status": "needs_check"
   }
  ],
  "can_do": [
