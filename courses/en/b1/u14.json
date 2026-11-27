@@ -26,8 +26,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/pɔɪnt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v02",
@@ -44,8 +50,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ədˈvæntɪdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v03",
@@ -62,8 +74,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˌdɪsədˈvæntɪdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v04",
@@ -80,8 +98,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪɡˈzæmpəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v05",
@@ -96,8 +120,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈtʊrɪzəm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v06",
@@ -112,8 +142,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪnˈvaɪɚnmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v07",
@@ -130,8 +166,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈkraʊd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v08",
@@ -148,8 +190,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈɪmpækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v09",
@@ -165,8 +213,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈɑrɡju/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v10",
@@ -182,8 +236,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/bɪˈliv/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v11",
@@ -199,8 +259,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/dɪsəˈɡri/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v12",
@@ -217,8 +283,14 @@
    ],
    "tip_vi": "Mỹ thường viết benefited; Anh có thể viết benefitted.",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈbɛnəˌfɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v13",
@@ -232,8 +304,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈpɝsənəli/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v14",
@@ -247,8 +325,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/haʊˈɛvɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v15",
@@ -262,8 +346,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈðɛrfɔr/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u14-v16",
@@ -277,8 +367,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/səˈsteɪnəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

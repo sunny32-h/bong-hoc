@@ -26,8 +26,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈlɑtɚi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v02",
@@ -44,26 +50,38 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈmɪljən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v03",
-   "lemma": "superpower",
+   "lemma": "dream",
    "pos": "noun",
    "article": "a",
-   "plural": "superpowers",
+   "plural": "dreams",
    "plural_sound": "z",
-   "meaning_vi": "siêu năng lực",
+   "meaning_vi": "giấc mơ, ước mơ",
    "examples": [
     {
-     "en": "If you could have one superpower, what would it be?",
-     "vi": "Nếu được có một siêu năng lực, bạn chọn gì?"
+     "en": "If I could make one dream come true, I'd travel to space.",
+     "vi": "Nếu được thực hiện một ước mơ, tôi sẽ bay vào vũ trụ."
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/drim/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v04",
@@ -80,8 +98,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈprɛzɪdənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v05",
@@ -98,8 +122,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈmænʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v06",
@@ -116,8 +146,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈtʃɛrəti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v07",
@@ -133,8 +169,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪˈmædʒɪn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v08",
@@ -150,8 +192,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈdoʊˌneɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v09",
@@ -168,8 +216,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/kwɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v10",
@@ -185,8 +239,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/əˈford/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v11",
@@ -202,8 +262,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/oʊn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v12",
@@ -219,8 +285,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/wɪʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v13",
@@ -234,8 +306,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/rɪtʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v14",
@@ -249,8 +327,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪnˈvɪzəb(ə)l/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v15",
@@ -264,8 +348,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/əˈbrɔd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u03-v16",
@@ -279,8 +369,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈpɝfɪkt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

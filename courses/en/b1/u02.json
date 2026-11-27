@@ -23,8 +23,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪf/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v02",
@@ -38,8 +44,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ənˈlɛs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v03",
@@ -53,8 +65,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈʌðɚˌwaɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v04",
@@ -71,8 +89,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪˈmɝdʒənsi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v05",
@@ -90,8 +114,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪnˈʃʊrəns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v06",
@@ -106,8 +136,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈsʌnskriːn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v07",
@@ -124,8 +160,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/rɪˈfʌnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v08",
@@ -142,8 +184,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/dɪˈskaʊnt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v09",
@@ -160,8 +208,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈwornɪŋ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v10",
@@ -177,8 +231,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/dɪˈleɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v11",
@@ -195,8 +255,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈfriːz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v12",
@@ -212,8 +278,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/bɔɪl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v13",
@@ -229,8 +301,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/mɛlt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v14",
@@ -246,8 +324,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/prəˈtɛkt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v15",
@@ -263,8 +347,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˌrɛkəˈmɛnd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u02-v16",
@@ -280,8 +370,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈkɑntækt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

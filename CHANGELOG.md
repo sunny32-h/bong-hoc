@@ -1,5 +1,17 @@
 # Nhật ký thay đổi
 
+## Cấp B1 — 2026-11-28
+- **Đức B1 đủ 15 unit** (Lebenswege → Präsentieren & Diskutieren): Präteritum, Plusquamperfekt, Konjunktiv II, câu quan hệ, Passiv hiện tại và quá khứ, Futur I, Genitiv, liên từ hai phần, zu + Infinitiv / um … zu / damit, obwohl / trotzdem, câu phụ thời gian, n-Deklination và đuôi tính từ đầy đủ, email trang trọng, nêu ý kiến và thuyết trình.
+- **Anh B1 đủ 15 unit** (Life so far → Tour talk): present perfect và past simple, present perfect continuous, câu điều kiện 0/1/2, bị động, câu tường thuật, mệnh đề quan hệ, used to, -ing / to + V, phrasal verbs, modal phỏng đoán, câu hỏi gián tiếp và câu hỏi đuôi, email đặt tour, past perfect, nêu ý kiến.
+- **Từ B1, hướng dẫn bằng ngôn ngữ đích** (đúng yêu cầu gốc): mục tiêu và giải thích ngữ pháp viết bằng tiếng Đức/Anh đơn giản; tiếng Việt nằm trong nút "Giải thích tiếng Việt". Script kiểm tra nội dung bắt buộc điều này cho mọi unit từ B1.
+- **Thi thử cuối cấp B1:** Đức theo 4 mô-đun của Goethe-Zertifikat B1 (3 bài viết: email cá nhân, ý kiến diễn đàn, email trang trọng; Sprechen 3 phần), Anh theo cấu trúc Cambridge B1 Preliminary (email và truyện khoảng 100 từ; Speaking 4 phần, phần tả ảnh thay bằng mô tả chữ).
+- Nhánh IELTS mở đúng mốc kế hoạch: xong Unit 5 của Anh B1. Có lựa chọn Academic / General Training / Chưa chọn.
+- Các mốc lịch sử trong bài (Văn Miếu 1070, Quốc Tử Giám 1076, cầu Long Biên 1899–1902 do Daydé & Pillé thiết kế, chùa Một Cột 1049 và bị phá năm 1954, Bức tường Berlin 1961–1989) đều đối chiếu 2 nguồn.
+- Thêm huy hiệu Đức B1, Anh B1.
+- Game Vị trí động từ và Dòng thời gian các thì có thêm câu B1 (bị động, câu quan hệ, Futur, present perfect continuous, past perfect).
+- Từ vựng B1 đối chiếu 2 nguồn: 480/480 (toàn bộ A1–B1: 1410/1410). Thay 4 từ chưa khớp đủ nguồn (renovate → repair, tired → sleepy, superpower → dream, eventually → meanwhile). Script đọc thêm dạng mẫu Wiktionary có mỏ neo (reserve#Verb).
+- Kiểm thử: 88 test qua; quét tự động 164 màn hình B1 không lỗi.
+
 ## Giai đoạn 4 — 2026-11-27
 - **Cầu nối Anh–Đức** (mở khi qua A1 tiếng Anh và 1 unit tiếng Đức): 43 cặp từ đồng gốc chia theo quy luật đổi âm (t→z, t→ss, p→pf, p→f, k→ch, d→t, th→d), mỗi cặp đối chiếu 2 nguồn bằng `tools/check_bridge.py` (từ nguyên DWDS + en.wiktionary); 12 từ dễ nhầm (Gift, bekommen, also, Handy, Chef, Rat, bald, Rock, eventuell, aktuell, sensibel, fast); 6 bài so sánh cấu trúc câu; bài luyện trộn.
 - **Tiếng Anh du lịch** (mở từ A2, tắt được): 8 gói — đón khách sân bay, khách sạn, thuyết minh, ăn uống và dị ứng, trễ chuyến, email đặt tour, xử lý phàn nàn, an toàn và khẩn cấp. Mỗi gói: 10 câu mẫu có thu âm nhại giọng, hội thoại chọn câu, bài mẫu, bài tự luyện nói/viết có checklist.

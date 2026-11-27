@@ -80,3 +80,17 @@ Thứ tự điểm ngữ pháp A2 của cả hai khóa theo lộ trình đã duy
 | [GitHub Docs: GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) | Tài khoản miễn phí chỉ bật Pages cho repo công khai |
 
 Câu mẫu, hội thoại, bài thuyết minh, email mẫu, câu hỏi IELTS và bài đọc đều do app tự viết. Truyện hồ Hoàn Kiếm được trình bày rõ là truyền thuyết.
+
+## Cấp B1
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Goethe-Institut Singapur: Goethe-Zertifikat B1 – Weitere Informationen](https://www.goethe.de/ins/sg/de/kur/prf/gzb1/inf.html) | Thi thử Đức B1: 4 mô-đun, thời gian (Lesen 65′, Hören 40′, Schreiben 60′, Sprechen khoảng 15′), dạng bài viết và nói. **Mới có 1 nguồn** (trang ÖSD không còn); số từ của bài viết là gợi ý của app |
+| [Cambridge English: B1 Preliminary exam format](https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/) | Thi thử Anh B1: Reading 45′/6 phần/32 câu, Writing 45′ (email ~100 từ; bài báo hoặc truyện ~100 từ), Listening 30′/4 phần/25 câu, nghe 2 lần, Speaking 4 phần. **Mới có 1 nguồn** (nguồn chính thức của đơn vị ra đề) |
+| [Wikipedia: Temple of Literature](https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi) · [Wikipedia (de): Literaturtempel](https://de.wikipedia.org/wiki/Literaturtempel) | Văn Miếu xây 1070, Quốc Tử Giám 1076 |
+| [Wikipedia: Long Biên Bridge](https://en.wikipedia.org/wiki/Long_Bi%C3%AAn_Bridge) · [Wikipedia (de): Long-Biên-Brücke](https://de.wikipedia.org/wiki/Long-Bi%C3%AAn-Br%C3%BCcke) | Cầu Long Biên xây 1899–1902, thiết kế bởi Daydé & Pillé (không phải Eiffel) |
+| [Wikipedia: One Pillar Pagoda](https://en.wikipedia.org/wiki/One_Pillar_Pagoda) · [Wikipedia (de): Einsäulenpagode](https://de.wikipedia.org/wiki/Einsäulenpagode) | Chùa Một Cột xây 1049, bị phá năm 1954 và dựng lại (năm dựng lại và người phá: hai nguồn ghi khác nhau, nên bài không nêu) |
+| [Wikipedia: Berlin Wall](https://en.wikipedia.org/wiki/Berlin_Wall) · [Wikipedia (de): Berliner Mauer](https://de.wikipedia.org/wiki/Berliner_Mauer) | Bức tường Berlin 13/8/1961 – 9/11/1989 |
+| DWDS + de.wiktionary; en.wiktionary + CMUdict | Từ vựng B1 hai khóa (đối chiếu tự động như A1–A2) |
+
+Ghi chú: năm xây Cổng Brandenburg hai nguồn ghi khác nhau (1788–1791 và 1789–1793) nên không đưa vào bài. Câu ví dụ, bài nghe/đọc, email và bài thuyết trình mẫu đều do app tự viết.

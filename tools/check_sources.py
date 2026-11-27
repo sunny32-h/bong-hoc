@@ -255,7 +255,7 @@ def enwikt_form_of(form, lemma, kind):
         return False
     m = re.search(r'==English==(.*?)(?=\n==[^=]|\Z)', wt, re.S)
     sec = m.group(1) if m else ''
-    lem = re.escape(lemma)
+    lem = re.escape(lemma) + r'(?:#[^|}]*)?'  # có thể có mỏ neo, vd. reserve#Verb
     # Wiktionary ghi: {{infl of|en|teach||s-verb-form}} (ngôi 3) và {{infl of|en|teach||ed-form}} (quá khứ),
     # hoặc kiểu cũ {{en-past of|teach}}, {{past of|en|teach}}, {{en-third-person singular of|teach}}
     if kind == 'past':

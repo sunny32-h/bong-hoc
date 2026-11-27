@@ -24,8 +24,14 @@
    ],
    "tip_vi": "Phủ định/câu hỏi: didn't use to / Did you use to …? (không có d).",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/juzd tuː/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v02",
@@ -42,8 +48,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈtʃaɪldhʊd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v03",
@@ -58,8 +70,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈkʌntriˌsaɪd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v04",
@@ -76,8 +94,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈfɑrm/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v05",
@@ -97,8 +121,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈfi(ː)ld/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v06",
@@ -113,8 +143,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ɪˌlɛkˈtrɪsɪti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v07",
@@ -134,8 +170,14 @@
     "candle"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈkændəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v08",
@@ -151,8 +193,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/kəˈlɛkt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v09",
@@ -168,8 +216,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/fɛtʃ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v10",
@@ -185,8 +239,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/pɪk/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v11",
@@ -202,8 +262,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ʃɛɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v12",
@@ -217,8 +283,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/strɪkt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v13",
@@ -232,8 +304,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈsɪmpəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v14",
@@ -247,8 +325,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/pʊɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v15",
@@ -262,8 +346,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˈnaʊədeɪz/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   },
   {
    "id": "en-b1-u07-v16",
@@ -277,8 +367,14 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "ipa": {
+    "us": "/ˌɛniˈmor/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

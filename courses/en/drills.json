@@ -602,6 +602,110 @@
    "answer": "goes",
    "tense": "present-simple",
    "why_vi": "Every summer → thói quen: hiện tại đơn."
+  },
+  {
+   "from": "en-b1-u00",
+   "text": "I ___ in Hanoi since 2020.",
+   "verb": "live",
+   "options": [
+    "have lived",
+    "lived",
+    "live"
+   ],
+   "answer": "have lived",
+   "tense": "present-perfect",
+   "why_vi": "since + đến nay → hiện tại hoàn thành."
+  },
+  {
+   "from": "en-b1-u00",
+   "text": "She ___ from university in 2022.",
+   "verb": "graduate",
+   "options": [
+    "graduated",
+    "has graduated",
+    "graduates"
+   ],
+   "answer": "graduated",
+   "tense": "past-simple",
+   "why_vi": "Có mốc 2022 → quá khứ đơn."
+  },
+  {
+   "from": "en-b1-u01",
+   "text": "We ___ for an hour. Where is the bus?",
+   "verb": "wait",
+   "options": [
+    "have been waiting",
+    "waited",
+    "are waiting"
+   ],
+   "answer": "have been waiting",
+   "tense": "pp-continuous",
+   "why_vi": "Bắt đầu trước, vẫn đang tiếp diễn, nói bao lâu → present perfect continuous."
+  },
+  {
+   "from": "en-b1-u01",
+   "text": "You look tired. — I ___ all day.",
+   "verb": "work",
+   "options": [
+    "'ve been working",
+    "worked",
+    "work"
+   ],
+   "answer": "'ve been working",
+   "tense": "pp-continuous",
+   "why_vi": "Giải thích kết quả nhìn thấy → present perfect continuous."
+  },
+  {
+   "from": "en-b1-u13",
+   "text": "When I got to the station, the train ___ already ___.",
+   "verb": "leave",
+   "options": [
+    "had … left",
+    "has … left",
+    "was … leaving"
+   ],
+   "answer": "had … left",
+   "tense": "past-perfect",
+   "why_vi": "Tàu đi trước khi tôi đến → past perfect."
+  },
+  {
+   "from": "en-b1-u13",
+   "text": "By the time we arrived, the show ___.",
+   "verb": "start",
+   "options": [
+    "had started",
+    "started",
+    "has started"
+   ],
+   "answer": "had started",
+   "tense": "past-perfect",
+   "why_vi": "by the time → past perfect."
+  },
+  {
+   "from": "en-b1-u13",
+   "text": "I realized I ___ my passport at home.",
+   "verb": "leave",
+   "options": [
+    "had left",
+    "have left",
+    "leave"
+   ],
+   "answer": "had left",
+   "tense": "past-perfect",
+   "why_vi": "Việc xảy ra trước một việc quá khứ khác."
+  },
+  {
+   "from": "en-b1-u07",
+   "text": "I ___ to live in a small village, but now I live in Hanoi.",
+   "verb": "use",
+   "options": [
+    "used",
+    "use",
+    "was used"
+   ],
+   "answer": "used",
+   "tense": "past-simple",
+   "why_vi": "used to: thói quen/tình trạng xưa nay không còn."
   }
  ]
 }

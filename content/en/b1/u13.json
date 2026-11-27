@@ -17,7 +17,7 @@
   {"word": "by the time", "pos": "phrase", "vi": "vào lúc mà, trước khi", "ex": "By the time we arrived, the show had started.", "exvi": "Lúc chúng tôi đến, buổi diễn đã bắt đầu."},
   {"word": "earlier", "pos": "adv", "vi": "trước đó, sớm hơn", "ex": "I had called the hotel earlier that day.", "exvi": "Trước đó trong ngày tôi đã gọi khách sạn."},
   {"word": "afterwards", "pos": "adv", "vi": "sau đó", "ex": "We had dinner, and afterwards we walked by the river.", "exvi": "Chúng tôi ăn tối, sau đó đi dạo bờ sông."},
-  {"word": "eventually", "pos": "adv", "vi": "cuối cùng (sau một thời gian)", "ex": "Eventually, we found a taxi.", "exvi": "Cuối cùng chúng tôi cũng tìm được taxi."},
+  {"word": "meanwhile", "pos": "adv", "vi": "trong lúc đó", "ex": "I waited at the gate. Meanwhile, my friend bought some water.", "exvi": "Tôi đợi ở cửa. Trong lúc đó bạn tôi đi mua nước."},
   {"word": "luckily", "pos": "adv", "vi": "may mắn là", "ex": "Luckily, someone had found my wallet.", "exvi": "May là có người đã nhặt được ví của tôi."},
   {"word": "unfortunately", "pos": "adv", "vi": "không may là", "ex": "Unfortunately, the last bus had already left.", "exvi": "Không may là chuyến xe cuối đã đi rồi."}
  ],
@@ -150,7 +150,7 @@
   {"type": "mc", "skill": "grammar", "q_vi": "He told me he ___ never ___ pho before.", "options": ["had … eaten", "has … eaten", "had … ate"], "answer": 0},
   {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu có nghĩa \"tàu chạy TRƯỚC khi tôi đến\":", "options": ["When I arrived, the train had left.", "When I arrived, the train left."], "answer": 0},
   {"type": "mc", "skill": "vocab", "q_vi": "\"realize\" nghĩa là gì?", "options": ["nhận ra", "nhớ", "hạ cánh"], "answer": 0},
-  {"type": "mc", "skill": "vocab", "q_vi": "\"eventually\" nghĩa là gì?", "options": ["cuối cùng", "may mắn là", "trước đó"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"meanwhile\" nghĩa là gì?", "options": ["trong lúc đó", "may mắn là", "trước đó"], "answer": 0},
   {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thẻ lên máy bay\"", "answer": ["boarding pass", "a boarding pass"]},
   {"type": "type", "skill": "grammar", "q_vi": "Past perfect của \"leave\" (I): I ___ left", "answer": ["had"]},
   {"type": "listen", "skill": "listening", "audio": "By the time I got to the airport, check-in had closed.", "q_vi": "Khi Minh đến sân bay thì sao?", "options": ["quầy thủ tục đã đóng", "máy bay đã cất cánh", "chuyến bay bị hủy"], "answer": 0},

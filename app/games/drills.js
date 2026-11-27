@@ -166,8 +166,10 @@ export async function minpairs(ctx) {
 // ---------------------------------------------------------------- Dòng thời gian các thì
 export const TENSES = {
   'past-simple': { vi: 'Quá khứ đơn', pos: 15, span: 0 },
+  'past-perfect': { vi: 'Quá khứ hoàn thành (trước một việc quá khứ)', pos: 8, span: 0 },
   'past-continuous': { vi: 'Quá khứ tiếp diễn', pos: 15, span: 10 },
   'present-perfect': { vi: 'Hiện tại hoàn thành', pos: 25, span: 25, to: 50 },
+  'pp-continuous': { vi: 'Hiện tại hoàn thành tiếp diễn', pos: 30, span: 20, to: 50 },
   'present-simple': { vi: 'Hiện tại đơn (thói quen)', pos: 50, span: 40 },
   'present-continuous': { vi: 'Hiện tại tiếp diễn', pos: 50, span: 8 },
   'going-to': { vi: 'going to (dự định)', pos: 80, span: 0 },

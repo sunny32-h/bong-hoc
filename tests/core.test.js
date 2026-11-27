@@ -378,7 +378,7 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
   test('Dòng thời gian: ghép câu đúng chỗ trống', () => {
     eq(fillSentence('___ you ever ___ durian?', 'Have … tried'), 'Have you ever tried durian?');
     eq(fillSentence('Your bag looks heavy. I ___ it for you.', "'ll carry"), "Your bag looks heavy. I'll carry it for you.");
-    assert(Object.keys(TENSES).length === 7);
+    assert(Object.keys(TENSES).length === 9);
   });
   test('xáo lựa chọn trắc nghiệm vẫn giữ đúng đáp án', () => {
     const q = { q_vi: '?', options: ['đúng', 'sai 1', 'sai 2', 'sai 3'], answer: 0 };
