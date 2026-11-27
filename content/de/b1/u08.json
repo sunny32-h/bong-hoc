@@ -1,0 +1,155 @@
+{
+ "id": "de-b1-u08", "level": "B1", "order": 8,
+ "title": "Beziehungen", "title_vi": "Các mối quan hệ",
+ "can_do": ["Ich kann über Freundschaft, Partnerschaft und Familie sprechen.", "Ich kann zweiteilige Konnektoren benutzen: sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch.", "Ich kann Gemeinsamkeiten und Unterschiede ausdrücken."],
+ "can_do_vi": ["Tôi có thể nói về tình bạn, tình yêu và gia đình.", "Tôi dùng được liên từ hai phần: cả … lẫn, không … cũng không, hoặc … hoặc, không chỉ … mà còn.", "Tôi diễn đạt được điểm giống và khác."],
+ "vocab": [
+  {"noun": "Beziehung", "g": "f", "pl": "Beziehungen", "vi": "mối quan hệ", "ex": "Sie haben eine sehr gute Beziehung.", "exvi": "Họ có mối quan hệ rất tốt.", "rule": "ung"},
+  {"noun": "Ehe", "g": "f", "pl": "Ehen", "vi": "hôn nhân", "ex": "Ihre Ehe dauert schon vierzig Jahre.", "exvi": "Cuộc hôn nhân của họ đã kéo dài bốn mươi năm.", "rule": "e"},
+  {"noun": "Partner", "g": "m", "pl": "Partner", "vi": "bạn đời, đối tác (nam)", "ex": "Mein Partner kommt aus Österreich.", "exvi": "Bạn đời của tôi đến từ Áo."},
+  {"noun": "Partnerin", "g": "f", "pl": "Partnerinnen", "vi": "bạn đời, đối tác (nữ)", "ex": "Er stellt uns seine Partnerin vor.", "exvi": "Anh ấy giới thiệu bạn gái/vợ với chúng tôi.", "rule": "in"},
+  {"noun": "Vertrauen", "g": "n", "nopl": true, "vi": "sự tin tưởng", "ex": "Vertrauen ist in einer Beziehung sehr wichtig.", "exvi": "Trong một mối quan hệ, sự tin tưởng rất quan trọng."},
+  {"noun": "Freundschaft", "g": "f", "pl": "Freundschaften", "vi": "tình bạn", "ex": "Unsere Freundschaft begann in der Schule.", "exvi": "Tình bạn của chúng tôi bắt đầu từ thời đi học."},
+  {"verb": "verlieben", "refl": true, "p3": "verliebt", "pf": "hat verliebt", "vi": "phải lòng (sich verlieben in + Akk)", "ex": "Er hat sich in eine Kollegin verliebt.", "exvi": "Anh ấy đã phải lòng một đồng nghiệp."},
+  {"verb": "streiten", "refl": true, "p3": "streitet", "pf": "hat gestritten", "vi": "cãi nhau (sich streiten)", "ex": "Meine Geschwister streiten sich oft.", "exvi": "Anh chị em tôi hay cãi nhau."},
+  {"verb": "verstehen", "refl": true, "p3": "versteht", "pf": "hat verstanden", "vi": "hiểu; hợp nhau (sich gut verstehen)", "ex": "Ich verstehe mich gut mit meiner Schwester.", "exvi": "Tôi hợp với chị gái.", "forms": ["verstehe"]},
+  {"verb": "vertrauen", "p3": "vertraut", "pf": "hat vertraut", "vi": "tin tưởng (+ Dativ)", "ex": "Ich vertraue meiner besten Freundin.", "exvi": "Tôi tin bạn thân nhất của mình.", "forms": ["vertraue"]},
+  {"verb": "kennenlernen", "sep": true, "p3": "lernt kennen", "pf": "hat kennengelernt", "vi": "làm quen, gặp lần đầu", "ex": "Wo habt ihr euch kennengelernt?", "exvi": "Hai bạn quen nhau ở đâu?"},
+  {"word": "sowohl", "pos": "conj", "vi": "cả … (sowohl … als auch: cả … lẫn)", "ex": "Sie spricht sowohl Deutsch als auch Englisch.", "exvi": "Cô ấy nói cả tiếng Đức lẫn tiếng Anh."},
+  {"word": "weder", "pos": "conj", "vi": "không … (weder … noch: không … cũng không)", "ex": "Er trinkt weder Kaffee noch Tee.", "exvi": "Anh ấy không uống cà phê cũng không uống trà."},
+  {"word": "entweder", "pos": "conj", "vi": "hoặc (entweder … oder: hoặc … hoặc)", "ex": "Wir fahren entweder mit dem Zug oder mit dem Bus.", "exvi": "Chúng ta đi hoặc bằng tàu hoặc bằng xe buýt."},
+  {"word": "eifersüchtig", "pos": "adj", "vi": "ghen", "ex": "Er ist manchmal ein bisschen eifersüchtig.", "exvi": "Anh ấy đôi khi hơi ghen."},
+  {"word": "treu", "pos": "adj", "vi": "chung thủy, trung thành", "ex": "Ein Hund ist ein treuer Freund.", "exvi": "Chó là người bạn trung thành.", "forms": ["treuer"]}
+ ],
+ "grammar": {
+  "id": "de-g-zweiteilige-konnektoren",
+  "title": "Zweiteilige Konnektoren",
+  "title_vi": "Liên từ hai phần",
+  "explain": [
+   "sowohl … als auch = beides: Sie spricht sowohl Deutsch als auch Englisch.",
+   "nicht nur … sondern auch = beides, das zweite ist besonders wichtig: Er ist nicht nur Koch, sondern auch Reiseleiter.",
+   "weder … noch = keins von beiden: Ich habe weder Zeit noch Geld.",
+   "entweder … oder = nur eins von beiden: Entweder kommst du mit, oder du bleibst hier.",
+   "zwar … aber = Einschränkung: Das Hotel ist zwar teuer, aber sehr schön.",
+   "Am Satzanfang zählt entweder als Position 1, deshalb folgt das Verb: Entweder nehmen wir den Bus oder ein Taxi."
+  ],
+  "explain_vi": [
+   "sowohl … als auch = cả … lẫn: Sie spricht sowohl Deutsch als auch Englisch.",
+   "nicht nur … sondern auch = không chỉ … mà còn (nhấn vào vế sau).",
+   "weder … noch = không … cũng không: Ich habe weder Zeit noch Geld.",
+   "entweder … oder = hoặc … hoặc (chỉ một trong hai).",
+   "zwar … aber = tuy … nhưng: Das Hotel ist zwar teuer, aber sehr schön.",
+   "Đặt entweder ở đầu câu thì nó chiếm vị trí 1, động từ theo ngay sau: Entweder nehmen wir den Bus …"
+  ],
+  "table": {
+   "head": ["Konnektor", "Bedeutung", "Beispiel"],
+   "rows": [
+    ["sowohl … als auch", "A + B", "sowohl Tee als auch Kaffee"], ["nicht nur … sondern auch", "A + (besonders) B", "nicht nur schön, sondern auch billig"],
+    ["weder … noch", "nicht A, nicht B", "weder Zeit noch Geld"], ["entweder … oder", "A oder B", "entweder heute oder morgen"],
+    ["zwar … aber", "A, aber B", "zwar alt, aber gemütlich"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng có cặp \"cả … lẫn\", \"không … cũng không\", \"hoặc … hoặc\", \"tuy … nhưng\", nên ý nghĩa dễ hiểu. Khó ở chỗ: weder … noch đã mang nghĩa phủ định, KHÔNG thêm nicht/kein (\"Ich habe weder keine Zeit\" là sai); và nicht nur đi với sondern auch, không phải aber auch.",
+  "correct": ["Sie spricht sowohl Deutsch als auch Englisch.", "Ich habe weder Zeit noch Lust.", "Entweder fahren wir heute oder morgen.", "Das Zimmer ist zwar klein, aber sehr sauber."],
+  "wrong": [
+   {"text": "Ich habe weder keine Zeit noch Geld.", "fix": "Ich habe weder Zeit noch Geld.", "why_vi": "weder … noch đã phủ định, bỏ keine."},
+   {"text": "Er ist nicht nur nett, aber auch klug.", "fix": "Er ist nicht nur nett, sondern auch klug.", "why_vi": "nicht nur … sondern auch."},
+   {"text": "Sie spricht sowohl Deutsch und Englisch.", "fix": "Sie spricht sowohl Deutsch als auch Englisch.", "why_vi": "sowohl … als auch."},
+   {"text": "Entweder wir nehmen den Bus oder ein Taxi.", "fix": "Entweder nehmen wir den Bus oder ein Taxi.", "why_vi": "entweder ở đầu câu → động từ theo ngay."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Hai người bạn kể chuyện tình",
+  "lines": [
+   {"speaker": "Anna", "text": "Wie hast du deinen Mann kennengelernt?", "vi": "Cậu quen chồng thế nào?"},
+   {"speaker": "Huong", "text": "Auf einer Reise in Sapa. Er war nicht nur Tourist, sondern auch Fotograf.", "vi": "Trong một chuyến đi Sa Pa. Anh ấy không chỉ là khách du lịch mà còn là nhiếp ảnh gia."},
+   {"speaker": "Anna", "text": "Und sprach er Vietnamesisch?", "vi": "Thế anh ấy có nói tiếng Việt không?"},
+   {"speaker": "Huong", "text": "Nein, er sprach weder Vietnamesisch noch Englisch gut. Wir haben mit Händen und Füßen geredet!", "vi": "Không, anh ấy chẳng giỏi tiếng Việt mà cũng chẳng giỏi tiếng Anh. Bọn mình nói chuyện bằng tay chân!"},
+   {"speaker": "Huong", "text": "Heute verstehen wir uns sowohl auf Deutsch als auch auf Vietnamesisch.", "vi": "Bây giờ bọn mình hiểu nhau cả bằng tiếng Đức lẫn tiếng Việt."}
+  ],
+  "questions": [
+   {"q_vi": "Wo hat Huong ihren Mann kennengelernt?", "options": ["in Sapa", "in Berlin", "in Hanoi"], "answer": 0},
+   {"q_vi": "Was war ihr Mann außer Tourist?", "options": ["Fotograf", "Koch", "Lehrer"], "answer": 0},
+   {"q_vi": "In welchen Sprachen sprechen sie heute?", "options": ["Deutsch und Vietnamesisch", "nur Englisch", "nur Deutsch"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Tình bạn qua thời gian",
+  "text": "Linh und Sabine haben sich vor zehn Jahren bei einem Austausch kennengelernt. Damals konnte Linh weder gut Deutsch noch gut Englisch. Trotzdem verstanden sich die beiden sofort. Heute wohnen sie zwar weit voneinander entfernt, aber sie telefonieren jede Woche. Sabine war schon zweimal in Vietnam, und Linh hat sowohl Berlin als auch München besucht. Für beide ist klar: Eine echte Freundschaft braucht nicht nur Zeit, sondern auch Vertrauen.",
+  "vi": "Linh và Sabine quen nhau mười năm trước trong một chương trình trao đổi. Hồi đó Linh không giỏi tiếng Đức cũng không giỏi tiếng Anh. Dù vậy hai người hợp nhau ngay. Bây giờ họ tuy sống xa nhau nhưng tuần nào cũng gọi điện. Sabine đã sang Việt Nam hai lần, còn Linh đã đến cả Berlin lẫn München. Với cả hai, điều rõ ràng là: một tình bạn thật sự không chỉ cần thời gian mà còn cần sự tin tưởng.",
+  "questions": [
+   {"q_vi": "Wo haben sich Linh und Sabine kennengelernt?", "options": ["bei einem Austausch", "im Urlaub", "bei der Arbeit"], "answer": 0},
+   {"q_vi": "Wie oft telefonieren sie?", "options": ["jede Woche", "jeden Tag", "einmal im Jahr"], "answer": 0},
+   {"q_vi": "Was braucht eine echte Freundschaft laut Text?", "options": ["Zeit und Vertrauen", "Geld", "viele Reisen"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich spreche sowohl Deutsch als auch Englisch.", "vi": "Tôi nói cả tiếng Đức lẫn tiếng Anh."},
+  {"text": "Ich habe weder Zeit noch Geld.", "vi": "Tôi không có thời gian cũng không có tiền."},
+  {"text": "Entweder fahren wir heute oder morgen.", "vi": "Chúng ta đi hoặc hôm nay hoặc ngày mai."},
+  {"text": "Das Hotel ist zwar alt, aber sehr gemütlich.", "vi": "Khách sạn tuy cũ nhưng rất ấm cúng."},
+  {"text": "Wo habt ihr euch kennengelernt?", "vi": "Hai bạn quen nhau ở đâu?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Sie spricht sowohl Deutsch als auch Englisch.", "vi": "Cô ấy nói cả tiếng Đức lẫn tiếng Anh."},
+   {"answer": "Ich habe weder Zeit noch Lust.", "vi": "Tôi không có thời gian cũng không có hứng."},
+   {"answer": "Er ist nicht nur nett, sondern auch klug.", "vi": "Anh ấy không chỉ dễ mến mà còn thông minh."},
+   {"answer": "Wir verstehen uns sehr gut.", "vi": "Chúng tôi rất hợp nhau."},
+   {"answer": "Das Zimmer ist zwar klein, aber sauber.", "vi": "Phòng tuy nhỏ nhưng sạch."}
+  ],
+  "gap": [
+   {"text": "Sie trinkt sowohl Kaffee ___ Tee.", "vi": "Cô ấy uống cả cà phê lẫn trà.", "options": ["als auch", "und", "noch"], "answer": "als auch", "hint_vi": "sowohl … als auch"},
+   {"text": "Ich habe weder Hunger ___ Durst.", "vi": "Tôi không đói cũng không khát.", "options": ["noch", "oder", "und"], "answer": "noch", "hint_vi": "weder … noch"},
+   {"text": "Er ist nicht nur Koch, ___ auch Reiseleiter.", "vi": "Anh ấy không chỉ là đầu bếp mà còn là hướng dẫn viên.", "options": ["sondern", "aber", "oder"], "answer": "sondern", "hint_vi": "nicht nur … sondern auch"},
+   {"text": "___ kommst du mit, oder du bleibst hier.", "vi": "Hoặc bạn đi cùng, hoặc bạn ở lại.", "options": ["Entweder", "Weder", "Sowohl"], "answer": "Entweder", "hint_vi": "entweder … oder"},
+   {"text": "Das Essen ist ___ scharf, aber lecker.", "vi": "Món ăn tuy cay nhưng ngon.", "options": ["zwar", "weder", "sowohl"], "answer": "zwar", "hint_vi": "zwar … aber"},
+   {"text": "Ich vertraue ___ Freundin.", "vi": "Tôi tin bạn gái của mình.", "options": ["meiner", "meine", "meinen"], "answer": "meiner", "hint_vi": "vertrauen + Dativ"}
+  ],
+  "dictation": [
+   {"text": "Ich habe weder Zeit noch Geld.", "vi": "Tôi không có thời gian cũng không có tiền."},
+   {"text": "Wir verstehen uns gut.", "vi": "Chúng tôi hợp nhau."},
+   {"text": "Entweder heute oder morgen.", "vi": "Hoặc hôm nay hoặc ngày mai."}
+  ],
+  "dialogue": {
+   "title_vi": "Giúp khách chọn chương trình", "scene_vi": "Ông bà Klein không biết chọn tour nào (dùng Sie).",
+   "turns": [
+    {"speaker": "Herr Klein", "text": "Wir möchten Natur sehen, aber auch Kultur. Was empfehlen Sie?", "vi": "Chúng tôi muốn xem thiên nhiên nhưng cũng muốn văn hóa. Cô gợi ý gì?"},
+    {"choose": [
+     {"text": "Ninh Binh ist perfekt: Dort gibt es sowohl schöne Natur als auch alte Tempel.", "ok": true, "why_vi": "sowohl … als auch."},
+     {"text": "Dort gibt es sowohl schöne Natur und alte Tempel.", "ok": false, "why_vi": "sowohl … als auch, không phải und."}
+    ]},
+    {"speaker": "Frau Klein", "text": "Ist es weit? Wir wollen nicht zu lange im Bus sitzen.", "vi": "Có xa không? Chúng tôi không muốn ngồi xe quá lâu."},
+    {"choose": [
+     {"text": "Es ist zwar zwei Stunden entfernt, aber die Fahrt ist bequem.", "ok": true, "why_vi": "zwar … aber."},
+     {"text": "Es ist weder weit oder nah.", "ok": false, "why_vi": "weder … noch; và câu không có nghĩa."}
+    ]},
+    {"speaker": "Herr Klein", "text": "Und wie kommen wir dorthin?", "vi": "Thế đi đến đó bằng gì?"},
+    {"choose": [
+     {"text": "Entweder fahren wir mit dem Bus, oder wir nehmen den Zug.", "ok": true, "why_vi": "entweder … oder; động từ theo ngay sau Entweder."},
+     {"text": "Entweder wir fahren mit dem Bus, noch nehmen wir den Zug.", "ok": false, "why_vi": "entweder … oder (không phải noch); và đảo động từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Ich", "habe", "weder", "Zeit", "oder", "Geld."], "wrong": 4, "fix": "noch", "why_vi": "weder … noch."},
+   {"words": ["Er", "ist", "nicht", "nur", "nett,", "aber", "auch", "klug."], "wrong": 5, "fix": "sondern", "why_vi": "nicht nur … sondern auch."},
+   {"words": ["Sie", "spricht", "sowohl", "Deutsch", "und", "Englisch."], "wrong": 4, "fix": "als auch", "why_vi": "sowohl … als auch."},
+   {"words": ["Ich", "vertraue", "meine", "Freundin."], "wrong": 2, "fix": "meiner", "why_vi": "vertrauen + Dativ."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Er spielt sowohl Gitarre ___ Klavier.", "options": ["als auch", "und auch", "noch"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich habe weder Zeit ___ Geld.", "options": ["noch", "oder", "aber"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Sie ist nicht nur schön, ___ auch klug.", "options": ["sondern", "aber", "und"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Entweder nehmen wir den Bus oder ein Taxi.", "Entweder wir nehmen den Bus oder ein Taxi."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das Hotel ist ___ teuer, aber schön.", "options": ["zwar", "weder", "sowohl"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"das Vertrauen\" bedeutet:", "options": ["sự tin tưởng", "tình bạn", "hôn nhân"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sich streiten\" bedeutet:", "options": ["cãi nhau", "phải lòng", "làm quen"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tình bạn\"", "answer": ["die Freundschaft"]},
+  {"type": "type", "skill": "grammar", "q_vi": "weder … ?", "answer": ["noch"]},
+  {"type": "listen", "skill": "listening", "audio": "Er war nicht nur Tourist, sondern auch Fotograf.", "q_vi": "Ngoài là khách du lịch, anh ấy còn là gì?", "options": ["nhiếp ảnh gia", "giáo viên", "đầu bếp"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Heute verstehen wir uns sowohl auf Deutsch als auch auf Vietnamesisch.", "q_vi": "Bây giờ họ nói chuyện bằng tiếng gì?", "options": ["Đức và Việt", "chỉ tiếng Anh", "chỉ tiếng Việt"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Heute wohnen sie zwar weit voneinander entfernt, aber sie telefonieren jede Woche.", "q_vi": "Wohnen sie nah beieinander?", "options": ["Nein, weit entfernt.", "Ja, nah."], "answer": 0}
+ ]}
+}

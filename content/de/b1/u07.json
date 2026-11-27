@@ -1,0 +1,152 @@
+{
+ "id": "de-b1-u07", "level": "B1", "order": 7,
+ "title": "Konsum", "title_vi": "Tiêu dùng",
+ "can_do": ["Ich kann über Einkaufen, Preise und Qualität sprechen.", "Ich kann eine Ware umtauschen oder reklamieren.", "Ich kann den Genitiv und wegen, trotz, während benutzen."],
+ "can_do_vi": ["Tôi có thể nói về mua sắm, giá cả và chất lượng.", "Tôi có thể đổi hoặc khiếu nại một món hàng.", "Tôi dùng được Genitiv và wegen, trotz, während."],
+ "vocab": [
+  {"noun": "Konsum", "g": "m", "nopl": true, "vi": "sự tiêu dùng", "ex": "Der Konsum von Kaffee steigt jedes Jahr.", "exvi": "Lượng tiêu thụ cà phê tăng mỗi năm."},
+  {"noun": "Angebot", "g": "n", "pl": "Angebote", "vi": "hàng khuyến mãi; lời đề nghị", "ex": "Diese Woche sind Mangos im Angebot.", "exvi": "Tuần này xoài đang khuyến mãi."},
+  {"noun": "Werbung", "g": "f", "pl": "Werbungen", "vi": "quảng cáo", "ex": "Wegen der Werbung kaufen viele Leute dieses Handy.", "exvi": "Vì quảng cáo mà nhiều người mua chiếc điện thoại này.", "rule": "ung"},
+  {"noun": "Qualität", "g": "f", "pl": "Qualitäten", "vi": "chất lượng", "ex": "Die Qualität des Stoffes ist sehr gut.", "exvi": "Chất lượng của vải rất tốt."},
+  {"noun": "Marke", "g": "f", "pl": "Marken", "vi": "nhãn hiệu", "ex": "Trotz des hohen Preises kaufen viele diese Marke.", "exvi": "Dù giá cao, nhiều người vẫn mua nhãn hiệu này.", "rule": "e"},
+  {"noun": "Rabatt", "g": "m", "pl": "Rabatte", "vi": "giảm giá", "ex": "Bekomme ich einen Rabatt, wenn ich drei kaufe?", "exvi": "Mua ba cái có được giảm giá không?"},
+  {"noun": "Kasse", "g": "f", "pl": "Kassen", "vi": "quầy thu ngân", "ex": "Bitte bezahlen Sie an der Kasse.", "exvi": "Vui lòng thanh toán ở quầy thu ngân.", "rule": "e"},
+  {"noun": "Quittung", "g": "f", "pl": "Quittungen", "vi": "biên lai", "ex": "Ohne Quittung können Sie die Ware nicht umtauschen.", "exvi": "Không có biên lai thì không đổi hàng được.", "rule": "ung"},
+  {"verb": "umtauschen", "sep": true, "p3": "tauscht um", "pf": "hat umgetauscht", "vi": "đổi (hàng)", "ex": "Ich möchte diese Jacke umtauschen.", "exvi": "Tôi muốn đổi chiếc áo khoác này."},
+  {"verb": "reklamieren", "p3": "reklamiert", "pf": "hat reklamiert", "vi": "khiếu nại (hàng lỗi)", "ex": "Der Kunde reklamiert das kaputte Handy.", "exvi": "Khách hàng khiếu nại chiếc điện thoại hỏng."},
+  {"verb": "ausgeben", "sep": true, "p3": "gibt aus", "pf": "hat ausgegeben", "vi": "tiêu (tiền)", "ex": "Wie viel Geld gibst du im Monat für Kleidung aus?", "exvi": "Mỗi tháng bạn tiêu bao nhiêu tiền cho quần áo?", "forms": ["gibst"]},
+  {"word": "wegen", "pos": "prep", "vi": "vì, do (+ Genitiv)", "ex": "Wegen des Regens bleiben wir im Hotel.", "exvi": "Vì trời mưa, chúng ta ở lại khách sạn."},
+  {"word": "trotz", "pos": "prep", "vi": "mặc dù, bất chấp (+ Genitiv)", "ex": "Trotz des Regens gehen wir auf den Markt.", "exvi": "Dù trời mưa, chúng ta vẫn đi chợ."},
+  {"word": "während", "pos": "prep", "vi": "trong khi, trong suốt (+ Genitiv)", "ex": "Während der Fahrt dürfen Sie nicht rauchen.", "exvi": "Trong lúc đi xe không được hút thuốc."},
+  {"word": "günstig", "pos": "adj", "vi": "rẻ, có lợi", "ex": "Auf dem Markt sind die Preise günstig.", "exvi": "Ở chợ giá rẻ."},
+  {"word": "preiswert", "pos": "adj", "vi": "đáng giá, giá phải chăng", "ex": "Das Hotel ist sauber und preiswert.", "exvi": "Khách sạn sạch và giá phải chăng."}
+ ],
+ "grammar": {
+  "id": "de-g-genitiv",
+  "title": "Der Genitiv; wegen, trotz, während",
+  "title_vi": "Genitiv (sở hữu); wegen, trotz, während",
+  "explain": [
+   "Der Genitiv zeigt Besitz oder Zugehörigkeit: die Qualität des Stoffes, die Farbe der Jacke.",
+   "Artikel im Genitiv: des (maskulin und neutral, Nomen + -s/-es), der (feminin und Plural): des Mannes, des Kindes, der Frau, der Kinder.",
+   "Bei Namen: Lans Tasche, Peters Auto (ohne Apostroph).",
+   "Nach wegen (Grund), trotz (Gegensatz) und während (Zeit) steht in der geschriebenen Sprache der Genitiv: wegen des Wetters, trotz der Hitze, während der Reise.",
+   "Im Gespräch hört man oft von + Dativ statt Genitiv: die Farbe von der Jacke. In Prüfungen und Briefen ist der Genitiv besser."
+  ],
+  "explain_vi": [
+   "Genitiv chỉ sở hữu, thuộc về: die Qualität des Stoffes (chất lượng của vải).",
+   "Mạo từ Genitiv: des (giống đực, giống trung; danh từ thêm -s/-es), der (giống cái, số nhiều): des Mannes, des Kindes, der Frau, der Kinder.",
+   "Với tên riêng: Lans Tasche (túi của Lan), không có dấu phẩy trên.",
+   "Sau wegen (vì), trotz (mặc dù), während (trong lúc), văn viết dùng Genitiv: wegen des Wetters, trotz der Hitze, während der Reise.",
+   "Văn nói hay thay bằng von + Dativ: die Farbe von der Jacke. Khi thi và viết thư nên dùng Genitiv."
+  ],
+  "table": {
+   "head": ["", "maskulin", "feminin", "neutral", "Plural"],
+   "rows": [
+    ["bestimmt", "des Preises", "der Jacke", "des Hotels", "der Kunden"], ["unbestimmt", "eines Preises", "einer Jacke", "eines Hotels", "–"],
+    ["wegen", "wegen des Regens", "wegen der Hitze", "wegen des Wetters", "wegen der Preise"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"của\" đứng giữa: \"màu của áo\". Tiếng Đức Genitiv đổi mạo từ và thường thêm -s cho danh từ giống đực/trung: die Farbe des Hemdes. Lỗi hay gặp: quên -s (des Hotel), dùng Dativ sau wegen trong bài viết (wegen dem Regen — văn nói chấp nhận nhưng văn viết nên tránh), và thêm dấu ' như tiếng Anh (Lan's).",
+  "correct": ["Die Qualität des Stoffes ist gut.", "Wegen des Regens bleiben wir im Hotel.", "Trotz der Hitze besichtigen wir die Zitadelle.", "Während der Fahrt schlafen viele Gäste."],
+  "wrong": [
+   {"text": "Die Farbe des Hemd ist schön.", "fix": "Die Farbe des Hemdes ist schön.", "why_vi": "Genitiv giống trung: des Hemdes (thêm -es)."},
+   {"text": "Lan's Tasche ist neu.", "fix": "Lans Tasche ist neu.", "why_vi": "Tiếng Đức không dùng dấu ' trước -s."},
+   {"text": "Trotz die Hitze gehen wir spazieren.", "fix": "Trotz der Hitze gehen wir spazieren.", "why_vi": "trotz + Genitiv: der Hitze."},
+   {"text": "Während des Reise …", "fix": "Während der Reise …", "why_vi": "die Reise (giống cái) → der."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Đổi hàng ở cửa hàng",
+  "lines": [
+   {"speaker": "Kundin", "text": "Guten Tag. Ich möchte diese Jacke umtauschen. Der Reißverschluss ist kaputt.", "vi": "Chào anh. Tôi muốn đổi chiếc áo khoác này. Khóa kéo bị hỏng."},
+   {"speaker": "Verkäufer", "text": "Das tut mir leid. Haben Sie die Quittung dabei?", "vi": "Rất tiếc. Chị có mang biên lai không?"},
+   {"speaker": "Kundin", "text": "Ja, hier. Ich habe sie letzte Woche während des Schlussverkaufs gekauft.", "vi": "Có, đây. Tôi mua tuần trước trong đợt xả hàng."},
+   {"speaker": "Verkäufer", "text": "Kein Problem. Möchten Sie eine neue Jacke oder Ihr Geld zurück?", "vi": "Không sao. Chị muốn lấy áo mới hay lấy lại tiền?"},
+   {"speaker": "Kundin", "text": "Eine neue, bitte. Die Qualität des Stoffes ist eigentlich sehr gut.", "vi": "Áo mới. Thực ra chất vải rất tốt."}
+  ],
+  "questions": [
+   {"q_vi": "Was ist das Problem mit der Jacke?", "options": ["Der Reißverschluss ist kaputt.", "Sie ist zu groß.", "Die Farbe gefällt ihr nicht."], "answer": 0},
+   {"q_vi": "Wann hat sie die Jacke gekauft?", "options": ["letzte Woche", "gestern", "letztes Jahr"], "answer": 0},
+   {"q_vi": "Was möchte die Kundin?", "options": ["eine neue Jacke", "ihr Geld zurück", "einen Rabatt"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Mua sắm có ý thức",
+  "text": "Viele junge Leute in Vietnam kaufen heute online ein. Wegen der vielen Angebote und Rabatte geben sie oft mehr Geld aus, als sie wollten. Trotz der günstigen Preise ist die Qualität der Waren nicht immer gut. Experten raten deshalb: Vergleichen Sie die Preise, lesen Sie die Bewertungen anderer Kunden und kaufen Sie nur, was Sie wirklich brauchen. Während des Einkaufs sollte man auch an die Umwelt denken und weniger Plastik benutzen.",
+  "vi": "Nhiều bạn trẻ ở Việt Nam ngày nay mua sắm trực tuyến. Vì có nhiều khuyến mãi và giảm giá, họ thường tiêu nhiều tiền hơn dự định. Dù giá rẻ, chất lượng hàng không phải lúc nào cũng tốt. Vì vậy các chuyên gia khuyên: so sánh giá, đọc đánh giá của khách hàng khác và chỉ mua thứ thực sự cần. Trong lúc mua sắm cũng nên nghĩ đến môi trường và dùng ít nhựa hơn.",
+  "questions": [
+   {"q_vi": "Warum geben junge Leute oft zu viel Geld aus?", "options": ["wegen der vielen Angebote und Rabatte", "wegen des Wetters", "wegen der Arbeit"], "answer": 0},
+   {"q_vi": "Ist die Qualität immer gut?", "options": ["Nein, nicht immer.", "Ja, immer.", "Der Text sagt nichts."], "answer": 0},
+   {"q_vi": "Was raten die Experten?", "options": ["Preise vergleichen und Bewertungen lesen", "nur in Geschäften kaufen", "mehr Plastik benutzen"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich möchte diese Jacke umtauschen.", "vi": "Tôi muốn đổi chiếc áo khoác này."},
+  {"text": "Wegen des Regens bleiben wir im Hotel.", "vi": "Vì trời mưa, chúng ta ở lại khách sạn."},
+  {"text": "Trotz der Hitze besichtigen wir die Zitadelle.", "vi": "Dù nóng, chúng ta vẫn tham quan Hoàng thành."},
+  {"text": "Bekomme ich einen Rabatt?", "vi": "Tôi có được giảm giá không?"},
+  {"text": "Die Qualität des Stoffes ist sehr gut.", "vi": "Chất lượng vải rất tốt."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Wegen des Regens bleiben wir hier.", "vi": "Vì trời mưa, chúng ta ở lại đây."},
+   {"answer": "Trotz der Hitze gehen wir spazieren.", "vi": "Dù nóng, chúng ta vẫn đi dạo."},
+   {"answer": "Die Farbe der Jacke gefällt mir.", "vi": "Tôi thích màu của chiếc áo khoác."},
+   {"answer": "Ich möchte das Handy umtauschen.", "vi": "Tôi muốn đổi chiếc điện thoại."},
+   {"answer": "Während der Fahrt schlafen viele Gäste.", "vi": "Trong lúc đi xe nhiều khách ngủ."}
+  ],
+  "gap": [
+   {"text": "Wegen ___ Regens fällt die Tour aus.", "vi": "Vì mưa, tour bị hủy.", "options": ["des", "dem", "der"], "answer": "des", "hint_vi": "der Regen → des Regens"},
+   {"text": "Trotz ___ Hitze arbeiten sie draußen.", "vi": "Dù nóng, họ vẫn làm ngoài trời.", "options": ["der", "die", "des"], "answer": "der", "hint_vi": "die Hitze → der Hitze"},
+   {"text": "Die Qualität des ___ ist gut.", "vi": "Chất lượng của khách sạn tốt.", "options": ["Hotels", "Hotel", "Hoteles"], "answer": "Hotels", "hint_vi": "giống trung: des Hotels"},
+   {"text": "___ Tasche ist rot.", "vi": "Túi của Lan màu đỏ.", "options": ["Lans", "Lan's", "Lan"], "answer": "Lans", "hint_vi": "tên + s, không có '"},
+   {"text": "___ der Reise habe ich viel gelernt.", "vi": "Trong chuyến đi tôi học được nhiều.", "options": ["Während", "Wegen", "Trotz"], "answer": "Während", "hint_vi": "trong lúc → während"},
+   {"text": "Wie viel Geld gibst du für Essen ___?", "vi": "Bạn tiêu bao nhiêu tiền cho ăn uống?", "options": ["aus", "um", "ab"], "answer": "aus", "hint_vi": "ausgeben"}
+  ],
+  "dictation": [
+   {"text": "Wegen des Regens bleiben wir hier.", "vi": "Vì mưa, chúng ta ở lại."},
+   {"text": "Haben Sie die Quittung?", "vi": "Anh/chị có biên lai không?"},
+   {"text": "Die Preise sind günstig.", "vi": "Giá rẻ."}
+  ],
+  "dialogue": {
+   "title_vi": "Báo khách tour bị đổi vì thời tiết", "scene_vi": "Mày báo cho ông Braun về thay đổi chương trình (dùng Sie).",
+   "turns": [
+    {"speaker": "Herr Braun", "text": "Fahren wir heute zur Halong-Bucht?", "vi": "Hôm nay mình đi vịnh Hạ Long chứ?"},
+    {"choose": [
+     {"text": "Leider nicht. Wegen des Sturms dürfen heute keine Boote fahren.", "ok": true, "why_vi": "wegen + Genitiv: des Sturms."},
+     {"text": "Leider nicht. Wegen der Sturm dürfen keine Boote fahren.", "ok": false, "why_vi": "der Sturm → des Sturms."}
+    ]},
+    {"speaker": "Herr Braun", "text": "Schade. Und was machen wir stattdessen?", "vi": "Tiếc quá. Thế mình làm gì thay vào?"},
+    {"choose": [
+     {"text": "Trotz des Wetters können wir eine Perlenfarm besichtigen. Sie ist drinnen.", "ok": true, "why_vi": "trotz + Genitiv: des Wetters."},
+     {"text": "Trotz das Wetter können wir eine Perlenfarm besichtigen.", "ok": false, "why_vi": "trotz + Genitiv: des Wetters."}
+    ]},
+    {"speaker": "Herr Braun", "text": "Gut. Kann man dort auch einkaufen?", "vi": "Được. Ở đó có mua sắm được không?"},
+    {"choose": [
+     {"text": "Ja, aber vergleichen Sie die Preise. Die Qualität der Perlen ist sehr unterschiedlich.", "ok": true, "why_vi": "Genitiv số nhiều: der Perlen; lời khuyên hữu ích."},
+     {"text": "Ja, die Qualität von die Perlen ist gut.", "ok": false, "why_vi": "von + Dativ: von den Perlen; tốt hơn: der Perlen."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Die", "Qualität", "der", "Stoffes", "ist", "gut."], "wrong": 2, "fix": "des", "why_vi": "der Stoff → des Stoffes."},
+   {"words": ["Lan's", "Tasche", "ist", "neu."], "wrong": 0, "fix": "Lans", "why_vi": "Không dùng dấu '."},
+   {"words": ["Trotz", "die", "Hitze", "gehen", "wir."], "wrong": 1, "fix": "der", "why_vi": "trotz + Genitiv."},
+   {"words": ["Während", "des", "Reise", "schlafe", "ich."], "wrong": 1, "fix": "der", "why_vi": "die Reise → der."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Farbe ___ Autos gefällt mir.", "options": ["des", "der", "dem"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Wegen ___ Streiks fährt kein Zug.", "options": ["des", "den", "der"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Trotz ___ Kälte gehen wir schwimmen.", "options": ["der", "die", "des"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng (văn viết):", "options": ["Während der Reise war ich krank.", "Während die Reise war ich krank.", "Während dem Reise war ich krank."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Túi của Minh:", "options": ["Minhs Tasche", "Minh's Tasche", "Tasche Minh"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"umtauschen\" bedeutet:", "options": ["đổi hàng", "trả tiền", "giảm giá"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"preiswert\" bedeutet:", "options": ["giá phải chăng", "rất đắt", "miễn phí"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"biên lai\"", "answer": ["die Quittung"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Genitiv: die Qualität ___ Stoffes", "answer": ["des"]},
+  {"type": "listen", "skill": "listening", "audio": "Der Reißverschluss ist kaputt.", "q_vi": "Áo khoác bị gì?", "options": ["khóa kéo hỏng", "rách", "bẩn"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ich habe sie letzte Woche während des Schlussverkaufs gekauft.", "q_vi": "Khi nào chị mua áo?", "options": ["tuần trước, đợt xả hàng", "hôm qua", "năm ngoái"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Trotz der günstigen Preise ist die Qualität der Waren nicht immer gut.", "q_vi": "Ist die Qualität immer gut?", "options": ["Nein.", "Ja."], "answer": 0}
+ ]}
+}

@@ -1,0 +1,152 @@
+{
+ "id": "de-b1-u06", "level": "B1", "order": 6,
+ "title": "Zukunft", "title_vi": "Tương lai",
+ "can_do": ["Ich kann über Pläne und Prognosen für die Zukunft sprechen.", "Ich kann das Futur I mit werden benutzen.", "Ich kann Vermutungen ausdrücken: Er wird wohl krank sein."],
+ "can_do_vi": ["Tôi có thể nói về kế hoạch và dự báo cho tương lai.", "Tôi dùng được Futur I với werden.", "Tôi nói được phỏng đoán: Chắc là anh ấy bị ốm."],
+ "vocab": [
+  {"noun": "Zukunft", "g": "f", "nopl": true, "vi": "tương lai", "ex": "In der Zukunft werden mehr Menschen in Städten leben.", "exvi": "Trong tương lai sẽ có nhiều người sống ở thành phố hơn.", "rule": "compound"},
+  {"noun": "Prognose", "g": "f", "pl": "Prognosen", "vi": "dự báo", "ex": "Die Prognose für den Tourismus ist gut.", "exvi": "Dự báo cho ngành du lịch là tốt.", "rule": "e"},
+  {"noun": "Technik", "g": "f", "pl": "Techniken", "vi": "kỹ thuật, công nghệ", "ex": "Die Technik wird unser Leben stark verändern.", "exvi": "Công nghệ sẽ thay đổi mạnh cuộc sống chúng ta."},
+  {"noun": "Roboter", "g": "m", "pl": "Roboter", "vi": "rô-bốt", "ex": "Werden Roboter bald im Hotel arbeiten?", "exvi": "Rô-bốt có sớm làm việc trong khách sạn không?"},
+  {"noun": "Entwicklung", "g": "f", "pl": "Entwicklungen", "vi": "sự phát triển", "ex": "Die Entwicklung der Stadt geht sehr schnell.", "exvi": "Thành phố phát triển rất nhanh.", "rule": "ung"},
+  {"noun": "Bevölkerung", "g": "f", "pl": "Bevölkerungen", "vi": "dân số, dân cư", "ex": "Die Bevölkerung von Hanoi wird weiter wachsen.", "exvi": "Dân số Hà Nội sẽ tiếp tục tăng.", "rule": "ung"},
+  {"noun": "Rente", "g": "f", "pl": "Renten", "vi": "lương hưu", "ex": "Wenn ich in Rente gehe, werde ich viel reisen.", "exvi": "Khi về hưu, tôi sẽ đi du lịch nhiều.", "rule": "e"},
+  {"verb": "werden", "p3": "wird", "pf": "ist geworden", "vi": "trở thành; (trợ động từ tương lai, bị động)", "ex": "Ich werde nächstes Jahr Reiseleiterin.", "exvi": "Năm sau tôi sẽ trở thành hướng dẫn viên.", "forms": ["werde"]},
+  {"verb": "verändern", "p3": "verändert", "pf": "hat verändert", "vi": "thay đổi", "ex": "Das Internet hat das Reisen verändert.", "exvi": "Internet đã thay đổi việc đi du lịch."},
+  {"verb": "steigen", "p3": "steigt", "pf": "ist gestiegen", "vi": "tăng; leo lên", "ex": "Die Preise werden weiter steigen.", "exvi": "Giá sẽ tiếp tục tăng."},
+  {"verb": "sinken", "p3": "sinkt", "pf": "ist gesunken", "vi": "giảm, chìm", "ex": "Die Arbeitslosigkeit ist gesunken.", "exvi": "Tỷ lệ thất nghiệp đã giảm.", "forms": ["gesunken"]},
+  {"verb": "wachsen", "p3": "wächst", "pf": "ist gewachsen", "vi": "lớn lên, tăng trưởng", "ex": "Der Tourismus in Vietnam wächst schnell.", "exvi": "Du lịch Việt Nam tăng trưởng nhanh."},
+  {"verb": "vermuten", "p3": "vermutet", "pf": "hat vermutet", "vi": "phỏng đoán", "ex": "Ich vermute, dass der Bus Verspätung hat.", "exvi": "Tôi đoán là xe buýt bị trễ.", "forms": ["vermute"]},
+  {"word": "wahrscheinlich", "pos": "adv", "vi": "có lẽ, nhiều khả năng", "ex": "Morgen wird es wahrscheinlich regnen.", "exvi": "Mai có lẽ trời sẽ mưa."},
+  {"word": "vielleicht", "pos": "adv", "vi": "có thể, có lẽ", "ex": "Vielleicht werde ich in Deutschland studieren.", "exvi": "Có thể tôi sẽ học ở Đức."},
+  {"word": "bestimmt", "pos": "adv", "vi": "chắc chắn", "ex": "Du wirst die Prüfung bestimmt bestehen.", "exvi": "Chắc chắn bạn sẽ thi đỗ."}
+ ],
+ "grammar": {
+  "id": "de-g-futur-i",
+  "title": "Futur I: werden + Infinitiv",
+  "title_vi": "Futur I: werden + nguyên mẫu",
+  "explain": [
+   "Für die Zukunft benutzt man im Deutschen oft das Präsens mit einer Zeitangabe: Morgen fahre ich nach Hue.",
+   "Das Futur I (werden + Infinitiv am Ende) benutzt man für Prognosen, Versprechen und feste Pläne: In zehn Jahren werden mehr Touristen kommen. Ich werde dir helfen.",
+   "Mit wohl, wahrscheinlich, bestimmt drückt das Futur I auch eine Vermutung über die Gegenwart aus: Er ist nicht da. Er wird wohl krank sein.",
+   "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+   "Vorsicht: Ich will = ich möchte (Wunsch), nicht Zukunft!"
+  ],
+  "explain_vi": [
+   "Nói về tương lai, người Đức rất hay dùng hiện tại + từ chỉ thời gian: Morgen fahre ich nach Hue.",
+   "Futur I (werden + nguyên mẫu ở cuối) dùng cho dự báo, lời hứa, kế hoạch chắc chắn: In zehn Jahren werden mehr Touristen kommen.",
+   "Kèm wohl / wahrscheinlich / bestimmt, Futur I còn dùng để phỏng đoán chuyện hiện tại: Er wird wohl krank sein (chắc anh ấy ốm).",
+   "Chia werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+   "Cẩn thận: Ich will = tôi muốn, không phải \"tôi sẽ\" như will tiếng Anh."
+  ],
+  "table": {
+   "head": ["Bedeutung", "Beispiel"],
+   "rows": [
+    ["Prognose", "Die Preise werden steigen."], ["Versprechen", "Ich werde pünktlich sein."],
+    ["Vermutung (jetzt)", "Sie wird wohl im Büro sein."], ["Plan (oft Präsens)", "Nächste Woche fliege ich nach Berlin."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"sẽ\". Tiếng Đức có hai cách: hiện tại + từ thời gian (thường dùng nhất cho kế hoạch) và werden + nguyên mẫu (dự báo, hứa, phỏng đoán). Lỗi hay gặp: dùng will như tiếng Anh (Ich will morgen kommen = tôi MUỐN đến) và quên đẩy nguyên mẫu xuống cuối câu.",
+  "correct": ["In zehn Jahren werden mehr Touristen nach Vietnam kommen.", "Ich werde dir bestimmt helfen.", "Er wird wohl im Stau stehen.", "Morgen fahre ich nach Hue."],
+  "wrong": [
+   {"text": "Ich werde kommen morgen.", "fix": "Ich werde morgen kommen.", "why_vi": "Nguyên mẫu ra cuối câu."},
+   {"text": "Du werdest das schaffen.", "fix": "Du wirst das schaffen.", "why_vi": "du → wirst."},
+   {"text": "Ich will nächstes Jahr 25 Jahre alt.", "fix": "Ich werde nächstes Jahr 25 Jahre alt.", "why_vi": "\"sẽ\" là werden; will = muốn."},
+   {"text": "Die Preise werden steigt.", "fix": "Die Preise werden steigen.", "why_vi": "werden + nguyên mẫu."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Du lịch năm 2040",
+  "lines": [
+   {"speaker": "Moderatorin", "text": "Wie wird das Reisen in zwanzig Jahren aussehen?", "vi": "Hai mươi năm nữa việc đi du lịch sẽ thế nào?"},
+   {"speaker": "Experte", "text": "Ich glaube, die Menschen werden kürzer, aber öfter reisen.", "vi": "Tôi nghĩ người ta sẽ đi ngắn ngày hơn nhưng thường xuyên hơn."},
+   {"speaker": "Moderatorin", "text": "Und werden Roboter die Reiseleiter ersetzen?", "vi": "Thế rô-bốt có thay thế hướng dẫn viên không?"},
+   {"speaker": "Experte", "text": "Wahrscheinlich nicht. Die Gäste werden immer persönliche Geschichten hören wollen.", "vi": "Có lẽ không. Khách luôn muốn nghe những câu chuyện của con người."},
+   {"speaker": "Experte", "text": "Aber die Technik wird vieles einfacher machen, zum Beispiel Buchungen und Übersetzungen.", "vi": "Nhưng công nghệ sẽ làm nhiều việc dễ hơn, ví dụ đặt chỗ và dịch thuật."}
+  ],
+  "questions": [
+   {"q_vi": "Wie werden die Menschen reisen?", "options": ["kürzer, aber öfter", "länger und seltener", "gar nicht mehr"], "answer": 0},
+   {"q_vi": "Werden Roboter die Reiseleiter ersetzen?", "options": ["wahrscheinlich nicht", "ja, bestimmt", "schon nächstes Jahr"], "answer": 0},
+   {"q_vi": "Was wird die Technik einfacher machen?", "options": ["Buchungen und Übersetzungen", "das Wetter", "das Essen"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Kế hoạch của tôi",
+  "text": "In drei Jahren werde ich mein Studium beenden. Danach möchte ich zwei Jahre bei einer Reiseagentur arbeiten, um Erfahrung zu sammeln. Ich werde bestimmt viel lernen, auch wenn die Arbeit am Anfang anstrengend sein wird. Mein großes Ziel ist eine eigene kleine Agentur für Gäste aus Deutschland und Österreich. Meine Eltern sagen, das wird schwierig. Vielleicht haben sie recht, aber ich werde es versuchen.",
+  "vi": "Ba năm nữa tôi sẽ học xong đại học. Sau đó tôi muốn làm hai năm ở một đại lý du lịch để lấy kinh nghiệm. Chắc chắn tôi sẽ học được nhiều, dù lúc đầu công việc sẽ vất vả. Mục tiêu lớn của tôi là một đại lý nhỏ của riêng mình dành cho khách Đức và Áo. Bố mẹ nói việc đó sẽ khó. Có thể bố mẹ đúng, nhưng tôi sẽ thử.",
+  "questions": [
+   {"q_vi": "Wann wird die Person ihr Studium beenden?", "options": ["in drei Jahren", "nächstes Jahr", "in zehn Jahren"], "answer": 0},
+   {"q_vi": "Was ist ihr großes Ziel?", "options": ["eine eigene kleine Agentur", "in Deutschland leben", "Lehrerin werden"], "answer": 0},
+   {"q_vi": "Was sagen die Eltern?", "options": ["Das wird schwierig.", "Das ist leicht.", "Sie sollte Ärztin werden."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Ich werde dir bestimmt helfen.", "vi": "Chắc chắn mình sẽ giúp bạn."},
+  {"text": "Morgen wird es wahrscheinlich regnen.", "vi": "Mai có lẽ trời mưa."},
+  {"text": "Er ist nicht da. Er wird wohl krank sein.", "vi": "Anh ấy không có ở đây. Chắc là bị ốm."},
+  {"text": "In zehn Jahren werden mehr Touristen kommen.", "vi": "Mười năm nữa sẽ có nhiều khách du lịch hơn."},
+  {"text": "Die Preise werden weiter steigen.", "vi": "Giá sẽ tiếp tục tăng."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Ich werde dir helfen.", "vi": "Mình sẽ giúp bạn."},
+   {"answer": "Die Preise werden steigen.", "vi": "Giá sẽ tăng."},
+   {"answer": "Er wird wohl krank sein.", "vi": "Chắc anh ấy ốm."},
+   {"answer": "Vielleicht werde ich in Berlin studieren.", "vi": "Có thể tôi sẽ học ở Berlin."},
+   {"answer": "Der Tourismus wächst schnell.", "vi": "Du lịch tăng trưởng nhanh."}
+  ],
+  "gap": [
+   {"text": "Du ___ die Prüfung bestimmt bestehen.", "vi": "Chắc chắn bạn sẽ thi đỗ.", "options": ["wirst", "werdest", "wird"], "answer": "wirst", "hint_vi": "du → wirst"},
+   {"text": "In Zukunft ___ mehr Menschen in Städten leben.", "vi": "Trong tương lai sẽ có nhiều người sống ở thành phố hơn.", "options": ["werden", "wird", "wollen"], "answer": "werden", "hint_vi": "Menschen (số nhiều) → werden"},
+   {"text": "Ich werde morgen früh ___.", "vi": "Mai tôi sẽ đến sớm.", "options": ["kommen", "komme", "gekommen"], "answer": "kommen", "hint_vi": "werden + nguyên mẫu"},
+   {"text": "Sie ist nicht hier. Sie wird ___ im Büro sein.", "vi": "Cô ấy không ở đây. Chắc là đang ở văn phòng.", "options": ["wohl", "will", "wird"], "answer": "wohl", "hint_vi": "phỏng đoán: wohl"},
+   {"text": "Die Bevölkerung ___ weiter wachsen.", "vi": "Dân số sẽ tiếp tục tăng.", "options": ["wird", "werden", "wirst"], "answer": "wird", "hint_vi": "die Bevölkerung → wird"},
+   {"text": "Ich ___ nächstes Jahr dreißig.", "vi": "Năm sau tôi ba mươi tuổi.", "options": ["werde", "will", "bin"], "answer": "werde", "hint_vi": "trở thành, sẽ → werde"}
+  ],
+  "dictation": [
+   {"text": "Ich werde dir helfen.", "vi": "Mình sẽ giúp bạn."},
+   {"text": "Er wird wohl krank sein.", "vi": "Chắc anh ấy ốm."},
+   {"text": "Die Preise werden steigen.", "vi": "Giá sẽ tăng."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách lo trễ giờ", "scene_vi": "Xe đón chưa đến; bà Weber lo lắng (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Weber", "text": "Der Bus ist noch nicht da. Was ist los?", "vi": "Xe vẫn chưa đến. Có chuyện gì vậy?"},
+    {"choose": [
+     {"text": "Er wird wohl im Stau stehen. Um diese Zeit ist viel Verkehr.", "ok": true, "why_vi": "Phỏng đoán: wird wohl … stehen."},
+     {"text": "Er will im Stau stehen.", "ok": false, "why_vi": "will = muốn; phỏng đoán dùng wird wohl."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Werden wir den Zug noch erreichen?", "vi": "Mình còn kịp tàu không?"},
+    {"choose": [
+     {"text": "Ja, bestimmt. Der Zug fährt erst um elf, und ich werde den Fahrer gleich anrufen.", "ok": true, "why_vi": "Trấn an, hứa (werde … anrufen)."},
+     {"text": "Ja, ich werde anrufen den Fahrer.", "ok": false, "why_vi": "Nguyên mẫu ra cuối: werde den Fahrer anrufen."}
+    ]},
+    {"speaker": "Frau Weber", "text": "Gut, danke. Sie sind sehr ruhig.", "vi": "Được, cảm ơn. Cô bình tĩnh thật."},
+    {"choose": [
+     {"text": "Keine Sorge, wir werden pünktlich am Bahnhof sein.", "ok": true, "why_vi": "Lời hứa: werden … sein."},
+     {"text": "Keine Sorge, wir werden pünktlich am Bahnhof.", "ok": false, "why_vi": "Thiếu nguyên mẫu sein."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Du", "werdest", "das", "schaffen."], "wrong": 1, "fix": "wirst", "why_vi": "du → wirst."},
+   {"words": ["Die", "Preise", "werden", "steigt."], "wrong": 3, "fix": "steigen.", "why_vi": "werden + nguyên mẫu."},
+   {"words": ["Ich", "will", "nächstes", "Jahr", "dreißig."], "wrong": 1, "fix": "werde", "why_vi": "sẽ (trở thành) → werde."},
+   {"words": ["Er", "wird", "wohl", "krank", "ist."], "wrong": 4, "fix": "sein.", "why_vi": "werden + nguyên mẫu: sein."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Ich ___ dir morgen helfen.", "options": ["werde", "wird", "will werden"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Ihr ___ das sicher schaffen.", "options": ["werdet", "werden", "wirst"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Vermutung: \"Chắc cô ấy đang ở nhà.\"", "options": ["Sie wird wohl zu Hause sein.", "Sie will zu Hause sein.", "Sie wurde zu Hause."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "\"Ich will einen Kaffee\" bedeutet:", "options": ["Tôi muốn một ly cà phê.", "Tôi sẽ uống cà phê.", "Tôi đã uống cà phê."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Wir werden morgen abfahren.", "Wir werden abfahren morgen.", "Wir werden morgen abgefahren."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"steigen\" (Preise) bedeutet:", "options": ["tăng", "giảm", "giữ nguyên"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"wahrscheinlich\" bedeutet:", "options": ["có lẽ", "chắc chắn không", "ngay lập tức"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"tương lai\"", "answer": ["die Zukunft"]},
+  {"type": "type", "skill": "grammar", "q_vi": "werden, du-Form", "answer": ["wirst"]},
+  {"type": "listen", "skill": "listening", "audio": "Die Gäste werden immer persönliche Geschichten hören wollen.", "q_vi": "Khách luôn muốn gì?", "options": ["nghe chuyện của con người", "đi tour rẻ", "đặt chỗ online"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ich glaube, die Menschen werden kürzer, aber öfter reisen.", "q_vi": "Người ta sẽ đi du lịch thế nào?", "options": ["ngắn hơn nhưng thường hơn", "dài hơn", "ít hơn"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Meine Eltern sagen, das wird schwierig. Vielleicht haben sie recht, aber ich werde es versuchen.", "q_vi": "Was wird die Person machen?", "options": ["Sie wird es versuchen.", "Sie wird aufgeben."], "answer": 0}
+ ]}
+}

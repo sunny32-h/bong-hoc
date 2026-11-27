@@ -1,0 +1,865 @@
+{
+ "id": "de-b1-u09",
+ "course": "de",
+ "level": "B1",
+ "order": 9,
+ "title": "Lernen",
+ "title_vi": "Học tập",
+ "can_do_vi": [
+  "Tôi có thể nói về cách học và các kỳ thi.",
+  "Tôi đặt được câu với zu + nguyên mẫu.",
+  "Tôi nói được mục đích: um … zu và damit."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u09-v01",
+   "lemma": "Kurs",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kurse",
+   "meaning_vi": "khóa học",
+   "examples": [
+    {
+     "de": "Ich besuche einen Deutschkurs am Abend.",
+     "vi": "Tôi theo một khóa tiếng Đức buổi tối."
+    }
+   ],
+   "forms": [
+    "deutschkurs"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v02",
+   "lemma": "Prüfung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Prüfungen",
+   "meaning_vi": "kỳ thi, bài thi",
+   "examples": [
+    {
+     "de": "Die Prüfung findet im Juni statt.",
+     "vi": "Kỳ thi diễn ra vào tháng Sáu."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v03",
+   "lemma": "Fehler",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Fehler",
+   "meaning_vi": "lỗi",
+   "examples": [
+    {
+     "de": "Es ist normal, Fehler zu machen.",
+     "vi": "Mắc lỗi là chuyện bình thường."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v04",
+   "lemma": "Note",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Noten",
+   "meaning_vi": "điểm số",
+   "examples": [
+    {
+     "de": "Sie hat eine sehr gute Note bekommen.",
+     "vi": "Cô ấy được điểm rất tốt."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v05",
+   "lemma": "Grammatik",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Grammatiken",
+   "meaning_vi": "ngữ pháp",
+   "examples": [
+    {
+     "de": "Die deutsche Grammatik ist nicht leicht.",
+     "vi": "Ngữ pháp tiếng Đức không dễ."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v06",
+   "lemma": "Hausaufgabe",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Hausaufgaben",
+   "meaning_vi": "bài tập về nhà",
+   "examples": [
+    {
+     "de": "Ich habe vergessen, die Hausaufgaben zu machen.",
+     "vi": "Tôi quên làm bài tập về nhà."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v07",
+   "lemma": "Zeugnis",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Zeugnisse",
+   "meaning_vi": "bảng điểm, chứng nhận",
+   "examples": [
+    {
+     "de": "Für die Bewerbung brauche ich mein Zeugnis.",
+     "vi": "Để nộp đơn tôi cần bảng điểm."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v08",
+   "lemma": "Wissen",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "kiến thức",
+   "examples": [
+    {
+     "de": "Sein Wissen über Geschichte ist beeindruckend.",
+     "vi": "Kiến thức lịch sử của anh ấy thật ấn tượng."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v09",
+   "lemma": "bestehen",
+   "pos": "verb",
+   "praesens_3sg": "besteht",
+   "perfekt": "hat bestanden",
+   "meaning_vi": "thi đỗ, vượt qua",
+   "examples": [
+    {
+     "de": "Ich habe die Prüfung bestanden!",
+     "vi": "Tôi đã thi đỗ!"
+    }
+   ],
+   "tip_vi": "durchfallen = thi trượt.",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v10",
+   "lemma": "wiederholen",
+   "pos": "verb",
+   "praesens_3sg": "wiederholt",
+   "perfekt": "hat wiederholt",
+   "meaning_vi": "ôn lại, nhắc lại",
+   "examples": [
+    {
+     "de": "Könnten Sie das bitte wiederholen?",
+     "vi": "Anh/chị nhắc lại được không ạ?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v11",
+   "lemma": "üben",
+   "pos": "verb",
+   "praesens_3sg": "übt",
+   "perfekt": "hat geübt",
+   "meaning_vi": "luyện tập",
+   "examples": [
+    {
+     "de": "Ich übe jeden Tag, um besser zu sprechen.",
+     "vi": "Tôi luyện tập mỗi ngày để nói giỏi hơn."
+    }
+   ],
+   "forms": [
+    "übe"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v12",
+   "lemma": "vorbereiten",
+   "pos": "verb",
+   "praesens_3sg": "bereitet vor",
+   "perfekt": "hat vorbereitet",
+   "separable": true,
+   "reflexive": true,
+   "meaning_vi": "chuẩn bị (sich vorbereiten auf + Akk)",
+   "examples": [
+    {
+     "de": "Ich bereite mich auf die Prüfung vor.",
+     "vi": "Tôi đang chuẩn bị cho kỳ thi."
+    }
+   ],
+   "forms": [
+    "bereite"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v13",
+   "lemma": "konzentrieren",
+   "pos": "verb",
+   "praesens_3sg": "konzentriert",
+   "perfekt": "hat konzentriert",
+   "reflexive": true,
+   "meaning_vi": "tập trung (sich konzentrieren auf)",
+   "examples": [
+    {
+     "de": "Es ist schwer, sich im Café zu konzentrieren.",
+     "vi": "Ngồi quán cà phê khó tập trung."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v14",
+   "lemma": "anfangen",
+   "pos": "verb",
+   "praesens_3sg": "fängt an",
+   "perfekt": "hat angefangen",
+   "separable": true,
+   "meaning_vi": "bắt đầu",
+   "examples": [
+    {
+     "de": "Ich habe angefangen, Deutsch zu lernen.",
+     "vi": "Tôi đã bắt đầu học tiếng Đức."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v15",
+   "lemma": "damit",
+   "pos": "conj",
+   "meaning_vi": "để (cho) (hai chủ ngữ khác nhau)",
+   "examples": [
+    {
+     "de": "Ich spreche langsam, damit die Gäste mich verstehen.",
+     "vi": "Tôi nói chậm để khách hiểu tôi."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u09-v16",
+   "lemma": "schwierig",
+   "pos": "adj",
+   "meaning_vi": "khó",
+   "examples": [
+    {
+     "de": "Es ist schwierig, jeden Tag zu lernen.",
+     "vi": "Học mỗi ngày thật khó."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "Ich kann über Lernmethoden und Prüfungen sprechen.",
+  "Ich kann Infinitivsätze mit zu bilden.",
+  "Ich kann ein Ziel ausdrücken: um … zu und damit."
+ ],
+ "grammar": {
+  "id": "de-g-zu-infinitiv-um-zu-damit",
+  "title": "zu + Infinitiv; um … zu und damit",
+  "title_vi": "zu + nguyên mẫu; um … zu và damit (để)",
+  "explain": [
+   "Nach vielen Verben und Ausdrücken folgt zu + Infinitiv am Satzende: Ich versuche, jeden Tag zu lernen. Es ist schwierig, früh aufzustehen. Ich habe keine Zeit, Sport zu machen.",
+   "Bei trennbaren Verben steht zu in der Mitte: aufstehen → aufzustehen, anrufen → anzurufen.",
+   "Nach Modalverben steht KEIN zu: Ich muss lernen (nicht: Ich muss zu lernen).",
+   "Ziel mit um … zu: Ich lerne Deutsch, um in Deutschland zu arbeiten. (Das Subjekt ist in beiden Teilen gleich.)",
+   "Ziel mit damit: Ich spreche langsam, damit die Gäste mich verstehen. (Zwei verschiedene Subjekte; Verb am Ende.)"
+  ],
+  "explain_vi": [
+   "Sau nhiều động từ và cụm từ: zu + nguyên mẫu ở cuối câu: Ich versuche, jeden Tag zu lernen (tôi cố gắng học mỗi ngày).",
+   "Động từ tách: zu chen vào giữa: aufstehen → aufzustehen.",
+   "Sau động từ khuyết thiếu KHÔNG có zu: Ich muss lernen.",
+   "Mục đích với um … zu (cùng một chủ ngữ): Ich lerne Deutsch, um in Deutschland zu arbeiten (tôi học tiếng Đức để làm việc ở Đức).",
+   "Mục đích với damit (hai chủ ngữ khác nhau, động từ cuối): Ich spreche langsam, damit die Gäste mich verstehen (tôi nói chậm để khách hiểu)."
+  ],
+  "table": {
+   "head": [
+    "Struktur",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Verb + zu + Infinitiv",
+     "Ich versuche, mehr zu lesen."
+    ],
+    [
+     "Es ist + Adjektiv + zu",
+     "Es ist wichtig, Fehler zu machen."
+    ],
+    [
+     "trennbar",
+     "Ich habe vergessen, dich anzurufen."
+    ],
+    [
+     "um … zu (gleiches Subjekt)",
+     "Ich spare, um zu reisen."
+    ],
+    [
+     "damit (anderes Subjekt)",
+     "Ich erkläre es, damit du es verstehst."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ dùng \"để\" cho mọi trường hợp. Tiếng Đức phải chọn: um … zu khi người làm và người hưởng mục đích là một, damit khi là hai người khác nhau. Lỗi hay gặp: thêm zu sau động từ khuyết thiếu (Ich kann zu schwimmen), quên dấu phẩy, và đặt zu sai chỗ với động từ tách (zu aufstehen → aufzustehen).",
+  "correct": [
+   "Ich versuche, jeden Tag zu lernen.",
+   "Es ist schwierig, früh aufzustehen.",
+   "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+   "Ich spreche langsam, damit die Gäste mich verstehen."
+  ],
+  "wrong": [
+   {
+    "text": "Ich muss zu lernen.",
+    "fix": "Ich muss lernen.",
+    "why_vi": "Sau động từ khuyết thiếu không có zu."
+   },
+   {
+    "text": "Ich habe vergessen, dich zu anrufen.",
+    "fix": "Ich habe vergessen, dich anzurufen.",
+    "why_vi": "Động từ tách: anzurufen."
+   },
+   {
+    "text": "Ich lerne, um ich eine gute Note bekomme.",
+    "fix": "Ich lerne, um eine gute Note zu bekommen.",
+    "why_vi": "um … zu: không có chủ ngữ, zu + nguyên mẫu ở cuối."
+   },
+   {
+    "text": "Ich erkläre es langsam, um du es verstehst.",
+    "fix": "Ich erkläre es langsam, damit du es verstehst.",
+    "why_vi": "Hai chủ ngữ khác nhau → damit."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Bí quyết thi đỗ",
+  "lines": [
+   {
+    "speaker": "Tuan",
+    "text": "Herzlichen Glückwunsch! Du hast die B1-Prüfung bestanden!",
+    "vi": "Chúc mừng! Cậu đỗ B1 rồi!"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Danke! Ich habe jeden Tag eine Stunde geübt, um sicherer zu werden.",
+    "vi": "Cảm ơn! Mình luyện mỗi ngày một tiếng để tự tin hơn."
+   },
+   {
+    "speaker": "Tuan",
+    "text": "Und wie hast du Wörter gelernt?",
+    "vi": "Thế cậu học từ thế nào?"
+   },
+   {
+    "speaker": "Mai",
+    "text": "Mit einer App. Und ich habe versucht, deutsche Podcasts zu hören.",
+    "vi": "Bằng một ứng dụng. Và mình cố nghe podcast tiếng Đức."
+   },
+   {
+    "speaker": "Mai",
+    "text": "Meine Lehrerin hat langsam gesprochen, damit wir alles verstehen. Das hat sehr geholfen.",
+    "vi": "Cô giáo nói chậm để bọn mình hiểu hết. Việc đó giúp rất nhiều."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Welche Prüfung hat Mai bestanden?",
+    "options": [
+     "B1",
+     "A2",
+     "B2"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lange hat sie jeden Tag geübt?",
+    "options": [
+     "eine Stunde",
+     "zehn Minuten",
+     "drei Stunden"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum hat die Lehrerin langsam gesprochen?",
+    "options": [
+     "damit alle alles verstehen",
+     "weil sie müde war",
+     "um Zeit zu sparen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mẹo học ngoại ngữ",
+  "text": "Viele Menschen fangen an, eine Sprache zu lernen, und hören nach ein paar Wochen wieder auf. Was hilft? Erstens: Es ist besser, jeden Tag zwanzig Minuten zu lernen, als einmal pro Woche drei Stunden. Zweitens: Haben Sie keine Angst, Fehler zu machen. Fehler zeigen, dass Sie etwas Neues versuchen. Drittens: Wiederholen Sie die Wörter regelmäßig, damit Sie sie nicht vergessen. Und schließlich: Suchen Sie sich ein Ziel, zum Beispiel eine Reise, um motiviert zu bleiben.",
+  "vi": "Nhiều người bắt đầu học một ngoại ngữ rồi vài tuần sau lại bỏ. Điều gì giúp ích? Thứ nhất: học mỗi ngày hai mươi phút tốt hơn học ba tiếng một lần mỗi tuần. Thứ hai: đừng sợ mắc lỗi. Lỗi cho thấy bạn đang thử điều mới. Thứ ba: ôn từ thường xuyên để không quên. Và cuối cùng: hãy đặt một mục tiêu, ví dụ một chuyến đi, để giữ động lực.",
+  "questions": [
+   {
+    "q_vi": "Was ist laut Text besser?",
+    "options": [
+     "jeden Tag zwanzig Minuten",
+     "einmal pro Woche drei Stunden",
+     "nur am Wochenende"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was zeigen Fehler?",
+    "options": [
+     "dass man etwas Neues versucht",
+     "dass man faul ist",
+     "dass die Sprache zu schwer ist"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum soll man Wörter regelmäßig wiederholen?",
+    "options": [
+     "damit man sie nicht vergisst",
+     "um Zeit zu sparen",
+     "weil es Spaß macht"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+    "vi": "Tôi học tiếng Đức để làm việc ở Đức."
+   },
+   {
+    "text": "Ich spreche langsam, damit die Gäste mich verstehen.",
+    "vi": "Tôi nói chậm để khách hiểu tôi."
+   },
+   {
+    "text": "Es ist schwierig, früh aufzustehen.",
+    "vi": "Dậy sớm thật khó."
+   },
+   {
+    "text": "Könnten Sie das bitte wiederholen?",
+    "vi": "Anh/chị nhắc lại được không ạ?"
+   },
+   {
+    "text": "Ich bereite mich auf die Prüfung vor.",
+    "vi": "Tôi đang chuẩn bị cho kỳ thi."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich versuche, jeden Tag zu lernen.",
+    "vi": "Tôi cố gắng học mỗi ngày."
+   },
+   {
+    "answer": "Ich spare Geld, um zu reisen.",
+    "vi": "Tôi tiết kiệm tiền để đi du lịch."
+   },
+   {
+    "answer": "Ich spreche laut, damit alle mich hören.",
+    "vi": "Tôi nói to để mọi người nghe thấy."
+   },
+   {
+    "answer": "Ich habe die Prüfung bestanden.",
+    "vi": "Tôi đã thi đỗ."
+   },
+   {
+    "answer": "Es ist wichtig, Fehler zu machen.",
+    "vi": "Mắc lỗi là điều quan trọng."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Ich habe keine Zeit, Sport ___ machen.",
+    "vi": "Tôi không có thời gian chơi thể thao.",
+    "options": [
+     "zu",
+     "um",
+     "–"
+    ],
+    "answer": "zu",
+    "hint_vi": "keine Zeit + zu"
+   },
+   {
+    "text": "Ich muss heute ___.",
+    "vi": "Hôm nay tôi phải học.",
+    "options": [
+     "lernen",
+     "zu lernen",
+     "gelernt"
+    ],
+    "answer": "lernen",
+    "hint_vi": "sau Modalverb không có zu"
+   },
+   {
+    "text": "Es ist schwer, früh ___.",
+    "vi": "Dậy sớm thật khó.",
+    "options": [
+     "aufzustehen",
+     "zu aufstehen",
+     "aufstehen"
+    ],
+    "answer": "aufzustehen",
+    "hint_vi": "động từ tách: auf-zu-stehen"
+   },
+   {
+    "text": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+    "vi": "Tôi học nhiều để thi đỗ.",
+    "options": [
+     "um",
+     "damit",
+     "dass"
+    ],
+    "answer": "um",
+    "hint_vi": "cùng chủ ngữ → um … zu"
+   },
+   {
+    "text": "Ich erkläre es noch einmal, ___ du es verstehst.",
+    "vi": "Tôi giải thích lại để bạn hiểu.",
+    "options": [
+     "damit",
+     "um",
+     "zu"
+    ],
+    "answer": "damit",
+    "hint_vi": "khác chủ ngữ → damit"
+   },
+   {
+    "text": "Ich bereite mich ___ die Prüfung vor.",
+    "vi": "Tôi chuẩn bị cho kỳ thi.",
+    "options": [
+     "auf",
+     "für",
+     "an"
+    ],
+    "answer": "auf",
+    "hint_vi": "sich vorbereiten auf"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Ich habe die Prüfung bestanden.",
+    "vi": "Tôi đã thi đỗ."
+   },
+   {
+    "text": "Es ist wichtig zu üben.",
+    "vi": "Luyện tập là quan trọng."
+   },
+   {
+    "text": "Ich lerne, um zu reisen.",
+    "vi": "Tôi học để đi du lịch."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Giải thích cho khách vì sao học tiếng Đức",
+   "scene_vi": "Bà Meier hỏi mày học tiếng Đức thế nào (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Meier",
+     "text": "Sie sprechen so gut Deutsch! Warum lernen Sie Deutsch?",
+     "vi": "Cô nói tiếng Đức giỏi quá! Sao cô học tiếng Đức?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich lerne Deutsch, um deutsche Gruppen zu führen.",
+       "ok": true,
+       "why_vi": "Cùng chủ ngữ → um … zu."
+      },
+      {
+       "text": "Ich lerne Deutsch, damit ich deutsche Gruppen zu führen.",
+       "ok": false,
+       "why_vi": "damit + câu đầy đủ, không có zu; tốt nhất dùng um … zu."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Meier",
+     "text": "Und wie lernen Sie?",
+     "vi": "Thế cô học bằng cách nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich versuche, jeden Tag deutsche Nachrichten zu hören.",
+       "ok": true,
+       "why_vi": "versuchen + zu + nguyên mẫu ở cuối."
+      },
+      {
+       "text": "Ich versuche jeden Tag zu hören deutsche Nachrichten.",
+       "ok": false,
+       "why_vi": "zu + nguyên mẫu ở cuối câu."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Meier",
+     "text": "Manchmal spreche ich sehr schnell. Entschuldigung!",
+     "vi": "Đôi khi tôi nói rất nhanh. Xin lỗi nhé!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Kein Problem. Könnten Sie es bitte langsam wiederholen, damit ich alles verstehe?",
+       "ok": true,
+       "why_vi": "Nhờ lịch sự; damit với hai chủ ngữ khác nhau."
+      },
+      {
+       "text": "Kein Problem. Sie müssen zu wiederholen.",
+       "ok": false,
+       "why_vi": "Sau müssen không có zu; và nghe như ra lệnh."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Ich",
+     "kann",
+     "gut",
+     "zu",
+     "schwimmen."
+    ],
+    "wrong": 3,
+    "fix": "–",
+    "why_vi": "Sau Modalverb không có zu: bỏ zu (gõ –)."
+   },
+   {
+    "words": [
+     "Ich",
+     "lerne,",
+     "damit",
+     "eine",
+     "gute",
+     "Note",
+     "zu",
+     "bekommen."
+    ],
+    "wrong": 2,
+    "fix": "um",
+    "why_vi": "Cùng chủ ngữ, có zu + nguyên mẫu → um … zu."
+   },
+   {
+    "words": [
+     "Ich",
+     "spreche",
+     "langsam,",
+     "um",
+     "du",
+     "mich",
+     "verstehst."
+    ],
+    "wrong": 3,
+    "fix": "damit",
+    "why_vi": "Khác chủ ngữ → damit."
+   },
+   {
+    "words": [
+     "Ich",
+     "bereite",
+     "mich",
+     "für",
+     "die",
+     "Prüfung",
+     "vor."
+    ],
+    "wrong": 3,
+    "fix": "auf",
+    "why_vi": "sich vorbereiten auf."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich habe vergessen, das Fenster ___.",
+    "options": [
+     "zuzumachen",
+     "zu zumachen",
+     "zumachen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich spare Geld, ___ ein Auto zu kaufen.",
+    "options": [
+     "um",
+     "damit",
+     "dass"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich gebe dir die Adresse, ___ du uns findest.",
+    "options": [
+     "damit",
+     "um",
+     "zu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Ich will morgen kommen.",
+     "Ich will morgen zu kommen."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es ist nicht leicht, eine Sprache ___.",
+    "options": [
+     "zu lernen",
+     "lernen",
+     "gelernt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"bestehen\" (Prüfung) bedeutet:",
+    "options": [
+     "thi đỗ",
+     "thi trượt",
+     "đăng ký"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"wiederholen\" bedeutet:",
+    "options": [
+     "nhắc lại, ôn lại",
+     "quên",
+     "bắt đầu"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"kỳ thi\"",
+    "answer": [
+     "die Prüfung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "anfangen mit zu:",
+    "answer": [
+     "anzufangen"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich habe jeden Tag eine Stunde geübt, um sicherer zu werden.",
+    "q_vi": "Mai luyện mỗi ngày bao lâu?",
+    "options": [
+     "một tiếng",
+     "hai tiếng",
+     "mười phút"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich habe versucht, deutsche Podcasts zu hören.",
+    "q_vi": "Mai cố nghe gì?",
+    "options": [
+     "podcast tiếng Đức",
+     "nhạc Đức",
+     "tin tức tiếng Anh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Es ist besser, jeden Tag zwanzig Minuten zu lernen, als einmal pro Woche drei Stunden.",
+    "q_vi": "Was ist besser?",
+    "options": [
+     "jeden Tag zwanzig Minuten",
+     "einmal pro Woche drei Stunden"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

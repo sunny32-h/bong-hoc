@@ -1,0 +1,850 @@
+{
+ "id": "de-b1-u05",
+ "course": "de",
+ "level": "B1",
+ "order": 5,
+ "title": "Geschichte & Orte",
+ "title_vi": "Lịch sử, địa danh",
+ "can_do_vi": [
+  "Tôi có thể giới thiệu điểm tham quan và lịch sử của nó.",
+  "Tôi dùng được câu bị động ở quá khứ: wurde gebaut.",
+  "Tôi đọc đúng các năm."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u05-v01",
+   "lemma": "Jahrhundert",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Jahrhunderte",
+   "meaning_vi": "thế kỷ",
+   "examples": [
+    {
+     "de": "Der Tempel ist fast tausend Jahre alt, er stammt aus dem elften Jahrhundert.",
+     "vi": "Ngôi đền gần một nghìn năm tuổi, có từ thế kỷ mười một."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v02",
+   "lemma": "Denkmal",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Denkmäler",
+   "meaning_vi": "tượng đài, di tích",
+   "examples": [
+    {
+     "de": "Das Denkmal wurde nach dem Krieg errichtet.",
+     "vi": "Tượng đài được dựng sau chiến tranh."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v03",
+   "lemma": "Tempel",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Tempel",
+   "meaning_vi": "đền",
+   "examples": [
+    {
+     "de": "Der Literaturtempel wurde 1070 gebaut.",
+     "vi": "Văn Miếu được xây năm 1070."
+    }
+   ],
+   "forms": [
+    "literaturtempel"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v04",
+   "lemma": "Pagode",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Pagoden",
+   "meaning_vi": "chùa (kiến trúc tháp)",
+   "examples": [
+    {
+     "de": "Die Einsäulenpagode wurde ursprünglich 1049 gebaut.",
+     "vi": "Chùa Một Cột ban đầu được xây năm 1049."
+    }
+   ],
+   "rule": "e",
+   "forms": [
+    "einsäulenpagode"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v05",
+   "lemma": "Kaiser",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kaiser",
+   "meaning_vi": "hoàng đế",
+   "examples": [
+    {
+     "de": "Der Tempel wurde unter Kaiser Ly Thanh Tong gebaut.",
+     "vi": "Ngôi đền được xây dưới thời vua Lý Thánh Tông."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v06",
+   "lemma": "Dynastie",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Dynastien",
+   "meaning_vi": "triều đại",
+   "examples": [
+    {
+     "de": "Die Ly-Dynastie regierte über zweihundert Jahre.",
+     "vi": "Nhà Lý trị vì hơn hai trăm năm."
+    }
+   ],
+   "forms": [
+    "ly-dynastie"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v07",
+   "lemma": "Krieg",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kriege",
+   "meaning_vi": "chiến tranh",
+   "examples": [
+    {
+     "de": "Im Krieg wurden viele Häuser zerstört.",
+     "vi": "Trong chiến tranh, nhiều ngôi nhà bị phá hủy."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v08",
+   "lemma": "Mauer",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Mauern",
+   "meaning_vi": "bức tường (thành)",
+   "examples": [
+    {
+     "de": "Die Berliner Mauer wurde 1961 gebaut.",
+     "vi": "Bức tường Berlin được xây năm 1961."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v09",
+   "lemma": "bauen",
+   "pos": "verb",
+   "praesens_3sg": "baut",
+   "perfekt": "hat gebaut",
+   "meaning_vi": "xây",
+   "examples": [
+    {
+     "de": "Die Brücke wurde von 1899 bis 1902 gebaut.",
+     "vi": "Cây cầu được xây từ 1899 đến 1902."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v10",
+   "lemma": "zerstören",
+   "pos": "verb",
+   "praesens_3sg": "zerstört",
+   "perfekt": "hat zerstört",
+   "meaning_vi": "phá hủy",
+   "examples": [
+    {
+     "de": "Die Pagode wurde 1954 zerstört und später wieder aufgebaut.",
+     "vi": "Ngôi chùa bị phá năm 1954 và sau đó được dựng lại."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v11",
+   "lemma": "errichten",
+   "pos": "verb",
+   "praesens_3sg": "errichtet",
+   "perfekt": "hat errichtet",
+   "meaning_vi": "dựng, xây dựng",
+   "examples": [
+    {
+     "de": "Hier wurde ein Denkmal errichtet.",
+     "vi": "Ở đây người ta dựng một tượng đài."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v12",
+   "lemma": "eröffnen",
+   "pos": "verb",
+   "praesens_3sg": "eröffnet",
+   "perfekt": "hat eröffnet",
+   "meaning_vi": "khai trương, khánh thành",
+   "examples": [
+    {
+     "de": "Das Museum wurde letztes Jahr eröffnet.",
+     "vi": "Bảo tàng được khánh thành năm ngoái."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v13",
+   "lemma": "entdecken",
+   "pos": "verb",
+   "praesens_3sg": "entdeckt",
+   "perfekt": "hat entdeckt",
+   "meaning_vi": "phát hiện, khám phá",
+   "examples": [
+    {
+     "de": "Die Höhle wurde von einem Bauern entdeckt.",
+     "vi": "Hang động được một người nông dân phát hiện."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v14",
+   "lemma": "besichtigen",
+   "pos": "verb",
+   "praesens_3sg": "besichtigt",
+   "perfekt": "hat besichtigt",
+   "meaning_vi": "tham quan",
+   "examples": [
+    {
+     "de": "Morgen besichtigen wir die Altstadt.",
+     "vi": "Ngày mai chúng ta tham quan khu phố cổ."
+    }
+   ],
+   "forms": [
+    "besichtigen"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v15",
+   "lemma": "historisch",
+   "pos": "adj",
+   "meaning_vi": "lịch sử, mang tính lịch sử",
+   "examples": [
+    {
+     "de": "Das ist ein historisches Gebäude.",
+     "vi": "Đây là một tòa nhà lịch sử."
+    }
+   ],
+   "forms": [
+    "historisches"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u05-v16",
+   "lemma": "berühmt",
+   "pos": "adj",
+   "meaning_vi": "nổi tiếng",
+   "examples": [
+    {
+     "de": "Die Brücke ist sehr berühmt.",
+     "vi": "Cây cầu rất nổi tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "Ich kann Sehenswürdigkeiten und ihre Geschichte vorstellen.",
+  "Ich kann das Passiv in der Vergangenheit benutzen: wurde gebaut.",
+  "Ich kann Jahreszahlen richtig lesen."
+ ],
+ "grammar": {
+  "id": "de-g-passiv-praeteritum",
+  "title": "Das Passiv in der Vergangenheit",
+  "title_vi": "Câu bị động ở quá khứ (wurde gebaut)",
+  "explain": [
+   "Für Geschichte und Berichte benutzt man oft das Passiv im Präteritum: wurde/wurden + Partizip II: Der Tempel wurde 1070 gebaut.",
+   "Das Passiv im Perfekt ist seltener: ist … gebaut worden. (worden, nicht geworden!)",
+   "Jahreszahlen: 1070 = tausendsiebzig, 1902 = neunzehnhundertzwei, 2015 = zweitausendfünfzehn. Man sagt \"1902\" oder \"im Jahr 1902\", NICHT \"in 1902\".",
+   "Von … bis …: von 1899 bis 1902. Jahrhundert: im 11. Jahrhundert (im elften Jahrhundert)."
+  ],
+  "explain_vi": [
+   "Khi kể lịch sử, giới thiệu di tích, người ta hay dùng bị động quá khứ: wurde/wurden + Partizip II: Der Tempel wurde 1070 gebaut (ngôi đền được xây năm 1070).",
+   "Bị động Perfekt ít dùng hơn: ist … gebaut worden (worden, không phải geworden).",
+   "Đọc năm: 1070 = tausendsiebzig; 1902 = neunzehnhundertzwei (đọc theo cặp trăm); 2015 = zweitausendfünfzehn. Nói \"1902\" hoặc \"im Jahr 1902\", KHÔNG nói \"in 1902\" như tiếng Anh.",
+   "Từ … đến …: von 1899 bis 1902. Thế kỷ: im 11. Jahrhundert."
+  ],
+  "table": {
+   "head": [
+    "",
+    "Präsens",
+    "Präteritum",
+    "Perfekt"
+   ],
+   "rows": [
+    [
+     "Singular",
+     "wird gebaut",
+     "wurde gebaut",
+     "ist gebaut worden"
+    ],
+    [
+     "Plural",
+     "werden gebaut",
+     "wurden gebaut",
+     "sind gebaut worden"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"được xây năm 1070\". Tiếng Đức: wurde … gebaut; chủ ngữ số nhiều thì wurden. Hai lỗi hay gặp của người đã học tiếng Anh: nói \"in 1070\" (sai, tiếng Đức nói 1070 hoặc im Jahr 1070) và đọc năm kiểu \"một nghìn chín trăm linh hai\" (tiếng Đức đọc neunzehnhundertzwei).",
+  "correct": [
+   "Der Literaturtempel wurde 1070 gebaut.",
+   "Die Long-Bien-Brücke wurde von 1899 bis 1902 gebaut.",
+   "Die Berliner Mauer wurde 1961 gebaut.",
+   "Viele Häuser wurden im Krieg zerstört."
+  ],
+  "wrong": [
+   {
+    "text": "Der Tempel wurde in 1070 gebaut.",
+    "fix": "Der Tempel wurde 1070 gebaut.",
+    "why_vi": "Không dùng \"in\" trước năm (hoặc nói im Jahr 1070)."
+   },
+   {
+    "text": "Die Häuser wurde zerstört.",
+    "fix": "Die Häuser wurden zerstört.",
+    "why_vi": "Số nhiều → wurden."
+   },
+   {
+    "text": "Die Brücke ist 1902 gebaut geworden.",
+    "fix": "Die Brücke ist 1902 gebaut worden.",
+    "why_vi": "Bị động Perfekt: worden."
+   },
+   {
+    "text": "Der Tempel wurde 1070 bauen.",
+    "fix": "Der Tempel wurde 1070 gebaut.",
+    "why_vi": "Cần Partizip II: gebaut."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết minh ở cầu Long Biên",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Das ist die Long-Bien-Brücke. Sie wurde von 1899 bis 1902 gebaut.",
+    "vi": "Đây là cầu Long Biên. Cầu được xây từ năm 1899 đến 1902."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Stimmt es, dass sie von Gustave Eiffel geplant wurde?",
+    "vi": "Có đúng là cầu do Gustave Eiffel thiết kế không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Das hört man oft, aber es stimmt nicht. Sie wurde von der französischen Firma Daydé & Pillé geplant.",
+    "vi": "Người ta hay nói vậy nhưng không đúng. Cầu được thiết kế bởi hãng Pháp Daydé & Pillé."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Und fahren heute noch Züge darüber?",
+    "vi": "Thế bây giờ tàu còn chạy qua không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Ja, Züge, Motorräder und Fahrräder. Autos dürfen nicht auf die Brücke.",
+    "vi": "Có, tàu hỏa, xe máy và xe đạp. Ô tô không được lên cầu."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wann wurde die Brücke gebaut?",
+    "options": [
+     "von 1899 bis 1902",
+     "1070",
+     "1961"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Von wem wurde die Brücke geplant?",
+    "options": [
+     "von der Firma Daydé & Pillé",
+     "von Gustave Eiffel",
+     "vom Kaiser"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wer darf nicht auf die Brücke?",
+    "options": [
+     "Autos",
+     "Fahrräder",
+     "Züge"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Văn Miếu – Quốc Tử Giám",
+  "text": "Der Literaturtempel ist eine der bekanntesten Sehenswürdigkeiten in Hanoi. Er wurde 1070 unter Kaiser Ly Thanh Tong gebaut und dem Konfuzius gewidmet. Sechs Jahre später, 1076, wurde dort die erste Universität des Landes gegründet, die Kaiserliche Akademie. In einem der Höfe stehen Steintafeln mit den Namen von Absolventen. Heute wird der Tempel jeden Tag von vielen Touristen und Studenten besucht. Vor Prüfungen kommen viele Schüler hierher, um für Glück zu beten.",
+  "vi": "Văn Miếu là một trong những điểm tham quan nổi tiếng nhất Hà Nội. Đền được xây năm 1070 dưới thời vua Lý Thánh Tông để thờ Khổng Tử. Sáu năm sau, năm 1076, trường đại học đầu tiên của đất nước, Quốc Tử Giám, được thành lập ở đây. Trong một khoảng sân có những tấm bia đá khắc tên người đỗ đạt. Ngày nay mỗi ngày có nhiều khách du lịch và sinh viên đến thăm. Trước kỳ thi, nhiều học sinh đến đây cầu may.",
+  "questions": [
+   {
+    "q_vi": "Wann wurde der Literaturtempel gebaut?",
+    "options": [
+     "1070",
+     "1076",
+     "1902"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was wurde 1076 gegründet?",
+    "options": [
+     "die erste Universität des Landes",
+     "eine Pagode",
+     "eine Brücke"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum kommen Schüler vor Prüfungen hierher?",
+    "options": [
+     "um für Glück zu beten",
+     "um zu lernen",
+     "um Fotos zu machen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Der Tempel wurde 1070 gebaut.",
+    "vi": "Ngôi đền được xây năm 1070."
+   },
+   {
+    "text": "Die Brücke wurde von 1899 bis 1902 gebaut.",
+    "vi": "Cây cầu được xây từ 1899 đến 1902."
+   },
+   {
+    "text": "Die Pagode wurde 1954 zerstört und später wieder aufgebaut.",
+    "vi": "Ngôi chùa bị phá năm 1954 và sau đó được dựng lại."
+   },
+   {
+    "text": "Morgen besichtigen wir die Altstadt.",
+    "vi": "Ngày mai chúng ta tham quan phố cổ."
+   },
+   {
+    "text": "Die Berliner Mauer fiel am 9. November 1989.",
+    "vi": "Bức tường Berlin sụp đổ ngày 9 tháng 11 năm 1989."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Der Tempel wurde 1070 gebaut.",
+    "vi": "Ngôi đền được xây năm 1070."
+   },
+   {
+    "answer": "Die Häuser wurden im Krieg zerstört.",
+    "vi": "Các ngôi nhà bị phá hủy trong chiến tranh."
+   },
+   {
+    "answer": "Das Museum wurde letztes Jahr eröffnet.",
+    "vi": "Bảo tàng được khánh thành năm ngoái."
+   },
+   {
+    "answer": "Die Höhle wurde zufällig entdeckt.",
+    "vi": "Hang động được tình cờ phát hiện."
+   },
+   {
+    "answer": "Wir besichtigen heute die Altstadt.",
+    "vi": "Hôm nay chúng ta tham quan phố cổ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Die Brücke ___ von 1899 bis 1902 gebaut.",
+    "vi": "Cây cầu được xây từ 1899 đến 1902.",
+    "options": [
+     "wurde",
+     "wurden",
+     "wird"
+    ],
+    "answer": "wurde",
+    "hint_vi": "quá khứ, số ít → wurde"
+   },
+   {
+    "text": "Viele Häuser ___ im Krieg zerstört.",
+    "vi": "Nhiều ngôi nhà bị phá trong chiến tranh.",
+    "options": [
+     "wurden",
+     "wurde",
+     "werden"
+    ],
+    "answer": "wurden",
+    "hint_vi": "số nhiều → wurden"
+   },
+   {
+    "text": "Der Tempel wurde ___ gebaut.",
+    "vi": "Ngôi đền được xây năm 1070.",
+    "options": [
+     "1070",
+     "in 1070",
+     "am 1070"
+    ],
+    "answer": "1070",
+    "hint_vi": "không dùng in trước năm"
+   },
+   {
+    "text": "Die Pagode ist 1954 zerstört ___.",
+    "vi": "Ngôi chùa đã bị phá năm 1954.",
+    "options": [
+     "worden",
+     "geworden",
+     "werden"
+    ],
+    "answer": "worden",
+    "hint_vi": "bị động Perfekt: worden"
+   },
+   {
+    "text": "Die Höhle wurde von einem Bauern ___.",
+    "vi": "Hang động được một người nông dân phát hiện.",
+    "options": [
+     "entdeckt",
+     "entdecken",
+     "entdeckte"
+    ],
+    "answer": "entdeckt",
+    "hint_vi": "Partizip II"
+   },
+   {
+    "text": "Der Tempel stammt aus dem elften ___.",
+    "vi": "Ngôi đền có từ thế kỷ mười một.",
+    "options": [
+     "Jahrhundert",
+     "Jahr",
+     "Kaiser"
+    ],
+    "answer": "Jahrhundert",
+    "hint_vi": "thế kỷ"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Der Tempel wurde 1070 gebaut.",
+    "vi": "Ngôi đền được xây năm 1070."
+   },
+   {
+    "text": "Die Brücke ist sehr berühmt.",
+    "vi": "Cây cầu rất nổi tiếng."
+   },
+   {
+    "text": "Viele Häuser wurden zerstört.",
+    "vi": "Nhiều ngôi nhà bị phá hủy."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Thuyết minh ở chùa Một Cột",
+   "scene_vi": "Đoàn khách Đức đứng trước chùa Một Cột. Ông Fischer hỏi mày (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Fischer",
+     "text": "Wie alt ist diese Pagode?",
+     "vi": "Ngôi chùa này bao nhiêu tuổi?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie wurde ursprünglich 1049 gebaut.",
+       "ok": true,
+       "why_vi": "wurde … gebaut; năm không có in."
+      },
+      {
+       "text": "Sie wurde in 1049 gebaut.",
+       "ok": false,
+       "why_vi": "Tiếng Đức không dùng in trước năm."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Wirklich? Sie sieht so neu aus.",
+     "vi": "Thật à? Trông mới quá."
+    },
+    {
+     "choose": [
+      {
+       "text": "Das stimmt. Sie wurde 1954 zerstört und danach wieder aufgebaut.",
+       "ok": true,
+       "why_vi": "Bị động quá khứ đúng; nói rõ đã được dựng lại."
+      },
+      {
+       "text": "Das stimmt. Sie wurde 1954 zerstören.",
+       "ok": false,
+       "why_vi": "Cần Partizip II: zerstört."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Fischer",
+     "text": "Und was besichtigen wir danach?",
+     "vi": "Sau đó mình tham quan gì?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Danach besichtigen wir das Ho-Chi-Minh-Museum.",
+       "ok": true,
+       "why_vi": "Danach (vị trí 1) – besichtigen (2)."
+      },
+      {
+       "text": "Danach wir besichtigen das Museum.",
+       "ok": false,
+       "why_vi": "Động từ đứng thứ 2: Danach besichtigen wir."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Der",
+     "Tempel",
+     "wurde",
+     "in",
+     "1070",
+     "gebaut."
+    ],
+    "wrong": 3,
+    "fix": "–",
+    "why_vi": "Bỏ in trước năm (gõ –)."
+   },
+   {
+    "words": [
+     "Die",
+     "Häuser",
+     "wurde",
+     "zerstört."
+    ],
+    "wrong": 2,
+    "fix": "wurden",
+    "why_vi": "Số nhiều → wurden."
+   },
+   {
+    "words": [
+     "Die",
+     "Brücke",
+     "ist",
+     "gebaut",
+     "geworden."
+    ],
+    "wrong": 4,
+    "fix": "worden.",
+    "why_vi": "Bị động Perfekt: worden."
+   },
+   {
+    "words": [
+     "Das",
+     "Museum",
+     "wurde",
+     "eröffnen."
+    ],
+    "wrong": 3,
+    "fix": "eröffnet.",
+    "why_vi": "Partizip II."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Mauer ___ 1961 gebaut.",
+    "options": [
+     "wurde",
+     "wurden",
+     "wird"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Tempel ___ restauriert.",
+    "options": [
+     "wurden",
+     "wurde",
+     "wird"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Die Brücke wurde 1902 fertig.",
+     "Die Brücke wurde in 1902 fertig."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Passiv Perfekt: Das Haus ist 1990 gebaut ___.",
+    "options": [
+     "worden",
+     "geworden",
+     "werden"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"1902\" liest man:",
+    "options": [
+     "neunzehnhundertzwei",
+     "eintausendneunhundertzwei",
+     "neunzehn null zwei"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"zerstören\" bedeutet:",
+    "options": [
+     "phá hủy",
+     "xây",
+     "phát hiện"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Jahrhundert\" bedeutet:",
+    "options": [
+     "thế kỷ",
+     "năm",
+     "triều đại"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"chiến tranh\"",
+    "answer": [
+     "der Krieg"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Passiv Präteritum, Plural: Die Häuser ___ gebaut.",
+    "answer": [
+     "wurden"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Sie wurde von der französischen Firma Daydé & Pillé geplant.",
+    "q_vi": "Ai thiết kế cầu Long Biên?",
+    "options": [
+     "hãng Daydé & Pillé",
+     "Gustave Eiffel",
+     "một kỹ sư Việt Nam"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Autos dürfen nicht auf die Brücke.",
+    "q_vi": "Phương tiện nào không được lên cầu?",
+    "options": [
+     "ô tô",
+     "xe đạp",
+     "tàu hỏa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Er wurde 1070 unter Kaiser Ly Thanh Tong gebaut.",
+    "q_vi": "Unter welchem Kaiser wurde der Tempel gebaut?",
+    "options": [
+     "Ly Thanh Tong",
+     "Gia Long"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

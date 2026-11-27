@@ -297,35 +297,40 @@
      "order": 5,
      "title": "Geschichte & Orte",
      "title_vi": "Lịch sử, địa danh",
-     "grammar_vi": "Passiv quá khứ"
+     "grammar_vi": "Passiv quá khứ",
+     "file": "b1/u05.json"
     },
     {
      "id": "de-b1-u06",
      "order": 6,
      "title": "Zukunft",
      "title_vi": "Tương lai",
-     "grammar_vi": "Futur I"
+     "grammar_vi": "Futur I",
+     "file": "b1/u06.json"
     },
     {
      "id": "de-b1-u07",
      "order": 7,
      "title": "Konsum",
      "title_vi": "Tiêu dùng",
-     "grammar_vi": "Genitiv; wegen, trotz"
+     "grammar_vi": "Genitiv; wegen, trotz",
+     "file": "b1/u07.json"
     },
     {
      "id": "de-b1-u08",
      "order": 8,
      "title": "Beziehungen",
      "title_vi": "Các mối quan hệ",
-     "grammar_vi": "Liên từ hai phần"
+     "grammar_vi": "Liên từ hai phần",
+     "file": "b1/u08.json"
     },
     {
      "id": "de-b1-u09",
      "order": 9,
      "title": "Lernen",
      "title_vi": "Học tập",
-     "grammar_vi": "zu + Infinitiv; um…zu"
+     "grammar_vi": "zu + Infinitiv; um…zu",
+     "file": "b1/u09.json"
     },
     {
      "id": "de-b1-u10",
