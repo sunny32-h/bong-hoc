@@ -190,7 +190,16 @@ def skeleton(s):
     return re.sub(r'[aeiouəɪʊɛæɑɔɒʌ]', '', s)
 
 
-def enwikt_ga(word):
+POS_WORDS = {'noun': 'noun', 'verb': 'verb', 'adjective': 'adj', 'adverb': 'adv'}
+
+
+def _pos_in(text):
+    return {POS_WORDS[w] for w in re.findall(r'\b(noun|verb|adjective|adverb)s?\b', text.lower())}
+
+
+def enwikt_ga(word, with_pos=False):
+    """Phiên âm GA trên en.wiktionary. with_pos=True: trả về [(ipa, {từ loại})]. Từ loại lấy từ nhãn trên
+    cùng dòng (a=noun, {{q|verb}}) hoặc dòng tiêu đề phía trên trong mục phát âm (* Verb:, {{q|noun}}, '''Verb''')."""
     data = fetch('https://en.wiktionary.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&page=' + urllib.parse.quote(word))
     if not data:
         return []
@@ -201,17 +210,30 @@ def enwikt_ga(word):
     m = re.search(r'==English==(.*?)(?=\n==[^=]|\Z)', wt, re.S)
     sec = m.group(1) if m else ''
     ga, other = [], []
+    ctx_pos = set()
     for line in sec.split('\n'):
+        if line.startswith('==='):
+            ctx_pos = set()
+            continue
         if '{{IPA|en|' not in line:
+            st = line.strip()
+            if re.match(r"^\*?\s*(\{\{(q|qualifier|sense|s|i)\||'''|[A-Z][a-z]+( and [a-z]+)?:)", st) and _pos_in(st):
+                ctx_pos = _pos_in(st)
+            elif re.match(r'^\*\s*\{\{(rhymes|hyphenation|homophones)', st):
+                ctx_pos = set()
             continue
         label = ' '.join(re.findall(r'\|a=([^}|]+)', line)) + ' ' + ' '.join(re.findall(r'\{\{a\|([^}]+)\}\}', line))
         ipas = re.findall(r'\{\{IPA\|en\|([^}]*)\}\}', line)
         vals = [x for p in ipas for x in re.findall(r'/[^/]+/', p)]
+        quals = ' '.join(re.findall(r'\{\{(?:q|qualifier)\|([^}]+)\}\}', line))
+        pos = _pos_in(label + ' ' + quals) or ctx_pos
+        items = [(x, set(pos)) for x in vals]
         if re.search(r'\bGA\b|GenAm|General American|\bUS\b|cot-caught', label):
-            ga += vals
+            ga += items
         elif not re.search(r'RP|UK|Received|Australia|Aus|AU|NZ|Scotland|Ireland|India|Northern|Southern|Wales|Cockney|SAE|SSB|\bCA\b|Canada', label):
-            other += vals
-    return ga + other  # ưu tiên GA, rồi tới phiên âm không gắn nhãn vùng
+            other += items
+    out = ga + other  # ưu tiên GA, rồi tới phiên âm không gắn nhãn vùng
+    return out if with_pos else [x for x, _ in out]
 
 
 def check_en(v):
@@ -223,7 +245,11 @@ def check_en(v):
         best = ' '.join(p[3].strip('/') for p in parts if p[3]) if ok else None
         notes = [n for p in parts for n in p[2]]
         return ok, (['en.wiktionary', 'CMUdict'] if ok else []), notes, ('/' + best + '/' if best else None)
-    wk = enwikt_ga(word)
+    wk_pos = enwikt_ga(word, with_pos=True)
+    # Từ đổi trọng âm theo từ loại (DIScount danh từ / disCOUNT động từ): chỉ lấy phiên âm của đúng từ loại nếu Wiktionary có ghi
+    pos = v.get('pos')
+    own = [x for x, ps in wk_pos if pos in ps]
+    wk = own or [x for x, ps in wk_pos if not ps] or [x for x, _ in wk_pos]
     cmu = [arpa_to_ipa(p) for p in CMU.get(word.lower(), [])]
     notes = []
     best = None

@@ -94,14 +94,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/sætɪsˈfækʃən/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/sætɪsˈfækʃən/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u11-v05",
@@ -271,14 +271,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/ˈtɛrəbəl/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/ˈtɛrəbəl/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u11-v13",

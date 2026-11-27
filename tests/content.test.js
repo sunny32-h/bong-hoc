@@ -144,6 +144,23 @@ group('Nội dung khóa học', () => {
       for (const t of p.dialogue.turns) if (t.choose) assert(t.choose.filter((c) => c.ok).length === 1, `${p.id}: hội thoại phải có đúng 1 câu đúng mỗi lượt`);
     }
   });
+  test('Luyện điểm yếu: dữ liệu hợp lệ, phát âm đã kiểm chứng', async () => {
+    const de = await json('courses/de/weak.json'), en = await json('courses/en/weak.json');
+    for (const x of [...de.minpairs, ...de.sz]) assert(x.status === 'verified' && x.refs.length >= 2, `${x.pair || x.word} chưa đối chiếu 2 nguồn`);
+    // Quy tắc ß/ss phải khớp IPA: trước ß là nguyên âm dài hoặc nguyên âm đôi
+    for (const x of de.sz) { const pre = x.ipa.slice(0, x.ipa.indexOf('s')); assert(/ː$|ɪ̯$/.test(pre) === x.word.includes('ß'), `${x.word} ${x.ipa}`); }
+    assert(de.siedu.every((x) => ['du', 'Sie'].includes(x.answer)));
+    for (const x of [...de.sieduForms, ...en.articles, ...en.prepositions]) assert(x.answer >= 0 && x.answer < x.options.length && x.q.includes('___') && x.why_vi, x.q);
+    // Đuôi -s ghi trong bài phải khớp cách tính từ IPA đã kiểm chứng
+    const { sEnding } = await import('../app/core/weak.js');
+    const cj = await json('courses/en/course.json');
+    const bad = [];
+    for (const u of flatUnits(cj).filter((x) => x.available)) {
+      const unit = await json(`courses/en/${u.file}`);
+      for (const v of unit.vocab) if (v.pos === 'noun' && v.plural_sound && !v.irregular && !v.lemma.includes(' ') && [v.lemma + 's', v.lemma + 'es'].includes(v.plural) && sEnding(v.ipa.us).replace('ɪ', 'i') !== v.plural_sound) bad.push(v.lemma);
+    }
+    assert(!bad.length, `đuôi -s lệch IPA: ${bad.join(', ')}`);
+  });
   test('IELTS: dữ liệu làm quen đề hợp lệ', async () => {
     const d = await json('courses/en/ielts.json');
     eq(d.format.length, 4);

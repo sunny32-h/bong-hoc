@@ -20,6 +20,7 @@ import { leveltestScreen } from './screens/leveltest.js';
 import { bridgeScreen } from './screens/bridge.js';
 import { travelScreen } from './screens/travel.js';
 import { ieltsScreen } from './screens/ielts.js';
+import { weakScreen } from './screens/weak.js';
 
 const TABS = [
   { id: 'home', label: 'Hôm nay', icon: 'home' },
@@ -32,7 +33,7 @@ const TABS = [
 const ROUTES = {
   home: homeScreen, path: pathScreen, unit: unitScreen, game: gameScreen, test: testScreen,
   review: reviewScreen, progress: progressScreen, calendar: calendarScreen, settings: settingsScreen, mistakes: mistakesScreen,
-  placement: placementScreen, leveltest: leveltestScreen,
+  placement: placementScreen, leveltest: leveltestScreen, weak: weakScreen,
   bridge: bridgeScreen, travel: travelScreen, ielts: ieltsScreen,
 };
 

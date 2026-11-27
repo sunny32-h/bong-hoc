@@ -1,6 +1,6 @@
 // Service worker: giữ bản sao app để dùng offline sau lần mở đầu.
 // Đổi VERSION mỗi khi cập nhật app để máy tải bản mới.
-const VERSION = 'v7-ielts-b2';
+const VERSION = 'v8-diem-yeu';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
@@ -16,7 +16,7 @@ const SHELL_FILES = [
   'app/lang/index.js', 'app/lang/de.js', 'app/lang/en.js',
   'app/ui/dom.js', 'app/ui/icons.js', 'app/ui/mascot.js', 'app/ui/fx.js', 'app/ui/widgets.js',
   'app/games/index.js', 'app/games/basic.js', 'app/games/story.js', 'app/games/rush.js', 'app/games/drills.js',
-  'app/core/extras.js', 'app/core/badges.js', 'app/screens/bridge.js', 'app/screens/travel.js', 'app/screens/ielts.js',
+  'app/core/extras.js', 'app/core/badges.js', 'app/screens/bridge.js', 'app/screens/travel.js', 'app/screens/ielts.js', 'app/core/weak.js', 'app/screens/weak.js',
   'app/screens/home.js', 'app/screens/path.js', 'app/screens/unit.js', 'app/screens/game.js', 'app/screens/test.js',
   'app/screens/review.js', 'app/screens/placement.js', 'app/screens/leveltest.js', 'app/screens/progress.js', 'app/screens/calendar.js', 'app/screens/settings.js', 'app/screens/mistakes.js',
   'courses/de/course.json', 'courses/en/course.json',
@@ -27,7 +27,7 @@ const SHELL_FILES = [
 async function unitFiles() {
   const out = [];
   for (const c of ['de', 'en']) {
-    out.push(`courses/${c}/drills.json`);
+    out.push(`courses/${c}/drills.json`, `courses/${c}/weak.json`);
     try {
       const cj = await (await fetch(`courses/${c}/course.json`)).json();
       for (const lv of cj.levels) {

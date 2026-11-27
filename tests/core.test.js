@@ -291,6 +291,7 @@ import { LANGS } from '../app/lang/index.js';
 import { shuffleChoices } from '../app/ui/dom.js';
 import { levelCleared, bridgeUnlocked, travelUnlocked, ieltsUnlocked, ieltsB2Unlocked } from '../app/core/extras.js';
 import { badges } from '../app/core/badges.js';
+import { TOPICS, sEnding, edEnding, stressInfo, recommend, frontierId, mergedUnit, pool } from '../app/core/weak.js';
 import { unitRank, reached, casesFor, kasusPool, ARTICLES, fillSentence, TENSES } from '../app/games/drills.js';
 
 group('Kiểm tra đầu vào và thi cuối cấp', () => {
@@ -401,3 +402,47 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     eq(shuffleChoices(typed), typed);
   });
 });
+
+group('Luyện điểm yếu', () => {
+  test('đuôi -s và -ed đọc theo âm cuối trong IPA', () => {
+    eq(sEnding('/bʊk/'), 's'); eq(sEnding('/dɔɡ/'), 'z'); eq(sEnding('/bʌs/'), 'ɪz'); eq(sEnding('/ˈpeɪdʒ/'), 'ɪz'); eq(sEnding('/ɡrup/'), 's');
+    eq(edEnding('/wɔnt/'), 'ɪd'); eq(edEnding('/nid/'), 'ɪd'); eq(edEnding('/wɑʃ/'), 't'); eq(edEnding('/kliːn/'), 'd'); eq(edEnding('/ˈɛvə(ɹ)/'), 'd');
+  });
+  test('trọng âm lấy từ vị trí dấu ˈ', () => {
+    eq(stressInfo('/ˈfoʊtəˌɡɹæf/'), null, 'có trọng âm phụ → bỏ qua cho chắc');
+    eq(stressInfo('/fəˈtɑɡrəfi/'), { syllables: 4, stressed: 2 });
+    eq(stressInfo('/ˈhoʊtɛl/'), { syllables: 2, stressed: 1 });
+    eq(stressInfo('/hoʊˈtɛl/'), { syllables: 2, stressed: 2 });
+    eq(stressInfo('/kæt/'), null, 'một âm tiết → không hỏi');
+  });
+  test('mốc tiến độ và unit gộp chỉ lấy unit đã học', () => {
+    const units = [{ id: 'de-a1-u00', vocab: [{ lemma: 'a' }] }, { id: 'de-a1-u01', vocab: [{ lemma: 'b' }] }, { id: 'de-a1-u02', vocab: [{ lemma: 'c' }] }];
+    eq(frontierId(units, { units: {} }), 'de-a1-u00', 'chưa học gì → unit đầu');
+    const cs = { units: { 'de-a1-u00': { passed: true } }, placement: { mastered: ['de-a1-u01'] } };
+    eq(frontierId(units, cs), 'de-a1-u01');
+    eq(mergedUnit('de', units, cs).vocab.map((v) => v.lemma), ['a', 'b']);
+  });
+  test('gợi ý chủ đề theo lỗi gần đây và điểm thấp', () => {
+    const st = { mistakes: [
+      { course: 'de', kind: 'kasus', date: '2026-11-20', fixed: false }, { course: 'de', kind: 'kasus', date: '2026-11-21', fixed: false },
+      { course: 'de', kind: 'verbpos', date: '2026-01-01', fixed: false }, { course: 'en', kind: 'tenses', date: '2026-11-20', fixed: false },
+      { course: 'de', kind: 'derdiedas', date: '2026-11-22', fixed: true }],
+      extras: { weak: { de: { sz: { last: 0.5 } } } } };
+    eq(recommend(st, 'de', TOPICS.de, '2026-11-27').map((r) => r.id), ['sz', 'kasus'], 'điểm thấp + lỗi gần đây; bỏ lỗi cũ và lỗi đã sửa');
+  });
+  test('bộ câu tự sinh từ dữ liệu đã kiểm chứng', () => {
+    const unit = { id: 'en-a2-u00', vocab: [
+      { lemma: 'book', pos: 'noun', plural: 'books', ipa: { us: '/bʊk/' } }, { lemma: 'child', pos: 'noun', plural: 'children', irregular: true, ipa: { us: '/tʃaɪld/' } },
+      { lemma: 'want', pos: 'verb', past: 'wanted', ipa: { us: '/wɑnt/' } }, { lemma: 'go', pos: 'verb', past: 'went', irregular: true, ipa: { us: '/ɡoʊ/' } }] };
+    const t = (id) => TOPICS.en.find((x) => x.id === id);
+    const ps = pool(t('plural_s'), { course: 'en', unit });
+    eq(ps.length, 1, 'bỏ số nhiều bất quy tắc'); eq(ps[0].answer, '/s/');
+    const ed = pool(t('past_ed'), { course: 'en', unit });
+    eq(ed.length, 1, 'bỏ quá khứ bất quy tắc'); eq(ed[0].answer, '/ɪd/');
+    const de = { id: 'de-a1-u04', vocab: [{ lemma: 'Bahnhof', pos: 'noun', article: 'der', gender: 'm', rule: 'compound', examples: [{ de: 'Wo ist der Bahnhof?' }] }] };
+    const caps = pool(TOPICS.de.find((x) => x.id === 'caps'), { course: 'de', unit: de });
+    eq(caps[0].options, ['Wo ist der Bahnhof?', 'Wo ist der bahnhof?']);
+    eq(pool(TOPICS.de.find((x) => x.id === 'compound'), { course: 'de', unit: de })[0].answer, 'der');
+  });
+});
+

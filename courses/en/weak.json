@@ -1,0 +1,248 @@
+{
+ "course": "en",
+ "note_vi": "Bài luyện điểm yếu của người Việt học tiếng Anh. Câu do app tự viết, theo quy tắc ngữ pháp phổ thông.",
+ "articles": [
+  {
+   "q": "I saw ___ dog in the park. The dog was very big.",
+   "options": [
+    "a",
+    "the",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Nhắc lần đầu, một con bất kỳ → a."
+  },
+  {
+   "q": "I saw a dog in the park. ___ dog was very big.",
+   "options": [
+    "The",
+    "A",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Nhắc lại con đã nói → the."
+  },
+  {
+   "q": "___ sun rises in the east.",
+   "options": [
+    "The",
+    "A",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Thứ duy nhất → the."
+  },
+  {
+   "q": "She is ___ engineer.",
+   "options": [
+    "an",
+    "the",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Nghề nghiệp, số ít → a/an; engineer bắt đầu bằng nguyên âm → an."
+  },
+  {
+   "q": "I love ___ music.",
+   "options": [
+    "–",
+    "the",
+    "a"
+   ],
+   "answer": 0,
+   "why_vi": "Nói chung về danh từ không đếm được → không mạo từ."
+  },
+  {
+   "q": "Can you pass me ___ salt, please?",
+   "options": [
+    "the",
+    "a",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Lọ muối cụ thể trên bàn, cả hai cùng biết → the."
+  },
+  {
+   "q": "We went to ___ Vietnam last year.",
+   "options": [
+    "–",
+    "the",
+    "a"
+   ],
+   "answer": 0,
+   "why_vi": "Tên phần lớn các nước → không mạo từ."
+  },
+  {
+   "q": "We visited ___ United States.",
+   "options": [
+    "the",
+    "–",
+    "a"
+   ],
+   "answer": 0,
+   "why_vi": "Tên nước có States/Kingdom/Republic → the."
+  },
+  {
+   "q": "He plays ___ piano very well.",
+   "options": [
+    "the",
+    "a",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "Chơi nhạc cụ → play the piano."
+  },
+  {
+   "q": "She plays ___ football every weekend.",
+   "options": [
+    "–",
+    "the",
+    "a"
+   ],
+   "answer": 0,
+   "why_vi": "Chơi môn thể thao → không mạo từ."
+  },
+  {
+   "q": "___ children need a lot of sleep.",
+   "options": [
+    "–",
+    "The",
+    "A"
+   ],
+   "answer": 0,
+   "why_vi": "Nói chung về trẻ em (số nhiều) → không mạo từ."
+  },
+  {
+   "q": "It's ___ best restaurant in town.",
+   "options": [
+    "the",
+    "a",
+    "–"
+   ],
+   "answer": 0,
+   "why_vi": "So sánh nhất → the."
+  }
+ ],
+ "prepositions": [
+  {
+   "q": "The meeting is ___ Monday.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "why_vi": "Thứ, ngày cụ thể → on."
+  },
+  {
+   "q": "I was born ___ 2003.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "why_vi": "Năm, tháng, mùa → in."
+  },
+  {
+   "q": "The bus leaves ___ 7 o'clock.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "why_vi": "Giờ → at."
+  },
+  {
+   "q": "I'll see you ___ the weekend.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "why_vi": "at the weekend (Anh–Anh); Anh–Mỹ hay nói on the weekend – cả hai đều gặp."
+  },
+  {
+   "q": "She lives ___ Hanoi.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "why_vi": "Thành phố, nước → in."
+  },
+  {
+   "q": "Let's meet ___ the bus stop.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "why_vi": "Một điểm cụ thể → at."
+  },
+  {
+   "q": "The picture is ___ the wall.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "why_vi": "Trên bề mặt → on."
+  },
+  {
+   "q": "He's interested ___ history.",
+   "options": [
+    "in",
+    "on",
+    "about"
+   ],
+   "answer": 0,
+   "why_vi": "interested in."
+  },
+  {
+   "q": "I'm good ___ cooking.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "why_vi": "good at."
+  },
+  {
+   "q": "It depends ___ the weather.",
+   "options": [
+    "on",
+    "of",
+    "in"
+   ],
+   "answer": 0,
+   "why_vi": "depend on."
+  },
+  {
+   "q": "I'm afraid ___ dogs.",
+   "options": [
+    "of",
+    "from",
+    "with"
+   ],
+   "answer": 0,
+   "why_vi": "afraid of."
+  },
+  {
+   "q": "We arrived ___ the airport at noon.",
+   "options": [
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": 0,
+   "why_vi": "arrive at + địa điểm nhỏ (arrive in + thành phố/nước); không nói arrive to."
+  }
+ ]
+}

@@ -25,14 +25,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/strɛs/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/strɛs/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u10-v02",
@@ -281,14 +281,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/sɪnˈsɪr/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/sɪnˈsɪr/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u10-v13",

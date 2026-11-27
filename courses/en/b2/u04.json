@@ -44,14 +44,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/ˈspeɪʃəs/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/ˈspeɪʃəs/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u04-v03",
@@ -292,14 +292,14 @@
     }
    ],
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/reɪt/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/reɪt/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-b2-u04-v14",

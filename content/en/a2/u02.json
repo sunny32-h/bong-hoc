@@ -6,7 +6,7 @@
   {"noun": "plan", "art": "a", "pl": "plans", "ps": "z", "vi": "kế hoạch", "ex": "What are your plans for tomorrow?", "exvi": "Kế hoạch ngày mai của bạn là gì?"},
   {"noun": "tour", "art": "a", "pl": "tours", "ps": "z", "vi": "chuyến tham quan, tour", "ex": "We're going to take a city tour.", "exvi": "Chúng ta sẽ đi một tour thành phố.", "col": ["city tour", "food tour", "tour guide"]},
   {"noun": "guest", "art": "a", "pl": "guests", "ps": "s", "vi": "khách", "ex": "The guests are going to arrive at noon.", "exvi": "Khách sẽ đến lúc trưa."},
-  {"noun": "group", "art": "a", "pl": "groups", "ps": "z", "vi": "nhóm, đoàn", "ex": "Our group has twelve people.", "exvi": "Đoàn chúng ta có mười hai người."},
+  {"noun": "group", "art": "a", "pl": "groups", "ps": "s", "vi": "nhóm, đoàn", "ex": "Our group has twelve people.", "exvi": "Đoàn chúng ta có mười hai người."},
   {"noun": "festival", "art": "a", "pl": "festivals", "ps": "z", "vi": "lễ hội", "ex": "We're going to see the lantern festival.", "exvi": "Chúng ta sẽ đi xem lễ hội đèn lồng."},
   {"noun": "wedding", "art": "a", "pl": "weddings", "ps": "z", "vi": "đám cưới", "ex": "My cousin is going to have a big wedding.", "exvi": "Em họ tôi sắp tổ chức đám cưới lớn."},
   {"verb": "book", "s3": "books", "past": "booked", "vi": "đặt (chỗ, vé)", "ex": "I'm going to book a table for six.", "exvi": "Tôi sẽ đặt một bàn sáu người.", "tip": "book là danh từ (quyển sách) và cũng là động từ (đặt chỗ)."},

@@ -116,5 +116,6 @@ export async function homeScreen(view) {
   }
 
   add(view, h('a', { class: 'btn ghost block', href: '#/review?busy=1' }, icon('zap'), 'Hôm nay bận: 5 phút mỗi khóa, vẫn giữ chuỗi'));
+  add(view, h('a', { class: 'btn ghost block', href: `#/weak/${active}` }, icon('target'), 'Luyện điểm yếu'));
   add(view, h('a', { class: 'btn ghost block', href: '#/mistakes' }, icon('retry'), `Sổ lỗi (${s.mistakes.filter((m) => !m.fixed && m.course === active).length})`));
 }

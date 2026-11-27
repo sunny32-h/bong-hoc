@@ -1,5 +1,18 @@
 # Nhật ký thay đổi
 
+## Luyện điểm yếu — 2026-11-28
+- **Mục "Luyện điểm yếu" luôn mở** (nút ở trang chủ, theo khóa đang học), đúng danh sách lỗi người Việt trong kế hoạch giai đoạn 0. Bài chỉ dùng từ và ngữ pháp đã học (unit đã qua hoặc đã nắm ở kiểm tra đầu vào); chủ đề chưa đủ nội dung ghi rõ "Mở khi qua …".
+  - Đức (11 chủ đề): giống và mạo từ, từ ghép (giống theo từ cuối), Kasus, vị trí động từ, viết hoa danh từ, Sie và du, nguyên âm dài – ngắn, ü/ö/ä, ch (ich-Laut/ach-Laut), r và l, ß hay ss.
+  - Anh (12 chủ đề): âm cuối và cụm phụ âm, /θ/ /ð/, /r/ /l/, nguyên âm dài – ngắn, đọc đuôi -s/-es, đọc đuôi -ed, trọng âm từ, thì, a/an/the/không mạo từ, giới từ, phrasal verb, collocation.
+  - **Gợi ý cho mày:** chủ đề có nhiều lỗi chưa sửa trong 30 ngày (lấy từ Sổ lỗi) hoặc lần luyện trước dưới 80% được đưa lên đầu.
+- Phát âm 32 mục tiếng Đức (20 cặp từ, 12 từ có ß/ss) đối chiếu 2 nguồn bằng script mới `tools/check_ipa_de.py`: de.wiktionary + DWDS, hoặc en.wiktionary khi DWDS không ghi IPA. Bỏ 2 cặp chưa khớp (Bruder/Brüder, Tier/Tür). Quy tắc ß/ss được test đối chiếu với IPA.
+- Câu hỏi đuôi -s, -ed và trọng âm tính tự động từ IPA đã kiểm chứng (bỏ từ bất quy tắc và từ khó đếm âm tiết), nên không thêm dữ kiện nào chưa có nguồn.
+- **Sửa lỗi nội dung cũ** tìm ra nhờ phần này:
+  - "groups" ghi đọc đuôi /z/, đúng là /s/ (A2 U2). Test mới đối chiếu mọi đuôi -s ghi trong bài với IPA.
+  - Script chọn nhầm phát âm của từ loại khác với từ đổi trọng âm: refund (danh từ /ˈriːfʌnd/), discount (danh từ /ˈdɪskaʊnt/), increase (danh từ /ˈɪnkriːs/), suspect (động từ /səˈspɛkt/). Script giờ đọc nhãn từ loại trong mục phát âm của Wiktionary; chạy lại cả 912 từ tiếng Anh, chỉ 4 từ này đổi.
+- Chưa có: bài luyện ngữ điệu câu (cần giọng đọc thật, giọng máy chưa đủ chuẩn).
+- Kiểm thử: 94 test qua; chạy thử cả 23 chủ đề trong trình duyệt không lỗi.
+
 ## IELTS phần nâng cao — 2026-11-28
 - Mở khi qua hết cấp B1 tiếng Anh (học xong hoặc qua kiểm tra đầu vào), tắt cùng nhánh IELTS trong Cài đặt.
 - **Writing Task 1:** Academic (tả biểu đồ cột, có bảng số và mẫu câu tả xu hướng; số liệu tự đặt, có ghi rõ) và General Training (viết thư theo tình huống, 3 gạch đầu dòng). Hiện theo loại đề đã chọn; "Chưa chọn" thì hiện cả hai. Có đồng hồ 20 phút, đếm từ, bài mẫu ≥ 150 từ, checklist tự chấm.

@@ -116,3 +116,13 @@ Ghi chú B2: Tràng An có hai năm khác nhau (bài riêng ghi 2014, danh sách
 
 Ghi chú: biểu đồ, bài nghe, bài đọc, đề viết và bài mẫu trong phần nâng cao đều do app tự viết; số liệu biểu đồ là số tự đặt. App không đổi điểm 10 câu ra band vì bảng quy đổi chính thức áp dụng cho đề 40 câu.
 
+## Luyện điểm yếu
+
+| Nguồn | Dùng cho |
+|---|---|
+| de.wiktionary ({{Lautschrift}}) + DWDS (Aussprache) hoặc en.wiktionary (mục German) | IPA 20 cặp từ tiếng Đức (Miete/Mitte, schon/schön, Buch/Bücher, Rand/Land…) và 12 từ có ß/ss; kiểm bằng `tools/check_ipa_de.py`. DWDS và Wiktionary ký hiệu khác nhau một số âm (ʀ/ʁ, χ/x) nên script quy về một cách viết trước khi so |
+| IPA từ vựng tiếng Anh đã kiểm chứng (en.wiktionary + CMUdict) | Câu hỏi đuôi -s, -ed và trọng âm (tính tự động, không thêm dữ kiện mới) |
+| Cặp âm tối thiểu tiếng Anh (giai đoạn 4) | Các chủ đề âm cuối, /θ/ /ð/, /r/ /l/, nguyên âm |
+
+Ghi chú: câu về Sie/du, mạo từ và giới từ tiếng Anh do app tự viết theo quy tắc ngữ pháp phổ thông. Câu "at the weekend" ghi chú Anh–Anh và Anh–Mỹ (on the weekend) đều dùng.
+

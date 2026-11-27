@@ -1,0 +1,590 @@
+{
+ "course": "de",
+ "note_vi": "Bài luyện điểm yếu của người Việt học tiếng Đức. Phát âm (IPA) của mọi cặp từ và từ có ß/ss đều đối chiếu DWDS + de.wiktionary bằng tools/check_ipa_de.py; chỉ mục 'verified' được dùng.",
+ "minpairs": [
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Miete",
+    "Mitte"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[ˈmiːtə]",
+    "[ˈmɪtə]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Staat",
+    "Stadt"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[ʃtaːt]",
+    "[ʃtat]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Ofen",
+    "offen"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[ˈoːfn̩]",
+    "[ˈɔfn̩]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Hüte",
+    "Hütte"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[ˈhyːtə]",
+    "[ˈhʏtə]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Beet",
+    "Bett"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[beːt]",
+    "[bɛt]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Saat",
+    "satt"
+   ],
+   "group_vi": "Nguyên âm dài – ngắn",
+   "ipa": [
+    "[zaːt]",
+    "[zat]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Mutter",
+    "Mütter"
+   ],
+   "group_vi": "u – ü",
+   "ipa": [
+    "[ˈmʊtɐ]",
+    "[ˈmʏtɐ]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "drucken",
+    "drücken"
+   ],
+   "group_vi": "u – ü",
+   "ipa": [
+    "[ˈdʁʊkŋ̩]",
+    "[ˈdʁʏkŋ̩]"
+   ],
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "vier",
+    "für"
+   ],
+   "group_vi": "i – ü",
+   "ipa": [
+    "[fiːɐ̯]",
+    "[fyːɐ̯]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Kissen",
+    "küssen"
+   ],
+   "group_vi": "i – ü",
+   "ipa": [
+    "[ˈkɪsn̩]",
+    "[ˈkʏsn̩]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "schon",
+    "schön"
+   ],
+   "group_vi": "o – ö",
+   "ipa": [
+    "[ʃoːn]",
+    "[ʃøːn]"
+   ],
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Ofen",
+    "Öfen"
+   ],
+   "group_vi": "o – ö",
+   "ipa": [
+    "[ˈoːfn̩]",
+    "[ˈøːfn̩]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "lesen",
+    "lösen"
+   ],
+   "group_vi": "e – ö",
+   "ipa": [
+    "[ˈleːzn̩]",
+    "[ˈløːzn̩]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "kennen",
+    "können"
+   ],
+   "group_vi": "e – ö",
+   "ipa": [
+    "[ˈkɛnən]",
+    "[ˈkœnən]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Buch",
+    "Bücher"
+   ],
+   "group_vi": "ch: [x] – [ç]",
+   "ipa": [
+    "[buːx]",
+    "[ˈbyːçɐ]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Nacht",
+    "Nächte"
+   ],
+   "group_vi": "ch: [x] – [ç]",
+   "ipa": [
+    "[naxt]",
+    "[ˈnɛçtə]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Dach",
+    "Dächer"
+   ],
+   "group_vi": "ch: [x] – [ç]",
+   "ipa": [
+    "[dax]",
+    "[ˈdɛçɐ]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Rippe",
+    "Lippe"
+   ],
+   "group_vi": "r – l",
+   "ipa": [
+    "[ˈʁɪpə]",
+    "[ˈlɪpə]"
+   ],
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "Rand",
+    "Land"
+   ],
+   "group_vi": "r – l",
+   "ipa": [
+    "[ʁant]",
+    "[lant]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "pair": [
+    "fahren",
+    "fallen"
+   ],
+   "group_vi": "r – l",
+   "ipa": [
+    "[ˈfaːʁən]",
+    "[ˈfalən]"
+   ],
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "sz": [
+  {
+   "from": "de-a1-u00",
+   "word": "Straße",
+   "ipa": "[ˈʃtʁaːsə]",
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Fuß",
+   "ipa": "[fuːs]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "groß",
+   "ipa": "[ɡʁoːs]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "heißen",
+   "ipa": "[ˈhaɪ̯sn̩]",
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "weiß",
+   "ipa": "[vaɪ̯s]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Grüße",
+   "ipa": "[ˈɡʁyːsə]",
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Fluss",
+   "ipa": "[flʊs]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Pass",
+   "ipa": "[pas]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "essen",
+   "ipa": "[ˈɛsn̩]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Wasser",
+   "ipa": "[ˈvasɐ]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "Kuss",
+   "ipa": "[kʊs]",
+   "refs": [
+    "de.wiktionary",
+    "DWDS"
+   ],
+   "status": "verified"
+  },
+  {
+   "from": "de-a1-u00",
+   "word": "müssen",
+   "ipa": "[ˈmʏsn̩]",
+   "refs": [
+    "de.wiktionary",
+    "en.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "siedu": [
+  {
+   "q": "Mày gặp giáo sư hướng dẫn lần đầu ở trường đại học.",
+   "answer": "Sie",
+   "why_vi": "Người lớn tuổi, quan hệ công việc/học thuật, lần đầu gặp → Sie."
+  },
+  {
+   "q": "Mày nói chuyện với bạn cùng lớp 20 tuổi.",
+   "answer": "du",
+   "why_vi": "Bạn bè, người cùng trang lứa (nhất là sinh viên) → du."
+  },
+  {
+   "q": "Mày hỏi đường một bà cụ trên phố.",
+   "answer": "Sie",
+   "why_vi": "Người lạ, người lớn → Sie."
+  },
+  {
+   "q": "Mày nói với em bé 6 tuổi của gia đình bạn.",
+   "answer": "du",
+   "why_vi": "Trẻ em → du."
+  },
+  {
+   "q": "Mày là lễ tân, nói với khách vừa đến khách sạn.",
+   "answer": "Sie",
+   "why_vi": "Khách hàng → luôn Sie, trừ khi khách đề nghị du."
+  },
+  {
+   "q": "Mày nhắn tin cho em gái của mày.",
+   "answer": "du",
+   "why_vi": "Người trong gia đình → du."
+  },
+  {
+   "q": "Mày viết email xin việc cho bà Wagner.",
+   "answer": "Sie",
+   "why_vi": "Thư trang trọng → Sie (viết hoa: Sie, Ihnen, Ihr)."
+  },
+  {
+   "q": "Đồng nghiệp nói: \"Wollen wir uns duzen?\" và mày đồng ý. Từ giờ mày gọi người đó là…",
+   "answer": "du",
+   "why_vi": "Khi hai bên đã thống nhất \"duzen\" thì dùng du."
+  },
+  {
+   "q": "Mày gọi điện đến văn phòng hành chính để hỏi giấy tờ.",
+   "answer": "Sie",
+   "why_vi": "Cơ quan, người lạ → Sie."
+  },
+  {
+   "q": "Mày nói chuyện với con mèo của mày.",
+   "answer": "du",
+   "why_vi": "Con vật nuôi → du."
+  }
+ ],
+ "sieduForms": [
+  {
+   "q": "(du) ___ du Kaffee?",
+   "options": [
+    "Trinkst",
+    "Trinken",
+    "Trinkt"
+   ],
+   "answer": 0,
+   "why_vi": "du → đuôi -st: trinkst."
+  },
+  {
+   "q": "(Sie) ___ Sie Kaffee?",
+   "options": [
+    "Trinken",
+    "Trinkst",
+    "Trinkt"
+   ],
+   "answer": 0,
+   "why_vi": "Sie (ngài/bà) chia như số nhiều: trinken."
+  },
+  {
+   "q": "(Sie) Wie ist ___ Name?",
+   "options": [
+    "Ihr",
+    "dein",
+    "ihr"
+   ],
+   "answer": 0,
+   "why_vi": "Của ngài/bà → Ihr, viết hoa."
+  },
+  {
+   "q": "(du) Wie ist ___ Name?",
+   "options": [
+    "dein",
+    "Ihr",
+    "sein"
+   ],
+   "answer": 0,
+   "why_vi": "Của bạn (du) → dein."
+  },
+  {
+   "q": "(Sie) Kann ich ___ helfen?",
+   "options": [
+    "Ihnen",
+    "dir",
+    "ihnen"
+   ],
+   "answer": 0,
+   "why_vi": "Dativ của Sie → Ihnen, viết hoa."
+  },
+  {
+   "q": "(du) Kann ich ___ helfen?",
+   "options": [
+    "dir",
+    "dich",
+    "Ihnen"
+   ],
+   "answer": 0,
+   "why_vi": "helfen + Dativ; du → dir."
+  }
+ ]
+}
