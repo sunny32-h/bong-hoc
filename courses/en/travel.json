@@ -1,0 +1,311 @@
+{
+ "id": "en-travel",
+ "title_vi": "Tiếng Anh du lịch",
+ "intro_vi": "8 gói tình huống cho người làm hướng dẫn viên: câu mẫu để nói ngay, hội thoại chọn câu, bài mẫu (thuyết minh, email) và bài tự luyện nói/viết. Mở từ cấp A2, tắt được trong Cài đặt. Câu mẫu, hội thoại và bài mẫu do app tự viết.",
+ "packs": [
+  {
+   "id": "airport", "title": "Airport pickup", "title_vi": "Đón khách ở sân bay",
+   "intro_vi": "Gặp đoàn lần đầu: chào, giới thiệu, kiểm tra hành lý, dẫn ra xe.",
+   "phrases": [
+    {"en": "Welcome to Vietnam! My name is Lan, and I'll be your guide.", "vi": "Chào mừng đến Việt Nam! Tôi tên Lan, tôi sẽ là hướng dẫn viên của quý khách."},
+    {"en": "How was your flight?", "vi": "Chuyến bay của quý khách thế nào?"},
+    {"en": "Is everyone here? Let me count: one, two, three…", "vi": "Mọi người đủ chưa ạ? Để tôi đếm: một, hai, ba…"},
+    {"en": "Do you have all your luggage?", "vi": "Quý khách đã lấy đủ hành lý chưa?"},
+    {"en": "Please follow me. The bus is waiting outside.", "vi": "Mời quý khách đi theo tôi. Xe đang chờ bên ngoài."},
+    {"en": "It takes about forty-five minutes to get to the hotel.", "vi": "Về khách sạn mất khoảng bốn mươi lăm phút."},
+    {"en": "Would you like to change some money first?", "vi": "Quý khách có muốn đổi ít tiền trước không?"},
+    {"en": "You can buy a local SIM card here.", "vi": "Quý khách có thể mua SIM điện thoại ở đây."},
+    {"en": "Please keep your passport in a safe place.", "vi": "Xin giữ hộ chiếu ở chỗ an toàn."},
+    {"en": "If you need anything, just let me know.", "vi": "Nếu cần gì, quý khách cứ báo tôi."}
+   ],
+   "dialogue": {
+    "title_vi": "Gặp đoàn ở cửa ra", "scene_vi": "Mày cầm bảng tên đón đoàn của bà Wilson ở sân bay Nội Bài.",
+    "turns": [
+     {"speaker": "Mrs. Wilson", "text": "Hi! Are you from Lotus Travel?", "vi": "Chào! Cô ở Lotus Travel phải không?"},
+     {"choose": [
+      {"text": "Yes, welcome to Vietnam! I'm Lan, your guide. How was your flight?", "ok": true, "why_vi": "Chào, giới thiệu, hỏi thăm: đúng trình tự đón khách."},
+      {"text": "Yes. Give me your passport.", "ok": false, "why_vi": "Cộc lốc; chưa chào, chưa giới thiệu. Thường cũng không cần giữ hộ chiếu của khách."}
+     ]},
+     {"speaker": "Mrs. Wilson", "text": "Long, but fine. We're all very tired.", "vi": "Dài nhưng ổn. Ai cũng mệt rồi."},
+     {"choose": [
+      {"text": "I understand. Do you have all your luggage? Then we can go to the hotel.", "ok": true, "why_vi": "Đồng cảm rồi kiểm tra hành lý trước khi đi."},
+      {"text": "OK. We go to the museum now.", "ok": false, "why_vi": "Khách vừa nói mệt; và câu sai ngữ pháp (we're going / we will go)."}
+     ]},
+     {"speaker": "Mrs. Wilson", "text": "Yes, we have everything. How far is the hotel?", "vi": "Có, đủ cả rồi. Khách sạn bao xa?"},
+     {"choose": [
+      {"text": "It takes about forty-five minutes. Please follow me, the bus is outside.", "ok": true, "why_vi": "Trả lời rõ thời gian, dẫn khách."},
+      {"text": "It's take forty-five minutes.", "ok": false, "why_vi": "Sai: It takes …"}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Lời chào trên xe", "title_vi": "Bài nói mẫu khi xe lăn bánh", "text": "Good afternoon, everyone, and welcome to Hanoi! My name is Lan, and I'm your guide for the next five days. Our driver today is Mr. Tuan. The trip to the hotel takes about forty-five minutes. On the way, we'll cross the Red River. Please keep your seatbelts on. When we arrive, I'll help you check in. If you have any questions, please ask me at any time.", "vi": "Chào buổi chiều mọi người, chào mừng đến Hà Nội! Tôi tên Lan, là hướng dẫn viên của đoàn trong năm ngày tới. Tài xế hôm nay là anh Tuấn. Đường về khách sạn mất khoảng bốn mươi lăm phút. Trên đường, chúng ta sẽ đi qua sông Hồng. Xin thắt dây an toàn. Khi đến nơi, tôi sẽ giúp mọi người nhận phòng. Có câu hỏi gì, cứ hỏi tôi bất cứ lúc nào."},
+   "task": {"kind": "speak", "prompt_vi": "Thu âm lời chào đoàn của mày (30–45 giây): chào, giới thiệu tên mày và tài xế, thời gian về khách sạn, một điều thú vị trên đường, lời dặn an toàn.", "checklist_vi": ["Có lời chào và chào mừng", "Giới thiệu tên mình và tài xế", "Nói thời gian di chuyển (It takes about…)", "Có một điểm thú vị trên đường", "Có lời dặn an toàn", "Nói chậm, rõ âm cuối"], "sample": "Good morning, everyone! Welcome to Da Nang. I'm Minh, your guide, and this is our driver, Mr. Hai. It takes about twenty minutes to get to the hotel. On the way, you'll see the Dragon Bridge. Please wear your seatbelts. Thank you!"}
+  },
+  {
+   "id": "hotel", "title": "Hotel check-in & problems", "title_vi": "Nhận phòng và sự cố khách sạn",
+   "intro_vi": "Làm thủ tục cho cả đoàn và xử lý chuyện phòng ốc.",
+   "phrases": [
+    {"en": "We have a group reservation under the name Lotus Travel.", "vi": "Chúng tôi có đặt phòng cho đoàn dưới tên Lotus Travel."},
+    {"en": "Here are your room keys. Breakfast is from six-thirty to nine-thirty.", "vi": "Đây là chìa khóa phòng. Bữa sáng từ sáu rưỡi đến chín rưỡi."},
+    {"en": "The Wi-Fi password is on the back of the key card.", "vi": "Mật khẩu wifi ở mặt sau thẻ phòng."},
+    {"en": "Is everything OK with your room?", "vi": "Phòng của quý khách có ổn không?"},
+    {"en": "I'm sorry to hear that. I'll talk to the reception right away.", "vi": "Tôi rất tiếc. Tôi sẽ nói với lễ tân ngay."},
+    {"en": "They can move you to another room.", "vi": "Họ có thể chuyển quý khách sang phòng khác."},
+    {"en": "A technician will come up in ten minutes.", "vi": "Mười phút nữa kỹ thuật viên sẽ lên."},
+    {"en": "Would you prefer a room on a higher floor?", "vi": "Quý khách có muốn phòng ở tầng cao hơn không?"},
+    {"en": "Please meet in the lobby at eight o'clock tomorrow.", "vi": "Sáng mai tám giờ mời mọi người tập trung ở sảnh."},
+    {"en": "Checkout is at twelve, but you can leave your bags at the reception.", "vi": "Trả phòng lúc mười hai giờ, nhưng có thể gửi hành lý ở lễ tân."}
+   ],
+   "dialogue": {
+    "title_vi": "Khách phàn nàn phòng ồn", "scene_vi": "Tối, ông Brown gọi cho mày.",
+    "turns": [
+     {"speaker": "Mr. Brown", "text": "Hi Lan. My room is next to the elevator and it's really noisy.", "vi": "Chào Lan. Phòng tôi cạnh thang máy và ồn lắm."},
+     {"choose": [
+      {"text": "I'm sorry to hear that. I'll ask the reception to move you to a quieter room.", "ok": true, "why_vi": "Xin lỗi + hành động cụ thể."},
+      {"text": "All rooms are noisy in Hanoi.", "ok": false, "why_vi": "Gạt đi vấn đề của khách, thiếu chuyên nghiệp."}
+     ]},
+     {"speaker": "Mr. Brown", "text": "Thank you. Can it be tonight?", "vi": "Cảm ơn. Đổi ngay tối nay được không?"},
+     {"choose": [
+      {"text": "I'll check now and call you back in five minutes.", "ok": true, "why_vi": "Hứa mốc thời gian rõ ràng (will)."},
+      {"text": "Maybe tomorrow, maybe not.", "ok": false, "why_vi": "Mơ hồ, khiến khách lo hơn."}
+     ]},
+     {"speaker": "Mr. Brown", "text": "Great, I'll wait.", "vi": "Tốt, tôi chờ."},
+     {"choose": [
+      {"text": "Good news: they have a room on the eighth floor. A porter will help with your bags.", "ok": true, "why_vi": "Báo kết quả và hỗ trợ thêm."},
+      {"text": "Good news, you can moving to eighth floor.", "ok": false, "why_vi": "Sai: can + nguyên mẫu (can move), thiếu the."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Thông báo cho đoàn", "title_vi": "Thông báo sau khi nhận phòng", "text": "Everyone, here are your keys. Your rooms are on the fifth and sixth floors. Breakfast is on the second floor from six-thirty to nine-thirty. The Wi-Fi password is on the back of your key card. Tomorrow we will meet in the lobby at eight o'clock. If there is any problem with your room, please call me. My number is on the card in your welcome pack. Have a good rest!", "vi": "Mọi người, đây là chìa khóa phòng. Phòng ở tầng năm và tầng sáu. Bữa sáng ở tầng hai từ sáu rưỡi đến chín rưỡi. Mật khẩu wifi ở mặt sau thẻ phòng. Sáng mai chúng ta gặp ở sảnh lúc tám giờ. Nếu phòng có vấn đề gì, xin gọi cho tôi. Số của tôi có trên tấm thiệp trong túi quà chào mừng. Chúc mọi người nghỉ ngơi thoải mái!"},
+   "task": {"kind": "speak", "prompt_vi": "Thu âm thông báo cho đoàn sau khi nhận phòng (30 giây): tầng phòng, giờ ăn sáng, wifi, giờ tập trung, cách liên lạc.", "checklist_vi": ["Nói tầng phòng (on the … floor)", "Giờ và chỗ ăn sáng", "Thông tin wifi", "Giờ và chỗ tập trung ngày mai", "Cách liên lạc khi có sự cố", "Dùng will cho việc ngày mai"], "sample": "Here are your keys. Your rooms are on the third floor. Breakfast is from seven to ten in the restaurant. The Wi-Fi password is on your key card. Tomorrow we will meet in the lobby at nine. If you have a problem, please call me."}
+  },
+  {
+   "id": "commentary", "title": "Commentary at a site", "title_vi": "Thuyết minh tại điểm tham quan",
+   "intro_vi": "Kể về một điểm tham quan cho hấp dẫn: mở đầu, câu chuyện, chi tiết để quan sát, mời đặt câu hỏi.",
+   "phrases": [
+    {"en": "Here we are at Hoan Kiem Lake, in the heart of Hanoi.", "vi": "Chúng ta đang ở hồ Hoàn Kiếm, trái tim của Hà Nội."},
+    {"en": "Let me tell you a famous legend.", "vi": "Để tôi kể một truyền thuyết nổi tiếng."},
+    {"en": "If you look to your left, you can see the red bridge.", "vi": "Nhìn sang bên trái, mọi người sẽ thấy cây cầu màu đỏ."},
+    {"en": "This is one of the most popular places in the city.", "vi": "Đây là một trong những nơi nổi tiếng nhất thành phố."},
+    {"en": "Local people come here to exercise early in the morning.", "vi": "Người dân đến đây tập thể dục từ sáng sớm."},
+    {"en": "Please stay together and watch out for motorbikes.", "vi": "Xin mọi người đi cùng nhau và để ý xe máy."},
+    {"en": "Feel free to take photos here.", "vi": "Mọi người cứ thoải mái chụp ảnh ở đây."},
+    {"en": "We have twenty minutes of free time.", "vi": "Chúng ta có hai mươi phút tự do."},
+    {"en": "Does anyone have any questions?", "vi": "Có ai có câu hỏi gì không ạ?"},
+    {"en": "That's a great question.", "vi": "Câu hỏi rất hay."}
+   ],
+   "dialogue": {
+    "title_vi": "Khách hỏi khi đang thuyết minh", "scene_vi": "Đoàn đang đứng bên hồ Hoàn Kiếm.",
+    "turns": [
+     {"speaker": "Guest", "text": "Why is it called the Lake of the Returned Sword?", "vi": "Sao gọi là hồ Gươm (hồ trả gươm)?"},
+     {"choose": [
+      {"text": "That's a great question. Let me tell you the legend.", "ok": true, "why_vi": "Khen câu hỏi và dẫn vào câu chuyện."},
+      {"text": "I don't know. Next.", "ok": false, "why_vi": "Hướng dẫn viên cần chuẩn bị câu chuyện này; trả lời như vậy rất thiếu chuyên nghiệp."}
+     ]},
+     {"speaker": "Guest", "text": "Is the story true?", "vi": "Câu chuyện có thật không?"},
+     {"choose": [
+      {"text": "It's a legend, but it is very important to Vietnamese people.", "ok": true, "why_vi": "Trung thực: nói rõ đây là truyền thuyết."},
+      {"text": "Yes, it happened exactly like that.", "ok": false, "why_vi": "Không nên trình bày truyền thuyết như sự thật lịch sử."}
+     ]},
+     {"speaker": "Guest", "text": "Can we walk to the temple?", "vi": "Mình đi bộ ra đền được không?"},
+     {"choose": [
+      {"text": "Yes, we can cross the red bridge. Please stay together.", "ok": true, "why_vi": "Trả lời và nhắc an toàn."},
+      {"text": "Yes, we can crossing the bridge.", "ok": false, "why_vi": "Sai: can + nguyên mẫu (can cross)."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Thuyết minh", "title_vi": "Thuyết minh mẫu: hồ Hoàn Kiếm", "text": "Here we are at Hoan Kiem Lake, in the heart of Hanoi. Its name means \"the Lake of the Returned Sword\". According to a famous legend, a magic sword helped Le Loi fight against foreign invaders. After the victory, he was on a boat on this lake when a golden turtle came up and asked for the sword back. Le Loi returned it, and the turtle took it down into the water. If you look to your left, you can see the red bridge. It leads to Ngoc Son Temple on a small island. Early in the morning, local people come here to exercise, dance and play badminton. Please stay together, and feel free to take photos.", "vi": "Chúng ta đang ở hồ Hoàn Kiếm, trái tim của Hà Nội. Tên hồ nghĩa là \"hồ trả gươm\". Theo một truyền thuyết nổi tiếng, một thanh gươm thần đã giúp Lê Lợi đánh giặc ngoại xâm. Sau chiến thắng, khi ông đi thuyền trên hồ, một con rùa vàng nổi lên đòi lại gươm. Lê Lợi trả gươm, và rùa mang gươm xuống nước. Nhìn sang bên trái, mọi người thấy cây cầu đỏ dẫn ra đền Ngọc Sơn trên một hòn đảo nhỏ. Sáng sớm, người dân ra đây tập thể dục, nhảy và đánh cầu lông. Xin mọi người đi cùng nhau và cứ thoải mái chụp ảnh."},
+   "task": {"kind": "speak", "prompt_vi": "Chọn một điểm tham quan ở quê mày (chợ, chùa, cầu, hồ…). Thu âm bài thuyết minh 45–60 giây theo bố cục: mở đầu (Here we are at…), một câu chuyện hoặc thông tin chính, một chi tiết để khách quan sát (If you look…), lời mời chụp ảnh/đặt câu hỏi.", "checklist_vi": ["Có câu mở đầu giới thiệu nơi đứng", "Có câu chuyện hoặc thông tin chính", "Phân biệt rõ truyền thuyết và sự thật", "Có câu hướng sự chú ý (If you look to your left…)", "Có lời mời đặt câu hỏi hoặc chụp ảnh", "Thì quá khứ đúng khi kể chuyện"], "sample": "Here we are at the old market of my town. It is more than one hundred years old. If you look up, you can see the old wooden roof. In the morning, farmers bring fresh vegetables and fruit here. Please stay together, and feel free to take photos. Does anyone have any questions?"}
+  },
+  {
+   "id": "food", "title": "Food & allergies", "title_vi": "Ăn uống và dị ứng",
+   "intro_vi": "Giới thiệu món ăn, hỏi về dị ứng và ăn kiêng, gọi món giúp khách.",
+   "phrases": [
+    {"en": "Does anyone have any food allergies?", "vi": "Có ai bị dị ứng thực phẩm không ạ?"},
+    {"en": "Are you vegetarian or vegan?", "vi": "Quý khách ăn chay (không thịt) hay ăn thuần chay?"},
+    {"en": "This dish contains peanuts.", "vi": "Món này có đậu phộng."},
+    {"en": "I'll ask the kitchen to make it without chili.", "vi": "Tôi sẽ nhờ bếp làm món này không ớt."},
+    {"en": "This is fish sauce. It's salty, so just use a little.", "vi": "Đây là nước mắm. Mặn nên chỉ dùng một chút."},
+    {"en": "You eat it with fresh herbs and rice noodles.", "vi": "Món này ăn với rau thơm và bún."},
+    {"en": "Would you like to try some?", "vi": "Quý khách có muốn thử một chút không?"},
+    {"en": "Is it too spicy for you?", "vi": "Có cay quá với quý khách không?"},
+    {"en": "Please drink bottled water, not tap water.", "vi": "Xin uống nước đóng chai, không uống nước máy."},
+    {"en": "Enjoy your meal!", "vi": "Chúc ngon miệng!"}
+   ],
+   "dialogue": {
+    "title_vi": "Khách dị ứng đậu phộng", "scene_vi": "Trước bữa trưa ở nhà hàng, bà Garcia nói chuyện với mày.",
+    "turns": [
+     {"speaker": "Mrs. Garcia", "text": "I'm allergic to peanuts. Is that a problem here?", "vi": "Tôi dị ứng đậu phộng. Ở đây có vấn đề gì không?"},
+     {"choose": [
+      {"text": "Thank you for telling me. Many dishes have peanuts, so I'll talk to the kitchen now.", "ok": true, "why_vi": "Cảm ơn, nói rõ rủi ro, hành động ngay."},
+      {"text": "Don't worry, just eat a little.", "ok": false, "why_vi": "Dị ứng có thể rất nguy hiểm: không bao giờ khuyên \"ăn ít thôi\"."}
+     ]},
+     {"speaker": "Mrs. Garcia", "text": "What about the spring rolls?", "vi": "Thế nem thì sao?"},
+     {"choose": [
+      {"text": "The sauce sometimes contains peanuts. I'll ask them to give you a different sauce.", "ok": true, "why_vi": "Chú ý cả nước chấm, đưa giải pháp."},
+      {"text": "Spring rolls never has peanuts.", "ok": false, "why_vi": "Khẳng định chắc chắn khi chưa hỏi bếp là nguy hiểm; ngữ pháp cũng sai (never have)."}
+     ]},
+     {"speaker": "Mrs. Garcia", "text": "Thank you so much.", "vi": "Cảm ơn cô nhiều."},
+     {"choose": [
+      {"text": "You're welcome. If you feel unwell, please tell me immediately.", "ok": true, "why_vi": "Dặn khách báo ngay nếu có triệu chứng."},
+      {"text": "You're welcome. Enjoy the peanuts!", "ok": false, "why_vi": "Sai hoàn toàn về nội dung."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Giới thiệu món ăn", "title_vi": "Giới thiệu món bún chả", "text": "This is bun cha, one of Hanoi's most famous dishes. You have grilled pork in a bowl of sweet and sour fish sauce, a plate of rice noodles and fresh herbs. Take some noodles and herbs, dip them in the sauce, and eat them together with the pork. If you like it spicy, you can add some chili and garlic. Please tell me if you have any allergies or don't eat pork. Enjoy your meal!", "vi": "Đây là bún chả, một trong những món nổi tiếng nhất Hà Nội. Có thịt lợn nướng trong bát nước mắm chua ngọt, một đĩa bún và rau thơm. Gắp bún và rau, chấm vào nước chấm rồi ăn cùng thịt. Thích cay thì thêm ớt và tỏi. Xin báo tôi nếu quý khách bị dị ứng hoặc không ăn thịt lợn. Chúc ngon miệng!"},
+   "task": {"kind": "speak", "prompt_vi": "Thu âm phần giới thiệu một món ăn quê mày (30–45 giây): tên món, nguyên liệu chính, cách ăn, lưu ý dị ứng/ăn chay.", "checklist_vi": ["Có tên món và một câu giới thiệu", "Nêu nguyên liệu chính", "Hướng dẫn cách ăn (câu mệnh lệnh)", "Có hỏi/nhắc về dị ứng hoặc ăn chay", "Có lời chúc ngon miệng"], "sample": "This is pho, a noodle soup from northern Vietnam. It has rice noodles, beef and a clear broth. You can add lime, chili and fresh herbs. This one has beef, but we can order a vegetarian pho too. Please tell me if you have any allergies. Enjoy!"}
+  },
+  {
+   "id": "transport", "title": "Transport & delays", "title_vi": "Di chuyển và trễ chuyến",
+   "intro_vi": "Thông báo thay đổi lịch, xin lỗi khi trễ, đưa phương án thay thế.",
+   "phrases": [
+    {"en": "I'm afraid our flight is delayed by two hours.", "vi": "Tôi e là chuyến bay của chúng ta bị trễ hai tiếng."},
+    {"en": "I'm sorry for the inconvenience.", "vi": "Xin lỗi vì sự bất tiện."},
+    {"en": "The airline will give us free drinks and snacks.", "vi": "Hãng bay sẽ phát đồ uống và đồ ăn nhẹ miễn phí."},
+    {"en": "Because of the traffic, we will arrive about thirty minutes late.", "vi": "Vì kẹt xe, chúng ta sẽ đến muộn khoảng ba mươi phút."},
+    {"en": "We will change the plan a little.", "vi": "Chúng ta sẽ đổi kế hoạch một chút."},
+    {"en": "Instead of the museum, we'll visit the market this afternoon.", "vi": "Thay vì bảo tàng, chiều nay chúng ta sẽ đi chợ."},
+    {"en": "The train leaves at nine, so please be in the lobby at eight.", "vi": "Tàu chạy lúc chín giờ, nên xin có mặt ở sảnh lúc tám giờ."},
+    {"en": "The road is closed, so the driver is taking another way.", "vi": "Đường bị chặn nên tài xế đang đi đường khác."},
+    {"en": "I'll keep you updated.", "vi": "Tôi sẽ cập nhật cho mọi người."},
+    {"en": "Thank you for your patience.", "vi": "Cảm ơn mọi người đã kiên nhẫn."}
+   ],
+   "dialogue": {
+    "title_vi": "Thông báo chuyến bay trễ", "scene_vi": "Đoàn đang chờ ở sân bay Đà Nẵng.",
+    "turns": [
+     {"speaker": "Guest", "text": "Lan, what's happening? Why aren't we boarding?", "vi": "Lan, có chuyện gì vậy? Sao chưa lên máy bay?"},
+     {"choose": [
+      {"text": "I'm afraid our flight is delayed by two hours because of the weather.", "ok": true, "why_vi": "Mở đầu nhẹ (I'm afraid), nói rõ thời gian và lý do."},
+      {"text": "Flight late. Wait.", "ok": false, "why_vi": "Cộc lốc, thiếu thông tin."}
+     ]},
+     {"speaker": "Guest", "text": "Two hours! What about our dinner in Hanoi?", "vi": "Hai tiếng! Thế bữa tối ở Hà Nội thì sao?"},
+     {"choose": [
+      {"text": "I'm sorry for the inconvenience. I'll call the restaurant and move our dinner to eight-thirty.", "ok": true, "why_vi": "Xin lỗi + giải pháp cụ thể."},
+      {"text": "Dinner is cancelled, sorry.", "ok": false, "why_vi": "Chưa thử tìm giải pháp đã hủy."}
+     ]},
+     {"speaker": "Guest", "text": "OK, thank you. Can we get something to drink?", "vi": "Được, cảm ơn. Có gì uống không?"},
+     {"choose": [
+      {"text": "Yes, the airline is giving free drinks at gate five. I'll keep you updated.", "ok": true, "why_vi": "Thông tin cụ thể, hứa cập nhật."},
+      {"text": "Yes, the airline give free drinks.", "ok": false, "why_vi": "Sai ngôi: the airline gives / is giving."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Thông báo thay đổi", "title_vi": "Thông báo đổi lịch trình", "text": "Everyone, may I have your attention, please? I'm afraid there is a small change to our plan. Because of the heavy rain, the boat trip this afternoon is cancelled. Instead, we'll visit the Museum of Ethnology. The boat trip will be tomorrow morning if the weather is better. I'm sorry for the inconvenience, and thank you for your patience. I'll keep you updated.", "vi": "Mọi người chú ý một chút ạ. Tôi e là kế hoạch có thay đổi nhỏ. Vì mưa to, chuyến đi thuyền chiều nay bị hủy. Thay vào đó, chúng ta sẽ đến Bảo tàng Dân tộc học. Chuyến đi thuyền sẽ dời sang sáng mai nếu thời tiết tốt hơn. Xin lỗi vì sự bất tiện và cảm ơn mọi người đã kiên nhẫn. Tôi sẽ cập nhật thêm."},
+   "task": {"kind": "speak", "prompt_vi": "Thu âm thông báo: xe bị kẹt đường, đoàn sẽ đến nhà hàng muộn 40 phút; mày đã gọi nhà hàng giữ bàn (30 giây).", "checklist_vi": ["Mở đầu xin sự chú ý", "Nói rõ vấn đề và lý do (because of…)", "Nói thời gian trễ", "Có phương án (I've called… / I'll…)", "Có xin lỗi và cảm ơn sự kiên nhẫn"], "sample": "Everyone, may I have your attention, please? Because of the traffic, we will arrive at the restaurant about forty minutes late. Don't worry, I've called the restaurant and they will keep our table. I'm sorry for the inconvenience. Thank you for your patience."}
+  },
+  {
+   "id": "email", "title": "Tour booking emails", "title_vi": "Email đặt tour và xác nhận",
+   "intro_vi": "Trả lời email hỏi tour, xác nhận đặt chỗ, nhắc thông tin quan trọng. Văn phong lịch sự, rõ ràng.",
+   "phrases": [
+    {"en": "Dear Ms. Wilson,", "vi": "Kính gửi bà Wilson,"},
+    {"en": "Thank you for your email.", "vi": "Cảm ơn bà đã gửi email."},
+    {"en": "I am happy to confirm your booking for the Ha Long Bay tour.", "vi": "Tôi xin xác nhận đặt chỗ tour vịnh Hạ Long của bà."},
+    {"en": "The price includes transport, lunch and an English-speaking guide.", "vi": "Giá đã bao gồm xe đưa đón, bữa trưa và hướng dẫn viên nói tiếng Anh."},
+    {"en": "The price does not include drinks.", "vi": "Giá chưa bao gồm đồ uống."},
+    {"en": "We will pick you up from your hotel at 7:30 a.m.", "vi": "Chúng tôi sẽ đón bà ở khách sạn lúc 7:30 sáng."},
+    {"en": "Please let us know if you have any dietary requirements.", "vi": "Xin báo cho chúng tôi nếu bà có yêu cầu về ăn uống."},
+    {"en": "Could you please send us the names of all travelers?", "vi": "Bà vui lòng gửi tên của tất cả khách đi tour được không?"},
+    {"en": "If you have any questions, please do not hesitate to contact me.", "vi": "Nếu có câu hỏi, xin đừng ngại liên hệ với tôi."},
+    {"en": "Best regards,", "vi": "Trân trọng,"}
+   ],
+   "dialogue": {
+    "title_vi": "Chọn câu cho email", "scene_vi": "Mày viết email xác nhận tour cho ông Lee. Chọn câu phù hợp cho từng phần.",
+    "turns": [
+     {"speaker": "Mr. Lee (email)", "text": "Hello, I would like to book the Hoi An food tour for two people on 12 May.", "vi": "Xin chào, tôi muốn đặt tour ẩm thực Hội An cho hai người vào ngày 12 tháng 5."},
+     {"choose": [
+      {"text": "Dear Mr. Lee, thank you for your email. I am happy to confirm your booking for two people on 12 May.", "ok": true, "why_vi": "Mở đầu lịch sự, xác nhận đủ thông tin."},
+      {"text": "Hey Lee! OK booked!!!", "ok": false, "why_vi": "Quá suồng sã cho email công việc, thiếu thông tin."}
+     ]},
+     {"speaker": "Mr. Lee (email)", "text": "What is included in the price?", "vi": "Giá bao gồm những gì?"},
+     {"choose": [
+      {"text": "The price includes all food, a bicycle and an English-speaking guide. It does not include drinks.", "ok": true, "why_vi": "Rõ cái gồm và chưa gồm (includes / does not include)."},
+      {"text": "The price include many things.", "ok": false, "why_vi": "Mơ hồ, sai ngôi (includes)."}
+     ]},
+     {"speaker": "Mr. Lee (email)", "text": "Great. How do I pay?", "vi": "Tốt. Tôi thanh toán thế nào?"},
+     {"choose": [
+      {"text": "You can pay by card on the day of the tour. If you have any questions, please do not hesitate to contact me. Best regards, Lan", "ok": true, "why_vi": "Thông tin thanh toán + câu kết lịch sự + ký tên."},
+      {"text": "Send money now. Bye.", "ok": false, "why_vi": "Thô, thiếu lịch sự."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Email", "title_vi": "Email xác nhận đặt tour", "text": "Dear Ms. Wilson,\n\nThank you for your email. I am happy to confirm your booking for the Ha Long Bay day tour on Saturday, 14 June, for four people.\n\nWe will pick you up from your hotel at 7:30 a.m. and bring you back at about 7 p.m. The price includes transport, a boat trip, lunch and an English-speaking guide. It does not include drinks.\n\nCould you please send us the names of all travelers? Please also let us know if anyone has any dietary requirements.\n\nIf you have any questions, please do not hesitate to contact me.\n\nBest regards,\nLan Nguyen\nLotus Travel", "vi": "Kính gửi bà Wilson,\n\nCảm ơn bà đã gửi email. Tôi xin xác nhận đặt chỗ tour một ngày vịnh Hạ Long vào thứ Bảy, 14 tháng 6, cho bốn người.\n\nChúng tôi sẽ đón bà ở khách sạn lúc 7:30 sáng và đưa về khoảng 7 giờ tối. Giá gồm xe, đi thuyền, bữa trưa và hướng dẫn viên tiếng Anh. Chưa gồm đồ uống.\n\nBà vui lòng gửi tên tất cả khách đi tour. Xin báo nếu có ai có yêu cầu ăn uống đặc biệt.\n\nNếu có câu hỏi, xin đừng ngại liên hệ với tôi.\n\nTrân trọng,\nNguyễn Lan\nLotus Travel"},
+   "task": {"kind": "write", "prompt_vi": "Viết email (60–90 từ) trả lời ông Brown: xác nhận tour đi bộ phố cổ Hà Nội cho 3 người vào Chủ nhật, giờ đón 8:00 ở khách sạn, giá gồm hướng dẫn viên và một ly cà phê trứng, chưa gồm ăn trưa; xin số điện thoại liên lạc.", "checklist_vi": ["Mở đầu Dear Mr. Brown, và cảm ơn", "Xác nhận tour, ngày, số người", "Giờ và nơi đón", "Gồm gì / chưa gồm gì (includes / does not include)", "Có một yêu cầu lịch sự (Could you please…?)", "Câu kết và ký tên (Best regards,)", "60–90 từ"], "sample": "Dear Mr. Brown,\n\nThank you for your email. I am happy to confirm your Old Quarter walking tour for three people on Sunday. We will meet you at your hotel at 8:00 a.m. The price includes an English-speaking guide and an egg coffee. It does not include lunch. Could you please send us a phone number so we can contact you on the day?\n\nIf you have any questions, please do not hesitate to contact me.\n\nBest regards,\nLan Nguyen"}
+  },
+  {
+   "id": "complaints", "title": "Handling complaints", "title_vi": "Xử lý phàn nàn",
+   "intro_vi": "Lắng nghe, xin lỗi, đưa giải pháp, theo dõi lại. Giữ bình tĩnh và lịch sự.",
+   "phrases": [
+    {"en": "I'm really sorry about that.", "vi": "Tôi thật sự xin lỗi về chuyện đó."},
+    {"en": "I understand how you feel.", "vi": "Tôi hiểu cảm giác của quý khách."},
+    {"en": "Thank you for telling me.", "vi": "Cảm ơn quý khách đã cho tôi biết."},
+    {"en": "Let me see what I can do.", "vi": "Để tôi xem có thể làm gì."},
+    {"en": "Would it be OK if we…?", "vi": "Nếu chúng ta … thì có được không ạ?"},
+    {"en": "I'll take care of it right away.", "vi": "Tôi sẽ xử lý ngay."},
+    {"en": "I've spoken to the manager, and they will give you a refund.", "vi": "Tôi đã nói với quản lý, họ sẽ hoàn tiền cho quý khách."},
+    {"en": "Is there anything else I can do for you?", "vi": "Tôi có thể giúp gì thêm không ạ?"},
+    {"en": "I'll check back with you this evening.", "vi": "Tối nay tôi sẽ hỏi lại quý khách."},
+    {"en": "We'll make sure it doesn't happen again.", "vi": "Chúng tôi sẽ đảm bảo chuyện này không lặp lại."}
+   ],
+   "dialogue": {
+    "title_vi": "Khách không hài lòng về bữa tối", "scene_vi": "Sau bữa tối, ông Clark có vẻ bực.",
+    "turns": [
+     {"speaker": "Mr. Clark", "text": "The food tonight was cold, and we waited forty minutes!", "vi": "Đồ ăn tối nay nguội, mà chúng tôi chờ bốn mươi phút!"},
+     {"choose": [
+      {"text": "I'm really sorry about that. Thank you for telling me.", "ok": true, "why_vi": "Xin lỗi và cảm ơn trước, không cãi."},
+      {"text": "That's not my fault. The restaurant was busy.", "ok": false, "why_vi": "Đổ lỗi khiến khách bực hơn."}
+     ]},
+     {"speaker": "Mr. Clark", "text": "We paid a lot for this tour.", "vi": "Chúng tôi trả nhiều tiền cho tour này mà."},
+     {"choose": [
+      {"text": "I understand. I'll talk to the restaurant manager now and see what I can do.", "ok": true, "why_vi": "Đồng cảm + hành động."},
+      {"text": "Everyone pays a lot.", "ok": false, "why_vi": "Gạt đi cảm xúc của khách."}
+     ]},
+     {"speaker": "Mr. Clark", "text": "OK. Please do.", "vi": "Được. Cô làm vậy đi."},
+     {"choose": [
+      {"text": "The manager apologized and will give your table free desserts. I'll check back with you tomorrow.", "ok": true, "why_vi": "Báo giải pháp, hứa theo dõi lại."},
+      {"text": "The manager say sorry.", "ok": false, "why_vi": "Sai ngôi (says / said) và chưa có giải pháp."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Các bước", "title_vi": "Mẫu xử lý phàn nàn 4 bước (LAST)", "text": "Listen: let the guest finish. Don't interrupt.\nApologize: \"I'm really sorry about that. Thank you for telling me.\"\nSolve: \"Let me see what I can do. Would it be OK if we…?\"\nThank and follow up: \"Thank you for your patience. I'll check back with you this evening.\"", "vi": "Lắng nghe: để khách nói hết, đừng ngắt lời.\nXin lỗi: \"Tôi thật sự xin lỗi. Cảm ơn quý khách đã cho biết.\"\nGiải quyết: \"Để tôi xem có thể làm gì. Nếu chúng ta … thì có được không?\"\nCảm ơn và theo dõi: \"Cảm ơn quý khách đã kiên nhẫn. Tối nay tôi sẽ hỏi lại.\"\n(Mẹo nhớ LAST: Listen – Apologize – Solve – Thank.)"},
+   "task": {"kind": "speak", "prompt_vi": "Tình huống: khách phàn nàn phòng khách sạn không có nước nóng. Thu âm câu trả lời của mày theo 4 bước LAST (30–45 giây).", "checklist_vi": ["Xin lỗi chân thành", "Cảm ơn khách đã báo", "Đưa giải pháp cụ thể (đổi phòng, gọi kỹ thuật…)", "Nói mốc thời gian (in ten minutes…)", "Hứa theo dõi lại", "Giọng bình tĩnh, lịch sự"], "sample": "I'm really sorry about that, and thank you for telling me. I'll call the reception right away. A technician can come in ten minutes, or they can move you to another room. Which would you prefer? I'll check back with you in half an hour."}
+  },
+  {
+   "id": "emergency", "title": "Safety & emergencies", "title_vi": "An toàn và tình huống khẩn cấp",
+   "intro_vi": "Dặn an toàn, xử lý khi khách ốm, lạc, bị mất đồ. Nhớ: ở Việt Nam, công an 113, cứu hỏa 114, cấp cứu 115; tổng đài khẩn cấp chỉ nói tiếng Việt, nên hướng dẫn viên thường là người gọi giúp khách.",
+   "phrases": [
+    {"en": "Are you OK? Do you need a doctor?", "vi": "Quý khách ổn không? Có cần bác sĩ không?"},
+    {"en": "Please sit down here. I'll call an ambulance.", "vi": "Xin ngồi xuống đây. Tôi sẽ gọi xe cấp cứu."},
+    {"en": "The emergency number for an ambulance in Vietnam is 115.", "vi": "Số cấp cứu ở Việt Nam là 115."},
+    {"en": "The operators only speak Vietnamese, so I'll call for you.", "vi": "Tổng đài chỉ nói tiếng Việt, nên tôi sẽ gọi giúp."},
+    {"en": "There is a hospital with English-speaking doctors near here.", "vi": "Gần đây có bệnh viện có bác sĩ nói tiếng Anh."},
+    {"en": "Please save my phone number in case you get lost.", "vi": "Xin lưu số điện thoại của tôi phòng khi bị lạc."},
+    {"en": "If you get lost, stay where you are and call me.", "vi": "Nếu bị lạc, hãy đứng yên ở đó và gọi cho tôi."},
+    {"en": "Did you lose anything? When did you last see it?", "vi": "Quý khách mất gì? Lần cuối thấy nó là khi nào?"},
+    {"en": "We should report it to the police.", "vi": "Chúng ta nên báo công an."},
+    {"en": "Please call your travel insurance company.", "vi": "Xin gọi cho công ty bảo hiểm du lịch của quý khách."}
+   ],
+   "dialogue": {
+    "title_vi": "Khách bị chóng mặt", "scene_vi": "Trời rất nóng, bà Moore thấy chóng mặt khi đang tham quan.",
+    "turns": [
+     {"speaker": "Mrs. Moore", "text": "I feel dizzy. I think it's the heat.", "vi": "Tôi thấy chóng mặt. Chắc tại nóng."},
+     {"choose": [
+      {"text": "Please sit down in the shade. Here is some water.", "ok": true, "why_vi": "Hành động ngay: chỗ mát, nước."},
+      {"text": "Let's walk faster so we finish early.", "ok": false, "why_vi": "Nguy hiểm khi khách đang chóng mặt vì nóng."}
+     ]},
+     {"speaker": "Mrs. Moore", "text": "Thank you. I feel a little better.", "vi": "Cảm ơn. Tôi thấy đỡ hơn chút."},
+     {"choose": [
+      {"text": "Good. Let's rest for fifteen minutes. If you feel worse, I'll call an ambulance.", "ok": true, "why_vi": "Theo dõi, có kế hoạch nếu nặng hơn."},
+      {"text": "Good. You can go alone back to the hotel.", "ok": false, "why_vi": "Không để khách đang mệt đi một mình."}
+     ]},
+     {"speaker": "Mrs. Moore", "text": "What is the number for an ambulance here?", "vi": "Số xe cấp cứu ở đây là bao nhiêu?"},
+     {"choose": [
+      {"text": "It's 115. But the operators only speak Vietnamese, so I'll call for you.", "ok": true, "why_vi": "Đúng số và lưu ý tổng đài chỉ nói tiếng Việt."},
+      {"text": "It's 911.", "ok": false, "why_vi": "911 là số của Mỹ, không phải Việt Nam."}
+     ]}
+    ]
+   },
+   "model": {"kind_vi": "Dặn dò an toàn", "title_vi": "Lời dặn an toàn ngày đầu", "text": "Before we start, a few safety tips. First, please save my phone number. If you get lost, stay where you are and call me. Second, the traffic here is very busy. When you cross the street, walk slowly and don't stop or run. Third, please drink a lot of water, because it's very hot. Keep your passport in the hotel safe and carry a copy. Finally, in an emergency, the number for an ambulance is 115, for the police 113 and for the fire service 114. The operators only speak Vietnamese, so please call me first, and I'll help you.", "vi": "Trước khi bắt đầu, vài lời dặn an toàn. Một, xin lưu số điện thoại của tôi. Nếu bị lạc, hãy đứng yên và gọi cho tôi. Hai, giao thông ở đây rất đông. Khi qua đường, đi chậm, đừng dừng hay chạy. Ba, uống nhiều nước vì trời rất nóng. Cất hộ chiếu trong két khách sạn và mang theo bản sao. Cuối cùng, khi khẩn cấp: cấp cứu 115, công an 113, cứu hỏa 114. Tổng đài chỉ nói tiếng Việt, nên hãy gọi tôi trước, tôi sẽ giúp."},
+   "task": {"kind": "speak", "prompt_vi": "Thu âm lời dặn an toàn cho đoàn khách trước khi đi chợ đêm (30–45 giây).", "checklist_vi": ["Nhắc lưu số điện thoại hướng dẫn viên", "Dặn nếu bị lạc thì làm gì", "Nhắc giữ đồ cá nhân (ví, điện thoại)", "Nhắc an toàn giao thông", "Nói đúng số khẩn cấp (115 cấp cứu, 113 công an, 114 cứu hỏa)", "Dùng should / please / don't rõ ràng"], "sample": "Before we go to the night market, a few tips. Please save my phone number. If you get lost, stay where you are and call me. Keep your wallet and phone in front of you, because it's very crowded. Please be careful with motorbikes. In an emergency, call me first. The ambulance number is 115."}
+  }
+ ]
+}

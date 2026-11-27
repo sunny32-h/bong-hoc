@@ -53,6 +53,17 @@ export async function settingsScreen(view) {
       h('input', { type: 'checkbox', checked: (st.fastTrack.en || []).length > 0, onchange: (e) => { st.fastTrack.en = e.target.checked ? ['A1', 'A2'] : []; save(); } }),
       h('span', {}, 'Cho "Đi nhanh" ở tiếng Anh A1–A2 (kiểm tra trước, đạt thì qua unit)'))));
 
+  // Mô-đun mở rộng
+  add(view, h('div', { class: 'card' },
+    h('h2', {}, 'Mô-đun mở rộng'),
+    h('label', { class: 'row', style: { minHeight: '44px' } },
+      h('input', { type: 'checkbox', checked: st.travel !== false, onchange: (e) => { st.travel = e.target.checked; save(); } }),
+      h('span', {}, 'Chuyên đề Tiếng Anh du lịch (mở từ A2)')),
+    h('label', { class: 'row', style: { minHeight: '44px' } },
+      h('input', { type: 'checkbox', checked: st.ielts !== false, onchange: (e) => { st.ielts = e.target.checked; save(); } }),
+      h('span', {}, 'Nhánh luyện thi IELTS')),
+    h('p', { class: 'small muted' }, 'Cầu nối Anh–Đức không có công tắc: nó tự mở khi đủ điều kiện và không chiếm thời gian học hằng ngày.')));
+
   // Giọng đọc
   const voiceBox = h('div');
   const drawVoices = async () => {

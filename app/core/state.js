@@ -36,6 +36,8 @@ export function defaultState() {
       fastTrack: { en: ['A1', 'A2'], de: [] },
       reminderTime: '19:30',
       ttsRate: 1,
+      travel: true,                  // chuyên đề Tiếng Anh du lịch (mở từ A2)
+      ielts: true,                   // nhánh IELTS
     },
     courses,
     cards: {},           // cardId → thẻ SRS. cardId bắt đầu bằng mã khóa: "de-…" / "en-…"
@@ -46,6 +48,7 @@ export function defaultState() {
     newToday: { day: null, de: [], en: [] }, // thẻ mới đã giới thiệu hôm nay (cho cognate guard)
     calendar: { goals: { de: { days: 6, minutes: 240 }, en: { days: 6, minutes: 180 } } },
     badges: [],
+    extras: {},          // tiến độ mô-đun mở rộng: bridge, travel, ielts
   };
 }
 

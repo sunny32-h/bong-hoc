@@ -21,7 +21,7 @@ function parseVars(css, selector) {
 // [chữ, nền, mô tả, ngưỡng]
 const PAIRS = [
   ['text', 'bg', 'chữ chính / nền kem'], ['text', 'bg-2', 'chữ chính / vanilla'], ['text', 'surface', 'chữ chính / thẻ'],
-  ['text-2', 'bg', 'chữ phụ / nền'], ['text-2', 'surface', 'chữ phụ / thẻ'], ['text-2-on-lav', 'lav-1', 'chữ phụ / lavender nhạt'],
+  ['text-2', 'bg', 'chữ phụ / nền'], ['text-2', 'surface', 'chữ phụ / thẻ'], ['text-2', 'bg-2', 'chữ phụ / vanilla (huy hiệu)'], ['text-2-on-lav', 'lav-1', 'chữ phụ / lavender nhạt'],
   ['text', 'lav-1', 'chữ / lavender nhạt'], ['on-primary', 'lav-3', 'chữ nút chính'], ['lav-text', 'bg', 'chữ tím / nền'], ['lav-text', 'surface', 'chữ tím / thẻ'],
   ['text', 'pink', 'chữ / hồng'], ['text', 'sky', 'chữ / sky'], ['sky-text', 'sky', 'phản hồi đúng'], ['retry-text', 'retry-bg', 'phản hồi chưa đúng'],
   ['der-text', 'der-bg', 'der'], ['die-text', 'die-bg', 'die'], ['das-text', 'das-bg', 'das'],

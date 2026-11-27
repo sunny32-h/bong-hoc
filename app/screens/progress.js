@@ -8,6 +8,7 @@ import { currentStreak, currentCourseStreak } from '../core/streak.js';
 import { isMastered } from '../core/srs.js';
 import { courseOfId } from '../core/state.js';
 import { addDays, startOfWeek, diffDays } from '../core/dates.js';
+import { badges } from '../core/badges.js';
 
 const SKILLS = [['vocab', 'Từ vựng'], ['grammar', 'Ngữ pháp'], ['listening', 'Nghe'], ['reading', 'Đọc']];
 
@@ -73,6 +74,13 @@ export async function progressScreen(view) {
       }),
       h('a', { class: 'btn secondary block', style: { marginTop: '10px' }, href: `#/review?c=${c}` }, icon('cards'), `Ôn hôm nay: ${sum.due + sum.fresh} thẻ`)));
   }
+
+  // Huy hiệu
+  const bs = badges(s);
+  add(view, h('div', { class: 'card' },
+    h('h2', {}, `Huy hiệu (${bs.filter((b) => b.got).length}/${bs.length})`),
+    h('div', { class: 'badges' }, bs.map((b) => h('div', { class: `badge ${b.got ? 'got' : ''}`, 'aria-label': `${b.title}: ${b.got ? 'đã có' : 'chưa có'}. ${b.desc}` },
+      h('span', { class: 'badge-ic' }, icon(b.got ? b.icon : 'lock')), h('b', { class: 'small' }, b.title), h('span', { class: 'small muted' }, b.desc))))));
 
   // Thời gian học tuần này
   const start = startOfWeek(t);

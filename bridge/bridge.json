@@ -1,0 +1,853 @@
+{
+ "id": "bridge",
+ "title_vi": "Cầu nối Anh–Đức",
+ "intro_vi": "Tiếng Anh và tiếng Đức là \"anh em họ\": cùng xuất phát từ nhóm ngôn ngữ German (West Germanic). Vì vậy nhiều từ giống nhau, và có quy luật đổi âm để đoán nghĩa. Nhưng cũng có những từ trông giống mà nghĩa khác hẳn. Mô-đun này để hiểu sâu, không thay cho bài học chính của từng khóa.",
+ "unlock_vi": "Mở khi khóa Anh đã qua hết cấp A1 (học xong hoặc kiểm tra đầu vào đã nắm) và khóa Đức đã qua ít nhất 1 unit.",
+ "cognates": {
+  "title_vi": "Từ đồng gốc và quy luật đổi âm",
+  "intro_vi": "Khoảng thế kỷ 6–8, tiếng Đức vùng cao (tổ tiên tiếng Đức chuẩn ngày nay) đổi một loạt phụ âm, còn tiếng Anh giữ âm cũ. Hiện tượng này gọi là \"đổi âm lần hai\" (Zweite Lautverschiebung / High German consonant shift). Nắm vài quy luật là đoán được nghĩa nhiều từ. Lưu ý: quy luật để ĐOÁN, không phải từ nào cũng theo.",
+  "groups": [
+   {
+    "id": "same",
+    "title_vi": "Gần như giống hệt",
+    "rule_vi": "Nhiều từ cơ bản gần như không đổi. Nhớ: danh từ tiếng Đức viết hoa và có giống.",
+    "pairs": [
+     {
+      "de": "die Hand",
+      "en": "hand",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Arm",
+      "en": "arm",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Finger",
+      "en": "finger",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Name",
+      "en": "name",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Winter",
+      "en": "winter",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Sommer",
+      "en": "summer",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Fisch",
+      "en": "fish",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Haus",
+      "en": "house",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "die Mutter",
+      "en": "mother",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Vater",
+      "en": "father",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "t-z",
+    "title_vi": "t (Anh) → z / tz (Đức)",
+    "rule_vi": "Đầu từ hoặc sau phụ âm, t tiếng Anh thường ứng với z [ts] tiếng Đức.",
+    "pairs": [
+     {
+      "de": "zehn",
+      "en": "ten",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Herz",
+      "en": "heart",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "die Zunge",
+      "en": "tongue",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "zwei",
+      "en": "two",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "sitzen",
+      "en": "sit",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "t-ss",
+    "title_vi": "t (Anh) → ss / s / ß (Đức)",
+    "rule_vi": "Sau nguyên âm, t tiếng Anh thường ứng với ss, s hoặc ß.",
+    "pairs": [
+     {
+      "de": "das Wasser",
+      "en": "water",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "essen",
+      "en": "eat",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "was",
+      "en": "what",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "besser",
+      "en": "better",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "vergessen",
+      "en": "forget",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "p-pf",
+    "title_vi": "p (Anh) → pf (Đức)",
+    "rule_vi": "Đầu từ hoặc sau phụ âm, p tiếng Anh thường ứng với pf.",
+    "pairs": [
+     {
+      "de": "der Apfel",
+      "en": "apple",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Pfeffer",
+      "en": "pepper",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Pfund",
+      "en": "pound",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Pfad",
+      "en": "path",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "p-f",
+    "title_vi": "p (Anh) → f / ff (Đức)",
+    "rule_vi": "Sau nguyên âm, p tiếng Anh thường ứng với f hoặc ff.",
+    "pairs": [
+     {
+      "de": "das Schiff",
+      "en": "ship",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "offen",
+      "en": "open",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "helfen",
+      "en": "help",
+      "refs": [
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "needs_check"
+     },
+     {
+      "de": "schlafen",
+      "en": "sleep",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "auf",
+      "en": "up",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "k-ch",
+    "title_vi": "k (Anh) → ch (Đức)",
+    "rule_vi": "Sau nguyên âm, k tiếng Anh thường ứng với ch.",
+    "pairs": [
+     {
+      "de": "machen",
+      "en": "make",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Buch",
+      "en": "book",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "die Milch",
+      "en": "milk",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "brechen",
+      "en": "break",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "d-t",
+    "title_vi": "d (Anh) → t (Đức)",
+    "rule_vi": "d tiếng Anh thường ứng với t tiếng Đức.",
+    "pairs": [
+     {
+      "de": "der Tag",
+      "en": "day",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "die Tochter",
+      "en": "daughter",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "trinken",
+      "en": "drink",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Bett",
+      "en": "bed",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "gut",
+      "en": "good",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "alt",
+      "en": "old",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   },
+   {
+    "id": "th-d",
+    "title_vi": "th (Anh) → d (Đức)",
+    "rule_vi": "Âm th tiếng Anh thường ứng với d tiếng Đức. Đây là một thay đổi riêng, không thuộc đợt đổi âm lần hai, nhưng rất hữu ích để đoán.",
+    "pairs": [
+     {
+      "de": "drei",
+      "en": "three",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "das Ding",
+      "en": "thing",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "danken",
+      "en": "thank",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "der Bruder",
+      "en": "brother",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     },
+     {
+      "de": "denken",
+      "en": "think",
+      "refs": [
+       "DWDS (Etymologie)",
+       "en.wiktionary (Etymology)"
+      ],
+      "status": "verified"
+     }
+    ]
+   }
+  ]
+ },
+ "falseFriends": {
+  "title_vi": "Từ dễ nhầm (bạn giả)",
+  "intro_vi": "Những từ trông giống hoặc viết giống nhau nhưng nghĩa khác. Người đã học tiếng Anh rất hay dịch nhầm khi học tiếng Đức.",
+  "items": [
+   {
+    "de": "das Gift",
+    "meaning_vi": "chất độc",
+    "trap": "gift",
+    "trap_meaning_vi": "món quà",
+    "de_for_trap": "das Geschenk",
+    "ex_de": "Diese Pilze enthalten Gift.",
+    "ex_vi": "Mấy cây nấm này có chất độc.",
+    "note_vi": "Nghĩa cũ \"quà\" chỉ còn trong từ die Mitgift (của hồi môn).",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "bekommen",
+    "meaning_vi": "nhận được",
+    "trap": "become",
+    "trap_meaning_vi": "trở thành",
+    "de_for_trap": "werden",
+    "ex_de": "Ich bekomme ein Geschenk.",
+    "ex_vi": "Tôi nhận được một món quà.",
+    "note_vi": "\"Ich bekomme einen Kaffee\" = tôi nhận/được một ly cà phê, KHÔNG phải \"tôi trở thành cà phê\".",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "also",
+    "meaning_vi": "vậy thì, thế là, tức là",
+    "trap": "also",
+    "trap_meaning_vi": "cũng",
+    "de_for_trap": "auch",
+    "ex_de": "Es regnet, also bleiben wir zu Hause.",
+    "ex_vi": "Trời mưa, vậy nên chúng ta ở nhà.",
+    "note_vi": "Muốn nói \"tôi cũng vậy\": Ich auch.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "das Handy",
+    "meaning_vi": "điện thoại di động",
+    "trap": "handy",
+    "trap_meaning_vi": "tiện lợi, hữu ích (tính từ)",
+    "de_for_trap": "praktisch",
+    "ex_de": "Mein Handy ist leer.",
+    "ex_vi": "Điện thoại tôi hết pin.",
+    "note_vi": "Từ \"giả tiếng Anh\": người Anh, Mỹ nói mobile phone / cell phone. Khi nói tiếng Anh đừng dùng \"handy\" để chỉ điện thoại.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "der Chef / die Chefin",
+    "meaning_vi": "sếp, người đứng đầu",
+    "trap": "chef",
+    "trap_meaning_vi": "đầu bếp",
+    "de_for_trap": "der Koch / die Köchin (bếp trưởng: der Chefkoch)",
+    "ex_de": "Mein Chef ist sehr nett.",
+    "ex_vi": "Sếp tôi rất tốt.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "der Rat",
+    "meaning_vi": "lời khuyên; hội đồng",
+    "trap": "rat",
+    "trap_meaning_vi": "con chuột",
+    "de_for_trap": "die Ratte",
+    "ex_de": "Kannst du mir einen Rat geben?",
+    "ex_vi": "Bạn cho mình một lời khuyên được không?",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "bald",
+    "meaning_vi": "sắp, chẳng bao lâu nữa",
+    "trap": "bald",
+    "trap_meaning_vi": "hói",
+    "de_for_trap": "kahl",
+    "ex_de": "Bis bald!",
+    "ex_vi": "Hẹn sớm gặp lại!",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "der Rock",
+    "meaning_vi": "chân váy; nhạc rock",
+    "trap": "rock",
+    "trap_meaning_vi": "đá, tảng đá",
+    "de_for_trap": "der Stein / der Fels",
+    "ex_de": "Sie trägt einen blauen Rock.",
+    "ex_vi": "Cô ấy mặc một chiếc chân váy xanh.",
+    "note_vi": "Nghĩa \"nhạc rock\" thì giống tiếng Anh; nghĩa \"đá\" thì không.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "eventuell",
+    "meaning_vi": "có thể, có lẽ (không chắc)",
+    "trap": "eventually",
+    "trap_meaning_vi": "cuối cùng, rốt cuộc",
+    "de_for_trap": "schließlich / letztendlich",
+    "ex_de": "Ich komme eventuell später.",
+    "ex_vi": "Có thể tôi sẽ đến muộn hơn.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "aktuell",
+    "meaning_vi": "hiện tại, mới nhất, thời sự",
+    "trap": "actually",
+    "trap_meaning_vi": "thật ra",
+    "de_for_trap": "eigentlich / tatsächlich",
+    "ex_de": "Das sind die aktuellen Preise.",
+    "ex_vi": "Đây là giá hiện tại.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "sensibel",
+    "meaning_vi": "nhạy cảm",
+    "trap": "sensible",
+    "trap_meaning_vi": "hợp lý, biết điều",
+    "de_for_trap": "vernünftig",
+    "ex_de": "Mein Bruder ist sehr sensibel.",
+    "ex_vi": "Em trai tôi rất nhạy cảm.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   },
+   {
+    "de": "fast",
+    "meaning_vi": "gần như, suýt",
+    "trap": "fast",
+    "trap_meaning_vi": "nhanh",
+    "de_for_trap": "schnell",
+    "ex_de": "Ich bin fast fertig.",
+    "ex_vi": "Tôi gần xong rồi.",
+    "refs": [
+     "DWDS",
+     "de.wiktionary",
+     "en.wiktionary"
+    ],
+    "status": "verified"
+   }
+  ],
+  "note_vi": "Nghĩa tiếng Đức đối chiếu DWDS và de.wiktionary; nghĩa tiếng Anh đối chiếu en.wiktionary."
+ },
+ "structures": {
+  "title_vi": "So sánh cấu trúc câu",
+  "intro_vi": "Biết tiếng Anh giúp học tiếng Đức nhanh hơn, nhưng vài cấu trúc khác hẳn. Đặt cạnh nhau sẽ dễ nhớ chỗ khác.",
+  "items": [
+   {
+    "id": "word-order",
+    "title_vi": "Vị trí động từ",
+    "explain_vi": "Tiếng Anh gần như luôn là chủ ngữ – động từ – tân ngữ. Tiếng Đức giữ động từ chia ở VỊ TRÍ THỨ 2: đưa thời gian lên đầu thì chủ ngữ phải ra sau động từ. Trong câu phụ (weil, dass, wenn…), động từ chia chạy xuống CUỐI câu; tiếng Anh thì không.",
+    "pairs": [
+     {
+      "en": "Today I am going to Hue.",
+      "de": "Heute fahre ich nach Hue.",
+      "note_vi": "Tiếng Đức: Heute (1) – fahre (2) – ich. Không nói \"Heute ich fahre\"."
+     },
+     {
+      "en": "I stay at home because I am sick.",
+      "de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "note_vi": "Sau weil, động từ bin ra cuối câu."
+     },
+     {
+      "en": "I can swim.",
+      "de": "Ich kann schwimmen.",
+      "note_vi": "Giống nhau ở câu ngắn. Nhưng: I can swim very well → Ich kann sehr gut schwimmen (nguyên mẫu ra cuối)."
+     }
+    ],
+    "quiz": {
+     "q_vi": "Câu tiếng Đức nào đúng? (Hôm nay tôi đi Huế.)",
+     "options": [
+      "Heute fahre ich nach Hue.",
+      "Heute ich fahre nach Hue.",
+      "Heute ich nach Hue fahre."
+     ],
+     "answer": 0,
+     "why_vi": "Động từ chia ở vị trí 2: Heute – fahre – ich."
+    }
+   },
+   {
+    "id": "questions",
+    "title_vi": "Câu hỏi",
+    "explain_vi": "Tiếng Anh cần trợ động từ do/does/did cho câu hỏi với động từ thường. Tiếng Đức không có \"do\": chỉ cần đưa động từ lên đầu câu.",
+    "pairs": [
+     {
+      "en": "Do you speak German?",
+      "de": "Sprichst du Deutsch?",
+      "note_vi": "Không có từ nào tương ứng với do."
+     },
+     {
+      "en": "Where does she live?",
+      "de": "Wo wohnt sie?",
+      "note_vi": "Từ để hỏi + động từ chia + chủ ngữ."
+     },
+     {
+      "en": "Did you eat pho?",
+      "de": "Hast du Pho gegessen?",
+      "note_vi": "Quá khứ khi nói: dùng Perfekt (hast … gegessen), không có did."
+     }
+    ],
+    "quiz": {
+     "q_vi": "Dịch \"Do you speak German?\"",
+     "options": [
+      "Sprichst du Deutsch?",
+      "Machst du sprechen Deutsch?",
+      "Du sprichst Deutsch?"
+     ],
+     "answer": 0,
+     "why_vi": "Tiếng Đức không có \"do\": đưa động từ lên đầu."
+    }
+   },
+   {
+    "id": "past",
+    "title_vi": "Nói về quá khứ",
+    "explain_vi": "Khi NÓI, người Đức thường dùng Perfekt (haben/sein + Partizip II) cho việc đã xong, kể cả khi có thời điểm cụ thể. Nghĩa của nó thường ứng với QUÁ KHỨ ĐƠN tiếng Anh, không phải present perfect. Ngược lại, \"I have lived here for two years\" (vẫn đang sống) trong tiếng Đức dùng HIỆN TẠI + seit.",
+    "pairs": [
+     {
+      "en": "I ate pho yesterday.",
+      "de": "Ich habe gestern Pho gegessen.",
+      "note_vi": "Tiếng Anh không dùng present perfect với yesterday, tiếng Đức thì dùng Perfekt bình thường."
+     },
+     {
+      "en": "I have lived in Hanoi for two years.",
+      "de": "Ich wohne seit zwei Jahren in Hanoi.",
+      "note_vi": "Việc vẫn tiếp diễn: tiếng Đức dùng hiện tại + seit."
+     },
+     {
+      "en": "Have you ever been to Germany?",
+      "de": "Warst du schon einmal in Deutschland?",
+      "note_vi": "Hỏi trải nghiệm: tiếng Đức hay dùng schon einmal; với sein thường dùng Präteritum war."
+     }
+    ],
+    "quiz": {
+     "q_vi": "Dịch \"I ate pho yesterday.\" (văn nói)",
+     "options": [
+      "Ich habe gestern Pho gegessen.",
+      "Ich esse gestern Pho.",
+      "Ich bin gestern Pho gegessen."
+     ],
+     "answer": 0,
+     "why_vi": "Văn nói dùng Perfekt: habe … gegessen, kể cả khi có gestern."
+    }
+   },
+   {
+    "id": "articles",
+    "title_vi": "Mạo từ và giống",
+    "explain_vi": "Tiếng Anh chỉ có một mạo từ xác định: the. Tiếng Đức có der/die/das và đổi theo cách (den, dem…). Giống ngữ pháp không theo giới tính thật: das Mädchen (cô gái) là giống trung. Đại từ thay cho danh từ đi theo giống ngữ pháp, nên \"cái bàn\" là er (der Tisch), không phải \"it\".",
+    "pairs": [
+     {
+      "en": "the table, the lamp, the bed",
+      "de": "der Tisch, die Lampe, das Bett",
+      "note_vi": "Một chữ the ↔ ba mạo từ."
+     },
+     {
+      "en": "Where is the table? — It is in the kitchen.",
+      "de": "Wo ist der Tisch? — Er ist in der Küche.",
+      "note_vi": "der Tisch → er (không phải es)."
+     },
+     {
+      "en": "I see the man.",
+      "de": "Ich sehe den Mann.",
+      "note_vi": "Tân ngữ trực tiếp (Akkusativ): der → den. Tiếng Anh vẫn là the."
+     }
+    ],
+    "quiz": {
+     "q_vi": "\"Wo ist der Tisch?\" — Trả lời đúng:",
+     "options": [
+      "Er ist in der Küche.",
+      "Es ist in der Küche.",
+      "Sie ist in der Küche."
+     ],
+     "answer": 0,
+     "why_vi": "der Tisch → đại từ er."
+    }
+   },
+   {
+    "id": "capitals",
+    "title_vi": "Viết hoa",
+    "explain_vi": "Tiếng Đức viết hoa MỌI danh từ. Tiếng Anh chỉ viết hoa tên riêng, chữ I, ngày tháng, ngôn ngữ và quốc tịch. Ngược lại, tính từ quốc tịch tiếng Đức viết thường (deutsch), còn tiếng Anh viết hoa (German).",
+    "pairs": [
+     {
+      "en": "I have a dog and a cat.",
+      "de": "Ich habe einen Hund und eine Katze.",
+      "note_vi": "Hund, Katze viết hoa vì là danh từ."
+     },
+     {
+      "en": "I speak German. — a German book",
+      "de": "Ich spreche Deutsch. — ein deutsches Buch",
+      "note_vi": "Deutsch (tên ngôn ngữ, danh từ) viết hoa; deutsches (tính từ) viết thường."
+     },
+     {
+      "en": "on Monday",
+      "de": "am Montag",
+      "note_vi": "Thứ trong tuần: cả hai đều viết hoa (tiếng Đức vì là danh từ)."
+     }
+    ],
+    "quiz": {
+     "q_vi": "Câu nào viết đúng chính tả tiếng Đức?",
+     "options": [
+      "Ich habe einen Hund.",
+      "Ich habe einen hund.",
+      "ich Habe einen Hund."
+     ],
+     "answer": 0,
+     "why_vi": "Danh từ (Hund) viết hoa; động từ habe viết thường."
+    }
+   },
+   {
+    "id": "future",
+    "title_vi": "Nói về tương lai",
+    "explain_vi": "Tiếng Anh dùng will hoặc going to. Tiếng Đức rất hay dùng HIỆN TẠI + từ chỉ thời gian tương lai (morgen, nächste Woche). Cẩn thận: \"Ich will\" nghĩa là \"tôi muốn\", không phải \"tôi sẽ\".",
+    "pairs": [
+     {
+      "en": "I am going to visit Berlin next week.",
+      "de": "Nächste Woche besuche ich Berlin.",
+      "note_vi": "Hiện tại + nächste Woche."
+     },
+     {
+      "en": "I will call you tomorrow.",
+      "de": "Ich rufe dich morgen an.",
+      "note_vi": "Hiện tại + morgen, rất tự nhiên."
+     },
+     {
+      "en": "I want a coffee.",
+      "de": "Ich will einen Kaffee.",
+      "note_vi": "will (Đức) = want (Anh). Lịch sự hơn: Ich möchte einen Kaffee."
+     }
+    ],
+    "quiz": {
+     "q_vi": "\"Ich will einen Kaffee\" nghĩa là:",
+     "options": [
+      "Tôi muốn một ly cà phê.",
+      "Tôi sẽ uống cà phê.",
+      "Tôi đã uống cà phê."
+     ],
+     "answer": 0,
+     "why_vi": "will (Đức) = muốn, không phải \"sẽ\"."
+    }
+   }
+  ]
+ }
+}

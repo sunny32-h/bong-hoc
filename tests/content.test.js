@@ -108,5 +108,41 @@ group('Nội dung khóa học', () => {
       assert(!errs.length, errs.join('\n'));
     });
   }
+  test('Cầu nối Anh–Đức: dữ liệu hợp lệ, chỉ dùng mục đã kiểm chứng', async () => {
+    const d = await json('bridge/bridge.json');
+    const pairs = d.cognates.groups.flatMap((g) => g.pairs);
+    const ok = pairs.filter((p) => p.status === 'verified');
+    assert(ok.length >= 30, `mới có ${ok.length} cặp đồng gốc đã kiểm chứng`);
+    for (const p of ok) assert((p.refs || []).length >= 2, `${p.de}/${p.en} thiếu nguồn`);
+    for (const f of d.falseFriends.items) {
+      assert(f.status === 'verified' && f.refs.length >= 2, `${f.de} chưa kiểm chứng`);
+      for (const k of ['de', 'meaning_vi', 'trap', 'trap_meaning_vi', 'de_for_trap', 'ex_de', 'ex_vi']) assert(f[k], `${f.de} thiếu ${k}`);
+    }
+    for (const it of d.structures.items) {
+      assert(it.pairs.length >= 2 && it.quiz, `${it.id} thiếu ví dụ hoặc câu luyện`);
+      assert(it.quiz.answer >= 0 && it.quiz.answer < it.quiz.options.length, `${it.id}: đáp án lạ`);
+    }
+    const { bridgeQuiz } = await import('../app/screens/bridge.js');
+    for (let k = 0; k < 10; k++) for (const q of bridgeQuiz(d)) {
+      assert(q.options[q.answer] !== undefined && new Set(q.options).size === q.options.length, `câu luyện lỗi: ${q.prompt || q.q_vi}`);
+    }
+  });
+  test('Tiếng Anh du lịch: 8 gói đủ phần', async () => {
+    const d = await json('courses/en/travel.json');
+    eq(d.packs.length, 8);
+    for (const p of d.packs) {
+      assert(p.phrases.length >= 8, `${p.id}: ít câu mẫu`);
+      assert(p.model?.text && p.model?.vi, `${p.id}: thiếu bài mẫu`);
+      assert(p.task?.checklist_vi?.length && p.task.sample, `${p.id}: thiếu bài tự luyện`);
+      for (const t of p.dialogue.turns) if (t.choose) assert(t.choose.filter((c) => c.ok).length === 1, `${p.id}: hội thoại phải có đúng 1 câu đúng mỗi lượt`);
+    }
+  });
+  test('IELTS: dữ liệu làm quen đề hợp lệ', async () => {
+    const d = await json('courses/en/ielts.json');
+    eq(d.format.length, 4);
+    eq(d.criteria.writing.length, 4); eq(d.criteria.speaking.length, 4);
+    for (const it of d.reading_tfng.items) assert(['TRUE', 'FALSE', 'NOT GIVEN'].includes(it.answer), it.statement);
+    assert(d.speaking1.length && d.speaking2.length && d.writing2.outline.length === 4);
+  });
 });
 

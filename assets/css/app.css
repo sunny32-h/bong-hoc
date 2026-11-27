@@ -404,3 +404,18 @@ select.input { appearance: none; }
 .timeline .tl-span { position: absolute; top: 12px; height: 12px; border-radius: 6px; background: var(--sky); opacity: .8; }
 .timeline .tl-dot { position: absolute; top: 10px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--lav-3); box-shadow: 0 0 0 3px var(--surface); }
 .choices.two { grid-template-columns: repeat(2, 1fr); }
+
+/* ---------- Cầu nối: bảng cặp từ đồng gốc ---------- */
+.pair-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; }
+.pair-head { display: flex; align-items: center; gap: 6px; padding-bottom: 6px; border-bottom: 2px solid var(--lav-1); }
+.pair-cell { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 4px 0; border-bottom: 1px solid var(--lav-1); min-height: 48px; }
+.pair-cell b { overflow-wrap: anywhere; }
+
+/* ---------- Huy hiệu ---------- */
+.badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.badge { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 12px 8px; border-radius: 18px; background: var(--bg-2); border: 1px dashed var(--lav-2); }
+.badge.got { background: var(--lav-1); border-style: solid; }
+.badge .badge-ic { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface); color: var(--text-2); }
+.badge.got .badge-ic { background: var(--lav-3); color: var(--on-primary); }
+:root[data-theme="dark"] .badge { background: var(--surface); }
+.badge.got .muted { color: var(--text-2-on-lav); }

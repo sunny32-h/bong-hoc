@@ -1,0 +1,68 @@
+{
+ "id": "en-ielts",
+ "title_vi": "Làm quen đề IELTS",
+ "intro_vi": "Nhánh IELTS chạy song song với khóa Anh, không thay khóa chính. Phần này giúp mày hiểu đề trông thế nào, chấm theo tiêu chí gì, và tập trước Speaking Part 1–2, Reading True/False/Not Given, dàn ý Writing Task 2. Mục tiêu của mày: 6.5. App chấm tự động được phần đọc; nói và viết là tự chấm theo checklist, muốn biết band thật nên nhờ giáo viên chấm vài bài.",
+ "version_vi": "Mặc định theo IELTS Academic (mày chưa chọn Academic hay General Training). Listening và Speaking của hai loại giống nhau; Reading và Writing khác nhau.",
+ "sources_vi": "Cấu trúc đề và tên tiêu chí đối chiếu ielts.org và cambridgeenglish.org (tháng 11/2026). Câu hỏi luyện tập, bài đọc và bài mẫu do app tự viết, không phải đề thật.",
+ "delivery_vi": "Theo ielts.org (thông báo 05/03/2026): từ giữa năm 2026 IELTS không còn thi trên giấy, mọi bài thi làm trên máy tính; một số nơi cho chọn viết phần Writing trên giấy (Writing on Paper). Thời điểm áp dụng khác nhau theo từng nước, nên kiểm tra với nơi đăng ký thi.",
+ "format": [
+  {"skill": "Listening", "skill_vi": "Nghe", "time_vi": "khoảng 30 phút", "parts_vi": "4 phần, 40 câu (mỗi phần 10 câu)", "note_vi": "Mỗi bài nghe chỉ nghe MỘT lần. Dạng câu hỏi: trắc nghiệm, nối, điền bản đồ/sơ đồ, điền phiếu/ghi chú/bảng, hoàn thành câu, trả lời ngắn."},
+  {"skill": "Reading (Academic)", "skill_vi": "Đọc", "time_vi": "60 phút", "parts_vi": "3 đoạn, tổng 2.150–2.750 từ, 40 câu", "note_vi": "11 dạng câu hỏi, trong đó hay gặp: True/False/Not Given, Yes/No/Not Given, nối tiêu đề (matching headings), hoàn thành tóm tắt."},
+  {"skill": "Writing (Academic)", "skill_vi": "Viết", "time_vi": "60 phút", "parts_vi": "Task 1: tả biểu đồ/bảng/sơ đồ, ≥ 150 từ, khoảng 20 phút · Task 2: bài luận nêu quan điểm/lập luận/vấn đề, ≥ 250 từ, khoảng 40 phút", "note_vi": "Task 2 tính điểm GẤP ĐÔI Task 1. Phải viết thành câu hoàn chỉnh, gạch đầu dòng bị trừ điểm."},
+  {"skill": "Speaking", "skill_vi": "Nói", "time_vi": "11–14 phút", "parts_vi": "Part 1: hỏi đáp chủ đề quen thuộc, 4–5 phút · Part 2: thẻ đề, 1 phút chuẩn bị, nói khoảng 2 phút (cả phần 3–4 phút) · Part 3: thảo luận mở rộng chủ đề Part 2, 4–5 phút", "note_vi": "Nói trực tiếp với giám khảo, có ghi âm."}
+ ],
+ "criteria": {
+  "writing": [
+   {"name": "Task achievement / Task response", "vi": "Trả lời đúng và đủ yêu cầu đề (Task 1: Task achievement; Task 2: Task response). Có quan điểm rõ, ý được phát triển."},
+   {"name": "Coherence and cohesion", "vi": "Bài mạch lạc: chia đoạn hợp lý, ý nối nhau, dùng từ nối (however, therefore…) tự nhiên, không lạm dụng."},
+   {"name": "Lexical resource", "vi": "Vốn từ: đa dạng, chính xác, collocation tự nhiên, ít lỗi chính tả."},
+   {"name": "Grammatical range and accuracy", "vi": "Ngữ pháp: dùng được nhiều cấu trúc (câu phức, mệnh đề quan hệ, điều kiện…) và ít lỗi."}
+  ],
+  "speaking": [
+   {"name": "Fluency and coherence", "vi": "Nói trôi chảy, ít ngập ngừng, ý có trình tự và có từ nối."},
+   {"name": "Lexical resource", "vi": "Vốn từ đủ để nói về nhiều chủ đề, biết diễn đạt lại khi thiếu từ."},
+   {"name": "Grammatical range and accuracy", "vi": "Dùng đúng thì và nhiều kiểu câu."},
+   {"name": "Pronunciation", "vi": "Dễ hiểu: âm cuối, trọng âm, ngữ điệu. Đây là chỗ người Việt hay mất điểm (nuốt âm cuối, thiếu -s/-ed)."}
+  ]
+ },
+ "speaking1": [
+  {"topic": "Hometown", "topic_vi": "Quê hương", "questions": ["Where is your hometown?", "What do you like most about it?", "Has your hometown changed much in recent years?", "Would you like to live there in the future? Why or why not?"],
+   "sample": "My hometown is Nam Dinh, a small city about ninety kilometres south of Hanoi. What I like most is that it's quiet and people are really friendly. It has changed quite a lot recently — there are more cafes and new roads now. In the future, I'd prefer to live in a bigger city because there are more jobs in tourism."},
+  {"topic": "Work or studies", "topic_vi": "Công việc hoặc học tập", "questions": ["Do you work or are you a student?", "Why did you choose this subject?", "What is the most interesting part of your studies?", "What would you like to do after you graduate?"],
+   "sample": "I'm a student. I'm studying tourism at a university in Hanoi. I chose this subject because I love meeting people from different countries. The most interesting part is the practical tours, when we take real guests around the city. After I graduate, I'd like to become an international tour guide."},
+  {"topic": "Food", "topic_vi": "Đồ ăn", "questions": ["What kind of food do you like?", "Do you prefer eating at home or eating out?", "Is there any food you didn't like as a child but like now?", "Do you think people eat more healthily now than in the past?"],
+   "sample": "I really like Vietnamese street food, especially bun cha and banh xeo. I usually prefer eating at home because it's cheaper and healthier, but I eat out with friends at weekends. As a child, I didn't like bitter melon, but now I quite enjoy it. I think some people eat more healthily now, but others eat more fast food than before."}
+ ],
+ "speaking2": [
+  {"card": "Describe a place you have visited that you would recommend to tourists.", "points": ["where it is", "when you went there", "what you did there", "and explain why you would recommend it"],
+   "sample": "I'd like to talk about Hoi An, an old town in central Vietnam. I went there last summer with two friends from my university. We spent three days walking around the old streets, trying local food like cao lau, and taking a boat on the river at night, when hundreds of colourful lanterns were floating on the water. I would definitely recommend it to tourists because it's small enough to explore on foot, the buildings are beautifully preserved, and the people are very welcoming. It's also a great place to learn about Vietnamese history and culture."},
+  {"card": "Describe a person who helped you learn something new.", "points": ["who this person is", "what they helped you learn", "how they helped you", "and explain how you felt about it"],
+   "sample": "I'm going to talk about my English teacher in high school, Ms. Hoa. She helped me improve my pronunciation, especially the final sounds that Vietnamese speakers often drop. She recorded my voice every week and asked me to compare it with native speakers. At first I felt embarrassed, but later I felt really proud because people understood me much more easily. Because of her, I became interested in becoming a tour guide."}
+ ],
+ "speaking_checklist": ["Trả lời thẳng câu hỏi trước, rồi thêm lý do hoặc ví dụ", "Mỗi câu Part 1 khoảng 2–4 câu, không trả lời cụt yes/no", "Đúng thì (hiện tại / quá khứ / hiện tại hoàn thành)", "Đọc rõ âm cuối và -s, -ed", "Có từ nối (because, but, so, actually, for example)", "Ít ngập ngừng; khi thiếu từ thì diễn đạt cách khác"],
+ "reading_tfng": {
+  "title_vi": "Luyện True / False / Not Given",
+  "explain_vi": "TRUE: thông tin trong bài KHỚP câu đã cho. FALSE: bài nói NGƯỢC LẠI. NOT GIVEN: bài KHÔNG nói đến (không đủ thông tin để biết đúng hay sai). Đừng dùng hiểu biết bên ngoài — chỉ dựa vào bài đọc.",
+  "passage": "Street food has long been part of daily life in Vietnamese cities. In Hanoi, many vendors set up small plastic stools on the pavement early in the morning and sell noodle soups to office workers before they start work. In recent years, the city has become a popular destination for food tourism, and several companies now offer walking tours that take visitors to family-run stalls. Some vendors say that these tours have increased their income, although others worry that rising rents in the Old Quarter may force them to move. Local authorities have introduced rules to keep pavements clear for pedestrians in certain streets.",
+  "items": [
+   {"statement": "Some street vendors in Hanoi start selling food early in the morning.", "answer": "TRUE", "why_vi": "Bài nói: vendors … early in the morning."},
+   {"statement": "All street vendors in Hanoi have earned more money because of food tours.", "answer": "FALSE", "why_vi": "Bài chỉ nói \"some vendors\"; \"others worry\" — không phải tất cả."},
+   {"statement": "Food tours in Hanoi are more expensive than food tours in Ho Chi Minh City.", "answer": "NOT GIVEN", "why_vi": "Bài không nhắc đến giá tour hay Thành phố Hồ Chí Minh."},
+   {"statement": "Rising rents are a concern for some vendors in the Old Quarter.", "answer": "TRUE", "why_vi": "\"others worry that rising rents … may force them to move\"."},
+   {"statement": "The authorities have banned street food everywhere in Hanoi.", "answer": "FALSE", "why_vi": "Bài nói quy định giữ vỉa hè thông thoáng ở \"certain streets\" (một số phố), không cấm ở mọi nơi."},
+   {"statement": "Most food tour visitors come from Europe.", "answer": "NOT GIVEN", "why_vi": "Bài không nói khách đến từ đâu."}
+  ]
+ },
+ "writing2": {
+  "title_vi": "Dàn ý Writing Task 2",
+  "explain_vi": "Bố cục 4 đoạn dễ dùng: (1) Mở bài: viết lại đề bằng lời của mày + nêu quan điểm. (2) Thân bài 1: ý chính + giải thích + ví dụ. (3) Thân bài 2: ý chính thứ hai (hoặc mặt còn lại) + giải thích + ví dụ. (4) Kết bài: tóm lại quan điểm. Dành khoảng 5 phút lập dàn ý trước khi viết.",
+  "prompt": "Some people think that tourism brings more problems than benefits to local communities. To what extent do you agree or disagree?",
+  "outline": [
+   {"part_vi": "Mở bài", "text": "Tourism is one of the fastest-growing industries in many countries. While it can cause some problems, I believe its benefits for local communities are greater."},
+   {"part_vi": "Thân bài 1 (lợi ích)", "text": "Main idea: tourism creates jobs and income. Explain: hotels, restaurants, guides, handicraft sellers. Example: family-run homestays in mountain villages."},
+   {"part_vi": "Thân bài 2 (vấn đề + cách giảm)", "text": "Main idea: overcrowding, pollution, rising prices. Explain: popular places become crowded and expensive. But: limits on visitor numbers and rules on waste can reduce these problems."},
+   {"part_vi": "Kết bài", "text": "Overall, although tourism has some drawbacks, careful management allows local communities to enjoy more benefits than problems."}
+  ],
+  "checklist_vi": ["Mở bài nêu rõ quan điểm (I believe / I agree that…)", "Mỗi thân bài có 1 ý chính + giải thích + ví dụ", "Có từ nối giữa các ý (However, For example, As a result…)", "Kết bài nhắc lại quan điểm, không thêm ý mới", "Đúng ít nhất 250 từ khi viết bài đầy đủ", "Không viết gạch đầu dòng trong bài thật"]
+ }
+}

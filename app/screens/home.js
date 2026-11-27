@@ -10,6 +10,7 @@ import { learnedItems, flatUnits } from '../core/content.js';
 import { unitStatuses } from '../core/unlock.js';
 import { currentStreak, currentCourseStreak, daysSince } from '../core/streak.js';
 import { gamesFor, GAMES } from '../games/index.js';
+import { bridgeUnlocked, travelUnlocked, ieltsUnlocked } from '../core/extras.js';
 
 function greeting() {
   const hr = new Date().getHours();
@@ -99,6 +100,19 @@ export async function homeScreen(view) {
     const other = Object.keys(LANGS).find((c) => !studiedToday.includes(c));
     add(view, h('div', { class: 'card soft' }, h('div', { class: 'row' }, icon('coffee'),
       h('div', {}, h('b', {}, `Xong một khối rồi! Nghỉ ${s.settings.breakMinutes} phút`), h('div', { class: 'small muted' }, `rồi sang ${LANGS[other].name.toLowerCase()} nhé. Uống nước, vươn vai.`)))));
+  }
+
+  // Mô-đun mở rộng (giai đoạn 4)
+  const enUnits = flatUnits((await courseData('en')).course);
+  const extras = [
+    ['bridge', 'sparkle', 'Cầu nối Anh–Đức', 'Từ đồng gốc, từ dễ nhầm, so sánh câu', bridgeUnlocked(s, enUnits), 'Mở khi qua A1 tiếng Anh + 1 unit tiếng Đức'],
+    ['travel', 'coffee', 'Tiếng Anh du lịch', '8 tình huống cho hướng dẫn viên', travelUnlocked(s, enUnits), s.settings.travel === false ? 'Đang tắt trong Cài đặt' : 'Mở khi qua A1 tiếng Anh'],
+    ['ielts', 'target', 'Làm quen đề IELTS', 'Cấu trúc đề, Speaking, Reading, Writing', ieltsUnlocked(s, enUnits), s.settings.ielts === false ? 'Đang tắt trong Cài đặt' : 'Mở khi qua A2 tiếng Anh'],
+  ];
+  add(view, h('h2', { style: { marginTop: '8px' } }, 'Mở rộng'));
+  for (const [id, ic, t, d, open, why] of extras) {
+    add(view, h('a', { class: `card soft row ${open ? '' : 'locked'}`, href: `#/${id}`, style: { textDecoration: 'none', color: 'inherit', gap: '12px' } },
+      icon(open ? ic : 'lock'), h('div', {}, h('b', {}, t), h('div', { class: 'small muted' }, open ? d : why))));
   }
 
   add(view, h('a', { class: 'btn ghost block', href: '#/review?busy=1' }, icon('zap'), 'Hôm nay bận: 5 phút mỗi khóa, vẫn giữ chuỗi'));

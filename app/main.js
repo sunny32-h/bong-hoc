@@ -17,6 +17,9 @@ import { settingsScreen } from './screens/settings.js';
 import { mistakesScreen } from './screens/mistakes.js';
 import { placementScreen } from './screens/placement.js';
 import { leveltestScreen } from './screens/leveltest.js';
+import { bridgeScreen } from './screens/bridge.js';
+import { travelScreen } from './screens/travel.js';
+import { ieltsScreen } from './screens/ielts.js';
 
 const TABS = [
   { id: 'home', label: 'Hôm nay', icon: 'home' },
@@ -30,6 +33,7 @@ const ROUTES = {
   home: homeScreen, path: pathScreen, unit: unitScreen, game: gameScreen, test: testScreen,
   review: reviewScreen, progress: progressScreen, calendar: calendarScreen, settings: settingsScreen, mistakes: mistakesScreen,
   placement: placementScreen, leveltest: leveltestScreen,
+  bridge: bridgeScreen, travel: travelScreen, ielts: ieltsScreen,
 };
 
 let main, tabbar, switcher, cleanup = [];
@@ -80,6 +84,7 @@ async function route() {
   if (['unit', 'game', 'test'].includes(r.name) && r.args[0] && LANGS[r.args[0].split('-')[0]]) {
     store.state.activeCourse = r.args[0].split('-')[0];
   }
+  if (['travel', 'ielts'].includes(r.name)) store.state.activeCourse = 'en';
   renderTabs(tabId);
   renderSwitcher();
   const view = h('div', { class: 'screen-enter' });

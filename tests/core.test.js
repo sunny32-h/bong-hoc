@@ -289,6 +289,8 @@ import { levelScore } from '../app/screens/leveltest.js';
 import { gamesFor } from '../app/games/index.js';
 import { LANGS } from '../app/lang/index.js';
 import { shuffleChoices } from '../app/ui/dom.js';
+import { levelCleared, bridgeUnlocked, travelUnlocked, ieltsUnlocked } from '../app/core/extras.js';
+import { badges } from '../app/core/badges.js';
 import { unitRank, reached, casesFor, kasusPool, ARTICLES, fillSentence, TENSES } from '../app/games/drills.js';
 
 group('Kiểm tra đầu vào và thi cuối cấp', () => {
@@ -319,6 +321,37 @@ group('Kiểm tra đầu vào và thi cuối cấp', () => {
     assert(!gamesFor(LANGS.de, unit).includes('derdiedas'));
     assert(!gamesFor(LANGS.en, unit).includes('aanthe'));
     assert(!gamesFor(LANGS.de, unit).includes('match'), 'ít hơn 6 từ thì ẩn Ghép cặp');
+  });
+  test('huy hiệu tính từ tiến độ thật', () => {
+    const st = defaultState();
+    const got = () => badges(st).filter((b) => b.got).map((b) => b.id);
+    eq(got(), []);
+    st.courses.de.units['de-a1-u00'] = { passed: true };
+    eq(got(), ['first-unit']);
+    st.courses.en.units['en-a1-u00'] = { passed: true };
+    st.streak.best = 7;
+    st.courses.de.levels = { A1: { passed: true } };
+    eq(got(), ['first-unit', 'both', 'streak-7', 'de-a1']);
+  });
+  test('mở mô-đun mở rộng theo cấp đã qua', () => {
+    const units = [{ id: 'en-a1-u00', level: 'A1', available: true }, { id: 'en-a1-u01', level: 'A1', available: true },
+      { id: 'en-a2-u00', level: 'A2', available: true }, { id: 'en-b1-u00', level: 'B1', available: false }];
+    const st = defaultState();
+    assert(!levelCleared(units, st.courses.en, 'A1'));
+    st.courses.en.units['en-a1-u00'] = { passed: true };
+    assert(!levelCleared(units, st.courses.en, 'A1'), 'còn 1 unit chưa qua');
+    st.courses.en.placement = { mastered: ['en-a1-u01'] };
+    assert(levelCleared(units, st.courses.en, 'A1'), 'kiểm tra đầu vào đã nắm thì tính là qua');
+    assert(!levelCleared(units, st.courses.en, 'B1'), 'cấp chưa có nội dung không tính là qua');
+    assert(!bridgeUnlocked(st, units), 'chưa qua unit tiếng Đức nào');
+    st.courses.de.units['de-a1-u00'] = { passed: true };
+    assert(bridgeUnlocked(st, units));
+    assert(travelUnlocked(st, units));
+    st.settings.travel = false;
+    assert(!travelUnlocked(st, units), 'tắt trong Cài đặt');
+    assert(!ieltsUnlocked(st, units));
+    st.courses.en.units['en-a2-u00'] = { passed: true };
+    assert(ieltsUnlocked(st, units));
   });
   test('thứ tự unit dùng để mở bài luyện', () => {
     assert(unitRank('de-a2-u03') > unitRank('de-a1-u14'));

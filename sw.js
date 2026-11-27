@@ -15,10 +15,12 @@ const SHELL_FILES = [
   'app/core/content.js', 'app/core/tts.js', 'app/core/recorder.js',
   'app/lang/index.js', 'app/lang/de.js', 'app/lang/en.js',
   'app/ui/dom.js', 'app/ui/icons.js', 'app/ui/mascot.js', 'app/ui/fx.js', 'app/ui/widgets.js',
-  'app/games/index.js', 'app/games/basic.js', 'app/games/story.js', 'app/games/rush.js',
+  'app/games/index.js', 'app/games/basic.js', 'app/games/story.js', 'app/games/rush.js', 'app/games/drills.js',
+  'app/core/extras.js', 'app/core/badges.js', 'app/screens/bridge.js', 'app/screens/travel.js', 'app/screens/ielts.js',
   'app/screens/home.js', 'app/screens/path.js', 'app/screens/unit.js', 'app/screens/game.js', 'app/screens/test.js',
   'app/screens/review.js', 'app/screens/placement.js', 'app/screens/leveltest.js', 'app/screens/progress.js', 'app/screens/calendar.js', 'app/screens/settings.js', 'app/screens/mistakes.js',
   'courses/de/course.json', 'courses/en/course.json',
+  'bridge/bridge.json', 'courses/en/travel.json', 'courses/en/ielts.json',
 ];
 
 // Đọc course.json để lưu sẵn mọi unit đã có nội dung
