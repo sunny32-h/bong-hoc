@@ -1,0 +1,864 @@
+{
+ "id": "de-b1-u02",
+ "course": "de",
+ "level": "B1",
+ "order": 2,
+ "title": "Ratschläge",
+ "title_vi": "Lời khuyên",
+ "can_do_vi": [
+  "Tôi có thể khuyên ai đó một cách lịch sự.",
+  "Tôi có thể nói về vấn đề và đề xuất cách giải quyết.",
+  "Tôi dùng sollte, könnte và \"An deiner Stelle würde ich …\"."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u02-v01",
+   "lemma": "Ratschlag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Ratschläge",
+   "meaning_vi": "lời khuyên",
+   "examples": [
+    {
+     "de": "Danke für deinen Ratschlag!",
+     "vi": "Cảm ơn lời khuyên của bạn!"
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v02",
+   "lemma": "Tipp",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Tipps",
+   "meaning_vi": "mẹo, gợi ý",
+   "examples": [
+    {
+     "de": "Hast du einen Tipp für mich?",
+     "vi": "Bạn có mẹo gì cho mình không?"
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v03",
+   "lemma": "Problem",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Probleme",
+   "meaning_vi": "vấn đề",
+   "examples": [
+    {
+     "de": "Ich habe ein Problem mit meinem Chef.",
+     "vi": "Tôi có vấn đề với sếp."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v04",
+   "lemma": "Lösung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Lösungen",
+   "meaning_vi": "giải pháp, lời giải",
+   "examples": [
+    {
+     "de": "Wir finden bestimmt eine Lösung.",
+     "vi": "Chắc chắn chúng ta sẽ tìm ra giải pháp."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v05",
+   "lemma": "Sorge",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Sorgen",
+   "meaning_vi": "nỗi lo",
+   "examples": [
+    {
+     "de": "Mach dir keine Sorgen!",
+     "vi": "Đừng lo!"
+    }
+   ],
+   "rule": "e",
+   "forms": [
+    "sorgen"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v06",
+   "lemma": "Schlaf",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "no_plural": true,
+   "meaning_vi": "giấc ngủ",
+   "examples": [
+    {
+     "de": "Du brauchst mehr Schlaf.",
+     "vi": "Bạn cần ngủ nhiều hơn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v07",
+   "lemma": "Ernährung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "chế độ ăn uống",
+   "examples": [
+    {
+     "de": "Eine gesunde Ernährung ist wichtig.",
+     "vi": "Chế độ ăn lành mạnh rất quan trọng."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v08",
+   "lemma": "raten",
+   "pos": "verb",
+   "praesens_3sg": "rät",
+   "perfekt": "hat geraten",
+   "meaning_vi": "khuyên (jemandem etwas raten)",
+   "examples": [
+    {
+     "de": "Der Arzt rät mir, weniger Kaffee zu trinken.",
+     "vi": "Bác sĩ khuyên tôi uống ít cà phê hơn."
+    }
+   ],
+   "tip_vi": "raten + Dativ: Ich rate DIR …",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v09",
+   "lemma": "vorschlagen",
+   "pos": "verb",
+   "praesens_3sg": "schlägt vor",
+   "perfekt": "hat vorgeschlagen",
+   "separable": true,
+   "meaning_vi": "đề xuất",
+   "examples": [
+    {
+     "de": "Ich schlage vor, dass wir eine Pause machen.",
+     "vi": "Tôi đề xuất chúng ta nghỉ một lát."
+    }
+   ],
+   "forms": [
+    "schlage"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v10",
+   "lemma": "versuchen",
+   "pos": "verb",
+   "praesens_3sg": "versucht",
+   "perfekt": "hat versucht",
+   "meaning_vi": "thử, cố gắng",
+   "examples": [
+    {
+     "de": "Du solltest versuchen, früher ins Bett zu gehen.",
+     "vi": "Bạn nên cố đi ngủ sớm hơn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v11",
+   "lemma": "vermeiden",
+   "pos": "verb",
+   "praesens_3sg": "vermeidet",
+   "perfekt": "hat vermieden",
+   "meaning_vi": "tránh",
+   "examples": [
+    {
+     "de": "Sie sollten Stress vermeiden.",
+     "vi": "Anh/chị nên tránh căng thẳng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v12",
+   "lemma": "aufhören",
+   "pos": "verb",
+   "praesens_3sg": "hört auf",
+   "perfekt": "hat aufgehört",
+   "separable": true,
+   "meaning_vi": "dừng, bỏ (aufhören mit)",
+   "examples": [
+    {
+     "de": "An deiner Stelle würde ich mit dem Rauchen aufhören.",
+     "vi": "Nếu là bạn, mình sẽ bỏ thuốc lá."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v13",
+   "lemma": "entspannen",
+   "pos": "verb",
+   "praesens_3sg": "entspannt",
+   "perfekt": "hat entspannt",
+   "reflexive": true,
+   "meaning_vi": "thư giãn (sich entspannen)",
+   "examples": [
+    {
+     "de": "Am Wochenende solltest du dich entspannen.",
+     "vi": "Cuối tuần bạn nên thư giãn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v14",
+   "lemma": "kümmern",
+   "pos": "verb",
+   "praesens_3sg": "kümmert",
+   "perfekt": "hat gekümmert",
+   "reflexive": true,
+   "meaning_vi": "chăm lo (sich kümmern um)",
+   "examples": [
+    {
+     "de": "Ich kümmere mich um die Tickets.",
+     "vi": "Tôi sẽ lo phần vé."
+    }
+   ],
+   "forms": [
+    "kümmere"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v15",
+   "lemma": "wichtig",
+   "pos": "adj",
+   "meaning_vi": "quan trọng",
+   "examples": [
+    {
+     "de": "Es ist wichtig, genug Wasser zu trinken.",
+     "vi": "Uống đủ nước là quan trọng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u02-v16",
+   "lemma": "regelmäßig",
+   "pos": "adj",
+   "meaning_vi": "đều đặn",
+   "examples": [
+    {
+     "de": "Du solltest regelmäßig Sport machen.",
+     "vi": "Bạn nên tập thể thao đều đặn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "Ich kann jemandem höflich einen Rat geben.",
+  "Ich kann über Probleme sprechen und Lösungen vorschlagen.",
+  "Ich benutze sollte, könnte und An deiner Stelle würde ich …"
+ ],
+ "grammar": {
+  "id": "de-g-konjunktiv-ii-ratschlag",
+  "title": "Ratschläge mit dem Konjunktiv II",
+  "title_vi": "Khuyên nhủ bằng Konjunktiv II",
+  "explain": [
+   "Einen höflichen Rat gibt man mit sollte + Infinitiv: Du solltest mehr schlafen. Sie sollten einen Arzt fragen.",
+   "Einen Vorschlag macht man mit könnte: Du könntest einen Deutschkurs machen.",
+   "Sehr persönlich: An deiner Stelle würde ich … / Ich an deiner Stelle würde …",
+   "Weniger direkt: Es wäre gut, wenn du … / Wie wäre es mit …?",
+   "sollte ist höflicher als soll oder muss: Du musst schlafen! (sehr direkt) → Du solltest schlafen. (Rat)"
+  ],
+  "explain_vi": [
+   "Khuyên lịch sự: sollte + nguyên mẫu: Du solltest mehr schlafen (bạn nên ngủ nhiều hơn).",
+   "Gợi ý: könnte: Du könntest einen Deutschkurs machen (bạn có thể đi học một khóa tiếng Đức).",
+   "Rất cá nhân: An deiner Stelle würde ich … (nếu ở vị trí của bạn, mình sẽ …).",
+   "Nhẹ nhàng hơn: Es wäre gut, wenn du … (sẽ tốt nếu bạn …) / Wie wäre es mit …? (… thì sao?).",
+   "sollte lịch sự hơn soll hoặc muss: Du musst schlafen! (ra lệnh) → Du solltest schlafen (khuyên)."
+  ],
+  "table": {
+   "head": [
+    "Person",
+    "sollen (K II)",
+    "können (K II)",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "ich",
+     "sollte",
+     "könnte",
+     "Ich sollte mehr lernen."
+    ],
+    [
+     "du",
+     "solltest",
+     "könntest",
+     "Du solltest dich ausruhen."
+    ],
+    [
+     "er/sie",
+     "sollte",
+     "könnte",
+     "Er könnte den Bus nehmen."
+    ],
+    [
+     "Sie",
+     "sollten",
+     "könnten",
+     "Sie sollten Wasser trinken."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt khuyên bằng \"nên\", \"thử … xem\", \"nếu là mình thì …\". Tiếng Đức tương ứng: sollte (nên), könnte (có thể thử), An deiner Stelle würde ich (nếu là bạn mình sẽ). Lưu ý: \"Du musst …\" nghe như ra lệnh; với khách du lịch luôn dùng Sie sollten / Sie könnten.",
+  "correct": [
+   "Du solltest mehr schlafen.",
+   "Sie könnten den Nachtzug nehmen.",
+   "An deiner Stelle würde ich einen Arzt fragen.",
+   "Wie wäre es mit einem Spaziergang?"
+  ],
+  "wrong": [
+   {
+    "text": "Du solltest mehr schläfst.",
+    "fix": "Du solltest mehr schlafen.",
+    "why_vi": "sollte + nguyên mẫu."
+   },
+   {
+    "text": "Sie solltest einen Arzt fragen.",
+    "fix": "Sie sollten einen Arzt fragen.",
+    "why_vi": "Sie → sollten."
+   },
+   {
+    "text": "An deiner Stelle ich würde zum Arzt gehen.",
+    "fix": "An deiner Stelle würde ich zum Arzt gehen.",
+    "why_vi": "An deiner Stelle chiếm vị trí 1 → động từ đứng thứ 2."
+   },
+   {
+    "text": "Ich rate dich, Wasser zu trinken.",
+    "fix": "Ich rate dir, Wasser zu trinken.",
+    "why_vi": "raten + Dativ: dir."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Bạn bè khuyên nhau",
+  "lines": [
+   {
+    "speaker": "Hoa",
+    "text": "Ich schlafe seit Wochen schlecht und bin immer müde.",
+    "vi": "Mấy tuần nay mình ngủ không ngon và lúc nào cũng mệt."
+   },
+   {
+    "speaker": "Paul",
+    "text": "Trinkst du abends Kaffee? Dann solltest du damit aufhören.",
+    "vi": "Buổi tối cậu có uống cà phê không? Thế thì nên bỏ đi."
+   },
+   {
+    "speaker": "Hoa",
+    "text": "Ja, manchmal. Und ich schaue lange aufs Handy.",
+    "vi": "Có, thỉnh thoảng. Và mình nhìn điện thoại lâu."
+   },
+   {
+    "speaker": "Paul",
+    "text": "An deiner Stelle würde ich das Handy eine Stunde vor dem Schlafen ausmachen.",
+    "vi": "Nếu là cậu, mình sẽ tắt điện thoại một tiếng trước khi ngủ."
+   },
+   {
+    "speaker": "Paul",
+    "text": "Und du könntest abends spazieren gehen. Das hilft mir immer.",
+    "vi": "Và buổi tối cậu có thể đi dạo. Cách đó lúc nào cũng giúp mình."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was ist Hoas Problem?",
+    "options": [
+     "Sie schläft schlecht.",
+     "Sie hat Kopfschmerzen.",
+     "Sie hat keine Arbeit."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was sollte Hoa abends nicht mehr trinken?",
+    "options": [
+     "Kaffee",
+     "Tee",
+     "Wasser"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was würde Paul an ihrer Stelle machen?",
+    "options": [
+     "das Handy eine Stunde vor dem Schlafen ausmachen",
+     "mehr Kaffee trinken",
+     "später ins Bett gehen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Mục tư vấn: hướng dẫn viên căng thẳng",
+  "text": "Liebe Frau Dr. Berger, ich bin Reiseleiterin und arbeite in der Hochsaison oft vierzehn Stunden am Tag. Ich habe keine Zeit für Sport und esse unregelmäßig. Was soll ich tun? — Linh\n\nLiebe Linh, Ihr Beruf ist schön, aber anstrengend. Sie sollten zuerst mit Ihrem Chef sprechen: Vielleicht könnten Sie mindestens einen freien Tag pro Woche bekommen. Außerdem wäre es gut, wenn Sie immer einen gesunden Snack dabei hätten. Und an Ihrer Stelle würde ich jeden Morgen zehn Minuten Gymnastik machen. Kleine Schritte helfen!",
+  "vi": "Bác sĩ Berger thân mến, tôi là hướng dẫn viên, mùa cao điểm thường làm mười bốn tiếng mỗi ngày. Tôi không có thời gian tập thể thao và ăn uống thất thường. Tôi nên làm gì? — Linh\n\nLinh thân mến, nghề của bạn đẹp nhưng vất vả. Trước tiên bạn nên nói chuyện với sếp: có thể bạn được nghỉ ít nhất một ngày mỗi tuần. Ngoài ra sẽ tốt nếu bạn luôn mang theo đồ ăn nhẹ lành mạnh. Và nếu là bạn, tôi sẽ tập thể dục mười phút mỗi sáng. Những bước nhỏ sẽ có ích!",
+  "questions": [
+   {
+    "q_vi": "Was ist Linhs Problem?",
+    "options": [
+     "Sie arbeitet zu viel und lebt ungesund.",
+     "Sie hat keine Arbeit.",
+     "Sie spricht kein Deutsch."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Mit wem sollte Linh zuerst sprechen?",
+    "options": [
+     "mit ihrem Chef",
+     "mit einem Arzt",
+     "mit ihrer Mutter"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was würde Dr. Berger jeden Morgen machen?",
+    "options": [
+     "zehn Minuten Gymnastik",
+     "eine Stunde joggen",
+     "lange schlafen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Du solltest mehr schlafen.",
+    "vi": "Bạn nên ngủ nhiều hơn."
+   },
+   {
+    "text": "Sie könnten den Nachtzug nehmen.",
+    "vi": "Ông/bà có thể đi tàu đêm."
+   },
+   {
+    "text": "An deiner Stelle würde ich einen Arzt fragen.",
+    "vi": "Nếu là bạn, mình sẽ hỏi bác sĩ."
+   },
+   {
+    "text": "Mach dir keine Sorgen!",
+    "vi": "Đừng lo!"
+   },
+   {
+    "text": "Ich kümmere mich um die Tickets.",
+    "vi": "Tôi sẽ lo phần vé."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Du solltest mehr Wasser trinken.",
+    "vi": "Bạn nên uống nhiều nước hơn."
+   },
+   {
+    "answer": "Sie könnten einen Arzt fragen.",
+    "vi": "Ông/bà có thể hỏi bác sĩ."
+   },
+   {
+    "answer": "An deiner Stelle würde ich warten.",
+    "vi": "Nếu là bạn, mình sẽ đợi."
+   },
+   {
+    "answer": "Wir finden bestimmt eine Lösung.",
+    "vi": "Chắc chắn chúng ta sẽ tìm ra giải pháp."
+   },
+   {
+    "answer": "Ich kümmere mich um das Gepäck.",
+    "vi": "Tôi sẽ lo hành lý."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Du ___ mehr Sport machen.",
+    "vi": "Bạn nên tập thể thao nhiều hơn.",
+    "options": [
+     "solltest",
+     "sollst",
+     "solltet"
+    ],
+    "answer": "solltest",
+    "hint_vi": "du → solltest"
+   },
+   {
+    "text": "Sie ___ den Bus nehmen. (gợi ý)",
+    "vi": "Ông/bà có thể đi xe buýt.",
+    "options": [
+     "könnten",
+     "können",
+     "konnten"
+    ],
+    "answer": "könnten",
+    "hint_vi": "gợi ý lịch sự → könnten"
+   },
+   {
+    "text": "An deiner Stelle ___ ich früher losfahren.",
+    "vi": "Nếu là bạn, mình sẽ đi sớm hơn.",
+    "options": [
+     "würde",
+     "werde",
+     "wurde"
+    ],
+    "answer": "würde",
+    "hint_vi": "An deiner Stelle würde ich …"
+   },
+   {
+    "text": "Der Arzt rät ___, weniger zu arbeiten.",
+    "vi": "Bác sĩ khuyên tôi làm việc ít hơn.",
+    "options": [
+     "mir",
+     "mich"
+    ],
+    "answer": "mir",
+    "hint_vi": "raten + Dativ"
+   },
+   {
+    "text": "Am Wochenende solltest du ___ entspannen.",
+    "vi": "Cuối tuần bạn nên thư giãn.",
+    "options": [
+     "dich",
+     "dir",
+     "sich"
+    ],
+    "answer": "dich",
+    "hint_vi": "du → dich"
+   },
+   {
+    "text": "Ich ___ vor, dass wir eine Pause machen.",
+    "vi": "Tôi đề xuất chúng ta nghỉ một lát.",
+    "options": [
+     "schlage",
+     "vorschlage",
+     "schlägt"
+    ],
+    "answer": "schlage",
+    "hint_vi": "vorschlagen tách: schlage … vor"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Du solltest mehr schlafen.",
+    "vi": "Bạn nên ngủ nhiều hơn."
+   },
+   {
+    "text": "Mach dir keine Sorgen!",
+    "vi": "Đừng lo!"
+   },
+   {
+    "text": "Hast du einen Tipp?",
+    "vi": "Bạn có mẹo gì không?"
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khuyên khách bị mệt vì nóng",
+   "scene_vi": "Bà Schulz thấy mệt sau một ngày tham quan dưới nắng (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Frau Schulz",
+     "text": "Ich bin so erschöpft. Die Hitze ist zu viel für mich.",
+     "vi": "Tôi kiệt sức rồi. Nóng quá sức tôi."
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie sollten viel Wasser trinken und sich im Schatten ausruhen.",
+       "ok": true,
+       "why_vi": "sollten + nguyên mẫu, lịch sự."
+      },
+      {
+       "text": "Sie müssen sofort Wasser trinken!",
+       "ok": false,
+       "why_vi": "Nghe như ra lệnh; khuyên khách dùng sollten."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Schulz",
+     "text": "Und morgen? Die Tour beginnt um sieben.",
+     "vi": "Thế ngày mai? Tour bắt đầu lúc bảy giờ."
+    },
+    {
+     "choose": [
+      {
+       "text": "An Ihrer Stelle würde ich heute früh schlafen gehen.",
+       "ok": true,
+       "why_vi": "Với khách: An Ihrer Stelle; đảo: würde ich."
+      },
+      {
+       "text": "An Ihrer Stelle ich würde früh schlafen.",
+       "ok": false,
+       "why_vi": "Động từ đứng thứ 2: würde ich."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Schulz",
+     "text": "Gute Idee. Und was ist mit dem Mittagessen?",
+     "vi": "Ý hay. Thế còn bữa trưa?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Wir könnten in einem Restaurant mit Klimaanlage essen. Ich kümmere mich darum.",
+       "ok": true,
+       "why_vi": "könnten: gợi ý; kümmere mich darum: tôi sẽ lo."
+      },
+      {
+       "text": "Wir könnten essen in einem Restaurant.",
+       "ok": false,
+       "why_vi": "Nguyên mẫu ra cuối câu: … in einem Restaurant essen."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Du",
+     "solltest",
+     "mehr",
+     "schläfst."
+    ],
+    "wrong": 3,
+    "fix": "schlafen.",
+    "why_vi": "sollte + nguyên mẫu."
+   },
+   {
+    "words": [
+     "Sie",
+     "solltest",
+     "Wasser",
+     "trinken."
+    ],
+    "wrong": 1,
+    "fix": "sollten",
+    "why_vi": "Sie → sollten."
+   },
+   {
+    "words": [
+     "Ich",
+     "rate",
+     "dich,",
+     "zu",
+     "warten."
+    ],
+    "wrong": 2,
+    "fix": "dir,",
+    "why_vi": "raten + Dativ."
+   },
+   {
+    "words": [
+     "Ich",
+     "kümmere",
+     "mir",
+     "um",
+     "die",
+     "Tickets."
+    ],
+    "wrong": 2,
+    "fix": "mich",
+    "why_vi": "sich kümmern: ich → mich."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Du ___ zum Arzt gehen.",
+    "options": [
+     "solltest",
+     "sollst",
+     "sollte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Höflicher Rat an einen Gast:",
+    "options": [
+     "Sie sollten sich ausruhen.",
+     "Sie müssen sich ausruhen!",
+     "Ruh dich aus!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "An deiner Stelle ___",
+    "options": [
+     "würde ich warten.",
+     "ich würde warten.",
+     "warte ich würde."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich rate ___ , mehr zu lernen.",
+    "options": [
+     "dir",
+     "dich",
+     "du"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wie wäre es ___ einem Spaziergang?",
+    "options": [
+     "mit",
+     "für",
+     "von"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"vermeiden\" bedeutet:",
+    "options": [
+     "tránh",
+     "đề xuất",
+     "thử"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Lösung\" bedeutet:",
+    "options": [
+     "giải pháp",
+     "vấn đề",
+     "lời khuyên"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"nỗi lo\"",
+    "answer": [
+     "die Sorge"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Konjunktiv II von \"sollen\" (du)",
+    "answer": [
+     "solltest"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Dann solltest du damit aufhören.",
+    "q_vi": "Paul khuyên gì?",
+    "options": [
+     "nên dừng (uống cà phê)",
+     "nên uống thêm",
+     "nên ngủ muộn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Und du könntest abends spazieren gehen.",
+    "q_vi": "Gợi ý buổi tối là gì?",
+    "options": [
+     "đi dạo",
+     "xem tivi",
+     "uống cà phê"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Vielleicht könnten Sie mindestens einen freien Tag pro Woche bekommen.",
+    "q_vi": "Was könnte Linh bekommen?",
+    "options": [
+     "einen freien Tag pro Woche",
+     "mehr Geld",
+     "einen neuen Job"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

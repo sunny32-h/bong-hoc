@@ -1,0 +1,152 @@
+{
+ "id": "de-b1-u01", "level": "B1", "order": 1,
+ "title": "Wünsche & Träume", "title_vi": "Ước mơ",
+ "can_do": ["Ich kann über Wünsche und Träume sprechen.", "Ich kann mit dem Konjunktiv II sagen, was ich machen würde.", "Ich kann irreale Bedingungen ausdrücken: Wenn ich Zeit hätte, …"],
+ "can_do_vi": ["Tôi có thể nói về mong ước và ước mơ.", "Tôi dùng Konjunktiv II để nói mình sẽ làm gì (nếu có thể).", "Tôi nói được điều kiện không có thật: Nếu tôi có thời gian, …"],
+ "vocab": [
+  {"noun": "Traum", "g": "m", "pl": "Träume", "vi": "giấc mơ, ước mơ", "ex": "Mein Traum ist eine Reise nach Deutschland.", "exvi": "Ước mơ của tôi là một chuyến đi Đức."},
+  {"noun": "Wunsch", "g": "m", "pl": "Wünsche", "vi": "mong muốn, điều ước", "ex": "Hast du einen Wunsch für deinen Geburtstag?", "exvi": "Bạn có mong muốn gì cho sinh nhật không?"},
+  {"noun": "Ziel", "g": "n", "pl": "Ziele", "vi": "mục tiêu; đích đến", "ex": "Mein Ziel ist das Zertifikat B1.", "exvi": "Mục tiêu của tôi là chứng chỉ B1."},
+  {"noun": "Weltreise", "g": "f", "pl": "Weltreisen", "vi": "chuyến du lịch vòng quanh thế giới", "ex": "Wenn ich reich wäre, würde ich eine Weltreise machen.", "exvi": "Nếu tôi giàu, tôi sẽ đi du lịch vòng quanh thế giới.", "rule": "compound"},
+  {"noun": "Geld", "g": "n", "pl": "Gelder", "vi": "tiền", "ex": "Ich hätte gern mehr Geld für Reisen.", "exvi": "Tôi muốn có nhiều tiền hơn để đi du lịch.", "tip": "Số nhiều Gelder chỉ dùng cho \"các khoản tiền/quỹ\"; thường dùng Geld."},
+  {"noun": "Freizeit", "g": "f", "nopl": true, "vi": "thời gian rảnh", "ex": "In meiner Freizeit lese ich gern.", "exvi": "Lúc rảnh tôi thích đọc sách.", "rule": "compound"},
+  {"noun": "Abenteuer", "g": "n", "pl": "Abenteuer", "vi": "cuộc phiêu lưu", "ex": "Die Reise durch die Berge war ein echtes Abenteuer.", "exvi": "Chuyến đi qua núi là một cuộc phiêu lưu thật sự."},
+  {"noun": "Möglichkeit", "g": "f", "pl": "Möglichkeiten", "vi": "khả năng, cơ hội", "ex": "Ich hätte gern die Möglichkeit, im Ausland zu arbeiten.", "exvi": "Tôi muốn có cơ hội làm việc ở nước ngoài.", "rule": "heit"},
+  {"verb": "träumen", "p3": "träumt", "pf": "hat geträumt", "vi": "mơ (träumen von + Dat)", "ex": "Ich träume von einem Haus am Meer.", "exvi": "Tôi mơ về một ngôi nhà bên biển.", "forms": ["träume"]},
+  {"verb": "wünschen", "p3": "wünscht", "pf": "hat gewünscht", "vi": "mong, chúc (sich etwas wünschen: ước)", "ex": "Ich wünsche dir viel Glück!", "exvi": "Chúc bạn nhiều may mắn!", "forms": ["wünsche"]},
+  {"verb": "gewinnen", "p3": "gewinnt", "pf": "hat gewonnen", "vi": "thắng, trúng", "ex": "Wenn ich im Lotto gewinnen würde, würde ich meiner Familie helfen.", "exvi": "Nếu trúng xổ số, tôi sẽ giúp gia đình."},
+  {"verb": "erreichen", "p3": "erreicht", "pf": "hat erreicht", "vi": "đạt được; liên lạc được", "ex": "Sie hat ihr Ziel erreicht.", "exvi": "Cô ấy đã đạt được mục tiêu."},
+  {"verb": "verwirklichen", "p3": "verwirklicht", "pf": "hat verwirklicht", "vi": "biến thành hiện thực (sich einen Traum verwirklichen)", "ex": "Er hat sich seinen Traum verwirklicht.", "exvi": "Anh ấy đã biến ước mơ thành hiện thực."},
+  {"word": "reich", "pos": "adj", "vi": "giàu", "ex": "Wenn ich reich wäre, würde ich weniger arbeiten.", "exvi": "Nếu tôi giàu, tôi sẽ làm việc ít hơn."},
+  {"word": "ruhig", "pos": "adj", "vi": "yên tĩnh, bình tĩnh", "ex": "Ich möchte in einer ruhigen Stadt leben.", "exvi": "Tôi muốn sống ở một thành phố yên tĩnh.", "forms": ["ruhigen"]},
+  {"word": "frei", "pos": "adj", "vi": "tự do; rảnh; còn trống", "ex": "Wenn ich frei hätte, würde ich ans Meer fahren.", "exvi": "Nếu được nghỉ, tôi sẽ đi biển."}
+ ],
+ "grammar": {
+  "id": "de-g-konjunktiv-ii",
+  "title": "Konjunktiv II: würde, wäre, hätte, könnte",
+  "title_vi": "Konjunktiv II: nói điều mong ước, giả định",
+  "explain": [
+   "Mit dem Konjunktiv II spricht man über Wünsche, Träume und Situationen, die nicht real sind.",
+   "Die meisten Verben: würde + Infinitiv am Satzende: Ich würde gern reisen.",
+   "Bei sein, haben und den Modalverben benutzt man die eigene Form: wäre, hätte, könnte, müsste, dürfte (ich wäre, du wärst, er wäre …).",
+   "Irreale Bedingung: Wenn ich Zeit hätte, würde ich mehr lesen. Das Verb steht im wenn-Satz am Ende; der Hauptsatz beginnt mit dem Verb.",
+   "Irrealer Wunsch: Wenn ich doch mehr Geld hätte! / Ich wünschte, ich könnte fliegen."
+  ],
+  "explain_vi": [
+   "Konjunktiv II dùng để nói mong ước, ước mơ, và những tình huống không có thật.",
+   "Phần lớn động từ: würde + nguyên mẫu ở cuối câu: Ich würde gern reisen (tôi muốn đi du lịch / tôi sẽ đi du lịch nếu…).",
+   "sein, haben và động từ khuyết thiếu có dạng riêng: wäre, hätte, könnte, müsste, dürfte.",
+   "Điều kiện không có thật: Wenn ich Zeit hätte, würde ich mehr lesen (nếu tôi có thời gian thì tôi sẽ đọc nhiều hơn — nhưng thực tế không có). Động từ trong câu wenn ở cuối; câu chính bắt đầu bằng động từ.",
+   "Ước điều không có: Wenn ich doch mehr Geld hätte! (giá mà tôi có nhiều tiền hơn!)"
+  ],
+  "table": {
+   "head": ["Person", "sein", "haben", "können", "machen"],
+   "rows": [
+    ["ich", "wäre", "hätte", "könnte", "würde machen"], ["du", "wärst", "hättest", "könntest", "würdest machen"],
+    ["er/sie/es", "wäre", "hätte", "könnte", "würde machen"], ["wir/sie/Sie", "wären", "hätten", "könnten", "würden machen"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"nếu … thì\", \"giá mà\", \"sẽ\" và động từ không đổi. Tiếng Đức phải đổi dạng động từ (hätte, wäre, würde …) để cho biết điều đó KHÔNG có thật. Nếu dùng hiện tại thường (Wenn ich Zeit habe…) thì nghĩa là có thể xảy ra thật. Lỗi hay gặp: \"Wenn ich reich würde sein\" (đúng: wäre) và quên đảo động từ ở câu chính.",
+  "correct": ["Wenn ich Zeit hätte, würde ich eine Weltreise machen.", "Ich wäre gern Reiseleiterin in Europa.", "Könntest du mir helfen?", "Wenn ich doch mehr Geld hätte!"],
+  "wrong": [
+   {"text": "Wenn ich reich würde sein, …", "fix": "Wenn ich reich wäre, …", "why_vi": "sein → wäre."},
+   {"text": "Wenn ich Zeit hätte, ich würde reisen.", "fix": "Wenn ich Zeit hätte, würde ich reisen.", "why_vi": "Sau câu wenn, câu chính bắt đầu bằng động từ."},
+   {"text": "Ich würde haben ein Auto.", "fix": "Ich hätte ein Auto.", "why_vi": "haben → hätte (thường không dùng würde haben)."},
+   {"text": "Wenn ich Geld hätte, würde ich reise.", "fix": "Wenn ich Geld hätte, würde ich reisen.", "why_vi": "würde + nguyên mẫu: reisen."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Nếu trúng xổ số…",
+  "lines": [
+   {"speaker": "Jonas", "text": "Was würdest du machen, wenn du eine Million Euro gewinnen würdest?", "vi": "Nếu trúng một triệu euro, cậu sẽ làm gì?"},
+   {"speaker": "Lan", "text": "Zuerst würde ich meinen Eltern ein Haus kaufen. Sie arbeiten so viel.", "vi": "Trước tiên tớ sẽ mua cho bố mẹ một ngôi nhà. Bố mẹ làm việc nhiều quá."},
+   {"speaker": "Jonas", "text": "Und dann?", "vi": "Rồi sao nữa?"},
+   {"speaker": "Lan", "text": "Dann würde ich eine Weltreise machen. Am liebsten wäre ich ein Jahr unterwegs.", "vi": "Rồi tớ sẽ đi vòng quanh thế giới. Thích nhất là được đi một năm."},
+   {"speaker": "Jonas", "text": "Ich hätte gern ein kleines Café am Meer. Das wäre mein Traum.", "vi": "Tớ thì muốn có một quán cà phê nhỏ bên biển. Đó là ước mơ của tớ."}
+  ],
+  "questions": [
+   {"q_vi": "Was würde Lan zuerst machen?", "options": ["ihren Eltern ein Haus kaufen", "eine Weltreise machen", "ein Café eröffnen"], "answer": 0},
+   {"q_vi": "Wie lange wäre Lan am liebsten unterwegs?", "options": ["ein Jahr", "einen Monat", "zehn Jahre"], "answer": 0},
+   {"q_vi": "Was ist Jonas' Traum?", "options": ["ein kleines Café am Meer", "ein großes Auto", "eine Weltreise"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Diễn đàn: ước mơ nghề nghiệp",
+  "text": "Forum: Was ist dein Traumberuf? — Mai, 21: Ich studiere Tourismus in Hanoi. Mein Traum wäre es, deutsche Gruppen durch ganz Vietnam zu führen. Dafür müsste ich aber noch besser Deutsch sprechen. Wenn ich mehr Zeit hätte, würde ich jeden Tag zwei Stunden lernen. Leider arbeite ich abends in einem Restaurant. Trotzdem glaube ich, dass ich mein Ziel in zwei Jahren erreichen kann.",
+  "vi": "Diễn đàn: Nghề mơ ước của bạn là gì? — Mai, 21 tuổi: Mình học du lịch ở Hà Nội. Ước mơ của mình là dẫn các đoàn khách Đức đi khắp Việt Nam. Nhưng muốn vậy mình còn phải nói tiếng Đức giỏi hơn. Nếu có nhiều thời gian hơn, mình sẽ học hai tiếng mỗi ngày. Tiếc là buổi tối mình làm ở một nhà hàng. Dù vậy mình tin rằng hai năm nữa mình có thể đạt mục tiêu.",
+  "questions": [
+   {"q_vi": "Was ist Mais Traum?", "options": ["deutsche Gruppen durch Vietnam führen", "ein Restaurant eröffnen", "in Deutschland studieren"], "answer": 0},
+   {"q_vi": "Warum lernt sie nicht jeden Tag zwei Stunden?", "options": ["Sie arbeitet abends.", "Sie hat keine Lust.", "Sie wohnt weit weg."], "answer": 0},
+   {"q_vi": "Wann möchte sie ihr Ziel erreichen?", "options": ["in zwei Jahren", "nächste Woche", "nie"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Wenn ich Zeit hätte, würde ich mehr reisen.", "vi": "Nếu có thời gian, tôi sẽ đi du lịch nhiều hơn."},
+  {"text": "Mein Traum wäre ein Haus am Meer.", "vi": "Ước mơ của tôi là một ngôi nhà bên biển."},
+  {"text": "Ich hätte gern mehr Freizeit.", "vi": "Tôi muốn có nhiều thời gian rảnh hơn."},
+  {"text": "Was würdest du an meiner Stelle machen?", "vi": "Nếu là mình thì bạn sẽ làm gì?"},
+  {"text": "Ich wünsche dir viel Erfolg!", "vi": "Chúc bạn thành công!"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Wenn ich Zeit hätte, würde ich reisen.", "vi": "Nếu có thời gian, tôi sẽ đi du lịch."},
+   {"answer": "Ich wäre gern Reiseleiterin.", "vi": "Tôi muốn làm hướng dẫn viên."},
+   {"answer": "Ich hätte gern mehr Geld.", "vi": "Tôi muốn có nhiều tiền hơn."},
+   {"answer": "Könntest du mir helfen?", "vi": "Bạn giúp mình được không?"},
+   {"answer": "Ich träume von einer Weltreise.", "vi": "Tôi mơ về một chuyến đi vòng quanh thế giới."}
+  ],
+  "gap": [
+   {"text": "Wenn ich reich ___, würde ich ein Haus kaufen.", "vi": "Nếu tôi giàu, tôi sẽ mua một ngôi nhà.", "options": ["wäre", "bin", "würde"], "answer": "wäre", "hint_vi": "sein → wäre"},
+   {"text": "Wenn ich mehr Zeit ___, würde ich Sport machen.", "vi": "Nếu có thêm thời gian, tôi sẽ chơi thể thao.", "options": ["hätte", "habe", "hatte"], "answer": "hätte", "hint_vi": "haben → hätte"},
+   {"text": "Ich ___ gern nach Deutschland fliegen.", "vi": "Tôi muốn bay sang Đức.", "options": ["würde", "werde", "wurde"], "answer": "würde", "hint_vi": "würde + nguyên mẫu"},
+   {"text": "___ Sie mir bitte helfen?", "vi": "Ông/bà giúp tôi được không ạ?", "options": ["Könnten", "Können", "Konnten"], "answer": "Könnten", "hint_vi": "lịch sự: Könnten Sie …?"},
+   {"text": "Wenn ich Zeit hätte, ___ ich mehr lesen.", "vi": "Nếu có thời gian, tôi sẽ đọc nhiều hơn.", "options": ["würde", "werde", "bin"], "answer": "würde", "hint_vi": "câu chính: würde … lesen"},
+   {"text": "Ich träume ___ einem Haus am Meer.", "vi": "Tôi mơ về một ngôi nhà bên biển.", "options": ["von", "auf", "über"], "answer": "von", "hint_vi": "träumen von"}
+  ],
+  "dictation": [
+   {"text": "Ich hätte gern mehr Zeit.", "vi": "Tôi muốn có nhiều thời gian hơn."},
+   {"text": "Das wäre schön.", "vi": "Thế thì hay quá."},
+   {"text": "Was würdest du machen?", "vi": "Bạn sẽ làm gì?"}
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi về ước mơ", "scene_vi": "Trên xe, bà Hoffmann trò chuyện với mày (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Hoffmann", "text": "Würden Sie gern einmal in Deutschland arbeiten?", "vi": "Cô có muốn một lần làm việc ở Đức không?"},
+    {"choose": [
+     {"text": "Ja, das wäre mein Traum! Aber dafür müsste ich noch besser Deutsch lernen.", "ok": true, "why_vi": "wäre, müsste: Konjunktiv II đúng."},
+     {"text": "Ja, das würde sein mein Traum.", "ok": false, "why_vi": "sein → wäre, không dùng würde sein."}
+    ]},
+    {"speaker": "Frau Hoffmann", "text": "Und was würden Sie dort machen?", "vi": "Thế cô sẽ làm gì ở đó?"},
+    {"choose": [
+     {"text": "Wenn ich die Möglichkeit hätte, würde ich in einem Reisebüro arbeiten.", "ok": true, "why_vi": "Điều kiện không thật: hätte … würde … arbeiten."},
+     {"text": "Wenn ich die Möglichkeit habe, ich würde arbeiten.", "ok": false, "why_vi": "Dùng hätte; câu chính bắt đầu bằng động từ: würde ich."}
+    ]},
+    {"speaker": "Frau Hoffmann", "text": "Das klingt toll. Ich wünsche Ihnen viel Erfolg!", "vi": "Nghe hay quá. Chúc cô thành công!"},
+    {"choose": [
+     {"text": "Vielen Dank! Das ist sehr nett von Ihnen.", "ok": true, "why_vi": "Đáp lại lời chúc lịch sự."},
+     {"text": "Danke! Ich wünsche dich auch.", "ok": false, "why_vi": "Với khách dùng Ihnen; và cần nói rõ chúc gì."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Wenn", "ich", "reich", "bin,", "würde", "ich", "reisen."], "wrong": 3, "fix": "wäre,", "why_vi": "Không có thật → wäre."},
+   {"words": ["Ich", "würde", "gern", "nach", "Berlin", "fliege."], "wrong": 5, "fix": "fliegen.", "why_vi": "würde + nguyên mẫu."},
+   {"words": ["Könntest", "Sie", "mir", "helfen?"], "wrong": 0, "fix": "Könnten", "why_vi": "Sie → Könnten."},
+   {"words": ["Ich", "träume", "auf", "einer", "Weltreise."], "wrong": 2, "fix": "von", "why_vi": "träumen von."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Wenn ich Zeit ___, würde ich kommen.", "options": ["hätte", "habe", "hatte"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das ___ wunderbar!", "options": ["wäre", "würde", "war sein"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Wenn ich reich wäre, würde ich reisen.", "Wenn ich reich wäre, ich würde reisen.", "Wenn ich reich würde, wäre ich reisen."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Lịch sự nhất:", "options": ["Könnten Sie das Fenster öffnen?", "Öffnen Sie das Fenster!", "Sie öffnen das Fenster."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "du + können (Konjunktiv II):", "options": ["könntest", "konntest", "kannst"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Möglichkeit\" bedeutet:", "options": ["khả năng, cơ hội", "mục tiêu", "ước mơ"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"erreichen\" bedeutet:", "options": ["đạt được", "thắng", "mơ"], "answer": 0},
+  {"type": "type", "skill": "grammar", "q_vi": "Konjunktiv II von \"haben\" (ich)", "answer": ["hätte"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"ước mơ, giấc mơ\"", "answer": ["der Traum"]},
+  {"type": "listen", "skill": "listening", "audio": "Zuerst würde ich meinen Eltern ein Haus kaufen.", "q_vi": "Lan sẽ mua gì cho bố mẹ?", "options": ["một ngôi nhà", "một chiếc xe", "vé máy bay"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Ich hätte gern ein kleines Café am Meer.", "q_vi": "Jonas muốn có gì?", "options": ["quán cà phê bên biển", "khách sạn", "thuyền"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Wenn ich mehr Zeit hätte, würde ich jeden Tag zwei Stunden lernen. Leider arbeite ich abends.", "q_vi": "Lernt Mai jeden Tag zwei Stunden?", "options": ["Nein, sie hat keine Zeit.", "Ja, jeden Tag."], "answer": 0}
+ ]}
+}

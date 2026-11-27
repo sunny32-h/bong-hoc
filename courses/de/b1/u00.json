@@ -1,0 +1,893 @@
+{
+ "id": "de-b1-u00",
+ "course": "de",
+ "level": "B1",
+ "order": 0,
+ "title": "Lebenswege",
+ "title_vi": "Đường đời",
+ "can_do_vi": [
+  "Tôi có thể kể về cuộc đời mình và những sự kiện quan trọng.",
+  "Tôi hiểu và dùng được Präteritum (quá khứ kể chuyện) trong văn viết.",
+  "Tôi dùng Plusquamperfekt để nói việc đã xảy ra trước đó."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u00-v01",
+   "lemma": "Leben",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Leben",
+   "meaning_vi": "cuộc sống, cuộc đời",
+   "examples": [
+    {
+     "de": "Das Leben in Berlin war am Anfang schwer.",
+     "vi": "Cuộc sống ở Berlin lúc đầu khó khăn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v02",
+   "lemma": "Jugend",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "tuổi trẻ, thời thanh niên",
+   "examples": [
+    {
+     "de": "In meiner Jugend spielte ich viel Fußball.",
+     "vi": "Thời trẻ tôi chơi bóng đá nhiều."
+    }
+   ],
+   "forms": [
+    "spielte"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v03",
+   "lemma": "Geburt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Geburten",
+   "meaning_vi": "sự ra đời, sinh",
+   "examples": [
+    {
+     "de": "Nach der Geburt seiner Tochter zog er nach Hanoi.",
+     "vi": "Sau khi con gái ra đời, anh ấy chuyển ra Hà Nội."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v04",
+   "lemma": "Umzug",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Umzüge",
+   "meaning_vi": "việc chuyển nhà",
+   "examples": [
+    {
+     "de": "Der Umzug dauerte drei Tage.",
+     "vi": "Việc chuyển nhà kéo dài ba ngày."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v05",
+   "lemma": "Studium",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Studien",
+   "meaning_vi": "việc học đại học",
+   "examples": [
+    {
+     "de": "Nach dem Studium arbeitete sie in einem Hotel.",
+     "vi": "Học xong đại học, cô ấy làm ở một khách sạn."
+    }
+   ],
+   "rule": "um",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v06",
+   "lemma": "Abschluss",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Abschlüsse",
+   "meaning_vi": "bằng tốt nghiệp; sự kết thúc",
+   "examples": [
+    {
+     "de": "Sie machte ihren Abschluss im Jahr 2020.",
+     "vi": "Cô ấy tốt nghiệp năm 2020."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v07",
+   "lemma": "Erfolg",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Erfolge",
+   "meaning_vi": "thành công",
+   "examples": [
+    {
+     "de": "Das Restaurant hatte großen Erfolg.",
+     "vi": "Nhà hàng rất thành công."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v08",
+   "lemma": "Entscheidung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Entscheidungen",
+   "meaning_vi": "quyết định",
+   "examples": [
+    {
+     "de": "Das war die wichtigste Entscheidung meines Lebens.",
+     "vi": "Đó là quyết định quan trọng nhất đời tôi."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v09",
+   "lemma": "Ausland",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "nước ngoài",
+   "examples": [
+    {
+     "de": "Mein Onkel lebte zehn Jahre im Ausland.",
+     "vi": "Chú tôi sống ở nước ngoài mười năm."
+    }
+   ],
+   "tip_vi": "im Ausland (ở nước ngoài), ins Ausland (ra nước ngoài).",
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v10",
+   "lemma": "aufwachsen",
+   "pos": "verb",
+   "praesens_3sg": "wächst auf",
+   "perfekt": "ist aufgewachsen",
+   "separable": true,
+   "meaning_vi": "lớn lên",
+   "examples": [
+    {
+     "de": "Ich bin in einem kleinen Dorf aufgewachsen.",
+     "vi": "Tôi lớn lên ở một ngôi làng nhỏ."
+    }
+   ],
+   "tip_vi": "Präteritum: wuchs … auf.",
+   "forms": [
+    "aufgewachsen"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v11",
+   "lemma": "umziehen",
+   "pos": "verb",
+   "praesens_3sg": "zieht um",
+   "perfekt": "ist umgezogen",
+   "separable": true,
+   "meaning_vi": "chuyển nhà",
+   "examples": [
+    {
+     "de": "Mit zwanzig zog sie nach Saigon um.",
+     "vi": "Năm hai mươi tuổi cô ấy chuyển vào Sài Gòn."
+    }
+   ],
+   "forms": [
+    "zog"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v12",
+   "lemma": "gründen",
+   "pos": "verb",
+   "praesens_3sg": "gründet",
+   "perfekt": "hat gegründet",
+   "meaning_vi": "thành lập",
+   "examples": [
+    {
+     "de": "Mein Vater gründete 1998 eine kleine Firma.",
+     "vi": "Bố tôi thành lập một công ty nhỏ năm 1998."
+    }
+   ],
+   "forms": [
+    "gründete"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v13",
+   "lemma": "sterben",
+   "pos": "verb",
+   "praesens_3sg": "stirbt",
+   "perfekt": "ist gestorben",
+   "meaning_vi": "chết, qua đời",
+   "examples": [
+    {
+     "de": "Mein Großvater starb im Jahr 2015.",
+     "vi": "Ông tôi mất năm 2015."
+    }
+   ],
+   "forms": [
+    "starb"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v14",
+   "lemma": "heiraten",
+   "pos": "verb",
+   "praesens_3sg": "heiratet",
+   "perfekt": "hat geheiratet",
+   "meaning_vi": "kết hôn",
+   "examples": [
+    {
+     "de": "Meine Eltern heirateten sehr jung.",
+     "vi": "Bố mẹ tôi lấy nhau rất trẻ."
+    }
+   ],
+   "forms": [
+    "heirateten"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v15",
+   "lemma": "entscheiden",
+   "pos": "verb",
+   "praesens_3sg": "entscheidet",
+   "perfekt": "hat entschieden",
+   "reflexive": true,
+   "meaning_vi": "quyết định (sich entscheiden für)",
+   "examples": [
+    {
+     "de": "Ich habe mich für Tourismus entschieden.",
+     "vi": "Tôi đã quyết định chọn ngành du lịch."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  },
+  {
+   "id": "de-b1-u00-v16",
+   "lemma": "erfolgreich",
+   "pos": "adj",
+   "meaning_vi": "thành công",
+   "examples": [
+    {
+     "de": "Sie ist eine erfolgreiche Reiseleiterin.",
+     "vi": "Cô ấy là một trưởng đoàn du lịch thành công."
+    }
+   ],
+   "forms": [
+    "erfolgreiche"
+   ],
+   "cognate_group": null,
+   "refs": [],
+   "status": "needs_check"
+  }
+ ],
+ "can_do": [
+  "Ich kann über mein Leben und wichtige Ereignisse erzählen.",
+  "Ich kann das Präteritum in Texten verstehen und selbst benutzen.",
+  "Ich kann mit dem Plusquamperfekt sagen, was vorher passiert war."
+ ],
+ "grammar": {
+  "id": "de-g-praeteritum-plusquamperfekt",
+  "title": "Präteritum und Plusquamperfekt",
+  "title_vi": "Präteritum (quá khứ kể chuyện) và Plusquamperfekt (quá khứ hoàn thành)",
+  "explain": [
+   "Im Gespräch benutzt man meistens das Perfekt. In geschriebenen Texten (Biografien, Berichte, Märchen) benutzt man oft das Präteritum.",
+   "Regelmäßige Verben: Stamm + -te: spielen → ich spielte, wir spielten. Unregelmäßige Verben ändern den Stamm: gehen → ging, kommen → kam, ziehen → zog, sterben → starb.",
+   "ich und er/sie/es haben die gleiche Form: ich ging, er ging.",
+   "Das Plusquamperfekt zeigt: Etwas ist VOR einem anderen Ereignis in der Vergangenheit passiert. Form: hatte/war + Partizip II: Ich hatte schon gegessen, als er kam."
+  ],
+  "explain_vi": [
+   "Khi nói, người Đức chủ yếu dùng Perfekt. Trong văn viết (tiểu sử, bài báo, truyện) họ hay dùng Präteritum.",
+   "Động từ có quy tắc: gốc + -te: spielen → ich spielte. Động từ bất quy tắc đổi gốc: gehen → ging, kommen → kam, ziehen → zog, sterben → starb (phải học thuộc).",
+   "Ngôi ich và er/sie/es có cùng dạng: ich ging, er ging (không thêm -t).",
+   "Plusquamperfekt: việc xảy ra TRƯỚC một việc khác trong quá khứ. Cấu tạo: hatte/war + Partizip II: Ich hatte schon gegessen, als er kam (tôi đã ăn rồi thì anh ấy mới đến)."
+  ],
+  "table": {
+   "head": [
+    "Infinitiv",
+    "Präteritum (er/sie)",
+    "Perfekt",
+    "Plusquamperfekt"
+   ],
+   "rows": [
+    [
+     "spielen",
+     "spielte",
+     "hat gespielt",
+     "hatte gespielt"
+    ],
+    [
+     "arbeiten",
+     "arbeitete",
+     "hat gearbeitet",
+     "hatte gearbeitet"
+    ],
+    [
+     "gehen",
+     "ging",
+     "ist gegangen",
+     "war gegangen"
+    ],
+    [
+     "kommen",
+     "kam",
+     "ist gekommen",
+     "war gekommen"
+    ],
+    [
+     "ziehen",
+     "zog",
+     "ist/hat gezogen",
+     "war/hatte gezogen"
+    ],
+    [
+     "sterben",
+     "starb",
+     "ist gestorben",
+     "war gestorben"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ thêm \"đã\", \"trước đó\", \"rồi\". Tiếng Đức có ba cách nói quá khứ: Perfekt (khi nói), Präteritum (khi viết, kể chuyện) và Plusquamperfekt (việc xảy ra trước một việc quá khứ khác). Người Việt hay quên đổi gốc động từ bất quy tắc (\"gehte\" thay vì ging) và thêm -t cho ngôi ich (\"ich gingt\").",
+  "correct": [
+   "Er wuchs in Hue auf.",
+   "Sie zog mit zwanzig nach Saigon.",
+   "Als ich ankam, war der Bus schon abgefahren.",
+   "Nachdem er das Studium beendet hatte, gründete er eine Firma."
+  ],
+  "wrong": [
+   {
+    "text": "Er gehte nach Hause.",
+    "fix": "Er ging nach Hause.",
+    "why_vi": "gehen bất quy tắc: ging."
+   },
+   {
+    "text": "Ich wart müde.",
+    "fix": "Ich war müde.",
+    "why_vi": "ich war (không thêm -t)."
+   },
+   {
+    "text": "Als ich ankam, ist der Bus schon abgefahren.",
+    "fix": "Als ich ankam, war der Bus schon abgefahren.",
+    "why_vi": "Việc xảy ra trước → Plusquamperfekt: war … abgefahren."
+   },
+   {
+    "text": "Nachdem er gegessen hat, ging er.",
+    "fix": "Nachdem er gegessen hatte, ging er.",
+    "why_vi": "nachdem + Plusquamperfekt khi câu chính ở quá khứ."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Bà kể về cuộc đời",
+  "lines": [
+   {
+    "speaker": "Enkelin",
+    "text": "Oma, wo bist du aufgewachsen?",
+    "vi": "Bà ơi, bà lớn lên ở đâu ạ?"
+   },
+   {
+    "speaker": "Oma",
+    "text": "In einem Dorf in der Nähe von Nam Dinh. Wir hatten nicht viel Geld, aber wir waren glücklich.",
+    "vi": "Ở một ngôi làng gần Nam Định. Nhà không có nhiều tiền nhưng hạnh phúc."
+   },
+   {
+    "speaker": "Enkelin",
+    "text": "Und wann bist du nach Hanoi gekommen?",
+    "vi": "Thế bà ra Hà Nội khi nào?"
+   },
+   {
+    "speaker": "Oma",
+    "text": "Mit achtzehn. Ich hatte gerade die Schule beendet und fand Arbeit in einer Nähfabrik.",
+    "vi": "Năm mười tám tuổi. Bà vừa học xong và tìm được việc ở một xưởng may."
+   },
+   {
+    "speaker": "Oma",
+    "text": "Dort lernte ich deinen Opa kennen. Zwei Jahre später heirateten wir.",
+    "vi": "Ở đó bà quen ông. Hai năm sau thì cưới."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wo ist die Oma aufgewachsen?",
+    "options": [
+     "in einem Dorf bei Nam Dinh",
+     "in Hanoi",
+     "in Saigon"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hatte sie gerade gemacht, als sie nach Hanoi kam?",
+    "options": [
+     "die Schule beendet",
+     "geheiratet",
+     "eine Firma gegründet"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wo lernte sie den Opa kennen?",
+    "options": [
+     "in einer Nähfabrik",
+     "im Dorf",
+     "in der Schule"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Tiểu sử một doanh nhân",
+  "text": "Tran Van Minh wurde 1975 in Hue geboren. Er wuchs mit vier Geschwistern auf. Nach dem Abitur studierte er in Hanoi Wirtschaft. Weil er schon als Student Touristen durch die Stadt geführt hatte, entschied er sich für den Tourismus. 2001 gründete er eine kleine Reiseagentur. Am Anfang arbeitete er allein, aber die Firma hatte schnell Erfolg. Heute hat sie über fünfzig Mitarbeiter.",
+  "vi": "Trần Văn Minh sinh năm 1975 ở Huế. Ông lớn lên cùng bốn anh chị em. Sau khi tốt nghiệp phổ thông, ông học kinh tế ở Hà Nội. Vì từ khi còn là sinh viên ông đã dẫn khách du lịch đi thăm thành phố, ông quyết định chọn ngành du lịch. Năm 2001 ông thành lập một đại lý du lịch nhỏ. Lúc đầu ông làm một mình, nhưng công ty nhanh chóng thành công. Ngày nay công ty có hơn năm mươi nhân viên.",
+  "questions": [
+   {
+    "q_vi": "Was studierte Minh?",
+    "options": [
+     "Wirtschaft",
+     "Tourismus",
+     "Geschichte"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Warum entschied er sich für den Tourismus?",
+    "options": [
+     "Er hatte schon als Student Touristen geführt.",
+     "Sein Vater war Reiseleiter.",
+     "Er wollte ins Ausland gehen."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann gründete er seine Firma?",
+    "options": [
+     "2001",
+     "1975",
+     "2020"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Ich bin in einem kleinen Dorf aufgewachsen.",
+    "vi": "Tôi lớn lên ở một ngôi làng nhỏ."
+   },
+   {
+    "text": "Nach dem Studium zog ich nach Hanoi um.",
+    "vi": "Học xong đại học tôi chuyển ra Hà Nội."
+   },
+   {
+    "text": "Das war die wichtigste Entscheidung meines Lebens.",
+    "vi": "Đó là quyết định quan trọng nhất đời tôi."
+   },
+   {
+    "text": "Als ich ankam, hatte der Kurs schon begonnen.",
+    "vi": "Khi tôi đến, khóa học đã bắt đầu rồi."
+   },
+   {
+    "text": "Meine Großeltern heirateten sehr jung.",
+    "vi": "Ông bà tôi lấy nhau rất trẻ."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Er wuchs in Hue auf.",
+    "vi": "Anh ấy lớn lên ở Huế."
+   },
+   {
+    "answer": "Sie gründete eine kleine Firma.",
+    "vi": "Cô ấy thành lập một công ty nhỏ."
+   },
+   {
+    "answer": "Der Bus war schon abgefahren.",
+    "vi": "Xe buýt đã chạy mất rồi."
+   },
+   {
+    "answer": "Meine Eltern heirateten sehr jung.",
+    "vi": "Bố mẹ tôi lấy nhau rất trẻ."
+   },
+   {
+    "answer": "Ich hatte das Ticket vergessen.",
+    "vi": "Tôi đã quên vé."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Gestern ___ ich lange im Büro. (bleiben, Präteritum)",
+    "vi": "Hôm qua tôi ở lại văn phòng lâu.",
+    "options": [
+     "blieb",
+     "bleibte",
+     "bliebt"
+    ],
+    "answer": "blieb",
+    "hint_vi": "bleiben → blieb"
+   },
+   {
+    "text": "Mein Großvater ___ im Jahr 2015. (sterben)",
+    "vi": "Ông tôi mất năm 2015.",
+    "options": [
+     "starb",
+     "sterbte",
+     "stirbt"
+    ],
+    "answer": "starb",
+    "hint_vi": "sterben → starb"
+   },
+   {
+    "text": "Wir ___ in Hanoi. (wohnen, Präteritum)",
+    "vi": "Chúng tôi sống ở Hà Nội.",
+    "options": [
+     "wohnten",
+     "wohnen",
+     "wohnte"
+    ],
+    "answer": "wohnten",
+    "hint_vi": "wir + -ten"
+   },
+   {
+    "text": "Als ich ankam, ___ der Film schon begonnen.",
+    "vi": "Khi tôi đến, phim đã bắt đầu.",
+    "options": [
+     "hatte",
+     "hat",
+     "war"
+    ],
+    "answer": "hatte",
+    "hint_vi": "beginnen + haben → hatte begonnen"
+   },
+   {
+    "text": "Nachdem sie nach Berlin gezogen ___, fand sie Arbeit.",
+    "vi": "Sau khi chuyển đến Berlin, cô ấy tìm được việc.",
+    "options": [
+     "war",
+     "hatte",
+     "ist"
+    ],
+    "answer": "war",
+    "hint_vi": "ziehen (chuyển nơi) + sein → war gezogen"
+   },
+   {
+    "text": "Ich ___ mich für Tourismus entschieden.",
+    "vi": "Tôi đã chọn ngành du lịch.",
+    "options": [
+     "habe",
+     "bin",
+     "hatte mich"
+    ],
+    "answer": "habe",
+    "hint_vi": "sich entscheiden → hat entschieden"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Er wuchs in Hue auf.",
+    "vi": "Anh ấy lớn lên ở Huế."
+   },
+   {
+    "text": "Sie zog nach Berlin.",
+    "vi": "Cô ấy chuyển đến Berlin."
+   },
+   {
+    "text": "Der Bus war schon weg.",
+    "vi": "Xe buýt đã đi mất."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Kể về con đường đến với nghề",
+   "scene_vi": "Một vị khách Đức hỏi mày vì sao làm hướng dẫn viên.",
+   "turns": [
+    {
+     "speaker": "Herr Krüger",
+     "text": "Wie sind Sie Reiseleiterin geworden?",
+     "vi": "Cô trở thành hướng dẫn viên thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich bin in Hoi An aufgewachsen und habe schon als Schülerin Touristen geholfen.",
+       "ok": true,
+       "why_vi": "Văn nói: dùng Perfekt tự nhiên."
+      },
+      {
+       "text": "Ich bin in Hoi An aufwachsen.",
+       "ok": false,
+       "why_vi": "Partizip II: aufgewachsen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krüger",
+     "text": "Und dann haben Sie Tourismus studiert?",
+     "vi": "Rồi cô học ngành du lịch?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja. Nachdem ich die Schule beendet hatte, bin ich nach Hanoi gezogen.",
+       "ok": true,
+       "why_vi": "nachdem + Plusquamperfekt (hatte beendet)."
+      },
+      {
+       "text": "Ja. Nachdem ich die Schule beende, bin ich nach Hanoi gezogen.",
+       "ok": false,
+       "why_vi": "Việc trước trong quá khứ → hatte beendet."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krüger",
+     "text": "Das war eine gute Entscheidung!",
+     "vi": "Đó là quyết định đúng!"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ja, ich habe mich richtig entschieden.",
+       "ok": true,
+       "why_vi": "sich entscheiden dùng haben: habe mich entschieden."
+      },
+      {
+       "text": "Ja, ich bin mich so entschieden.",
+       "ok": false,
+       "why_vi": "sich entscheiden dùng haben: habe mich entschieden."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Er",
+     "gehte",
+     "nach",
+     "Hause."
+    ],
+    "wrong": 1,
+    "fix": "ging",
+    "why_vi": "gehen → ging."
+   },
+   {
+    "words": [
+     "Ich",
+     "wart",
+     "sehr",
+     "müde."
+    ],
+    "wrong": 1,
+    "fix": "war",
+    "why_vi": "ich war."
+   },
+   {
+    "words": [
+     "Mein",
+     "Opa",
+     "sterbte",
+     "2015."
+    ],
+    "wrong": 2,
+    "fix": "starb",
+    "why_vi": "sterben → starb."
+   },
+   {
+    "words": [
+     "Als",
+     "ich",
+     "kam,",
+     "hat",
+     "der",
+     "Film",
+     "schon",
+     "begonnen."
+    ],
+    "wrong": 3,
+    "fix": "hatte",
+    "why_vi": "Việc trước → Plusquamperfekt: hatte."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Präteritum von \"kommen\" (er):",
+    "options": [
+     "kam",
+     "kommte",
+     "kamt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Präteritum von \"arbeiten\" (sie, Singular):",
+    "options": [
+     "arbeitete",
+     "arbeitet",
+     "arbeitte"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Als wir ankamen, ___ das Konzert schon angefangen.",
+    "options": [
+     "hatte",
+     "war",
+     "hat"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Nachdem er umgezogen ___, suchte er Arbeit.",
+    "options": [
+     "war",
+     "hatte",
+     "ist"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Wo benutzt man das Präteritum besonders oft?",
+    "options": [
+     "in geschriebenen Texten",
+     "nur im Gespräch",
+     "nur für die Zukunft"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"aufwachsen\" bedeutet:",
+    "options": [
+     "lớn lên",
+     "thức dậy",
+     "chuyển nhà"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"die Entscheidung\" bedeutet:",
+    "options": [
+     "quyết định",
+     "thành công",
+     "tốt nghiệp"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Präteritum von \"gehen\" (ich)",
+    "answer": [
+     "ging"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"việc chuyển nhà\"",
+    "answer": [
+     "der Umzug"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ich hatte gerade die Schule beendet und fand Arbeit in einer Nähfabrik.",
+    "q_vi": "Wo fand sie Arbeit?",
+    "options": [
+     "in einer Nähfabrik",
+     "in einem Hotel",
+     "in einer Schule"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Zwei Jahre später heirateten wir.",
+    "q_vi": "Wann heirateten sie?",
+    "options": [
+     "zwei Jahre später",
+     "sofort",
+     "zehn Jahre später"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "2001 gründete er eine kleine Reiseagentur. Heute hat sie über fünfzig Mitarbeiter.",
+    "q_vi": "Wie viele Mitarbeiter hat die Firma heute?",
+    "options": [
+     "über fünfzig",
+     "fünf",
+     "einen"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

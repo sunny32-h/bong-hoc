@@ -1,0 +1,862 @@
+{
+ "id": "de-b1-u04",
+ "course": "de",
+ "level": "B1",
+ "order": 4,
+ "title": "Arbeitswelt",
+ "title_vi": "Thế giới việc làm",
+ "can_do_vi": [
+  "Tôi có thể mô tả quy trình làm việc ở một công ty.",
+  "Tôi dùng được câu bị động ở hiện tại và với động từ khuyết thiếu.",
+  "Tôi nói được ai phụ trách việc gì."
+ ],
+ "vocab": [
+  {
+   "id": "de-b1-u04-v01",
+   "lemma": "Arbeitsplatz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Arbeitsplätze",
+   "meaning_vi": "chỗ làm việc",
+   "examples": [
+    {
+     "de": "Mein Arbeitsplatz ist direkt am Fenster.",
+     "vi": "Chỗ làm của tôi ngay cạnh cửa sổ."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v02",
+   "lemma": "Abteilung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Abteilungen",
+   "meaning_vi": "phòng, bộ phận",
+   "examples": [
+    {
+     "de": "Sie arbeitet in der Marketingabteilung.",
+     "vi": "Cô ấy làm ở phòng marketing."
+    }
+   ],
+   "rule": "ung",
+   "forms": [
+    "marketingabteilung"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v03",
+   "lemma": "Aufgabe",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Aufgaben",
+   "meaning_vi": "nhiệm vụ",
+   "examples": [
+    {
+     "de": "Meine Aufgabe ist es, die Gäste zu begrüßen.",
+     "vi": "Nhiệm vụ của tôi là chào đón khách."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v04",
+   "lemma": "Besprechung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Besprechungen",
+   "meaning_vi": "cuộc họp",
+   "examples": [
+    {
+     "de": "Die Besprechung beginnt um neun Uhr.",
+     "vi": "Cuộc họp bắt đầu lúc chín giờ."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v05",
+   "lemma": "Vertrag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Verträge",
+   "meaning_vi": "hợp đồng",
+   "examples": [
+    {
+     "de": "Der Vertrag wird morgen unterschrieben.",
+     "vi": "Hợp đồng sẽ được ký ngày mai."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v06",
+   "lemma": "Kunde",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Kunden",
+   "meaning_vi": "khách hàng",
+   "examples": [
+    {
+     "de": "Die Kunden werden freundlich beraten.",
+     "vi": "Khách hàng được tư vấn thân thiện."
+    }
+   ],
+   "tip_vi": "n-Deklination: den Kunden, dem Kunden (học kỹ ở U12).",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v07",
+   "lemma": "Produkt",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Produkte",
+   "meaning_vi": "sản phẩm",
+   "examples": [
+    {
+     "de": "Unsere Produkte werden in Vietnam hergestellt.",
+     "vi": "Sản phẩm của chúng tôi được sản xuất ở Việt Nam."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v08",
+   "lemma": "Lager",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Lager",
+   "meaning_vi": "kho hàng",
+   "examples": [
+    {
+     "de": "Die Pakete werden ins Lager gebracht.",
+     "vi": "Các kiện hàng được đưa vào kho."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v09",
+   "lemma": "Maschine",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Maschinen",
+   "meaning_vi": "máy móc",
+   "examples": [
+    {
+     "de": "Die Maschine muss repariert werden.",
+     "vi": "Cái máy phải được sửa."
+    }
+   ],
+   "rule": "e",
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v10",
+   "lemma": "herstellen",
+   "pos": "verb",
+   "praesens_3sg": "stellt her",
+   "perfekt": "hat hergestellt",
+   "separable": true,
+   "meaning_vi": "sản xuất",
+   "examples": [
+    {
+     "de": "Hier wird Seide hergestellt.",
+     "vi": "Ở đây người ta sản xuất lụa."
+    }
+   ],
+   "forms": [
+    "hergestellt"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v11",
+   "lemma": "liefern",
+   "pos": "verb",
+   "praesens_3sg": "liefert",
+   "perfekt": "hat geliefert",
+   "meaning_vi": "giao hàng",
+   "examples": [
+    {
+     "de": "Die Möbel werden am Montag geliefert.",
+     "vi": "Đồ nội thất sẽ được giao vào thứ hai."
+    }
+   ],
+   "forms": [
+    "geliefert"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v12",
+   "lemma": "prüfen",
+   "pos": "verb",
+   "praesens_3sg": "prüft",
+   "perfekt": "hat geprüft",
+   "meaning_vi": "kiểm tra",
+   "examples": [
+    {
+     "de": "Jedes Produkt wird genau geprüft.",
+     "vi": "Mỗi sản phẩm đều được kiểm tra kỹ."
+    }
+   ],
+   "forms": [
+    "geprüft"
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v13",
+   "lemma": "erledigen",
+   "pos": "verb",
+   "praesens_3sg": "erledigt",
+   "perfekt": "hat erledigt",
+   "meaning_vi": "giải quyết, làm xong",
+   "examples": [
+    {
+     "de": "Die Aufgabe muss heute erledigt werden.",
+     "vi": "Việc này phải làm xong hôm nay."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v14",
+   "lemma": "verpacken",
+   "pos": "verb",
+   "praesens_3sg": "verpackt",
+   "perfekt": "hat verpackt",
+   "meaning_vi": "đóng gói",
+   "examples": [
+    {
+     "de": "Die Bestellungen werden sofort verpackt.",
+     "vi": "Đơn hàng được đóng gói ngay."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v15",
+   "lemma": "reparieren",
+   "pos": "verb",
+   "praesens_3sg": "repariert",
+   "perfekt": "hat repariert",
+   "meaning_vi": "sửa chữa",
+   "examples": [
+    {
+     "de": "Die Klimaanlage wird gerade repariert.",
+     "vi": "Máy lạnh đang được sửa."
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  },
+  {
+   "id": "de-b1-u04-v16",
+   "lemma": "zuständig",
+   "pos": "adj",
+   "meaning_vi": "phụ trách (zuständig für)",
+   "examples": [
+    {
+     "de": "Wer ist für die Buchungen zuständig?",
+     "vi": "Ai phụ trách việc đặt chỗ?"
+    }
+   ],
+   "cognate_group": null,
+   "status": "needs_check",
+   "refs": []
+  }
+ ],
+ "can_do": [
+  "Ich kann Arbeitsabläufe in einer Firma beschreiben.",
+  "Ich kann das Passiv im Präsens und mit Modalverben benutzen.",
+  "Ich kann sagen, wer für welche Aufgabe zuständig ist."
+ ],
+ "grammar": {
+  "id": "de-g-passiv-praesens",
+  "title": "Das Passiv im Präsens",
+  "title_vi": "Câu bị động thì hiện tại",
+  "explain": [
+   "Im Passiv ist die Handlung wichtig, nicht die Person: Hier wird Seide hergestellt.",
+   "Form: werden + Partizip II am Satzende: ich werde gefragt, er wird gefragt, sie werden gefragt.",
+   "Die Person kann man mit von + Dativ nennen: Der Brief wird von der Chefin unterschrieben.",
+   "Passiv mit Modalverb: Modalverb + Partizip II + werden: Die Maschine muss repariert werden. Das kann heute erledigt werden.",
+   "Im Nebensatz steht werden am Ende: Ich weiß, dass das Paket morgen geliefert wird."
+  ],
+  "explain_vi": [
+   "Câu bị động nhấn vào VIỆC được làm, không phải người làm: Hier wird Seide hergestellt (ở đây lụa được sản xuất).",
+   "Cấu tạo: werden (chia theo chủ ngữ) + Partizip II ở cuối câu.",
+   "Muốn nêu người làm: von + Dativ: … von der Chefin unterschrieben (được sếp ký).",
+   "Với động từ khuyết thiếu: Modalverb + Partizip II + werden: Die Maschine muss repariert werden (cái máy phải được sửa).",
+   "Trong câu phụ, werden ra cuối: …, dass das Paket morgen geliefert wird."
+  ],
+  "table": {
+   "head": [
+    "Aktiv",
+    "Passiv",
+    "mit Modalverb"
+   ],
+   "rows": [
+    [
+     "Man repariert die Maschine.",
+     "Die Maschine wird repariert.",
+     "Die Maschine muss repariert werden."
+    ],
+    [
+     "Man liefert die Pakete.",
+     "Die Pakete werden geliefert.",
+     "Die Pakete sollen heute geliefert werden."
+    ],
+    [
+     "Die Chefin unterschreibt den Vertrag.",
+     "Der Vertrag wird von der Chefin unterschrieben.",
+     "Der Vertrag kann morgen unterschrieben werden."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"được\"/\"bị\": \"Hàng được giao thứ hai\". Tiếng Đức dùng werden + Partizip II, và werden phải chia theo chủ ngữ mới (das Paket wird, die Pakete werden). Lỗi hay gặp: dùng sein thay werden (ist geliefert = đã được giao xong, nghĩa khác), quên Partizip II, và đặt sai vị trí werden khi có động từ khuyết thiếu.",
+  "correct": [
+   "Hier wird Seide hergestellt.",
+   "Die Pakete werden am Montag geliefert.",
+   "Die Maschine muss repariert werden.",
+   "Der Vertrag wird von der Chefin unterschrieben."
+  ],
+  "wrong": [
+   {
+    "text": "Die Pakete wird geliefert.",
+    "fix": "Die Pakete werden geliefert.",
+    "why_vi": "die Pakete (số nhiều) → werden."
+   },
+   {
+    "text": "Die Maschine wird reparieren.",
+    "fix": "Die Maschine wird repariert.",
+    "why_vi": "Bị động cần Partizip II: repariert."
+   },
+   {
+    "text": "Die Maschine muss werden repariert.",
+    "fix": "Die Maschine muss repariert werden.",
+    "why_vi": "Trật tự: Partizip II + werden ở cuối."
+   },
+   {
+    "text": "Der Brief wird mit der Chefin geschrieben.",
+    "fix": "Der Brief wird von der Chefin geschrieben.",
+    "why_vi": "Người thực hiện → von + Dativ."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Tham quan xưởng lụa",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Willkommen in unserer Seidenwerkstatt! Hier wird Seide noch mit der Hand hergestellt.",
+    "vi": "Chào mừng đến xưởng lụa! Ở đây lụa vẫn được làm thủ công."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Zuerst werden die Kokons in heißes Wasser gelegt.",
+    "vi": "Đầu tiên, kén tằm được thả vào nước nóng."
+   },
+   {
+    "speaker": "Gast",
+    "text": "Und wer ist für die Farben zuständig?",
+    "vi": "Thế ai phụ trách khâu nhuộm màu?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Das macht Frau Hanh. Die Farben werden aus Pflanzen gemacht.",
+    "vi": "Việc đó do cô Hạnh làm. Màu được làm từ thực vật."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Am Ende wird jedes Tuch geprüft und verpackt. Sie können es dann im Laden kaufen.",
+    "vi": "Cuối cùng mỗi tấm khăn được kiểm tra và đóng gói. Sau đó quý khách có thể mua ở cửa hàng."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie wird die Seide hergestellt?",
+    "options": [
+     "mit der Hand",
+     "nur mit Maschinen",
+     "in China"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Woraus werden die Farben gemacht?",
+    "options": [
+     "aus Pflanzen",
+     "aus Plastik",
+     "aus Wasser"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was passiert am Ende mit jedem Tuch?",
+    "options": [
+     "Es wird geprüft und verpackt.",
+     "Es wird weggeworfen.",
+     "Es wird gewaschen."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Một ngày ở công ty du lịch",
+  "text": "In unserer Reiseagentur beginnt der Tag um acht Uhr. Zuerst werden die E-Mails gelesen und neue Buchungen bestätigt. Um neun Uhr findet eine kurze Besprechung statt. Dort wird besprochen, welche Gruppen ankommen und wer für sie zuständig ist. Danach werden die Hotels angerufen und die Busse reserviert. Wenn ein Kunde ein Problem hat, muss es sofort gelöst werden. Am Nachmittag werden die Programme für die nächste Woche geschrieben.",
+  "vi": "Ở đại lý du lịch của chúng tôi, một ngày bắt đầu lúc tám giờ. Đầu tiên email được đọc và các đặt chỗ mới được xác nhận. Chín giờ có một cuộc họp ngắn. Ở đó bàn xem đoàn nào đến và ai phụ trách. Sau đó gọi điện cho khách sạn và đặt xe. Nếu khách hàng gặp vấn đề, phải giải quyết ngay. Buổi chiều viết chương trình cho tuần sau.",
+  "questions": [
+   {
+    "q_vi": "Was wird zuerst gemacht?",
+    "options": [
+     "Die E-Mails werden gelesen.",
+     "Die Busse werden reserviert.",
+     "Die Programme werden geschrieben."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was wird in der Besprechung besprochen?",
+    "options": [
+     "welche Gruppen ankommen und wer zuständig ist",
+     "das Mittagessen",
+     "die Gehälter"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wann werden die Programme geschrieben?",
+    "options": [
+     "am Nachmittag",
+     "um acht Uhr",
+     "am Abend"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Hier wird Seide mit der Hand hergestellt.",
+    "vi": "Ở đây lụa được làm thủ công."
+   },
+   {
+    "text": "Die Pakete werden am Montag geliefert.",
+    "vi": "Các kiện hàng được giao vào thứ hai."
+   },
+   {
+    "text": "Die Klimaanlage muss repariert werden.",
+    "vi": "Máy lạnh phải được sửa."
+   },
+   {
+    "text": "Wer ist für die Buchungen zuständig?",
+    "vi": "Ai phụ trách việc đặt chỗ?"
+   },
+   {
+    "text": "Jedes Produkt wird genau geprüft.",
+    "vi": "Mỗi sản phẩm đều được kiểm tra kỹ."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Hier wird Seide hergestellt.",
+    "vi": "Ở đây sản xuất lụa."
+   },
+   {
+    "answer": "Die Pakete werden heute geliefert.",
+    "vi": "Các kiện hàng được giao hôm nay."
+   },
+   {
+    "answer": "Die Maschine muss repariert werden.",
+    "vi": "Cái máy phải được sửa."
+   },
+   {
+    "answer": "Der Vertrag wird morgen unterschrieben.",
+    "vi": "Hợp đồng sẽ được ký ngày mai."
+   },
+   {
+    "answer": "Wer ist für die Kunden zuständig?",
+    "vi": "Ai phụ trách khách hàng?"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Das Paket ___ morgen geliefert.",
+    "vi": "Kiện hàng được giao ngày mai.",
+    "options": [
+     "wird",
+     "werden",
+     "ist"
+    ],
+    "answer": "wird",
+    "hint_vi": "das Paket → wird"
+   },
+   {
+    "text": "Die Gäste ___ am Flughafen abgeholt.",
+    "vi": "Khách được đón ở sân bay.",
+    "options": [
+     "werden",
+     "wird",
+     "sind"
+    ],
+    "answer": "werden",
+    "hint_vi": "die Gäste → werden"
+   },
+   {
+    "text": "Die Klimaanlage wird gerade ___.",
+    "vi": "Máy lạnh đang được sửa.",
+    "options": [
+     "repariert",
+     "reparieren",
+     "repariere"
+    ],
+    "answer": "repariert",
+    "hint_vi": "Partizip II"
+   },
+   {
+    "text": "Das muss heute erledigt ___.",
+    "vi": "Việc này phải làm xong hôm nay.",
+    "options": [
+     "werden",
+     "wird",
+     "sein"
+    ],
+    "answer": "werden",
+    "hint_vi": "Modalverb + Partizip II + werden"
+   },
+   {
+    "text": "Der Brief wird ___ der Chefin unterschrieben.",
+    "vi": "Lá thư được sếp ký.",
+    "options": [
+     "von",
+     "mit",
+     "durch"
+    ],
+    "answer": "von",
+    "hint_vi": "người làm → von"
+   },
+   {
+    "text": "Wer ist ___ die Buchungen zuständig?",
+    "vi": "Ai phụ trách đặt chỗ?",
+    "options": [
+     "für",
+     "an",
+     "mit"
+    ],
+    "answer": "für",
+    "hint_vi": "zuständig für"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Hier wird Seide hergestellt.",
+    "vi": "Ở đây sản xuất lụa."
+   },
+   {
+    "text": "Das muss heute erledigt werden.",
+    "vi": "Việc này phải xong hôm nay."
+   },
+   {
+    "text": "Die Pakete werden geliefert.",
+    "vi": "Các kiện hàng được giao."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Báo sự cố phòng với khách",
+   "scene_vi": "Ông Becker hỏi về máy lạnh hỏng trong phòng (dùng Sie).",
+   "turns": [
+    {
+     "speaker": "Herr Becker",
+     "text": "Die Klimaanlage in meinem Zimmer funktioniert immer noch nicht.",
+     "vi": "Máy lạnh phòng tôi vẫn chưa chạy."
+    },
+    {
+     "choose": [
+      {
+       "text": "Das tut mir leid. Sie wird gerade repariert.",
+       "ok": true,
+       "why_vi": "Bị động hiện tại: wird repariert."
+      },
+      {
+       "text": "Das tut mir leid. Sie wird gerade reparieren.",
+       "ok": false,
+       "why_vi": "Cần Partizip II: repariert."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Becker",
+     "text": "Wann ist sie fertig?",
+     "vi": "Bao giờ xong?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie soll in einer Stunde fertig sein. Wenn nicht, kann Ihr Zimmer gewechselt werden.",
+       "ok": true,
+       "why_vi": "Modalverb + Partizip II + werden."
+      },
+      {
+       "text": "Wenn nicht, kann Ihr Zimmer werden gewechselt.",
+       "ok": false,
+       "why_vi": "Trật tự: gewechselt werden."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Becker",
+     "text": "Gut. Wer ist dafür zuständig?",
+     "vi": "Được. Ai phụ trách việc này?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Herr Long von der Rezeption ist dafür zuständig. Ich sage ihm Bescheid.",
+       "ok": true,
+       "why_vi": "zuständig für → dafür."
+      },
+      {
+       "text": "Herr Long ist mit dafür zuständig.",
+       "ok": false,
+       "why_vi": "Thừa mit; chỉ cần dafür zuständig."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Die",
+     "Pakete",
+     "wird",
+     "geliefert."
+    ],
+    "wrong": 2,
+    "fix": "werden",
+    "why_vi": "Số nhiều → werden."
+   },
+   {
+    "words": [
+     "Die",
+     "Maschine",
+     "wird",
+     "reparieren."
+    ],
+    "wrong": 3,
+    "fix": "repariert.",
+    "why_vi": "Partizip II."
+   },
+   {
+    "words": [
+     "Der",
+     "Brief",
+     "wird",
+     "mit",
+     "der",
+     "Chefin",
+     "geschrieben."
+    ],
+    "wrong": 3,
+    "fix": "von",
+    "why_vi": "người làm → von."
+   },
+   {
+    "words": [
+     "Wer",
+     "ist",
+     "an",
+     "die",
+     "Buchungen",
+     "zuständig?"
+    ],
+    "wrong": 2,
+    "fix": "für",
+    "why_vi": "zuständig für."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Die Briefe ___ heute geschickt.",
+    "options": [
+     "werden",
+     "wird",
+     "sind"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Hier ___ Deutsch gesprochen.",
+    "options": [
+     "wird",
+     "werden",
+     "ist"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das Zimmer muss noch ___.",
+    "options": [
+     "geputzt werden",
+     "werden geputzt",
+     "putzen werden"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Passiv von \"Man liefert die Möbel.\"",
+    "options": [
+     "Die Möbel werden geliefert.",
+     "Die Möbel liefern.",
+     "Die Möbel wird geliefert."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich weiß, dass das Paket morgen ___.",
+    "options": [
+     "geliefert wird",
+     "wird geliefert",
+     "geliefert werden wird"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Vertrag\" bedeutet:",
+    "options": [
+     "hợp đồng",
+     "cuộc họp",
+     "nhiệm vụ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"herstellen\" bedeutet:",
+    "options": [
+     "sản xuất",
+     "giao hàng",
+     "kiểm tra"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức kèm mạo từ: \"cuộc họp\"",
+    "answer": [
+     "die Besprechung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "grammar",
+    "q_vi": "Passiv: Die Maschine ___ repariert. (Präsens)",
+    "answer": [
+     "wird"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Farben werden aus Pflanzen gemacht.",
+    "q_vi": "Màu được làm từ gì?",
+    "options": [
+     "thực vật",
+     "nhựa",
+     "đất"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Am Ende wird jedes Tuch geprüft und verpackt.",
+    "q_vi": "Cuối cùng khăn được làm gì?",
+    "options": [
+     "kiểm tra và đóng gói",
+     "giặt",
+     "nhuộm"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Wenn ein Kunde ein Problem hat, muss es sofort gelöst werden.",
+    "q_vi": "Wann muss ein Problem gelöst werden?",
+    "options": [
+     "sofort",
+     "am Abend",
+     "nächste Woche"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

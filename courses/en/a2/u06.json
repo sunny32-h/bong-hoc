@@ -151,14 +151,14 @@
    ],
    "tip_vi": "once (1 lần), twice (2 lần), three times (3 lần) a week/month.",
    "cognate_group": null,
+   "ipa": {
+    "us": "/wʌns/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "status": "verified",
-   "ipa": {
-    "us": "/wʌns/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-a2-u06-v08",
@@ -225,14 +225,14 @@
    ],
    "tip_vi": "Gấp đôi g: jog → jogged, jogging.",
    "cognate_group": null,
-   "status": "verified",
+   "ipa": {
+    "us": "/dʒɑɡ/"
+   },
    "refs": [
     "en.wiktionary",
     "CMUdict"
    ],
-   "ipa": {
-    "us": "/dʒɑɡ/"
-   }
+   "status": "verified"
   },
   {
    "id": "en-a2-u06-v11",

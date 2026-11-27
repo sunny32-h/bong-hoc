@@ -100,6 +100,8 @@ def main():
         unit = {'id': s['id'], 'course': course, 'level': s['level'], 'order': s['order'],
                 'title': s['title'], 'title_vi': s['title_vi'], 'can_do_vi': s['can_do_vi'],
                 'vocab': build_vocab(course, s['id'], s['vocab'], old)}
+        if s.get('can_do'):
+            unit['can_do'] = s['can_do']  # từ B1: mục tiêu bằng ngôn ngữ đích
         for k in ('grammar', 'listening', 'reading', 'speaking', 'practice', 'test', 'review_from'):
             if k in s:
                 unit[k] = s[k]

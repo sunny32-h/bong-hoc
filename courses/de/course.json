@@ -257,35 +257,40 @@
      "order": 0,
      "title": "Lebenswege",
      "title_vi": "Đường đời",
-     "grammar_vi": "Präteritum; Plusquamperfekt"
+     "grammar_vi": "Präteritum; Plusquamperfekt",
+     "file": "b1/u00.json"
     },
     {
      "id": "de-b1-u01",
      "order": 1,
      "title": "Wünsche & Träume",
      "title_vi": "Ước mơ",
-     "grammar_vi": "Konjunktiv II"
+     "grammar_vi": "Konjunktiv II",
+     "file": "b1/u01.json"
     },
     {
      "id": "de-b1-u02",
      "order": 2,
      "title": "Ratschläge",
      "title_vi": "Lời khuyên",
-     "grammar_vi": "Konjunktiv II lịch sự"
+     "grammar_vi": "Konjunktiv II lịch sự",
+     "file": "b1/u02.json"
     },
     {
      "id": "de-b1-u03",
      "order": 3,
      "title": "Menschen beschreiben",
      "title_vi": "Tả người",
-     "grammar_vi": "Câu quan hệ"
+     "grammar_vi": "Câu quan hệ",
+     "file": "b1/u03.json"
     },
     {
      "id": "de-b1-u04",
      "order": 4,
      "title": "Arbeitswelt",
      "title_vi": "Thế giới việc làm",
-     "grammar_vi": "Passiv hiện tại"
+     "grammar_vi": "Passiv hiện tại",
+     "file": "b1/u04.json"
     },
     {
      "id": "de-b1-u05",

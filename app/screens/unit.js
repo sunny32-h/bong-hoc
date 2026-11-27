@@ -55,8 +55,11 @@ export async function unitScreen(view, { args, onCleanup }) {
       const fastLevels = store.state.settings.fastTrack[course] || [];
       add(body, h('div', { class: 'card' },
         h('h2', {}, unit.title_vi),
-        h('p', { class: 'muted small' }, 'Học xong unit này, mày có thể:'),
-        h('ul', {}, unit.can_do_vi.map((c) => h('li', {}, c))),
+        // Từ B1: mục tiêu viết bằng ngôn ngữ đích, tiếng Việt nằm trong nút giải thích
+        unit.can_do?.length
+          ? [h('ul', { lang: course }, unit.can_do.map((c) => h('li', {}, c))),
+            h('details', {}, h('summary', { class: 'small' }, 'Giải thích tiếng Việt'), h('ul', { class: 'small' }, unit.can_do_vi.map((c) => h('li', {}, c))))]
+          : [h('p', { class: 'muted small' }, 'Học xong unit này, mày có thể:'), h('ul', {}, unit.can_do_vi.map((c) => h('li', {}, c)))],
         h('p', { class: 'small muted' }, `${unit.vocab.length} từ mới · 1 điểm ngữ pháp · nghe · đọc · nói · ${gamesFor(L, unit).length} game · kiểm tra (đạt từ 80%)`)));
       if (fastLevels.includes(unit.level) && !us.passed) {
         add(body, h('div', { class: 'card soft' },
@@ -100,13 +103,19 @@ export async function unitScreen(view, { args, onCleanup }) {
     grammar() {
       const g = unit.grammar;
       add(body, h('div', { class: 'card' },
-        h('h2', {}, g.title_vi),
-        g.explain_vi.map((p) => h('p', {}, p)),
+        h('h2', {}, g.title || g.title_vi),
+        // Từ B1: giải thích bằng ngôn ngữ đích; bản tiếng Việt chỉ hiện khi bấm "Giải thích tiếng Việt"
+        g.explain?.length
+          ? [g.explain.map((p) => h('p', { lang: course }, p)),
+            h('details', { class: 'card soft' }, h('summary', {}, 'Giải thích tiếng Việt'), h('p', { class: 'small muted' }, g.title_vi), g.explain_vi.map((p) => h('p', { class: 'small' }, p)))]
+          : g.explain_vi.map((p) => h('p', {}, p)),
         g.table ? h('div', { class: 'table-wrap' }, h('table', { class: 'gtable', lang: course },
           h('thead', {}, h('tr', {}, g.table.head.map((x) => h('th', { scope: 'col', lang: 'vi' }, x)))),
           h('tbody', {}, g.table.rows.map((r) => h('tr', {}, r.map((c, i) => (i === 0 ? h('th', { scope: 'row', lang: 'vi' }, c) : h('td', {}, c))))))))
           : null),
-        h('div', { class: 'card soft' }, h('h3', {}, 'So với tiếng Việt'), h('p', { class: 'small' }, g.compare_vi)),
+        g.explain?.length
+          ? h('details', { class: 'card soft' }, h('summary', {}, 'So với tiếng Việt'), h('p', { class: 'small' }, g.compare_vi))
+          : h('div', { class: 'card soft' }, h('h3', {}, 'So với tiếng Việt'), h('p', { class: 'small' }, g.compare_vi)),
         h('div', { class: 'card' }, h('h3', {}, 'Câu đúng'),
           g.correct.map((c) => h('div', { class: 'row between' }, h('span', { lang: course }, c), speakButtons(c, course, { compact: true })))),
         h('div', { class: 'card' }, h('h3', {}, 'Lỗi hay gặp'),

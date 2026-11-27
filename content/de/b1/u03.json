@@ -1,0 +1,151 @@
+{
+ "id": "de-b1-u03", "level": "B1", "order": 3,
+ "title": "Menschen beschreiben", "title_vi": "Tả người",
+ "can_do": ["Ich kann Aussehen und Charakter von Menschen beschreiben.", "Ich kann Relativsätze im Nominativ, Akkusativ und Dativ bilden.", "Ich kann genau erklären, welche Person ich meine."],
+ "can_do_vi": ["Tôi có thể tả ngoại hình và tính cách của một người.", "Tôi đặt được câu quan hệ ở Nominativ, Akkusativ và Dativ.", "Tôi giải thích được rõ mình đang nói về người nào."],
+ "vocab": [
+  {"noun": "Charakter", "g": "m", "pl": "Charaktere", "vi": "tính cách", "ex": "Sie hat einen starken Charakter.", "exvi": "Cô ấy có tính cách mạnh mẽ."},
+  {"noun": "Eigenschaft", "g": "f", "pl": "Eigenschaften", "vi": "đặc điểm, phẩm chất", "ex": "Geduld ist eine wichtige Eigenschaft für Reiseleiter.", "exvi": "Kiên nhẫn là phẩm chất quan trọng của hướng dẫn viên."},
+  {"noun": "Humor", "g": "m", "nopl": true, "vi": "khiếu hài hước", "ex": "Unser Lehrer hat viel Humor.", "exvi": "Thầy giáo chúng tôi rất hài hước."},
+  {"noun": "Geduld", "g": "f", "nopl": true, "vi": "sự kiên nhẫn", "ex": "Mit kleinen Kindern braucht man viel Geduld.", "exvi": "Với trẻ nhỏ cần nhiều kiên nhẫn."},
+  {"noun": "Aussehen", "g": "n", "nopl": true, "vi": "ngoại hình", "ex": "Das Aussehen ist nicht so wichtig.", "exvi": "Ngoại hình không quan trọng lắm."},
+  {"noun": "Bart", "g": "m", "pl": "Bärte", "vi": "râu", "ex": "Der Mann, der einen Bart hat, ist unser Fahrer.", "exvi": "Người đàn ông có râu là tài xế của chúng ta."},
+  {"noun": "Brille", "g": "f", "pl": "Brillen", "vi": "kính đeo mắt", "ex": "Die Frau, die eine Brille trägt, ist meine Chefin.", "exvi": "Người phụ nữ đeo kính là sếp của tôi.", "rule": "e"},
+  {"noun": "Mitarbeiter", "g": "m", "pl": "Mitarbeiter", "vi": "nhân viên, đồng nghiệp", "ex": "Das ist der Mitarbeiter, dem ich das Paket gegeben habe.", "exvi": "Đó là nhân viên mà tôi đã đưa gói hàng.", "rule": "compound"},
+  {"word": "freundlich", "pos": "adj", "vi": "thân thiện", "ex": "Die Leute im Hotel waren sehr freundlich.", "exvi": "Mọi người ở khách sạn rất thân thiện."},
+  {"word": "ehrlich", "pos": "adj", "vi": "trung thực", "ex": "Ich suche einen Fahrer, der ehrlich ist.", "exvi": "Tôi tìm một tài xế trung thực."},
+  {"word": "hilfsbereit", "pos": "adj", "vi": "sẵn lòng giúp đỡ", "ex": "Unsere Nachbarin ist sehr hilfsbereit.", "exvi": "Bà hàng xóm của chúng tôi rất hay giúp đỡ."},
+  {"word": "geduldig", "pos": "adj", "vi": "kiên nhẫn", "ex": "Ein guter Lehrer ist geduldig.", "exvi": "Một giáo viên tốt thì kiên nhẫn."},
+  {"word": "zuverlässig", "pos": "adj", "vi": "đáng tin cậy", "ex": "Wir brauchen einen zuverlässigen Partner.", "exvi": "Chúng tôi cần một đối tác đáng tin cậy.", "forms": ["zuverlässigen"]},
+  {"word": "neugierig", "pos": "adj", "vi": "tò mò", "ex": "Die Kinder waren neugierig auf die Tiere.", "exvi": "Bọn trẻ tò mò về các con vật."},
+  {"word": "lustig", "pos": "adj", "vi": "vui tính, buồn cười", "ex": "Mein Bruder ist sehr lustig.", "exvi": "Anh trai tôi rất vui tính."},
+  {"word": "schüchtern", "pos": "adj", "vi": "nhút nhát", "ex": "Als Kind war ich sehr schüchtern.", "exvi": "Hồi nhỏ tôi rất nhút nhát."}
+ ],
+ "grammar": {
+  "id": "de-g-relativsatz",
+  "title": "Relativsätze",
+  "title_vi": "Câu quan hệ (der/die/das, den, dem …)",
+  "explain": [
+   "Ein Relativsatz beschreibt ein Nomen genauer: Der Mann, der dort steht, ist mein Vater.",
+   "Das Relativpronomen hat das Genus und die Zahl des Nomens (der Mann → der, die Frau → die, das Kind → das, Plural → die).",
+   "Den Kasus bestimmt das Verb im Relativsatz: Nominativ (der Mann, der kommt), Akkusativ (der Mann, den ich kenne), Dativ (der Mann, dem ich helfe).",
+   "Das konjugierte Verb steht im Relativsatz am Ende. Vor dem Relativsatz steht ein Komma.",
+   "Mit Präposition: Die Stadt, in der ich wohne, ist sehr laut."
+  ],
+  "explain_vi": [
+   "Câu quan hệ tả rõ hơn một danh từ: Der Mann, der dort steht, ist mein Vater (người đàn ông đang đứng đằng kia là bố tôi).",
+   "Đại từ quan hệ lấy giống và số theo danh từ nó thay (der Mann → der, die Frau → die, das Kind → das, số nhiều → die).",
+   "CÁCH của đại từ do động từ trong câu quan hệ quyết định: Nominativ (der kommt), Akkusativ (den ich kenne), Dativ (dem ich helfe).",
+   "Động từ chia của câu quan hệ ở cuối. Trước câu quan hệ có dấu phẩy.",
+   "Có giới từ: Die Stadt, in der ich wohne, … (thành phố mà tôi sống)."
+  ],
+  "table": {
+   "head": ["Kasus", "maskulin", "feminin", "neutral", "Plural"],
+   "rows": [
+    ["Nominativ", "der", "die", "das", "die"], ["Akkusativ", "den", "die", "das", "die"], ["Dativ", "dem", "der", "dem", "denen"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ dùng \"mà\", \"người … đó\": \"người đàn ông mà tôi quen\". Tiếng Đức phải chọn đại từ theo GIỐNG của danh từ và CÁCH trong câu quan hệ, rồi đẩy động từ xuống cuối. Lỗi hay gặp: dùng \"was\" hoặc \"wo\" cho người (der Mann, was …), quên dấu phẩy, và dùng sai cách (der Mann, der ich kenne → den).",
+  "correct": ["Der Mann, der dort steht, ist unser Fahrer.", "Die Frau, die ich gestern getroffen habe, ist Lehrerin.", "Das ist der Kollege, dem ich geholfen habe.", "Die Kinder, denen ich Deutsch beibringe, sind sehr neugierig."],
+  "wrong": [
+   {"text": "Der Mann, was dort steht, ist mein Vater.", "fix": "Der Mann, der dort steht, ist mein Vater.", "why_vi": "Cho người: der/die/das, không dùng was."},
+   {"text": "Der Mann, der ich kenne, …", "fix": "Der Mann, den ich kenne, …", "why_vi": "kennen + Akkusativ → den."},
+   {"text": "Die Frau, die ist sehr nett, …", "fix": "Die Frau, die sehr nett ist, …", "why_vi": "Động từ cuối câu quan hệ."},
+   {"text": "Das ist der Kollege, den ich geholfen habe.", "fix": "Das ist der Kollege, dem ich geholfen habe.", "why_vi": "helfen + Dativ → dem."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Tìm người trong đoàn",
+  "lines": [
+   {"speaker": "Rezeption", "text": "Entschuldigung, welcher Gast hat seinen Pass hier vergessen?", "vi": "Xin lỗi, vị khách nào để quên hộ chiếu ở đây?"},
+   {"speaker": "Guide", "text": "Das ist bestimmt Herr Wolf. Er ist der Mann, der einen grauen Bart hat.", "vi": "Chắc chắn là ông Wolf. Ông ấy là người có bộ râu bạc."},
+   {"speaker": "Rezeption", "text": "Ist das der Herr, den ich gestern zum Taxi gebracht habe?", "vi": "Có phải ông mà hôm qua tôi đưa ra taxi không?"},
+   {"speaker": "Guide", "text": "Genau. Er ist sehr freundlich, aber ein bisschen vergesslich.", "vi": "Đúng vậy. Ông ấy rất thân thiện nhưng hơi đãng trí."},
+   {"speaker": "Rezeption", "text": "Dann gebe ich Ihnen den Pass. Sie sehen ihn ja gleich.", "vi": "Vậy tôi đưa hộ chiếu cho cô. Lát nữa cô gặp ông ấy mà."}
+  ],
+  "questions": [
+   {"q_vi": "Was hat der Gast vergessen?", "options": ["seinen Pass", "seinen Koffer", "sein Handy"], "answer": 0},
+   {"q_vi": "Wie sieht Herr Wolf aus?", "options": ["Er hat einen grauen Bart.", "Er trägt eine Brille.", "Er ist sehr jung."], "answer": 0},
+   {"q_vi": "Wie ist Herr Wolf?", "options": ["freundlich, aber vergesslich", "schüchtern", "unfreundlich"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết: người thầy đáng nhớ",
+  "text": "Die Person, die mein Leben am meisten beeinflusst hat, ist meine Deutschlehrerin Frau Thu. Sie ist eine Frau, die nie laut wird, auch wenn wir Fehler machen. Ihre Geduld und ihr Humor machten den Unterricht zu etwas Besonderem. Sie erzählte uns oft von der Stadt Leipzig, in der sie studiert hatte. Die Bücher, die sie mir geschenkt hat, lese ich noch heute. Ohne sie hätte ich nie angefangen, Deutsch zu lernen.",
+  "vi": "Người ảnh hưởng đến cuộc đời tôi nhiều nhất là cô giáo dạy tiếng Đức, cô Thu. Cô là người không bao giờ to tiếng, kể cả khi chúng tôi mắc lỗi. Sự kiên nhẫn và tính hài hước của cô làm giờ học trở nên đặc biệt. Cô hay kể cho chúng tôi về thành phố Leipzig, nơi cô từng học. Những quyển sách cô tặng, đến giờ tôi vẫn đọc. Nếu không có cô, tôi đã chẳng bao giờ bắt đầu học tiếng Đức.",
+  "questions": [
+   {"q_vi": "Wer ist Frau Thu?", "options": ["die Deutschlehrerin des Autors", "seine Mutter", "eine Reiseleiterin"], "answer": 0},
+   {"q_vi": "Wo hatte Frau Thu studiert?", "options": ["in Leipzig", "in Berlin", "in Hanoi"], "answer": 0},
+   {"q_vi": "Was machten ihre Geduld und ihr Humor?", "options": ["Sie machten den Unterricht besonders.", "Sie machten die Prüfung schwer.", "Nichts."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Der Mann, der dort steht, ist unser Fahrer.", "vi": "Người đàn ông đứng đằng kia là tài xế của chúng ta."},
+  {"text": "Die Frau, die eine Brille trägt, ist meine Chefin.", "vi": "Người phụ nữ đeo kính là sếp tôi."},
+  {"text": "Das ist das Restaurant, in dem wir gestern gegessen haben.", "vi": "Đó là nhà hàng mà hôm qua chúng ta ăn."},
+  {"text": "Ich suche jemanden, der zuverlässig ist.", "vi": "Tôi tìm một người đáng tin cậy."},
+  {"text": "Meine Schwester ist lustig und sehr hilfsbereit.", "vi": "Chị tôi vui tính và rất hay giúp đỡ."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Der Mann, der dort steht, ist mein Vater.", "vi": "Người đàn ông đứng đằng kia là bố tôi."},
+   {"answer": "Das ist die Frau, die ich kenne.", "vi": "Đó là người phụ nữ tôi quen."},
+   {"answer": "Das ist der Kollege, dem ich helfe.", "vi": "Đó là đồng nghiệp mà tôi giúp."},
+   {"answer": "Die Stadt, in der ich wohne, ist laut.", "vi": "Thành phố tôi sống ồn ào."},
+   {"answer": "Meine Lehrerin ist sehr geduldig.", "vi": "Cô giáo tôi rất kiên nhẫn."}
+  ],
+  "gap": [
+   {"text": "Der Mann, ___ dort steht, ist Lehrer.", "vi": "Người đàn ông đứng đằng kia là giáo viên.", "options": ["der", "den", "dem"], "answer": "der", "hint_vi": "chủ ngữ (Nom) → der"},
+   {"text": "Der Film, ___ ich gestern gesehen habe, war toll.", "vi": "Bộ phim hôm qua tôi xem rất hay.", "options": ["den", "der", "dem"], "answer": "den", "hint_vi": "sehen + Akk → den"},
+   {"text": "Die Frau, ___ ich geholfen habe, war sehr dankbar.", "vi": "Người phụ nữ tôi giúp rất biết ơn.", "options": ["der", "die", "dem"], "answer": "der", "hint_vi": "helfen + Dat, giống cái → der"},
+   {"text": "Das Hotel, in ___ wir wohnen, ist neu.", "vi": "Khách sạn chúng tôi ở còn mới.", "options": ["dem", "das", "der"], "answer": "dem", "hint_vi": "in + Dat, giống trung → dem"},
+   {"text": "Die Gäste, ___ ich die Stadt zeige, kommen aus Wien.", "vi": "Những vị khách tôi dẫn đi thăm thành phố đến từ Vienna.", "options": ["denen", "die", "den"], "answer": "denen", "hint_vi": "zeigen + Dat (cho ai), số nhiều → denen"},
+   {"text": "Ich suche einen Fahrer, der ___ ist.", "vi": "Tôi tìm một tài xế đáng tin cậy.", "options": ["zuverlässig", "neugierig", "schüchtern"], "answer": "zuverlässig", "hint_vi": "đáng tin cậy"}
+  ],
+  "dictation": [
+   {"text": "Der Mann, der dort steht, ist nett.", "vi": "Người đàn ông đứng đằng kia rất dễ mến."},
+   {"text": "Sie ist sehr geduldig.", "vi": "Cô ấy rất kiên nhẫn."},
+   {"text": "Das ist die Frau, die ich kenne.", "vi": "Đó là người phụ nữ tôi quen."}
+  ],
+  "dialogue": {
+   "title_vi": "Giới thiệu người trong ảnh", "scene_vi": "Bà Lange xem ảnh đoàn ngày hôm qua và hỏi mày (dùng Sie).",
+   "turns": [
+    {"speaker": "Frau Lange", "text": "Wer ist der Mann, der neben Ihnen steht?", "vi": "Người đàn ông đứng cạnh cô là ai?"},
+    {"choose": [
+     {"text": "Das ist Herr Nam, der Fahrer, der uns jeden Tag fährt.", "ok": true, "why_vi": "der Fahrer, der … fährt: Nominativ đúng, động từ cuối."},
+     {"text": "Das ist Herr Nam, der Fahrer, den uns jeden Tag fährt.", "ok": false, "why_vi": "Chủ ngữ của câu quan hệ → der."}
+    ]},
+    {"speaker": "Frau Lange", "text": "Und die Frau mit der roten Jacke?", "vi": "Còn người phụ nữ mặc áo khoác đỏ?"},
+    {"choose": [
+     {"text": "Das ist die Köchin, die das Essen für uns gekocht hat.", "ok": true, "why_vi": "die Köchin, die … gekocht hat."},
+     {"text": "Das ist die Köchin, die hat für uns gekocht.", "ok": false, "why_vi": "Động từ chia (hat) phải ở cuối."}
+    ]},
+    {"speaker": "Frau Lange", "text": "Ach ja! Das war das Restaurant am Fluss, nicht wahr?", "vi": "À đúng! Đó là nhà hàng bên sông phải không?"},
+    {"choose": [
+     {"text": "Genau, das Restaurant, in dem wir den Fisch gegessen haben.", "ok": true, "why_vi": "in dem: giới từ + Dativ, giống trung."},
+     {"text": "Genau, das Restaurant, in das wir den Fisch gegessen haben.", "ok": false, "why_vi": "Ăn Ở ĐÂU (vị trí) → in + Dativ: in dem. (Cũng có thể nói: das Restaurant, wo …)"}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["Der", "Mann,", "was", "dort", "steht,", "ist", "nett."], "wrong": 2, "fix": "der", "why_vi": "Cho người → der."},
+   {"words": ["Der", "Film,", "der", "ich", "gesehen", "habe,", "war", "gut."], "wrong": 2, "fix": "den", "why_vi": "sehen + Akk → den."},
+   {"words": ["Das", "ist", "der", "Kollege,", "den", "ich", "helfe."], "wrong": 4, "fix": "dem", "why_vi": "helfen + Dat → dem."},
+   {"words": ["Die", "Gäste,", "die", "ich", "danke,", "sind", "nett."], "wrong": 2, "fix": "denen", "why_vi": "danken + Dat, số nhiều → denen."}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Frau, ___ dort wartet, ist meine Chefin.", "options": ["die", "der", "den"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Der Koffer, ___ ich gekauft habe, ist rot.", "options": ["den", "der", "dem"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Das Kind, ___ ich das Buch gebe, heißt Tim.", "options": ["dem", "das", "den"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Die Freunde, mit ___ ich reise, sind lustig.", "options": ["denen", "die", "den"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Der Mann, der dort steht, ist nett.", "Der Mann, der steht dort, ist nett.", "Der Mann der dort steht ist nett."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"zuverlässig\" bedeutet:", "options": ["đáng tin cậy", "tò mò", "nhút nhát"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"die Geduld\" bedeutet:", "options": ["sự kiên nhẫn", "khiếu hài hước", "ngoại hình"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức kèm mạo từ: \"kính đeo mắt\"", "answer": ["die Brille"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Relativpronomen: Die Leute, mit ___ ich arbeite (Dativ Plural)", "answer": ["denen"]},
+  {"type": "listen", "skill": "listening", "audio": "Er ist der Mann, der einen grauen Bart hat.", "q_vi": "Ông Wolf trông thế nào?", "options": ["có râu bạc", "đeo kính", "tóc dài"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Er ist sehr freundlich, aber ein bisschen vergesslich.", "q_vi": "Ông Wolf là người thế nào?", "options": ["thân thiện nhưng đãng trí", "nhút nhát", "khó tính"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Sie erzählte uns oft von der Stadt Leipzig, in der sie studiert hatte.", "q_vi": "Wo hatte sie studiert?", "options": ["in Leipzig", "in Hanoi"], "answer": 0}
+ ]}
+}
