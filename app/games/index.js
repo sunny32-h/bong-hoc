@@ -2,6 +2,7 @@
 import { match, gap, build, dictation } from './basic.js';
 import { dialogue, fix, boss } from './story.js';
 import { derdiedas, aanthe } from './rush.js';
+import { balloon, memory, spell, spellable } from './arcade.js';
 import { kasus, verbpos, minpairs, tenses, collocations, reached, KASUS_FROM, COLLOC_FROM } from './drills.js';
 
 export const GAMES = {
@@ -18,10 +19,13 @@ export const GAMES = {
   minpairs: { run: minpairs, title: 'Cặp âm tối thiểu', desc: 'Nghe ship hay sheep?', icon: 'headphones', only: 'en' },
   tenses: { run: tenses, title: 'Dòng thời gian các thì', desc: 'Chọn thì, xem trên trục thời gian', icon: 'calendar', only: 'en' },
   collocations: { run: collocations, title: 'Ghép collocation', desc: 'Từ nào đi với từ nào?', icon: 'cards', only: 'en' },
+  balloon: { run: balloon, title: 'Bóng bay', desc: 'Chạm đúng từ trước khi bóng bay mất', icon: 'sparkle' },
+  memory: { run: memory, title: 'Lật thẻ trí nhớ', desc: 'Tìm cặp từ – nghĩa', icon: 'cards' },
+  spell: { run: spell, title: 'Đánh vần', desc: 'Xếp chữ cái thành từ', icon: 'pen' },
   boss: { run: boss, title: 'Boss cuối unit', desc: 'Trộn tất cả, có thanh máu', icon: 'swords' },
 };
 
-export const COMMON = ['match', 'build', 'gap', 'dictation', 'dialogue', 'fix'];
+export const COMMON = ['match', 'balloon', 'memory', 'spell', 'build', 'gap', 'dictation', 'dialogue', 'fix'];
 
 // Game hiện cho một unit. Game riêng chỉ hiện khi unit có đủ dữ liệu.
 export function gamesFor(lang, unit) {
@@ -36,6 +40,6 @@ export function gamesFor(lang, unit) {
     if (g === 'collocations') return reached(unit.id, COLLOC_FROM);
     return true;
   });
-  const common = COMMON.filter((g) => !unit || (g === 'match' ? unit.vocab.length >= 6 : g === 'dialogue' ? !!unit.practice?.dialogue : (unit.practice?.[g] || []).length));
+  const common = COMMON.filter((g) => !unit || (['match', 'balloon', 'memory'].includes(g) ? unit.vocab.length >= 6 : g === 'spell' ? unit.vocab.filter(spellable).length >= 3 : g === 'dialogue' ? !!unit.practice?.dialogue : (unit.practice?.[g] || []).length));
   return [...common, ...extra, 'boss'];
 }

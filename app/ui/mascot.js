@@ -1,37 +1,79 @@
-// Gấu Bông: mascot vẽ bằng SVG để đổi biểu cảm.
-// Lông caramel sữa, má hồng phấn. Khóa Đức: khăn lavender + mũ len. Khóa Anh: khăn xanh trời + ba lô.
+// Gấu Bông: mascot vẽ bằng SVG để đổi biểu cảm (bản vẽ lại: có khối, lông, mắt long lanh, đệm chân).
+// Lông caramel sữa, mõm kem, má hồng phấn. Khóa Đức: khăn lavender + mũ len. Khóa Anh: khăn xanh trời + ba lô.
+// Giữ nguyên vị trí đầu (64,62), tai (30,34)/(98,34), mắt (48,58)/(80,58) để mũ, kính, khăn vẫn vừa.
 
-const FUR = '#E2B98F', FUR_DARK = '#C9976A', MUZZLE = '#F6E3CC', CHEEK = '#F7B6CF', INK = '#3A3550';
+const FUR = '#E2B98F', FUR_LIGHT = '#F1D3AE', FUR_DARK = '#BF8A5C', FUR_LINE = '#A9744A';
+const MUZZLE = '#F8E9D6', MUZZLE_SHADE = '#EBCFAF', CHEEK = '#F7B6CF', INK = '#3A2A33', NOSE = '#5A3A2E', PAD = '#F2B9C4';
+
+let uid = 0;
+
+// Lớp gradient cho mỗi lần vẽ (id riêng để nhiều gấu trên một trang không đè nhau)
+function defs(id) {
+  return `<defs>
+    <radialGradient id="${id}f" cx="42%" cy="35%" r="70%"><stop offset="0" stop-color="${FUR_LIGHT}"/><stop offset=".62" stop-color="${FUR}"/><stop offset="1" stop-color="${FUR_DARK}"/></radialGradient>
+    <radialGradient id="${id}b" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="${FUR_LIGHT}"/><stop offset=".7" stop-color="${FUR}"/><stop offset="1" stop-color="${FUR_DARK}"/></radialGradient>
+    <radialGradient id="${id}m" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#FFF8EE"/><stop offset=".7" stop-color="${MUZZLE}"/><stop offset="1" stop-color="${MUZZLE_SHADE}"/></radialGradient>
+    <radialGradient id="${id}e" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F6BFAF"/><stop offset="1" stop-color="#E0A386"/></radialGradient>
+    <radialGradient id="${id}c" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="${CHEEK}" stop-opacity=".95"/><stop offset="1" stop-color="${CHEEK}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="${id}n" cx="40%" cy="30%" r="70%"><stop offset="0" stop-color="#8A5C49"/><stop offset="1" stop-color="${NOSE}"/></radialGradient>
+  </defs>`;
+}
+
+// Vài nét lông ở mép đầu và thân cho cảm giác mềm, thật
+const tufts = (top) => `<g stroke="${FUR_LINE}" stroke-width="1.3" stroke-linecap="round" fill="none" opacity=".45">
+    ${top ? '<path d="M56 27q2-4 5-5M64 26q1-4 4-5M71 27q2-3 5-3"/>' : ''}
+    <path d="M29.5 62q-3 2-3 6M31 73q-3 2-2 6M98.5 62q3 2 3 6M97 73q3 2 2 6"/>
+    <path d="M44 112q-1 3 1 5M84 112q1 3-1 5"/>
+  </g>`;
 
 function eyes(mood) {
-  if (mood === 'sleepy') return `<path d="M42 58q6 4 12 0M74 58q6 4 12 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  if (mood === 'sleepy') return `<path d="M42 59q6 4 12 0M74 59q6 4 12 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M42 59l-2-1.5M86 59l2-1.5" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/>`;
   if (mood === 'celebrate') return `<path d="M42 60q6-8 12 0M74 60q6-8 12 0" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/>`;
-  return `<circle cx="48" cy="58" r="4.6" fill="${INK}"/><circle cx="80" cy="58" r="4.6" fill="${INK}"/><circle cx="49.6" cy="56.4" r="1.4" fill="#fff"/><circle cx="81.6" cy="56.4" r="1.4" fill="#fff"/>`;
+  const brow = mood === 'sad'
+    ? `<path d="M41 49q5-3 10 0M77 49q5-3 10 0" stroke="${FUR_LINE}" stroke-width="2" fill="none" stroke-linecap="round" transform="rotate(8 46 49) rotate(-16 82 49)"/>`
+    : `<path d="M42 48q5-3 10-1M76 47q5-2 10 1" stroke="${FUR_LINE}" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".55"/>`;
+  return `${brow}
+    <ellipse cx="48" cy="58" rx="5.6" ry="6.6" fill="${INK}"/><ellipse cx="80" cy="58" rx="5.6" ry="6.6" fill="${INK}"/>
+    <ellipse cx="48" cy="60" rx="4" ry="4.4" fill="#5B3B44" opacity=".55"/><ellipse cx="80" cy="60" rx="4" ry="4.4" fill="#5B3B44" opacity=".55"/>
+    <circle cx="50.2" cy="55.4" r="2.2" fill="#fff"/><circle cx="82.2" cy="55.4" r="2.2" fill="#fff"/>
+    <circle cx="46.2" cy="61.2" r="1" fill="#fff" opacity=".85"/><circle cx="78.2" cy="61.2" r="1" fill="#fff" opacity=".85"/>`;
 }
 
 function mouth(mood) {
+  const philtrum = `<path d="M64 71.5v3.5" stroke="${NOSE}" stroke-width="2" stroke-linecap="round"/>`;
   switch (mood) {
-    case 'sad': return `<path d="M58 80q6-5 12 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
-    case 'sleepy': return `<ellipse cx="64" cy="80" rx="3" ry="3.6" fill="${INK}"/>`;
-    case 'celebrate': return `<path d="M55 74q9 13 18 0Z" fill="${INK}"/><path d="M59 79q5 4 10 0" fill="#F7B6CF"/>`;
-    case 'cheer': return `<path d="M56 75q8 9 16 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
-    default: return `<path d="M58 76q6 6 12 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+    case 'sad': return philtrum + `<path d="M57.5 80q6.5-5 13 0" stroke="${NOSE}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+    case 'sleepy': return philtrum + `<ellipse cx="64" cy="79" rx="2.6" ry="3.2" fill="${NOSE}"/>`;
+    case 'celebrate': return `<path d="M64 71.5v2" stroke="${NOSE}" stroke-width="2" stroke-linecap="round"/><path d="M55.5 74.5q8.5 12.5 17 0Z" fill="${NOSE}"/><path d="M59.5 79.5q4.5 3.8 9 0q-4.5-2-9 0Z" fill="#F39BB3"/>`;
+    case 'cheer': return philtrum + `<path d="M56 75q4 5 8 0q4 5 8 0" stroke="${NOSE}" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M61 76.5q3 3.5 6 0" fill="#F39BB3"/>`;
+    default: return philtrum + `<path d="M57.5 75q3.2 3.6 6.5 0q3.3 3.6 6.5 0" stroke="${NOSE}" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
   }
 }
 
 function extras(mood) {
   if (mood === 'sleepy') return `<text x="98" y="30" font-family="Baloo 2, sans-serif" font-size="16" font-weight="800" fill="#7B66C9">z</text><text x="108" y="18" font-family="Baloo 2, sans-serif" font-size="12" font-weight="800" fill="#B9A8E8">z</text>`;
-  if (mood === 'celebrate') return `<path d="M16 34l4 4M112 34l-4 4M10 54h6M112 54h6" stroke="#F7B6CF" stroke-width="3" stroke-linecap="round"/>`;
-  if (mood === 'sad') return `<path d="M88 62q2 6 0 9q-3-3 0-9Z" fill="#BFE0F5"/>`;
+  if (mood === 'celebrate') return `<path d="M14 30l4 4M114 30l-4 4M8 52h6M114 52h6" stroke="#F7B6CF" stroke-width="3" stroke-linecap="round"/><path d="M20 14l1.6 3.4 3.4 1.6-3.4 1.6L20 24l-1.6-3.4L15 19l3.4-1.6Z" fill="#F7D774"/><path d="M110 10l1.3 2.7 2.7 1.3-2.7 1.3-1.3 2.7-1.3-2.7-2.7-1.3 2.7-1.3Z" fill="#B9A8E8"/>`;
+  if (mood === 'sad') return `<path d="M87.5 63q2.6 6.5 0 10q-3.4-3.5 0-10Z" fill="#9FD0EE"/><circle cx="86.8" cy="69" r=".9" fill="#fff"/>`;
   return '';
 }
 
-function arms(mood) {
+// Tay: giơ lên khi vui/cổ vũ, buông xuống ôm bụng khi bình thường. Có đệm lòng bàn tay.
+function arms(mood, id) {
   if (mood === 'celebrate' || mood === 'cheer') {
-    return `<ellipse cx="26" cy="92" rx="9" ry="15" fill="${FUR}" transform="rotate(35 26 92)"/><ellipse cx="102" cy="92" rx="9" ry="15" fill="${FUR}" transform="rotate(-35 102 92)"/>`;
+    return `<g><ellipse cx="25" cy="90" rx="9.5" ry="15.5" fill="url(#${id}b)" transform="rotate(38 25 90)"/><ellipse cx="18.5" cy="80" rx="4.6" ry="3.8" fill="${PAD}" transform="rotate(38 18.5 80)"/></g>
+      <g><ellipse cx="103" cy="90" rx="9.5" ry="15.5" fill="url(#${id}b)" transform="rotate(-38 103 90)"/><ellipse cx="109.5" cy="80" rx="4.6" ry="3.8" fill="${PAD}" transform="rotate(-38 109.5 80)"/></g>`;
   }
-  return `<ellipse cx="32" cy="104" rx="9" ry="13" fill="${FUR}"/><ellipse cx="96" cy="104" rx="9" ry="13" fill="${FUR}"/>`;
+  return `<ellipse cx="35" cy="104" rx="9.5" ry="13.5" fill="url(#${id}b)" transform="rotate(14 35 104)"/>
+    <ellipse cx="93" cy="104" rx="9.5" ry="13.5" fill="url(#${id}b)" transform="rotate(-14 93 104)"/>
+    <path d="M37 114q2 2 5 1M91 114q-2 2-5 1" stroke="${FUR_LINE}" stroke-width="1.2" fill="none" opacity=".5" stroke-linecap="round"/>`;
 }
+
+// Chân ngồi: hai bàn chân tròn có đệm hồng
+const feet = (id) => `<ellipse cx="45" cy="121" rx="12" ry="7.5" fill="url(#${id}b)"/><ellipse cx="83" cy="121" rx="12" ry="7.5" fill="url(#${id}b)"/>
+    <ellipse cx="45" cy="122" rx="5.2" ry="3.6" fill="${PAD}"/><ellipse cx="83" cy="122" rx="5.2" ry="3.6" fill="${PAD}"/>
+    <g fill="${PAD}"><circle cx="38.5" cy="118" r="1.7"/><circle cx="42.5" cy="116.6" r="1.7"/><circle cx="47.5" cy="116.6" r="1.7"/><circle cx="51.5" cy="118" r="1.7"/>
+    <circle cx="76.5" cy="118" r="1.7"/><circle cx="80.5" cy="116.6" r="1.7"/><circle cx="85.5" cy="116.6" r="1.7"/><circle cx="89.5" cy="118" r="1.7"/></g>`;
 
 // Đồ mua bằng mật ong (xem core/rewards.js)
 export const HATS = {
@@ -63,20 +105,25 @@ function accessory(course, hat) {
 }
 
 export function mascotSvg({ mood = 'happy', course = 'de', label = 'Gấu Bông', hat = defaultHat } = {}) {
+  const id = `bong${uid++}`;
   return `<svg viewBox="0 -6 128 134" role="img" aria-label="${label}">
-    <ellipse cx="64" cy="122" rx="34" ry="4" fill="#3A3550" opacity=".08"/>
-    <circle cx="30" cy="34" r="14" fill="${FUR}"/><circle cx="30" cy="34" r="7" fill="${CHEEK}"/>
-    <circle cx="98" cy="34" r="14" fill="${FUR}"/><circle cx="98" cy="34" r="7" fill="${CHEEK}"/>
-    <ellipse cx="64" cy="108" rx="30" ry="18" fill="${FUR}"/>
-    <ellipse cx="64" cy="112" rx="16" ry="10" fill="${MUZZLE}"/>
-    ${arms(mood)}
-    <circle cx="64" cy="62" r="36" fill="${FUR}"/>
-    <ellipse cx="64" cy="74" rx="17" ry="13" fill="${MUZZLE}"/>
-    <ellipse cx="64" cy="68" rx="5.5" ry="4" fill="${FUR_DARK}"/>
+    ${defs(id)}
+    <ellipse cx="64" cy="126" rx="38" ry="4.5" fill="#3A3550" opacity=".1"/>
+    <circle cx="30" cy="34" r="14" fill="url(#${id}f)"/><circle cx="31" cy="35" r="7.5" fill="url(#${id}e)"/>
+    <circle cx="98" cy="34" r="14" fill="url(#${id}f)"/><circle cx="97" cy="35" r="7.5" fill="url(#${id}e)"/>
+    <path d="M34 104q0-22 30-22t30 22q0 18-30 18t-30-18Z" fill="url(#${id}b)"/>
+    <ellipse cx="64" cy="108" rx="17" ry="12" fill="url(#${id}m)"/>
+    ${feet(id)}
+    ${arms(mood, id)}
+    <ellipse cx="64" cy="61" rx="37" ry="35" fill="url(#${id}f)"/>
+    <ellipse cx="64" cy="75" rx="17.5" ry="13" fill="url(#${id}m)"/>
+    <path d="M58.5 67.5q5.5-3 11 0q.5 4-5.5 5.5q-6-1.5-5.5-5.5Z" fill="url(#${id}n)"/>
+    <ellipse cx="62" cy="67.8" rx="2.2" ry="1.1" fill="#fff" opacity=".55"/>
     ${eyes(mood)}
-    <ellipse cx="40" cy="72" rx="6" ry="4" fill="${CHEEK}" opacity=".85"/>
-    <ellipse cx="88" cy="72" rx="6" ry="4" fill="${CHEEK}" opacity=".85"/>
+    <ellipse cx="38.5" cy="72" rx="8" ry="5.5" fill="url(#${id}c)"/>
+    <ellipse cx="89.5" cy="72" rx="8" ry="5.5" fill="url(#${id}c)"/>
     ${mouth(mood)}
+    ${tufts(!(course === 'de' && (!hat || hat === 'glasses' || hat === 'bow')) && !(hat && hat !== 'glasses' && hat !== 'bow'))}
     ${accessory(course, hat)}
     ${HATS[hat] || ''}
     ${extras(mood)}

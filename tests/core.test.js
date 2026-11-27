@@ -1,5 +1,6 @@
 import { group, test, assert, eq } from './harness.js';
-import { newCard, review, GRADE, fastTrackCard, isDue, isMastered } from '../app/core/srs.js';
+import { newCard, review, GRADE, fastTrackCard, isDue, isMastered, gradeFromGame, gameDistractors, GAME_SLOW_MS } from '../app/core/srs.js';
+import { balloonRounds, spellTiles, spellable, memoryDeck } from '../app/games/arcade.js';
 import { addDays, diffDays, weekdayMon0, startOfWeek } from '../app/core/dates.js';
 import { grade, scoreToGrade } from '../app/core/grading.js';
 import { de } from '../app/lang/de.js';
@@ -489,5 +490,44 @@ group('Phần thưởng mật ong', () => {
   test('mọi món trong tiệm có id riêng, giá dương, slot hợp lệ', () => {
     eq(new Set(SHOP.map((x) => x.id)).size, SHOP.length);
     assert(SHOP.every((x) => x.cost > 0 && ['hat', 'decor', 'burst'].includes(x.slot)));
+  });
+});
+
+group('Game mới và ôn kiểu game', () => {
+  const V = Array.from({ length: 10 }, (_, i) => ({ id: 'x' + i, lemma: 'word' + 'abcdefghij'[i], meaning_vi: 'nghĩa ' + i, pos: i % 2 ? 'noun' : 'verb' }));
+  test('bóng bay: mỗi lượt 4 bóng, có đúng 1 đáp án, không trùng nghĩa', () => {
+    const r = balloonRounds(V, 8);
+    eq(r.length, 8);
+    for (const x of r) {
+      eq(x.options.length, 4);
+      eq(x.options.filter((o) => o.id === x.answer.id).length, 1);
+      eq(new Set(x.options.map((o) => o.meaning_vi)).size, 4);
+    }
+  });
+  test('đánh vần: chỉ nhận từ đơn 3–12 chữ; ô chữ chứa đủ chữ của từ + 2 chữ thừa', () => {
+    assert(spellable({ lemma: 'Käse' }) && spellable({ lemma: 'museum' }));
+    assert(!spellable({ lemma: 'ice cream' }) && !spellable({ lemma: 'Spannungsbogen' }) && !spellable({ lemma: 'go' }));
+    const t = spellTiles('Käse', 2);
+    eq(t.length, 6);
+    const chars = t.map((x) => x.ch);
+    for (const ch of 'Käse') assert(chars.includes(ch), ch);
+  });
+  test('lật thẻ: 6 cặp = 12 thẻ, mỗi từ có 1 thẻ từ + 1 thẻ nghĩa', () => {
+    const d = memoryDeck(V, 6);
+    eq(d.length, 12);
+    const keys = new Set(d.map((c) => c.key));
+    eq(keys.size, 6);
+    for (const k of keys) eq(d.filter((c) => c.key === k).map((c) => c.kind).sort().join(), 'meaning,word');
+  });
+  test('ôn kiểu game: sai = Quên, đúng nhanh = Nhớ, đúng chậm = Khó, không bao giờ Dễ', () => {
+    eq(gradeFromGame(false, 500), GRADE.AGAIN);
+    eq(gradeFromGame(true, 2000), GRADE.GOOD);
+    eq(gradeFromGame(true, GAME_SLOW_MS + 1), GRADE.HARD);
+  });
+  test('ôn kiểu game: 3 phương án nhiễu khác nghĩa, ưu tiên cùng từ loại', () => {
+    const d = gameDistractors(V[1], V, 3);
+    eq(d.length, 3);
+    assert(d.every((x) => x.id !== V[1].id && x.meaning_vi !== V[1].meaning_vi));
+    assert(d.every((x) => x.pos === 'noun'));
   });
 });

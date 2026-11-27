@@ -6,6 +6,7 @@ import { flatUnits } from '../core/content.js';
 import { unitStatuses } from '../core/unlock.js';
 import { LANGS } from '../lang/index.js';
 import { toast } from '../ui/fx.js';
+import { mascotEl } from '../ui/mascot.js';
 
 const STATUS_VI = { done: 'đã xong', open: 'đang mở', locked: 'đang khóa', soon: 'sắp có nội dung' };
 
@@ -20,7 +21,7 @@ export async function pathScreen(view) {
     h('p', { class: 'muted small' }, 'Qua mỗi unit khi đạt từ 80% ở bài kiểm tra. Unit "sắp có" sẽ được viết ở các giai đoạn sau.'));
   const path = h('div', { class: 'path' });
   for (const lv of data.course.levels) {
-    add(path, h('div', { class: 'level-head' }, h('span', { class: `pill ${course}` }, lv.id), h('b', {}, lv.title_vi)));
+    add(path, h('div', { class: 'level-head' }, h('span', { class: `pill ${course}` }, lv.id), h('b', {}, lv.title_vi), h('span', { class: 'level-flags', 'aria-hidden': 'true' })));
     for (const u of units.filter((x) => x.level === lv.id)) {
       const s = st.get(u.id);
       const dot = h('span', { class: 'dot' }, s === 'done' ? icon('check') : s === 'locked' ? icon('lock') : String(u.order));
@@ -29,6 +30,9 @@ export async function pathScreen(view) {
         suggestFast ? h('span', { class: 'pill', style: { marginTop: '4px' } }, icon('zap'), 'Gợi ý: Đi nhanh') : null);
       const indent = `${[0, 16, 30, 16][u.order % 4]}%`;
       const attrs = { class: `node ${s}`, 'aria-label': `${u.title}, ${STATUS_VI[s]}` };
+      // Đồ trang trí nhỏ dọc đường (chỉ để nhìn), đặt ở phía trống của đường đi
+      if (u.order % 3 === 1) add(path, h('div', { class: `path-deco pd${(u.order + lv.id.charCodeAt(0)) % 6} ${u.order % 4 === 1 ? 'right' : 'left'}`, 'aria-hidden': 'true' }));
+      if (s === 'open') add(path, h('div', { class: 'here', style: { marginLeft: indent }, 'aria-hidden': 'true' }, mascotEl({ mood: 'cheer', course }), h('span', { class: 'here-bubble' }, 'Học tiếp ở đây!')));
       if (s === 'open' || s === 'done') add(path, h('a', { ...attrs, href: `#/unit/${u.id}`, style: { marginLeft: indent } }, dot, label));
       else add(path, h('button', { ...attrs, style: { marginLeft: indent, background: 'none', border: 0, textAlign: 'left', width: `calc(100% - ${indent})`, cursor: 'pointer' },
         onclick: () => toast(s === 'soon' ? 'Unit này sẽ có ở giai đoạn sau.' : 'Qua unit trước (≥ 80%) để mở unit này.') }, dot, label));

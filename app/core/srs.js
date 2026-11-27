@@ -88,3 +88,21 @@ export function isDue(card, today) {
 export function isMastered(card) {
   return !card.learning && card.interval >= 21;
 }
+
+// Ôn thẻ kiểu game (chọn 1 trong 4): đúng và nhanh = Nhớ, đúng nhưng chậm = Khó, sai = Quên.
+// Không cho "Dễ" vì trắc nghiệm dễ hơn tự nhớ ra; thẻ mới học vẫn cần ôn kiểu lật để lên mức cao.
+export const GAME_SLOW_MS = 8000;
+export function gradeFromGame(ok, ms) {
+  if (!ok) return GRADE.AGAIN;
+  return ms > GAME_SLOW_MS ? GRADE.HARD : GRADE.GOOD;
+}
+
+// Chọn 3 phương án nhiễu cho một mục: ưu tiên cùng từ loại, khác nghĩa
+export function gameDistractors(item, pool, n = 3, rnd = Math.random) {
+  const others = pool.filter((x) => x.id !== item.id && x.meaning_vi !== item.meaning_vi && x.lemma !== item.lemma);
+  const same = others.filter((x) => x.pos === item.pos);
+  const pick = (arr) => arr.map((x) => [rnd(), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
+  const out = pick(same).slice(0, n);
+  for (const x of pick(others)) { if (out.length >= n) break; if (!out.includes(x)) out.push(x); }
+  return out;
+}

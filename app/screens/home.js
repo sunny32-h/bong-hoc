@@ -102,6 +102,7 @@ export async function homeScreen(view) {
         h('li', {}, icon('flame'), ` Chuỗi riêng: ${currentCourseStreak(s.courses[b.course], t)} ngày`)),
       h('div', { class: 'row', style: { marginTop: '12px', flexWrap: 'wrap' } },
         h('a', { class: 'btn primary', href: `#/review?c=${b.course}`, onclick: () => (s.activeCourse = b.course) }, icon('cards'), 'Ôn thẻ'),
+        h('a', { class: 'btn secondary', href: `#/review?c=${b.course}&mode=game`, onclick: () => (s.activeCourse = b.course) }, icon('gamepad'), 'Ôn kiểu game'),
         b.role === 'main' && sum.nextUnit ? h('a', { class: 'btn secondary', href: `#/unit/${sum.nextUnit.id}` }, 'Vào bài') : null,
         isDone ? h('span', { class: 'pill' }, icon('check'), 'Đã học hôm nay') : null));
     add(view, card);

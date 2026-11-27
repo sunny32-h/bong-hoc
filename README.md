@@ -113,7 +113,7 @@ index.html, manifest.webmanifest, sw.js   khung trang, cài như app, chạy off
 assets/css/app.css                        giao diện, bảng màu (biến CSS)
 app/core/      bộ máy chung: ôn lặp lại (srs.js), chấm điểm, mở khóa, chuỗi ngày, cognate guard (session.js)…
 app/lang/      mô-đun ngôn ngữ: de.js, en.js (thêm ngôn ngữ thứ 3: thêm file ở đây)
-app/games/     13 dạng game (7 chung, Der-Die-Das, Kasus, Vị trí động từ, A/An, Cặp âm tối thiểu, Dòng thời gian các thì) + Boss
+app/games/     16 dạng game (10 chung, gồm Bóng bay, Lật thẻ trí nhớ, Đánh vần; Der-Die-Das, Kasus, Vị trí động từ, A/An, Cặp âm tối thiểu, Dòng thời gian các thì) + Boss
 app/screens/   các màn hình
 app/ui/        thành phần giao diện, mascot gấu Bông, icon, âm thanh (sound.js), hiệu ứng phần thưởng (reward.js)
 courses/de/, courses/en/   nội dung: course.json (lộ trình) + mỗi unit một file JSON + drills.json (bài luyện riêng)

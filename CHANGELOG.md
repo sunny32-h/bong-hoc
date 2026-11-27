@@ -1,5 +1,12 @@
 # Nhật ký thay đổi
 
+## Gấu Bông mới, game mới, ôn kiểu game — 2026-11-28
+- **Vẽ lại gấu Bông:** lông có khối (đổ sáng – tối), tai trong hồng, mắt to long lanh hai đốm sáng, mũi bóng, má hồng mờ, lông tơ ở mép đầu, bụng kem, bàn chân có đệm hồng. Giữ đủ 5 biểu cảm, khăn, mũ len, và mọi món ở Tiệm của Bông vẫn vừa.
+- **3 game mới cho mọi unit:** Bóng bay (chạm đúng từ trước khi bóng bay mất), Lật thẻ trí nhớ (tìm cặp từ – nghĩa; chỉ tính sai khi đã từng thấy thẻ đó), Đánh vần (xếp chữ cái thành từ, có 2 chữ thừa). Máy bật "Giảm chuyển động" thì bóng đứng yên, không tính giờ.
+- **Ôn thẻ kiểu game:** chọn 1 trong 4, có đồng hồ, combo và mật ong. Đúng và nhanh = "Nhớ", đúng nhưng quá 8 giây = "Khó", sai = "Quên"; không bao giờ chấm "Dễ" vì trắc nghiệm dễ hơn tự nhớ. Phương án nhiễu ưu tiên từ đã học, cùng từ loại. Nút "Ôn kiểu game" ở trang chủ và công tắc Lật thẻ / Kiểu game ở màn Ôn thẻ.
+- **Trang trí thêm:** dây cờ đuôi nheo dưới thanh trên cùng và ở đầu mỗi cấp, sticker sao/tim ở góc thẻ, ngôi sao nhỏ cạnh tiêu đề, tai gấu trên tab đang chọn, hoa – cây – nấm – mây – dấu chân gấu dọc Lộ trình, Bông đứng chờ ở bài đang mở. Tắt "Lấp lánh" trong Cài đặt thì bớt trang trí.
+- Kiểm thử: 112 test qua (thêm 5 test); quét tự động 479 màn hình (3 game mới × mọi unit, ôn kiểu game) không lỗi JavaScript.
+
 ## Cấp C2 — 2026-11-28
 - **Đề cương C2 mới** (`docs/C2_DE_XUAT.md`): 10 unit mỗi khóa, tập trung vào sắc thái, văn phong, diễn đạt lại và kỹ năng làm bài thi; hướng dẫn bằng ngôn ngữ đích, tiếng Việt nằm sau nút.
 - **Đức C2, 10 unit:** tiểu từ tình thái (ja, doch, eben, halt, wohl…), mệnh đề phân từ (Kaum angekommen, …), viết lại văn danh từ ↔ văn động từ, vorausgesetzt / angenommen / infolgedessen / nichtsdestotrotz, thành ngữ, tầng văn phong, cấu trúc nhượng bộ (wenngleich, so … auch, mag … auch), Futur II, hätte … tun müssen, thư bạn đọc.

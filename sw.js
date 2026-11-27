@@ -1,6 +1,6 @@
 // Service worker: giữ bản sao app để dùng offline sau lần mở đầu.
 // Đổi VERSION mỗi khi cập nhật app để máy tải bản mới.
-const VERSION = 'v12-c2';
+const VERSION = 'v13-gau-moi';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
@@ -14,7 +14,7 @@ const SHELL_FILES = [
   'app/core/streak.js', 'app/core/unlock.js', 'app/core/session.js', 'app/core/plan.js', 'app/core/ics.js',
   'app/core/content.js', 'app/core/tts.js', 'app/core/recorder.js',
   'app/lang/index.js', 'app/lang/de.js', 'app/lang/en.js',
-  'app/ui/dom.js', 'app/ui/icons.js', 'app/ui/mascot.js', 'app/ui/fx.js', 'app/ui/widgets.js', 'app/ui/sound.js', 'app/ui/reward.js', 'app/core/rewards.js', 'app/screens/shop.js',
+  'app/ui/dom.js', 'app/ui/icons.js', 'app/ui/mascot.js', 'app/ui/fx.js', 'app/ui/widgets.js', 'app/ui/sound.js', 'app/games/arcade.js', 'app/ui/reward.js', 'app/core/rewards.js', 'app/screens/shop.js',
   'app/games/index.js', 'app/games/basic.js', 'app/games/story.js', 'app/games/rush.js', 'app/games/drills.js',
   'app/core/extras.js', 'app/core/badges.js', 'app/screens/bridge.js', 'app/screens/travel.js', 'app/screens/ielts.js', 'app/core/weak.js', 'app/screens/weak.js',
   'app/screens/home.js', 'app/screens/path.js', 'app/screens/unit.js', 'app/screens/game.js', 'app/screens/test.js',

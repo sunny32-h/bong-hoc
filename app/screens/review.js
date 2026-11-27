@@ -4,13 +4,15 @@ import { icon } from '../ui/icons.js';
 import { store, today, courseData, commit, studied, skill, startTimer } from '../store.js';
 import { LANGS, getLang } from '../lang/index.js';
 import { dueCards, pickNewCards, introduceCard, guardBoundary, itemOfCard } from '../core/session.js';
-import { review, GRADE } from '../core/srs.js';
+import { review, GRADE, gradeFromGame, gameDistractors, GAME_SLOW_MS } from '../core/srs.js';
 import { learnedItems, allItems } from '../core/content.js';
 import { grade, scoreToGrade } from '../core/grading.js';
 import { speakButtons, textInput, wordLabel, ipaText, mascotSays, say } from '../ui/widgets.js';
 import { confetti } from '../ui/fx.js';
 import { sfx } from '../ui/sound.js';
-import { gainHoney, rewardModal } from '../ui/reward.js';
+import { gainHoney, rewardModal, comboMeter, burst } from '../ui/reward.js';
+import { comboNext, rewardsOf } from '../core/rewards.js';
+import { shuffle } from '../ui/dom.js';
 
 const GRADES = [
   [GRADE.AGAIN, 'Quên', 'lại ngay'], [GRADE.HARD, 'Khó', ''], [GRADE.GOOD, 'Nhớ', ''], [GRADE.EASY, 'Dễ', ''],
@@ -19,6 +21,7 @@ const GRADES = [
 export async function reviewScreen(view, { query, onCleanup }) {
   const s = store.state;
   const busy = query.get('busy') === '1';
+  const gameMode = query.get('mode') === 'game';
   const course = query.get('c') || s.activeCourse;
   if (s.activeCourse !== course) { s.activeCourse = course; document.documentElement.dataset.course = course; }
   const L = LANGS[course];
@@ -49,6 +52,14 @@ export async function reviewScreen(view, { query, onCleanup }) {
   add(view, h('div', { class: 'row between' },
     h('h1', { style: { margin: 0 } }, busy ? `Hôm nay bận · ${L.label}` : `Ôn thẻ · ${L.name}`),
     h('span', { class: `pill ${course}` }, L.label)));
+  // Chọn kiểu ôn: lật thẻ (tự nhớ) hoặc game (chọn nhanh 1 trong 4)
+  const qs = (m) => `#/review?c=${course}${busy ? '&busy=1' : ''}${m ? '&mode=game' : ''}`;
+  add(view, h('div', { class: 'seg-ctrl review-mode', role: 'group', 'aria-label': 'Kiểu ôn' },
+    h('a', { class: 'seg-link', href: qs(false), 'aria-pressed': String(!gameMode) }, icon('cards'), ' Lật thẻ'),
+    h('a', { class: 'seg-link', href: qs(true), 'aria-pressed': String(gameMode) }, icon('gamepad'), ' Kiểu game')));
+  const meter = gameMode ? comboMeter() : null;
+  let combo = 0;
+  if (meter) add(view, meter.el);
   const bar = h('span', { style: { width: '0%' } });
   const counter = h('p', { class: 'muted small' });
   const area = h('div');
@@ -65,7 +76,56 @@ export async function reviewScreen(view, { query, onCleanup }) {
     if (!item) return next();
     if (!s.cards[q.cid]) introduceCard(s, course, q.cid, item, t);
     counter.textContent = `Còn ${queue.length + 1} thẻ${q.isNew ? ' · thẻ mới' : ''}${s.cards[q.cid].hard ? ' · thẻ khó' : ''}`;
-    renderCard(q, item, dir);
+    if (gameMode) renderGameCard(q, item, dir); else renderCard(q, item, dir);
+  }
+
+  // Ôn kiểu game: hiện từ (hoặc nghĩa), chọn 1 trong 4, có đồng hồ và combo
+  // Phương án nhiễu: ưu tiên từ đã học (đỡ gặp từ lạ), thiếu thì lấy cả khóa
+  const learnedPool = [...learnedItems(data.units, s.courses[course]).values()].filter((x) => x.meaning_vi && x.lemma);
+  const pool = learnedPool.length >= 12 ? learnedPool : [...items.values()].filter((x) => x.meaning_vi && x.lemma);
+  function renderGameCard(q, item, dir) {
+    const L2 = getLang(course);
+    const options = shuffle([item, ...gameDistractors(item, pool)]);
+    const askWord = dir === 'recog';
+    const started = performance.now();
+    let answered = false;
+    const timeBar = h('span', {});
+    const fb = h('div', { style: { minHeight: '56px' } });
+    const choices = h('div', { class: 'choices game-choices' });
+    for (const o of options) {
+      const b = h('button', { class: 'choice', lang: askWord ? null : course, onclick: () => pick(o, b) }, askWord ? o.meaning_vi : wordLabel(o, course));
+      add(choices, b);
+    }
+    const pick = (o, b) => {
+      if (answered) return;
+      answered = true;
+      const ms = performance.now() - started;
+      const ok = o.id === item.id;
+      const g = gradeFromGame(ok, ms);
+      timeBar.style.animationPlayState = 'paused';
+      for (const x of choices.children) x.disabled = true;
+      b.classList.add(ok ? 'right' : 'retry');
+      if (!ok) [...choices.children][options.indexOf(item)].classList.add('right');
+      combo = comboNext(combo, ok);
+      const r = rewardsOf(s); if (combo > r.bestCombo) r.bestCombo = combo;
+      sfx(ok ? 'correct' : 'wrong');
+      if (ok) burst(b);
+      meter.update(combo, ok, b);
+      say(L2.speakText(item), course);
+      fill(fb, h('p', { class: 'small', style: { margin: '8px 0' } },
+        ok ? (g === GRADE.GOOD ? 'Đúng và nhanh! Thẻ được chấm "Nhớ".' : 'Đúng, nhưng hơi lâu: chấm "Khó" để ôn sớm hơn.') : `Là: ${L2.display(item)} = ${item.meaning_vi}. Thẻ sẽ quay lại sớm.`),
+        h('button', { class: 'btn primary block', onclick: () => rate(q, g, true) }, 'Tiếp', icon('arrowRight')));
+      fb.querySelector('button').focus();
+    };
+    fill(area,
+      h('div', { class: 'game-card review-game' },
+        h('div', { class: 'rush-timer review-timer', 'aria-hidden': 'true' }, Object.assign(timeBar, { style: `animation-duration:${GAME_SLOW_MS}ms` })),
+        h('p', { class: 'small muted', style: { margin: 0 } }, askWord ? 'Nghĩa của từ này là gì?' : `Từ ${LANGS[course].name.toLowerCase()} nào có nghĩa này?`),
+        askWord
+          ? h('div', { class: 'word review-word', lang: course }, wordLabel(item, course), ' ', speakButtons(L2.speakText(item), course, { compact: true }))
+          : h('div', { class: 'word review-word' }, item.meaning_vi),
+        choices, fb));
+    if (askWord) say(L2.speakText(item), course);
   }
 
   function back(item) {
@@ -130,14 +190,14 @@ export async function reviewScreen(view, { query, onCleanup }) {
   }
 
   const gradesElOf = () => area.querySelector('.grades') || area;
-  function rate(q, g) {
+  function rate(q, g, fromGame = false) {
     const res = review(s.cards[q.cid], g, t);
     s.cards[q.cid] = res.card;
     s.reviewLog.push([q.cid, new Date().toISOString(), g]);
     if (s.reviewLog.length > 20000) s.reviewLog.splice(0, s.reviewLog.length - 20000);
     skill(course, 'vocab', g >= GRADE.GOOD ? 1 : 0, 1);
     doneCount++;
-    if (g >= GRADE.GOOD) { rightCount++; sfx('correct'); gainHoney(1, gradesElOf()); } else sfx('pop');
+    if (g >= GRADE.GOOD) { rightCount++; if (!fromGame) { sfx('correct'); gainHoney(1, gradesElOf()); } } else if (!fromGame) sfx('pop');
     shown.push(q.cid);
     if (res.requeue && (requeues[q.cid] || 0) < 3) {
       requeues[q.cid] = (requeues[q.cid] || 0) + 1;
@@ -151,7 +211,7 @@ export async function reviewScreen(view, { query, onCleanup }) {
     if (shown.length) {
       s.lastTail = { day: t, course, groups: shown.slice(-5).map(groupOf) };
       studied(course);
-      if (doneCount >= 5) rewardModal({ title: 'Ôn xong rồi!', course, honey: rightCount, mood: doneCount >= 10 ? 'celebrate' : 'cheer', lines: [`${doneCount} lượt ôn · nhớ ngay ${rightCount}`, 'Mỗi thẻ nhớ được = 1 hũ mật.'] });
+      if (doneCount >= 5) rewardModal({ title: 'Ôn xong rồi!', course, honey: meter ? meter.earned : rightCount, mood: doneCount >= 10 ? 'celebrate' : 'cheer', lines: [`${doneCount} lượt ôn · nhớ ngay ${rightCount}`, meter ? `Combo dài nhất từ trước tới giờ: ${rewardsOf(s).bestCombo}` : 'Mỗi thẻ nhớ được = 1 hũ mật.'] });
     } else if (busy) {
       studied(course);
     }
