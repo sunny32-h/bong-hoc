@@ -1,0 +1,735 @@
+{
+  "id": "en-c2-u09",
+  "level": "C2",
+  "order": 9,
+  "title": "Reviews",
+  "title_vi": "Bài đánh giá",
+  "can_do": [
+    "I can write a well-organized review of a restaurant, hotel, tour or book, as in Part 2 of the C2 Proficiency Writing paper.",
+    "I can use precise adverb-adjective collocations to evaluate (deeply moving, utterly predictable, highly recommended).",
+    "I can balance praise and criticism and give a clear recommendation."
+  ],
+  "can_do_vi": [
+    "Tôi viết được bài đánh giá có bố cục tốt về nhà hàng, khách sạn, tour hay sách, như Part 2 bài Writing đề C2 Proficiency.",
+    "Tôi dùng chính xác các cụm trạng từ + tính từ để đánh giá (deeply moving, utterly predictable, highly recommended).",
+    "Tôi cân bằng được khen và chê và đưa ra lời khuyên rõ ràng."
+  ],
+  "vocab": [
+    {
+      "noun": "verdict",
+      "art": "a",
+      "pl": "verdicts",
+      "ps": "s",
+      "vi": "kết luận, nhận định cuối",
+      "ex": "My verdict: worth every penny.",
+      "exvi": "Kết luận của tôi: đáng đồng tiền bát gạo."
+    },
+    {
+      "noun": "highlight",
+      "art": "a",
+      "pl": "highlights",
+      "ps": "s",
+      "vi": "điểm nhấn, phần hay nhất",
+      "ex": "The highlight of the tour was the sunset over the river.",
+      "exvi": "Điểm nhấn của tour là hoàng hôn trên sông."
+    },
+    {
+      "noun": "disappointment",
+      "art": "a",
+      "pl": "disappointments",
+      "ps": "s",
+      "vi": "sự thất vọng; điều gây thất vọng",
+      "ex": "After all the hype, the show was a disappointment.",
+      "exvi": "Sau bao lời quảng cáo, buổi diễn gây thất vọng."
+    },
+    {
+      "noun": "gem",
+      "art": "a",
+      "pl": "gems",
+      "ps": "z",
+      "vi": "viên ngọc (nơi tuyệt vời ít người biết)",
+      "ex": "This little café is a hidden gem.",
+      "exvi": "Quán cà phê nhỏ này là viên ngọc ẩn."
+    },
+    {
+      "noun": "ambience",
+      "nopl": true,
+      "vi": "không khí, bầu không khí (nơi chốn)",
+      "ex": "The restaurant has a relaxed ambience.",
+      "exvi": "Nhà hàng có không khí thư thái."
+    },
+    {
+      "noun": "critique",
+      "art": "a",
+      "pl": "critiques",
+      "ps": "s",
+      "vi": "bài phê bình",
+      "ex": "Her critique of the book was fair and detailed.",
+      "exvi": "Bài phê bình cuốn sách của cô ấy công bằng và chi tiết."
+    },
+    {
+      "noun": "platitude",
+      "art": "a",
+      "pl": "platitudes",
+      "ps": "z",
+      "vi": "câu sáo rỗng",
+      "ex": "Avoid platitudes such as \"a feast for the senses\".",
+      "exvi": "Tránh những câu sáo rỗng kiểu \"bữa tiệc cho các giác quan\"."
+    },
+    {
+      "noun": "standout",
+      "art": "a",
+      "pl": "standouts",
+      "ps": "s",
+      "vi": "thứ nổi bật nhất",
+      "ex": "The grilled fish was the standout of the meal.",
+      "exvi": "Món cá nướng là món nổi bật nhất bữa ăn."
+    },
+    {
+      "verb": "surpass",
+      "s3": "surpasses",
+      "past": "surpassed",
+      "vi": "vượt qua (kỳ vọng)",
+      "ex": "The food surpassed all our expectations.",
+      "exvi": "Đồ ăn vượt mọi kỳ vọng của chúng tôi."
+    },
+    {
+      "verb": "relish",
+      "s3": "relishes",
+      "past": "relished",
+      "vi": "thưởng thức, tận hưởng",
+      "ex": "We relished every moment of the cruise.",
+      "exvi": "Chúng tôi tận hưởng từng khoảnh khắc trên du thuyền."
+    },
+    {
+      "verb": "rave",
+      "s3": "raves",
+      "past": "raved",
+      "vi": "khen nức nở (rave about)",
+      "ex": "Everyone raves about the night market.",
+      "exvi": "Ai cũng khen nức nở chợ đêm."
+    },
+    {
+      "verb": "evoke",
+      "s3": "evokes",
+      "past": "evoked",
+      "vi": "gợi lên",
+      "ex": "The old streets evoke a sense of the past.",
+      "exvi": "Những con phố cổ gợi lên cảm giác về quá khứ."
+    },
+    {
+      "word": "subtle",
+      "pos": "adj",
+      "vi": "tinh tế, nhẹ nhàng",
+      "ex": "The décor is subtle but elegant.",
+      "exvi": "Trang trí nhẹ nhàng mà thanh lịch."
+    },
+    {
+      "word": "exorbitant",
+      "pos": "adj",
+      "vi": "cắt cổ (giá)",
+      "ex": "The prices at the famous rooftop bar are exorbitant.",
+      "exvi": "Giá ở quán bar sân thượng nổi tiếng đó cắt cổ."
+    },
+    {
+      "word": "lackluster",
+      "pos": "adj",
+      "vi": "nhạt nhòa, thiếu sức sống",
+      "ex": "The service was polite but lackluster.",
+      "exvi": "Phục vụ lịch sự nhưng nhạt nhòa."
+    },
+    {
+      "word": "sublime",
+      "pos": "adj",
+      "vi": "tuyệt diệu",
+      "ex": "The silk embroidery is sublime.",
+      "exvi": "Đồ thêu lụa thật tuyệt diệu."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-review-language",
+    "title": "Evaluative language in reviews",
+    "title_vi": "Ngôn ngữ đánh giá trong bài review",
+    "explain": [
+      "Part 2 of the C2 Proficiency Writing paper may ask for a review of 280–320 words. A good review informs, evaluates and recommends, in an engaging style.",
+      "Adverb + adjective collocations make evaluation precise: deeply moving, utterly predictable, highly recommended, thoroughly enjoyable, painfully slow, refreshingly honest, beautifully presented, wildly overrated.",
+      "Gradable vs. extreme adjectives: very/extremely go with gradable adjectives (very good); absolutely/utterly go with extreme adjectives (absolutely delicious, utterly exhausted). Avoid very delicious and absolutely good.",
+      "Balancing praise and criticism: While the food was exquisite, the service was lackluster. / The only letdown was … / If I had one criticism, it would be …",
+      "Recommending: I would wholeheartedly recommend … to anyone who … / It is well worth a visit, provided you … / Unless you enjoy crowds, give it a miss.",
+      "Avoid clichés (a feast for the senses, a hidden paradise) and vague words (nice, good, bad). Concrete details are more persuasive than adjectives."
+    ],
+    "explain_vi": [
+      "Part 2 bài Writing đề C2 Proficiency có thể yêu cầu viết review 280–320 từ. Review tốt vừa cung cấp thông tin, vừa đánh giá, vừa khuyên, giọng văn cuốn hút.",
+      "Cụm trạng từ + tính từ giúp đánh giá chính xác: deeply moving (vô cùng xúc động), utterly predictable (dễ đoán hoàn toàn), highly recommended (rất đáng thử), thoroughly enjoyable (thú vị trọn vẹn), painfully slow (chậm đến phát mệt), refreshingly honest (trung thực đến bất ngờ).",
+      "Tính từ thường và tính từ cực độ: very/extremely đi với tính từ thường (very good); absolutely/utterly đi với tính từ cực độ (absolutely delicious). Tránh very delicious, absolutely good.",
+      "Cân bằng khen chê: While the food was exquisite, the service was lackluster. / The only letdown was… (điều duy nhất gây thất vọng là…) / If I had one criticism, it would be…",
+      "Khuyên: I would wholeheartedly recommend… to anyone who… / It is well worth a visit, provided you… / Unless you enjoy crowds, give it a miss (trừ khi thích đông, đừng đến).",
+      "Tránh sáo ngữ (a feast for the senses, a hidden paradise) và từ mơ hồ (nice, good, bad). Chi tiết cụ thể thuyết phục hơn tính từ."
+    ],
+    "table": {
+      "head": [
+        "adverb + adjective",
+        "meaning"
+      ],
+      "rows": [
+        [
+          "deeply moving",
+          "makes you feel strong emotion"
+        ],
+        [
+          "utterly predictable",
+          "you know exactly what will happen"
+        ],
+        [
+          "thoroughly enjoyable",
+          "enjoyable from start to finish"
+        ],
+        [
+          "painfully slow",
+          "so slow it is frustrating"
+        ],
+        [
+          "refreshingly honest",
+          "honest in a surprising, pleasant way"
+        ],
+        [
+          "wildly overrated",
+          "much less good than people say"
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt hay dùng \"rất\", \"cực kỳ\" cho mọi tính từ; tiếng Anh C2 chọn trạng từ theo tính từ (collocation). Người Việt hay viết very delicious, very amazing (nên dùng absolutely), dùng nhiều sáo ngữ học thuộc (a feast for the senses) và review toàn khen hoặc toàn chê. Một review C2 tốt có chi tiết cụ thể và cả hai mặt.",
+    "correct": [
+      "The performance was deeply moving.",
+      "The plot was utterly predictable, but the acting was superb.",
+      "While the food was exquisite, the service was lackluster.",
+      "I would wholeheartedly recommend this tour to anyone interested in history."
+    ],
+    "wrong": [
+      {
+        "text": "The food was very delicious.",
+        "fix": "The food was absolutely delicious.",
+        "why_vi": "Tính từ cực độ đi với absolutely, không với very."
+      },
+      {
+        "text": "The show was absolutely good.",
+        "fix": "The show was really good.",
+        "why_vi": "good là tính từ thường: dùng very/really."
+      },
+      {
+        "text": "This restaurant is a feast for the senses and a hidden paradise.",
+        "fix": "The tiny restaurant, run by one family, serves the best fish soup I have tasted in Hue.",
+        "why_vi": "Tránh sáo ngữ; dùng chi tiết cụ thể."
+      },
+      {
+        "text": "The service was deeply slow.",
+        "fix": "The service was painfully slow.",
+        "why_vi": "Collocation: painfully slow."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Hai blogger du lịch bàn về một show diễn",
+    "lines": [
+      {
+        "speaker": "Mia",
+        "text": "So, what's your verdict on the water puppet show?",
+        "vi": "Thế kết luận của cậu về buổi múa rối nước thế nào?"
+      },
+      {
+        "speaker": "Jake",
+        "text": "Thoroughly enjoyable. The live music was the standout for me. I didn't expect it to be so atmospheric.",
+        "vi": "Thú vị trọn vẹn. Nhạc sống là phần nổi bật nhất với tớ. Tớ không ngờ không khí lại đặc sắc thế."
+      },
+      {
+        "speaker": "Mia",
+        "text": "I agree the music was exquisite. But the seats were painfully uncomfortable, and the show felt a bit short.",
+        "vi": "Tớ đồng ý nhạc tuyệt hảo. Nhưng ghế khó chịu kinh khủng, và buổi diễn hơi ngắn."
+      },
+      {
+        "speaker": "Jake",
+        "text": "Fair point. If I had one criticism, it would be the queue. We waited forty minutes outside.",
+        "vi": "Có lý. Nếu phải chê một điều thì là xếp hàng. Bọn mình chờ bên ngoài bốn mươi phút."
+      },
+      {
+        "speaker": "Mia",
+        "text": "So, highly recommended, provided you book online and bring a cushion!",
+        "vi": "Vậy là rất đáng xem, với điều kiện đặt vé trực tuyến và mang theo gối ngồi!"
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "What was the standout for Jake?",
+        "options": [
+          "the live music",
+          "the seats",
+          "the puppets' costumes"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What did Mia criticize?",
+        "options": [
+          "uncomfortable seats and a short show",
+          "the music",
+          "the price"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What is their final advice?",
+        "options": [
+          "Book online and bring a cushion.",
+          "Avoid the show.",
+          "Go without a ticket."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Review mẫu: một lớp học nấu ăn ở Hội An",
+    "text": "A morning well spent\nCooking classes are almost a cliché of travel in Vietnam, so I approached this one with low expectations. They were comfortably surpassed. The morning began not in a kitchen but at the local market, where our teacher, Ms. Lan, introduced us to herbs I had never seen before and explained, refreshingly honestly, which stalls charged tourists extra. Back at her understated family home, we prepared four dishes. The standout was a delicate banana-flower salad; the spring rolls, by contrast, were a minor letdown, mainly because my own rolling skills are painfully limited. If I had one criticism, it would be the size of the group: with twelve people, the teacher could not watch everyone. My verdict? Thoroughly enjoyable and well worth the price. I would wholeheartedly recommend it to anyone who wants to understand Vietnamese food rather than just eat it. (Sample review written by the app.)",
+    "vi": "Một buổi sáng đáng giá\nLớp học nấu ăn gần như đã thành lối mòn khi du lịch Việt Nam, nên tôi đến với kỳ vọng thấp. Kỳ vọng ấy bị vượt qua dễ dàng. Buổi sáng bắt đầu không phải trong bếp mà ở chợ địa phương, nơi cô giáo, chị Lan, giới thiệu những loại rau thơm tôi chưa từng thấy và giải thích, trung thực đến bất ngờ, sạp nào nói thách du khách. Về ngôi nhà giản dị của gia đình chị, chúng tôi làm bốn món. Nổi bật nhất là món nộm hoa chuối thanh tao; ngược lại món chả giò hơi gây thất vọng, chủ yếu vì tay nghề cuốn của tôi còn kém đến tội. Nếu phải chê một điều thì là quy mô nhóm: mười hai người thì cô giáo không thể để mắt đến ai cũng được. Kết luận? Thú vị trọn vẹn và hoàn toàn đáng tiền. Tôi hết lòng giới thiệu cho ai muốn hiểu đồ ăn Việt chứ không chỉ ăn. (Bài mẫu do app viết.)",
+    "questions": [
+      {
+        "q_vi": "Where did the class begin?",
+        "options": [
+          "at the local market",
+          "in a restaurant",
+          "at the hotel"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What was the standout dish?",
+        "options": [
+          "banana-flower salad",
+          "spring rolls",
+          "fish soup"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What was the writer's one criticism?",
+        "options": [
+          "The group was too large.",
+          "The teacher was rude.",
+          "The food was bad."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "The highlight of the tour was the sunset over the river.",
+        "vi": "Điểm nhấn của tour là hoàng hôn trên sông."
+      },
+      {
+        "text": "The food surpassed all our expectations.",
+        "vi": "Đồ ăn vượt mọi kỳ vọng của chúng tôi."
+      },
+      {
+        "text": "While the food was exquisite, the service was lackluster.",
+        "vi": "Đồ ăn tuyệt hảo, nhưng phục vụ nhạt nhòa."
+      },
+      {
+        "text": "This little café is a hidden gem.",
+        "vi": "Quán cà phê nhỏ này là viên ngọc ẩn."
+      },
+      {
+        "text": "I would wholeheartedly recommend this tour.",
+        "vi": "Tôi hết lòng giới thiệu tour này."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "The show was thoroughly enjoyable.",
+        "vi": "Buổi diễn thú vị trọn vẹn."
+      },
+      {
+        "answer": "The service was painfully slow.",
+        "vi": "Phục vụ chậm đến phát mệt."
+      },
+      {
+        "answer": "The prices there are exorbitant.",
+        "vi": "Giá ở đó cắt cổ."
+      },
+      {
+        "answer": "Everyone raves about the night market.",
+        "vi": "Ai cũng khen nức nở chợ đêm."
+      },
+      {
+        "answer": "The old streets evoke the past.",
+        "vi": "Phố cổ gợi lại quá khứ."
+      }
+    ],
+    "gap": [
+      {
+        "text": "The food was ___ delicious.",
+        "vi": "Đồ ăn ngon tuyệt.",
+        "options": [
+          "absolutely",
+          "very",
+          "deeply"
+        ],
+        "answer": "absolutely",
+        "hint_vi": "tính từ cực độ → absolutely"
+      },
+      {
+        "text": "The ending was ___ moving.",
+        "vi": "Cái kết vô cùng xúc động.",
+        "options": [
+          "deeply",
+          "utterly",
+          "painfully"
+        ],
+        "answer": "deeply",
+        "hint_vi": "deeply moving"
+      },
+      {
+        "text": "The plot was ___ predictable.",
+        "vi": "Cốt truyện dễ đoán hoàn toàn.",
+        "options": [
+          "utterly",
+          "deeply",
+          "highly"
+        ],
+        "answer": "utterly",
+        "hint_vi": "utterly predictable"
+      },
+      {
+        "text": "The tour is ___ recommended.",
+        "vi": "Tour rất đáng thử.",
+        "options": [
+          "highly",
+          "utterly",
+          "absolutely"
+        ],
+        "answer": "highly",
+        "hint_vi": "highly recommended"
+      },
+      {
+        "text": "After all the hype, the show was a ___.",
+        "vi": "Sau bao quảng cáo, buổi diễn gây thất vọng.",
+        "options": [
+          "disappointment",
+          "gem",
+          "highlight"
+        ],
+        "answer": "disappointment",
+        "hint_vi": "thất vọng → disappointment"
+      },
+      {
+        "text": "The food ___ all our expectations.",
+        "vi": "Đồ ăn vượt mọi kỳ vọng.",
+        "options": [
+          "surpassed",
+          "evoked",
+          "raved"
+        ],
+        "answer": "surpassed",
+        "hint_vi": "vượt qua → surpass"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "This little café is a hidden gem.",
+        "vi": "Quán cà phê nhỏ này là viên ngọc ẩn."
+      },
+      {
+        "text": "The restaurant has a relaxed ambience.",
+        "vi": "Nhà hàng có không khí thư thái."
+      },
+      {
+        "text": "My verdict: worth every penny.",
+        "vi": "Kết luận: đáng đồng tiền bát gạo."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Hỏi khách cảm nhận sau tour ẩm thực đêm",
+      "scene_vi": "Kết thúc tour ẩm thực đường phố, mày hỏi cô Laura cảm nhận để cải thiện tour.",
+      "turns": [
+        {
+          "speaker": "Laura",
+          "text": "Honestly? The food was amazing. The best thing I've eaten in Asia.",
+          "vi": "Thật lòng á? Đồ ăn tuyệt vời. Ngon nhất tôi từng ăn ở châu Á."
+        },
+        {
+          "choose": [
+            {
+              "text": "That's wonderful to hear! Which dish was the standout for you?",
+              "ok": true,
+              "why_vi": "Hỏi tiếp cụ thể, dùng standout đúng."
+            },
+            {
+              "text": "That's wonderful! Which dish was the disappointment for you?",
+              "ok": false,
+              "why_vi": "Khách đang khen; hỏi về điều thất vọng không hợp lúc này."
+            }
+          ]
+        },
+        {
+          "speaker": "Laura",
+          "text": "The snail soup, definitely. But if I had one criticism, it would be the walking. We walked a lot between stops.",
+          "vi": "Bún ốc, chắc chắn. Nhưng nếu phải chê một điều thì là đi bộ. Giữa các điểm đi nhiều quá."
+        },
+        {
+          "choose": [
+            {
+              "text": "Thank you, that's really useful. We could add a short cyclo ride between the third and fourth stops.",
+              "ok": true,
+              "why_vi": "Đón nhận góp ý, đề xuất giải pháp."
+            },
+            {
+              "text": "Thank you, but walking is absolutely good for you.",
+              "ok": false,
+              "why_vi": "Gạt góp ý; absolutely good sai collocation."
+            }
+          ]
+        },
+        {
+          "speaker": "Laura",
+          "text": "That would be perfect. I'll write a review tonight.",
+          "vi": "Thế thì hoàn hảo. Tối nay tôi sẽ viết review."
+        },
+        {
+          "choose": [
+            {
+              "text": "We'd really appreciate that. Honest reviews help us improve.",
+              "ok": true,
+              "why_vi": "Cảm ơn tự nhiên, không ép khen."
+            },
+            {
+              "text": "Please only write that everything was sublime.",
+              "ok": false,
+              "why_vi": "Không được ép khách viết review khen."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "The",
+          "food",
+          "was",
+          "very",
+          "delicious."
+        ],
+        "wrong": 3,
+        "fix": "absolutely",
+        "why_vi": "Tính từ cực độ → absolutely."
+      },
+      {
+        "words": [
+          "The",
+          "service",
+          "was",
+          "deeply",
+          "slow."
+        ],
+        "wrong": 3,
+        "fix": "painfully",
+        "why_vi": "painfully slow."
+      },
+      {
+        "words": [
+          "The",
+          "tour",
+          "is",
+          "utterly",
+          "recommended."
+        ],
+        "wrong": 3,
+        "fix": "highly",
+        "why_vi": "highly recommended."
+      },
+      {
+        "words": [
+          "The",
+          "café",
+          "is",
+          "a",
+          "hidden",
+          "disappointment."
+        ],
+        "wrong": 5,
+        "fix": "gem.",
+        "why_vi": "a hidden gem."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "elegant meal",
+        "answer": "an",
+        "why_vi": "/ɛ/ là nguyên âm"
+      },
+      {
+        "word": "exorbitant price",
+        "answer": "an",
+        "why_vi": "/ɪ/ là nguyên âm"
+      },
+      {
+        "word": "unforgettable hotel",
+        "answer": "an",
+        "why_vi": "/ʌ/ là nguyên âm"
+      },
+      {
+        "word": "hidden gem",
+        "answer": "a",
+        "why_vi": "/h/ được phát âm"
+      },
+      {
+        "word": "honest critique",
+        "answer": "an",
+        "why_vi": "h câm, âm đầu /ɑ/"
+      },
+      {
+        "word": "utterly predictable plot",
+        "answer": "an",
+        "why_vi": "/ʌ/ là nguyên âm"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "The view was ___ stunning.",
+        "options": [
+          "absolutely",
+          "very",
+          "slightly"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "The film was ___ moving.",
+        "options": [
+          "deeply",
+          "highly",
+          "absolutely"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Which collocation is correct?",
+        "options": [
+          "painfully slow",
+          "deeply slow",
+          "highly slow"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Word count for CPE Writing Part 2:",
+        "options": [
+          "280–320 words",
+          "120–150 words",
+          "500 words"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Which sentence balances praise and criticism?",
+        "options": [
+          "While the food was exquisite, the service was lackluster.",
+          "Everything was perfect.",
+          "Everything was terrible."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"exorbitant\" (prices) nghĩa là gì?",
+        "options": [
+          "cắt cổ",
+          "rẻ bất ngờ",
+          "đáng tiền"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"ambience\" nghĩa là gì?",
+        "options": [
+          "không khí (nơi chốn)",
+          "món ăn",
+          "giá cả"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"kết luận, nhận định cuối\"",
+        "answer": [
+          "verdict",
+          "a verdict"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"tuyệt diệu\" (bắt đầu bằng s)",
+        "answer": [
+          "sublime"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "The live music was the standout for me.",
+        "q_vi": "Điều gì nổi bật nhất?",
+        "options": [
+          "nhạc sống",
+          "ghế ngồi",
+          "hàng chờ"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Highly recommended, provided you book online and bring a cushion!",
+        "q_vi": "Lời khuyên là gì?",
+        "options": [
+          "đặt vé trực tuyến, mang gối",
+          "đừng đi",
+          "đến muộn"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Cooking classes are almost a cliché of travel in Vietnam, so I approached this one with low expectations. They were comfortably surpassed.",
+        "q_vi": "How did the class compare with the writer's expectations?",
+        "options": [
+          "It was much better than expected.",
+          "It was worse than expected.",
+          "It was exactly as expected."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

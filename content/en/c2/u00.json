@@ -1,0 +1,184 @@
+{
+  "id": "en-c2-u00", "level": "C2", "order": 0,
+  "title": "Shades of meaning", "title_vi": "Sắc thái nghĩa",
+  "can_do": [
+    "I can distinguish between near-synonyms with positive and negative connotations (thrifty vs. stingy).",
+    "I can recognize understatement, euphemism and implied criticism.",
+    "I can choose words that are honest but tactful when dealing with guests."
+  ],
+  "can_do_vi": [
+    "Tôi phân biệt được các từ gần nghĩa mang sắc thái khen hay chê (tiết kiệm và keo kiệt).",
+    "Tôi nhận ra lối nói giảm, nói tránh và lời chê ngầm.",
+    "Tôi chọn được từ vừa trung thực vừa tế nhị khi làm việc với khách."
+  ],
+  "vocab": [
+    {"noun": "connotation", "art": "a", "pl": "connotations", "ps": "z", "vi": "nghĩa hàm ẩn, sắc thái", "ex": "\"Cheap\" often has a negative connotation, while \"affordable\" does not.", "exvi": "\"Cheap\" thường mang sắc thái chê, còn \"affordable\" thì không."},
+    {"noun": "subtext", "art": "a", "pl": "subtexts", "ps": "s", "vi": "ẩn ý, nghĩa ngầm", "ex": "The subtext of his polite email was clearly \"hurry up\".", "exvi": "Ẩn ý của email lịch sự đó rõ ràng là \"nhanh lên\"."},
+    {"noun": "euphemism", "art": "a", "pl": "euphemisms", "ps": "z", "vi": "uyển ngữ, lối nói tránh", "ex": "\"Cozy\" is sometimes a euphemism for \"small\" in hotel ads.", "exvi": "Trong quảng cáo khách sạn, \"ấm cúng\" đôi khi là cách nói tránh của \"nhỏ\"."},
+    {"noun": "understatement", "art": "an", "pl": "understatements", "ps": "s", "vi": "lối nói giảm nhẹ", "ex": "Saying the trek was \"a bit tiring\" is an understatement.", "exvi": "Nói chuyến leo núi \"hơi mệt\" là nói giảm nhẹ quá."},
+    {"noun": "implication", "art": "an", "pl": "implications", "ps": "z", "vi": "hàm ý; hệ quả", "ex": "The implication was that we had made a mistake.", "exvi": "Hàm ý là chúng tôi đã mắc lỗi."},
+    {"noun": "undertone", "art": "an", "pl": "undertones", "ps": "z", "vi": "giọng ngầm, sắc thái ngầm", "ex": "There was an undertone of anger in her voice.", "exvi": "Trong giọng cô ấy có chút giận ngầm."},
+    {"verb": "imply", "s3": "implies", "past": "implied", "vi": "ngụ ý", "ex": "Are you implying that the guide was late on purpose?", "exvi": "Anh đang ngụ ý là hướng dẫn viên cố tình đến muộn à?", "forms": ["implying"]},
+    {"verb": "insinuate", "s3": "insinuates", "past": "insinuated", "vi": "ám chỉ (ý xấu)", "ex": "The review insinuated that the hotel had faked its photos.", "exvi": "Bài đánh giá ám chỉ rằng khách sạn làm giả ảnh."},
+    {"verb": "downplay", "s3": "downplays", "past": "downplayed", "vi": "xem nhẹ, giảm nhẹ", "ex": "The company tried to downplay the problem.", "exvi": "Công ty cố gắng giảm nhẹ vấn đề."},
+    {"verb": "embellish", "s3": "embellishes", "past": "embellished", "vi": "thêm thắt, tô điểm", "ex": "Guides sometimes embellish legends to make them more exciting.", "exvi": "Hướng dẫn viên đôi khi thêm thắt truyền thuyết cho hấp dẫn hơn."},
+    {"word": "thrifty", "pos": "adj", "vi": "tiết kiệm, biết chi tiêu (khen)", "ex": "Thrifty travelers often stay in guesthouses.", "exvi": "Khách du lịch biết tiết kiệm thường ở nhà nghỉ."},
+    {"word": "stingy", "pos": "adj", "vi": "keo kiệt (chê)", "ex": "He was too stingy to tip the driver.", "exvi": "Anh ta keo kiệt đến mức không boa tài xế."},
+    {"word": "assertive", "pos": "adj", "vi": "quả quyết, tự tin (khen)", "ex": "A good tour leader needs to be assertive but friendly.", "exvi": "Trưởng đoàn giỏi cần quả quyết nhưng thân thiện."},
+    {"word": "pushy", "pos": "adj", "vi": "hay ép, chèo kéo (chê)", "ex": "Some vendors can be quite pushy with tourists.", "exvi": "Một số người bán hàng khá chèo kéo khách du lịch."},
+    {"word": "frank", "pos": "adj", "vi": "thẳng thắn", "ex": "To be frank, the room was not worth the price.", "exvi": "Nói thẳng, căn phòng không đáng với giá."},
+    {"word": "tactful", "pos": "adj", "vi": "tế nhị, khéo léo", "ex": "Try to be tactful when you point out a guest's mistake.", "exvi": "Hãy tế nhị khi chỉ ra lỗi của khách."}
+  ],
+  "grammar": {
+    "id": "en-g-connotation",
+    "title": "Connotation, understatement and euphemism",
+    "title_vi": "Sắc thái nghĩa, nói giảm và nói tránh",
+    "explain": [
+      "Many words share a basic meaning but differ in connotation, the positive or negative feeling they carry: thrifty (+) / stingy (−), assertive (+) / pushy (−), confident (+) / arrogant (−), curious (+) / nosy (−), relaxed (+) / lazy (−).",
+      "Choosing the connotation is a way of judging without saying so directly: \"Our guide is very assertive\" praises; \"Our guide is pushy\" complains.",
+      "Understatement says less than you mean, often for humor or politeness: \"It was not the best meal I've ever had\" (= it was bad). \"The view is rather nice\" (= stunning). It is very common in British English but understood everywhere.",
+      "Euphemism replaces an unpleasant word with a softer one: pass away (die), let go (fire), economical with the truth (lying), cozy (small), lively (noisy) in hotel descriptions.",
+      "Implied meaning: \"I'm sure you did your best\" can imply that the result was poor. Listen to the subtext, especially in complaints and reviews.",
+      "In professional writing, be tactful but not misleading: \"The room is compact\" is acceptable; calling a noisy street \"lively\" without mentioning the noise may cause complaints."
+    ],
+    "explain_vi": [
+      "Nhiều từ cùng nghĩa cơ bản nhưng khác sắc thái khen hay chê: thrifty (tiết kiệm, +) / stingy (keo kiệt, −), assertive (quả quyết, +) / pushy (chèo kéo, −), confident (tự tin) / arrogant (kiêu ngạo), curious (tò mò, ham hiểu) / nosy (tọc mạch), relaxed (thư thái) / lazy (lười).",
+      "Chọn sắc thái là cách đánh giá mà không cần nói thẳng: \"Our guide is very assertive\" là khen; \"Our guide is pushy\" là chê.",
+      "Nói giảm (understatement) là nói nhẹ hơn ý thật, để hài hước hoặc lịch sự: \"It was not the best meal I've ever had\" (= dở). \"The view is rather nice\" (= tuyệt đẹp). Rất phổ biến trong tiếng Anh Anh nhưng ai cũng hiểu.",
+      "Uyển ngữ (euphemism) thay từ khó nghe bằng từ nhẹ hơn: pass away (qua đời), let go (cho nghỉ việc), cozy (= nhỏ), lively (= ồn) trong mô tả khách sạn.",
+      "Hàm ý: \"I'm sure you did your best\" có thể ngụ ý kết quả kém. Hãy nghe ẩn ý, nhất là khi khách phàn nàn hay viết đánh giá.",
+      "Khi viết công việc, tế nhị nhưng đừng gây hiểu lầm: \"The room is compact\" thì chấp nhận được; gọi con phố ồn ào là \"lively\" mà không nhắc tiếng ồn dễ bị khiếu nại."
+    ],
+    "table": {
+      "head": ["positive", "negative", "neutral meaning"],
+      "rows": [
+        ["thrifty", "stingy", "careful with money"],
+        ["assertive", "pushy", "says what they want"],
+        ["confident", "arrogant", "believes in themselves"],
+        ["curious", "nosy", "wants to know things"],
+        ["cozy (ad)", "cramped", "small"]
+      ]
+    },
+    "compare_vi": "Tiếng Việt cũng vậy: \"tiết kiệm\" và \"keo kiệt\", \"quả quyết\" và \"hống hách\", \"ấm cúng\" và \"chật chội\". Nói giảm cũng quen: \"không được ngon lắm\" = dở. Khác ở chỗ người Anh, Mỹ dùng nói giảm và lời chê ngầm rất nhiều trong email và đánh giá, nên người học hay hiểu theo nghĩa đen (\"not bad\" tưởng là khen hết cỡ). Lỗi hay gặp: dùng nhầm từ chê để khen (Our host was very nosy about our culture), và hiểu \"I'll bear that in mind\" là đồng ý.",
+    "correct": [
+      "Thrifty travelers often stay in guesthouses.",
+      "To be frank, the room was not worth the price.",
+      "It was not exactly the quietest hotel we've ever stayed in.",
+      "Our guide was assertive but always polite."
+    ],
+    "wrong": [
+      {"text": "Our host was very nosy about Vietnamese culture, which we loved.", "fix": "Our host was very curious about Vietnamese culture, which we loved.", "why_vi": "nosy là chê (tọc mạch); muốn khen dùng curious."},
+      {"text": "Thank you for being so stingy with our budget!", "fix": "Thank you for being so careful with our budget!", "why_vi": "stingy mang nghĩa chê."},
+      {"text": "The guest wrote \"not bad\", so he was extremely happy.", "fix": "The guest wrote \"not bad\", so he was fairly satisfied.", "why_vi": "\"not bad\" là nói giảm: hài lòng vừa phải."},
+      {"text": "The hotel is in a lively area. (= next to a nightclub open until 4 a.m.)", "fix": "The hotel is in a lively area; rooms facing the street can be noisy at night.", "why_vi": "Uyển ngữ không được che giấu thông tin quan trọng."}
+    ]
+  },
+  "listening": {
+    "title_vi": "Đọc giữa các dòng trong lời khách",
+    "lines": [
+      {"speaker": "Guest", "text": "Well, the room was certainly… compact. And the street outside was very lively. All night.", "vi": "Ừm, căn phòng thì đúng là… gọn. Còn con phố bên ngoài rất sôi động. Suốt đêm."},
+      {"speaker": "Receptionist", "text": "I'm sorry to hear that. Am I right in thinking you didn't sleep very well?", "vi": "Tôi rất tiếc. Có phải ông ngủ không được ngon không ạ?"},
+      {"speaker": "Guest", "text": "That's an understatement. I don't want to be pushy, but I was promised a quiet room.", "vi": "Nói vậy còn nhẹ. Tôi không muốn ép, nhưng tôi được hứa một phòng yên tĩnh."},
+      {"speaker": "Receptionist", "text": "You're absolutely right, and I won't downplay it. We have a room at the back on the fourth floor. Would you like to see it?", "vi": "Ông hoàn toàn đúng, và tôi sẽ không xem nhẹ chuyện này. Chúng tôi có một phòng phía sau ở tầng bốn. Ông có muốn xem không?"},
+      {"speaker": "Guest", "text": "That would be wonderful. Thank you for being so frank.", "vi": "Thế thì tuyệt. Cảm ơn cô đã thẳng thắn."}
+    ],
+    "questions": [
+      {"q_vi": "What does the guest really mean by \"compact\"?", "options": ["The room was too small.", "The room was well organized.", "The room was big."], "answer": 0},
+      {"q_vi": "Why didn't the guest sleep well?", "options": ["The street was noisy all night.", "The bed was uncomfortable.", "It was too hot."], "answer": 0},
+      {"q_vi": "What does the receptionist offer?", "options": ["a quieter room at the back", "a discount", "a free breakfast"], "answer": 0}
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài viết: Cách đọc mô tả khách sạn",
+    "text": "Reading between the lines\nHotel descriptions are rarely dishonest, but they are often economical with the truth. \"Cozy\" rooms are usually small; a \"lively\" neighborhood is probably noisy; \"rustic charm\" may mean that the bathroom has not been renovated for decades. None of these words is a lie, and that is precisely the point: each one replaces a negative connotation with a positive one. Experienced travelers learn to decode this language, just as they learn that a three-star review saying the staff were \"perfectly adequate\" is hardly praise. For people working in tourism, the lesson runs the other way. Tactful wording is good practice; wording that leaves guests feeling misled is not, and in the age of online reviews it rarely pays off.",
+    "vi": "Đọc giữa các dòng\nMô tả khách sạn hiếm khi gian dối, nhưng thường nói không hết sự thật. Phòng \"ấm cúng\" thường là nhỏ; khu phố \"sôi động\" chắc là ồn; \"vẻ mộc mạc quyến rũ\" có thể nghĩa là phòng tắm chưa sửa từ mấy chục năm. Không từ nào là nói dối, và chính đó là mấu chốt: mỗi từ thay sắc thái chê bằng sắc thái khen. Khách du lịch có kinh nghiệm học cách giải mã thứ ngôn ngữ này, cũng như họ biết rằng một đánh giá ba sao nói nhân viên \"hoàn toàn tạm được\" khó mà là lời khen. Với người làm du lịch, bài học thì ngược lại: diễn đạt tế nhị là tốt; diễn đạt khiến khách thấy bị lừa thì không, và trong thời của đánh giá trực tuyến, điều đó hiếm khi có lợi.",
+    "questions": [
+      {"q_vi": "What does a \"lively\" neighborhood probably mean?", "options": ["It is noisy.", "It is dangerous.", "It is far away."], "answer": 0},
+      {"q_vi": "Why are these words not lies, according to the text?", "options": ["They replace a negative connotation with a positive one.", "They are always accurate.", "They are used by everyone."], "answer": 0},
+      {"q_vi": "What is the lesson for tourism workers?", "options": ["Be tactful but don't mislead guests.", "Always use positive words.", "Avoid describing rooms."], "answer": 0}
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {"text": "To be frank, the room was not worth the price.", "vi": "Nói thẳng, căn phòng không đáng với giá."},
+      {"text": "Are you implying that the guide was late on purpose?", "vi": "Anh đang ngụ ý hướng dẫn viên cố tình đến muộn à?"},
+      {"text": "That's an understatement.", "vi": "Nói vậy còn nhẹ."},
+      {"text": "I won't downplay the problem.", "vi": "Tôi sẽ không xem nhẹ vấn đề."},
+      {"text": "A good tour leader needs to be assertive but friendly.", "vi": "Trưởng đoàn giỏi cần quả quyết nhưng thân thiện."}
+    ]
+  },
+  "practice": {
+    "build": [
+      {"answer": "To be frank, it was not worth it.", "vi": "Nói thẳng, nó không đáng."},
+      {"answer": "That's quite an understatement.", "vi": "Nói vậy còn nhẹ lắm."},
+      {"answer": "Some vendors can be very pushy.", "vi": "Một số người bán rất chèo kéo."},
+      {"answer": "Please try to be more tactful.", "vi": "Hãy cố tế nhị hơn."},
+      {"answer": "The company tried to downplay the problem.", "vi": "Công ty cố giảm nhẹ vấn đề."}
+    ],
+    "gap": [
+      {"text": "He saves money and never wastes anything. He is ___. (positive)", "vi": "Anh ấy tiết kiệm, không hoang phí. (khen)", "options": ["thrifty", "stingy", "pushy"], "answer": "thrifty", "hint_vi": "khen → thrifty"},
+      {"text": "She refused to pay for anyone's coffee. She is so ___! (negative)", "vi": "Cô ta không trả tiền cà phê cho ai. Keo kiệt quá!", "options": ["stingy", "thrifty", "frank"], "answer": "stingy", "hint_vi": "chê → stingy"},
+      {"text": "The vendor kept following us. He was really ___.", "vi": "Người bán cứ đi theo chúng tôi. Chèo kéo quá.", "options": ["pushy", "assertive", "tactful"], "answer": "pushy", "hint_vi": "chê → pushy"},
+      {"text": "\"Cozy\" is often a ___ for \"small\".", "vi": "\"Ấm cúng\" thường là cách nói tránh của \"nhỏ\".", "options": ["euphemism", "connotation", "subtext"], "answer": "euphemism", "hint_vi": "từ nói tránh → euphemism"},
+      {"text": "Are you ___ that I made a mistake?", "vi": "Anh ngụ ý là tôi mắc lỗi à?", "options": ["implying", "embellishing", "downplaying"], "answer": "implying", "hint_vi": "ngụ ý → imply"},
+      {"text": "Guides sometimes ___ legends to make them more exciting.", "vi": "Hướng dẫn viên đôi khi thêm thắt truyền thuyết.", "options": ["embellish", "insinuate", "downplay"], "answer": "embellish", "hint_vi": "thêm thắt → embellish"}
+    ],
+    "dictation": [
+      {"text": "That's an understatement.", "vi": "Nói vậy còn nhẹ."},
+      {"text": "Try to be tactful with guests.", "vi": "Hãy tế nhị với khách."},
+      {"text": "The implication was that we had made a mistake.", "vi": "Hàm ý là chúng tôi đã mắc lỗi."}
+    ],
+    "dialogue": {
+      "title_vi": "Viết mô tả phòng cho website",
+      "scene_vi": "Chị Moore (quản lý marketing) góp ý câu mô tả mày viết cho một homestay ở phố cổ.",
+      "turns": [
+        {"speaker": "Ms. Moore", "text": "You wrote: \"Tiny room on a noisy street.\" Honest, but a bit blunt for a website.", "vi": "Em viết: \"Phòng tí hon trên phố ồn.\" Trung thực, nhưng hơi thẳng thừng cho website."},
+        {"choose": [
+          {"text": "How about: \"A cozy room in the heart of the lively Old Quarter. Light sleepers may prefer a room at the back.\"", "ok": true, "why_vi": "Tế nhị mà vẫn báo trước tiếng ồn."},
+          {"text": "How about: \"A spacious, peaceful room.\"", "ok": false, "why_vi": "Sai sự thật, gây hiểu lầm."}
+        ]},
+        {"speaker": "Ms. Moore", "text": "Perfect. And the host? You wrote that she is \"nosy\".", "vi": "Hoàn hảo. Còn chủ nhà? Em viết bà ấy \"tọc mạch\"."},
+        {"choose": [
+          {"text": "Sorry, I meant curious. \"Our host loves hearing about her guests' home countries.\"", "ok": true, "why_vi": "Đổi sang từ mang sắc thái khen."},
+          {"text": "She is nosy, but in a positive way.", "ok": false, "why_vi": "nosy luôn mang nghĩa chê."}
+        ]},
+        {"speaker": "Ms. Moore", "text": "Great. You have a good feel for connotation.", "vi": "Tốt lắm. Em có cảm nhận tốt về sắc thái từ."},
+        {"choose": [
+          {"text": "Thank you! I'll check the other descriptions for misleading euphemisms too.", "ok": true, "why_vi": "Dùng từ của unit, chủ động."},
+          {"text": "Thank you! I'll embellish all the other descriptions.", "ok": false, "why_vi": "embellish = thêm thắt, ngược với mục đích trung thực."}
+        ]}
+      ]
+    },
+    "fix": [
+      {"words": ["Our", "host", "was", "very", "nosy", "about", "our", "culture,", "which", "we", "loved."], "wrong": 4, "fix": "curious", "why_vi": "Khen → curious; nosy là chê."},
+      {"words": ["Thank", "you", "for", "being", "so", "stingy", "with", "our", "budget!"], "wrong": 5, "fix": "careful", "why_vi": "stingy mang nghĩa chê."},
+      {"words": ["Are", "you", "embellishing", "that", "I", "was", "late?"], "wrong": 2, "fix": "implying", "why_vi": "ngụ ý → imply."},
+      {"words": ["A", "good", "leader", "is", "pushy", "but", "friendly."], "wrong": 4, "fix": "assertive", "why_vi": "Khen → assertive; pushy là chê."}
+    ],
+    "aanthe": [
+      {"word": "euphemism", "answer": "a", "why_vi": "/j/ (\"yoo\") là phụ âm"},
+      {"word": "understatement", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+      {"word": "honest review", "answer": "an", "why_vi": "h câm, âm đầu /ɑ/"},
+      {"word": "undertone of anger", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+      {"word": "tactful reply", "answer": "a", "why_vi": "/t/ là phụ âm"},
+      {"word": "implication", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"}
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {"type": "mc", "skill": "grammar", "q_vi": "Which word is positive?", "options": ["thrifty", "stingy", "mean"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "\"It wasn't the best meal I've ever had\" usually means:", "options": ["The meal was bad.", "The meal was excellent.", "The meal was free."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Which word is a euphemism for \"small\" in hotel ads?", "options": ["cozy", "spacious", "lively"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Which word is negative?", "options": ["nosy", "curious", "interested"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Choose the most tactful sentence for a guest:", "options": ["Rooms facing the street can be a little noisy at night.", "The street is terribly loud, sorry.", "Don't complain about the noise."], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"downplay\" nghĩa là gì?", "options": ["xem nhẹ, giảm nhẹ", "thêm thắt", "ám chỉ"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"subtext\" nghĩa là gì?", "options": ["ẩn ý", "phụ đề", "tóm tắt"], "answer": 0},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"tế nhị, khéo léo\"", "answer": ["tactful"]},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"ngụ ý\" (động từ)", "answer": ["imply", "to imply"]},
+      {"type": "listen", "skill": "listening", "audio": "Well, the room was certainly compact. And the street outside was very lively. All night.", "q_vi": "Khách thật ra phàn nàn điều gì?", "options": ["phòng nhỏ và ồn", "phòng bẩn", "giá cao"], "answer": 0},
+      {"type": "listen", "skill": "listening", "audio": "That's an understatement. I don't want to be pushy, but I was promised a quiet room.", "q_vi": "Khách được hứa gì?", "options": ["một phòng yên tĩnh", "một bữa sáng", "một phòng lớn"], "answer": 0},
+      {"type": "mc", "skill": "reading", "passage": "A three-star review saying the staff were \"perfectly adequate\" is hardly praise.", "q_vi": "What does \"perfectly adequate\" suggest here?", "options": ["The staff were only acceptable.", "The staff were excellent.", "The staff were rude."], "answer": 0}
+    ]
+  }
+}

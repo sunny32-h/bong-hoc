@@ -1,0 +1,981 @@
+{
+ "id": "en-c2-u08",
+ "course": "en",
+ "level": "C2",
+ "order": 8,
+ "title": "Landscapes",
+ "title_vi": "Phong cảnh",
+ "can_do_vi": [
+  "Tôi dùng mệnh đề phân từ để viết mô tả gọn, thanh thoát (Having climbed…, Seen from above…).",
+  "Tôi tránh được lỗi phân từ treo, khi chủ ngữ của phân từ không rõ.",
+  "Tôi miêu tả phong cảnh sinh động cho tờ rơi, tour và bài viết du lịch."
+ ],
+ "vocab": [
+  {
+   "id": "en-c2-u08-v01",
+   "lemma": "vantage",
+   "pos": "noun",
+   "article": "a",
+   "plural": "vantages",
+   "plural_sound": "iz",
+   "meaning_vi": "vị trí thuận lợi (vantage point: điểm ngắm)",
+   "examples": [
+    {
+     "en": "The pagoda on the hill is the best vantage point in the valley.",
+     "vi": "Ngôi chùa trên đồi là điểm ngắm đẹp nhất thung lũng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvæntɪdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v02",
+   "lemma": "paddy",
+   "pos": "noun",
+   "article": "a",
+   "plural": "paddies",
+   "plural_sound": "z",
+   "meaning_vi": "ruộng lúa nước",
+   "examples": [
+    {
+     "en": "Ducks were swimming in the flooded paddy.",
+     "vi": "Đàn vịt bơi trong thửa ruộng ngập nước."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈpædi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v03",
+   "lemma": "gorge",
+   "pos": "noun",
+   "article": "a",
+   "plural": "gorges",
+   "plural_sound": "iz",
+   "meaning_vi": "hẻm núi",
+   "examples": [
+    {
+     "en": "The river has cut a deep gorge through the mountains.",
+     "vi": "Dòng sông đã xẻ một hẻm núi sâu qua dãy núi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɡɔrdʒ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v04",
+   "lemma": "limestone",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "đá vôi",
+   "examples": [
+    {
+     "en": "The islands of Ha Long Bay are made of limestone.",
+     "vi": "Các đảo ở vịnh Hạ Long là đá vôi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈlaɪmˌstoʊn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v05",
+   "lemma": "lagoon",
+   "pos": "noun",
+   "article": "a",
+   "plural": "lagoons",
+   "plural_sound": "z",
+   "meaning_vi": "đầm phá",
+   "examples": [
+    {
+     "en": "Fishing boats rest on the calm lagoon at sunset.",
+     "vi": "Thuyền đánh cá nghỉ trên mặt đầm lặng lúc hoàng hôn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ləˈɡuːn/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v06",
+   "lemma": "panorama",
+   "pos": "noun",
+   "article": "a",
+   "plural": "panoramas",
+   "plural_sound": "z",
+   "meaning_vi": "toàn cảnh",
+   "examples": [
+    {
+     "en": "From the summit, a stunning panorama opens up.",
+     "vi": "Từ đỉnh núi, một toàn cảnh tuyệt đẹp mở ra."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌpænəˈræmə/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v07",
+   "lemma": "grotto",
+   "pos": "noun",
+   "article": "a",
+   "plural": "grottoes",
+   "plural_sound": "z",
+   "meaning_vi": "hang động nhỏ",
+   "examples": [
+    {
+     "en": "The boat drifted into a cool, dark grotto.",
+     "vi": "Con thuyền trôi vào một hang nhỏ mát lạnh, tối om."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈɡrɑtoʊ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v08",
+   "lemma": "ravine",
+   "pos": "noun",
+   "article": "a",
+   "plural": "ravines",
+   "plural_sound": "z",
+   "meaning_vi": "khe núi, khe sâu",
+   "examples": [
+    {
+     "en": "A narrow bridge crosses the ravine.",
+     "vi": "Một cây cầu hẹp bắc qua khe núi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rəˈvin/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v09",
+   "lemma": "meander",
+   "pos": "verb",
+   "s3": "meanders",
+   "past": "meandered",
+   "meaning_vi": "uốn khúc, quanh co",
+   "examples": [
+    {
+     "en": "The river meanders slowly through the rice fields.",
+     "vi": "Dòng sông uốn khúc chậm rãi qua những cánh đồng lúa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/miˈændər/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v10",
+   "lemma": "nestle",
+   "pos": "verb",
+   "s3": "nestles",
+   "past": "nestled",
+   "meaning_vi": "nép mình",
+   "examples": [
+    {
+     "en": "The village is nestled at the foot of the mountain.",
+     "vi": "Ngôi làng nép mình dưới chân núi."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈnɛsəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v11",
+   "lemma": "tower",
+   "pos": "verb",
+   "s3": "towers",
+   "past": "towered",
+   "meaning_vi": "sừng sững, cao vút",
+   "examples": [
+    {
+     "en": "Limestone cliffs tower above the river.",
+     "vi": "Vách đá vôi sừng sững trên dòng sông."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈtaʊɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v12",
+   "lemma": "dot",
+   "pos": "verb",
+   "s3": "dots",
+   "past": "dotted",
+   "meaning_vi": "điểm xuyết, rải rác",
+   "examples": [
+    {
+     "en": "The bay is dotted with small islands.",
+     "vi": "Vịnh điểm xuyết những hòn đảo nhỏ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/dɑt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v13",
+   "lemma": "secluded",
+   "pos": "adj",
+   "meaning_vi": "hẻo lánh, biệt lập",
+   "examples": [
+    {
+     "en": "We found a secluded beach with no one else on it.",
+     "vi": "Chúng tôi tìm được một bãi biển hẻo lánh không có ai."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/sɪˈkludɪd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v14",
+   "lemma": "pristine",
+   "pos": "adj",
+   "meaning_vi": "nguyên sơ, tinh khôi",
+   "examples": [
+    {
+     "en": "The forest is still in pristine condition.",
+     "vi": "Khu rừng vẫn còn nguyên sơ."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈprɪˌstin/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v15",
+   "lemma": "jagged",
+   "pos": "adj",
+   "meaning_vi": "lởm chởm",
+   "examples": [
+    {
+     "en": "Jagged peaks rose out of the mist.",
+     "vi": "Những đỉnh núi lởm chởm nhô lên khỏi màn sương."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈdʒæɡəd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u08-v16",
+   "lemma": "verdant",
+   "pos": "adj",
+   "meaning_vi": "xanh tươi, xanh mướt",
+   "examples": [
+    {
+     "en": "The valley turns verdant after the first rains.",
+     "vi": "Thung lũng xanh mướt sau những cơn mưa đầu mùa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈvɜrdənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can use participle clauses to write concise, elegant descriptions (Having climbed …, Seen from above …).",
+  "I can avoid dangling participles, where the subject of the participle is unclear.",
+  "I can describe landscapes vividly for brochures, tours and travel writing."
+ ],
+ "grammar": {
+  "id": "en-g-participle-clauses",
+  "title": "Participle clauses",
+  "title_vi": "Mệnh đề phân từ",
+  "explain": [
+   "Participle clauses replace a full clause and make writing more concise and elegant. They are common in descriptions, narratives and formal writing.",
+   "Present participle (-ing): an action at the same time or a reason: Walking along the river, we saw fishermen mending their nets. Not knowing the way, we hired a guide.",
+   "Perfect participle (having + past participle): one action completed before another: Having climbed to the top, we finally saw the whole bay.",
+   "Past participle: a passive meaning: Seen from above, the paddies look like a giant staircase. Built in the eleventh century, the temple is one of the oldest in the country.",
+   "The subject of the participle must be the subject of the main clause. Wrong (dangling participle): Walking up the hill, the view was amazing. (The view was not walking!) Right: Walking up the hill, we enjoyed an amazing view.",
+   "Some fixed participle expressions have no subject problem: Given that …, Considering …, Generally speaking, … Judging by …: Given the weather, the boat trip was canceled."
+  ],
+  "explain_vi": [
+   "Mệnh đề phân từ thay một mệnh đề đầy đủ, làm câu gọn và thanh thoát. Hay gặp trong văn miêu tả, kể chuyện và văn trang trọng.",
+   "Phân từ hiện tại (-ing): hành động cùng lúc hoặc lý do: Walking along the river, we saw… (Đi dọc bờ sông, chúng tôi thấy…). Not knowing the way, we hired a guide (Không biết đường nên thuê hướng dẫn viên).",
+   "Phân từ hoàn thành (having + phân từ II): việc xong trước việc kia: Having climbed to the top, we finally saw the whole bay (Leo lên đến đỉnh rồi, chúng tôi mới thấy toàn bộ vịnh).",
+   "Phân từ quá khứ: nghĩa bị động: Seen from above, the paddies look like a giant staircase (Nhìn từ trên cao, ruộng lúa như một cầu thang khổng lồ). Built in the eleventh century, the temple… (Được xây thế kỷ 11, ngôi đền…).",
+   "Chủ ngữ của phân từ phải là chủ ngữ câu chính. Sai (phân từ treo): Walking up the hill, the view was amazing (cảnh đi lên đồi à?). Đúng: Walking up the hill, we enjoyed an amazing view.",
+   "Một số cụm cố định không bị lỗi này: Given that…, Considering…, Generally speaking…, Judging by…: Given the weather, the boat trip was canceled."
+  ],
+  "table": {
+   "head": [
+    "participle clause",
+    "full clause"
+   ],
+   "rows": [
+    [
+     "Walking along the river, we …",
+     "While we were walking along the river, we …"
+    ],
+    [
+     "Not knowing the way, we …",
+     "Because we didn't know the way, we …"
+    ],
+    [
+     "Having climbed the hill, we …",
+     "After we had climbed the hill, we …"
+    ],
+    [
+     "Seen from above, the paddies …",
+     "When they are seen from above, the paddies …"
+    ],
+    [
+     "Built in 1070, the temple …",
+     "The temple, which was built in 1070, …"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng rút gọn kiểu \"Đi dọc bờ sông, chúng tôi…\", \"Nhìn từ trên cao, ruộng lúa…\" và tiếng Việt khá dễ dãi với chủ ngữ ngầm, nên người Việt rất hay mắc lỗi phân từ treo khi viết tiếng Anh: Arriving at the hotel, the room was ready. Ngoài ra hay nhầm -ing với phân từ II (Seeing from above, the paddies… → Seen) và quên having khi hai việc nối tiếp.",
+  "correct": [
+   "Walking along the river, we saw fishermen mending their nets.",
+   "Having climbed to the top, we finally saw the whole bay.",
+   "Seen from above, the paddies look like a giant staircase.",
+   "Built in the eleventh century, the temple is one of the oldest in the country."
+  ],
+  "wrong": [
+   {
+    "text": "Walking up the hill, the view was amazing.",
+    "fix": "Walking up the hill, we enjoyed an amazing view.",
+    "why_vi": "Phân từ treo: view không đi bộ; chủ ngữ phải là we."
+   },
+   {
+    "text": "Seeing from above, the paddies look like stairs.",
+    "fix": "Seen from above, the paddies look like stairs.",
+    "why_vi": "Ruộng lúa được nhìn → phân từ II (bị động)."
+   },
+   {
+    "text": "Arriving at the hotel, our room was not ready.",
+    "fix": "Arriving at the hotel, we found that our room was not ready.",
+    "why_vi": "Phân từ treo: room không đến khách sạn."
+   },
+   {
+    "text": "Climbed to the top, we saw the bay.",
+    "fix": "Having climbed to the top, we saw the bay.",
+    "why_vi": "Chủ động, xong trước → having + phân từ II."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Thuyết minh trên thuyền ở Tràng An",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "Welcome aboard. Recognized by UNESCO in 2014, the Tràng An landscape is famous for its limestone mountains, rivers and caves.",
+    "vi": "Chào mừng quý khách lên thuyền. Được UNESCO công nhận năm 2014, quần thể Tràng An nổi tiếng với núi đá vôi, sông và hang động."
+   },
+   {
+    "speaker": "Guide",
+    "text": "As you can see, the cliffs tower above us on both sides, and the river meanders between them.",
+    "vi": "Như quý khách thấy, vách đá sừng sững hai bên, còn dòng sông uốn khúc giữa chúng."
+   },
+   {
+    "speaker": "Guest",
+    "text": "It's so quiet. Having spent three days in Hanoi, I can hardly believe how peaceful it is.",
+    "vi": "Yên tĩnh quá. Sau ba ngày ở Hà Nội, tôi khó tin được ở đây thanh bình thế."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Please lower your heads now. We're entering a grotto, and the ceiling is very low in places.",
+    "vi": "Xin quý khách cúi đầu. Chúng ta đang vào một hang nhỏ, có chỗ trần rất thấp."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Rowed by local people, these small boats are the easiest way to reach the temples along the river.",
+    "vi": "Do người địa phương chèo, những chiếc thuyền nhỏ này là cách dễ nhất để đến các ngôi đền ven sông."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "When did UNESCO recognize Tràng An?",
+    "options": [
+     "in 2014",
+     "in 2004",
+     "in 1994"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why should the guests lower their heads?",
+    "options": [
+     "The grotto ceiling is low.",
+     "It is raining.",
+     "There are bats."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is the easiest way to reach the temples?",
+    "options": [
+     "by boat",
+     "by car",
+     "on foot"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết du lịch: Một buổi sáng ở ruộng bậc thang",
+  "text": "Morning in the terraces\nWoken by the crowing of a neighbor's rooster, I stepped out of the homestay into a cold, gray dawn. Mist filled the valley below, hiding everything but the jagged peaks on the far side. Having walked for twenty minutes along a narrow path, I reached a small hill that our host had described as the best vantage point in the area. Then, quite suddenly, the sun broke through. Seen from that height, the paddies looked like the steps of a giant staircase, each one reflecting a different shade of gold and green. Below me, a stream meandered past wooden houses nestled among bamboo. Not wanting to break the silence, I sat down and simply watched. Of all the places I visited in Vietnam, none felt as secluded, or as beautiful.",
+  "vi": "Buổi sáng ở ruộng bậc thang\nBị đánh thức bởi tiếng gà gáy nhà hàng xóm, tôi bước ra khỏi homestay vào một bình minh xám lạnh. Sương phủ kín thung lũng bên dưới, che hết mọi thứ trừ những đỉnh núi lởm chởm phía xa. Đi bộ hai mươi phút trên lối mòn hẹp, tôi tới một ngọn đồi nhỏ mà chủ nhà tả là điểm ngắm đẹp nhất vùng. Rồi bất chợt, mặt trời xuyên qua. Nhìn từ độ cao ấy, ruộng lúa như bậc thang khổng lồ, mỗi bậc phản chiếu một sắc vàng, sắc xanh khác nhau. Dưới chân tôi, một con suối uốn quanh những ngôi nhà gỗ nép mình giữa rặng tre. Không muốn phá vỡ sự tĩnh lặng, tôi ngồi xuống và chỉ ngắm nhìn. Trong mọi nơi tôi đã đến ở Việt Nam, không nơi nào hẻo lánh, và đẹp, đến thế. (Bài viết do app soạn.)",
+  "questions": [
+   {
+    "q_vi": "What woke the writer up?",
+    "options": [
+     "a rooster",
+     "an alarm",
+     "the host"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did the paddies look like from the hill?",
+    "options": [
+     "the steps of a giant staircase",
+     "a lake",
+     "a forest"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why did the writer sit down and watch?",
+    "options": [
+     "He did not want to break the silence.",
+     "He was tired.",
+     "It started to rain."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Seen from above, the paddies look like a giant staircase.",
+    "vi": "Nhìn từ trên cao, ruộng lúa như cầu thang khổng lồ."
+   },
+   {
+    "text": "Having climbed to the top, we finally saw the whole bay.",
+    "vi": "Leo đến đỉnh rồi, chúng tôi mới thấy toàn bộ vịnh."
+   },
+   {
+    "text": "The village is nestled at the foot of the mountain.",
+    "vi": "Ngôi làng nép mình dưới chân núi."
+   },
+   {
+    "text": "Limestone cliffs tower above the river.",
+    "vi": "Vách đá vôi sừng sững trên dòng sông."
+   },
+   {
+    "text": "The bay is dotted with small islands.",
+    "vi": "Vịnh điểm xuyết những hòn đảo nhỏ."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Not knowing the way, we hired a guide.",
+    "vi": "Không biết đường nên chúng tôi thuê hướng dẫn viên."
+   },
+   {
+    "answer": "The river meanders through the fields.",
+    "vi": "Dòng sông uốn khúc qua cánh đồng."
+   },
+   {
+    "answer": "We found a secluded beach.",
+    "vi": "Chúng tôi tìm được một bãi biển hẻo lánh."
+   },
+   {
+    "answer": "The forest is still pristine.",
+    "vi": "Khu rừng vẫn nguyên sơ."
+   },
+   {
+    "answer": "Jagged peaks rose out of the mist.",
+    "vi": "Những đỉnh núi lởm chởm nhô lên khỏi sương."
+   }
+  ],
+  "gap": [
+   {
+    "text": "___ from above, the paddies look like stairs.",
+    "vi": "Nhìn từ trên cao, ruộng lúa như bậc thang.",
+    "options": [
+     "Seen",
+     "Seeing",
+     "Having seen"
+    ],
+    "answer": "Seen",
+    "hint_vi": "bị động → phân từ II"
+   },
+   {
+    "text": "___ to the top, we saw the whole bay.",
+    "vi": "Leo lên đỉnh rồi, chúng tôi thấy toàn bộ vịnh.",
+    "options": [
+     "Having climbed",
+     "Climbed",
+     "Being climbed"
+    ],
+    "answer": "Having climbed",
+    "hint_vi": "xong trước, chủ động → having + phân từ II"
+   },
+   {
+    "text": "Not ___ the way, we hired a guide.",
+    "vi": "Không biết đường nên thuê hướng dẫn viên.",
+    "options": [
+     "knowing",
+     "known",
+     "know"
+    ],
+    "answer": "knowing",
+    "hint_vi": "lý do, chủ động → -ing"
+   },
+   {
+    "text": "___ in 1070, the temple is very old.",
+    "vi": "Được xây năm 1070, ngôi đền rất cổ.",
+    "options": [
+     "Built",
+     "Building",
+     "Having built"
+    ],
+    "answer": "Built",
+    "hint_vi": "bị động → phân từ II"
+   },
+   {
+    "text": "The village is ___ at the foot of the mountain.",
+    "vi": "Ngôi làng nép mình dưới chân núi.",
+    "options": [
+     "nestled",
+     "towered",
+     "meandered"
+    ],
+    "answer": "nestled",
+    "hint_vi": "nép mình → nestle"
+   },
+   {
+    "text": "The bay is ___ with small islands.",
+    "vi": "Vịnh điểm xuyết những đảo nhỏ.",
+    "options": [
+     "dotted",
+     "towered",
+     "nestled"
+    ],
+    "answer": "dotted",
+    "hint_vi": "be dotted with"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "The village is nestled at the foot of the mountain.",
+    "vi": "Ngôi làng nép mình dưới chân núi."
+   },
+   {
+    "text": "Seen from above, the paddies look like stairs.",
+    "vi": "Nhìn từ trên cao, ruộng lúa như bậc thang."
+   },
+   {
+    "text": "The forest is still in pristine condition.",
+    "vi": "Khu rừng vẫn còn nguyên sơ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Sửa câu mô tả trong tờ rơi tour",
+   "scene_vi": "Anh Brooks (biên tập viên) góp ý bản nháp tờ rơi tour vịnh Lan Hạ mày viết.",
+   "turns": [
+    {
+     "speaker": "Mr. Brooks",
+     "text": "You wrote: \"Sailing through the bay, the islands look magical.\" Do you see the problem?",
+     "vi": "Em viết: \"Sailing through the bay, the islands look magical.\" Em thấy vấn đề không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Yes, it's a dangling participle; the islands aren't sailing. Better: \"Sailing through the bay, you will see islands that look magical.\"",
+       "ok": true,
+       "why_vi": "Nhận ra phân từ treo, sửa chủ ngữ đúng."
+      },
+      {
+       "text": "No, it's correct because the islands are in the bay.",
+       "ok": false,
+       "why_vi": "Sai: chủ ngữ của phân từ phải là người đi thuyền."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Brooks",
+     "text": "Good. And this one: \"Seeing from the kayak, the cliffs are enormous.\"",
+     "vi": "Tốt. Còn câu này: \"Seeing from the kayak, the cliffs are enormous.\""
+    },
+    {
+     "choose": [
+      {
+       "text": "It should be \"Seen from a kayak, the cliffs seem enormous\", because the cliffs are seen.",
+       "ok": true,
+       "why_vi": "Nghĩa bị động → Seen."
+      },
+      {
+       "text": "It should be \"Having seen from the kayak\".",
+       "ok": false,
+       "why_vi": "Vẫn chủ động; cần Seen."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Brooks",
+     "text": "Excellent. Can you add one more sentence about the beaches?",
+     "vi": "Xuất sắc. Em thêm một câu về các bãi biển được không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "\"Having explored the caves, you can relax on a secluded beach with pristine white sand.\"",
+       "ok": true,
+       "why_vi": "Phân từ hoàn thành đúng chủ ngữ, từ vựng của unit."
+      },
+      {
+       "text": "\"Having explored the caves, the beach is secluded.\"",
+       "ok": false,
+       "why_vi": "Phân từ treo: bãi biển không khám phá hang."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Seeing",
+     "from",
+     "above,",
+     "the",
+     "paddies",
+     "look",
+     "like",
+     "stairs."
+    ],
+    "wrong": 0,
+    "fix": "Seen",
+    "why_vi": "Bị động → Seen."
+   },
+   {
+    "words": [
+     "Having",
+     "climb",
+     "to",
+     "the",
+     "top,",
+     "we",
+     "saw",
+     "the",
+     "bay."
+    ],
+    "wrong": 1,
+    "fix": "climbed",
+    "why_vi": "having + phân từ II: climbed."
+   },
+   {
+    "words": [
+     "The",
+     "river",
+     "towers",
+     "slowly",
+     "through",
+     "the",
+     "rice",
+     "fields."
+    ],
+    "wrong": 2,
+    "fix": "meanders",
+    "why_vi": "uốn khúc → meander."
+   },
+   {
+    "words": [
+     "Building",
+     "in",
+     "1070,",
+     "the",
+     "temple",
+     "is",
+     "very",
+     "old."
+    ],
+    "wrong": 0,
+    "fix": "Built",
+    "why_vi": "Đền được xây → bị động: Built."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "ancient temple",
+    "answer": "an",
+    "why_vi": "/eɪ/ là nguyên âm"
+   },
+   {
+    "word": "lagoon",
+    "answer": "a",
+    "why_vi": "/l/ là phụ âm"
+   },
+   {
+    "word": "isolated village",
+    "answer": "an",
+    "why_vi": "/aɪ/ là nguyên âm"
+   },
+   {
+    "word": "overgrown path",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "unique panorama",
+    "answer": "a",
+    "why_vi": "/j/ (\"yoo\") là phụ âm"
+   },
+   {
+    "word": "eleventh-century pagoda",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ by the noise, we got up early.",
+    "options": [
+     "Woken",
+     "Waking",
+     "Having woken"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ lunch, we continued our walk.",
+    "options": [
+     "Having finished",
+     "Finished",
+     "Being finished"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Which sentence is correct?",
+    "options": [
+     "Walking up the hill, we enjoyed the view.",
+     "Walking up the hill, the view was amazing.",
+     "Walked up the hill, we enjoyed the view."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Not ___ what to expect, we booked a guide.",
+    "options": [
+     "knowing",
+     "known",
+     "having known not"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "___ the weather, the boat trip was canceled.",
+    "options": [
+     "Given",
+     "Giving",
+     "Having given"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"secluded\" nghĩa là gì?",
+    "options": [
+     "hẻo lánh",
+     "lởm chởm",
+     "xanh mướt"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"meander\" nghĩa là gì?",
+    "options": [
+     "uốn khúc",
+     "sừng sững",
+     "nép mình"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"đá vôi\"",
+    "answer": [
+     "limestone"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"hẻm núi\"",
+    "answer": [
+     "gorge",
+     "a gorge"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Recognized by UNESCO in 2014, the Tràng An landscape is famous for its limestone mountains, rivers and caves.",
+    "q_vi": "Tràng An nổi tiếng với gì?",
+    "options": [
+     "núi đá vôi, sông và hang động",
+     "bãi biển cát trắng",
+     "ruộng bậc thang"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Please lower your heads now. We're entering a grotto, and the ceiling is very low in places.",
+    "q_vi": "Vì sao phải cúi đầu?",
+    "options": [
+     "trần hang thấp",
+     "trời mưa",
+     "có dơi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Having walked for twenty minutes along a narrow path, I reached a small hill.",
+    "q_vi": "What happened first?",
+    "options": [
+     "The writer walked for twenty minutes.",
+     "The writer reached the hill.",
+     "Both happened at the same time."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

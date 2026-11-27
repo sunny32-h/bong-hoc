@@ -1,0 +1,987 @@
+{
+ "id": "en-c2-u04",
+ "course": "en",
+ "level": "C2",
+ "order": 4,
+ "title": "Getting things done",
+ "title_vi": "Nhờ người khác làm việc",
+ "can_do_vi": [
+  "Tôi dùng chính xác thể sai khiến: have something done, get someone to do something, make/let someone do something.",
+  "Tôi nói được về sửa chữa, cải tạo và bảo trì ở khách sạn.",
+  "Tôi chọn đúng giữa các động từ thuyết phục và ép buộc (coax, entice, compel)."
+ ],
+ "vocab": [
+  {
+   "id": "en-c2-u04-v01",
+   "lemma": "makeover",
+   "pos": "noun",
+   "article": "a",
+   "plural": "makeovers",
+   "plural_sound": "z",
+   "meaning_vi": "sự làm mới (diện mạo)",
+   "examples": [
+    {
+     "en": "The lobby got a complete makeover last year.",
+     "vi": "Sảnh được làm mới hoàn toàn năm ngoái."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmeɪkˌoʊvɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v02",
+   "lemma": "builder",
+   "pos": "noun",
+   "article": "a",
+   "plural": "builders",
+   "plural_sound": "z",
+   "meaning_vi": "thợ xây, nhà thầu xây dựng",
+   "examples": [
+    {
+     "en": "We had the roof repaired by a local builder.",
+     "vi": "Chúng tôi thuê thợ xây địa phương sửa mái."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈbɪldɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v03",
+   "lemma": "plumber",
+   "pos": "noun",
+   "article": "a",
+   "plural": "plumbers",
+   "plural_sound": "z",
+   "meaning_vi": "thợ sửa ống nước",
+   "examples": [
+    {
+     "en": "I'll get a plumber to look at the shower.",
+     "vi": "Tôi sẽ nhờ thợ ống nước xem vòi sen."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈplʌmər/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v04",
+   "lemma": "appliance",
+   "pos": "noun",
+   "article": "an",
+   "plural": "appliances",
+   "plural_sound": "iz",
+   "meaning_vi": "thiết bị gia dụng",
+   "examples": [
+    {
+     "en": "All the kitchen appliances are brand new.",
+     "vi": "Mọi thiết bị bếp đều mới tinh."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˈplaɪəns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v05",
+   "lemma": "fixture",
+   "pos": "noun",
+   "article": "a",
+   "plural": "fixtures",
+   "plural_sound": "z",
+   "meaning_vi": "đồ cố định (đèn, vòi…)",
+   "examples": [
+    {
+     "en": "The old light fixtures were replaced with LED lamps.",
+     "vi": "Đèn cũ được thay bằng đèn LED."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈfɪkstʃɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v06",
+   "lemma": "warranty",
+   "pos": "noun",
+   "article": "a",
+   "plural": "warranties",
+   "plural_sound": "z",
+   "meaning_vi": "bảo hành",
+   "examples": [
+    {
+     "en": "The air conditioner is still under warranty.",
+     "vi": "Máy lạnh vẫn còn bảo hành."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈworənti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v07",
+   "lemma": "overhaul",
+   "pos": "noun",
+   "article": "an",
+   "plural": "overhauls",
+   "plural_sound": "z",
+   "meaning_vi": "đại tu, cải tổ toàn diện",
+   "examples": [
+    {
+     "en": "The booking system needs a complete overhaul.",
+     "vi": "Hệ thống đặt phòng cần được cải tổ toàn diện."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈoʊvɚˌhɔl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v08",
+   "lemma": "upkeep",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "chi phí/việc bảo dưỡng",
+   "examples": [
+    {
+     "en": "The upkeep of an old villa is expensive.",
+     "vi": "Bảo dưỡng một biệt thự cũ rất tốn kém."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈʌpkip/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v09",
+   "lemma": "coax",
+   "pos": "verb",
+   "s3": "coaxes",
+   "past": "coaxed",
+   "meaning_vi": "dỗ dành, khéo léo thuyết phục",
+   "examples": [
+    {
+     "en": "She coaxed the shy child into joining the dance.",
+     "vi": "Cô ấy dỗ đứa bé nhút nhát tham gia điệu múa."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/koʊks/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v10",
+   "lemma": "compel",
+   "pos": "verb",
+   "s3": "compels",
+   "past": "compelled",
+   "meaning_vi": "buộc phải",
+   "examples": [
+    {
+     "en": "The storm compelled us to cancel the boat trip.",
+     "vi": "Cơn bão buộc chúng tôi hủy chuyến thuyền."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/kəmˈpɛl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v11",
+   "lemma": "tempt",
+   "pos": "verb",
+   "s3": "tempts",
+   "past": "tempted",
+   "meaning_vi": "cám dỗ, lôi kéo",
+   "examples": [
+    {
+     "en": "Free breakfast tempts guests to book directly.",
+     "vi": "Bữa sáng miễn phí lôi kéo khách đặt trực tiếp."
+    }
+   ],
+   "cognate_group": null,
+   "status": "verified",
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "ipa": {
+    "us": "/tɛm(p)t/"
+   }
+  },
+  {
+   "id": "en-c2-u04-v12",
+   "lemma": "persuade",
+   "pos": "verb",
+   "s3": "persuades",
+   "past": "persuaded",
+   "meaning_vi": "thuyết phục",
+   "examples": [
+    {
+     "en": "We persuaded the manager to let us check in early.",
+     "vi": "Chúng tôi thuyết phục quản lý cho nhận phòng sớm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/pə(r)ˈsweɪd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v13",
+   "lemma": "makeshift",
+   "pos": "adj",
+   "meaning_vi": "tạm bợ, chắp vá",
+   "examples": [
+    {
+     "en": "After the flood, a makeshift bridge was built.",
+     "vi": "Sau lũ, người ta làm một cây cầu tạm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈmeɪkˌʃɪft/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v14",
+   "lemma": "spotless",
+   "pos": "adj",
+   "meaning_vi": "sạch bong",
+   "examples": [
+    {
+     "en": "The rooms were spotless.",
+     "vi": "Các phòng sạch bong."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/spɑtlɪs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v15",
+   "lemma": "shabby",
+   "pos": "adj",
+   "meaning_vi": "tồi tàn, sờn cũ",
+   "examples": [
+    {
+     "en": "The lobby looked a little shabby.",
+     "vi": "Sảnh trông hơi tồi tàn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈʃæbi/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u04-v16",
+   "lemma": "flawless",
+   "pos": "adj",
+   "meaning_vi": "hoàn hảo, không tì vết",
+   "examples": [
+    {
+     "en": "The service was flawless from start to finish.",
+     "vi": "Dịch vụ hoàn hảo từ đầu đến cuối."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈflɔləs/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can use causative structures accurately: have something done, get someone to do something, make or let someone do something.",
+  "I can talk about repairs, renovation and maintenance in a hotel.",
+  "I can choose between verbs of persuasion and force (coax, entice, compel)."
+ ],
+ "grammar": {
+  "id": "en-g-causatives",
+  "title": "Causatives and verb patterns",
+  "title_vi": "Thể sai khiến và mẫu động từ",
+  "explain": [
+   "have/get + object + past participle: someone else does it for you. We had the roof repaired. I need to get my phone fixed. (get is more informal.)",
+   "The same pattern can describe something bad that happened to you: She had her bag stolen on the train.",
+   "get + person + to + infinitive (persuade them): I'll get a plumber to look at the shower. have + person + infinitive (no to; ask as part of their job, mainly American English): I'll have the receptionist call you a taxi.",
+   "make + person + infinitive (force, no to): The guide made us wait for an hour. In the passive, to returns: We were made to wait for an hour.",
+   "let + person + infinitive (allow, no to): The manager let us check in early. There is no passive with let; use be allowed to: We were allowed to check in early.",
+   "Verbs of persuasion and force use object + to-infinitive: persuade / coax / entice / compel / force sb to do sth. Some also take into + -ing: coax sb into doing sth, entice sb into buying sth."
+  ],
+  "explain_vi": [
+   "have/get + tân ngữ + phân từ II: nhờ/thuê người khác làm. We had the roof repaired (chúng tôi thuê người sửa mái). get thân mật hơn.",
+   "Cấu trúc này còn dùng cho chuyện xấu xảy ra với mình: She had her bag stolen (cô ấy bị mất cắp túi).",
+   "get + người + to + nguyên mẫu (thuyết phục ai làm): I'll get a plumber to look at the shower. have + người + nguyên mẫu không to (giao việc thuộc phận sự, chủ yếu tiếng Anh Mỹ): I'll have the receptionist call you a taxi.",
+   "make + người + nguyên mẫu không to (bắt, ép): The guide made us wait. Bị động thì to quay lại: We were made to wait.",
+   "let + người + nguyên mẫu không to (cho phép): The manager let us check in early. let không có bị động; dùng be allowed to: We were allowed to check in early.",
+   "Động từ thuyết phục, ép buộc: persuade / coax / entice / compel / force sb to do sth. Một số đi với into + -ing: coax sb into doing sth (dỗ ai làm gì)."
+  ],
+  "table": {
+   "head": [
+    "structure",
+    "meaning",
+    "example"
+   ],
+   "rows": [
+    [
+     "have/get sth done",
+     "someone does it for you",
+     "We had the AC serviced."
+    ],
+    [
+     "get sb to do",
+     "persuade someone",
+     "I got the driver to wait."
+    ],
+    [
+     "have sb do",
+     "ask as part of their job",
+     "I'll have someone bring towels."
+    ],
+    [
+     "make sb do",
+     "force",
+     "They made us pay a fee."
+    ],
+    [
+     "let sb do",
+     "allow",
+     "They let us stay longer."
+    ],
+    [
+     "be made to do",
+     "passive of make",
+     "We were made to pay a fee."
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt dùng \"nhờ\", \"thuê\", \"bắt\", \"cho\", \"bị\" đứng trước động từ: \"nhờ thợ sửa\", \"bị mất túi\". Người Việt hay viết I repaired my phone khi thật ra là đem đi sửa (đúng: I had my phone repaired), thêm to sau make/let (made us to wait), và dùng let ở bị động (We were let to…).",
+  "correct": [
+   "We had the roof repaired by a local contractor.",
+   "I'll get a plumber to look at the shower.",
+   "The guide made us wait for an hour.",
+   "We were allowed to check in early."
+  ],
+  "wrong": [
+   {
+    "text": "The manager made us to wait in the lobby.",
+    "fix": "The manager made us wait in the lobby.",
+    "why_vi": "make + nguyên mẫu không to."
+   },
+   {
+    "text": "We were let to check in early.",
+    "fix": "We were allowed to check in early.",
+    "why_vi": "let không có bị động; dùng be allowed to."
+   },
+   {
+    "text": "I need to get my phone repair.",
+    "fix": "I need to get my phone repaired.",
+    "why_vi": "get + vật + phân từ II."
+   },
+   {
+    "text": "I'll get the plumber fix the shower.",
+    "fix": "I'll get the plumber to fix the shower.",
+    "why_vi": "get + người + to + nguyên mẫu."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Quản lý khách sạn giao việc buổi sáng",
+  "lines": [
+   {
+    "speaker": "Manager",
+    "text": "Right, a few things before the guests arrive. The shower in 304 is leaking again. Could you get the plumber to come this morning?",
+    "vi": "Được rồi, vài việc trước khi khách đến. Vòi sen phòng 304 lại rò. Em gọi thợ ống nước đến sáng nay được không?"
+   },
+   {
+    "speaker": "Assistant",
+    "text": "Sure. Isn't the water heater still under warranty? We could have it replaced for free.",
+    "vi": "Vâng. Máy nước nóng chẳng phải còn bảo hành sao? Mình có thể nhờ họ thay miễn phí."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Good point. And the lobby looks shabby. We'll have the sofas reupholstered during the refurbishment next month.",
+    "vi": "Ý hay. Còn sảnh trông tồi tàn quá. Tháng sau lúc tân trang mình sẽ cho bọc lại ghế sofa."
+   },
+   {
+    "speaker": "Assistant",
+    "text": "What about the Lees in 210? They asked if we could let them check out late.",
+    "vi": "Còn nhà Lee ở phòng 210? Họ hỏi mình có cho trả phòng muộn không."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Let them stay until two. And have housekeeping make sure 304 is spotless before the new guests arrive.",
+    "vi": "Cho họ ở đến hai giờ. Và bảo bộ phận buồng phòng đảm bảo phòng 304 sạch bong trước khi khách mới đến."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What is wrong in room 304?",
+    "options": [
+     "The shower is leaking.",
+     "The light is broken.",
+     "The TV doesn't work."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why could the water heater be replaced for free?",
+    "options": [
+     "It is still under warranty.",
+     "The plumber is a friend.",
+     "It is very cheap."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Until when can the Lees stay?",
+    "options": [
+     "until two",
+     "until noon",
+     "until evening"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài viết: Cải tạo khách sạn cũ – sửa hay làm lại?",
+  "text": "Repair or rebuild?\nEvery hotel owner eventually faces the same question: should we have the old building refurbished or tear it down and start again? A complete rebuild produces a flawless, modern product, but it compels the owner to close for a year or more and lose regular guests. A refurbishment is cheaper and faster, yet hidden problems often appear once contractors start opening walls. Many owners of colonial-era properties in Vietnam choose a third way: they keep the original structure and fixtures, such as tiled floors and wooden shutters, while having the wiring, plumbing and appliances completely modernized. The result is a building that guests find charming rather than shabby. The upkeep remains higher than in a new hotel, but for many travelers, the character of the place is exactly what entices them to book.",
+  "vi": "Sửa hay xây lại?\nChủ khách sạn nào rồi cũng gặp cùng câu hỏi: nên thuê người tân trang tòa nhà cũ hay phá đi làm lại? Xây lại hoàn toàn cho ra một sản phẩm hiện đại không tì vết, nhưng buộc chủ phải đóng cửa một năm hay hơn và mất khách quen. Tân trang rẻ hơn và nhanh hơn, nhưng các vấn đề ẩn thường lộ ra khi nhà thầu bắt đầu đục tường. Nhiều chủ của các tòa nhà thời Pháp ở Việt Nam chọn hướng thứ ba: giữ kết cấu và đồ cố định gốc như sàn gạch bông và cửa chớp gỗ, trong khi cho hiện đại hóa toàn bộ điện, nước và thiết bị. Kết quả là một tòa nhà khách thấy duyên dáng chứ không tồi tàn. Chi phí bảo dưỡng vẫn cao hơn khách sạn mới, nhưng với nhiều du khách, chính nét riêng của nơi đó là thứ lôi kéo họ đặt phòng.",
+  "questions": [
+   {
+    "q_vi": "What is the disadvantage of a complete rebuild?",
+    "options": [
+     "The hotel must close for a long time.",
+     "It looks old.",
+     "It is cheaper."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do many owners of colonial-era buildings keep?",
+    "options": [
+     "the original structure and fixtures",
+     "the old appliances",
+     "the old wiring"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What entices many travelers to book?",
+    "options": [
+     "the character of the place",
+     "the low upkeep",
+     "the modern design"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "We had the roof repaired by a local builder.",
+    "vi": "Chúng tôi thuê thợ xây địa phương sửa mái."
+   },
+   {
+    "text": "I'll get a plumber to look at the shower.",
+    "vi": "Tôi sẽ nhờ thợ ống nước xem vòi sen."
+   },
+   {
+    "text": "The manager let us check in early.",
+    "vi": "Quản lý cho chúng tôi nhận phòng sớm."
+   },
+   {
+    "text": "We were made to wait for an hour.",
+    "vi": "Chúng tôi bị bắt chờ một tiếng."
+   },
+   {
+    "text": "The service was flawless from start to finish.",
+    "vi": "Dịch vụ hoàn hảo từ đầu đến cuối."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "We had the air conditioner serviced.",
+    "vi": "Chúng tôi thuê người bảo dưỡng máy lạnh."
+   },
+   {
+    "answer": "She had her bag stolen on the train.",
+    "vi": "Cô ấy bị mất cắp túi trên tàu."
+   },
+   {
+    "answer": "They let us stay until two.",
+    "vi": "Họ cho chúng tôi ở đến hai giờ."
+   },
+   {
+    "answer": "The rooms were absolutely spotless.",
+    "vi": "Các phòng sạch bong."
+   },
+   {
+    "answer": "The lobby looked a bit shabby.",
+    "vi": "Sảnh trông hơi tồi tàn."
+   }
+  ],
+  "gap": [
+   {
+    "text": "We had the roof ___ last year.",
+    "vi": "Năm ngoái chúng tôi thuê người sửa mái.",
+    "options": [
+     "repaired",
+     "repair",
+     "to repair"
+    ],
+    "answer": "repaired",
+    "hint_vi": "have + vật + phân từ II"
+   },
+   {
+    "text": "I'll get the driver ___ for us.",
+    "vi": "Tôi sẽ nhờ tài xế đợi chúng ta.",
+    "options": [
+     "to wait",
+     "wait",
+     "waited"
+    ],
+    "answer": "to wait",
+    "hint_vi": "get + người + to + nguyên mẫu"
+   },
+   {
+    "text": "The guide made us ___ for an hour.",
+    "vi": "Hướng dẫn viên bắt chúng tôi chờ một tiếng.",
+    "options": [
+     "wait",
+     "to wait",
+     "waiting"
+    ],
+    "answer": "wait",
+    "hint_vi": "make + nguyên mẫu không to"
+   },
+   {
+    "text": "We were made ___ a fee.",
+    "vi": "Chúng tôi bị bắt trả phí.",
+    "options": [
+     "to pay",
+     "pay",
+     "paid"
+    ],
+    "answer": "to pay",
+    "hint_vi": "bị động của make: to quay lại"
+   },
+   {
+    "text": "We were ___ to check in early.",
+    "vi": "Chúng tôi được phép nhận phòng sớm.",
+    "options": [
+     "allowed",
+     "let",
+     "made"
+    ],
+    "answer": "allowed",
+    "hint_vi": "bị động của let → be allowed to"
+   },
+   {
+    "text": "She ___ the shy child into joining the dance.",
+    "vi": "Cô ấy dỗ đứa bé nhút nhát tham gia múa.",
+    "options": [
+     "coaxed",
+     "compelled",
+     "let"
+    ],
+    "answer": "coaxed",
+    "hint_vi": "dỗ dành → coax sb into -ing"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "We had the roof repaired.",
+    "vi": "Chúng tôi thuê người sửa mái."
+   },
+   {
+    "text": "The air conditioner is still under warranty.",
+    "vi": "Máy lạnh vẫn còn bảo hành."
+   },
+   {
+    "text": "The rooms were spotless.",
+    "vi": "Các phòng sạch bong."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Khách báo điều hòa hỏng",
+   "scene_vi": "Ông Grant gọi lễ tân lúc 10 giờ tối: điều hòa phòng ông không chạy.",
+   "turns": [
+    {
+     "speaker": "Mr. Grant",
+     "text": "The air conditioner in my room isn't working, and it's thirty degrees in here.",
+     "vi": "Điều hòa phòng tôi không chạy, trong này ba mươi độ."
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm so sorry, Mr. Grant. I'll have a technician come up right away.",
+       "ok": true,
+       "why_vi": "have + người + nguyên mẫu không to, đúng và lịch sự."
+      },
+      {
+       "text": "I'm so sorry. I'll have a technician to come up.",
+       "ok": false,
+       "why_vi": "have sb do: không có to."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Grant",
+     "text": "And if he can't fix it tonight?",
+     "vi": "Nhỡ tối nay anh ấy không sửa được thì sao?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Then we'll move you to a room with a sea view at no extra cost, and we'll have the unit replaced tomorrow.",
+       "ok": true,
+       "why_vi": "have + vật + phân từ II, có giải pháp."
+      },
+      {
+       "text": "Then we will make you to sleep in the lobby.",
+       "ok": false,
+       "why_vi": "Sai ngữ pháp và vô lý."
+      }
+     ]
+    },
+    {
+     "speaker": "Mr. Grant",
+     "text": "That's very kind. You've persuaded me not to write an angry review!",
+     "vi": "Thật tử tế. Cô đã thuyết phục được tôi không viết đánh giá giận dữ!"
+    },
+    {
+     "choose": [
+      {
+       "text": "I'm glad to hear it. Please let us know if there's anything else we can do.",
+       "ok": true,
+       "why_vi": "let + người + nguyên mẫu, kết lịch sự."
+      },
+      {
+       "text": "I'm glad. Please let us to know if you need anything.",
+       "ok": false,
+       "why_vi": "let: không có to."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "The",
+     "manager",
+     "made",
+     "us",
+     "to",
+     "wait."
+    ],
+    "wrong": 4,
+    "fix": "–",
+    "why_vi": "make + nguyên mẫu không to: bỏ \"to\" (gõ –)."
+   },
+   {
+    "words": [
+     "We",
+     "were",
+     "let",
+     "to",
+     "check",
+     "in",
+     "early."
+    ],
+    "wrong": 2,
+    "fix": "allowed",
+    "why_vi": "Bị động của let → be allowed to."
+   },
+   {
+    "words": [
+     "I",
+     "need",
+     "to",
+     "get",
+     "my",
+     "phone",
+     "repair."
+    ],
+    "wrong": 6,
+    "fix": "repaired.",
+    "why_vi": "get + vật + phân từ II."
+   },
+   {
+    "words": [
+     "Free",
+     "breakfast",
+     "compels",
+     "guests",
+     "to",
+     "book",
+     "directly."
+    ],
+    "wrong": 2,
+    "fix": "tempts",
+    "why_vi": "Lôi kéo bằng lợi ích → tempt; compel là ép buộc."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "appliance",
+    "answer": "an",
+    "why_vi": "/ə/ là nguyên âm"
+   },
+   {
+    "word": "overhaul",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "upholstered sofa",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "warranty",
+    "answer": "a",
+    "why_vi": "/w/ là phụ âm"
+   },
+   {
+    "word": "unique fixture",
+    "answer": "a",
+    "why_vi": "/j/ (\"yoo\") là phụ âm"
+   },
+   {
+    "word": "hour-long repair",
+    "answer": "an",
+    "why_vi": "h câm, âm đầu /aʊ/"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "We're having the pool ___ next week.",
+    "options": [
+     "cleaned",
+     "clean",
+     "to clean"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Can you get someone ___ the light?",
+    "options": [
+     "to fix",
+     "fix",
+     "fixed"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The police made the driver ___ over.",
+    "options": [
+     "pull",
+     "to pull",
+     "pulled"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Bị động của \"They let us take photos\":",
+    "options": [
+     "We were allowed to take photos.",
+     "We were let take photos.",
+     "We were let to take photos."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"She had her passport stolen\" means:",
+    "options": [
+     "Someone stole her passport.",
+     "She stole a passport.",
+     "She asked someone to steal it."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"compel\" nghĩa là gì?",
+    "options": [
+     "buộc phải",
+     "dỗ dành",
+     "lôi kéo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"makeshift\" nghĩa là gì?",
+    "options": [
+     "tạm bợ",
+     "sạch bong",
+     "hoàn hảo"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"thợ xây\"",
+    "answer": [
+     "builder",
+     "a builder"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"bảo hành\" (danh từ)",
+    "answer": [
+     "warranty",
+     "a warranty"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Could you get the plumber to come this morning?",
+    "q_vi": "Quản lý muốn gì?",
+    "options": [
+     "gọi thợ ống nước đến sáng nay",
+     "tự sửa vòi sen",
+     "đổi phòng cho khách"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "We'll have the sofas reupholstered during the refurbishment next month.",
+    "q_vi": "Khi nào ghế sofa được bọc lại?",
+    "options": [
+     "tháng sau",
+     "hôm nay",
+     "năm sau"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "They keep the original structure and fixtures, while having the wiring, plumbing and appliances completely modernized.",
+    "q_vi": "What do the owners have modernized?",
+    "options": [
+     "wiring, plumbing and appliances",
+     "floors and shutters",
+     "the whole structure"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

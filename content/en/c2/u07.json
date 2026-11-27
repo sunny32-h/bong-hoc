@@ -1,0 +1,754 @@
+{
+  "id": "en-c2-u07",
+  "level": "C2",
+  "order": 7,
+  "title": "Weighing arguments",
+  "title_vi": "Cân nhắc lập luận",
+  "can_do": [
+    "I can summarize and evaluate the key points of two short texts, as in Part 1 of the C2 Proficiency Writing paper.",
+    "I can concede a point before contradicting it (much as …, however + adjective, admittedly, be that as it may).",
+    "I can identify the premise, the evidence and the weak points of an argument."
+  ],
+  "can_do_vi": [
+    "Tôi tóm tắt và đánh giá được ý chính của hai đoạn văn ngắn, như Part 1 bài Writing đề C2 Proficiency.",
+    "Tôi thừa nhận một ý trước khi phản bác (much as…, however + tính từ, admittedly, be that as it may).",
+    "Tôi nhận ra tiền đề, bằng chứng và điểm yếu của một lập luận."
+  ],
+  "vocab": [
+    {
+      "noun": "premise",
+      "art": "a",
+      "pl": "premises",
+      "ps": "iz",
+      "vi": "tiền đề",
+      "ex": "The argument rests on a false premise.",
+      "exvi": "Lập luận dựa trên một tiền đề sai."
+    },
+    {
+      "noun": "stance",
+      "art": "a",
+      "pl": "stances",
+      "ps": "iz",
+      "vi": "lập trường",
+      "ex": "The writer takes a firm stance against cruise ships.",
+      "exvi": "Tác giả có lập trường rõ ràng phản đối tàu du lịch cỡ lớn."
+    },
+    {
+      "noun": "objection",
+      "art": "an",
+      "pl": "objections",
+      "ps": "z",
+      "vi": "sự phản đối, ý kiến phản bác",
+      "ex": "A good essay considers at least one objection.",
+      "exvi": "Bài luận tốt xem xét ít nhất một ý kiến phản bác."
+    },
+    {
+      "noun": "merit",
+      "art": "a",
+      "pl": "merits",
+      "ps": "s",
+      "vi": "giá trị, ưu điểm",
+      "ex": "Both proposals have their merits.",
+      "exvi": "Cả hai đề xuất đều có ưu điểm."
+    },
+    {
+      "noun": "caveat",
+      "art": "a",
+      "pl": "caveats",
+      "ps": "s",
+      "vi": "lời lưu ý, điều kiện kèm theo",
+      "ex": "I agree, with one caveat: the plan must be affordable.",
+      "exvi": "Tôi đồng ý, với một lưu ý: kế hoạch phải vừa túi tiền."
+    },
+    {
+      "noun": "flaw",
+      "art": "a",
+      "pl": "flaws",
+      "ps": "z",
+      "vi": "khuyết điểm, lỗ hổng",
+      "ex": "The main flaw in his argument is the lack of evidence.",
+      "exvi": "Lỗ hổng chính trong lập luận của anh ấy là thiếu bằng chứng."
+    },
+    {
+      "noun": "consensus",
+      "art": "a",
+      "pl": "consensuses",
+      "ps": "iz",
+      "vi": "sự đồng thuận",
+      "ex": "There is a growing consensus that tourism must be managed.",
+      "exvi": "Ngày càng có sự đồng thuận rằng du lịch phải được quản lý."
+    },
+    {
+      "noun": "rebuttal",
+      "art": "a",
+      "pl": "rebuttals",
+      "ps": "z",
+      "vi": "sự bác bỏ, phản bác",
+      "ex": "Her rebuttal was short but convincing.",
+      "exvi": "Lời phản bác của cô ấy ngắn nhưng thuyết phục."
+    },
+    {
+      "verb": "contend",
+      "s3": "contends",
+      "past": "contended",
+      "vi": "khẳng định, cho rằng",
+      "ex": "The author contends that cheap flights harm the planet.",
+      "exvi": "Tác giả khẳng định rằng vé máy bay rẻ gây hại cho trái đất."
+    },
+    {
+      "verb": "refute",
+      "s3": "refutes",
+      "past": "refuted",
+      "vi": "bác bỏ (bằng chứng cứ)",
+      "ex": "The data refute the claim that tourists avoid the area.",
+      "exvi": "Số liệu bác bỏ tuyên bố rằng du khách tránh khu vực này."
+    },
+    {
+      "verb": "discredit",
+      "s3": "discredits",
+      "past": "discredited",
+      "vi": "làm mất uy tín",
+      "ex": "The study was later discredited.",
+      "exvi": "Nghiên cứu đó về sau bị mất uy tín."
+    },
+    {
+      "verb": "bolster",
+      "s3": "bolsters",
+      "past": "bolstered",
+      "vi": "củng cố",
+      "ex": "Strong evidence bolsters her conclusion.",
+      "exvi": "Bằng chứng vững chắc củng cố kết luận của cô ấy."
+    },
+    {
+      "word": "arguably",
+      "pos": "adv",
+      "vi": "có thể nói là",
+      "ex": "This is arguably the best essay in the class.",
+      "exvi": "Có thể nói đây là bài luận hay nhất lớp."
+    },
+    {
+      "word": "granted",
+      "pos": "adv",
+      "vi": "cứ cho là vậy, đúng là",
+      "ex": "Granted, the ferry is slow, but it is reliable.",
+      "exvi": "Đúng là phà chậm, nhưng đáng tin cậy."
+    },
+    {
+      "word": "flimsy",
+      "pos": "adj",
+      "vi": "yếu ớt, thiếu sức nặng (lập luận)",
+      "ex": "The evidence for his claim is flimsy.",
+      "exvi": "Bằng chứng cho tuyên bố của anh ta rất yếu."
+    },
+    {
+      "word": "cogent",
+      "pos": "adj",
+      "vi": "chặt chẽ, thuyết phục",
+      "ex": "She presented a cogent argument for limiting visitor numbers.",
+      "exvi": "Cô ấy đưa ra lập luận chặt chẽ về việc giới hạn số khách."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-concession-c2",
+    "title": "Conceding and contrasting",
+    "title_vi": "Thừa nhận rồi phản bác",
+    "explain": [
+      "In Part 1 of the C2 Proficiency Writing paper, you read two short texts and write an essay that summarizes and evaluates their key points. Strong essays acknowledge good points before challenging them.",
+      "Much as + clause (= although, emphatic): Much as I admire the idea, I doubt that it will work.",
+      "However / No matter how + adjective/adverb + subject + verb: However attractive the plan may seem, it ignores the cost.",
+      "Adjective + as/though + subject + verb: Convincing as the first writer's argument is, it rests on a tenuous premise.",
+      "Sentence adverbs: Admittedly, … / Granted, … / True, … followed by but/however: Granted, the ferry is slow, but it is reliable.",
+      "Linking phrases: Be that as it may, … (= even so) / That said, … / While / Whereas the first text focuses on …, the second …"
+    ],
+    "explain_vi": [
+      "Part 1 bài Writing đề C2 Proficiency: đọc hai đoạn ngắn rồi viết bài luận tóm tắt và đánh giá ý chính. Bài tốt thừa nhận điểm hay trước khi phản biện.",
+      "Much as + mệnh đề (= dù rất…): Much as I admire the idea, I doubt that it will work (Dù tôi rất ngưỡng mộ ý tưởng, tôi nghi nó sẽ hiệu quả).",
+      "However / No matter how + tính từ + chủ ngữ + động từ: However attractive the plan may seem, … (Kế hoạch có hấp dẫn đến đâu…).",
+      "Tính từ + as/though + chủ ngữ + động từ: Convincing as the first writer's argument is, … (Lập luận của tác giả thứ nhất thuyết phục thật, nhưng…).",
+      "Trạng từ câu: Admittedly, … / Granted, … / True, … rồi but/however: Granted, the ferry is slow, but it is reliable.",
+      "Cụm nối: Be that as it may (dù vậy) / That said (nói vậy nhưng) / While / Whereas the first text focuses on…, the second… (trong khi văn bản một…, văn bản hai…)."
+    ],
+    "table": {
+      "head": [
+        "structure",
+        "example"
+      ],
+      "rows": [
+        [
+          "Much as …,",
+          "Much as I like the idea, it is too expensive."
+        ],
+        [
+          "However + adj …,",
+          "However cogent the argument is, it lacks evidence."
+        ],
+        [
+          "Adj + as + S + V,",
+          "Tempting as it is, we must say no."
+        ],
+        [
+          "Admittedly / Granted, …",
+          "Admittedly, prices have risen, but so have wages."
+        ],
+        [
+          "Be that as it may, …",
+          "Be that as it may, the plan needs more funding."
+        ],
+        [
+          "Whereas …,",
+          "Whereas the first text praises tourism, the second criticizes it."
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt có \"dù… đến đâu\", \"phải thừa nhận là\", \"đành rằng… nhưng\", \"dẫu vậy\". Tiếng Anh C2 có trật tự đặc biệt: tính từ lên đầu (Tempting as it is) hay However + tính từ + chủ ngữ. Lỗi hay gặp: viết However the plan is attractive (đúng: However attractive the plan is), Much as I like it, but… (không dùng thêm but), và As tempting it is (đúng: Tempting as it is).",
+    "correct": [
+      "Much as I admire the idea, I doubt that it will work.",
+      "However attractive the plan may seem, it ignores the cost.",
+      "Convincing as the argument is, it rests on a tenuous premise.",
+      "Granted, the ferry is slow, but it is reliable."
+    ],
+    "wrong": [
+      {
+        "text": "However the plan is attractive, it is too expensive.",
+        "fix": "However attractive the plan is, it is too expensive.",
+        "why_vi": "However + tính từ + chủ ngữ + động từ."
+      },
+      {
+        "text": "Much as I like the idea, but it won't work.",
+        "fix": "Much as I like the idea, it won't work.",
+        "why_vi": "Much as đã mang nghĩa nhượng bộ; không thêm but."
+      },
+      {
+        "text": "As convincing the argument is, it lacks evidence.",
+        "fix": "Convincing as the argument is, it lacks evidence.",
+        "why_vi": "Tính từ đứng đầu: Convincing as…"
+      },
+      {
+        "text": "The first text focuses on jobs, whereas the second text focuses on jobs too.",
+        "fix": "Whereas the first text focuses on jobs, the second focuses on the environment.",
+        "why_vi": "whereas dùng cho đối lập, không cho ý giống nhau."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Hai giảng viên chấm bài luận Part 1",
+    "lines": [
+      {
+        "speaker": "Dr. Ellis",
+        "text": "This student summarizes both texts well. Whereas the first focuses on jobs, the second is about environmental damage.",
+        "vi": "Sinh viên này tóm tắt cả hai văn bản tốt. Văn bản một tập trung vào việc làm, còn văn bản hai nói về tổn hại môi trường."
+      },
+      {
+        "speaker": "Dr. Kim",
+        "text": "Admittedly, the summary is clear. But where's the evaluation? She just repeats what the writers contend.",
+        "vi": "Phải thừa nhận phần tóm tắt rõ ràng. Nhưng phần đánh giá đâu? Cô ấy chỉ lặp lại điều các tác giả khẳng định."
+      },
+      {
+        "speaker": "Dr. Ellis",
+        "text": "Look at the second paragraph: \"Convincing as the first writer is, his argument rests on a tenuous premise: that all tourism income stays in the region.\"",
+        "vi": "Xem đoạn hai: \"Tác giả thứ nhất thuyết phục thật, nhưng lập luận dựa trên một tiền đề mong manh: rằng mọi thu nhập du lịch ở lại trong vùng.\""
+      },
+      {
+        "speaker": "Dr. Kim",
+        "text": "Oh, I missed that. That's a cogent point, and the structure is very C2.",
+        "vi": "Ồ, tôi bỏ sót. Đó là ý chặt chẽ, và cấu trúc rất C2."
+      },
+      {
+        "speaker": "Dr. Ellis",
+        "text": "Be that as it may, she's ten words over the limit. Two hundred and ninety. The task says two-forty to two-eighty.",
+        "vi": "Dù vậy, cô ấy vượt giới hạn mười từ. Hai trăm chín mươi. Đề yêu cầu hai trăm bốn mươi đến hai trăm tám mươi."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "What does Dr. Kim criticize at first?",
+        "options": [
+          "the lack of evaluation",
+          "the poor summary",
+          "the spelling"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What is the tenuous premise of the first writer?",
+        "options": [
+          "that all tourism income stays in the region",
+          "that tourism damages the environment",
+          "that there are no jobs"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "How many words did the student write?",
+        "options": [
+          "290",
+          "240",
+          "280"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài luận mẫu: đánh giá hai quan điểm về tàu du lịch cỡ lớn",
+    "text": "Cruise ships: blessing or burden?\nThe two texts take opposing stances on large cruise ships. The first writer contends that cruise visitors bring much-needed income to port cities; the second argues that the benefits are outweighed by pollution and overcrowding. Much as I sympathize with the first writer's concern for local businesses, his argument has a significant flaw. Cruise passengers typically eat and sleep on board, so the income that reaches the city is often limited. Admittedly, the second writer offers little hard evidence for her claims about pollution. Be that as it may, her central point, that a few thousand people arriving at once can overwhelm a small historic center, is difficult to refute. On balance, therefore, I find the second text more cogent, with one caveat: a total ban would be neither realistic nor necessary. (Sample essay written by the app.)",
+    "vi": "Tàu du lịch: phúc hay họa?\nHai văn bản có lập trường trái ngược về tàu du lịch cỡ lớn. Tác giả thứ nhất khẳng định khách tàu mang lại thu nhập rất cần cho các thành phố cảng; tác giả thứ hai cho rằng lợi ích không bù được ô nhiễm và quá tải. Dù rất đồng cảm với nỗi lo của tác giả thứ nhất cho doanh nghiệp địa phương, lập luận của ông có lỗ hổng đáng kể. Khách tàu thường ăn và ngủ trên tàu, nên thu nhập đến được thành phố thường hạn chế. Phải thừa nhận tác giả thứ hai đưa ra ít bằng chứng cụ thể về ô nhiễm. Dù vậy, ý chính của bà, rằng vài nghìn người đến cùng lúc có thể làm một khu phố cổ nhỏ quá tải, khó mà bác bỏ. Cân nhắc tất cả, tôi thấy văn bản thứ hai chặt chẽ hơn, với một lưu ý: cấm hoàn toàn thì vừa không thực tế vừa không cần thiết. (Bài mẫu do app viết.)",
+    "questions": [
+      {
+        "q_vi": "What is the flaw in the first writer's argument?",
+        "options": [
+          "Passengers spend little in the city because they eat and sleep on board.",
+          "Cruise ships are too small.",
+          "He ignores jobs."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What weakness does the second text have?",
+        "options": [
+          "little hard evidence about pollution",
+          "no clear position",
+          "too many statistics"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What is the essay writer's caveat?",
+        "options": [
+          "A total ban is neither realistic nor necessary.",
+          "Cruise ships should be banned.",
+          "Both texts are wrong."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "Much as I admire the idea, I doubt that it will work.",
+        "vi": "Dù rất ngưỡng mộ ý tưởng, tôi nghi nó sẽ hiệu quả."
+      },
+      {
+        "text": "However attractive the plan may seem, it ignores the cost.",
+        "vi": "Kế hoạch có hấp dẫn đến đâu thì cũng bỏ qua chi phí."
+      },
+      {
+        "text": "Granted, the ferry is slow, but it is reliable.",
+        "vi": "Đúng là phà chậm, nhưng đáng tin cậy."
+      },
+      {
+        "text": "Be that as it may, the plan needs more funding.",
+        "vi": "Dù vậy, kế hoạch cần thêm kinh phí."
+      },
+      {
+        "text": "Both proposals have their merits.",
+        "vi": "Cả hai đề xuất đều có ưu điểm."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "Much as I like it, it is too expensive.",
+        "vi": "Dù rất thích, nó quá đắt."
+      },
+      {
+        "answer": "Both proposals have their merits.",
+        "vi": "Cả hai đề xuất đều có ưu điểm."
+      },
+      {
+        "answer": "The argument rests on a false premise.",
+        "vi": "Lập luận dựa trên tiền đề sai."
+      },
+      {
+        "answer": "The data refute the claim.",
+        "vi": "Số liệu bác bỏ tuyên bố đó."
+      },
+      {
+        "answer": "I agree, with one caveat.",
+        "vi": "Tôi đồng ý, với một lưu ý."
+      }
+    ],
+    "gap": [
+      {
+        "text": "___ as I admire the idea, I doubt it will work.",
+        "vi": "Dù rất ngưỡng mộ ý tưởng, tôi nghi nó sẽ hiệu quả.",
+        "options": [
+          "Much",
+          "Many",
+          "So"
+        ],
+        "answer": "Much",
+        "hint_vi": "Much as + mệnh đề"
+      },
+      {
+        "text": "However ___ the plan is, it ignores the cost.",
+        "vi": "Kế hoạch hấp dẫn đến đâu thì cũng bỏ qua chi phí.",
+        "options": [
+          "attractive",
+          "attractively",
+          "attraction"
+        ],
+        "answer": "attractive",
+        "hint_vi": "However + tính từ"
+      },
+      {
+        "text": "Tempting ___ it is, we must say no.",
+        "vi": "Hấp dẫn thật, nhưng ta phải từ chối.",
+        "options": [
+          "as",
+          "so",
+          "than"
+        ],
+        "answer": "as",
+        "hint_vi": "Tính từ + as + chủ ngữ + động từ"
+      },
+      {
+        "text": "Be that as it ___, the plan needs funding.",
+        "vi": "Dù vậy, kế hoạch cần kinh phí.",
+        "options": [
+          "may",
+          "will",
+          "can"
+        ],
+        "answer": "may",
+        "hint_vi": "Be that as it may"
+      },
+      {
+        "text": "The main ___ in his argument is the lack of evidence.",
+        "vi": "Lỗ hổng chính trong lập luận là thiếu bằng chứng.",
+        "options": [
+          "flaw",
+          "merit",
+          "stance"
+        ],
+        "answer": "flaw",
+        "hint_vi": "lỗ hổng → flaw"
+      },
+      {
+        "text": "The data ___ the claim that tourists avoid the area.",
+        "vi": "Số liệu bác bỏ tuyên bố du khách tránh khu vực.",
+        "options": [
+          "refute",
+          "bolster",
+          "contend"
+        ],
+        "answer": "refute",
+        "hint_vi": "bác bỏ → refute"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "Both proposals have their merits.",
+        "vi": "Cả hai đề xuất đều có ưu điểm."
+      },
+      {
+        "text": "Granted, the ferry is slow.",
+        "vi": "Đúng là phà chậm."
+      },
+      {
+        "text": "The evidence is flimsy.",
+        "vi": "Bằng chứng rất yếu."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Tranh luận ở lớp: có nên thu phí vào phố cổ?",
+      "scene_vi": "Bạn Tom phản đối một đề xuất (giả định) thu phí vào một phố cổ; mày ủng hộ có điều kiện.",
+      "turns": [
+        {
+          "speaker": "Tom",
+          "text": "An entrance fee for a town is ridiculous. People live there!",
+          "vi": "Thu phí vào một thị trấn thật vô lý. Người ta sống ở đó mà!"
+        },
+        {
+          "choose": [
+            {
+              "text": "Granted, it feels strange. But the money pays for the restoration of the old houses.",
+              "ok": true,
+              "why_vi": "Thừa nhận (Granted) rồi phản biện bằng lý lẽ."
+            },
+            {
+              "text": "Granted, but it's ridiculous.",
+              "ok": false,
+              "why_vi": "Thừa nhận mà không phản biện, lập luận bỏ lửng."
+            }
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "text": "But tourists will just stay away.",
+          "vi": "Nhưng du khách sẽ không đến nữa."
+        },
+        {
+          "choose": [
+            {
+              "text": "That premise is tenuous. You're assuming that a small fee would keep people away, but you haven't shown any evidence.",
+              "ok": true,
+              "why_vi": "Chỉ ra tiền đề yếu, đưa bằng chứng."
+            },
+            {
+              "text": "That premise is cogent, so you're wrong.",
+              "ok": false,
+              "why_vi": "cogent = thuyết phục; mâu thuẫn với ý phản bác."
+            }
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "text": "OK, but it's still unfair to local people.",
+          "vi": "Được, nhưng vẫn bất công với người dân."
+        },
+        {
+          "choose": [
+            {
+              "text": "Much as I see your point, the plan exempts residents. That said, I agree the money should be spent transparently.",
+              "ok": true,
+              "why_vi": "Much as không kèm but; That said để nhượng bộ thêm."
+            },
+            {
+              "text": "Much as I see your point, but the plan exempts residents.",
+              "ok": false,
+              "why_vi": "Much as … không thêm but."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "However",
+          "attractively",
+          "the",
+          "plan",
+          "is,",
+          "it",
+          "costs",
+          "too",
+          "much."
+        ],
+        "wrong": 1,
+        "fix": "attractive",
+        "why_vi": "However + tính từ (attractive), không phải trạng từ."
+      },
+      {
+        "words": [
+          "Much",
+          "as",
+          "I",
+          "like",
+          "it,",
+          "but",
+          "it",
+          "won't",
+          "work."
+        ],
+        "wrong": 5,
+        "fix": "–",
+        "why_vi": "Much as không đi với but (gõ – để bỏ)."
+      },
+      {
+        "words": [
+          "The",
+          "data",
+          "bolster",
+          "the",
+          "false",
+          "claim,",
+          "so",
+          "it",
+          "is",
+          "wrong."
+        ],
+        "wrong": 2,
+        "fix": "refute",
+        "why_vi": "Số liệu chứng minh tuyên bố sai → refute."
+      },
+      {
+        "words": [
+          "Both",
+          "proposals",
+          "have",
+          "their",
+          "flaws,",
+          "so",
+          "both",
+          "are",
+          "excellent."
+        ],
+        "wrong": 4,
+        "fix": "merits,",
+        "why_vi": "Ý khen → merits."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "argument",
+        "answer": "an",
+        "why_vi": "/ɑ/ là nguyên âm"
+      },
+      {
+        "word": "evaluation",
+        "answer": "an",
+        "why_vi": "/ɪ/ là nguyên âm"
+      },
+      {
+        "word": "cogent point",
+        "answer": "a",
+        "why_vi": "/k/ là phụ âm"
+      },
+      {
+        "word": "honest assessment",
+        "answer": "an",
+        "why_vi": "h câm, âm đầu /ɑ/"
+      },
+      {
+        "word": "one-sided essay",
+        "answer": "a",
+        "why_vi": "/w/ là phụ âm"
+      },
+      {
+        "word": "essay",
+        "answer": "an",
+        "why_vi": "/ɛ/ là nguyên âm"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "___ as I respect his opinion, I disagree.",
+        "options": [
+          "Much",
+          "So",
+          "Very"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "However ___, the hotel was full.",
+        "options": [
+          "hard we tried",
+          "we tried hard",
+          "we hard tried"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Choose the correct sentence:",
+        "options": [
+          "Strange as it may seem, the plan worked.",
+          "As strange it may seem, the plan worked.",
+          "Strange as may it seem, the plan worked."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Be that as it may\" means:",
+        "options": [
+          "even so",
+          "therefore",
+          "for example"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Word count for CPE Writing Part 1 (essay):",
+        "options": [
+          "240–280 words",
+          "140–190 words",
+          "400–450 words"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"flimsy\" (evidence) nghĩa là gì?",
+        "options": [
+          "yếu ớt, thiếu sức nặng",
+          "chặt chẽ",
+          "đáng tin"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"caveat\" nghĩa là gì?",
+        "options": [
+          "lời lưu ý, điều kiện kèm theo",
+          "lỗ hổng",
+          "tiền đề"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"lập trường\"",
+        "answer": [
+          "stance",
+          "a stance"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"bác bỏ (bằng chứng cứ)\" (động từ)",
+        "answer": [
+          "refute",
+          "to refute"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Admittedly, the summary is clear. But where's the evaluation?",
+        "q_vi": "Bài luận thiếu gì?",
+        "options": [
+          "phần đánh giá",
+          "phần tóm tắt",
+          "phần mở bài"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "She's ten words over the limit. The task says two-forty to two-eighty.",
+        "q_vi": "Vấn đề là gì?",
+        "options": [
+          "vượt số từ cho phép",
+          "thiếu số từ",
+          "sai chủ đề"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Cruise passengers typically eat and sleep on board, so the income that reaches the city is often limited.",
+        "q_vi": "Why is the income for the city limited?",
+        "options": [
+          "Passengers eat and sleep on the ship.",
+          "Cruise tickets are cheap.",
+          "The city is far from the port."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

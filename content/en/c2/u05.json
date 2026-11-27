@@ -1,0 +1,749 @@
+{
+  "id": "en-c2-u05",
+  "level": "C2",
+  "order": 5,
+  "title": "Turning points",
+  "title_vi": "Những bước ngoặt",
+  "can_do": [
+    "I can talk about the future from a point in the past (was to, was about to, would, was to have done).",
+    "I can tell the story of a historical journey or discovery in a dramatic but accurate way.",
+    "I can use hindsight expressions to comment on past events."
+  ],
+  "can_do_vi": [
+    "Tôi nói được về tương lai nhìn từ một thời điểm trong quá khứ (was to, was about to, would, was to have done).",
+    "Tôi kể được câu chuyện một hành trình, một khám phá lịch sử vừa hấp dẫn vừa chính xác.",
+    "Tôi dùng được cách nói \"nhìn lại thì\" để bình luận sự kiện đã qua."
+  ],
+  "vocab": [
+    {
+      "noun": "voyage",
+      "art": "a",
+      "pl": "voyages",
+      "ps": "iz",
+      "vi": "chuyến đi biển dài",
+      "ex": "The voyage from Marseille to Saigon took about a month.",
+      "exvi": "Chuyến đi biển từ Marseille đến Sài Gòn mất khoảng một tháng."
+    },
+    {
+      "noun": "expedition",
+      "art": "an",
+      "pl": "expeditions",
+      "ps": "z",
+      "vi": "cuộc thám hiểm",
+      "ex": "The expedition set off into the mountains in spring.",
+      "exvi": "Đoàn thám hiểm lên đường vào núi mùa xuân."
+    },
+    {
+      "noun": "destiny",
+      "art": "a",
+      "pl": "destinies",
+      "ps": "z",
+      "vi": "định mệnh, số phận",
+      "ex": "He believed it was his destiny to explore the highlands.",
+      "exvi": "Ông tin rằng khám phá cao nguyên là định mệnh của mình."
+    },
+    {
+      "noun": "settler",
+      "art": "a",
+      "pl": "settlers",
+      "ps": "z",
+      "vi": "người đến định cư",
+      "ex": "The first settlers built their houses near the river.",
+      "exvi": "Những người định cư đầu tiên dựng nhà gần sông."
+    },
+    {
+      "noun": "outpost",
+      "art": "an",
+      "pl": "outposts",
+      "ps": "s",
+      "vi": "tiền đồn, nơi xa xôi",
+      "ex": "The town began as a small trading outpost.",
+      "exvi": "Thị trấn khởi đầu là một trạm buôn bán nhỏ."
+    },
+    {
+      "noun": "foothold",
+      "art": "a",
+      "pl": "footholds",
+      "ps": "z",
+      "vi": "chỗ đứng (ban đầu)",
+      "ex": "The company gained a foothold in the Asian market.",
+      "exvi": "Công ty có được chỗ đứng ở thị trường châu Á."
+    },
+    {
+      "noun": "explorer",
+      "art": "an",
+      "pl": "explorers",
+      "ps": "z",
+      "vi": "nhà thám hiểm",
+      "ex": "Early explorers relied on local guides.",
+      "exvi": "Các nhà thám hiểm thời đầu dựa vào người dẫn đường bản địa."
+    },
+    {
+      "noun": "hindsight",
+      "nopl": true,
+      "vi": "sự nhìn lại (sau khi việc đã xảy ra)",
+      "ex": "With hindsight, we should have left a day earlier.",
+      "exvi": "Nhìn lại thì lẽ ra chúng tôi nên đi sớm một ngày."
+    },
+    {
+      "verb": "embark",
+      "s3": "embarks",
+      "past": "embarked",
+      "vi": "lên tàu; bắt đầu (việc lớn)",
+      "ex": "In 1893, he embarked on a journey into the highlands.",
+      "exvi": "Năm 1893, ông bắt đầu hành trình lên cao nguyên."
+    },
+    {
+      "verb": "drown",
+      "s3": "drowns",
+      "past": "drowned",
+      "vi": "chết đuối",
+      "ex": "Many sailors drowned in the storm.",
+      "exvi": "Nhiều thủy thủ chết đuối trong cơn bão."
+    },
+    {
+      "verb": "roam",
+      "s3": "roams",
+      "past": "roamed",
+      "vi": "đi lang thang khắp",
+      "ex": "Early travelers roamed the highlands on foot.",
+      "exvi": "Những lữ khách thời đầu đi bộ khắp vùng cao nguyên."
+    },
+    {
+      "verb": "befall",
+      "s3": "befalls",
+      "past": "befell",
+      "vi": "xảy đến (điều xấu)",
+      "ex": "Nobody knew what had befallen the missing ship.",
+      "exvi": "Không ai biết chuyện gì đã xảy đến với con tàu mất tích.",
+      "forms": [
+        "befallen"
+      ]
+    },
+    {
+      "word": "fateful",
+      "pos": "adj",
+      "vi": "định mệnh, mang tính quyết định",
+      "ex": "On that fateful morning, the weather suddenly changed.",
+      "exvi": "Vào buổi sáng định mệnh ấy, thời tiết đột ngột thay đổi."
+    },
+    {
+      "word": "doomed",
+      "pos": "adj",
+      "vi": "định sẵn thất bại, xấu số",
+      "ex": "The doomed ship never reached the harbor.",
+      "exvi": "Con tàu xấu số không bao giờ cập cảng."
+    },
+    {
+      "word": "momentous",
+      "pos": "adj",
+      "vi": "trọng đại",
+      "ex": "It was a momentous decision for the whole region.",
+      "exvi": "Đó là quyết định trọng đại với cả vùng."
+    },
+    {
+      "word": "bygone",
+      "pos": "adj",
+      "vi": "đã qua, xa xưa",
+      "ex": "The old station is a reminder of a bygone era.",
+      "exvi": "Nhà ga cũ là dấu tích của một thời đã qua."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-future-in-past",
+    "title": "The future in the past",
+    "title_vi": "Tương lai trong quá khứ",
+    "explain": [
+      "When we tell a story, we often need to talk about something that was in the future at that time. English has several structures for this.",
+      "was/were going to + infinitive: a plan or prediction, often one that did not happen: We were going to visit the caves, but it rained.",
+      "was/were about to / on the point of + -ing: something very close in time: The ship was about to leave when the storm hit.",
+      "would + infinitive: the future seen from the past, typical in narratives: He did not know then that the town would become famous.",
+      "was/were to + infinitive: formal, often for destiny or things arranged: The small hill station was to become one of Vietnam's most popular destinations. (= it later became)",
+      "was/were to have + past participle: a plan that did not happen: The bridge was to have opened in 2020, but it was delayed. Also: Little did he know that … / He was never to see his home again."
+    ],
+    "explain_vi": [
+      "Khi kể chuyện, ta hay cần nói về điều mà ở thời điểm đó còn là tương lai. Tiếng Anh có nhiều cấu trúc cho việc này.",
+      "was/were going to + nguyên mẫu: kế hoạch hoặc dự đoán, thường là không thành: We were going to visit the caves, but it rained (định đi động nhưng trời mưa).",
+      "was/were about to / on the point of + -ing: sắp sửa: The ship was about to leave when the storm hit (tàu sắp rời bến thì bão ập đến).",
+      "would + nguyên mẫu: tương lai nhìn từ quá khứ, hay gặp trong văn kể: He did not know then that the town would become famous.",
+      "was/were to + nguyên mẫu: trang trọng, thường nói về định mệnh hoặc điều đã được sắp đặt: The small hill station was to become… (về sau đã trở thành).",
+      "was/were to have + phân từ II: kế hoạch không thành: The bridge was to have opened in 2020 (lẽ ra cầu khánh thành năm 2020). Thêm: Little did he know that… (ông nào có biết…), He was never to see his home again (ông không bao giờ còn được thấy quê nhà)."
+    ],
+    "table": {
+      "head": [
+        "structure",
+        "meaning",
+        "example"
+      ],
+      "rows": [
+        [
+          "was going to",
+          "plan / prediction",
+          "We were going to take the boat."
+        ],
+        [
+          "was about to",
+          "very near future",
+          "The bus was about to leave."
+        ],
+        [
+          "would",
+          "future seen from the past",
+          "He didn't know he would stay forever."
+        ],
+        [
+          "was to",
+          "destiny / arrangement (formal)",
+          "The village was to become a city."
+        ],
+        [
+          "was to have done",
+          "plan that failed",
+          "The bridge was to have opened in 2020."
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt dùng \"định\", \"sắp\", \"sẽ\", \"về sau\", \"lẽ ra\" mà không đổi động từ. Tiếng Anh phải lùi thì. Lỗi hay gặp: dùng will trong câu kể quá khứ (He didn't know the town will become famous), nhầm was to (về sau đã xảy ra) với was going to (định nhưng có thể không xảy ra), và quên have + phân từ khi nói kế hoạch không thành (was to open in 2020 but was delayed → was to have opened).",
+    "correct": [
+      "The ship was about to leave when the storm hit.",
+      "He had no idea that the town would become famous.",
+      "The small hill station was to become a major destination.",
+      "The bridge was to have opened in 2020, but it was delayed."
+    ],
+    "wrong": [
+      {
+        "text": "He didn't know that the town will become famous.",
+        "fix": "He didn't know that the town would become famous.",
+        "why_vi": "Kể chuyện quá khứ: will → would."
+      },
+      {
+        "text": "The bus was about leaving when we arrived.",
+        "fix": "The bus was about to leave when we arrived.",
+        "why_vi": "be about to + nguyên mẫu."
+      },
+      {
+        "text": "The museum was to open in 2019, but it never opened.",
+        "fix": "The museum was to have opened in 2019, but it never did.",
+        "why_vi": "Kế hoạch không thành: was to have + phân từ II."
+      },
+      {
+        "text": "Little he knew that he would never return.",
+        "fix": "Little did he know that he would never return.",
+        "why_vi": "Sau Little phải đảo ngữ: did he know."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Thuyết minh: Câu chuyện về cao nguyên Lâm Viên",
+    "lines": [
+      {
+        "speaker": "Guide",
+        "text": "In 1893, the Swiss-born doctor and explorer Alexandre Yersin embarked on an expedition into the Central Highlands.",
+        "vi": "Năm 1893, bác sĩ kiêm nhà thám hiểm gốc Thụy Sĩ Alexandre Yersin bắt đầu chuyến thám hiểm vào Tây Nguyên."
+      },
+      {
+        "speaker": "Guide",
+        "text": "When he reached the Lang Biang plateau, he was struck by the cool climate. Little did he know that a town would grow here that was to become one of Vietnam's best-known destinations.",
+        "vi": "Khi đến cao nguyên Lang Biang, ông ấn tượng bởi khí hậu mát mẻ. Ông nào có biết một thị trấn sẽ mọc lên ở đây, về sau trở thành một trong những điểm đến nổi tiếng nhất Việt Nam."
+      },
+      {
+        "speaker": "Guest",
+        "text": "Did he stay here?",
+        "vi": "Ông ấy có ở lại đây không?"
+      },
+      {
+        "speaker": "Guide",
+        "text": "No. He spent much of his later life in Nha Trang, and he is buried near there. Many people visit his grave today.",
+        "vi": "Không. Phần lớn quãng đời sau ông sống ở Nha Trang, và được chôn cất gần đó. Ngày nay nhiều người viếng mộ ông."
+      },
+      {
+        "speaker": "Guide",
+        "text": "With hindsight, his short visit to the plateau was a momentous event for the region.",
+        "vi": "Nhìn lại, chuyến ghé ngắn ngủi của ông lên cao nguyên là sự kiện trọng đại với cả vùng."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "When did Yersin begin his expedition into the highlands?",
+        "options": [
+          "in 1893",
+          "in 1923",
+          "in 1953"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What impressed him on the plateau?",
+        "options": [
+          "the cool climate",
+          "the gold mines",
+          "the large city"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Where did he spend much of his later life?",
+        "options": [
+          "in Nha Trang",
+          "in Dalat",
+          "in Switzerland"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài viết: Cây cầu mãi chưa thành",
+    "text": "The bridge that never was\nIn the 1990s, the provincial government announced an ambitious plan. A bridge was to connect the island to the mainland, and the ferry, which had carried villagers across the strait for generations, was to be retired. Construction was to have started in 1998. Then came the Asian financial crisis, and the money disappeared. For years, a few concrete pillars stood in the water, a strange monument to a future that never arrived. Ironically, the delay may have been the island's good fortune. Without a bridge, it was never to experience the mass tourism that changed other coastal towns, and its fishing villages kept their character. Today, visitors who venture across on the slow ferry often say that the journey is part of the charm. (Fictional story written by the app.)",
+    "vi": "Cây cầu không bao giờ có\nNhững năm 1990, chính quyền tỉnh công bố một kế hoạch đầy tham vọng. Một cây cầu sẽ nối đảo với đất liền, và chuyến phà đã chở dân làng qua eo biển bao thế hệ sẽ ngừng hoạt động. Việc xây dựng lẽ ra bắt đầu năm 1998. Rồi khủng hoảng tài chính châu Á ập đến, tiền biến mất. Nhiều năm liền, vài trụ bê tông đứng trơ giữa nước, như tượng đài kỳ lạ của một tương lai không bao giờ tới. Trớ trêu thay, sự chậm trễ có lẽ lại là may mắn của hòn đảo. Không có cầu, đảo không bao giờ phải trải qua du lịch đại trà đã làm thay đổi các thị trấn ven biển khác, và các làng chài giữ được nét riêng. Ngày nay, du khách dám đi chuyến phà chậm thường nói chính hành trình là một phần của sự quyến rũ. (Câu chuyện hư cấu do app viết.)",
+    "questions": [
+      {
+        "q_vi": "When was construction supposed to start?",
+        "options": [
+          "in 1998",
+          "in 1990",
+          "in 2008"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Why was the bridge never built?",
+        "options": [
+          "The money disappeared in a financial crisis.",
+          "The villagers protested.",
+          "A storm destroyed it."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Why might the delay have been good fortune?",
+        "options": [
+          "The island avoided mass tourism.",
+          "The ferry became faster.",
+          "Prices fell."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "The ship was about to leave when the storm hit.",
+        "vi": "Tàu sắp rời bến thì bão ập đến."
+      },
+      {
+        "text": "Little did he know that he would never return.",
+        "vi": "Ông nào có biết mình sẽ không bao giờ trở lại."
+      },
+      {
+        "text": "The town was to become a famous destination.",
+        "vi": "Thị trấn về sau trở thành điểm đến nổi tiếng."
+      },
+      {
+        "text": "With hindsight, we should have left earlier.",
+        "vi": "Nhìn lại thì lẽ ra chúng tôi nên đi sớm hơn."
+      },
+      {
+        "text": "The bridge was to have opened in 2020.",
+        "vi": "Lẽ ra cây cầu khánh thành năm 2020."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "We were going to take the boat.",
+        "vi": "Chúng tôi định đi thuyền."
+      },
+      {
+        "answer": "The bus was about to leave.",
+        "vi": "Xe buýt sắp chạy."
+      },
+      {
+        "answer": "He was never to see his home again.",
+        "vi": "Ông không bao giờ còn được thấy quê nhà."
+      },
+      {
+        "answer": "It was a momentous decision.",
+        "vi": "Đó là một quyết định trọng đại."
+      },
+      {
+        "answer": "Early travelers roamed the highlands.",
+        "vi": "Những lữ khách thời đầu đi khắp cao nguyên."
+      }
+    ],
+    "gap": [
+      {
+        "text": "The ship was about ___ when the storm hit.",
+        "vi": "Tàu sắp rời bến thì bão ập đến.",
+        "options": [
+          "to leave",
+          "leaving",
+          "leave"
+        ],
+        "answer": "to leave",
+        "hint_vi": "be about to + nguyên mẫu"
+      },
+      {
+        "text": "He didn't know that the town ___ become famous.",
+        "vi": "Ông không biết thị trấn sẽ nổi tiếng.",
+        "options": [
+          "would",
+          "will",
+          "is going to"
+        ],
+        "answer": "would",
+        "hint_vi": "tương lai trong quá khứ → would"
+      },
+      {
+        "text": "The museum was to ___ in 2019, but it was delayed.",
+        "vi": "Lẽ ra bảo tàng mở năm 2019 nhưng bị hoãn.",
+        "options": [
+          "have opened",
+          "open",
+          "opening"
+        ],
+        "answer": "have opened",
+        "hint_vi": "kế hoạch không thành: was to have + phân từ"
+      },
+      {
+        "text": "Little ___ he know what would happen.",
+        "vi": "Ông nào có biết chuyện gì sẽ xảy ra.",
+        "options": [
+          "did",
+          "had",
+          "was"
+        ],
+        "answer": "did",
+        "hint_vi": "Little did + chủ ngữ + know"
+      },
+      {
+        "text": "With ___, we should have booked earlier.",
+        "vi": "Nhìn lại thì lẽ ra nên đặt sớm hơn.",
+        "options": [
+          "hindsight",
+          "foothold",
+          "destiny"
+        ],
+        "answer": "hindsight",
+        "hint_vi": "with hindsight = nhìn lại"
+      },
+      {
+        "text": "Many sailors ___ in the storm.",
+        "vi": "Nhiều thủy thủ chết đuối trong bão.",
+        "options": [
+          "drowned",
+          "roamed",
+          "embarked"
+        ],
+        "answer": "drowned",
+        "hint_vi": "chết đuối → drown"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "The ship was about to leave.",
+        "vi": "Tàu sắp rời bến."
+      },
+      {
+        "text": "Early explorers relied on local guides.",
+        "vi": "Các nhà thám hiểm thời đầu dựa vào người dẫn đường bản địa."
+      },
+      {
+        "text": "It was a momentous decision for the region.",
+        "vi": "Đó là quyết định trọng đại với cả vùng."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Kể chuyện ở bến cảng cũ",
+      "scene_vi": "Mày dẫn đoàn tham quan Bến Nhà Rồng; cô Sarah hỏi về lịch sử nơi này.",
+      "turns": [
+        {
+          "speaker": "Sarah",
+          "text": "Is it true that a famous person left Vietnam from this harbor?",
+          "vi": "Có đúng là một nhân vật nổi tiếng đã rời Việt Nam từ bến cảng này không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "Yes. In 1911, a young man called Nguyễn Tất Thành left from here on a French ship. He was to return thirty years later and become known to the world as Hồ Chí Minh.",
+              "ok": true,
+              "why_vi": "was to + nguyên mẫu cho điều về sau đã xảy ra."
+            },
+            {
+              "text": "Yes. In 1911, a young man left from here on a French ship. He will return thirty years later.",
+              "ok": false,
+              "why_vi": "Kể quá khứ không dùng will."
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah",
+          "text": "Did he know at the time how long he would be away?",
+          "vi": "Lúc ấy ông có biết mình sẽ đi bao lâu không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "Probably not. Little did he know that the voyage was the beginning of a journey lasting three decades.",
+              "ok": true,
+              "why_vi": "Little did he know, đúng đảo ngữ."
+            },
+            {
+              "text": "Probably not. Little he knew that the voyage would last so long.",
+              "ok": false,
+              "why_vi": "Thiếu đảo ngữ: Little did he know."
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah",
+          "text": "What a fateful decision.",
+          "vi": "Thật là một quyết định định mệnh."
+        },
+        {
+          "choose": [
+            {
+              "text": "Indeed. With hindsight, it was a momentous day for the whole country.",
+              "ok": true,
+              "why_vi": "Dùng hindsight và momentous đúng."
+            },
+            {
+              "text": "Indeed. It was a doomed day for him.",
+              "ok": false,
+              "why_vi": "doomed = định sẵn thất bại, không hợp ý ở đây."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "He",
+          "didn't",
+          "know",
+          "the",
+          "town",
+          "will",
+          "become",
+          "famous."
+        ],
+        "wrong": 5,
+        "fix": "would",
+        "why_vi": "Tương lai trong quá khứ → would."
+      },
+      {
+        "words": [
+          "The",
+          "bridge",
+          "was",
+          "to",
+          "have",
+          "open",
+          "in",
+          "2020."
+        ],
+        "wrong": 5,
+        "fix": "opened",
+        "why_vi": "was to have + phân từ II (opened)."
+      },
+      {
+        "words": [
+          "Many",
+          "sailors",
+          "roamed",
+          "in",
+          "the",
+          "fateful",
+          "storm."
+        ],
+        "wrong": 2,
+        "fix": "drowned",
+        "why_vi": "chết đuối → drown; roam là đi lang thang."
+      },
+      {
+        "words": [
+          "With",
+          "foothold,",
+          "we",
+          "should",
+          "have",
+          "left",
+          "earlier."
+        ],
+        "wrong": 1,
+        "fix": "hindsight,",
+        "why_vi": "with hindsight = nhìn lại."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "expedition",
+        "answer": "an",
+        "why_vi": "/ɛ/ là nguyên âm"
+      },
+      {
+        "word": "outpost",
+        "answer": "an",
+        "why_vi": "/aʊ/ là nguyên âm"
+      },
+      {
+        "word": "ill-timed voyage",
+        "answer": "an",
+        "why_vi": "/ɪ/ là nguyên âm"
+      },
+      {
+        "word": "momentous event",
+        "answer": "a",
+        "why_vi": "/m/ là phụ âm"
+      },
+      {
+        "word": "European explorer",
+        "answer": "a",
+        "why_vi": "/j/ (\"yoo\") là phụ âm"
+      },
+      {
+        "word": "historic voyage",
+        "answer": "a",
+        "why_vi": "/h/ được phát âm (tiếng Anh Mỹ)"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "We ___ visit the caves, but it rained.",
+        "options": [
+          "were going to",
+          "would have",
+          "are going to"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "The plane was ___ take off when the alarm went.",
+        "options": [
+          "about to",
+          "about",
+          "on the point to"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Nobody knew then that she ___ become president.",
+        "options": [
+          "would",
+          "will",
+          "has"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"The hotel was to have opened in May\" means:",
+        "options": [
+          "It was planned for May but didn't open then.",
+          "It opened in May.",
+          "It will open in May."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Little ___ that the trip would change her life.",
+        "options": [
+          "did she know",
+          "she knew",
+          "she did know"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"embark on\" nghĩa là gì?",
+        "options": [
+          "bắt đầu (việc lớn)",
+          "bỏ mạng",
+          "định cư"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"bygone\" nghĩa là gì?",
+        "options": [
+          "đã qua, xa xưa",
+          "trọng đại",
+          "xấu số"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"cuộc thám hiểm\"",
+        "answer": [
+          "expedition",
+          "an expedition"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"nhìn lại (sau khi việc đã xảy ra)\" (danh từ)",
+        "answer": [
+          "hindsight"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Little did he know that a town would grow here that was to become one of Vietnam's best-known destinations.",
+        "q_vi": "Điều gì xảy ra về sau?",
+        "options": [
+          "một thị trấn nổi tiếng mọc lên",
+          "ông xây một bệnh viện",
+          "ông rời Việt Nam"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Construction was to have started in 1998.",
+        "q_vi": "Việc xây dựng thế nào?",
+        "options": [
+          "dự kiến 1998 nhưng không thành",
+          "bắt đầu đúng năm 1998",
+          "đã xong năm 1998"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Without a bridge, it was never to experience the mass tourism that changed other coastal towns.",
+        "q_vi": "What does \"was never to experience\" mean?",
+        "options": [
+          "It did not experience it later.",
+          "It wanted to experience it.",
+          "It experienced it once."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

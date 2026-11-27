@@ -1,0 +1,176 @@
+{
+  "id": "de-c2-u07", "level": "C2", "order": 7,
+  "title": "Geschichte & Erinnerung", "title_vi": "Lịch sử & ký ức",
+  "can_do": [
+    "Ich kann über Erinnerungskultur und den Umgang mit Geschichte sprechen.",
+    "Ich kann mit dem Futur II Vermutungen über Vergangenes und abgeschlossene Zukunft ausdrücken.",
+    "Ich kann Gedenkstätten respektvoll und sachlich vorstellen."
+  ],
+  "can_do_vi": [
+    "Tôi nói được về văn hóa tưởng niệm và cách đối diện với lịch sử.",
+    "Tôi dùng Futur II để phỏng đoán chuyện đã qua và nói việc sẽ hoàn tất trong tương lai.",
+    "Tôi giới thiệu được các khu tưởng niệm một cách trân trọng và khách quan."
+  ],
+  "vocab": [
+    {"noun": "Zeitzeuge", "g": "m", "pl": "Zeitzeugen", "vi": "nhân chứng lịch sử", "ex": "Ein Zeitzeuge erzählte den Schülern vom Krieg.", "exvi": "Một nhân chứng lịch sử kể cho học sinh về chiến tranh.", "rule": "e_ex"},
+    {"noun": "Gedenkstätte", "g": "f", "pl": "Gedenkstätten", "vi": "khu tưởng niệm", "ex": "Die Gedenkstätte erinnert an die Opfer des Krieges.", "exvi": "Khu tưởng niệm gợi nhớ các nạn nhân chiến tranh.", "rule": "e"},
+    {"noun": "Vergangenheitsbewältigung", "g": "f", "nopl": true, "vi": "sự đối diện, vượt qua quá khứ", "ex": "Das Wort Vergangenheitsbewältigung lässt sich kaum übersetzen.", "exvi": "Từ Vergangenheitsbewältigung khó mà dịch được.", "rule": "ung"},
+    {"noun": "Nachwelt", "g": "f", "nopl": true, "vi": "hậu thế", "ex": "Die Briefe wurden für die Nachwelt aufbewahrt.", "exvi": "Những lá thư được lưu giữ cho hậu thế.", "rule": "compound"},
+    {"noun": "Aufarbeitung", "g": "f", "nopl": true, "vi": "sự nhìn lại, xử lý (quá khứ)", "ex": "Die Aufarbeitung der Geschichte dauert Jahrzehnte.", "exvi": "Việc nhìn lại lịch sử kéo dài hàng chục năm.", "rule": "ung"},
+    {"noun": "Chronik", "g": "f", "pl": "Chroniken", "vi": "biên niên sử", "ex": "Die Chronik des Dorfes beginnt im 15. Jahrhundert.", "exvi": "Biên niên sử của làng bắt đầu từ thế kỷ 15."},
+    {"noun": "Mahnmal", "g": "n", "pl": "Mahnmale", "vi": "đài tưởng niệm (để nhắc nhở)", "ex": "Das Mahnmal steht mitten in der Stadt.", "exvi": "Đài tưởng niệm đứng giữa thành phố.", "rule": "compound"},
+    {"noun": "Gedächtnis", "g": "n", "pl": "Gedächtnisse", "vi": "trí nhớ, ký ức", "ex": "Der Krieg ist im kollektiven Gedächtnis tief verankert.", "exvi": "Chiến tranh hằn sâu trong ký ức tập thể."},
+    {"verb": "gedenken", "p3": "gedenkt", "pf": "hat gedacht", "vi": "tưởng niệm (+ Genitiv)", "ex": "Jedes Jahr gedenken die Menschen der Opfer.", "exvi": "Mỗi năm người dân tưởng niệm các nạn nhân."},
+    {"verb": "verdrängen", "p3": "verdrängt", "pf": "hat verdrängt", "vi": "dồn nén, cố quên", "ex": "Viele Menschen haben die schlimmen Erinnerungen verdrängt.", "exvi": "Nhiều người đã cố quên những ký ức tồi tệ."},
+    {"verb": "aufarbeiten", "sep": true, "p3": "arbeitet auf", "pf": "hat aufgearbeitet", "vi": "nhìn lại và xử lý (quá khứ)", "ex": "Das Land hat seine Geschichte offen aufgearbeitet.", "exvi": "Đất nước đã công khai nhìn lại lịch sử của mình."},
+    {"verb": "mahnen", "p3": "mahnt", "pf": "hat gemahnt", "vi": "nhắc nhở, cảnh tỉnh", "ex": "Die Ruinen mahnen uns, den Frieden zu bewahren.", "exvi": "Những phế tích nhắc nhở chúng ta giữ gìn hòa bình."},
+    {"word": "vergänglich", "pos": "adj", "vi": "phù du, không bền", "ex": "Ruhm ist vergänglich.", "exvi": "Danh vọng là phù du."},
+    {"word": "einschneidend", "pos": "adj", "vi": "mang tính bước ngoặt, sâu sắc", "ex": "Der Krieg war ein einschneidendes Erlebnis für die ganze Familie.", "exvi": "Chiến tranh là biến cố sâu sắc với cả gia đình.", "forms": ["einschneidendes"]},
+    {"word": "zeitgenössisch", "pos": "adj", "vi": "đương thời, đương đại", "ex": "Zeitgenössische Fotos zeigen die Stadt um 1930.", "exvi": "Ảnh đương thời cho thấy thành phố khoảng năm 1930.", "forms": ["zeitgenössische"]},
+    {"word": "nachträglich", "pos": "adj", "vi": "về sau, muộn (sau sự việc)", "ex": "Die Mauer wurde nachträglich rekonstruiert.", "exvi": "Bức tường được phục dựng về sau."}
+  ],
+  "grammar": {
+    "id": "de-g-futur-2",
+    "title": "Futur II",
+    "title_vi": "Thì tương lai hoàn thành (Futur II)",
+    "explain": [
+      "Form: werden + Partizip II + haben/sein im Infinitiv. Er wird angekommen sein. Sie wird den Brief gelesen haben.",
+      "Hauptfunktion im Alltag: eine Vermutung über etwas Vergangenes. Der Bus ist nicht da – er wird wohl schon abgefahren sein. (= Ich vermute, er ist schon abgefahren.) Oft mit wohl, sicher, bestimmt.",
+      "Zweite Funktion: etwas wird zu einem Zeitpunkt in der Zukunft abgeschlossen sein. Bis 2030 wird man die Zitadelle vollständig restauriert haben.",
+      "Im Nebensatz steht werden am Ende: Ich glaube, dass er den Zug verpasst haben wird.",
+      "Im Passiv: werden + Partizip II + worden sein: Bis Ende des Jahres wird das Museum renoviert worden sein. Diese Form ist sehr schriftsprachlich.",
+      "Im Gespräch ersetzt man das Futur II oft durch das Perfekt: Bis morgen habe ich das gelesen. Die Vermutungsbedeutung ohne Futur II braucht dann ein Adverb: Er ist wohl schon abgefahren."
+    ],
+    "explain_vi": [
+      "Cách lập: werden + phân từ II + haben/sein nguyên mẫu. Er wird angekommen sein (anh ấy chắc đã đến rồi / sẽ đã đến).",
+      "Cách dùng phổ biến nhất: phỏng đoán về việc đã xảy ra. Xe buýt không thấy – chắc nó đã chạy rồi: Er wird wohl schon abgefahren sein. Hay đi với wohl, sicher, bestimmt.",
+      "Cách dùng thứ hai: việc sẽ hoàn tất trước một thời điểm trong tương lai: Bis 2030 wird man die Zitadelle vollständig restauriert haben (Đến 2030 người ta sẽ đã trùng tu xong hoàng thành).",
+      "Trong câu phụ, werden đứng cuối: …, dass er den Zug verpasst haben wird.",
+      "Bị động: werden + phân từ II + worden sein: Bis Ende des Jahres wird das Museum renoviert worden sein. Dạng này rất văn viết.",
+      "Khi nói chuyện người Đức hay thay Futur II bằng Perfekt: Bis morgen habe ich das gelesen. Nghĩa phỏng đoán khi đó cần trạng từ: Er ist wohl schon abgefahren."
+    ],
+    "table": {
+      "head": ["Funktion", "Futur II", "Alltagssprache"],
+      "rows": [
+        ["Vermutung (Vergangenheit)", "Er wird den Zug verpasst haben.", "Er hat wohl den Zug verpasst."],
+        ["Vermutung mit sein", "Sie wird schon angekommen sein.", "Sie ist wohl schon angekommen."],
+        ["abgeschlossene Zukunft", "Bis 2030 wird man es restauriert haben.", "Bis 2030 hat man es restauriert."],
+        ["Nebensatz", "…, dass er es vergessen haben wird.", "…, dass er es wohl vergessen hat."],
+        ["Passiv", "Es wird renoviert worden sein.", "Es ist dann renoviert."]
+      ]
+    },
+    "compare_vi": "Tiếng Việt không có thì riêng, chỉ dùng \"chắc là … rồi\", \"đến lúc đó sẽ … xong\". Người học Việt hay mắc: chọn sai haben/sein (er wird angekommen haben → sein), đặt werden sai chỗ trong câu phụ, và dùng Futur II quá nhiều khi nói chuyện (nghe cứng). Cách nhớ: muốn phỏng đoán chuyện đã qua, cứ lấy câu Perfekt rồi đổi trợ động từ thành wird … haben/sein.",
+    "correct": [
+      "Der Bus ist nicht da. Er wird wohl schon abgefahren sein.",
+      "Bis 2030 wird man die Zitadelle vollständig restauriert haben.",
+      "Sie wird den Brief inzwischen gelesen haben.",
+      "Ich glaube, dass er den Termin vergessen haben wird."
+    ],
+    "wrong": [
+      {"text": "Er wird schon angekommen haben.", "fix": "Er wird schon angekommen sein.", "why_vi": "ankommen dùng sein ở Perfekt → Futur II cũng dùng sein."},
+      {"text": "Ich glaube, dass er wird den Zug verpasst haben.", "fix": "Ich glaube, dass er den Zug verpasst haben wird.", "why_vi": "Câu phụ: wird xuống cuối."},
+      {"text": "Bis morgen werde ich das Buch gelesen.", "fix": "Bis morgen werde ich das Buch gelesen haben.", "why_vi": "Thiếu haben nguyên mẫu."},
+      {"text": "Das Museum wird bis Juni renoviert sein worden.", "fix": "Das Museum wird bis Juni renoviert worden sein.", "why_vi": "Thứ tự: renoviert worden sein."}
+    ]
+  },
+  "listening": {
+    "title_vi": "Thuyết minh ở Hoàng thành Thăng Long",
+    "lines": [
+      {"speaker": "Reiseleiterin", "text": "Wir stehen hier in der Kaiserlichen Zitadelle Thăng Long, die seit 2010 zum UNESCO-Welterbe gehört.", "vi": "Chúng ta đang đứng ở Hoàng thành Thăng Long, di sản thế giới UNESCO từ năm 2010."},
+      {"speaker": "Reiseleiterin", "text": "Die Ausgrabungen haben Spuren aus über tausend Jahren freigelegt. Viele Schichten wurden erst nachträglich entdeckt.", "vi": "Các cuộc khai quật đã làm lộ ra dấu tích hơn một nghìn năm. Nhiều tầng di chỉ mãi về sau mới được phát hiện."},
+      {"speaker": "Gast", "text": "Und wer hat hier früher gewohnt? Das werden ja nicht nur Kaiser gewesen sein.", "vi": "Thế ngày xưa ai sống ở đây? Chắc đâu chỉ có vua."},
+      {"speaker": "Reiseleiterin", "text": "Richtig. Hier werden auch Hunderte von Beamten, Soldaten und Dienern gelebt haben. Zeitgenössische Chroniken berichten davon.", "vi": "Đúng vậy. Ở đây hẳn còn có hàng trăm quan lại, binh lính và người hầu sống. Các biên niên sử đương thời có ghi lại."},
+      {"speaker": "Reiseleiterin", "text": "Die Forschung ist noch lange nicht abgeschlossen. Bis man alle Funde ausgewertet haben wird, werden wohl noch Jahrzehnte vergehen.", "vi": "Việc nghiên cứu còn lâu mới xong. Đến khi người ta phân tích hết các hiện vật, chắc còn phải mất vài chục năm nữa."}
+    ],
+    "questions": [
+      {"q_vi": "Seit wann ist die Zitadelle Welterbe?", "options": ["seit 2010", "seit 1990", "seit 2020"], "answer": 0},
+      {"q_vi": "Wer hat nach Vermutung der Reiseleiterin auch hier gelebt?", "options": ["Beamte, Soldaten und Diener", "nur Kaiser", "Touristen"], "answer": 0},
+      {"q_vi": "Wie lange dauert die Auswertung der Funde wohl noch?", "options": ["noch Jahrzehnte", "ein paar Wochen", "ein Jahr"], "answer": 0}
+    ]
+  },
+  "reading": {
+    "title_vi": "Tiểu luận: Ký ức tập thể khi nhân chứng không còn",
+    "text": "Wenn die Zeitzeugen verstummen\nIn wenigen Jahren wird die letzte Generation, die den Zweiten Weltkrieg bewusst erlebt hat, verstorben sein. Was geschieht dann mit der Erinnerung? Gedenkstätten und Mahnmale bewahren zwar Namen und Daten, doch die persönlichen Geschichten der Zeitzeugen lassen sich nicht in Stein meißeln. Museen reagieren darauf, indem sie Interviews aufzeichnen und digital zugänglich machen. Kritiker mahnen jedoch, dass ein Video nie das Gespräch ersetzen könne, in dem Schüler nachfragen und widersprechen. Erinnerung ist vergänglich, wenn sie nicht immer wieder neu erzählt wird. Die Aufarbeitung der Vergangenheit, so das Fazit vieler Historiker, ist deshalb keine Aufgabe, die irgendwann erledigt sein wird.",
+    "vi": "Khi các nhân chứng lặng im\nVài năm nữa, thế hệ cuối cùng còn nhớ rõ Thế chiến thứ hai sẽ đã qua đời. Khi đó ký ức sẽ ra sao? Khu tưởng niệm và đài tưởng niệm giữ được tên và ngày tháng, nhưng câu chuyện riêng của các nhân chứng không thể khắc vào đá. Các bảo tàng đối phó bằng cách ghi hình phỏng vấn và đưa lên mạng. Nhưng giới phê bình nhắc rằng video không bao giờ thay được cuộc trò chuyện, nơi học sinh được hỏi lại và phản biện. Ký ức là phù du nếu không được kể lại mãi. Vì thế, theo kết luận của nhiều nhà sử học, việc nhìn lại quá khứ không phải là nhiệm vụ một ngày nào đó sẽ xong.",
+    "questions": [
+      {"q_vi": "Was wird in wenigen Jahren passiert sein?", "options": ["Die letzten Zeitzeugen werden verstorben sein.", "Alle Museen werden geschlossen sein.", "Der Krieg wird vergessen sein."], "answer": 0},
+      {"q_vi": "Wie reagieren Museen?", "options": ["Sie zeichnen Interviews auf.", "Sie bauen neue Mahnmale.", "Sie schließen Gedenkstätten."], "answer": 0},
+      {"q_vi": "Was ist das Fazit vieler Historiker?", "options": ["Die Aufarbeitung ist nie abgeschlossen.", "Videos ersetzen Gespräche.", "Erinnerung ist unwichtig."], "answer": 0}
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {"text": "Er wird wohl schon abgefahren sein.", "vi": "Chắc anh ấy đi rồi."},
+      {"text": "Bis 2030 wird man die Zitadelle restauriert haben.", "vi": "Đến 2030 người ta sẽ trùng tu xong hoàng thành."},
+      {"text": "Jedes Jahr gedenken die Menschen der Opfer.", "vi": "Mỗi năm người dân tưởng niệm các nạn nhân."},
+      {"text": "Die Gedenkstätte erinnert an die Opfer des Krieges.", "vi": "Khu tưởng niệm gợi nhớ các nạn nhân chiến tranh."},
+      {"text": "Ruhm ist vergänglich.", "vi": "Danh vọng là phù du."}
+    ]
+  },
+  "practice": {
+    "build": [
+      {"answer": "Er wird den Zug verpasst haben.", "vi": "Chắc anh ấy lỡ tàu rồi."},
+      {"answer": "Sie wird schon angekommen sein.", "vi": "Chắc cô ấy đến rồi."},
+      {"answer": "Das Mahnmal steht mitten in der Stadt.", "vi": "Đài tưởng niệm đứng giữa thành phố."},
+      {"answer": "Bis morgen werde ich alles gelesen haben.", "vi": "Đến mai tôi sẽ đọc xong hết."},
+      {"answer": "Die Ruinen mahnen uns zum Frieden.", "vi": "Những phế tích nhắc ta về hòa bình."}
+    ],
+    "gap": [
+      {"text": "Er ist nicht da. Er wird den Termin vergessen ___.", "vi": "Anh ấy không có đây. Chắc quên lịch hẹn rồi.", "options": ["haben", "sein", "werden"], "answer": "haben", "hint_vi": "vergessen dùng haben"},
+      {"text": "Der Bus ist weg. Er wird schon abgefahren ___.", "vi": "Xe buýt đi rồi. Chắc đã chạy rồi.", "options": ["sein", "haben", "worden"], "answer": "sein", "hint_vi": "abfahren dùng sein"},
+      {"text": "Ich glaube, dass sie den Brief gelesen haben ___.", "vi": "Tôi nghĩ chắc cô ấy đọc thư rồi.", "options": ["wird", "hat", "ist"], "answer": "wird", "hint_vi": "câu phụ: wird đứng cuối"},
+      {"text": "Bis Juni wird das Museum renoviert ___ sein.", "vi": "Đến tháng Sáu bảo tàng sẽ được sửa xong.", "options": ["worden", "geworden", "werden"], "answer": "worden", "hint_vi": "bị động Futur II: renoviert worden sein"},
+      {"text": "Jedes Jahr ___ die Menschen der Opfer.", "vi": "Mỗi năm người dân tưởng niệm nạn nhân.", "options": ["gedenken", "verdrängen", "mahnen"], "answer": "gedenken", "hint_vi": "tưởng niệm (+ Genitiv) → gedenken"},
+      {"text": "Viele haben die schlimmen Erinnerungen ___.", "vi": "Nhiều người đã cố quên ký ức tồi tệ.", "options": ["verdrängt", "gedacht", "gemahnt"], "answer": "verdrängt", "hint_vi": "dồn nén, cố quên → verdrängen"}
+    ],
+    "dictation": [
+      {"text": "Er wird wohl schon abgefahren sein.", "vi": "Chắc anh ấy đi rồi."},
+      {"text": "Ein Zeitzeuge erzählte vom Krieg.", "vi": "Một nhân chứng kể về chiến tranh."},
+      {"text": "Ruhm ist vergänglich.", "vi": "Danh vọng là phù du."}
+    ],
+    "dialogue": {
+      "title_vi": "Khách đến muộn ở điểm hẹn",
+      "scene_vi": "Đoàn chờ ở cửa Bảo tàng Lịch sử Quân sự Việt Nam. Ông Fischer chưa tới. Bà Fischer lo lắng.",
+      "turns": [
+        {"speaker": "Frau Fischer", "text": "Mein Mann ist immer noch nicht da. Wo kann er nur sein?", "vi": "Chồng tôi vẫn chưa tới. Ông ấy ở đâu được nhỉ?"},
+        {"choose": [
+          {"text": "Keine Sorge. Er wird sich im Museumsshop verlaufen haben, der ist ziemlich groß.", "ok": true, "why_vi": "Phỏng đoán chuyện đã qua bằng Futur II, haben đúng."},
+          {"text": "Keine Sorge. Er wird sich im Museumsshop verlaufen sein.", "ok": false, "why_vi": "sich verlaufen dùng haben: hat sich verlaufen → wird sich verlaufen haben."}
+        ]},
+        {"speaker": "Frau Fischer", "text": "Und wenn er das Handy im Hotel vergessen hat?", "vi": "Nhỡ ông ấy quên điện thoại ở khách sạn thì sao?"},
+        {"choose": [
+          {"text": "Dann warte ich hier, und Sie gehen mit der Gruppe weiter. Bis wir die Ausstellung gesehen haben werden, ist er bestimmt wieder da.", "ok": true, "why_vi": "Futur II cho việc sẽ hoàn tất, cấu trúc câu phụ đúng."},
+          {"text": "Dann warte ich hier. Bis wir die Ausstellung werden gesehen haben, ist er da.", "ok": false, "why_vi": "Câu phụ: werden xuống cuối: gesehen haben werden."}
+        ]},
+        {"speaker": "Frau Fischer", "text": "Ach, da kommt er ja! Mit einer Tüte voller Bücher.", "vi": "À, ông ấy kia rồi! Với một túi đầy sách."},
+        {"choose": [
+          {"text": "Wie vermutet! Dann kann es ja losgehen.", "ok": true, "why_vi": "Phản ứng tự nhiên, nối tiếp chương trình."},
+          {"text": "Wie vermutet! Er wird verdrängt worden sein.", "ok": false, "why_vi": "Vô nghĩa trong tình huống này."}
+        ]}
+      ]
+    },
+    "fix": [
+      {"words": ["Sie", "wird", "schon", "angekommen", "haben."], "wrong": 4, "fix": "sein.", "why_vi": "ankommen dùng sein."},
+      {"words": ["Er", "wird", "den", "Zug", "verpasst", "sein."], "wrong": 5, "fix": "haben.", "why_vi": "verpassen dùng haben."},
+      {"words": ["Bis", "morgen", "werde", "ich", "es", "gelesen", "werden."], "wrong": 6, "fix": "haben.", "why_vi": "Futur II: werden + Partizip II + haben."},
+      {"words": ["Jedes", "Jahr", "verdrängen", "wir", "der", "Opfer."], "wrong": 2, "fix": "gedenken", "why_vi": "Tưởng niệm + Genitiv → gedenken."}
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {"type": "mc", "skill": "grammar", "q_vi": "Er ist nicht gekommen. Er wird krank ___.", "options": ["gewesen sein", "gewesen haben", "sein gewesen"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Bis 2030 wird man die Brücke ___.", "options": ["gebaut haben", "gebaut sein", "bauen haben"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Ich vermute, dass sie den Flug ___.", "options": ["verpasst haben wird", "wird verpasst haben", "verpasst wird haben"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Câu nào là phỏng đoán về quá khứ?", "options": ["Sie wird es vergessen haben.", "Sie wird es vergessen.", "Sie hat es vergessen."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Bị động Futur II đúng:", "options": ["Es wird renoviert worden sein.", "Es wird renoviert geworden sein.", "Es wird renoviert sein worden."], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"der Zeitzeuge\" nghĩa là gì?", "options": ["nhân chứng lịch sử", "nhà sử học", "hướng dẫn viên"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"vergänglich\" nghĩa là gì?", "options": ["phù du, không bền", "đương thời", "về sau"], "answer": 0},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"khu tưởng niệm\" (có mạo từ)", "answer": ["die Gedenkstätte"]},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"biên niên sử\" (có mạo từ)", "answer": ["die Chronik"]},
+      {"type": "listen", "skill": "listening", "audio": "Hier werden auch Hunderte von Beamten, Soldaten und Dienern gelebt haben.", "q_vi": "Người nói diễn đạt điều gì?", "options": ["một phỏng đoán về quá khứ", "một kế hoạch tương lai", "một mệnh lệnh"], "answer": 0},
+      {"type": "listen", "skill": "listening", "audio": "Die Zitadelle gehört seit 2010 zum UNESCO-Welterbe.", "q_vi": "Hoàng thành là di sản từ năm nào?", "options": ["2010", "2000", "2015"], "answer": 0},
+      {"type": "mc", "skill": "reading", "passage": "Erinnerung ist vergänglich, wenn sie nicht immer wieder neu erzählt wird.", "q_vi": "Wann ist Erinnerung vergänglich?", "options": ["wenn sie nicht neu erzählt wird", "wenn es Mahnmale gibt", "wenn Museen Videos zeigen"], "answer": 0}
+    ]
+  }
+}

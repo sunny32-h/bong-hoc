@@ -1,0 +1,905 @@
+{
+ "id": "de-c2-u08",
+ "course": "de",
+ "level": "C2",
+ "order": 8,
+ "title": "Versäumnisse & Kritik",
+ "title_vi": "Thiếu sót & phê bình",
+ "can_do_vi": [
+  "Tôi phê bình được các quyết định trong quá khứ một cách khách quan, chính xác.",
+  "Tôi dùng vững cấu trúc hai động từ nguyên mẫu ở Konjunktiv II quá khứ (lẽ ra đã phải…).",
+  "Trong khủng hoảng, tôi nhận trách nhiệm và hạn chế được thiệt hại."
+ ],
+ "vocab": [
+  {
+   "id": "de-c2-u08-v01",
+   "lemma": "Versäumnis",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Versäumnisse",
+   "meaning_vi": "sự sơ suất, thiếu sót",
+   "examples": [
+    {
+     "de": "Das war ein schweres Versäumnis der Behörden.",
+     "vi": "Đó là thiếu sót nghiêm trọng của chính quyền."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v02",
+   "lemma": "Krisenmanagement",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "quản lý khủng hoảng",
+   "examples": [
+    {
+     "de": "Das Krisenmanagement des Reiseveranstalters wurde gelobt.",
+     "vi": "Cách quản lý khủng hoảng của công ty lữ hành được khen."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v03",
+   "lemma": "Fehleinschätzung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Fehleinschätzungen",
+   "meaning_vi": "sự đánh giá sai",
+   "examples": [
+    {
+     "de": "Die Absage beruhte auf einer Fehleinschätzung des Wetters.",
+     "vi": "Việc hủy là do đánh giá sai thời tiết."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v04",
+   "lemma": "Rechenschaft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự giải trình, chịu trách nhiệm",
+   "examples": [
+    {
+     "de": "Der Direktor musste vor dem Stadtrat Rechenschaft ablegen.",
+     "vi": "Giám đốc phải giải trình trước hội đồng thành phố."
+    }
+   ],
+   "rule": "schaft",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v05",
+   "lemma": "Pflichtverletzung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Pflichtverletzungen",
+   "meaning_vi": "sự vi phạm nghĩa vụ",
+   "examples": [
+    {
+     "de": "Das Fehlen von Rettungswesten ist eine klare Pflichtverletzung.",
+     "vi": "Thiếu áo phao là vi phạm nghĩa vụ rõ ràng."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v06",
+   "lemma": "Schadensbegrenzung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự hạn chế thiệt hại",
+   "examples": [
+    {
+     "de": "Jetzt geht es vor allem um Schadensbegrenzung.",
+     "vi": "Giờ quan trọng nhất là hạn chế thiệt hại."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v07",
+   "lemma": "Fahrlässigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự cẩu thả (gây hậu quả)",
+   "examples": [
+    {
+     "de": "Der Unfall geschah aus Fahrlässigkeit.",
+     "vi": "Tai nạn xảy ra do cẩu thả."
+    }
+   ],
+   "rule": "keit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v08",
+   "lemma": "Nachsicht",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự rộng lượng, bỏ qua",
+   "examples": [
+    {
+     "de": "Wir bitten für die Verzögerung um Ihre Nachsicht.",
+     "vi": "Mong quý khách rộng lượng bỏ qua cho sự chậm trễ."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v09",
+   "lemma": "versäumen",
+   "pos": "verb",
+   "praesens_3sg": "versäumt",
+   "perfekt": "hat versäumt",
+   "meaning_vi": "bỏ lỡ, lơ là (không làm)",
+   "examples": [
+    {
+     "de": "Die Firma hat versäumt, die Gäste rechtzeitig zu informieren.",
+     "vi": "Công ty đã không báo kịp thời cho khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v10",
+   "lemma": "vertuschen",
+   "pos": "verb",
+   "praesens_3sg": "vertuscht",
+   "perfekt": "hat vertuscht",
+   "meaning_vi": "che giấu, ỉm đi",
+   "examples": [
+    {
+     "de": "Die Firma versuchte, den Fehler zu vertuschen.",
+     "vi": "Công ty cố ỉm lỗi đi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v11",
+   "lemma": "einschreiten",
+   "pos": "verb",
+   "praesens_3sg": "schreitet ein",
+   "perfekt": "ist eingeschritten",
+   "separable": true,
+   "meaning_vi": "can thiệp",
+   "examples": [
+    {
+     "de": "Die Polizei hätte früher einschreiten müssen.",
+     "vi": "Lẽ ra cảnh sát phải can thiệp sớm hơn."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v12",
+   "lemma": "rechtfertigen",
+   "pos": "verb",
+   "praesens_3sg": "rechtfertigt",
+   "perfekt": "hat gerechtfertigt",
+   "meaning_vi": "biện minh",
+   "examples": [
+    {
+     "de": "Nichts kann diese Entscheidung rechtfertigen.",
+     "vi": "Không gì có thể biện minh cho quyết định này."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v13",
+   "lemma": "fahrlässig",
+   "pos": "adj",
+   "meaning_vi": "cẩu thả, tắc trách",
+   "examples": [
+    {
+     "de": "Es war fahrlässig, bei diesem Sturm auszulaufen.",
+     "vi": "Ra khơi trong cơn bão này là tắc trách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v14",
+   "lemma": "vorhersehbar",
+   "pos": "adj",
+   "meaning_vi": "có thể lường trước",
+   "examples": [
+    {
+     "de": "Das Problem war absolut vorhersehbar.",
+     "vi": "Vấn đề hoàn toàn có thể lường trước."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v15",
+   "lemma": "verantwortungslos",
+   "pos": "adj",
+   "meaning_vi": "vô trách nhiệm",
+   "examples": [
+    {
+     "de": "Es war verantwortungslos, die Gäste nicht zu warnen.",
+     "vi": "Không cảnh báo khách là vô trách nhiệm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u08-v16",
+   "lemma": "rückblickend",
+   "pos": "adv",
+   "meaning_vi": "nhìn lại thì",
+   "examples": [
+    {
+     "de": "Rückblickend hätten wir die Tour absagen sollen.",
+     "vi": "Nhìn lại thì lẽ ra chúng tôi nên hủy tour."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Kritik an vergangenen Entscheidungen sachlich und präzise formulieren.",
+  "Ich kann den doppelten Infinitiv im Konjunktiv II der Vergangenheit sicher verwenden (hätte … tun müssen).",
+  "Ich kann in einer Krisensituation Verantwortung übernehmen und Schadensbegrenzung betreiben."
+ ],
+ "grammar": {
+  "id": "de-g-doppelter-infinitiv",
+  "title": "Doppelter Infinitiv: hätte … tun müssen",
+  "title_vi": "Hai động từ nguyên mẫu: hätte … tun müssen",
+  "explain": [
+   "Mit Modalverben bildet man Kritik oder Bedauern über Vergangenes so: hätte + Infinitiv + Infinitiv des Modalverbs. Man hätte die Gäste warnen müssen. (= Es war nötig, aber man hat es nicht getan.)",
+   "Bedeutungen: hätte … müssen (es war notwendig, wurde aber nicht getan), hätte … sollen (es wäre richtig gewesen), hätte … können (es war möglich), hätte … dürfen (es wäre erlaubt gewesen). Verneint: Das hätte nicht passieren dürfen.",
+   "Passiv: hätte + Partizip II + werden + Modalverb: Die Gäste hätten früher informiert werden müssen.",
+   "Im Nebensatz steht hätte NICHT am Ende, sondern vor den beiden Infinitiven: …, obwohl man die Gäste hätte warnen müssen. / …, dass die Tour hätte abgesagt werden sollen.",
+   "Dasselbe gilt im Perfekt Indikativ mit Modalverb: Ich habe nicht kommen können. → …, weil ich nicht habe kommen können.",
+   "Diese Formen sind typisch für Leserbriefe, Kommentare und Krisengespräche: Rückblickend hätte man die Tour absagen sollen."
+  ],
+  "explain_vi": [
+   "Muốn phê bình hay tiếc nuối việc đã qua với động từ khuyết thiếu: hätte + động từ nguyên mẫu + modal nguyên mẫu. Man hätte die Gäste warnen müssen (Lẽ ra phải cảnh báo khách, nhưng đã không làm).",
+   "Nghĩa: hätte … müssen (lẽ ra phải), hätte … sollen (lẽ ra nên), hätte … können (lẽ ra đã có thể), hätte … dürfen (lẽ ra được phép). Phủ định: Das hätte nicht passieren dürfen (Chuyện đó lẽ ra không được xảy ra).",
+   "Bị động: hätte + phân từ II + werden + modal: Die Gäste hätten früher informiert werden müssen (Lẽ ra khách phải được báo sớm hơn).",
+   "Trong câu phụ, hätte KHÔNG đứng cuối mà đứng trước hai động từ nguyên mẫu: …, obwohl man die Gäste hätte warnen müssen.",
+   "Tương tự với Perfekt có modal: …, weil ich nicht habe kommen können.",
+   "Các dạng này rất hay gặp trong thư bạn đọc, bài bình luận và khi xử lý khủng hoảng: Rückblickend hätte man die Tour absagen sollen."
+  ],
+  "table": {
+   "head": [
+    "Hauptsatz",
+    "Nebensatz",
+    "Bedeutung"
+   ],
+   "rows": [
+    [
+     "Man hätte warnen müssen.",
+     "…, dass man hätte warnen müssen.",
+     "war nötig, nicht getan"
+    ],
+    [
+     "Wir hätten absagen sollen.",
+     "…, weil wir hätten absagen sollen.",
+     "wäre richtig gewesen"
+    ],
+    [
+     "Man hätte es verhindern können.",
+     "…, obwohl man es hätte verhindern können.",
+     "war möglich"
+    ],
+    [
+     "Das hätte nicht passieren dürfen.",
+     "…, was nicht hätte passieren dürfen.",
+     "war nicht erlaubt"
+    ],
+    [
+     "Sie hätten informiert werden müssen.",
+     "…, dass sie hätten informiert werden müssen.",
+     "Passiv"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ cần \"lẽ ra phải\", \"lẽ ra nên\", \"lẽ ra đã có thể\". Tiếng Đức khó ở trật tự: hai động từ nguyên mẫu đứng cuối, modal ở cuối cùng, và trong câu phụ hätte nhảy lên trước chúng. Lỗi hay gặp: viết hätte gemusst (sai, phải là müssen), đặt hätte ở cuối câu phụ (… warnen müssen hätte), và nhầm sollen (nên) với müssen (bắt buộc).",
+  "correct": [
+   "Man hätte die Gäste früher warnen müssen.",
+   "Das hätte nicht passieren dürfen.",
+   "Die Tour hätte abgesagt werden sollen.",
+   "Es ist ärgerlich, dass niemand hätte einschreiten können."
+  ],
+  "wrong": [
+   {
+    "text": "Man hätte die Gäste warnen gemusst.",
+    "fix": "Man hätte die Gäste warnen müssen.",
+    "why_vi": "Có động từ đi kèm thì modal ở dạng nguyên mẫu (müssen), không phải gemusst."
+   },
+   {
+    "text": "Es ist schade, dass man die Gäste warnen müssen hätte.",
+    "fix": "Es ist schade, dass man die Gäste hätte warnen müssen.",
+    "why_vi": "Câu phụ: hätte đứng trước hai nguyên mẫu."
+   },
+   {
+    "text": "Die Gäste hätten früher informieren werden müssen.",
+    "fix": "Die Gäste hätten früher informiert werden müssen.",
+    "why_vi": "Bị động: phân từ II (informiert) + werden."
+   },
+   {
+    "text": "Das hätte nicht passieren gedurft.",
+    "fix": "Das hätte nicht passieren dürfen.",
+    "why_vi": "Nguyên mẫu dürfen."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Họp rút kinh nghiệm sau sự cố tàu ở vịnh",
+  "lines": [
+   {
+    "speaker": "Chefin",
+    "text": "Gestern musste ein Ausflugsboot wegen Sturm umkehren. Gott sei Dank wurde niemand verletzt. Was ist schiefgelaufen?",
+    "vi": "Hôm qua một tàu du lịch phải quay về vì bão. May mà không ai bị thương. Đã sai ở đâu?"
+   },
+   {
+    "speaker": "Herr Nam",
+    "text": "Die Sturmwarnung kam um sieben. Rückblickend hätten wir die Tour sofort absagen sollen.",
+    "vi": "Cảnh báo bão có lúc bảy giờ. Nhìn lại thì lẽ ra chúng ta nên hủy tour ngay."
+   },
+   {
+    "speaker": "Chefin",
+    "text": "Warum ist das nicht passiert?",
+    "vi": "Sao không làm vậy?"
+   },
+   {
+    "speaker": "Herr Nam",
+    "text": "Es war eine Fehleinschätzung. Wir dachten, der Sturm zieht vorbei. Außerdem hätten die Gäste vor der Abfahrt besser informiert werden müssen.",
+    "vi": "Đó là đánh giá sai. Chúng tôi nghĩ bão sẽ đi qua. Ngoài ra lẽ ra khách phải được thông báo kỹ hơn trước khi khởi hành."
+   },
+   {
+    "speaker": "Chefin",
+    "text": "Gut, dass Sie das offen sagen. Jetzt geht es um Schadensbegrenzung: Alle Gäste bekommen ihr Geld zurück und eine persönliche Entschuldigung.",
+    "vi": "Tốt là anh nói thẳng. Giờ cần hạn chế thiệt hại: tất cả khách được hoàn tiền và nhận lời xin lỗi riêng."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Warum musste das Boot umkehren?",
+    "options": [
+     "wegen eines Sturms",
+     "wegen eines Motorschadens",
+     "wegen eines Unfalls"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hätte man laut Herrn Nam tun sollen?",
+    "options": [
+     "die Tour sofort absagen",
+     "schneller fahren",
+     "mehr Gäste mitnehmen"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bekommen die Gäste?",
+    "options": [
+     "ihr Geld zurück und eine Entschuldigung",
+     "eine kostenlose Tour morgen",
+     "nichts"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư bạn đọc: Sau vụ sạt lở ở một khu du lịch",
+  "text": "Leserbrief: Vorhersehbar und vermeidbar\nMit Bestürzung habe ich Ihren Bericht über den Erdrutsch gelesen, bei dem ein Hotel an der Küste beschädigt wurde. Was mich besonders ärgert: Das Unglück war vorhersehbar. Bereits vor drei Jahren hatten Geologen vor der Bebauung des Hangs gewarnt. Die Genehmigung hätte nie erteilt werden dürfen. Und selbst nach der Warnung im Frühjahr hätte die Gemeinde einschreiten können, indem sie das Gebäude räumen ließ. Dass nun von einem \"unvorhersehbaren Naturereignis\" gesprochen wird, halte ich für den Versuch, ein offensichtliches Versäumnis zu rechtfertigen. Ich erwarte, dass die Verantwortlichen Rechenschaft ablegen.",
+  "vi": "Thư bạn đọc: Có thể lường trước và tránh được\nTôi bàng hoàng đọc bài báo của quý báo về vụ sạt lở làm hư hại một khách sạn ven biển. Điều khiến tôi đặc biệt bức xúc: tai họa này đã có thể lường trước. Ba năm trước các nhà địa chất đã cảnh báo về việc xây dựng trên sườn đồi. Lẽ ra giấy phép không bao giờ được cấp. Và ngay cả sau cảnh báo hồi mùa xuân, chính quyền xã lẽ ra vẫn có thể can thiệp bằng cách cho sơ tán tòa nhà. Việc giờ đây người ta gọi đó là \"sự kiện thiên nhiên không lường trước được\", tôi cho là nỗ lực biện minh cho một thiếu sót rõ ràng. Tôi yêu cầu những người chịu trách nhiệm phải giải trình. (Tình huống hư cấu, do app viết.)",
+  "questions": [
+   {
+    "q_vi": "Warum hält der Leser das Unglück für vorhersehbar?",
+    "options": [
+     "Geologen hatten schon vor drei Jahren gewarnt.",
+     "Es regnete jeden Tag.",
+     "Das Hotel war alt."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hätte die Gemeinde tun können?",
+    "options": [
+     "das Gebäude räumen lassen",
+     "ein neues Hotel bauen",
+     "die Straße sperren"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hält der Leser von der Formulierung \"unvorhersehbares Naturereignis\"?",
+    "options": [
+     "einen Rechtfertigungsversuch",
+     "eine treffende Beschreibung",
+     "eine Entschuldigung"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Man hätte die Gäste früher warnen müssen.",
+    "vi": "Lẽ ra phải cảnh báo khách sớm hơn."
+   },
+   {
+    "text": "Das hätte nicht passieren dürfen.",
+    "vi": "Chuyện đó lẽ ra không được xảy ra."
+   },
+   {
+    "text": "Rückblickend hätten wir die Tour absagen sollen.",
+    "vi": "Nhìn lại thì lẽ ra chúng tôi nên hủy tour."
+   },
+   {
+    "text": "Wir bitten für die Verzögerung um Ihre Nachsicht.",
+    "vi": "Mong quý khách rộng lượng bỏ qua cho sự chậm trễ."
+   },
+   {
+    "text": "Jetzt geht es vor allem um Schadensbegrenzung.",
+    "vi": "Giờ quan trọng nhất là hạn chế thiệt hại."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Man hätte früher reagieren müssen.",
+    "vi": "Lẽ ra phải phản ứng sớm hơn."
+   },
+   {
+    "answer": "Das hätte nicht passieren dürfen.",
+    "vi": "Chuyện đó lẽ ra không được xảy ra."
+   },
+   {
+    "answer": "Wir hätten die Tour absagen sollen.",
+    "vi": "Lẽ ra chúng tôi nên hủy tour."
+   },
+   {
+    "answer": "Das Problem war absolut vorhersehbar.",
+    "vi": "Vấn đề hoàn toàn có thể lường trước."
+   },
+   {
+    "answer": "Nichts kann diese Entscheidung rechtfertigen.",
+    "vi": "Không gì biện minh được cho quyết định này."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Man hätte die Gäste warnen ___.",
+    "vi": "Lẽ ra phải cảnh báo khách.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "muss"
+    ],
+    "answer": "müssen",
+    "hint_vi": "hai nguyên mẫu: warnen müssen"
+   },
+   {
+    "text": "Das hätte nicht passieren ___.",
+    "vi": "Lẽ ra không được xảy ra.",
+    "options": [
+     "dürfen",
+     "gedurft",
+     "darf"
+    ],
+    "answer": "dürfen",
+    "hint_vi": "nguyên mẫu dürfen"
+   },
+   {
+    "text": "Schade, dass wir nicht ___ kommen können.",
+    "vi": "Tiếc là chúng tôi đã không thể đến.",
+    "options": [
+     "haben",
+     "hatten",
+     "sind"
+    ],
+    "answer": "haben",
+    "hint_vi": "câu phụ Perfekt có modal: … nicht haben kommen können"
+   },
+   {
+    "text": "Die Gäste hätten früher ___ werden müssen.",
+    "vi": "Lẽ ra khách phải được báo sớm hơn.",
+    "options": [
+     "informiert",
+     "informieren",
+     "informierend"
+    ],
+    "answer": "informiert",
+    "hint_vi": "bị động: phân từ II + werden"
+   },
+   {
+    "text": "Die Firma versuchte, den Fehler zu ___.",
+    "vi": "Công ty cố ỉm lỗi đi.",
+    "options": [
+     "vertuschen",
+     "rechtfertigen",
+     "versäumen"
+    ],
+    "answer": "vertuschen",
+    "hint_vi": "che giấu → vertuschen"
+   },
+   {
+    "text": "Es war ___, bei diesem Sturm auszulaufen.",
+    "vi": "Ra khơi trong bão là tắc trách.",
+    "options": [
+     "fahrlässig",
+     "vorhersehbar",
+     "rückblickend"
+    ],
+    "answer": "fahrlässig",
+    "hint_vi": "tắc trách → fahrlässig"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Das hätte nicht passieren dürfen.",
+    "vi": "Chuyện đó lẽ ra không được xảy ra."
+   },
+   {
+    "text": "Der Unfall geschah aus Fahrlässigkeit.",
+    "vi": "Tai nạn xảy ra do cẩu thả."
+   },
+   {
+    "text": "Ein solcher Fehler ist unverzeihlich.",
+    "vi": "Lỗi như vậy là không thể tha thứ."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Xin lỗi khách vì đặt nhầm phòng",
+   "scene_vi": "Khách sạn đặt nhầm phòng cho đoàn của ông Hartmann. Mày là trưởng ca lễ tân.",
+   "turns": [
+    {
+     "speaker": "Herr Hartmann",
+     "text": "Wir haben vor drei Monaten zehn Zimmer gebucht, und jetzt sind nur sechs frei. Wie kann das sein?",
+     "vi": "Chúng tôi đặt mười phòng từ ba tháng trước, giờ chỉ còn sáu. Sao lại thế được?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Sie haben völlig recht, Herr Hartmann. Ihre Buchung hätte bestätigt werden müssen, und das ist leider nicht passiert. Dafür entschuldige ich mich.",
+       "ok": true,
+       "why_vi": "Thừa nhận lỗi, bị động với modal đúng, xin lỗi rõ ràng."
+      },
+      {
+       "text": "Ihre Buchung hätte bestätigt werden gemusst.",
+       "ok": false,
+       "why_vi": "Sai dạng: phải là werden müssen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Hartmann",
+     "text": "Und was machen wir jetzt mit vier Personen?",
+     "vi": "Thế giờ bốn người kia làm sao?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Für heute Nacht habe ich vier Zimmer im Partnerhotel nebenan reserviert, auf unsere Kosten. Ab morgen sind alle zehn Zimmer hier frei.",
+       "ok": true,
+       "why_vi": "Hạn chế thiệt hại bằng giải pháp cụ thể."
+      },
+      {
+       "text": "Das war leider nicht vorhersehbar, da kann man nichts machen.",
+       "ok": false,
+       "why_vi": "Biện minh, không đưa giải pháp."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Hartmann",
+     "text": "Na gut. Aber so etwas hätte nicht passieren dürfen.",
+     "vi": "Thôi được. Nhưng chuyện như thế lẽ ra không được xảy ra."
+    },
+    {
+     "choose": [
+      {
+       "text": "Da gebe ich Ihnen recht. Als kleine Entschuldigung lade ich Ihre Gruppe heute zum Abendessen ein und bitte um Ihre Nachsicht.",
+       "ok": true,
+       "why_vi": "Đồng ý, bù đắp, lịch sự."
+      },
+      {
+       "text": "Da gebe ich Ihnen recht. Das war unverzeihlich von Ihnen.",
+       "ok": false,
+       "why_vi": "Đổ lỗi cho khách, sai hoàn toàn."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Man",
+     "hätte",
+     "früher",
+     "reagieren",
+     "gemusst."
+    ],
+    "wrong": 4,
+    "fix": "müssen.",
+    "why_vi": "Nguyên mẫu müssen."
+   },
+   {
+    "words": [
+     "Das",
+     "hätte",
+     "nicht",
+     "passieren",
+     "gesollt."
+    ],
+    "wrong": 4,
+    "fix": "sollen.",
+    "why_vi": "Nguyên mẫu sollen."
+   },
+   {
+    "words": [
+     "Die",
+     "Gäste",
+     "hätten",
+     "informieren",
+     "werden",
+     "müssen."
+    ],
+    "wrong": 3,
+    "fix": "informiert",
+    "why_vi": "Bị động: phân từ II."
+   },
+   {
+    "words": [
+     "Die",
+     "Firma",
+     "wollte",
+     "den",
+     "Fehler",
+     "versäumen."
+    ],
+    "wrong": 5,
+    "fix": "vertuschen.",
+    "why_vi": "che giấu lỗi → vertuschen."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Man hätte die Gäste informieren ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "musste"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es ist schade, dass wir nicht ___",
+    "options": [
+     "haben kommen können.",
+     "kommen können haben.",
+     "kommen haben können."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Ich ärgere mich, dass man das nicht ___",
+    "options": [
+     "hätte verhindern können.",
+     "verhindern können hätte.",
+     "hätte verhindert können."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Lẽ ra nên hủy tour\" =",
+    "options": [
+     "Wir hätten die Tour absagen sollen.",
+     "Wir hätten die Tour absagen dürfen.",
+     "Wir sollten die Tour absagen haben."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Bị động đúng:",
+    "options": [
+     "Die Straße hätte gesperrt werden müssen.",
+     "Die Straße hätte sperren werden müssen.",
+     "Die Straße hätte gesperrt müssen werden."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"das Versäumnis\" nghĩa là gì?",
+    "options": [
+     "sự sơ suất, thiếu sót",
+     "sự rộng lượng",
+     "sự giải trình"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"einschreiten\" nghĩa là gì?",
+    "options": [
+     "can thiệp",
+     "biện minh",
+     "bỏ lỡ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"sự hạn chế thiệt hại\" (có mạo từ)",
+    "answer": [
+     "die Schadensbegrenzung"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"sự đánh giá sai\" (có mạo từ)",
+    "answer": [
+     "die Fehleinschätzung"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Rückblickend hätten wir die Tour sofort absagen sollen.",
+    "q_vi": "Người nói tiếc điều gì?",
+    "options": [
+     "đã không hủy tour ngay",
+     "đã hủy tour",
+     "đã đi quá nhanh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Alle Gäste bekommen ihr Geld zurück und eine persönliche Entschuldigung.",
+    "q_vi": "Khách nhận được gì?",
+    "options": [
+     "hoàn tiền và lời xin lỗi",
+     "một tour miễn phí",
+     "bữa tối"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Die Genehmigung hätte nie erteilt werden dürfen.",
+    "q_vi": "Was meint der Leser?",
+    "options": [
+     "Die Genehmigung war ein Fehler.",
+     "Die Genehmigung war richtig.",
+     "Es gab keine Genehmigung."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

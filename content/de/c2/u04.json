@@ -1,0 +1,177 @@
+{
+  "id": "de-c2-u04", "level": "C2", "order": 4,
+  "title": "Redewendungen", "title_vi": "Thành ngữ",
+  "can_do": [
+    "Ich kann häufige deutsche Redewendungen verstehen und ihre Bedeutung erklären.",
+    "Ich kann einschätzen, in welcher Situation eine Redewendung passt und wann sie zu salopp ist.",
+    "Ich kann Wortspiele und Anspielungen in Werbung und Medien erkennen."
+  ],
+  "can_do_vi": [
+    "Tôi hiểu các thành ngữ tiếng Đức phổ biến và giải thích được nghĩa.",
+    "Tôi biết thành ngữ nào hợp hoàn cảnh nào và khi nào thì quá suồng sã.",
+    "Tôi nhận ra lối chơi chữ và ám chỉ trong quảng cáo, báo chí."
+  ],
+  "vocab": [
+    {"noun": "Sprachbild", "g": "n", "pl": "Sprachbilder", "vi": "hình ảnh ngôn từ", "ex": "Viele Sprachbilder stammen aus der Landwirtschaft.", "exvi": "Nhiều hình ảnh ngôn từ bắt nguồn từ nông nghiệp.", "rule": "compound"},
+    {"noun": "Sprichwort", "g": "n", "pl": "Sprichwörter", "vi": "tục ngữ", "ex": "Ein Sprichwort sagt: Morgenstund hat Gold im Mund.", "exvi": "Tục ngữ có câu: Dậy sớm thì được việc.", "rule": "compound"},
+    {"noun": "Fettnäpfchen", "g": "n", "pl": "Fettnäpfchen", "vi": "chuyện vô ý gây khó xử (trong thành ngữ)", "ex": "Mit dieser Frage ist er voll ins Fettnäpfchen getreten.", "exvi": "Với câu hỏi đó anh ta lỡ lời một cách khó xử.", "rule": "chen"},
+    {"noun": "Metapher", "g": "f", "pl": "Metaphern", "vi": "ẩn dụ", "ex": "Die Autorin arbeitet gern mit Metaphern aus der Natur.", "exvi": "Tác giả thích dùng ẩn dụ lấy từ thiên nhiên.", "forms": ["Metaphern"]},
+    {"noun": "Pointe", "g": "f", "pl": "Pointen", "vi": "điểm gây cười (cuối câu chuyện)", "ex": "Leider hat er die Pointe des Witzes vergessen.", "exvi": "Tiếc là anh ta quên mất đoạn gây cười của truyện.", "rule": "e"},
+    {"noun": "Wortspiel", "g": "n", "pl": "Wortspiele", "vi": "lối chơi chữ", "ex": "Die Werbung lebt von einem cleveren Wortspiel.", "exvi": "Quảng cáo này sống nhờ một lối chơi chữ khéo.", "rule": "compound"},
+    {"noun": "Klischee", "g": "n", "pl": "Klischees", "vi": "định kiến rập khuôn, sáo ngữ", "ex": "Der Film bedient jedes Klischee über Asien.", "exvi": "Bộ phim đáp ứng mọi định kiến rập khuôn về châu Á."},
+    {"noun": "Anekdote", "g": "f", "pl": "Anekdoten", "vi": "giai thoại", "ex": "Der Reiseleiter erzählte eine Anekdote über den letzten Kaiser.", "exvi": "Hướng dẫn viên kể một giai thoại về vị vua cuối cùng.", "rule": "e"},
+    {"verb": "verblüffen", "p3": "verblüfft", "pf": "hat verblüfft", "vi": "làm sửng sốt", "ex": "Ihre schlagfertige Antwort verblüffte alle.", "exvi": "Câu trả lời nhanh nhạy của cô ấy làm ai cũng sửng sốt.", "forms": ["verblüffte"]},
+    {"verb": "schmunzeln", "p3": "schmunzelt", "pf": "hat geschmunzelt", "vi": "mỉm cười thích thú", "ex": "Bei dieser Anekdote mussten alle schmunzeln.", "exvi": "Nghe giai thoại này ai cũng phải mỉm cười."},
+    {"verb": "übertreiben", "p3": "übertreibt", "pf": "hat übertrieben", "vi": "phóng đại, làm quá", "ex": "Der Prospekt übertreibt: Der Strand ist nicht menschenleer.", "exvi": "Tờ quảng cáo phóng đại: bãi biển đâu có vắng người."},
+    {"verb": "beschönigen", "p3": "beschönigt", "pf": "hat beschönigt", "vi": "tô vẽ cho đẹp, che bớt", "ex": "Ich will nichts beschönigen: Das Zimmer ist laut.", "exvi": "Tôi không muốn tô vẽ: phòng ồn đấy."},
+    {"word": "bildhaft", "pos": "adj", "vi": "giàu hình ảnh", "ex": "Deutsch ist eine sehr bildhafte Sprache.", "exvi": "Tiếng Đức là ngôn ngữ rất giàu hình ảnh.", "forms": ["bildhafte"]},
+    {"word": "wörtlich", "pos": "adj", "vi": "theo nghĩa đen, từng chữ", "ex": "Redewendungen darf man nicht wörtlich übersetzen.", "exvi": "Không được dịch thành ngữ theo nghĩa đen."},
+    {"word": "scherzhaft", "pos": "adj", "vi": "đùa, bông đùa", "ex": "Das war nur scherzhaft gemeint.", "exvi": "Câu đó chỉ là nói đùa thôi."},
+    {"word": "treffend", "pos": "adj", "vi": "đắt, chính xác (lời nói)", "ex": "Das ist eine treffende Beschreibung der Lage.", "exvi": "Đó là cách mô tả tình hình rất đắt.", "forms": ["treffende"]}
+  ],
+  "grammar": {
+    "id": "de-g-redewendungen",
+    "title": "Redewendungen: Bedeutung, Form und Register",
+    "title_vi": "Thành ngữ: nghĩa, hình thức và văn phong",
+    "explain": [
+      "Eine Redewendung ist eine feste Wortverbindung, deren Gesamtbedeutung sich nicht aus den einzelnen Wörtern ergibt: ins Fettnäpfchen treten = sich ungeschickt verhalten und jemanden verärgern.",
+      "Die Wörter sind fest, das Verb wird aber normal konjugiert: Er tritt ins Fettnäpfchen. / Ich bin ins Fettnäpfchen getreten. Man darf keine Wörter austauschen: nicht \"in den Fettnapf laufen\".",
+      "Häufige Beispiele: den Nagel auf den Kopf treffen (genau das Richtige sagen), etwas auf die lange Bank schieben (etwas aufschieben), um den heißen Brei herumreden (nicht direkt sagen, worum es geht), Tomaten auf den Augen haben (etwas Offensichtliches nicht sehen), die Katze im Sack kaufen (etwas ungeprüft kaufen), Ich verstehe nur Bahnhof (Ich verstehe nichts).",
+      "Viele Redewendungen sind umgangssprachlich. In einem Leserbrief oder Referat wirken sie lebendig, wenn man sie sparsam einsetzt; in einem offiziellen Brief an eine Behörde sind sie meist fehl am Platz.",
+      "Sprichwörter sind ganze Sätze mit einer Lebensweisheit: Übung macht den Meister. Morgenstund hat Gold im Mund.",
+      "In Werbung und Schlagzeilen werden Redewendungen gern abgewandelt (Wortspiel). Dieses Spiel versteht nur, wer die Originalform kennt."
+    ],
+    "explain_vi": [
+      "Thành ngữ là cụm từ cố định, nghĩa của cả cụm không suy ra từ nghĩa từng từ: ins Fettnäpfchen treten (đạp vào chén mỡ) = lỡ lời, làm điều khiến người khác phật ý.",
+      "Các từ trong cụm cố định, nhưng động từ vẫn chia bình thường: Er tritt ins Fettnäpfchen / Ich bin ins Fettnäpfchen getreten. Không được thay từ.",
+      "Ví dụ hay gặp: den Nagel auf den Kopf treffen (nói trúng phóc), etwas auf die lange Bank schieben (cứ lần lữa), um den heißen Brei herumreden (vòng vo tam quốc), Tomaten auf den Augen haben (có mắt như mù), die Katze im Sack kaufen (mua mà không xem kỹ), Ich verstehe nur Bahnhof (tôi chẳng hiểu gì).",
+      "Nhiều thành ngữ mang tính khẩu ngữ. Trong thư bạn đọc hay bài thuyết trình, dùng ít thì sinh động; trong công văn gửi cơ quan nhà nước thường không hợp.",
+      "Tục ngữ là cả một câu chứa bài học: Übung macht den Meister (có công mài sắt có ngày nên kim). Morgenstund hat Gold im Mund (dậy sớm thì được việc).",
+      "Quảng cáo và tít báo hay biến tấu thành ngữ (chơi chữ). Chỉ ai biết dạng gốc mới hiểu được."
+    ],
+    "table": {
+      "head": ["Redewendung", "Bedeutung", "Register"],
+      "rows": [
+        ["den Nagel auf den Kopf treffen", "genau das Richtige sagen", "neutral"],
+        ["etwas auf die lange Bank schieben", "etwas aufschieben", "umgangssprachlich"],
+        ["um den heißen Brei herumreden", "nicht direkt sagen", "umgangssprachlich"],
+        ["ins Fettnäpfchen treten", "sich taktlos verhalten", "umgangssprachlich"],
+        ["Tomaten auf den Augen haben", "etwas nicht sehen", "salopp"],
+        ["Ich verstehe nur Bahnhof.", "Ich verstehe nichts.", "salopp"]
+      ]
+    },
+    "compare_vi": "Tiếng Việt cũng giàu thành ngữ và có khi gần nghĩa: um den heißen Brei herumreden ≈ \"vòng vo tam quốc\", Tomaten auf den Augen haben ≈ \"có mắt như mù\", Übung macht den Meister ≈ \"có công mài sắt có ngày nên kim\". Nhưng hình ảnh khác nhau nên không dịch từng chữ được. Lỗi hay gặp: dịch thành ngữ Việt sang tiếng Đức theo nghĩa đen (người Đức không hiểu), thay từ trong thành ngữ, và dùng thành ngữ suồng sã trong thư trang trọng.",
+    "correct": [
+      "Mit dieser Bemerkung hast du den Nagel auf den Kopf getroffen.",
+      "Wir sollten die Entscheidung nicht länger auf die lange Bank schieben.",
+      "Reden Sie bitte nicht um den heißen Brei herum.",
+      "Mit seiner Frage nach dem Alter ist er ins Fettnäpfchen getreten."
+    ],
+    "wrong": [
+      {"text": "Du hast den Hammer auf den Kopf getroffen.", "fix": "Du hast den Nagel auf den Kopf getroffen.", "why_vi": "Không được thay từ trong thành ngữ."},
+      {"text": "Sehr geehrte Damen und Herren, ich verstehe nur Bahnhof.", "fix": "Sehr geehrte Damen und Herren, mir ist der Sachverhalt leider nicht klar.", "why_vi": "Quá suồng sã cho thư trang trọng."},
+      {"text": "Er schiebt die Entscheidung auf die lange Tisch.", "fix": "Er schiebt die Entscheidung auf die lange Bank.", "why_vi": "Thành ngữ cố định: auf die lange Bank."},
+      {"text": "Reden Sie nicht um den kalten Brei herum.", "fix": "Reden Sie nicht um den heißen Brei herum.", "why_vi": "Đúng là den heißen Brei."}
+    ]
+  },
+  "listening": {
+    "title_vi": "Hai đồng nghiệp ở công ty lữ hành",
+    "lines": [
+      {"speaker": "Jana", "text": "Hast du die Beschwerde von Familie Roth schon beantwortet?", "vi": "Cậu trả lời thư phàn nàn của gia đình Roth chưa?"},
+      {"speaker": "Tim", "text": "Ehrlich gesagt, habe ich das auf die lange Bank geschoben. Die sind ziemlich wütend.", "vi": "Nói thật là tớ cứ lần lữa. Họ khá giận."},
+      {"speaker": "Jana", "text": "Das macht es nur schlimmer. Schreib ihnen offen, was passiert ist. Nichts beschönigen, aber auch nicht um den heißen Brei herumreden.", "vi": "Thế chỉ làm tệ hơn. Viết thẳng cho họ chuyện gì đã xảy ra. Đừng tô vẽ, nhưng cũng đừng vòng vo."},
+      {"speaker": "Tim", "text": "Du hast ja recht. Unser Prospekt hat wirklich übertrieben. \"Ruhige Lage\" – direkt neben einer Baustelle!", "vi": "Cậu nói đúng. Tờ quảng cáo của mình phóng đại thật. \"Vị trí yên tĩnh\" – ngay cạnh công trường!"},
+      {"speaker": "Jana", "text": "Siehst du, da hast du den Nagel auf den Kopf getroffen. Genau das musst du ihnen schreiben, plus eine Entschädigung.", "vi": "Thấy chưa, cậu nói trúng phóc rồi đấy. Viết đúng như vậy cho họ, kèm khoản bồi thường."}
+    ],
+    "questions": [
+      {"q_vi": "Was hat Tim mit der Beschwerde gemacht?", "options": ["Er hat sie aufgeschoben.", "Er hat sie sofort beantwortet.", "Er hat sie weitergeleitet."], "answer": 0},
+      {"q_vi": "Was rät Jana?", "options": ["offen schreiben, nichts beschönigen", "die Familie anrufen und lügen", "nicht antworten"], "answer": 0},
+      {"q_vi": "Was war das Problem mit dem Hotel?", "options": ["Es lag neben einer Baustelle.", "Es war zu teuer.", "Es hatte keinen Strand."], "answer": 0}
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài báo: Thành ngữ – cánh cửa vào văn hóa",
+    "text": "Wenn Tomaten auf den Augen liegen\nWer zum ersten Mal hört, dass jemand \"Tomaten auf den Augen\" habe, stellt sich unwillkürlich ein seltsames Bild vor. Gemeint ist schlicht, dass jemand etwas Offensichtliches nicht bemerkt. Redewendungen wie diese sind für Lernende eine besondere Hürde, weil man sie nicht wörtlich verstehen kann. Gleichzeitig öffnen sie ein Fenster in die Kultur: Viele Sprachbilder stammen aus dem Handwerk, der Landwirtschaft oder alten Bräuchen. Sprachwissenschaftler raten deshalb, Redewendungen nicht als Liste auswendig zu lernen, sondern in Geschichten und Situationen. Und eine Warnung gehört dazu: Wer sie zu oft einsetzt, wirkt schnell bemüht – oder tritt, im schlimmsten Fall, selbst ins Fettnäpfchen.",
+    "vi": "Khi cà chua đè lên mắt\nAi lần đầu nghe nói ai đó \"có cà chua trên mắt\" hẳn sẽ hình dung ra một cảnh kỳ quặc. Ý chỉ đơn giản là người đó không nhận ra điều hiển nhiên. Thành ngữ như vậy là rào cản đặc biệt với người học vì không hiểu theo nghĩa đen được. Đồng thời chúng mở ra cánh cửa vào văn hóa: nhiều hình ảnh ngôn từ đến từ nghề thủ công, nông nghiệp hay phong tục xưa. Vì vậy các nhà ngôn ngữ học khuyên đừng học thuộc thành ngữ theo danh sách mà học trong câu chuyện và tình huống. Và kèm một lời cảnh báo: ai dùng quá nhiều sẽ nhanh chóng có vẻ gượng ép, hoặc tệ nhất là chính mình lỡ lời.",
+    "questions": [
+      {"q_vi": "Was bedeutet \"Tomaten auf den Augen haben\"?", "options": ["etwas Offensichtliches nicht bemerken", "müde sein", "Gemüse mögen"], "answer": 0},
+      {"q_vi": "Warum sind Redewendungen für Lernende schwierig?", "options": ["Man kann sie nicht wörtlich verstehen.", "Sie sind sehr lang.", "Sie sind veraltet."], "answer": 0},
+      {"q_vi": "Wovor warnt der Text?", "options": ["Redewendungen zu oft einzusetzen", "Redewendungen zu lernen", "Bücher zu lesen"], "answer": 0}
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {"text": "Da hast du den Nagel auf den Kopf getroffen.", "vi": "Mày nói trúng phóc rồi."},
+      {"text": "Wir sollten das nicht auf die lange Bank schieben.", "vi": "Chúng ta không nên lần lữa chuyện này."},
+      {"text": "Reden Sie bitte nicht um den heißen Brei herum.", "vi": "Xin đừng vòng vo."},
+      {"text": "Redewendungen darf man nicht wörtlich übersetzen.", "vi": "Không được dịch thành ngữ theo nghĩa đen."},
+      {"text": "Das war nur scherzhaft gemeint.", "vi": "Câu đó chỉ là nói đùa thôi."}
+    ]
+  },
+  "practice": {
+    "build": [
+      {"answer": "Du hast den Nagel auf den Kopf getroffen.", "vi": "Mày nói trúng phóc."},
+      {"answer": "Er ist ins Fettnäpfchen getreten.", "vi": "Anh ta lỡ lời rồi."},
+      {"answer": "Ich will nichts beschönigen.", "vi": "Tôi không muốn tô vẽ."},
+      {"answer": "Das war nur scherzhaft gemeint.", "vi": "Đó chỉ là nói đùa."},
+      {"answer": "Der Prospekt übertreibt maßlos.", "vi": "Tờ quảng cáo phóng đại quá mức."}
+    ],
+    "gap": [
+      {"text": "Du hast den Nagel auf den ___ getroffen.", "vi": "Mày nói trúng phóc.", "options": ["Kopf", "Tisch", "Punkt"], "answer": "Kopf", "hint_vi": "den Nagel auf den Kopf treffen"},
+      {"text": "Schieb das nicht auf die lange ___!", "vi": "Đừng lần lữa nữa!", "options": ["Bank", "Straße", "Reise"], "answer": "Bank", "hint_vi": "auf die lange Bank schieben"},
+      {"text": "Rede nicht um den heißen ___ herum!", "vi": "Đừng vòng vo nữa!", "options": ["Brei", "Tee", "Stein"], "answer": "Brei", "hint_vi": "um den heißen Brei herumreden"},
+      {"text": "Ich verstehe nur ___.", "vi": "Tôi chẳng hiểu gì cả.", "options": ["Bahnhof", "Zug", "Flughafen"], "answer": "Bahnhof", "hint_vi": "Ich verstehe nur Bahnhof."},
+      {"text": "Redewendungen darf man nicht ___ übersetzen.", "vi": "Không được dịch thành ngữ theo nghĩa đen.", "options": ["wörtlich", "treffend", "bildhaft"], "answer": "wörtlich", "hint_vi": "theo nghĩa đen → wörtlich"},
+      {"text": "Bei der Anekdote mussten alle ___.", "vi": "Nghe giai thoại ai cũng phải mỉm cười.", "options": ["schmunzeln", "übertreiben", "beschönigen"], "answer": "schmunzeln", "hint_vi": "mỉm cười thích thú → schmunzeln"}
+    ],
+    "dictation": [
+      {"text": "Redewendungen darf man nicht wörtlich übersetzen.", "vi": "Không được dịch thành ngữ theo nghĩa đen."},
+      {"text": "Das war nur scherzhaft gemeint.", "vi": "Câu đó chỉ là nói đùa."},
+      {"text": "Deutsch ist eine sehr bildhafte Sprache.", "vi": "Tiếng Đức rất giàu hình ảnh."}
+    ],
+    "dialogue": {
+      "title_vi": "Khách hỏi về một thành ngữ",
+      "scene_vi": "Ông Schulz trêu mày bằng thành ngữ trong lúc đi tour phố cổ Hội An.",
+      "turns": [
+        {"speaker": "Herr Schulz", "text": "Sie haben heute aber Tomaten auf den Augen! Wir sind doch schon zweimal an diesem Tempel vorbeigelaufen.", "vi": "Hôm nay cô có mắt như mù rồi! Chúng ta đi qua ngôi chùa này hai lần rồi mà."},
+        {"choose": [
+          {"text": "Oh, Sie haben recht, da bin ich ertappt! Ich führe Sie lieber gleich zum richtigen Eingang.", "ok": true, "why_vi": "Hiểu đúng thành ngữ, đáp nhẹ nhàng."},
+          {"text": "Nein, ich habe keine Tomaten gegessen.", "ok": false, "why_vi": "Hiểu theo nghĩa đen."}
+        ]},
+        {"speaker": "Herr Schulz", "text": "Keine Sorge, das war nur scherzhaft gemeint. Kennen Sie eigentlich viele deutsche Redewendungen?", "vi": "Đừng lo, tôi nói đùa thôi. Mà cô biết nhiều thành ngữ Đức không?"},
+        {"choose": [
+          {"text": "Einige! Zum Beispiel \"Ich verstehe nur Bahnhof\". Im Vietnamesischen gibt es übrigens ein ähnliches Sprachbild für \"Tomaten auf den Augen\": Man hat Augen, ist aber wie blind.", "ok": true, "why_vi": "Chia sẻ văn hóa, so sánh thành ngữ."},
+          {"text": "Einige! Zum Beispiel \"Ich verstehe nur Flughafen\".", "ok": false, "why_vi": "Thay từ trong thành ngữ: đúng là Bahnhof."}
+        ]},
+        {"speaker": "Herr Schulz", "text": "Das ist ja treffend! Sie verblüffen mich.", "vi": "Đắt thật! Cô làm tôi bất ngờ đấy."},
+        {"choose": [
+          {"text": "Danke! Übung macht den Meister.", "ok": true, "why_vi": "Dùng tục ngữ đúng lúc."},
+          {"text": "Danke! Ich bin ins Fettnäpfchen getreten.", "ok": false, "why_vi": "Sai nghĩa: không có gì lỡ lời ở đây."}
+        ]}
+      ]
+    },
+    "fix": [
+      {"words": ["Du", "hast", "den", "Hammer", "auf", "den", "Kopf", "getroffen."], "wrong": 3, "fix": "Nagel", "why_vi": "Thành ngữ cố định: den Nagel auf den Kopf treffen."},
+      {"words": ["Ich", "verstehe", "nur", "Flughafen."], "wrong": 3, "fix": "Bahnhof.", "why_vi": "Ich verstehe nur Bahnhof."},
+      {"words": ["Er", "schiebt", "alles", "auf", "die", "kurze", "Bank."], "wrong": 5, "fix": "lange", "why_vi": "auf die lange Bank schieben."},
+      {"words": ["Redewendungen", "darf", "man", "nicht", "scherzhaft", "übersetzen."], "wrong": 4, "fix": "wörtlich", "why_vi": "Ý là dịch theo nghĩa đen → wörtlich."}
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {"type": "mc", "skill": "grammar", "q_vi": "\"etwas auf die lange Bank schieben\" nghĩa là gì?", "options": ["lần lữa, trì hoãn", "ngồi nghỉ", "chia sẻ"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "\"um den heißen Brei herumreden\" nghĩa là gì?", "options": ["vòng vo, không nói thẳng", "nấu ăn", "nói quá"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu đúng:", "options": ["Er ist ins Fettnäpfchen getreten.", "Er ist in den Fettnapf gelaufen.", "Er hat ins Fettnäpfchen getreten."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Câu nào KHÔNG hợp với thư gửi cơ quan nhà nước?", "options": ["Ich verstehe nur Bahnhof.", "Mir ist der Sachverhalt nicht klar.", "Ich bitte um eine Erläuterung."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "\"Übung macht den Meister\" là gì?", "options": ["tục ngữ", "câu hỏi", "câu bị động"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"beschönigen\" nghĩa là gì?", "options": ["tô vẽ cho đẹp", "phóng đại", "làm sửng sốt"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"die Pointe\" nghĩa là gì?", "options": ["điểm gây cười", "ẩn dụ", "giai thoại"], "answer": 0},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"lối chơi chữ\" (có mạo từ)", "answer": ["das Wortspiel"]},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"tục ngữ\" (có mạo từ)", "answer": ["das Sprichwort"]},
+      {"type": "listen", "skill": "listening", "audio": "Ehrlich gesagt, habe ich das auf die lange Bank geschoben.", "q_vi": "Người nói đã làm gì?", "options": ["lần lữa chưa làm", "làm xong ngay", "nhờ người khác"], "answer": 0},
+      {"type": "listen", "skill": "listening", "audio": "Unser Prospekt hat wirklich übertrieben. Ruhige Lage – direkt neben einer Baustelle!", "q_vi": "Khách sạn thật ra nằm ở đâu?", "options": ["cạnh công trường", "trên đồi yên tĩnh", "gần biển"], "answer": 0},
+      {"type": "mc", "skill": "reading", "passage": "Sprachwissenschaftler raten, Redewendungen nicht als Liste auswendig zu lernen, sondern in Geschichten und Situationen.", "q_vi": "Wie soll man Redewendungen lernen?", "options": ["in Geschichten und Situationen", "als Liste", "gar nicht"], "answer": 0}
+    ]
+  }
+}

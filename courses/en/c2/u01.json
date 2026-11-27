@@ -1,0 +1,974 @@
+{
+ "id": "en-c2-u01",
+ "course": "en",
+ "level": "C2",
+ "order": 1,
+ "title": "Word formation",
+ "title_vi": "Cấu tạo từ",
+ "can_do_vi": [
+  "Tôi tạo được danh từ, tính từ, động từ, trạng từ từ một từ gốc, như Part 3 đề C2 Proficiency.",
+  "Tôi dùng được các tiền tố mis-, counter-, out-, under-, in-/im-/ir- để đổi nghĩa.",
+  "Tôi nhận ra khi nào tiền tố, hậu tố đổi từ loại hoặc tạo nghĩa phủ định."
+ ],
+ "vocab": [
+  {
+   "id": "en-c2-u01-v01",
+   "lemma": "misconception",
+   "pos": "noun",
+   "article": "a",
+   "plural": "misconceptions",
+   "plural_sound": "z",
+   "meaning_vi": "quan niệm sai",
+   "examples": [
+    {
+     "en": "It is a common misconception that Vietnam is hot all year round.",
+     "vi": "Nhiều người lầm tưởng Việt Nam nóng quanh năm."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌmɪskənˈsɛpʃən/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v02",
+   "lemma": "counterpart",
+   "pos": "noun",
+   "article": "a",
+   "plural": "counterparts",
+   "plural_sound": "s",
+   "meaning_vi": "người/vật tương ứng (bên kia)",
+   "examples": [
+    {
+     "en": "The minister met her Thai counterpart in Hanoi.",
+     "vi": "Bộ trưởng gặp người đồng cấp Thái Lan ở Hà Nội."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈkaʊntɚˌpɑrt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v03",
+   "lemma": "oversight",
+   "pos": "noun",
+   "article": "an",
+   "plural": "oversights",
+   "plural_sound": "s",
+   "meaning_vi": "sơ suất; sự giám sát",
+   "examples": [
+    {
+     "en": "Due to an oversight, your booking was not confirmed.",
+     "vi": "Do sơ suất, đặt chỗ của quý khách chưa được xác nhận."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˈoʊvɚˌsaɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v04",
+   "lemma": "accountability",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "trách nhiệm giải trình",
+   "examples": [
+    {
+     "en": "Travelers expect more accountability from tour operators.",
+     "vi": "Khách du lịch đòi hỏi các công ty lữ hành có trách nhiệm giải trình hơn."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/əˌkaʊntəˈbɪləti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v05",
+   "lemma": "authenticity",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tính chân thực, xác thực",
+   "examples": [
+    {
+     "en": "Visitors value the authenticity of village homestays.",
+     "vi": "Du khách đánh giá cao tính chân thực của homestay ở làng."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ɑθɛnˈtɪsɪti/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v06",
+   "lemma": "resilience",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "khả năng phục hồi, sức bật",
+   "examples": [
+    {
+     "en": "The resilience of the local community impressed everyone.",
+     "vi": "Sức bật của cộng đồng địa phương khiến ai cũng nể."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/rɪˈzɪljəns/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v07",
+   "lemma": "disrepair",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "tình trạng hư hỏng, xuống cấp",
+   "examples": [
+    {
+     "en": "Many old villas have fallen into disrepair.",
+     "vi": "Nhiều biệt thự cũ đã xuống cấp."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌdɪsrɪˈpɛɚ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v08",
+   "lemma": "mismanagement",
+   "pos": "noun",
+   "no_plural": true,
+   "meaning_vi": "sự quản lý kém",
+   "examples": [
+    {
+     "en": "The park closed after years of mismanagement.",
+     "vi": "Công viên đóng cửa sau nhiều năm quản lý kém."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌmɪsˈmænɪdʒmənt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v09",
+   "lemma": "underestimate",
+   "pos": "verb",
+   "s3": "underestimates",
+   "past": "underestimated",
+   "meaning_vi": "đánh giá thấp",
+   "examples": [
+    {
+     "en": "Never underestimate the heat in the Mekong Delta in April.",
+     "vi": "Đừng bao giờ đánh giá thấp cái nóng ở miền Tây vào tháng Tư."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʌndɚˈɛstɪmeɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v10",
+   "lemma": "outweigh",
+   "pos": "verb",
+   "s3": "outweighs",
+   "past": "outweighed",
+   "meaning_vi": "nặng hơn, lớn hơn (về tầm quan trọng)",
+   "examples": [
+    {
+     "en": "The benefits of the new road outweigh the costs.",
+     "vi": "Lợi ích của con đường mới lớn hơn chi phí."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌaʊtˈweɪ/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v11",
+   "lemma": "misinterpret",
+   "pos": "verb",
+   "s3": "misinterprets",
+   "past": "misinterpreted",
+   "meaning_vi": "hiểu sai",
+   "examples": [
+    {
+     "en": "The guest misinterpreted my silence as agreement.",
+     "vi": "Khách hiểu sai sự im lặng của tôi là đồng ý."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌmɪsɪnˈtɝprɪt/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v12",
+   "lemma": "outnumber",
+   "pos": "verb",
+   "s3": "outnumbers",
+   "past": "outnumbered",
+   "meaning_vi": "đông hơn (về số lượng)",
+   "examples": [
+    {
+     "en": "In summer, tourists outnumber residents on the island.",
+     "vi": "Mùa hè, du khách đông hơn cư dân trên đảo."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/aʊtˈnʌmbə(r)/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v13",
+   "lemma": "indispensable",
+   "pos": "adj",
+   "meaning_vi": "không thể thiếu",
+   "examples": [
+    {
+     "en": "A good map is indispensable on this trek.",
+     "vi": "Bản đồ tốt là thứ không thể thiếu trong chuyến đi bộ này."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌɪndɪˈspɛnsəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v14",
+   "lemma": "unprecedented",
+   "pos": "adj",
+   "meaning_vi": "chưa từng có",
+   "examples": [
+    {
+     "en": "The island saw an unprecedented number of visitors last year.",
+     "vi": "Năm ngoái đảo đón lượng khách chưa từng có."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ʌnˈprɛsɪdɛntɪd/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v15",
+   "lemma": "inaccessible",
+   "pos": "adj",
+   "meaning_vi": "không thể tiếp cận",
+   "examples": [
+    {
+     "en": "The cave is inaccessible during the rainy season.",
+     "vi": "Mùa mưa không thể vào hang."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌɪnəkˈsɛsɪbl̩/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "en-c2-u01-v16",
+   "lemma": "irreplaceable",
+   "pos": "adj",
+   "meaning_vi": "không thể thay thế",
+   "examples": [
+    {
+     "en": "These ancient carvings are irreplaceable.",
+     "vi": "Những hình chạm cổ này không thể thay thế."
+    }
+   ],
+   "cognate_group": null,
+   "ipa": {
+    "us": "/ˌɪrəˈpleɪsəbəl/"
+   },
+   "refs": [
+    "en.wiktionary",
+    "CMUdict"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "I can form nouns, adjectives, verbs and adverbs from a root word, as in Part 3 of the C2 Proficiency exam.",
+  "I can use prefixes such as mis-, counter-, out-, under- and in-/im-/ir- to change meaning.",
+  "I can recognize when a prefix or suffix changes the word class or makes a word negative."
+ ],
+ "grammar": {
+  "id": "en-g-word-formation-c2",
+  "title": "Word formation: prefixes and suffixes",
+  "title_vi": "Cấu tạo từ: tiền tố và hậu tố",
+  "explain": [
+   "In Part 3 of the C2 Proficiency Reading and Use of English paper, you change a given word so it fits a gap. Often you need two changes: a prefix and a suffix (rely → unreliable, precede → unprecedented).",
+   "Negative prefixes: un- (unprecedented), in- (inaccessible), im- before p/m/b (impossible, immature), il- before l (illegal), ir- before r (irreplaceable), dis- (disrepair, dishonest).",
+   "Prefixes that add meaning: mis- = wrongly (misinterpret, misconception), over- = too much (overcrowded), under- = too little (underestimate), out- = more than (outnumber, outweigh), counter- = opposite or matching (counterpart, counterproductive).",
+   "Noun suffixes: -ity (authentic → authenticity), -ence/-ance (resilient → resilience), -ment (manage → mismanagement), -ness (aware → awareness), -ion (implicate → implication).",
+   "Adjective suffixes: -able/-ible (dispense → indispensable), -ive (persuade → persuasive), -ous (courage → courageous), -ful/-less. Adverbs usually add -ly (unprecedentedly).",
+   "Check the gap: Is it a noun, verb, adjective or adverb? Singular or plural? Positive or negative? Many errors come from the right root in the wrong form."
+  ],
+  "explain_vi": [
+   "Part 3 đề C2 Proficiency (Reading and Use of English) cho một từ gốc, phải đổi dạng cho vừa chỗ trống. Nhiều khi phải đổi hai lần: thêm tiền tố và hậu tố (rely → unreliable, precede → unprecedented).",
+   "Tiền tố phủ định: un- (unprecedented), in- (inaccessible), im- trước p/m/b (impossible), il- trước l (illegal), ir- trước r (irreplaceable), dis- (disrepair).",
+   "Tiền tố thêm nghĩa: mis- = sai (misinterpret: hiểu sai), over- = quá mức, under- = quá ít (underestimate: đánh giá thấp), out- = hơn (outnumber: đông hơn), counter- = đối lại hoặc tương ứng (counterpart: người tương ứng).",
+   "Hậu tố danh từ: -ity (authenticity), -ence/-ance (resilience), -ment (mismanagement), -ness (awareness), -ion (implication).",
+   "Hậu tố tính từ: -able/-ible (indispensable), -ive (persuasive), -ous (courageous), -ful/-less. Trạng từ thường thêm -ly.",
+   "Xem chỗ trống: cần danh từ, động từ, tính từ hay trạng từ? Số ít hay số nhiều? Nghĩa khẳng định hay phủ định? Nhiều lỗi là đúng gốc từ nhưng sai dạng."
+  ],
+  "table": {
+   "head": [
+    "root",
+    "new word",
+    "change"
+   ],
+   "rows": [
+    [
+     "precede",
+     "unprecedented",
+     "un- + -ed (adjective)"
+    ],
+    [
+     "replace",
+     "irreplaceable",
+     "ir- + -able"
+    ],
+    [
+     "access",
+     "inaccessible",
+     "in- + -ible"
+    ],
+    [
+     "authentic",
+     "authenticity",
+     "-ity (noun)"
+    ],
+    [
+     "interpret",
+     "misinterpret",
+     "mis- (wrongly)"
+    ],
+    [
+     "number",
+     "outnumber",
+     "out- (more than)"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt ghép từ (\"không thể thay thế\", \"đánh giá thấp\") thay vì thêm tiền tố, hậu tố, nên người Việt hay quên đổi từ loại: viết \"the authentic of the village\" thay vì \"authenticity\". Lỗi hay gặp: chọn sai tiền tố phủ định (unaccessible thay vì inaccessible, unreplaceable thay vì irreplaceable), quên số nhiều (many misconception), và nhầm underestimate (đánh giá thấp) với overestimate (đánh giá quá cao).",
+  "correct": [
+   "The cave is inaccessible during the rainy season.",
+   "These carvings are irreplaceable.",
+   "Visitors value the authenticity of the village.",
+   "In summer, tourists outnumber residents."
+  ],
+  "wrong": [
+   {
+    "text": "The cave is unaccessible in winter.",
+    "fix": "The cave is inaccessible in winter.",
+    "why_vi": "Phủ định của accessible là inaccessible."
+   },
+   {
+    "text": "These carvings are unreplaceable.",
+    "fix": "These carvings are irreplaceable.",
+    "why_vi": "Trước r dùng ir-."
+   },
+   {
+    "text": "Visitors value the authentic of the village.",
+    "fix": "Visitors value the authenticity of the village.",
+    "why_vi": "Sau the … of cần danh từ: authenticity."
+   },
+   {
+    "text": "We overestimated the heat and got sunburned.",
+    "fix": "We underestimated the heat and got sunburned.",
+    "why_vi": "Bị cháy nắng vì đánh giá THẤP cái nóng."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Hướng dẫn viên nói về những lầm tưởng của khách",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "text": "One common misconception is that the whole of Vietnam is hot all year. In Sa Pa, winter nights can be close to freezing.",
+    "vi": "Một lầm tưởng phổ biến là cả Việt Nam nóng quanh năm. Ở Sa Pa, đêm mùa đông có thể gần đóng băng."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Really? I definitely underestimated that. I only packed T-shirts.",
+    "vi": "Thật sao? Tôi đúng là đã đánh giá thấp chuyện đó. Tôi chỉ mang áo phông."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Don't worry, the market here sells warm jackets. And another thing: some villages are inaccessible by car, so good shoes are indispensable.",
+    "vi": "Đừng lo, chợ ở đây bán áo ấm. Thêm nữa: một số làng xe hơi không vào được, nên giày tốt là thứ không thể thiếu."
+   },
+   {
+    "speaker": "Guest",
+    "text": "Is it worth walking that far?",
+    "vi": "Đi bộ xa vậy có đáng không?"
+   },
+   {
+    "speaker": "Guide",
+    "text": "Absolutely. The benefits far outweigh the effort. You'll see an authenticity that you simply won't find in the town.",
+    "vi": "Hoàn toàn đáng. Lợi ích lớn hơn nhiều so với công sức. Anh sẽ thấy một vẻ chân thực mà ở thị trấn không có."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "What misconception does the guide mention?",
+    "options": [
+     "that Vietnam is hot all year",
+     "that Sa Pa is expensive",
+     "that the villages are crowded"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What did the guest underestimate?",
+    "options": [
+     "the cold",
+     "the distance",
+     "the price"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Why are good shoes indispensable?",
+    "options": [
+     "Some villages can't be reached by car.",
+     "It rains every day.",
+     "The market is far."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài báo: Bảo tồn biệt thự Pháp ở Đà Lạt",
+  "text": "Saving the villas\nDalat is home to hundreds of villas built in the first half of the twentieth century. Many have fallen into disrepair, the victims of neglect, unclear ownership and, in some cases, outright mismanagement. Developers argue that the economic benefits of replacing them with modern hotels outweigh the loss. Conservationists see it differently: once demolished, these buildings are irreplaceable, and they are a large part of what makes the city attractive to visitors in the first place. Recent projects suggest a middle way. Restored villas now operate as guesthouses and cafés, proving that authenticity and profitability need not be opposites. What is still missing, critics say, is accountability: clear rules on who is responsible when a protected building is allowed to collapse.",
+  "vi": "Cứu những ngôi biệt thự\nĐà Lạt có hàng trăm biệt thự xây trong nửa đầu thế kỷ hai mươi. Nhiều căn đã xuống cấp, nạn nhân của sự bỏ bê, quyền sở hữu không rõ ràng và có khi là quản lý kém. Các nhà đầu tư cho rằng lợi ích kinh tế của việc thay chúng bằng khách sạn hiện đại lớn hơn mất mát. Những người làm bảo tồn nghĩ khác: một khi đã phá, các công trình này không thể thay thế, và chúng là một phần lớn lý do thành phố hấp dẫn du khách. Các dự án gần đây gợi ý một hướng dung hòa: biệt thự được phục hồi giờ làm nhà nghỉ và quán cà phê, chứng minh tính chân thực và lợi nhuận không nhất thiết đối lập. Theo giới phê bình, điều còn thiếu là trách nhiệm giải trình: quy định rõ ai chịu trách nhiệm khi một công trình được bảo vệ bị bỏ mặc cho sụp đổ.",
+  "questions": [
+   {
+    "q_vi": "Why have many villas fallen into disrepair?",
+    "options": [
+     "neglect, unclear ownership and mismanagement",
+     "earthquakes",
+     "too many tourists"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What do conservationists argue?",
+    "options": [
+     "Demolished villas are irreplaceable.",
+     "Modern hotels are more attractive.",
+     "The villas are not important."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "What is still missing, according to critics?",
+    "options": [
+     "accountability",
+     "money",
+     "tourists"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "It is a common misconception that Vietnam is hot all year round.",
+    "vi": "Nhiều người lầm tưởng Việt Nam nóng quanh năm."
+   },
+   {
+    "text": "Never underestimate the heat in April.",
+    "vi": "Đừng bao giờ đánh giá thấp cái nóng tháng Tư."
+   },
+   {
+    "text": "The benefits far outweigh the effort.",
+    "vi": "Lợi ích lớn hơn nhiều so với công sức."
+   },
+   {
+    "text": "These ancient carvings are irreplaceable.",
+    "vi": "Những hình chạm cổ này không thể thay thế."
+   },
+   {
+    "text": "Due to an oversight, your booking was not confirmed.",
+    "vi": "Do sơ suất, đặt chỗ của quý khách chưa được xác nhận."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "The cave is inaccessible in the rainy season.",
+    "vi": "Mùa mưa không vào hang được."
+   },
+   {
+    "answer": "A good map is indispensable.",
+    "vi": "Bản đồ tốt là không thể thiếu."
+   },
+   {
+    "answer": "Tourists outnumber residents in summer.",
+    "vi": "Mùa hè du khách đông hơn cư dân."
+   },
+   {
+    "answer": "Many villas have fallen into disrepair.",
+    "vi": "Nhiều biệt thự đã xuống cấp."
+   },
+   {
+    "answer": "The guest misinterpreted my silence.",
+    "vi": "Khách hiểu sai sự im lặng của tôi."
+   }
+  ],
+  "gap": [
+   {
+    "text": "The cave is ___ during the rainy season. (ACCESS)",
+    "vi": "Mùa mưa không thể vào hang.",
+    "options": [
+     "inaccessible",
+     "unaccessible",
+     "accessible"
+    ],
+    "answer": "inaccessible",
+    "hint_vi": "in- + -ible"
+   },
+   {
+    "text": "The island saw an ___ number of visitors. (PRECEDE)",
+    "vi": "Đảo đón lượng khách chưa từng có.",
+    "options": [
+     "unprecedented",
+     "precedented",
+     "unprecedent"
+    ],
+    "answer": "unprecedented",
+    "hint_vi": "un- + -ed"
+   },
+   {
+    "text": "These temples are ___. (REPLACE)",
+    "vi": "Những ngôi đền này không thể thay thế.",
+    "options": [
+     "irreplaceable",
+     "unreplaceable",
+     "replaceless"
+    ],
+    "answer": "irreplaceable",
+    "hint_vi": "ir- trước r"
+   },
+   {
+    "text": "Visitors value the ___ of the village. (AUTHENTIC)",
+    "vi": "Du khách quý tính chân thực của làng.",
+    "options": [
+     "authenticity",
+     "authentic",
+     "authentically"
+    ],
+    "answer": "authenticity",
+    "hint_vi": "cần danh từ: -ity"
+   },
+   {
+    "text": "We ___ the heat and got sunburned. (ESTIMATE)",
+    "vi": "Chúng tôi đánh giá thấp cái nóng và bị cháy nắng.",
+    "options": [
+     "underestimated",
+     "overestimated",
+     "misestimated"
+    ],
+    "answer": "underestimated",
+    "hint_vi": "đánh giá thấp → under-"
+   },
+   {
+    "text": "The park closed after years of ___. (MANAGE)",
+    "vi": "Công viên đóng cửa sau nhiều năm quản lý kém.",
+    "options": [
+     "mismanagement",
+     "management",
+     "manager"
+    ],
+    "answer": "mismanagement",
+    "hint_vi": "mis- + -ment"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "A good map is indispensable on this trek.",
+    "vi": "Bản đồ tốt là không thể thiếu trong chuyến này."
+   },
+   {
+    "text": "The benefits outweigh the costs.",
+    "vi": "Lợi ích lớn hơn chi phí."
+   },
+   {
+    "text": "These carvings are irreplaceable.",
+    "vi": "Những hình chạm này không thể thay thế."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Luyện Part 3 với bạn cùng lớp",
+   "scene_vi": "Bạn Emma cùng ôn thi C2 Proficiency với mày.",
+   "turns": [
+    {
+     "speaker": "Emma",
+     "text": "Gap one: \"The road is ___ in winter.\" The word is ACCESS.",
+     "vi": "Câu một: \"The road is ___ in winter.\" Từ gốc là ACCESS."
+    },
+    {
+     "choose": [
+      {
+       "text": "It needs a negative adjective, so \"inaccessible\": in- at the front and -ible at the end.",
+       "ok": true,
+       "why_vi": "Xác định từ loại, nghĩa phủ định, đúng tiền tố."
+      },
+      {
+       "text": "\"Unaccessible\", because un- is the normal negative.",
+       "ok": false,
+       "why_vi": "Sai tiền tố: in-accessible."
+      }
+     ]
+    },
+    {
+     "speaker": "Emma",
+     "text": "Nice. Gap two: \"The ___ of the market surprised us.\" AUTHENTIC.",
+     "vi": "Hay. Câu hai: \"The ___ of the market surprised us.\" AUTHENTIC."
+    },
+    {
+     "choose": [
+      {
+       "text": "After \"the\" we need a noun: \"authenticity\".",
+       "ok": true,
+       "why_vi": "Sau the … of cần danh từ."
+      },
+      {
+       "text": "\"Authentically\", because it describes the market.",
+       "ok": false,
+       "why_vi": "Trạng từ không đứng sau the."
+      }
+     ]
+    },
+    {
+     "speaker": "Emma",
+     "text": "Last one: \"Tourists ___ locals three to one.\" NUMBER.",
+     "vi": "Câu cuối: \"Tourists ___ locals three to one.\" NUMBER."
+    },
+    {
+     "choose": [
+      {
+       "text": "\"Outnumber\": out- means \"more than\", and it's a verb here.",
+       "ok": true,
+       "why_vi": "out- = nhiều hơn, cần động từ."
+      },
+      {
+       "text": "\"Numberless\", because there are so many.",
+       "ok": false,
+       "why_vi": "Cần động từ, không phải tính từ."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "The",
+     "cave",
+     "is",
+     "unaccessible",
+     "in",
+     "winter."
+    ],
+    "wrong": 3,
+    "fix": "inaccessible",
+    "why_vi": "in- + accessible."
+   },
+   {
+    "words": [
+     "These",
+     "carvings",
+     "are",
+     "unreplaceable."
+    ],
+    "wrong": 3,
+    "fix": "irreplaceable.",
+    "why_vi": "ir- trước r."
+   },
+   {
+    "words": [
+     "Visitors",
+     "love",
+     "the",
+     "authentic",
+     "of",
+     "the",
+     "market."
+    ],
+    "wrong": 3,
+    "fix": "authenticity",
+    "why_vi": "Cần danh từ."
+   },
+   {
+    "words": [
+     "In",
+     "summer,",
+     "tourists",
+     "outweigh",
+     "residents."
+    ],
+    "wrong": 3,
+    "fix": "outnumber",
+    "why_vi": "Đông hơn về số lượng → outnumber."
+   }
+  ],
+  "aanthe": [
+   {
+    "word": "oversight",
+    "answer": "an",
+    "why_vi": "/oʊ/ là nguyên âm"
+   },
+   {
+    "word": "unprecedented rise",
+    "answer": "an",
+    "why_vi": "/ʌ/ là nguyên âm"
+   },
+   {
+    "word": "misconception",
+    "answer": "a",
+    "why_vi": "/m/ là phụ âm"
+   },
+   {
+    "word": "irreplaceable building",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   },
+   {
+    "word": "useful prefix",
+    "answer": "a",
+    "why_vi": "/j/ (\"yoo\") là phụ âm"
+   },
+   {
+    "word": "indispensable tool",
+    "answer": "an",
+    "why_vi": "/ɪ/ là nguyên âm"
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The opposite of \"legal\" is:",
+    "options": [
+     "illegal",
+     "unlegal",
+     "inlegal"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The museum's collection is ___. (REPLACE)",
+    "options": [
+     "irreplaceable",
+     "unreplaceable",
+     "replaceless"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "There was an ___ demand for tickets. (PRECEDE)",
+    "options": [
+     "unprecedented",
+     "precedented",
+     "unprecedently"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"mis-\" in \"misinterpret\" means:",
+    "options": [
+     "wrongly",
+     "again",
+     "more than"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "The ___ of the villagers impressed us. (RESILIENT)",
+    "options": [
+     "resilience",
+     "resilient",
+     "resiliently"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"outweigh\" nghĩa là gì?",
+    "options": [
+     "lớn hơn (về tầm quan trọng)",
+     "nặng cân hơn người",
+     "đông hơn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"counterpart\" nghĩa là gì?",
+    "options": [
+     "người/vật tương ứng",
+     "đối thủ",
+     "bộ phận"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"quan niệm sai\"",
+    "answer": [
+     "misconception",
+     "a misconception"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Anh: \"đánh giá thấp\" (động từ)",
+    "answer": [
+     "underestimate",
+     "to underestimate"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Some villages are inaccessible by car, so good shoes are indispensable.",
+    "q_vi": "Vì sao cần giày tốt?",
+    "options": [
+     "xe hơi không vào được làng",
+     "trời mưa",
+     "đường trơn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "The benefits far outweigh the effort.",
+    "q_vi": "Người nói nghĩ gì?",
+    "options": [
+     "đáng công sức",
+     "quá mệt",
+     "không đáng"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Once demolished, these buildings are irreplaceable.",
+    "q_vi": "What does \"irreplaceable\" mean here?",
+    "options": [
+     "They cannot be replaced.",
+     "They are cheap to rebuild.",
+     "They are modern."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

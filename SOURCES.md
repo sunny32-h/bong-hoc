@@ -146,3 +146,17 @@ Ghi chú C1: các nghiên cứu, số liệu, khách sạn, công ty và bài b�
 
 Ghi chú: các nguồn đều nói đây là xu hướng, không phải luật tuyệt đối; bài ghi rõ điều này. Câu luyện do app tự viết.
 
+
+## Cấp C2
+
+| Nguồn | Dùng cho |
+|---|---|
+| [Goethe-Institut: Goethe-Zertifikat C2](https://www.goethe.de/ins/de/de/prf/gzc2.cfm) | Thi thử Đức C2: Hören 35′, Lesen 80′, Schreiben 80′ (viết lại một phần Kurzreferat + thư bạn đọc hoặc điểm sách, chọn 1 trong 4 đề), Sprechen 15′ (thuyết trình + giải thích khi được hỏi, rồi tranh luận ủng hộ – phản đối). **Mới có 1 nguồn** (nguồn chính thức; en/de.wikipedia không có trang phù hợp); số từ của bài viết là gợi ý của app |
+| [Cambridge English: C2 Proficiency exam format](https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/exam-format/) · [Wikipedia: C2 Proficiency](https://en.wikipedia.org/wiki/C2_Proficiency) | Thi thử Anh C2: Reading and Use of English 1 giờ 30′ (7 phần), Writing 1 giờ 30′ (Part 1 bài luận 240–280 từ tóm tắt và đánh giá hai đoạn khoảng 100 từ; Part 2 280–320 từ: bài báo, thư, báo cáo, review), Listening khoảng 40′ (4 phần), Speaking 16′ mỗi cặp (3 phần). Hai nguồn khớp; Part 2 "chọn 1 trong 3" (Cambridge) khác "1 trong 4" (Wikipedia, có tính cả đề đọc sách cũ) → app theo Cambridge. Số câu (53 câu Reading, 30 câu Listening) mới có 1 nguồn |
+| DWDS + de.wiktionary; en.wiktionary (theo đúng từ loại) + CMUdict | Từ vựng C2 hai khóa (đối chiếu tự động) |
+| de.wiktionary (nghĩa) + DWDS (mục "Mehrwortausdrücke") | Thành ngữ Đức C2 U4: den Nagel auf den Kopf treffen, etw. auf die lange Bank schieben, um den heißen Brei herumreden, ins Fettnäpfchen treten, Tomaten auf den Augen haben, die Katze im Sack kaufen, nur Bahnhof verstehen, Übung macht den Meister. "Morgenstund hat Gold im Mund": DWDS + Duden |
+| [Duden](https://www.duden.de) + DWDS / de.wiktionary | Nhãn văn phong Đức C2 U5: speisen gehoben (Duden; DWDS "in gehobenem Rahmen"), futtern umgangssprachlich (Duden, de.wiktionary; DWDS ghi salopp), kriegen umgangssprachlich (DWDS, de.wiktionary), ersuchen gehoben (DWDS, de.wiktionary), loslegen umgangssprachlich/salopp (Duden, DWDS), Kohle = Geld salopp (Duden, DWDS). Bỏ "sich begeben" và "abhauen" vì chưa đủ 2 nguồn |
+| en.wiktionary + [Oxford Learner's Dictionaries](https://www.oxfordlearnersdictionaries.com) | Thành ngữ Anh C2 U3: bear the brunt of, the tip of the iceberg, make headway, jump on the bandwagon, a double-edged sword, uncharted waters, in the pipeline |
+| en.wikipedia + vi.wikipedia | Alexandre Yersin khám phá cao nguyên Lang Biang năm 1893, sống phần lớn cuối đời ở Nha Trang, mộ ở Suối Dầu; Tràng An được UNESCO công nhận 2014; Hoàng thành Thăng Long 2010; Nguyễn Tất Thành rời Sài Gòn (Bến Nhà Rồng) ngày 5/6/1911 trên tàu Amiral Latouche-Tréville, đến Marseille 5/7/1911, về nước năm 1941 |
+
+Ghi chú C2: các bài báo, thư bạn đọc, công ty, khách sạn, cuốn sách, cây cầu trên đảo trong bài là ví dụ tự đặt và có ghi rõ. Câu "Government of the people, by the people, for the people" là trích diễn văn Gettysburg (1863, thuộc phạm vi công cộng).

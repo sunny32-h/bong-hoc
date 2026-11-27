@@ -1,0 +1,921 @@
+{
+ "id": "de-c2-u09",
+ "course": "de",
+ "level": "C2",
+ "order": 9,
+ "title": "Leserbrief & Stellungnahme",
+ "title_vi": "Thư bạn đọc & bày tỏ quan điểm",
+ "can_do_vi": [
+  "Tôi viết được một lá thư bạn đọc có bố cục tốt về một chủ đề thời sự.",
+  "Tôi dẫn chiếu chính xác đến các ý kiến (về phần…, xét về…) và đánh giá chúng.",
+  "Tôi phê phán được các bất cập một cách khách quan và đưa ra đề xuất cụ thể."
+ ],
+ "vocab": [
+  {
+   "id": "de-c2-u09-v01",
+   "lemma": "Leserbrief",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Leserbriefe",
+   "meaning_vi": "thư bạn đọc",
+   "examples": [
+    {
+     "de": "Ihr Leserbrief wurde in der Samstagsausgabe abgedruckt.",
+     "vi": "Thư bạn đọc của bà được đăng trên số thứ Bảy."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v02",
+   "lemma": "Anliegen",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Anliegen",
+   "meaning_vi": "mối quan tâm, nguyện vọng",
+   "examples": [
+    {
+     "de": "Mein Anliegen ist es, auf ein Problem aufmerksam zu machen.",
+     "vi": "Mong muốn của tôi là lưu ý mọi người về một vấn đề."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v03",
+   "lemma": "Missstand",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Missstände",
+   "meaning_vi": "tình trạng bất cập",
+   "examples": [
+    {
+     "de": "Der Artikel deckt Missstände in der Branche auf.",
+     "vi": "Bài báo phanh phui những bất cập trong ngành."
+    }
+   ],
+   "forms": [
+    "Missstände"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v04",
+   "lemma": "Redaktion",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Redaktionen",
+   "meaning_vi": "ban biên tập",
+   "examples": [
+    {
+     "de": "Die Redaktion behält sich Kürzungen vor.",
+     "vi": "Ban biên tập giữ quyền cắt bớt."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v05",
+   "lemma": "Denkanstoß",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Denkanstöße",
+   "meaning_vi": "gợi ý để suy ngẫm",
+   "examples": [
+    {
+     "de": "Der Artikel hat mir einen wichtigen Denkanstoß gegeben.",
+     "vi": "Bài báo đã gợi cho tôi một điều quan trọng để suy ngẫm."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v06",
+   "lemma": "Öffentlichkeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "công chúng, dư luận",
+   "examples": [
+    {
+     "de": "Das Thema muss in der Öffentlichkeit diskutiert werden.",
+     "vi": "Chủ đề này cần được bàn luận trước công chúng."
+    }
+   ],
+   "rule": "keit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v07",
+   "lemma": "Zuschrift",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Zuschriften",
+   "meaning_vi": "thư gửi đến (báo, đài)",
+   "examples": [
+    {
+     "de": "Zu diesem Artikel erreichten uns zahlreiche Zuschriften.",
+     "vi": "Về bài báo này chúng tôi nhận được rất nhiều thư."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v08",
+   "lemma": "Meinungsäußerung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Meinungsäußerungen",
+   "meaning_vi": "sự bày tỏ ý kiến",
+   "examples": [
+    {
+     "de": "Leserbriefe sind persönliche Meinungsäußerungen.",
+     "vi": "Thư bạn đọc là ý kiến cá nhân."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v09",
+   "lemma": "anprangern",
+   "pos": "verb",
+   "praesens_3sg": "prangert an",
+   "perfekt": "hat angeprangert",
+   "separable": true,
+   "meaning_vi": "lên án công khai",
+   "examples": [
+    {
+     "de": "Der Autor prangert die Zerstörung der Küste an.",
+     "vi": "Tác giả lên án việc tàn phá bờ biển."
+    }
+   ],
+   "forms": [
+    "prangert"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v10",
+   "lemma": "anregen",
+   "pos": "verb",
+   "praesens_3sg": "regt an",
+   "perfekt": "hat angeregt",
+   "separable": true,
+   "meaning_vi": "đề xuất, gợi ý",
+   "examples": [
+    {
+     "de": "Ich rege an, eine Obergrenze für Besucher einzuführen.",
+     "vi": "Tôi đề xuất đặt giới hạn số khách tham quan."
+    }
+   ],
+   "forms": [
+    "rege"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v11",
+   "lemma": "beanstanden",
+   "pos": "verb",
+   "praesens_3sg": "beanstandet",
+   "perfekt": "hat beanstandet",
+   "meaning_vi": "khiếu nại, chê (chính thức)",
+   "examples": [
+    {
+     "de": "Mehrere Gäste haben die Sauberkeit beanstandet.",
+     "vi": "Nhiều khách đã khiếu nại về vệ sinh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v12",
+   "lemma": "bemängeln",
+   "pos": "verb",
+   "praesens_3sg": "bemängelt",
+   "perfekt": "hat bemängelt",
+   "meaning_vi": "chỉ ra thiếu sót, phàn nàn",
+   "examples": [
+    {
+     "de": "Kritiker bemängeln, dass die Einheimischen kaum profitieren.",
+     "vi": "Giới phê bình phàn nàn rằng người dân địa phương hầu như không được lợi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v13",
+   "lemma": "unhaltbar",
+   "pos": "adj",
+   "meaning_vi": "không thể chấp nhận, không đứng vững",
+   "examples": [
+    {
+     "de": "Die Zustände am Strand sind unhaltbar.",
+     "vi": "Tình trạng ở bãi biển là không thể chấp nhận."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v14",
+   "lemma": "ausgewogen",
+   "pos": "adj",
+   "meaning_vi": "cân bằng, khách quan",
+   "examples": [
+    {
+     "de": "Der Bericht ist sachlich und ausgewogen.",
+     "vi": "Bài phóng sự khách quan và cân bằng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v15",
+   "lemma": "pauschal",
+   "pos": "adj",
+   "meaning_vi": "quơ đũa cả nắm, chung chung",
+   "examples": [
+    {
+     "de": "Man sollte nicht pauschal alle Touristen verurteilen.",
+     "vi": "Không nên quơ đũa cả nắm, lên án mọi du khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u09-v16",
+   "lemma": "nachdrücklich",
+   "pos": "adj",
+   "meaning_vi": "dứt khoát, nhấn mạnh",
+   "examples": [
+    {
+     "de": "Ich fordere die Stadt nachdrücklich auf, zu handeln.",
+     "vi": "Tôi dứt khoát yêu cầu thành phố hành động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann einen gut strukturierten Leserbrief zu einem aktuellen Thema schreiben.",
+  "Ich kann mich präzise auf Aussagen beziehen (was … betrifft, im Hinblick auf) und sie bewerten.",
+  "Ich kann Missstände sachlich kritisieren und konkrete Vorschläge machen."
+ ],
+ "grammar": {
+  "id": "de-g-leserbrief",
+  "title": "Bezug nehmen und bewerten im Leserbrief",
+  "title_vi": "Dẫn chiếu và đánh giá trong thư bạn đọc",
+  "explain": [
+   "Aufbau eines Leserbriefs: Bezug auf den Artikel (Titel, Datum), eigene Position, Begründung mit Beispielen, Auseinandersetzung mit der Gegenposition, Vorschlag oder Forderung, Schluss. Ton: sachlich, aber engagiert.",
+   "Bezug nehmen: Mit großem Interesse habe ich Ihren Artikel „…“ vom 5. Mai gelesen. / In Ihrem Beitrag behaupten Sie, dass …",
+   "Ein Thema eingrenzen: Was die Preise betrifft / angeht / anbelangt, … Danach folgt direkt das Verb: Was die Preise betrifft, so muss man sagen … / Was die Preise betrifft, muss man sagen …",
+   "Begründung verstärken: umso + Komparativ, als … (Das ist umso ärgerlicher, als die Probleme seit Jahren bekannt sind.) / nicht zuletzt (Das liegt nicht zuletzt an der fehlenden Planung.)",
+   "Ursache würdigen oder kritisieren: Es ist + Dativ + zu verdanken, dass … (positiv) / Es ist + Dativ + zuzuschreiben, dass … (oft negativ): Es ist den Bürgern zu verdanken, dass der Park erhalten blieb.",
+   "Fordern und vorschlagen: Ich rege an, … / Ich fordere die Verantwortlichen nachdrücklich auf, … / Es wäre wünschenswert, wenn …"
+  ],
+  "explain_vi": [
+   "Bố cục thư bạn đọc: dẫn bài báo (tên, ngày), quan điểm, lý lẽ có ví dụ, đối thoại với quan điểm ngược lại, đề xuất hoặc yêu cầu, kết. Giọng: khách quan nhưng có nhiệt huyết.",
+   "Dẫn chiếu: Tôi đã đọc với nhiều quan tâm bài viết \"…\" ngày 5/5 của quý báo. / Trong bài, quý báo cho rằng…",
+   "Khoanh vùng chủ đề: Was die Preise betrifft / angeht / anbelangt (về phần giá cả)… Sau đó là động từ: Was die Preise betrifft, muss man sagen… (có thể thêm so).",
+   "Tăng sức nặng lý lẽ: umso + so sánh hơn, als… (Điều đó càng đáng bực hơn vì các vấn đề đã được biết từ nhiều năm.) / nicht zuletzt (không ít phần là do…).",
+   "Ghi nhận hay quy nguyên nhân: Es ist + Dativ + zu verdanken, dass… (nhờ có, tích cực) / zuzuschreiben, dass… (do, thường tiêu cực).",
+   "Yêu cầu, đề xuất: Ich rege an… (tôi đề xuất) / Ich fordere … nachdrücklich auf… (tôi dứt khoát yêu cầu) / Es wäre wünschenswert, wenn… (sẽ thật đáng mong nếu…)."
+  ],
+  "table": {
+   "head": [
+    "Funktion",
+    "Redemittel",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Bezug",
+     "In Ihrem Artikel vom … behaupten Sie, …",
+     "In Ihrem Artikel vom 5. Mai behaupten Sie, …"
+    ],
+    [
+     "Eingrenzen",
+     "Was … betrifft, …",
+     "Was die Preise betrifft, muss man sagen …"
+    ],
+    [
+     "Verstärken",
+     "umso …, als …",
+     "Das ist umso ärgerlicher, als …"
+    ],
+    [
+     "Ursache",
+     "Es ist … zu verdanken, dass …",
+     "Es ist den Bürgern zu verdanken, dass …"
+    ],
+    [
+     "Forderung",
+     "Ich fordere … nachdrücklich auf, …",
+     "Ich fordere die Stadt nachdrücklich auf, zu handeln."
+    ]
+   ]
+  },
+  "compare_vi": "Thư bạn đọc kiểu Đức gần với \"thư bạn đọc\" trên báo Việt, nhưng thường thẳng thắn hơn và luôn dẫn chính xác bài báo. Lỗi hay gặp: không nêu rõ đang phản hồi bài nào, viết quá cảm tính (lên án quơ đũa cả nắm), đặt sai động từ sau Was … betrifft (Was die Preise betrifft, man muss… là sai), và thiếu đề xuất cụ thể ở cuối.",
+  "correct": [
+   "Mit großem Interesse habe ich Ihren Artikel vom 5. Mai gelesen.",
+   "Was die Preise betrifft, muss man sagen, dass sie stark gestiegen sind.",
+   "Das ist umso ärgerlicher, als die Probleme seit Jahren bekannt sind.",
+   "Es ist den Bürgern zu verdanken, dass der Park erhalten blieb."
+  ],
+  "wrong": [
+   {
+    "text": "Was die Preise betrifft, man muss sagen, dass sie gestiegen sind.",
+    "fix": "Was die Preise betrifft, muss man sagen, dass sie gestiegen sind.",
+    "why_vi": "Sau Was … betrifft, động từ đi liền sau (hoặc so + động từ)."
+   },
+   {
+    "text": "Das ist umso ärgerlich, als die Probleme bekannt sind.",
+    "fix": "Das ist umso ärgerlicher, als die Probleme bekannt sind.",
+    "why_vi": "umso + so sánh hơn."
+   },
+   {
+    "text": "Es ist den Bürgern zu verdanken, weil der Park erhalten blieb.",
+    "fix": "Es ist den Bürgern zu verdanken, dass der Park erhalten blieb.",
+    "why_vi": "Cấu trúc cố định: zu verdanken, dass."
+   },
+   {
+    "text": "Alle Touristen sind rücksichtslos.",
+    "fix": "Manche Touristen verhalten sich leider rücksichtslos.",
+    "why_vi": "Tránh quơ đũa cả nắm (pauschal) trong thư bạn đọc."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chương trình phát thanh đọc thư thính giả",
+  "lines": [
+   {
+    "speaker": "Moderatorin",
+    "text": "Zu unserem Beitrag über Overtourism in Hội An haben uns zahlreiche Zuschriften erreicht. Hier eine Auswahl.",
+    "vi": "Về chương trình của chúng tôi về quá tải du lịch ở Hội An, chúng tôi nhận được rất nhiều thư. Đây là một vài lá."
+   },
+   {
+    "speaker": "Moderatorin",
+    "text": "Frau Neumann aus Köln schreibt: Ihr Beitrag war ausgewogen, wenngleich mir die Stimmen der Einheimischen gefehlt haben.",
+    "vi": "Bà Neumann ở Köln viết: Chương trình khách quan, dù tôi thấy thiếu tiếng nói của người dân địa phương."
+   },
+   {
+    "speaker": "Moderatorin",
+    "text": "Herr Yilmaz bemängelt, dass Touristen pauschal als Problem dargestellt würden. Er selbst reise nur in der Nebensaison.",
+    "vi": "Ông Yilmaz phàn nàn rằng du khách bị coi chung là vấn đề. Bản thân ông chỉ đi du lịch mùa thấp điểm."
+   },
+   {
+    "speaker": "Moderatorin",
+    "text": "Und Frau Trần aus Hội An regt an, die Altstadt abends nur noch zu Fuß zugänglich zu machen und die Einnahmen in die Restaurierung zu stecken.",
+    "vi": "Còn chị Trần ở Hội An đề xuất buổi tối chỉ cho đi bộ vào phố cổ và dùng nguồn thu cho việc trùng tu."
+   },
+   {
+    "speaker": "Moderatorin",
+    "text": "Vielen Dank für Ihre Meinungsäußerungen. Die Redaktion behält sich Kürzungen vor.",
+    "vi": "Cảm ơn quý thính giả đã bày tỏ ý kiến. Ban biên tập giữ quyền cắt bớt."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Was hat Frau Neumann im Beitrag gefehlt?",
+    "options": [
+     "die Stimmen der Einheimischen",
+     "Zahlen",
+     "Fotos"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was bemängelt Herr Yilmaz?",
+    "options": [
+     "dass Touristen pauschal als Problem dargestellt werden",
+     "dass Hội An zu teuer ist",
+     "dass der Beitrag zu kurz war"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was regt Frau Trần an?",
+    "options": [
+     "die Altstadt abends nur zu Fuß zugänglich machen",
+     "mehr Hotels bauen",
+     "Touristen verbieten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Thư bạn đọc mẫu: Bãi biển không phải bãi rác",
+  "text": "Leserbrief zu „Paradies in Gefahr“ vom 12. März\nMit großem Interesse habe ich Ihren Artikel über die Strände auf Phú Quốc gelesen. Sie prangern zu Recht an, dass nach jedem Wochenende Berge von Plastikmüll zurückbleiben. Was die Ursachen betrifft, greift Ihre Analyse allerdings zu kurz. Nicht die Touristen allein sind verantwortlich; es fehlen schlicht Mülleimer und eine regelmäßige Abholung. Das ist umso unverständlicher, als die Insel jährlich Millionen an Einnahmen erzielt. Es ist einigen engagierten Schülern zu verdanken, dass zumindest der Hauptstrand sauber bleibt – sie sammeln jeden Sonntag freiwillig Müll. Ich rege daher an, einen Teil der Kurtaxe direkt in die Müllentsorgung zu investieren.",
+  "vi": "Thư bạn đọc về bài \"Thiên đường lâm nguy\" ngày 12/3\nTôi đã đọc với nhiều quan tâm bài viết về các bãi biển ở Phú Quốc. Quý báo lên án đúng khi nói sau mỗi cuối tuần là cả núi rác nhựa. Tuy nhiên, về phần nguyên nhân, phân tích của quý báo còn hời hợt. Không phải chỉ du khách có lỗi; đơn giản là thiếu thùng rác và thiếu việc thu gom thường xuyên. Điều đó càng khó hiểu hơn vì đảo thu về hàng triệu mỗi năm. Nhờ có một số học sinh nhiệt tình mà ít nhất bãi chính còn sạch: các em tự nguyện nhặt rác mỗi Chủ nhật. Vì vậy tôi đề xuất trích một phần phí du lịch để đầu tư trực tiếp cho việc xử lý rác. (Bài báo được nhắc đến là hư cấu, do app viết.)",
+  "questions": [
+   {
+    "q_vi": "Worin stimmt der Leser dem Artikel zu?",
+    "options": [
+     "Nach den Wochenenden bleibt viel Müll zurück.",
+     "Die Touristen sind allein schuld.",
+     "Die Insel ist arm."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was kritisiert der Leser an der Analyse?",
+    "options": [
+     "Sie greift bei den Ursachen zu kurz.",
+     "Sie ist zu lang.",
+     "Sie ist zu positiv."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was regt der Leser an?",
+    "options": [
+     "einen Teil der Kurtaxe in die Müllentsorgung zu investieren",
+     "den Strand zu schließen",
+     "Touristen zu verbieten"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Mit großem Interesse habe ich Ihren Artikel gelesen.",
+    "vi": "Tôi đã đọc bài viết của quý báo với nhiều quan tâm."
+   },
+   {
+    "text": "Was die Preise betrifft, muss man differenzieren.",
+    "vi": "Về phần giá cả, cần phân biệt rõ."
+   },
+   {
+    "text": "Das ist umso ärgerlicher, als die Probleme seit Jahren bekannt sind.",
+    "vi": "Điều đó càng đáng bực vì vấn đề đã được biết từ nhiều năm."
+   },
+   {
+    "text": "Ich rege an, eine Obergrenze für Besucher einzuführen.",
+    "vi": "Tôi đề xuất đặt giới hạn số khách tham quan."
+   },
+   {
+    "text": "Man sollte nicht pauschal alle Touristen verurteilen.",
+    "vi": "Không nên quơ đũa cả nắm, lên án mọi du khách."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Ich habe Ihren Artikel mit Interesse gelesen.",
+    "vi": "Tôi đã đọc bài viết của quý báo với sự quan tâm."
+   },
+   {
+    "answer": "Der Bericht ist sachlich und ausgewogen.",
+    "vi": "Bài phóng sự khách quan và cân bằng."
+   },
+   {
+    "answer": "Die Zustände am Strand sind unhaltbar.",
+    "vi": "Tình trạng ở bãi biển không thể chấp nhận."
+   },
+   {
+    "answer": "Mehrere Gäste haben die Sauberkeit beanstandet.",
+    "vi": "Nhiều khách đã khiếu nại về vệ sinh."
+   },
+   {
+    "answer": "Das Thema gehört in die Öffentlichkeit.",
+    "vi": "Chủ đề này cần được đưa ra công luận."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Was die Preise ___, muss man differenzieren.",
+    "vi": "Về phần giá cả, cần phân biệt rõ.",
+    "options": [
+     "betrifft",
+     "betreffen",
+     "betroffen"
+    ],
+    "answer": "betrifft",
+    "hint_vi": "Was … betrifft (động từ chia theo was)"
+   },
+   {
+    "text": "Das ist umso ___, als es bekannt war.",
+    "vi": "Điều đó càng đáng bực hơn vì đã được biết.",
+    "options": [
+     "ärgerlicher",
+     "ärgerlich",
+     "am ärgerlichsten"
+    ],
+    "answer": "ärgerlicher",
+    "hint_vi": "umso + so sánh hơn"
+   },
+   {
+    "text": "Es ist den Schülern zu ___, dass der Strand sauber ist.",
+    "vi": "Nhờ các em học sinh mà bãi biển sạch.",
+    "options": [
+     "verdanken",
+     "danken",
+     "bedanken"
+    ],
+    "answer": "verdanken",
+    "hint_vi": "Es ist + Dat + zu verdanken, dass"
+   },
+   {
+    "text": "Ich ___ an, eine Obergrenze einzuführen.",
+    "vi": "Tôi đề xuất đặt giới hạn.",
+    "options": [
+     "rege",
+     "prangere",
+     "bemängle"
+    ],
+    "answer": "rege",
+    "hint_vi": "đề xuất → anregen"
+   },
+   {
+    "text": "Man sollte nicht ___ alle Touristen verurteilen.",
+    "vi": "Không nên quơ đũa cả nắm.",
+    "options": [
+     "pauschal",
+     "ausgewogen",
+     "nachdrücklich"
+    ],
+    "answer": "pauschal",
+    "hint_vi": "quơ đũa cả nắm → pauschal"
+   },
+   {
+    "text": "Der Autor ___ die Zerstörung der Küste an.",
+    "vi": "Tác giả lên án việc tàn phá bờ biển.",
+    "options": [
+     "prangert",
+     "regt",
+     "beanstandet"
+    ],
+    "answer": "prangert",
+    "hint_vi": "lên án công khai → anprangern"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Mit großem Interesse habe ich Ihren Artikel gelesen.",
+    "vi": "Tôi đã đọc bài viết của quý báo với nhiều quan tâm."
+   },
+   {
+    "text": "Die Redaktion behält sich Kürzungen vor.",
+    "vi": "Ban biên tập giữ quyền cắt bớt."
+   },
+   {
+    "text": "Der Bericht ist sachlich und ausgewogen.",
+    "vi": "Bài phóng sự khách quan và cân bằng."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Góp ý bản nháp thư bạn đọc",
+   "scene_vi": "Thầy Roth (giảng viên tiếng Đức) góp ý thư bạn đọc mày viết để luyện thi C2.",
+   "turns": [
+    {
+     "speaker": "Herr Roth",
+     "text": "Ihr Brief beginnt mit „Touristen sind eine Katastrophe für Hội An.“ Was halten Sie selbst davon?",
+     "vi": "Thư của em mở đầu bằng \"Du khách là thảm họa cho Hội An.\" Em tự thấy thế nào?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Das ist zu pauschal. Besser wäre: „Mit großem Interesse habe ich Ihren Artikel vom 3. April gelesen.“ Dann folgt meine Position.",
+       "ok": true,
+       "why_vi": "Nhận ra lỗi quơ đũa cả nắm, mở thư đúng chuẩn bằng dẫn chiếu."
+      },
+      {
+       "text": "Das ist gut so, je stärker, desto besser.",
+       "ok": false,
+       "why_vi": "Thư bạn đọc cần khách quan, không cảm tính."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Roth",
+     "text": "Gut. Im Hauptteil schreiben Sie: „Was die Altstadt betrifft, sie ist zu voll.“",
+     "vi": "Tốt. Ở thân bài em viết: \"Was die Altstadt betrifft, sie ist zu voll.\""
+    },
+    {
+     "choose": [
+      {
+       "text": "Da ist ein Fehler: „Was die Altstadt betrifft, so ist sie abends überfüllt.“",
+       "ok": true,
+       "why_vi": "Sau Was … betrifft: (so) + động từ liền sau."
+      },
+      {
+       "text": "Das ist richtig, nach dem Komma kommt immer das Subjekt.",
+       "ok": false,
+       "why_vi": "Sai: động từ phải đi liền sau."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Roth",
+     "text": "Sehr gut. Und der Schluss?",
+     "vi": "Rất tốt. Còn phần kết?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich rege an, die Altstadt abends nur für Fußgänger zu öffnen, und fordere die Stadt nachdrücklich auf, die Einheimischen einzubeziehen.",
+       "ok": true,
+       "why_vi": "Kết bằng đề xuất và yêu cầu cụ thể."
+      },
+      {
+       "text": "Das war's, tschüss!",
+       "ok": false,
+       "why_vi": "Quá suồng sã, thiếu đề xuất."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Was",
+     "die",
+     "Preise",
+     "betreffen,",
+     "muss",
+     "man",
+     "differenzieren."
+    ],
+    "wrong": 3,
+    "fix": "betrifft,",
+    "why_vi": "Was … betrifft: động từ chia theo was (số ít)."
+   },
+   {
+    "words": [
+     "Das",
+     "ist",
+     "umso",
+     "ärgerlich,",
+     "als",
+     "es",
+     "bekannt",
+     "war."
+    ],
+    "wrong": 3,
+    "fix": "ärgerlicher,",
+    "why_vi": "umso + so sánh hơn."
+   },
+   {
+    "words": [
+     "Es",
+     "ist",
+     "den",
+     "Bürgern",
+     "zu",
+     "verdanken,",
+     "weil",
+     "der",
+     "Park",
+     "blieb."
+    ],
+    "wrong": 6,
+    "fix": "dass",
+    "why_vi": "zu verdanken, dass."
+   },
+   {
+    "words": [
+     "Der",
+     "Bericht",
+     "ist",
+     "sachlich",
+     "und",
+     "pauschal."
+    ],
+    "wrong": 5,
+    "fix": "ausgewogen.",
+    "why_vi": "Ý khen → ausgewogen; pauschal là chê."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Was die Preise betrifft, ___",
+    "options": [
+     "muss man differenzieren.",
+     "man muss differenzieren.",
+     "differenzieren man muss."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das ist umso ___, als niemand reagiert hat.",
+    "options": [
+     "bedauerlicher",
+     "bedauerlich",
+     "bedauerlichsten"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Es ist den Helfern zu verdanken, ___ alle gerettet wurden.",
+    "options": [
+     "dass",
+     "weil",
+     "ob"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Câu mở đầu nào hợp nhất cho thư bạn đọc?",
+    "options": [
+     "Mit großem Interesse habe ich Ihren Artikel vom 5. Mai gelesen.",
+     "Hey Leute, euer Artikel war Mist.",
+     "Alle Journalisten lügen."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Cách nào để đề xuất trong thư bạn đọc?",
+    "options": [
+     "Ich rege an, …",
+     "Ich prangere an, …",
+     "Ich beanstande, …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"der Missstand\" nghĩa là gì?",
+    "options": [
+     "tình trạng bất cập",
+     "ban biên tập",
+     "thư gửi đến"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"ausgewogen\" nghĩa là gì?",
+    "options": [
+     "cân bằng, khách quan",
+     "quơ đũa cả nắm",
+     "không chấp nhận được"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"thư bạn đọc\" (có mạo từ)",
+    "answer": [
+     "der Leserbrief"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"ban biên tập\" (có mạo từ)",
+    "answer": [
+     "die Redaktion"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Ihr Beitrag war ausgewogen, wenngleich mir die Stimmen der Einheimischen gefehlt haben.",
+    "q_vi": "Người viết thư thấy thiếu gì?",
+    "options": [
+     "tiếng nói người dân địa phương",
+     "số liệu",
+     "hình ảnh"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Die Redaktion behält sich Kürzungen vor.",
+    "q_vi": "Ban biên tập giữ quyền gì?",
+    "options": [
+     "cắt bớt thư",
+     "từ chối mọi thư",
+     "trả lời từng thư"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Was die Ursachen betrifft, greift Ihre Analyse allerdings zu kurz. Nicht die Touristen allein sind verantwortlich; es fehlen schlicht Mülleimer.",
+    "q_vi": "Was fehlt laut Leser?",
+    "options": [
+     "Mülleimer",
+     "Touristen",
+     "Strände"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

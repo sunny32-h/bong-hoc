@@ -1,0 +1,748 @@
+{
+  "id": "en-c2-u06",
+  "level": "C2",
+  "order": 6,
+  "title": "Persuasion",
+  "title_vi": "Nghệ thuật thuyết phục",
+  "can_do": [
+    "I can use rhetorical devices such as emphatic do, rhetorical questions and groups of three.",
+    "I can structure a short persuasive speech for a meeting or presentation.",
+    "I can recognize persuasive techniques in advertising and political speeches."
+  ],
+  "can_do_vi": [
+    "Tôi dùng được các thủ pháp tu từ như do nhấn mạnh, câu hỏi tu từ, bộ ba.",
+    "Tôi xây dựng được bài nói ngắn có sức thuyết phục cho cuộc họp hay thuyết trình.",
+    "Tôi nhận ra kỹ thuật thuyết phục trong quảng cáo và diễn văn."
+  ],
+  "vocab": [
+    {
+      "noun": "rhetoric",
+      "nopl": true,
+      "vi": "thuật hùng biện; lời lẽ (đôi khi sáo rỗng)",
+      "ex": "Behind the rhetoric, there was very little real action.",
+      "exvi": "Đằng sau lời lẽ hoa mỹ là rất ít hành động thực."
+    },
+    {
+      "noun": "anecdote",
+      "art": "an",
+      "pl": "anecdotes",
+      "ps": "s",
+      "vi": "giai thoại, câu chuyện ngắn",
+      "ex": "She opened her speech with a funny anecdote.",
+      "exvi": "Cô ấy mở đầu bài phát biểu bằng một câu chuyện vui."
+    },
+    {
+      "noun": "slogan",
+      "art": "a",
+      "pl": "slogans",
+      "ps": "z",
+      "vi": "khẩu hiệu",
+      "ex": "The campaign needs a short, memorable slogan.",
+      "exvi": "Chiến dịch cần một khẩu hiệu ngắn, dễ nhớ."
+    },
+    {
+      "noun": "appeal",
+      "art": "an",
+      "pl": "appeals",
+      "ps": "z",
+      "vi": "lời kêu gọi; sức hấp dẫn",
+      "ex": "The mayor made an appeal for calm.",
+      "exvi": "Thị trưởng kêu gọi bình tĩnh."
+    },
+    {
+      "noun": "credibility",
+      "nopl": true,
+      "vi": "sự đáng tin",
+      "ex": "Exaggerated claims damage your credibility.",
+      "exvi": "Tuyên bố phóng đại làm mất uy tín của bạn."
+    },
+    {
+      "noun": "manifesto",
+      "art": "a",
+      "pl": "manifestos",
+      "ps": "z",
+      "vi": "tuyên ngôn",
+      "ex": "The group published a manifesto for sustainable travel.",
+      "exvi": "Nhóm công bố bản tuyên ngôn về du lịch bền vững."
+    },
+    {
+      "noun": "plea",
+      "art": "a",
+      "pl": "pleas",
+      "ps": "z",
+      "vi": "lời khẩn cầu",
+      "ex": "Residents made a plea to protect the old market.",
+      "exvi": "Người dân khẩn cầu bảo vệ khu chợ cũ."
+    },
+    {
+      "noun": "audience",
+      "art": "an",
+      "pl": "audiences",
+      "ps": "iz",
+      "vi": "khán giả, người nghe",
+      "ex": "Know your audience before you start writing.",
+      "exvi": "Hãy hiểu người nghe trước khi bắt đầu viết."
+    },
+    {
+      "verb": "rally",
+      "s3": "rallies",
+      "past": "rallied",
+      "vi": "tập hợp, kêu gọi ủng hộ",
+      "ex": "She rallied the staff behind the new plan.",
+      "exvi": "Cô ấy tập hợp nhân viên ủng hộ kế hoạch mới."
+    },
+    {
+      "verb": "sway",
+      "s3": "sways",
+      "past": "swayed",
+      "vi": "lay chuyển (ý kiến)",
+      "ex": "His speech swayed many undecided voters.",
+      "exvi": "Bài phát biểu của ông lay chuyển nhiều cử tri còn phân vân."
+    },
+    {
+      "verb": "galvanize",
+      "s3": "galvanizes",
+      "past": "galvanized",
+      "vi": "thôi thúc hành động",
+      "ex": "The photos galvanized volunteers to clean the beach.",
+      "exvi": "Những bức ảnh thôi thúc tình nguyện viên đi dọn bãi biển."
+    },
+    {
+      "verb": "captivate",
+      "s3": "captivates",
+      "past": "captivated",
+      "vi": "thu hút, làm say mê",
+      "ex": "The storyteller captivated the children.",
+      "exvi": "Người kể chuyện làm lũ trẻ say mê."
+    },
+    {
+      "word": "compelling",
+      "pos": "adj",
+      "vi": "thuyết phục mạnh, cuốn hút",
+      "ex": "She made a compelling case for reducing plastic.",
+      "exvi": "Cô ấy đưa ra lập luận rất thuyết phục về việc giảm nhựa."
+    },
+    {
+      "word": "rousing",
+      "pos": "adj",
+      "vi": "sôi nổi, khích lệ",
+      "ex": "The manager gave a rousing speech before the busy season.",
+      "exvi": "Quản lý có bài nói đầy khích lệ trước mùa cao điểm."
+    },
+    {
+      "word": "persuasive",
+      "pos": "adj",
+      "vi": "có sức thuyết phục",
+      "ex": "Facts are more persuasive than adjectives.",
+      "exvi": "Sự thật có sức thuyết phục hơn tính từ."
+    },
+    {
+      "word": "eloquent",
+      "pos": "adj",
+      "vi": "hùng hồn, lưu loát",
+      "ex": "She gave an eloquent defense of the project.",
+      "exvi": "Cô ấy bảo vệ dự án một cách hùng hồn."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-rhetoric",
+    "title": "Emphasis and rhetorical devices",
+    "title_vi": "Nhấn mạnh và thủ pháp tu từ",
+    "explain": [
+      "Emphatic do: add do/does/did before the main verb (stressed) to emphasize or contrast: We do understand your concerns. The plan did work in other cities.",
+      "Rhetorical questions: questions that expect no answer but guide the listener: Do we really want our beaches covered in plastic? Who would choose a noisy hotel over a quiet one?",
+      "Groups of three (tricolon): lists of three sound complete and memorable: cleaner, quieter and safer; for our guests, for our staff and for our community.",
+      "The more …, the more … / the + comparative: The more we invest in training, the better our service becomes.",
+      "Not only … but (also) with inversion when not only comes first: Not only does the plan save money, but it also protects the environment.",
+      "Direct appeal and inclusive language: we, us, let's; imperatives: Imagine a city where … Let's make this the year we …"
+    ],
+    "explain_vi": [
+      "do nhấn mạnh: thêm do/does/did (nhấn giọng) trước động từ chính để nhấn mạnh hoặc đối lập: We do understand your concerns (chúng tôi thật sự hiểu nỗi lo của quý vị).",
+      "Câu hỏi tu từ: hỏi không cần trả lời mà dẫn dắt người nghe: Do we really want our beaches covered in plastic? (Chúng ta có thật sự muốn bãi biển ngập rác nhựa?).",
+      "Bộ ba: liệt kê ba ý nghe trọn vẹn, dễ nhớ: cleaner, quieter and safer (sạch hơn, yên tĩnh hơn, an toàn hơn).",
+      "The more …, the more … (càng… càng…): The more we invest in training, the better our service becomes.",
+      "Not only … but also, đảo ngữ khi Not only đứng đầu: Not only does the plan save money, but it also protects the environment.",
+      "Kêu gọi trực tiếp, ngôn ngữ \"chúng ta\": we, us, let's; câu mệnh lệnh: Imagine a city where… (Hãy hình dung một thành phố nơi…)."
+    ],
+    "table": {
+      "head": [
+        "device",
+        "example",
+        "effect"
+      ],
+      "rows": [
+        [
+          "emphatic do",
+          "We do care about your safety.",
+          "emphasis, reassurance"
+        ],
+        [
+          "rhetorical question",
+          "Who wants a dirty beach?",
+          "guides the listener"
+        ],
+        [
+          "tricolon",
+          "cleaner, quieter and safer",
+          "memorable rhythm"
+        ],
+        [
+          "the more … the more",
+          "The more we listen, the more we learn.",
+          "cause and effect"
+        ],
+        [
+          "not only … but also",
+          "Not only is it cheaper, but it's also faster.",
+          "adds weight"
+        ],
+        [
+          "direct appeal",
+          "Imagine a city where …",
+          "involves the audience"
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt cũng có \"thật sự\", \"quả thật\" để nhấn mạnh, câu hỏi tu từ (\"Ai mà muốn…?\"), \"càng… càng…\" và lối liệt kê ba. Tiếng Anh khác ở chỗ nhấn mạnh bằng trợ động từ do và bằng đảo ngữ. Lỗi hay gặp: viết We do understood (sau do dùng nguyên mẫu), quên đảo ngữ sau Not only ở đầu câu, viết The more we invest, more better (đúng: the better), và lạm dụng câu hỏi tu từ trong văn bản trang trọng.",
+    "correct": [
+      "We do understand your concerns.",
+      "Do we really want our beaches covered in plastic?",
+      "The more we invest in training, the better our service becomes.",
+      "Not only does the plan save money, but it also protects the environment."
+    ],
+    "wrong": [
+      {
+        "text": "We did understood your concerns.",
+        "fix": "We did understand your concerns.",
+        "why_vi": "Sau do/does/did dùng nguyên mẫu."
+      },
+      {
+        "text": "Not only the plan saves money, but it also helps the town.",
+        "fix": "Not only does the plan save money, but it also helps the town.",
+        "why_vi": "Not only đầu câu → đảo ngữ."
+      },
+      {
+        "text": "The more we train, more better the service.",
+        "fix": "The more we train, the better the service.",
+        "why_vi": "the + so sánh hơn ở cả hai vế; không dùng more better."
+      },
+      {
+        "text": "Our hotel is cleaner, quieter.",
+        "fix": "Our hotel is cleaner, quieter and safer.",
+        "why_vi": "Bộ ba trọn vẹn nghe thuyết phục hơn; có and trước ý cuối."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Bài nói kêu gọi bỏ đồ nhựa dùng một lần ở resort",
+    "lines": [
+      {
+        "speaker": "Manager",
+        "text": "Good morning, everyone. Let me start with a question: do we really want our guests to find plastic on our beach?",
+        "vi": "Chào mọi người. Tôi xin bắt đầu bằng một câu hỏi: chúng ta có thật sự muốn khách thấy rác nhựa trên bãi biển của mình không?"
+      },
+      {
+        "speaker": "Manager",
+        "text": "Last month, a guest told me she had collected a whole bag of bottles during a morning walk. That anecdote has stayed with me.",
+        "vi": "Tháng trước, một vị khách kể với tôi cô ấy nhặt cả một túi chai trong lúc đi dạo buổi sáng. Câu chuyện ấy cứ ở mãi trong đầu tôi."
+      },
+      {
+        "speaker": "Manager",
+        "text": "I do understand that change is hard. But not only will this plan reduce waste, it will also save us money on supplies.",
+        "vi": "Tôi thật sự hiểu rằng thay đổi là khó. Nhưng kế hoạch này không chỉ giảm rác mà còn tiết kiệm chi phí vật tư."
+      },
+      {
+        "speaker": "Manager",
+        "text": "From next month, no plastic straws, no plastic bottles, no plastic bags. Glass bottles, bamboo straws, cloth bags.",
+        "vi": "Từ tháng sau, không ống hút nhựa, không chai nhựa, không túi nhựa. Chai thủy tinh, ống hút tre, túi vải."
+      },
+      {
+        "speaker": "Manager",
+        "text": "The more we lead by example, the more our guests will follow. Let's make this resort cleaner, greener and prouder.",
+        "vi": "Chúng ta càng làm gương, khách càng làm theo. Hãy cùng làm resort sạch hơn, xanh hơn và đáng tự hào hơn."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "How does the manager begin the speech?",
+        "options": [
+          "with a rhetorical question",
+          "with statistics",
+          "with a joke"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What did a guest do during a morning walk?",
+        "options": [
+          "She collected a bag of bottles.",
+          "She complained to reception.",
+          "She went swimming."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What two benefits does the plan have?",
+        "options": [
+          "less waste and lower costs",
+          "more guests and higher prices",
+          "more staff and longer hours"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài báo: Ba chữ \"bộ ba\" trong diễn văn",
+    "text": "Why three is the magic number\nListen carefully to almost any famous speech and you will hear lists of three. \"Government of the people, by the people, for the people\" is perhaps the best-known example in English. Speechwriters use this pattern, called a tricolon, because it creates rhythm and a sense of completeness: two items feel unfinished, while four begin to feel like a shopping list. Rhetorical questions work in a similar way. They do not ask for information; they invite the audience to agree. Yet these techniques are not magic. A speaker who relies on rhetoric without evidence soon loses credibility. The most persuasive speeches combine a memorable form with a compelling argument, and, crucially, with a speaker the audience trusts.",
+    "vi": "Vì sao số ba là con số kỳ diệu\nNghe kỹ gần như bất kỳ bài diễn văn nổi tiếng nào, bạn sẽ thấy những chuỗi liệt kê ba. \"Chính quyền của dân, do dân, vì dân\" có lẽ là ví dụ nổi tiếng nhất trong tiếng Anh. Người viết diễn văn dùng mẫu này, gọi là tricolon, vì nó tạo nhịp điệu và cảm giác trọn vẹn: hai ý nghe dở dang, còn bốn ý bắt đầu giống danh sách đi chợ. Câu hỏi tu từ cũng hoạt động tương tự. Chúng không hỏi thông tin mà mời người nghe đồng tình. Nhưng các kỹ thuật này không phải phép màu. Người nói chỉ dựa vào lời lẽ mà không có bằng chứng sẽ sớm mất uy tín. Những bài nói thuyết phục nhất kết hợp hình thức dễ nhớ với lập luận vững chắc và, quan trọng nhất, với một người nói mà khán giả tin tưởng.",
+    "questions": [
+      {
+        "q_vi": "Why do speechwriters use groups of three?",
+        "options": [
+          "They create rhythm and a sense of completeness.",
+          "They are shorter.",
+          "They are easier to translate."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What do rhetorical questions do, according to the text?",
+        "options": [
+          "invite the audience to agree",
+          "ask for information",
+          "test the audience"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What happens to a speaker who uses rhetoric without evidence?",
+        "options": [
+          "They lose credibility.",
+          "They become more popular.",
+          "They speak faster."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "We do understand your concerns.",
+        "vi": "Chúng tôi thật sự hiểu nỗi lo của quý vị."
+      },
+      {
+        "text": "Do we really want our beaches covered in plastic?",
+        "vi": "Chúng ta có thật sự muốn bãi biển ngập rác nhựa?"
+      },
+      {
+        "text": "The more we listen, the more we learn.",
+        "vi": "Càng lắng nghe, ta càng học được nhiều."
+      },
+      {
+        "text": "Let's make this resort cleaner, greener and prouder.",
+        "vi": "Hãy làm resort sạch hơn, xanh hơn và đáng tự hào hơn."
+      },
+      {
+        "text": "She made a compelling case for reducing plastic.",
+        "vi": "Cô ấy đưa ra lập luận rất thuyết phục về việc giảm nhựa."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "We do care about your safety.",
+        "vi": "Chúng tôi thật sự quan tâm đến an toàn của quý vị."
+      },
+      {
+        "answer": "The more we invest, the better we become.",
+        "vi": "Càng đầu tư, chúng ta càng tốt hơn."
+      },
+      {
+        "answer": "Facts are more persuasive than adjectives.",
+        "vi": "Sự thật thuyết phục hơn tính từ."
+      },
+      {
+        "answer": "She opened with a funny anecdote.",
+        "vi": "Cô ấy mở đầu bằng một câu chuyện vui."
+      },
+      {
+        "answer": "His speech swayed many voters.",
+        "vi": "Bài phát biểu của ông lay chuyển nhiều cử tri."
+      }
+    ],
+    "gap": [
+      {
+        "text": "We ___ understand your concerns. (emphasis)",
+        "vi": "Chúng tôi thật sự hiểu nỗi lo của quý vị.",
+        "options": [
+          "do",
+          "are",
+          "have"
+        ],
+        "answer": "do",
+        "hint_vi": "do nhấn mạnh"
+      },
+      {
+        "text": "Not only ___ the plan save money, but it also helps the town.",
+        "vi": "Kế hoạch không chỉ tiết kiệm mà còn giúp thị trấn.",
+        "options": [
+          "does",
+          "is",
+          "it"
+        ],
+        "answer": "does",
+        "hint_vi": "Not only đầu câu → đảo ngữ với does"
+      },
+      {
+        "text": "The more we train, the ___ our service becomes.",
+        "vi": "Càng đào tạo, dịch vụ càng tốt.",
+        "options": [
+          "better",
+          "more better",
+          "best"
+        ],
+        "answer": "better",
+        "hint_vi": "the + so sánh hơn"
+      },
+      {
+        "text": "Behind the ___, there was little real action.",
+        "vi": "Đằng sau lời lẽ hoa mỹ là rất ít hành động.",
+        "options": [
+          "rhetoric",
+          "anecdote",
+          "audience"
+        ],
+        "answer": "rhetoric",
+        "hint_vi": "lời lẽ → rhetoric"
+      },
+      {
+        "text": "Exaggerated claims damage your ___.",
+        "vi": "Tuyên bố phóng đại làm mất uy tín.",
+        "options": [
+          "credibility",
+          "slogan",
+          "manifesto"
+        ],
+        "answer": "credibility",
+        "hint_vi": "sự đáng tin → credibility"
+      },
+      {
+        "text": "The photos ___ volunteers to clean the beach.",
+        "vi": "Những bức ảnh thôi thúc tình nguyện viên dọn bãi biển.",
+        "options": [
+          "galvanized",
+          "captivated",
+          "swayed"
+        ],
+        "answer": "galvanized",
+        "hint_vi": "thôi thúc hành động → galvanize"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "We do understand your concerns.",
+        "vi": "Chúng tôi thật sự hiểu nỗi lo của quý vị."
+      },
+      {
+        "text": "Know your audience before you start.",
+        "vi": "Hãy hiểu người nghe trước khi bắt đầu."
+      },
+      {
+        "text": "Facts are more persuasive than adjectives.",
+        "vi": "Sự thật thuyết phục hơn tính từ."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Thuyết phục khách chọn tour đi bộ thay vì xe điện",
+      "scene_vi": "Ông bà Patel phân vân giữa tour xe điện và tour đi bộ trong phố cổ Hà Nội.",
+      "turns": [
+        {
+          "speaker": "Mr. Patel",
+          "text": "The electric cart tour sounds easier. Why should we walk?",
+          "vi": "Tour xe điện nghe nhẹ nhàng hơn. Sao chúng tôi phải đi bộ?"
+        },
+        {
+          "choose": [
+            {
+              "text": "The cart is comfortable, I do agree. But on foot you can taste the street food, chat with the vendors and discover the tiny alleys.",
+              "ok": true,
+              "why_vi": "do nhấn mạnh để thừa nhận, rồi bộ ba lợi ích."
+            },
+            {
+              "text": "The cart is comfortable, I do agreed.",
+              "ok": false,
+              "why_vi": "Sau do dùng nguyên mẫu: agree."
+            }
+          ]
+        },
+        {
+          "speaker": "Mrs. Patel",
+          "text": "But isn't it tiring in the heat?",
+          "vi": "Nhưng trời nóng thế đi có mệt không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "We start at seven, before it gets hot. And not only is the tour shorter than you think, but we also stop for iced coffee halfway.",
+              "ok": true,
+              "why_vi": "Đảo ngữ đúng sau Not only."
+            },
+            {
+              "text": "Not only the tour is short, but we also stop for coffee.",
+              "ok": false,
+              "why_vi": "Thiếu đảo ngữ: Not only is the tour short."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr. Patel",
+          "text": "Hmm. You're quite persuasive.",
+          "vi": "Hừm. Cô khá thuyết phục đấy."
+        },
+        {
+          "choose": [
+            {
+              "text": "Thank you! Honestly, the more you walk, the more you'll fall in love with the Old Quarter.",
+              "ok": true,
+              "why_vi": "the more … the more đúng."
+            },
+            {
+              "text": "Thank you! The more you walk, more you love it.",
+              "ok": false,
+              "why_vi": "Thiếu the ở vế sau."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "We",
+          "did",
+          "understood",
+          "your",
+          "concerns."
+        ],
+        "wrong": 2,
+        "fix": "understand",
+        "why_vi": "Sau did dùng nguyên mẫu."
+      },
+      {
+        "words": [
+          "The",
+          "more",
+          "we",
+          "train,",
+          "the",
+          "more",
+          "better",
+          "we",
+          "get."
+        ],
+        "wrong": 5,
+        "fix": "–",
+        "why_vi": "the better, không có more (gõ – để bỏ)."
+      },
+      {
+        "words": [
+          "Not",
+          "only",
+          "does",
+          "it",
+          "saves",
+          "money,",
+          "but",
+          "it",
+          "also",
+          "helps."
+        ],
+        "wrong": 4,
+        "fix": "save",
+        "why_vi": "Sau does dùng nguyên mẫu: save."
+      },
+      {
+        "words": [
+          "Exaggerated",
+          "claims",
+          "damage",
+          "your",
+          "rhetoric."
+        ],
+        "wrong": 4,
+        "fix": "credibility.",
+        "why_vi": "uy tín → credibility."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "anecdote",
+        "answer": "an",
+        "why_vi": "/æ/ là nguyên âm"
+      },
+      {
+        "word": "eloquent speaker",
+        "answer": "an",
+        "why_vi": "/ɛ/ là nguyên âm"
+      },
+      {
+        "word": "rousing speech",
+        "answer": "a",
+        "why_vi": "/r/ là phụ âm"
+      },
+      {
+        "word": "audience",
+        "answer": "an",
+        "why_vi": "/ɔ/ là nguyên âm"
+      },
+      {
+        "word": "united team",
+        "answer": "a",
+        "why_vi": "/j/ (\"yoo\") là phụ âm"
+      },
+      {
+        "word": "appeal for calm",
+        "answer": "an",
+        "why_vi": "/ə/ là nguyên âm"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "We ___ apologize for the delay.",
+        "options": [
+          "do",
+          "are",
+          "did to"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Not only ___ cheaper, but it's also faster.",
+        "options": [
+          "is it",
+          "it is",
+          "it"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "The earlier you book, the ___ the price.",
+        "options": [
+          "lower",
+          "more low",
+          "lowest"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Which is a rhetorical question?",
+        "options": [
+          "Who wants a dirty beach?",
+          "What time is it?",
+          "Where is the bus stop?"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Which is a tricolon?",
+        "options": [
+          "faster, cheaper and greener",
+          "fast and cheap",
+          "very, very fast"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"sway\" (opinions) nghĩa là gì?",
+        "options": [
+          "lay chuyển",
+          "tập hợp",
+          "làm say mê"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"eloquent\" nghĩa là gì?",
+        "options": [
+          "hùng hồn, lưu loát",
+          "khích lệ",
+          "đáng tin"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"khẩu hiệu\"",
+        "answer": [
+          "slogan",
+          "a slogan"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"có sức thuyết phục\" (tính từ, bắt đầu bằng p)",
+        "answer": [
+          "persuasive"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Not only will this plan reduce waste, it will also save us money on supplies.",
+        "q_vi": "Kế hoạch có hai lợi ích gì?",
+        "options": [
+          "giảm rác và tiết kiệm chi phí",
+          "thêm khách và tăng giá",
+          "thêm nhân viên"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "The more we lead by example, the more our guests will follow.",
+        "q_vi": "Ý chính là gì?",
+        "options": [
+          "làm gương thì khách làm theo",
+          "khách luôn đúng",
+          "nhân viên nên nghỉ"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Two items feel unfinished, while four begin to feel like a shopping list.",
+        "q_vi": "Why are lists of three preferred?",
+        "options": [
+          "Two feel unfinished and four feel too long.",
+          "Three is a lucky number.",
+          "They are easier to write."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

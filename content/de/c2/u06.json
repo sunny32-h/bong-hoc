@@ -1,0 +1,724 @@
+{
+  "id": "de-c2-u06",
+  "level": "C2",
+  "order": 6,
+  "title": "Pro und Kontra",
+  "title_vi": "Ủng hộ và phản đối",
+  "can_do": [
+    "Ich kann in einer Diskussion Gegenargumente anerkennen und trotzdem meine Position vertreten.",
+    "Ich kann Einschränkungen elegant ausdrücken (wenngleich, so … auch, mag … auch).",
+    "Ich kann einen Gesprächspartner mit triftigen Argumenten überzeugen."
+  ],
+  "can_do_vi": [
+    "Trong tranh luận, tôi thừa nhận được lập luận phản bác mà vẫn giữ quan điểm.",
+    "Tôi diễn đạt nhượng bộ một cách tinh tế (dù rằng, dù … đến đâu).",
+    "Tôi thuyết phục được người đối diện bằng lập luận xác đáng."
+  ],
+  "vocab": [
+    {
+      "noun": "Zugeständnis",
+      "g": "n",
+      "pl": "Zugeständnisse",
+      "vi": "sự nhượng bộ",
+      "ex": "Beide Seiten mussten Zugeständnisse machen.",
+      "exvi": "Cả hai bên đều phải nhượng bộ.",
+      "forms": [
+        "Zugeständnisse"
+      ]
+    },
+    {
+      "noun": "Abwägung",
+      "g": "f",
+      "pl": "Abwägungen",
+      "vi": "sự cân nhắc",
+      "ex": "Nach sorgfältiger Abwägung haben wir uns dagegen entschieden.",
+      "exvi": "Sau khi cân nhắc kỹ, chúng tôi quyết định không làm.",
+      "rule": "ung"
+    },
+    {
+      "noun": "Tragweite",
+      "g": "f",
+      "nopl": true,
+      "vi": "tầm ảnh hưởng, hệ lụy",
+      "ex": "Die Tragweite dieser Entscheidung ist vielen nicht bewusst.",
+      "exvi": "Nhiều người không ý thức được tầm ảnh hưởng của quyết định này.",
+      "rule": "e"
+    },
+    {
+      "noun": "Streitfrage",
+      "g": "f",
+      "pl": "Streitfragen",
+      "vi": "vấn đề gây tranh cãi",
+      "ex": "Der Bau einer Seilbahn ist eine heikle Streitfrage.",
+      "exvi": "Việc xây cáp treo là vấn đề gây tranh cãi gay gắt.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Überzeugungskraft",
+      "g": "f",
+      "nopl": true,
+      "vi": "sức thuyết phục",
+      "ex": "Ihrer Rede fehlte es an Überzeugungskraft.",
+      "exvi": "Bài phát biểu của bà ấy thiếu sức thuyết phục.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Gegenseite",
+      "g": "f",
+      "pl": "Gegenseiten",
+      "vi": "phía bên kia, phía đối lập",
+      "ex": "Hören Sie auch die Argumente der Gegenseite an.",
+      "exvi": "Hãy nghe cả lập luận của phía bên kia.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Vorbehalt",
+      "g": "m",
+      "pl": "Vorbehalte",
+      "vi": "sự dè dặt, bảo lưu",
+      "ex": "Ich habe gewisse Vorbehalte gegen dieses Projekt.",
+      "exvi": "Tôi có phần dè dặt với dự án này.",
+      "forms": [
+        "Vorbehalte"
+      ]
+    },
+    {
+      "noun": "Konsens",
+      "g": "m",
+      "pl": "Konsense",
+      "vi": "sự đồng thuận",
+      "ex": "Am Ende fand die Gruppe einen Konsens.",
+      "exvi": "Cuối cùng nhóm đạt được đồng thuận."
+    },
+    {
+      "verb": "entkräften",
+      "p3": "entkräftet",
+      "pf": "hat entkräftet",
+      "vi": "bác bỏ (lập luận)",
+      "ex": "Mit diesen Zahlen lässt sich das Argument leicht entkräften.",
+      "exvi": "Với những số liệu này, có thể dễ dàng bác bỏ lập luận đó."
+    },
+    {
+      "verb": "abwägen",
+      "sep": true,
+      "p3": "wägt ab",
+      "pf": "hat abgewogen",
+      "vi": "cân nhắc",
+      "ex": "Man muss Vor- und Nachteile sorgfältig abwägen.",
+      "exvi": "Phải cân nhắc kỹ ưu và nhược điểm."
+    },
+    {
+      "verb": "beipflichten",
+      "sep": true,
+      "p3": "pflichtet bei",
+      "pf": "hat beigepflichtet",
+      "vi": "tán thành (ý ai)",
+      "ex": "Da kann ich Ihnen nur beipflichten.",
+      "exvi": "Điểm này tôi hoàn toàn tán thành với ông."
+    },
+    {
+      "verb": "zugestehen",
+      "sep": true,
+      "p3": "gesteht zu",
+      "pf": "hat zugestanden",
+      "vi": "thừa nhận, công nhận (cho ai)",
+      "ex": "Man muss ihm zugestehen, dass er gut vorbereitet war.",
+      "exvi": "Phải công nhận là anh ấy chuẩn bị kỹ."
+    },
+    {
+      "word": "wenngleich",
+      "pos": "conj",
+      "vi": "dù rằng (trang trọng)",
+      "ex": "Das Projekt ist sinnvoll, wenngleich es viel kostet.",
+      "exvi": "Dự án có ý nghĩa, dù rằng tốn kém."
+    },
+    {
+      "word": "gleichwohl",
+      "pos": "adv",
+      "vi": "tuy vậy, dẫu vậy",
+      "ex": "Die Kritik ist berechtigt; gleichwohl halte ich am Plan fest.",
+      "exvi": "Lời phê bình có lý; tuy vậy tôi vẫn giữ kế hoạch."
+    },
+    {
+      "word": "triftig",
+      "pos": "adj",
+      "vi": "xác đáng",
+      "ex": "Für die Absage gab es triftige Gründe.",
+      "exvi": "Việc hủy có lý do xác đáng.",
+      "forms": [
+        "triftige"
+      ]
+    },
+    {
+      "word": "einleuchtend",
+      "pos": "adj",
+      "vi": "dễ thấy là đúng, thuyết phục",
+      "ex": "Ihre Erklärung ist einleuchtend.",
+      "exvi": "Lời giải thích của chị rất thuyết phục."
+    }
+  ],
+  "grammar": {
+    "id": "de-g-konzessiv-c2",
+    "title": "Konzessive Strukturen",
+    "title_vi": "Cấu trúc nhượng bộ",
+    "explain": [
+      "Wer überzeugen will, erkennt Gegenargumente an und schränkt sie dann ein. Dafür gibt es neben obwohl und trotzdem gehobene Mittel.",
+      "wenngleich / wenn auch (Nebensatz, Verb am Ende): Das Projekt ist sinnvoll, wenngleich es viel kostet. / …, wenn es auch viel kostet.",
+      "so + Adjektiv + auch (Nebensatz, Verb am Ende): So schön der Strand auch ist, er ist im Sommer überfüllt. Der Hauptsatz danach steht meist in normaler Wortstellung.",
+      "mag … auch (Verb mögen am Satzanfang): Mag das Hotel auch teuer sein, der Service ist hervorragend. = Auch wenn das Hotel teuer ist, …",
+      "zwar … aber / doch: Die Seilbahn bringt zwar Touristen, aber sie verändert die Landschaft. Mit zwar räumt man etwas ein, mit aber folgt das wichtigere Argument.",
+      "gleichwohl / dennoch / nichtsdestotrotz (Adverbien, Verb direkt danach): Die Kritik ist berechtigt; gleichwohl halte ich am Plan fest."
+    ],
+    "explain_vi": [
+      "Muốn thuyết phục thì thừa nhận lập luận phản bác rồi giới hạn nó. Ngoài obwohl và trotzdem còn có các cách trang trọng hơn.",
+      "wenngleich / wenn auch (câu phụ, động từ cuối): dù rằng.",
+      "so + tính từ + auch (câu phụ, động từ cuối): So schön der Strand auch ist, er ist im Sommer überfüllt (Bãi biển đẹp đến đâu thì mùa hè cũng đông nghẹt). Câu chính sau đó thường giữ trật tự bình thường.",
+      "mag … auch (động từ mögen đứng đầu): Mag das Hotel auch teuer sein, der Service ist hervorragend (Khách sạn có đắt thật, nhưng dịch vụ tuyệt vời).",
+      "zwar … aber / doch: zwar thừa nhận một điều, aber đưa ra lập luận quan trọng hơn.",
+      "gleichwohl / dennoch / nichtsdestotrotz (trạng từ, động từ liền sau): tuy vậy."
+    ],
+    "table": {
+      "head": [
+        "Struktur",
+        "Wortstellung",
+        "Beispiel"
+      ],
+      "rows": [
+        [
+          "wenngleich / wenn auch",
+          "Verb am Ende",
+          "…, wenngleich es viel kostet."
+        ],
+        [
+          "so … auch",
+          "Verb am Ende",
+          "So teuer es auch ist, …"
+        ],
+        [
+          "mag … auch",
+          "mögen am Anfang",
+          "Mag es auch teuer sein, …"
+        ],
+        [
+          "zwar … aber",
+          "Hauptsätze",
+          "Es ist zwar teuer, aber gut."
+        ],
+        [
+          "gleichwohl / dennoch",
+          "Verb danach",
+          "…; gleichwohl halte ich daran fest."
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt có \"dù rằng\", \"dẫu … đến đâu\", \"… thật, nhưng …\", \"tuy vậy\". Tiếng Đức phân biệt rõ câu phụ (wenngleich, so … auch: động từ cuối) với trạng từ (gleichwohl: động từ liền sau). Lỗi hay gặp: viết So schön der Strand auch ist, ist er… (được, nhưng người Đức thường viết er ist…), đặt động từ sai sau wenngleich, quên auch trong so … auch, và dùng zwar mà không có aber/doch theo sau.",
+    "correct": [
+      "Das Projekt ist sinnvoll, wenngleich es viel kostet.",
+      "So schön der Strand auch ist, er ist im Sommer überfüllt.",
+      "Mag das Hotel auch teuer sein, der Service ist hervorragend.",
+      "Die Seilbahn bringt zwar Touristen, aber sie verändert die Landschaft."
+    ],
+    "wrong": [
+      {
+        "text": "Das Projekt ist sinnvoll, wenngleich es kostet viel.",
+        "fix": "Das Projekt ist sinnvoll, wenngleich es viel kostet.",
+        "why_vi": "wenngleich mở câu phụ: động từ cuối."
+      },
+      {
+        "text": "So schön der Strand ist, er ist überfüllt.",
+        "fix": "So schön der Strand auch ist, er ist überfüllt.",
+        "why_vi": "Cấu trúc so … auch: thiếu auch."
+      },
+      {
+        "text": "Die Kritik ist berechtigt; gleichwohl ich halte am Plan fest.",
+        "fix": "Die Kritik ist berechtigt; gleichwohl halte ich am Plan fest.",
+        "why_vi": "gleichwohl là trạng từ: động từ liền sau."
+      },
+      {
+        "text": "Die Seilbahn bringt zwar Touristen.",
+        "fix": "Die Seilbahn bringt zwar Touristen, aber sie zerstört die Landschaft.",
+        "why_vi": "zwar cần aber/doch để hoàn thành lập luận."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Tranh luận: Có nên xây cáp treo lên một ngọn núi linh thiêng?",
+    "lines": [
+      {
+        "speaker": "Moderator",
+        "text": "Frau Lenz, Sie befürworten die Seilbahn. Warum?",
+        "vi": "Thưa bà Lenz, bà ủng hộ cáp treo. Vì sao?"
+      },
+      {
+        "speaker": "Frau Lenz",
+        "text": "Sie macht den Berg auch für ältere Menschen zugänglich und bringt der Region Arbeitsplätze. Das ist ein triftiges Argument.",
+        "vi": "Nó giúp người lớn tuổi cũng lên được núi và mang việc làm cho vùng. Đó là lập luận xác đáng."
+      },
+      {
+        "speaker": "Herr Kraus",
+        "text": "Das will ich Ihnen gern zugestehen. Gleichwohl dürfen wir die Tragweite nicht unterschätzen: Der Berg ist für viele Menschen ein heiliger Ort.",
+        "vi": "Tôi xin công nhận điều đó. Tuy vậy chúng ta không được đánh giá thấp hệ lụy: với nhiều người, ngọn núi là nơi linh thiêng."
+      },
+      {
+        "speaker": "Frau Lenz",
+        "text": "So wichtig dieser Einwand auch ist, die Pilger könnten ja weiterhin zu Fuß gehen.",
+        "vi": "Phản bác ấy quan trọng đến đâu thì người hành hương vẫn có thể đi bộ mà."
+      },
+      {
+        "speaker": "Herr Kraus",
+        "text": "Zwar können sie das, aber mit tausenden Touristen am Tag verliert der Ort seine Ruhe. Ein Konsens wäre vielleicht eine kleinere Bahn mit begrenzten Besucherzahlen.",
+        "vi": "Họ có thể đi bộ thật, nhưng với hàng nghìn du khách mỗi ngày nơi đó mất đi sự tĩnh lặng. Đồng thuận có lẽ là một tuyến nhỏ hơn với số khách giới hạn."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "Welche Vorteile nennt Frau Lenz?",
+        "options": [
+          "Zugänglichkeit und Arbeitsplätze",
+          "Ruhe und Natur",
+          "niedrigere Preise"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was ist das Hauptargument von Herrn Kraus?",
+        "options": [
+          "Der Berg ist ein heiliger Ort und verliert seine Ruhe.",
+          "Die Seilbahn ist zu teuer.",
+          "Niemand will den Berg besuchen."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Welchen Kompromiss schlägt Herr Kraus vor?",
+        "options": [
+          "eine kleinere Bahn mit begrenzten Besucherzahlen",
+          "gar keine Bahn",
+          "eine größere Bahn"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài bình luận: Sức mạnh của nhượng bộ trong tranh luận",
+    "text": "Wer zugibt, gewinnt\nIn vielen Diskussionen versuchen beide Seiten, jedes Argument des Gegenübers zu entkräften. Das Ergebnis ist selten ein Konsens, meist eher Erschöpfung. Rhetoriktrainer empfehlen deshalb eine scheinbar paradoxe Strategie: Man sollte der Gegenposition ausdrücklich Recht geben, wo sie Recht hat. \"Da kann ich Ihnen nur beipflichten\" – dieser Satz kostet wenig, wirkt aber souverän und schafft Vertrauen. Erst danach folgt das eigene, stärkere Argument. So paradox es auch klingen mag: Ein gut gesetztes Zugeständnis erhöht die Überzeugungskraft. Wer dagegen nie einlenkt, wirkt starr, wenngleich seine Argumente einleuchtend sein mögen.",
+    "vi": "Ai chịu nhận thì thắng\nTrong nhiều cuộc tranh luận, hai bên đều cố bác bỏ mọi lập luận của đối phương. Kết quả hiếm khi là đồng thuận, mà thường là kiệt sức. Vì vậy các huấn luyện viên hùng biện khuyên một chiến lược nghe có vẻ nghịch lý: hãy công khai thừa nhận quan điểm đối lập đúng ở chỗ nó đúng. \"Điểm này tôi hoàn toàn tán thành\" – câu này chẳng tốn gì nhưng tạo vẻ tự tin và gây dựng lòng tin. Sau đó mới đưa ra lập luận mạnh hơn của mình. Nghịch lý đến đâu thì một sự nhượng bộ đúng chỗ vẫn làm tăng sức thuyết phục. Ngược lại, ai không bao giờ nhượng bộ sẽ có vẻ cứng nhắc, dù lập luận của họ có thuyết phục đi nữa.",
+    "questions": [
+      {
+        "q_vi": "Was ist laut Text oft das Ergebnis von Diskussionen?",
+        "options": [
+          "Erschöpfung statt Konsens",
+          "schnelle Einigung",
+          "neue Freundschaften"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was empfehlen Rhetoriktrainer?",
+        "options": [
+          "der Gegenposition Recht geben, wo sie Recht hat",
+          "nie nachgeben",
+          "das Thema wechseln"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Wie wirkt jemand, der nie einlenkt?",
+        "options": [
+          "starr",
+          "souverän",
+          "einleuchtend"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "Da kann ich Ihnen nur beipflichten.",
+        "vi": "Điểm này tôi hoàn toàn tán thành."
+      },
+      {
+        "text": "Man muss Vor- und Nachteile sorgfältig abwägen.",
+        "vi": "Phải cân nhắc kỹ ưu và nhược điểm."
+      },
+      {
+        "text": "So schön der Strand auch ist, er ist im Sommer überfüllt.",
+        "vi": "Bãi biển đẹp đến đâu thì mùa hè cũng đông nghẹt."
+      },
+      {
+        "text": "Mag das Hotel auch teuer sein, der Service ist hervorragend.",
+        "vi": "Khách sạn có đắt thật, nhưng dịch vụ tuyệt vời."
+      },
+      {
+        "text": "Ich habe gewisse Vorbehalte gegen dieses Projekt.",
+        "vi": "Tôi có phần dè dặt với dự án này."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "Da kann ich Ihnen nur beipflichten.",
+        "vi": "Điểm này tôi hoàn toàn tán thành."
+      },
+      {
+        "answer": "Beide Seiten mussten Zugeständnisse machen.",
+        "vi": "Cả hai bên phải nhượng bộ."
+      },
+      {
+        "answer": "Es ist zwar teuer, aber sehr gut.",
+        "vi": "Đắt thật, nhưng rất tốt."
+      },
+      {
+        "answer": "Am Ende fand die Gruppe einen Konsens.",
+        "vi": "Cuối cùng nhóm đạt đồng thuận."
+      },
+      {
+        "answer": "Für die Absage gab es triftige Gründe.",
+        "vi": "Việc hủy có lý do xác đáng."
+      }
+    ],
+    "gap": [
+      {
+        "text": "Das Projekt ist sinnvoll, ___ es viel kostet.",
+        "vi": "Dự án có ý nghĩa, dù rằng tốn kém.",
+        "options": [
+          "wenngleich",
+          "gleichwohl",
+          "zwar"
+        ],
+        "answer": "wenngleich",
+        "hint_vi": "câu phụ nhượng bộ → wenngleich"
+      },
+      {
+        "text": "So schön der Strand ___ ist, er ist überfüllt.",
+        "vi": "Bãi biển đẹp đến đâu thì cũng đông nghẹt.",
+        "options": [
+          "auch",
+          "zwar",
+          "doch"
+        ],
+        "answer": "auch",
+        "hint_vi": "so … auch"
+      },
+      {
+        "text": "___ das Hotel auch teuer sein, der Service ist gut.",
+        "vi": "Khách sạn có đắt thật, nhưng dịch vụ tốt.",
+        "options": [
+          "Mag",
+          "Wenn",
+          "Obwohl"
+        ],
+        "answer": "Mag",
+        "hint_vi": "mag … auch"
+      },
+      {
+        "text": "Die Kritik ist berechtigt; ___ halte ich am Plan fest.",
+        "vi": "Lời phê bình có lý; tuy vậy tôi giữ kế hoạch.",
+        "options": [
+          "gleichwohl",
+          "wenngleich",
+          "obwohl"
+        ],
+        "answer": "gleichwohl",
+        "hint_vi": "trạng từ, động từ liền sau → gleichwohl"
+      },
+      {
+        "text": "Man muss Vor- und Nachteile sorgfältig ___.",
+        "vi": "Phải cân nhắc kỹ ưu và nhược điểm.",
+        "options": [
+          "abwägen",
+          "entkräften",
+          "beipflichten"
+        ],
+        "answer": "abwägen",
+        "hint_vi": "cân nhắc → abwägen"
+      },
+      {
+        "text": "Mit diesen Zahlen lässt sich das Argument ___.",
+        "vi": "Với số liệu này có thể bác bỏ lập luận.",
+        "options": [
+          "entkräften",
+          "zugestehen",
+          "abwägen"
+        ],
+        "answer": "entkräften",
+        "hint_vi": "bác bỏ → entkräften"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "Da kann ich Ihnen nur beipflichten.",
+        "vi": "Điểm này tôi hoàn toàn tán thành."
+      },
+      {
+        "text": "Ihre Erklärung ist einleuchtend.",
+        "vi": "Lời giải thích của chị rất thuyết phục."
+      },
+      {
+        "text": "Ich habe gewisse Vorbehalte.",
+        "vi": "Tôi có phần dè dặt."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Họp nhóm: có nên bỏ tour đi voi ra khỏi chương trình?",
+      "scene_vi": "Chị Wagner (trưởng phòng sản phẩm) tranh luận với mày.",
+      "turns": [
+        {
+          "speaker": "Frau Wagner",
+          "text": "Die Elefantentour ist unser beliebtestes Angebot. Wir sollten sie behalten.",
+          "vi": "Tour cưỡi voi là sản phẩm được ưa chuộng nhất. Chúng ta nên giữ lại."
+        },
+        {
+          "choose": [
+            {
+              "text": "Sie ist zwar beliebt, aber immer mehr Gäste haben Vorbehalte wegen des Tierschutzes.",
+              "ok": true,
+              "why_vi": "zwar … aber: thừa nhận rồi đưa lập luận chính."
+            },
+            {
+              "text": "Sie ist zwar beliebt.",
+              "ok": false,
+              "why_vi": "zwar bỏ lửng, thiếu lập luận chính."
+            }
+          ]
+        },
+        {
+          "speaker": "Frau Wagner",
+          "text": "Aber ohne die Tour verlieren wir Umsatz.",
+          "vi": "Nhưng bỏ tour thì mất doanh thu."
+        },
+        {
+          "choose": [
+            {
+              "text": "Da kann ich Ihnen nur beipflichten, kurzfristig ja. Gleichwohl schadet uns eine schlechte Bewertung langfristig mehr.",
+              "ok": true,
+              "why_vi": "Tán thành rồi đưa lập luận mạnh hơn; gleichwohl + động từ liền sau."
+            },
+            {
+              "text": "Da kann ich Ihnen nur beipflichten. Gleichwohl eine schlechte Bewertung schadet uns mehr.",
+              "ok": false,
+              "why_vi": "Sau gleichwohl động từ phải đi liền: gleichwohl schadet…"
+            }
+          ]
+        },
+        {
+          "speaker": "Frau Wagner",
+          "text": "Und was schlagen Sie vor?",
+          "vi": "Thế em đề xuất gì?"
+        },
+        {
+          "choose": [
+            {
+              "text": "Einen Besuch in einem Schutzzentrum, wo man die Elefanten beobachtet, statt auf ihnen zu reiten. So schwierig der Wechsel auch ist, er passt zu unseren Gästen.",
+              "ok": true,
+              "why_vi": "Đề xuất thay thế, dùng so … auch đúng."
+            },
+            {
+              "text": "So schwierig der Wechsel ist, er passt.",
+              "ok": false,
+              "why_vi": "Thiếu auch trong so … auch."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "Das",
+          "ist",
+          "gut,",
+          "gleichwohl",
+          "es",
+          "viel",
+          "kostet."
+        ],
+        "wrong": 3,
+        "fix": "wenngleich",
+        "why_vi": "Câu phụ (động từ cuối) → wenngleich."
+      },
+      {
+        "words": [
+          "So",
+          "teuer",
+          "es",
+          "zwar",
+          "ist,",
+          "es",
+          "lohnt",
+          "sich."
+        ],
+        "wrong": 3,
+        "fix": "auch",
+        "why_vi": "so … auch."
+      },
+      {
+        "words": [
+          "Ich",
+          "kann",
+          "Ihnen",
+          "nur",
+          "entkräften."
+        ],
+        "wrong": 4,
+        "fix": "beipflichten.",
+        "why_vi": "Ý tán thành → beipflichten; entkräften là bác bỏ."
+      },
+      {
+        "words": [
+          "Wenn",
+          "das",
+          "Hotel",
+          "auch",
+          "teuer",
+          "sein,",
+          "der",
+          "Service",
+          "ist",
+          "gut."
+        ],
+        "wrong": 0,
+        "fix": "Mag",
+        "why_vi": "Cấu trúc mag … auch + nguyên mẫu sein."
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Das ist sinnvoll, wenngleich ___",
+        "options": [
+          "es viel kostet.",
+          "es kostet viel.",
+          "kostet es viel."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "So teuer das Ticket ___ ist, es lohnt sich.",
+        "options": [
+          "auch",
+          "zwar",
+          "aber"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "___ der Weg auch lang sein, wir schaffen es.",
+        "options": [
+          "Mag",
+          "Wenn",
+          "Zwar"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Die Kritik stimmt; gleichwohl ___",
+        "options": [
+          "bleibe ich dabei.",
+          "ich bleibe dabei.",
+          "dabei ich bleibe."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Hoàn thành: \"Die Tour ist zwar kurz, ___ sehr schön.\"",
+        "options": [
+          "aber",
+          "auch",
+          "gleichwohl"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"beipflichten\" nghĩa là gì?",
+        "options": [
+          "tán thành",
+          "bác bỏ",
+          "cân nhắc"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"die Tragweite\" nghĩa là gì?",
+        "options": [
+          "tầm ảnh hưởng, hệ lụy",
+          "sự đồng thuận",
+          "sự dè dặt"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"sự đồng thuận\" (có mạo từ)",
+        "answer": [
+          "der Konsens"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"sự nhượng bộ\" (có mạo từ)",
+        "answer": [
+          "das Zugeständnis"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Das will ich Ihnen gern zugestehen. Gleichwohl dürfen wir die Tragweite nicht unterschätzen.",
+        "q_vi": "Người nói làm gì trước?",
+        "options": [
+          "công nhận ý đối phương",
+          "bác bỏ ngay",
+          "đổi chủ đề"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Ein Konsens wäre vielleicht eine kleinere Bahn mit begrenzten Besucherzahlen.",
+        "q_vi": "Đề xuất thỏa hiệp là gì?",
+        "options": [
+          "tuyến nhỏ hơn, giới hạn khách",
+          "không xây gì",
+          "tuyến lớn hơn"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Ein gut gesetztes Zugeständnis erhöht die Überzeugungskraft.",
+        "q_vi": "Was bewirkt ein gutes Zugeständnis?",
+        "options": [
+          "mehr Überzeugungskraft",
+          "weniger Vertrauen",
+          "einen Streit"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

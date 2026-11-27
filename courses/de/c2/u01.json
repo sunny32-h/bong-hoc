@@ -1,0 +1,916 @@
+{
+ "id": "de-c2-u01",
+ "course": "de",
+ "level": "C2",
+ "order": 1,
+ "title": "Bücher & Rezensionen",
+ "title_vi": "Sách & bài điểm sách",
+ "can_do_vi": [
+  "Tôi hiểu và tự viết được một bài điểm sách.",
+  "Tôi hiểu và dùng có chủ đích các mệnh đề phân từ như \"Kaum angekommen, …\".",
+  "Tôi nhận xét được cốt truyện, nhân vật và văn phong của một tác phẩm một cách tinh tế."
+ ],
+ "vocab": [
+  {
+   "id": "de-c2-u01-v01",
+   "lemma": "Rezension",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Rezensionen",
+   "meaning_vi": "bài điểm sách, bài phê bình",
+   "examples": [
+    {
+     "de": "Die Rezension in der Zeitung war begeistert.",
+     "vi": "Bài điểm sách trên báo rất nhiệt tình."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v02",
+   "lemma": "Erzähler",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Erzähler",
+   "meaning_vi": "người kể chuyện",
+   "examples": [
+    {
+     "de": "Der Erzähler bleibt bis zum Schluss namenlos.",
+     "vi": "Người kể chuyện vô danh đến tận cuối."
+    }
+   ],
+   "rule": "er",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v03",
+   "lemma": "Figur",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Figuren",
+   "meaning_vi": "nhân vật (trong truyện)",
+   "examples": [
+    {
+     "de": "Die Figuren wirken lebendig und glaubwürdig.",
+     "vi": "Các nhân vật sống động và đáng tin."
+    }
+   ],
+   "forms": [
+    "Figuren"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v04",
+   "lemma": "Handlung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Handlungen",
+   "meaning_vi": "cốt truyện",
+   "examples": [
+    {
+     "de": "Die Handlung ist spannend, aber etwas vorhersehbar.",
+     "vi": "Cốt truyện hấp dẫn nhưng hơi dễ đoán."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v05",
+   "lemma": "Schauplatz",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Schauplätze",
+   "meaning_vi": "bối cảnh, nơi diễn ra",
+   "examples": [
+    {
+     "de": "Schauplatz des Romans ist das Hanoi der Dreißigerjahre.",
+     "vi": "Bối cảnh tiểu thuyết là Hà Nội thập niên ba mươi."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v06",
+   "lemma": "Leserschaft",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "giới độc giả",
+   "examples": [
+    {
+     "de": "Das Buch erreichte eine breite Leserschaft.",
+     "vi": "Cuốn sách đến được với đông đảo độc giả."
+    }
+   ],
+   "rule": "schaft",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v07",
+   "lemma": "Neuerscheinung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Neuerscheinungen",
+   "meaning_vi": "sách mới phát hành",
+   "examples": [
+    {
+     "de": "Zu den Neuerscheinungen des Herbstes gehört ein Reisebericht über Vietnam.",
+     "vi": "Trong số sách mới mùa thu có một cuốn ký sự du lịch về Việt Nam."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v08",
+   "lemma": "Werk",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "plural": "die Werke",
+   "meaning_vi": "tác phẩm",
+   "examples": [
+    {
+     "de": "Ihr erstes Werk wurde in zwölf Sprachen übersetzt.",
+     "vi": "Tác phẩm đầu tay của bà được dịch ra mười hai thứ tiếng."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v09",
+   "lemma": "verfassen",
+   "pos": "verb",
+   "praesens_3sg": "verfasst",
+   "perfekt": "hat verfasst",
+   "meaning_vi": "soạn, viết (văn bản)",
+   "examples": [
+    {
+     "de": "Der Roman wurde im Exil verfasst.",
+     "vi": "Tiểu thuyết được viết khi tác giả sống lưu vong."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v10",
+   "lemma": "fesseln",
+   "pos": "verb",
+   "praesens_3sg": "fesselt",
+   "perfekt": "hat gefesselt",
+   "meaning_vi": "cuốn hút, lôi cuốn",
+   "examples": [
+    {
+     "de": "Die Geschichte fesselt von der ersten Seite an.",
+     "vi": "Câu chuyện cuốn hút ngay từ trang đầu."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v11",
+   "lemma": "verreißen",
+   "pos": "verb",
+   "praesens_3sg": "verreißt",
+   "perfekt": "hat verrissen",
+   "meaning_vi": "chê thậm tệ (sách, phim)",
+   "examples": [
+    {
+     "de": "Die Kritiker haben den Film verrissen.",
+     "vi": "Giới phê bình đã chê bộ phim thậm tệ."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v12",
+   "lemma": "schildern",
+   "pos": "verb",
+   "praesens_3sg": "schildert",
+   "perfekt": "hat geschildert",
+   "meaning_vi": "miêu tả, thuật lại",
+   "examples": [
+    {
+     "de": "Die Autorin schildert das Leben auf dem Mekong sehr anschaulich.",
+     "vi": "Tác giả miêu tả cuộc sống trên sông Mê Kông rất sinh động."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v13",
+   "lemma": "lesenswert",
+   "pos": "adj",
+   "meaning_vi": "đáng đọc",
+   "examples": [
+    {
+     "de": "Trotz einiger Längen ist das Buch lesenswert.",
+     "vi": "Dù có vài đoạn dài dòng, cuốn sách vẫn đáng đọc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v14",
+   "lemma": "tiefgründig",
+   "pos": "adj",
+   "meaning_vi": "sâu sắc",
+   "examples": [
+    {
+     "de": "Hinter dem leichten Ton verbirgt sich ein tiefgründiger Roman.",
+     "vi": "Đằng sau giọng văn nhẹ nhàng là một tiểu thuyết sâu sắc."
+    }
+   ],
+   "forms": [
+    "tiefgründiger"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v15",
+   "lemma": "langatmig",
+   "pos": "adj",
+   "meaning_vi": "dài dòng, lê thê",
+   "examples": [
+    {
+     "de": "Der zweite Teil ist leider etwas langatmig.",
+     "vi": "Tiếc là phần hai hơi lê thê."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u01-v16",
+   "lemma": "eindringlich",
+   "pos": "adj",
+   "meaning_vi": "thấm thía, đầy sức nặng",
+   "examples": [
+    {
+     "de": "Eindringlich beschreibt der Autor die Folgen des Krieges.",
+     "vi": "Tác giả miêu tả thấm thía hậu quả chiến tranh."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann eine Buchrezension verstehen und selbst eine verfassen.",
+  "Ich kann Partizipialsätze wie \"Kaum angekommen, …\" verstehen und gezielt einsetzen.",
+  "Ich kann Handlung, Figuren und Stil eines Werkes differenziert beurteilen."
+ ],
+ "grammar": {
+  "id": "de-g-partizipialsaetze",
+  "title": "Partizipialsätze",
+  "title_vi": "Mệnh đề phân từ (câu phụ rút gọn)",
+  "explain": [
+   "Ein Partizipialsatz ist ein verkürzter Nebensatz ohne Subjekt und ohne finites Verb. Er steht meist am Satzanfang und wird durch ein Komma abgetrennt: Im Hotel angekommen, gingen wir sofort an den Strand. (= Nachdem wir im Hotel angekommen waren, …)",
+   "Partizip II drückt meist etwas Abgeschlossenes oder Passives aus: Von der Kritik gefeiert, wurde der Roman ein Bestseller. (= Weil/Nachdem er von der Kritik gefeiert worden war, …)",
+   "Partizip I drückt Gleichzeitigkeit aus: Laut lachend verließ sie den Saal. (= Sie lachte laut, während sie den Saal verließ.)",
+   "Das gedachte Subjekt des Partizipialsatzes muss mit dem Subjekt des Hauptsatzes identisch sein. Falsch: Im Hotel angekommen, regnete es. (Wer ist angekommen?)",
+   "Feste Wendungen: genau betrachtet, offen gesagt, kurz gesagt, abgesehen davon, verglichen mit …, ausgehend von …: Offen gesagt, hat mich das Ende enttäuscht.",
+   "Partizipialsätze klingen schriftsprachlich und gehoben. In Rezensionen und Berichten verdichten sie den Text; im Gespräch wirken sie oft steif."
+  ],
+  "explain_vi": [
+   "Mệnh đề phân từ là câu phụ rút gọn, không có chủ ngữ và động từ chia. Thường đứng đầu câu, ngăn bằng dấu phẩy: Im Hotel angekommen, gingen wir sofort an den Strand (Vừa đến khách sạn, chúng tôi ra biển ngay).",
+   "Phân từ II thường diễn tả việc đã xong hoặc bị động: Von der Kritik gefeiert, wurde der Roman ein Bestseller (Được giới phê bình ca ngợi, tiểu thuyết thành sách bán chạy).",
+   "Phân từ I diễn tả việc xảy ra cùng lúc: Laut lachend verließ sie den Saal (Vừa cười to, cô ấy vừa rời hội trường).",
+   "Chủ ngữ ngầm của mệnh đề phân từ phải trùng với chủ ngữ câu chính. Sai: Im Hotel angekommen, regnete es (ai đến khách sạn? \"trời mưa\" à?).",
+   "Cụm cố định: genau betrachtet (xét kỹ), offen gesagt (nói thẳng), kurz gesagt (tóm lại), abgesehen davon (ngoài ra), verglichen mit (so với).",
+   "Mệnh đề phân từ mang tính văn viết, trang trọng. Trong bài điểm sách, báo cáo, nó làm câu gọn; khi nói chuyện thường nghe cứng."
+  ],
+  "table": {
+   "head": [
+    "Partizipialsatz",
+    "Nebensatz",
+    "Bedeutung"
+   ],
+   "rows": [
+    [
+     "Im Hotel angekommen, …",
+     "Nachdem wir angekommen waren, …",
+     "zeitlich (vorher)"
+    ],
+    [
+     "Von der Kritik gefeiert, …",
+     "Weil er gefeiert wurde, …",
+     "kausal / passiv"
+    ],
+    [
+     "Laut lachend …",
+     "Während sie laut lachte, …",
+     "gleichzeitig"
+    ],
+    [
+     "Genau betrachtet, …",
+     "Wenn man es genau betrachtet, …",
+     "feste Wendung"
+    ],
+    [
+     "Verglichen mit dem ersten Band, …",
+     "Wenn man ihn mit dem ersten Band vergleicht, …",
+     "Vergleich"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt cũng rút gọn kiểu này: \"Vừa đến nơi, chúng tôi…\", \"Được khen ngợi, cuốn sách…\". Khác ở chỗ tiếng Đức để phân từ ở CUỐI cụm (Im Hotel angekommen), còn tiếng Việt để động từ ở đầu (vừa đến khách sạn). Lỗi hay gặp: chủ ngữ ngầm không khớp với câu chính (Im Hotel angekommen, regnete es), quên dấu phẩy, và dùng Partizip I khi phải dùng Partizip II (Von der Kritik feiernd → gefeiert).",
+  "correct": [
+   "Im Hotel angekommen, gingen wir sofort an den Strand.",
+   "Von der Kritik gefeiert, wurde der Roman ein Bestseller.",
+   "Offen gesagt, hat mich das Ende enttäuscht.",
+   "Verglichen mit dem ersten Band, ist der zweite langatmig."
+  ],
+  "wrong": [
+   {
+    "text": "Im Hotel angekommen, regnete es stark.",
+    "fix": "Im Hotel angekommen, merkten wir, dass es stark regnete.",
+    "why_vi": "Chủ ngữ ngầm (wir) phải là chủ ngữ câu chính, không phải es."
+   },
+   {
+    "text": "Von der Kritik feiernd, wurde der Roman ein Bestseller.",
+    "fix": "Von der Kritik gefeiert, wurde der Roman ein Bestseller.",
+    "why_vi": "Nghĩa bị động (được ca ngợi) → Partizip II."
+   },
+   {
+    "text": "Angekommen im Hotel, gingen wir an den Strand.",
+    "fix": "Im Hotel angekommen, gingen wir an den Strand.",
+    "why_vi": "Phân từ đứng cuối cụm."
+   },
+   {
+    "text": "Laut gelacht verließ sie den Saal.",
+    "fix": "Laut lachend verließ sie den Saal.",
+    "why_vi": "Xảy ra cùng lúc → Partizip I (lachend)."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Chương trình phát thanh: hai nhà phê bình bàn về một tiểu thuyết",
+  "lines": [
+   {
+    "speaker": "Moderator",
+    "text": "Heute sprechen wir über den Roman \"Der Fluss\", der in Vietnam spielt. Frau Albers, Ihr Urteil?",
+    "vi": "Hôm nay chúng ta bàn về tiểu thuyết \"Dòng sông\", lấy bối cảnh ở Việt Nam. Thưa bà Albers, đánh giá của bà?"
+   },
+   {
+    "speaker": "Frau Albers",
+    "text": "Ein eindringliches Buch. Ganz ohne Kitsch schildert die Autorin drei Generationen einer Familie im Mekongdelta.",
+    "vi": "Một cuốn sách thấm thía. Không chút sến, tác giả miêu tả ba thế hệ một gia đình ở đồng bằng sông Cửu Long."
+   },
+   {
+    "speaker": "Herr Brandt",
+    "text": "Da muss ich widersprechen. Gut recherchiert ist es zweifellos, aber der Spannungsbogen fehlt. Ab Seite zweihundert habe ich mich gelangweilt.",
+    "vi": "Tôi phải phản đối. Chắc chắn là tư liệu kỹ, nhưng thiếu mạch kịch tính. Từ trang hai trăm tôi thấy chán."
+   },
+   {
+    "speaker": "Frau Albers",
+    "text": "Langatmig, ja, an manchen Stellen. Aber gerade diese Ruhe passt zum Fluss, der dem Buch seinen Titel gibt.",
+    "vi": "Có chỗ dài dòng, đúng. Nhưng chính sự chậm rãi ấy hợp với dòng sông làm nên tựa sách."
+   },
+   {
+    "speaker": "Herr Brandt",
+    "text": "Kurz gesagt: lesenswert für Geduldige, aber kein Buch für den Strand.",
+    "vi": "Tóm lại: đáng đọc với người kiên nhẫn, nhưng không phải sách để đọc trên bãi biển."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wo spielt der Roman?",
+    "options": [
+     "im Mekongdelta",
+     "in Hanoi",
+     "in Berlin"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was kritisiert Herr Brandt?",
+    "options": [
+     "den fehlenden Spannungsbogen",
+     "die schlechte Recherche",
+     "den Kitsch"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie verteidigt Frau Albers die langsamen Stellen?",
+    "options": [
+     "Die Ruhe passt zum Fluss.",
+     "Sie seien kurz.",
+     "Sie seien spannend."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài điểm sách: Ký sự về con đường mòn ven biển",
+  "text": "Zu Fuß durch Zentralvietnam\nVon Hội An bis Huế, rund hundertfünfzig Kilometer zu Fuß: Das ist die Strecke, die der Reisejournalist Jonas Meier für sein neues Buch zurückgelegt hat. Mit leichtem Gepäck aufgebrochen, trifft er Fischer, Mönche und Studentinnen, die ihm ihre Geschichten erzählen. Genau diese Begegnungen sind die Stärke des Buches. Meier hört zu, statt zu urteilen, und schildert seine Gesprächspartner mit großem Feingefühl. Weniger überzeugend sind die historischen Exkurse: Offenbar aus Lexika übernommen, wirken sie wie Fremdkörper im Text. Abgesehen davon ist \"Hundertfünfzig Kilometer\" ein lesenswertes Buch, das Lust macht, das Land langsam zu entdecken.",
+  "vi": "Đi bộ qua miền Trung Việt Nam\nTừ Hội An đến Huế, khoảng một trăm năm mươi cây số đi bộ: đó là quãng đường nhà báo du lịch Jonas Meier đã đi cho cuốn sách mới. Lên đường với hành lý gọn nhẹ, anh gặp ngư dân, nhà sư và các cô sinh viên, những người kể anh nghe câu chuyện của họ. Chính những cuộc gặp này là điểm mạnh của cuốn sách. Meier lắng nghe thay vì phán xét, và miêu tả người đối diện rất tinh tế. Kém thuyết phục hơn là những đoạn lan man về lịch sử: có vẻ chép từ từ điển bách khoa, chúng như vật lạ trong văn bản. Ngoài điều đó ra, \"Một trăm năm mươi cây số\" là cuốn sách đáng đọc, khiến người ta muốn khám phá đất nước này một cách chậm rãi. (Tác giả và cuốn sách là hư cấu, do app viết.)",
+  "questions": [
+   {
+    "q_vi": "Was ist laut Rezension die Stärke des Buches?",
+    "options": [
+     "die Begegnungen mit Menschen",
+     "die historischen Exkurse",
+     "die Fotos"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was kritisiert die Rezension?",
+    "options": [
+     "Die historischen Teile wirken wie aus Lexika übernommen.",
+     "Das Buch ist zu kurz.",
+     "Der Autor urteilt zu schnell."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Wie lautet das Gesamturteil?",
+    "options": [
+     "lesenswert",
+     "langweilig",
+     "unverständlich"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Offen gesagt, hat mich das Ende enttäuscht.",
+    "vi": "Nói thẳng, cái kết làm tôi thất vọng."
+   },
+   {
+    "text": "Die Geschichte fesselt von der ersten Seite an.",
+    "vi": "Câu chuyện cuốn hút ngay từ trang đầu."
+   },
+   {
+    "text": "Trotz einiger Längen ist das Buch lesenswert.",
+    "vi": "Dù có vài đoạn dài, cuốn sách vẫn đáng đọc."
+   },
+   {
+    "text": "Im Hotel angekommen, gingen wir sofort an den Strand.",
+    "vi": "Vừa đến khách sạn, chúng tôi ra biển ngay."
+   },
+   {
+    "text": "Verglichen mit dem ersten Band, ist der zweite schwächer.",
+    "vi": "So với tập một, tập hai yếu hơn."
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Offen gesagt, war das Ende schwach.",
+    "vi": "Nói thẳng, cái kết yếu."
+   },
+   {
+    "answer": "Die Geschichte fesselt von Anfang an.",
+    "vi": "Câu chuyện cuốn hút từ đầu."
+   },
+   {
+    "answer": "Das Buch ist trotzdem lesenswert.",
+    "vi": "Dù vậy cuốn sách vẫn đáng đọc."
+   },
+   {
+    "answer": "Kaum angekommen, rief sie ihre Mutter an.",
+    "vi": "Vừa đến nơi, cô ấy gọi cho mẹ."
+   },
+   {
+    "answer": "Die Kritiker haben den Film verrissen.",
+    "vi": "Giới phê bình chê bộ phim thậm tệ."
+   }
+  ],
+  "gap": [
+   {
+    "text": "Im Hotel ___, gingen wir an den Strand.",
+    "vi": "Vừa đến khách sạn, chúng tôi ra biển.",
+    "options": [
+     "angekommen",
+     "ankommend",
+     "ankommen"
+    ],
+    "answer": "angekommen",
+    "hint_vi": "việc đã xong trước → Partizip II"
+   },
+   {
+    "text": "Laut ___ verließ sie den Saal.",
+    "vi": "Vừa cười to cô ấy vừa rời hội trường.",
+    "options": [
+     "lachend",
+     "gelacht",
+     "lachen"
+    ],
+    "answer": "lachend",
+    "hint_vi": "cùng lúc → Partizip I"
+   },
+   {
+    "text": "Von der Kritik ___, wurde das Buch ein Erfolg.",
+    "vi": "Được giới phê bình ca ngợi, cuốn sách thành công.",
+    "options": [
+     "gefeiert",
+     "feiernd",
+     "feiern"
+    ],
+    "answer": "gefeiert",
+    "hint_vi": "bị động → Partizip II"
+   },
+   {
+    "text": "Genau ___, ist die Handlung unlogisch.",
+    "vi": "Xét kỹ thì cốt truyện phi lý.",
+    "options": [
+     "betrachtet",
+     "betrachtend",
+     "betrachten"
+    ],
+    "answer": "betrachtet",
+    "hint_vi": "cụm cố định: genau betrachtet"
+   },
+   {
+    "text": "Der zweite Teil ist leider etwas ___.",
+    "vi": "Tiếc là phần hai hơi lê thê.",
+    "options": [
+     "langatmig",
+     "lesenswert",
+     "tiefgründig"
+    ],
+    "answer": "langatmig",
+    "hint_vi": "lê thê, dài dòng"
+   },
+   {
+    "text": "Die Kritiker haben das Buch ___.",
+    "vi": "Giới phê bình chê cuốn sách thậm tệ.",
+    "options": [
+     "verrissen",
+     "gefesselt",
+     "verfasst"
+    ],
+    "answer": "verrissen",
+    "hint_vi": "chê thậm tệ → verreißen"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Die Geschichte fesselt von der ersten Seite an.",
+    "vi": "Câu chuyện cuốn hút ngay từ trang đầu."
+   },
+   {
+    "text": "Offen gesagt, hat mich das Ende enttäuscht.",
+    "vi": "Nói thẳng, cái kết làm tôi thất vọng."
+   },
+   {
+    "text": "Das Buch erreichte eine breite Leserschaft.",
+    "vi": "Cuốn sách đến với đông đảo độc giả."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Gợi ý sách cho khách",
+   "scene_vi": "Bà Weber hỏi mày nên đọc sách gì về Việt Nam trong chuyến đi.",
+   "turns": [
+    {
+     "speaker": "Frau Weber",
+     "text": "Können Sie mir ein Buch über Vietnam empfehlen? Aber bitte nichts Trockenes.",
+     "vi": "Cô gợi ý tôi một cuốn sách về Việt Nam được không? Nhưng đừng khô khan nhé."
+    },
+    {
+     "choose": [
+      {
+       "text": "Gern. Es gibt einen Reisebericht, der von der ersten Seite an fesselt. Der Autor schildert seine Begegnungen mit großem Feingefühl.",
+       "ok": true,
+       "why_vi": "Gợi ý có lý do, dùng từ của unit."
+      },
+      {
+       "text": "Gern. Es gibt ein Buch, das die Kritiker verrissen haben. Sehr gut!",
+       "ok": false,
+       "why_vi": "verreißen = chê thậm tệ, mâu thuẫn với \"rất hay\"."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Klingt gut. Ist es lang?",
+     "vi": "Nghe hay đấy. Có dài không?"
+    },
+    {
+     "choose": [
+      {
+       "text": "Etwa dreihundert Seiten. Offen gesagt, sind die historischen Teile etwas langatmig, aber die kann man überspringen.",
+       "ok": true,
+       "why_vi": "Đánh giá trung thực, dùng offen gesagt."
+      },
+      {
+       "text": "Offen sagend, die Teile sind langatmig.",
+       "ok": false,
+       "why_vi": "Cụm cố định là offen gesagt, và động từ phải đứng thứ hai sau dấu phẩy."
+      }
+     ]
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Wunderbar. Dann lese ich es im Zug nach Huế.",
+     "vi": "Tuyệt. Vậy tôi sẽ đọc trên tàu ra Huế."
+    },
+    {
+     "choose": [
+      {
+       "text": "Gute Idee! Im Zug sitzend, sehen Sie dann genau die Landschaft, die im Buch beschrieben wird.",
+       "ok": true,
+       "why_vi": "Partizip I đúng, chủ ngữ ngầm trùng (Sie)."
+      },
+      {
+       "text": "Gute Idee! Im Zug gesessen, wird die Landschaft schön.",
+       "ok": false,
+       "why_vi": "Chủ ngữ ngầm (Sie) không khớp với câu chính (die Landschaft)."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Laut",
+     "gelacht",
+     "verließ",
+     "sie",
+     "den",
+     "Saal."
+    ],
+    "wrong": 1,
+    "fix": "lachend",
+    "why_vi": "Cùng lúc → Partizip I."
+   },
+   {
+    "words": [
+     "Von",
+     "der",
+     "Kritik",
+     "feiernd,",
+     "wurde",
+     "der",
+     "Roman",
+     "ein",
+     "Erfolg."
+    ],
+    "wrong": 3,
+    "fix": "gefeiert,",
+    "why_vi": "Bị động → Partizip II."
+   },
+   {
+    "words": [
+     "Offen",
+     "sagend,",
+     "hat",
+     "mich",
+     "das",
+     "Ende",
+     "enttäuscht."
+    ],
+    "wrong": 1,
+    "fix": "gesagt,",
+    "why_vi": "Cụm cố định: offen gesagt."
+   },
+   {
+    "words": [
+     "Die",
+     "Geschichte",
+     "verreißt",
+     "von",
+     "der",
+     "ersten",
+     "Seite",
+     "an."
+    ],
+    "wrong": 2,
+    "fix": "fesselt",
+    "why_vi": "cuốn hút → fesseln; verreißen là chê."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Im Hotel ___, rief er seine Frau an.",
+    "options": [
+     "angekommen",
+     "ankommend",
+     "ankam"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Leise ___ betrat sie das Zimmer.",
+    "options": [
+     "singend",
+     "gesungen",
+     "singen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Am Bahnhof angekommen, suchten wir ein Taxi.",
+     "Am Bahnhof angekommen, war es schon dunkel.",
+     "Angekommen am Bahnhof, suchten wir ein Taxi."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "\"Genau betrachtet, …\" = ?",
+    "options": [
+     "Wenn man es genau betrachtet, …",
+     "Weil es genau betrachtet wurde, …",
+     "Während man genau betrachtet, …"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Von allen ___, gewann der Film den Preis.",
+    "options": [
+     "unterschätzt",
+     "unterschätzend",
+     "unterschätzen"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"verreißen\" nghĩa là gì?",
+    "options": [
+     "chê thậm tệ",
+     "cuốn hút",
+     "miêu tả"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"tiefgründig\" nghĩa là gì?",
+    "options": [
+     "sâu sắc",
+     "dài dòng",
+     "đáng đọc"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"bài điểm sách\" (có mạo từ)",
+    "answer": [
+     "die Rezension"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"bối cảnh, nơi diễn ra\" (có mạo từ)",
+    "answer": [
+     "der Schauplatz"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Gut recherchiert ist es zweifellos, aber der Spannungsbogen fehlt.",
+    "q_vi": "Cuốn sách thiếu gì?",
+    "options": [
+     "mạch kịch tính",
+     "tư liệu",
+     "nhân vật"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Kurz gesagt: lesenswert für Geduldige, aber kein Buch für den Strand.",
+    "q_vi": "Sách hợp với ai?",
+    "options": [
+     "người kiên nhẫn",
+     "người đi biển",
+     "trẻ em"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "Weniger überzeugend sind die historischen Exkurse: Offenbar aus Lexika übernommen, wirken sie wie Fremdkörper im Text.",
+    "q_vi": "Wie wirken die historischen Exkurse?",
+    "options": [
+     "wie Fremdkörper",
+     "sehr spannend",
+     "gut recherchiert"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

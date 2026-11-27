@@ -1,0 +1,926 @@
+{
+ "id": "de-c2-u00",
+ "course": "de",
+ "level": "C2",
+ "order": 0,
+ "title": "Zwischen den Zeilen",
+ "title_vi": "Đọc giữa các dòng",
+ "can_do_vi": [
+  "Tôi hiểu và tự dùng đúng tiểu từ tình thái như ja, doch, eben, halt, wohl.",
+  "Tôi nhận ra ẩn ý, mỉa mai và lời bóng gió trong hội thoại.",
+  "Tôi xoa dịu được tình huống tế nhị một cách khéo léo."
+ ],
+ "vocab": [
+  {
+   "id": "de-c2-u00-v01",
+   "lemma": "Andeutung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Andeutungen",
+   "meaning_vi": "lời ám chỉ, gợi ý bóng gió",
+   "examples": [
+    {
+     "de": "Er machte nur eine vage Andeutung über seine Pläne.",
+     "vi": "Anh ấy chỉ ám chỉ mơ hồ về kế hoạch của mình."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v02",
+   "lemma": "Unterton",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Untertöne",
+   "meaning_vi": "giọng ẩn ý, sắc thái ngầm",
+   "examples": [
+    {
+     "de": "In ihrer Antwort lag ein ironischer Unterton.",
+     "vi": "Trong câu trả lời của cô ấy có giọng mỉa mai ngầm."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v03",
+   "lemma": "Feingefühl",
+   "pos": "noun",
+   "gender": "n",
+   "article": "das",
+   "no_plural": true,
+   "meaning_vi": "sự tinh tế, nhạy cảm",
+   "examples": [
+    {
+     "de": "Beschwerden von Gästen verlangen viel Feingefühl.",
+     "vi": "Phàn nàn của khách đòi hỏi nhiều sự tinh tế."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v04",
+   "lemma": "Ironie",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự mỉa mai, châm biếm",
+   "examples": [
+    {
+     "de": "Nicht jeder versteht deutsche Ironie sofort.",
+     "vi": "Không phải ai cũng hiểu ngay lối mỉa mai của người Đức."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v05",
+   "lemma": "Gelassenheit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự điềm tĩnh",
+   "examples": [
+    {
+     "de": "Sie reagierte auf die Kritik mit großer Gelassenheit.",
+     "vi": "Cô ấy đón nhận lời phê bình với sự điềm tĩnh."
+    }
+   ],
+   "rule": "heit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v06",
+   "lemma": "Zwischenton",
+   "pos": "noun",
+   "gender": "m",
+   "article": "der",
+   "plural": "die Zwischentöne",
+   "meaning_vi": "sắc thái tinh tế (giữa hai thái cực)",
+   "examples": [
+    {
+     "de": "Wer nur Schwarz und Weiß sieht, überhört die Zwischentöne.",
+     "vi": "Ai chỉ thấy đen và trắng sẽ bỏ lỡ những sắc thái ở giữa."
+    }
+   ],
+   "rule": "compound",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v07",
+   "lemma": "Anspielung",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "plural": "die Anspielungen",
+   "meaning_vi": "lời nói bóng, ám chỉ",
+   "examples": [
+    {
+     "de": "Die Anspielung auf den letzten Urlaub verstand nur seine Frau.",
+     "vi": "Chỉ vợ anh ấy hiểu lời bóng gió về kỳ nghỉ trước."
+    }
+   ],
+   "rule": "ung",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v08",
+   "lemma": "Höflichkeit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "die",
+   "no_plural": true,
+   "meaning_vi": "sự lịch sự",
+   "examples": [
+    {
+     "de": "Aus Höflichkeit sagte niemand etwas.",
+     "vi": "Vì lịch sự nên không ai nói gì."
+    }
+   ],
+   "rule": "keit",
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v09",
+   "lemma": "andeuten",
+   "pos": "verb",
+   "praesens_3sg": "deutet an",
+   "perfekt": "hat angedeutet",
+   "separable": true,
+   "meaning_vi": "ám chỉ, nói bóng",
+   "examples": [
+    {
+     "de": "Der Chef hat angedeutet, dass sich etwas ändern wird.",
+     "vi": "Sếp đã ám chỉ rằng sẽ có điều gì đó thay đổi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v10",
+   "lemma": "missdeuten",
+   "pos": "verb",
+   "praesens_3sg": "missdeutet",
+   "perfekt": "hat missdeutet",
+   "meaning_vi": "hiểu sai ý",
+   "examples": [
+    {
+     "de": "Der Gast hat meine Bemerkung leider missdeutet.",
+     "vi": "Tiếc là khách đã hiểu sai lời nhận xét của tôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v11",
+   "lemma": "beschwichtigen",
+   "pos": "verb",
+   "praesens_3sg": "beschwichtigt",
+   "perfekt": "hat beschwichtigt",
+   "meaning_vi": "xoa dịu, làm nguôi",
+   "examples": [
+    {
+     "de": "Die Reiseleiterin versuchte, die verärgerten Gäste zu beschwichtigen.",
+     "vi": "Hướng dẫn viên cố xoa dịu những vị khách đang bực mình."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v12",
+   "lemma": "einlenken",
+   "pos": "verb",
+   "praesens_3sg": "lenkt ein",
+   "perfekt": "hat eingelenkt",
+   "separable": true,
+   "meaning_vi": "nhượng bộ, dịu giọng",
+   "examples": [
+    {
+     "de": "Nach langem Streit lenkte der Hotelmanager schließlich ein.",
+     "vi": "Sau hồi tranh cãi dài, quản lý khách sạn cuối cùng cũng nhượng bộ."
+    }
+   ],
+   "forms": [
+    "lenkte"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v13",
+   "lemma": "unterschwellig",
+   "pos": "adj",
+   "meaning_vi": "ngấm ngầm, âm ỉ",
+   "examples": [
+    {
+     "de": "Zwischen den Kollegen gab es einen unterschwelligen Konflikt.",
+     "vi": "Giữa các đồng nghiệp có một mâu thuẫn ngấm ngầm."
+    }
+   ],
+   "forms": [
+    "unterschwelligen"
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v14",
+   "lemma": "beiläufig",
+   "pos": "adj",
+   "meaning_vi": "tiện thể, như vô tình",
+   "examples": [
+    {
+     "de": "Ganz beiläufig erwähnte sie, dass sie kündigen will.",
+     "vi": "Cô ấy nhắc như vô tình rằng mình muốn nghỉ việc."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v15",
+   "lemma": "taktvoll",
+   "pos": "adj",
+   "meaning_vi": "khéo léo, tế nhị",
+   "examples": [
+    {
+     "de": "Er wies den Gast taktvoll auf seinen Fehler hin.",
+     "vi": "Anh ấy khéo léo chỉ ra lỗi của khách."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "de-c2-u00-v16",
+   "lemma": "zweideutig",
+   "pos": "adj",
+   "meaning_vi": "nước đôi, hai nghĩa",
+   "examples": [
+    {
+     "de": "Seine Antwort war absichtlich zweideutig.",
+     "vi": "Câu trả lời của anh ta cố tình nước đôi."
+    }
+   ],
+   "cognate_group": null,
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
+  }
+ ],
+ "can_do": [
+  "Ich kann Modalpartikeln wie ja, doch, eben, halt und wohl verstehen und selbst passend einsetzen.",
+  "Ich kann Untertöne, Ironie und Andeutungen in Gesprächen erkennen.",
+  "Ich kann heikle Situationen taktvoll und mit Feingefühl entschärfen."
+ ],
+ "grammar": {
+  "id": "de-g-modalpartikeln",
+  "title": "Modalpartikeln",
+  "title_vi": "Tiểu từ tình thái",
+  "explain": [
+   "Modalpartikeln ändern nicht die Information eines Satzes, sondern die Haltung des Sprechers: Überraschung, Ungeduld, Beruhigung oder Gemeinsamkeit. Sie stehen im Mittelfeld und sind unbetont.",
+   "ja: Das Bekannte wird betont, oft mit Erstaunen: Das ist ja teuer! / Sie wissen ja, dass wir morgen früh abfahren.",
+   "doch: Widerspruch oder Erinnerung: Das habe ich dir doch gesagt! Im Imperativ macht doch eine Bitte dringlicher oder freundlicher: Kommen Sie doch herein!",
+   "eben / halt: Etwas ist nicht zu ändern: Das ist eben so. / Dann nehmen wir halt den späteren Bus. In offiziellen Briefen verzichtet man auf diese Partikeln.",
+   "wohl: Vermutung: Er wird wohl den Zug verpasst haben. schon: Beruhigung: Das klappt schon!",
+   "eigentlich: Themawechsel oder vorsichtige Frage: Wie spät ist es eigentlich? bloß / nur: Warnung oder starker Wunsch: Fass das bloß nicht an! Wenn ich bloß mehr Zeit hätte!"
+  ],
+  "explain_vi": [
+   "Tiểu từ tình thái không đổi thông tin của câu mà thể hiện thái độ người nói: ngạc nhiên, sốt ruột, trấn an hay \"ai cũng biết rồi\". Chúng đứng ở giữa câu và không nhấn giọng.",
+   "ja: nhấn điều đã biết, thường kèm ngạc nhiên: Das ist ja teuer! (Đắt thế cơ à!) / Sie wissen ja… (Quý vị biết rồi đấy…).",
+   "doch: phản bác hoặc nhắc lại: Das habe ich dir doch gesagt! (Tao nói rồi mà!). Trong câu mệnh lệnh, doch làm lời mời thân thiện hơn: Kommen Sie doch herein! (Mời vào đi ạ!).",
+   "eben / halt: chuyện không đổi được, đành chấp nhận: Das ist eben so (Nó là thế mà). Trong thư trang trọng thì không dùng các tiểu từ này.",
+   "wohl: phỏng đoán (chắc là). schon: trấn an (rồi sẽ ổn thôi).",
+   "eigentlich: đổi chủ đề hoặc hỏi nhẹ nhàng (mà này, rốt cuộc). bloß / nur: cảnh báo hoặc mong ước mạnh (đừng có mà…, giá mà…)."
+  ],
+  "table": {
+   "head": [
+    "Partikel",
+    "Haltung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "ja",
+     "Erstaunen / Bekanntes",
+     "Das ist ja unglaublich!"
+    ],
+    [
+     "doch",
+     "Widerspruch / freundliche Bitte",
+     "Setzen Sie sich doch!"
+    ],
+    [
+     "eben / halt",
+     "Resignation",
+     "Dann warten wir eben."
+    ],
+    [
+     "wohl",
+     "Vermutung",
+     "Sie ist wohl krank."
+    ],
+    [
+     "schon",
+     "Beruhigung",
+     "Das wird schon."
+    ],
+    [
+     "eigentlich",
+     "Themawechsel",
+     "Woher kommen Sie eigentlich?"
+    ],
+    [
+     "bloß",
+     "Warnung / Wunsch",
+     "Vergiss bloß den Pass nicht!"
+    ]
+   ]
+  },
+  "compare_vi": "Tiếng Việt có tiểu từ cuối câu rất giống: \"mà\", \"đấy\", \"đi\", \"chứ\", \"chắc\", \"thôi\". Ví dụ Kommen Sie doch herein! ≈ \"Mời vào đi ạ!\", Das ist eben so ≈ \"Thì nó thế mà\". Khác ở chỗ tiểu từ tiếng Đức đứng giữa câu, sau động từ và đại từ, không ở cuối. Lỗi hay gặp: nhấn giọng vào tiểu từ (thành nghĩa khác: DOCH = \"có chứ\"), dùng halt trong văn viết trang trọng, và đặt tiểu từ ở đầu câu.",
+  "correct": [
+   "Kommen Sie doch herein!",
+   "Das ist ja eine schöne Überraschung!",
+   "Dann nehmen wir eben den nächsten Zug.",
+   "Wo ist eigentlich der Reiseleiter?"
+  ],
+  "wrong": [
+   {
+    "text": "Doch kommen Sie herein!",
+    "fix": "Kommen Sie doch herein!",
+    "why_vi": "Tiểu từ không đứng đầu câu; đặt sau động từ và chủ ngữ."
+   },
+   {
+    "text": "Sehr geehrte Damen und Herren, wir können halt keine Zimmer mehr anbieten.",
+    "fix": "Sehr geehrte Damen und Herren, leider können wir keine Zimmer mehr anbieten.",
+    "why_vi": "halt quá thân mật cho thư trang trọng."
+   },
+   {
+    "text": "Er hat wohl gestern angerufen, ich habe es gesehen.",
+    "fix": "Er hat gestern angerufen, ich habe es gesehen.",
+    "why_vi": "Đã chắc chắn (tự thấy) thì không dùng wohl (chỉ phỏng đoán)."
+   },
+   {
+    "text": "Vergiss nicht bloß den Pass!",
+    "fix": "Vergiss bloß den Pass nicht!",
+    "why_vi": "bloß đứng trước phần cần nhấn, nicht ở cuối."
+   }
+  ]
+ },
+ "listening": {
+  "title_vi": "Ở quầy lễ tân: khách nói một đằng, nghĩ một nẻo",
+  "lines": [
+   {
+    "speaker": "Gast",
+    "text": "Das Zimmer ist ja wirklich… gemütlich. Man kann die Wände fast von beiden Seiten berühren.",
+    "vi": "Phòng đúng là… ấm cúng thật. Gần như chạm được cả hai bức tường."
+   },
+   {
+    "speaker": "Rezeptionistin",
+    "text": "Oh, ich höre da einen gewissen Unterton. Ist das Zimmer zu klein für Sie?",
+    "vi": "Ồ, tôi nghe có chút ẩn ý. Phòng quá nhỏ với ông phải không ạ?"
+   },
+   {
+    "speaker": "Gast",
+    "text": "Na ja, ich hatte eigentlich ein Doppelzimmer mit Blick aufs Meer gebucht.",
+    "vi": "Thì là, thật ra tôi đặt phòng đôi nhìn ra biển."
+   },
+   {
+    "speaker": "Rezeptionistin",
+    "text": "Das tut mir leid. Setzen Sie sich doch einen Moment, ich schaue sofort nach.",
+    "vi": "Tôi rất tiếc. Mời ông ngồi một chút, tôi kiểm tra ngay."
+   },
+   {
+    "speaker": "Rezeptionistin",
+    "text": "Sie haben recht. Es gibt noch ein Zimmer im vierten Stock, das ist halt etwas lauter. Aber die Aussicht ist wunderbar.",
+    "vi": "Ông nói đúng. Còn một phòng tầng bốn, có điều hơi ồn hơn. Nhưng cảnh thì tuyệt."
+   }
+  ],
+  "questions": [
+   {
+    "q_vi": "Wie meint der Gast das Wort \"gemütlich\"?",
+    "options": [
+     "ironisch: das Zimmer ist zu klein",
+     "ehrlich: er findet es schön",
+     "als Frage"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was hatte der Gast gebucht?",
+    "options": [
+     "ein Doppelzimmer mit Meerblick",
+     "ein Einzelzimmer",
+     "ein Zimmer im vierten Stock"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Welchen Nachteil hat das neue Zimmer?",
+    "options": [
+     "Es ist etwas lauter.",
+     "Es hat keinen Blick.",
+     "Es ist teurer."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài báo: Những từ nhỏ làm nên giọng điệu",
+  "text": "Kleine Wörter, große Wirkung\nWer Deutsch als Fremdsprache lernt, hält Wörter wie \"ja\", \"doch\" oder \"halt\" anfangs für überflüssig. Lässt man sie weg, bleibt die Information schließlich dieselbe. Und doch klingt ein Satz ohne sie oft kühl, beinahe unhöflich. \"Kommen Sie herein\" ist eine Aufforderung; \"Kommen Sie doch herein\" ist eine Einladung. Gerade im Tourismus, wo Gäste den Ton einer Antwort sehr genau wahrnehmen, machen diese kleinen Wörter einen großen Unterschied. Schwierig ist allerdings, dass dieselbe Partikel je nach Betonung und Situation ganz verschiedene Zwischentöne transportieren kann. Lehrbücher behandeln sie deshalb oft nur am Rande. Wer sie beherrschen will, muss vor allem zuhören: in Filmen, im Alltag, in Gesprächen an der Hotelrezeption.",
+  "vi": "Từ nhỏ, tác dụng lớn\nNgười học tiếng Đức lúc đầu thường cho rằng những từ như ja, doch hay halt là thừa. Bỏ chúng đi thì thông tin vẫn vậy. Thế nhưng câu thiếu chúng thường nghe lạnh lùng, gần như bất lịch sự. \"Kommen Sie herein\" là một mệnh lệnh; \"Kommen Sie doch herein\" là lời mời. Nhất là trong du lịch, nơi khách cảm nhận rất rõ giọng điệu câu trả lời, những từ nhỏ này tạo khác biệt lớn. Khó ở chỗ cùng một tiểu từ, tùy cách nhấn và tình huống, có thể mang sắc thái rất khác nhau. Vì vậy sách giáo khoa thường chỉ nói qua. Muốn thành thạo thì phải nghe nhiều: trong phim, đời thường, ở quầy lễ tân.",
+  "questions": [
+   {
+    "q_vi": "Warum halten Lernende Modalpartikeln anfangs für überflüssig?",
+    "options": [
+     "Weil die Information ohne sie gleich bleibt.",
+     "Weil sie falsch sind.",
+     "Weil Deutsche sie selten benutzen."
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was ist der Unterschied zwischen den beiden Beispielsätzen?",
+    "options": [
+     "Aufforderung gegenüber Einladung",
+     "Frage gegenüber Antwort",
+     "Gegenwart gegenüber Vergangenheit"
+    ],
+    "answer": 0
+   },
+   {
+    "q_vi": "Was empfiehlt der Autor?",
+    "options": [
+     "viel zuhören",
+     "Regeln auswendig lernen",
+     "die Partikeln vermeiden"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "speaking": {
+  "sentences": [
+   {
+    "text": "Kommen Sie doch herein!",
+    "vi": "Mời vào đi ạ!"
+   },
+   {
+    "text": "Das ist ja eine schöne Überraschung!",
+    "vi": "Bất ngờ thú vị quá!"
+   },
+   {
+    "text": "Dann nehmen wir eben den nächsten Zug.",
+    "vi": "Thì mình đi chuyến tàu sau vậy."
+   },
+   {
+    "text": "Keine Sorge, das klappt schon.",
+    "vi": "Đừng lo, rồi sẽ ổn thôi."
+   },
+   {
+    "text": "Woher kommen Sie eigentlich?",
+    "vi": "Mà ông bà từ đâu tới ạ?"
+   }
+  ]
+ },
+ "practice": {
+  "build": [
+   {
+    "answer": "Setzen Sie sich doch!",
+    "vi": "Mời ngồi đi ạ!"
+   },
+   {
+    "answer": "Das ist ja unglaublich!",
+    "vi": "Không thể tin nổi!"
+   },
+   {
+    "answer": "Dann warten wir eben.",
+    "vi": "Thì mình chờ vậy."
+   },
+   {
+    "answer": "Sie ist wohl krank.",
+    "vi": "Chắc cô ấy ốm."
+   },
+   {
+    "answer": "Vergiss bloß den Pass nicht!",
+    "vi": "Đừng có quên hộ chiếu đấy!"
+   }
+  ],
+  "gap": [
+   {
+    "text": "Kommen Sie ___ herein! (freundliche Einladung)",
+    "vi": "Mời vào đi ạ!",
+    "options": [
+     "doch",
+     "wohl",
+     "eben"
+    ],
+    "answer": "doch",
+    "hint_vi": "lời mời thân thiện → doch"
+   },
+   {
+    "text": "Der Bus ist weg. Dann gehen wir ___ zu Fuß.",
+    "vi": "Xe buýt đi mất rồi. Thì mình đi bộ vậy.",
+    "options": [
+     "eben",
+     "ja",
+     "bloß"
+    ],
+    "answer": "eben",
+    "hint_vi": "chấp nhận điều không đổi được → eben"
+   },
+   {
+    "text": "Er ist nicht da. Er hat ___ den Termin vergessen.",
+    "vi": "Anh ấy không có đây. Chắc là quên lịch hẹn.",
+    "options": [
+     "wohl",
+     "doch",
+     "halt"
+    ],
+    "answer": "wohl",
+    "hint_vi": "phỏng đoán → wohl"
+   },
+   {
+    "text": "Das ist ___ ein tolles Hotel!",
+    "vi": "Khách sạn tuyệt thật đấy!",
+    "options": [
+     "ja",
+     "eigentlich",
+     "bloß"
+    ],
+    "answer": "ja",
+    "hint_vi": "ngạc nhiên thích thú → ja"
+   },
+   {
+    "text": "Wie heißen Sie ___?",
+    "vi": "Mà anh tên là gì nhỉ?",
+    "options": [
+     "eigentlich",
+     "eben",
+     "schon"
+    ],
+    "answer": "eigentlich",
+    "hint_vi": "hỏi nhẹ nhàng, đổi chủ đề → eigentlich"
+   },
+   {
+    "text": "Keine Angst, das schaffst du ___!",
+    "vi": "Đừng sợ, mày làm được mà!",
+    "options": [
+     "schon",
+     "wohl",
+     "ja"
+    ],
+    "answer": "schon",
+    "hint_vi": "trấn an → schon"
+   }
+  ],
+  "dictation": [
+   {
+    "text": "Kommen Sie doch herein.",
+    "vi": "Mời vào đi ạ."
+   },
+   {
+    "text": "In ihrer Antwort lag ein ironischer Unterton.",
+    "vi": "Trong câu trả lời có giọng mỉa mai ngầm."
+   },
+   {
+    "text": "Das klappt schon.",
+    "vi": "Rồi sẽ ổn thôi."
+   }
+  ],
+  "dialogue": {
+   "title_vi": "Xoa dịu vị khách đang bực",
+   "scene_vi": "Ông Krüger phải chờ xe đón ở sân bay Đà Nẵng 40 phút. Mày là hướng dẫn viên.",
+   "turns": [
+    {
+     "speaker": "Herr Krüger",
+     "text": "Na, das ist ja ein toller Service. Vierzig Minuten warten, wunderbar.",
+     "vi": "Chà, dịch vụ tuyệt quá ha. Chờ bốn mươi phút, hay thật."
+    },
+    {
+     "choose": [
+      {
+       "text": "Es tut mir wirklich leid, Herr Krüger. Der Fahrer stand im Stau. Setzen Sie sich doch, ich hole Ihnen ein Wasser.",
+       "ok": true,
+       "why_vi": "Nhận ra mỉa mai, xin lỗi, giải thích, mời thân thiện với doch."
+      },
+      {
+       "text": "Danke, das freut mich sehr!",
+       "ok": false,
+       "why_vi": "Hiểu nhầm lời mỉa mai thành lời khen."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krüger",
+     "text": "Stau, Stau… Das sagen Sie wohl jedem.",
+     "vi": "Tắc đường, tắc đường… Chắc cô nói với ai cũng thế."
+    },
+    {
+     "choose": [
+      {
+       "text": "Ich verstehe Ihren Ärger. Ich will Ihnen nichts beschönigen: Das hätte nicht passieren dürfen. Als kleine Entschädigung lädt die Agentur Sie heute zum Abendessen ein.",
+       "ok": true,
+       "why_vi": "Thừa nhận, không đổ lỗi, đưa phương án bù."
+      },
+      {
+       "text": "Das ist halt so in Vietnam.",
+       "ok": false,
+       "why_vi": "halt nghe phó mặc, càng làm khách bực."
+      }
+     ]
+    },
+    {
+     "speaker": "Herr Krüger",
+     "text": "Na gut. Das klingt schon besser.",
+     "vi": "Thôi được. Nghe khá hơn rồi đấy."
+    },
+    {
+     "choose": [
+      {
+       "text": "Schön! Dann fahren wir jetzt los. Das Hotel ist nur zwanzig Minuten entfernt.",
+       "ok": true,
+       "why_vi": "Chuyển sang việc tiếp theo, giọng tích cực."
+      },
+      {
+       "text": "Sehen Sie, ich habe es Ihnen doch gesagt!",
+       "ok": false,
+       "why_vi": "doch phản bác ở đây nghe như kẻ cả."
+      }
+     ]
+    }
+   ]
+  },
+  "fix": [
+   {
+    "words": [
+     "Doch",
+     "kommen",
+     "Sie",
+     "herein!"
+    ],
+    "wrong": 0,
+    "fix": "Bitte",
+    "why_vi": "doch không đứng đầu câu mời; dùng Bitte hoặc đặt doch sau Sie."
+   },
+   {
+    "words": [
+     "Ich",
+     "habe",
+     "es",
+     "selbst",
+     "gesehen:",
+     "Er",
+     "ist",
+     "wohl",
+     "abgereist."
+    ],
+    "wrong": 7,
+    "fix": "schon",
+    "why_vi": "Đã tự thấy thì không phỏng đoán bằng wohl; schon = đã rồi."
+   },
+   {
+    "words": [
+     "Keine",
+     "Sorge,",
+     "das",
+     "klappt",
+     "bloß!"
+    ],
+    "wrong": 4,
+    "fix": "schon",
+    "why_vi": "Trấn an → schon; bloß dùng để cảnh báo."
+   },
+   {
+    "words": [
+     "Der",
+     "Zug",
+     "ist",
+     "weg.",
+     "Dann",
+     "warten",
+     "wir",
+     "ja."
+    ],
+    "wrong": 7,
+    "fix": "eben",
+    "why_vi": "Chấp nhận điều không đổi được → eben."
+   }
+  ]
+ },
+ "test": {
+  "pass": 0.8,
+  "items": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Setzen Sie sich ___! (lời mời thân thiện)",
+    "options": [
+     "doch",
+     "wohl",
+     "eben"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Er antwortet nicht. Er schläft ___ schon.",
+    "options": [
+     "wohl",
+     "doch",
+     "bloß"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Das ist ___ teuer! (ngạc nhiên)",
+    "options": [
+     "ja",
+     "eben",
+     "eigentlich"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Chọn câu đúng:",
+    "options": [
+     "Vergiss bloß den Schlüssel nicht!",
+     "Bloß vergiss den Schlüssel nicht!",
+     "Vergiss nicht bloß den Schlüssel!"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q_vi": "Tiểu từ nào KHÔNG hợp với thư trang trọng?",
+    "options": [
+     "halt",
+     "leider",
+     "gern"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"beschwichtigen\" nghĩa là gì?",
+    "options": [
+     "xoa dịu",
+     "ám chỉ",
+     "nhượng bộ"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q_vi": "\"unterschwellig\" nghĩa là gì?",
+    "options": [
+     "ngấm ngầm",
+     "khéo léo",
+     "đa nghĩa"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"sự điềm tĩnh\" (có mạo từ)",
+    "answer": [
+     "die Gelassenheit"
+    ]
+   },
+   {
+    "type": "type",
+    "skill": "vocab",
+    "q_vi": "Gõ tiếng Đức: \"lời ám chỉ\" (có mạo từ)",
+    "answer": [
+     "die Andeutung",
+     "die Anspielung"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Das Zimmer ist ja wirklich gemütlich. Man kann die Wände fast von beiden Seiten berühren.",
+    "q_vi": "Người nói thấy phòng thế nào?",
+    "options": [
+     "quá nhỏ (mỉa mai)",
+     "rất đẹp",
+     "quá ồn"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "audio": "Der Bus ist weg. Dann gehen wir eben zu Fuß.",
+    "q_vi": "Họ sẽ làm gì?",
+    "options": [
+     "đi bộ",
+     "chờ xe buýt sau",
+     "đi taxi"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "passage": "\"Kommen Sie herein\" ist eine Aufforderung; \"Kommen Sie doch herein\" ist eine Einladung.",
+    "q_vi": "Was bewirkt \"doch\" hier?",
+    "options": [
+     "Es macht den Satz freundlicher.",
+     "Es macht den Satz negativ.",
+     "Es macht den Satz zur Frage."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "review_from": []
+}

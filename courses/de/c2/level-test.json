@@ -1,0 +1,83 @@
+{
+  "id": "de-c2-level",
+  "course": "de",
+  "level": "C2",
+  "title_vi": "Thi thử cuối cấp C2",
+  "note_vi": "Mô phỏng 4 mô-đun của Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom theo trang thông tin của Goethe-Institut (đọc tháng 11/2026). Hören 35 phút: tin bài, phóng sự truyền thông, trò chuyện thân mật, phỏng vấn chuyên gia. Lesen 80 phút: văn bản chuyên đề, bình luận, phóng sự, quảng cáo; phải hiểu cả ý ngầm. Schreiben 80 phút: viết lại một phần bài thuyết trình ngắn (Kurzreferat), rồi viết thư bạn đọc hoặc điểm sách. Sprechen 15 phút: thuyết trình về chủ đề phức tạp và giải thích khi được hỏi, rồi tranh luận ủng hộ – phản đối. Bài này rút gọn, câu hỏi do app tự viết; trang Goethe không ghi số từ của bài viết, số từ ở đây là gợi ý của app.",
+  "pass": 0.6,
+  "sections": [
+    {
+      "id": "lesen",
+      "title": "Lesen (Đọc)",
+      "skill": "reading",
+      "intro_vi": "Đọc bình luận, phóng sự và văn bản chuyên đề. Ở trình độ C2 cần nắm cả ý ngầm, giọng mỉa mai và lập trường của tác giả.",
+      "items": [
+        {"passage": "Natürlich ist es erfreulich, dass immer mehr Menschen die Welt entdecken wollen. Dass sie dabei vorzugsweise dieselben zehn Orte entdecken, zur selben Zeit und mit demselben Foto im Kopf, steht auf einem anderen Blatt.", "q_vi": "Welche Haltung hat der Autor?", "options": ["Er sieht den Massentourismus ironisch-kritisch.", "Er ist vom Reisen begeistert.", "Er findet Fotos unwichtig."], "answer": 0},
+        {"passage": "Natürlich ist es erfreulich, dass immer mehr Menschen die Welt entdecken wollen. Dass sie dabei vorzugsweise dieselben zehn Orte entdecken, zur selben Zeit und mit demselben Foto im Kopf, steht auf einem anderen Blatt.", "q_vi": "Was bedeutet \"steht auf einem anderen Blatt\" hier?", "options": ["Das ist eine andere, problematische Frage.", "Das steht in einem anderen Buch.", "Das ist unwichtig."], "answer": 0},
+        {"passage": "Kaum eröffnet, war das Museum bereits Gegenstand heftiger Debatten. Kritiker bemängelten, die Ausstellung verharmlose die Kolonialgeschichte; die Kuratoren hielten dagegen, man habe bewusst die Perspektive der Betroffenen in den Mittelpunkt gestellt.", "q_vi": "Wann begannen die Debatten?", "options": ["gleich nach der Eröffnung", "Jahre später", "vor der Eröffnung"], "answer": 0},
+        {"passage": "Kaum eröffnet, war das Museum bereits Gegenstand heftiger Debatten. Kritiker bemängelten, die Ausstellung verharmlose die Kolonialgeschichte; die Kuratoren hielten dagegen, man habe bewusst die Perspektive der Betroffenen in den Mittelpunkt gestellt.", "q_vi": "Wie verteidigen sich die Kuratoren?", "options": ["Sie hätten die Perspektive der Betroffenen betont.", "Sie hätten die Geschichte verharmlost.", "Sie hätten keine Zeit gehabt."], "answer": 0},
+        {"passage": "Vorausgesetzt, die Prognosen treffen zu, wird sich die Zahl der Flugreisenden bis 2040 verdoppelt haben. Infolgedessen müssten Flughäfen massiv ausgebaut werden – ein Szenario, das Klimaforscher für unvereinbar mit den Klimazielen halten.", "q_vi": "Unter welcher Bedingung verdoppelt sich die Zahl der Flugreisenden?", "options": ["wenn die Prognosen zutreffen", "wenn Flughäfen schließen", "wenn die Preise steigen"], "answer": 0},
+        {"passage": "Vorausgesetzt, die Prognosen treffen zu, wird sich die Zahl der Flugreisenden bis 2040 verdoppelt haben. Infolgedessen müssten Flughäfen massiv ausgebaut werden – ein Szenario, das Klimaforscher für unvereinbar mit den Klimazielen halten.", "q_vi": "Wie bewerten Klimaforscher dieses Szenario?", "options": ["als unvereinbar mit den Klimazielen", "als realistisch und gut", "als unwichtig"], "answer": 0},
+        {"passage": "Anzeige: Erleben Sie das authentische Vietnam – fernab der Touristenpfade! Kleine Gruppen, lokale Gastgeber, faire Preise. Mag die Anreise auch etwas länger dauern, die Begegnungen werden Sie nicht vergessen.", "q_vi": "Was räumt die Anzeige ein?", "options": ["dass die Anreise länger dauert", "dass die Preise hoch sind", "dass die Gruppen groß sind"], "answer": 0},
+        {"passage": "Man hätte die Bewohner der Altstadt frühzeitig einbeziehen müssen. Stattdessen wurden sie vor vollendete Tatsachen gestellt – ein Versäumnis, das die Stadt nun teuer zu stehen kommt.", "q_vi": "Was kritisiert der Text?", "options": ["Die Bewohner wurden nicht rechtzeitig beteiligt.", "Die Bewohner waren zu laut.", "Die Stadt hat zu viel Geld."], "answer": 0}
+      ]
+    },
+    {
+      "id": "hoeren",
+      "title": "Hören (Nghe)",
+      "skill": "listening",
+      "intro_vi": "Nghe tin bài, trò chuyện thân mật và phỏng vấn chuyên gia ở tốc độ tự nhiên. Chú ý tiểu từ tình thái và giọng điệu.",
+      "items": [
+        {"audio": "Frau: Na, das ist ja eine tolle Überraschung. Der Flug ist schon wieder verschoben. Mann: Tja, dann trinken wir eben noch einen Kaffee.", "q_vi": "Wie reagiert der Mann?", "options": ["gelassen, er nimmt es hin", "wütend", "überrascht und froh"], "answer": 0},
+        {"audio": "Frau: Na, das ist ja eine tolle Überraschung. Der Flug ist schon wieder verschoben.", "q_vi": "Wie meint die Frau \"tolle Überraschung\"?", "options": ["ironisch", "ehrlich erfreut", "als Frage"], "answer": 0},
+        {"audio": "Moderator: Frau Professor Wendt, hat die Globalisierung den Wohlstand gerecht verteilt? Professorin: Weltweit gesehen ist die Armut gesunken; nichtsdestotrotz hat die Ungleichheit innerhalb vieler Länder zugenommen.", "q_vi": "Was ist laut der Professorin innerhalb vieler Länder passiert?", "options": ["Die Ungleichheit hat zugenommen.", "Die Armut ist gestiegen.", "Der Wohlstand ist gleich verteilt."], "answer": 0},
+        {"audio": "Reporter: Rückblickend hätte man die Warnungen der Geologen ernster nehmen müssen, sagt der Bürgermeister heute. Das Hotel hätte an dieser Stelle nie gebaut werden dürfen.", "q_vi": "Was gibt der Bürgermeister zu?", "options": ["Man hätte die Warnungen ernster nehmen müssen.", "Die Geologen haben sich geirrt.", "Das Hotel ist sicher."], "answer": 0},
+        {"audio": "Mann: Kommst du am Samstag mit zur Ausstellung? Frau: Mal sehen. Eigentlich wollte ich ja lernen. Aber so spannend das Thema auch ist, ich bin einfach zu müde.", "q_vi": "Was will die Frau wahrscheinlich tun?", "options": ["nicht zur Ausstellung gehen", "sicher mitkommen", "die Ausstellung organisieren"], "answer": 0},
+        {"audio": "Experte: Bis 2030 wird man die meisten historischen Häuser restauriert haben, vorausgesetzt, die Finanzierung ist gesichert.", "q_vi": "Unter welcher Bedingung werden die Häuser restauriert sein?", "options": ["wenn die Finanzierung gesichert ist", "wenn mehr Touristen kommen", "wenn die Häuser verkauft werden"], "answer": 0},
+        {"audio": "Moderatorin: Ihr Buch wurde von der Kritik zunächst verrissen. Autor: Ja, aber genau betrachtet, hat mir das genützt. Die Leser wurden neugierig.", "q_vi": "Wie hat sich die schlechte Kritik ausgewirkt?", "options": ["positiv, die Leser wurden neugierig", "negativ, niemand kaufte das Buch", "gar nicht"], "answer": 0},
+        {"audio": "Frau: Was die Preise betrifft, so kann ich mich nicht beschweren. Aber der Service war, offen gesagt, eine Katastrophe.", "q_vi": "Womit war die Frau unzufrieden?", "options": ["mit dem Service", "mit den Preisen", "mit beidem"], "answer": 0}
+      ]
+    },
+    {
+      "id": "schreiben",
+      "title": "Schreiben (Viết)",
+      "skill": "writing",
+      "intro_vi": "Hai bài viết theo hai phần của đề Goethe C2: viết lại một đoạn thuyết trình ngắn, rồi viết thư bạn đọc (hoặc điểm sách).",
+      "tasks": [
+        {
+          "title_vi": "Teil 1: Viết lại đoạn thuyết trình (Kurzreferat)",
+          "prompt_vi": "Đoạn sau trong một bài thuyết trình viết theo văn danh từ, rất khó nghe. Hãy viết lại cho dễ hiểu bằng văn động từ, giữ nguyên nội dung: „Nach erfolgter Einführung des Pfandsystems auf der Insel kam es zu einer deutlichen Verringerung der Plastikabfälle. Trotz anfänglicher Skepsis der Händler erfolgte eine rasche Akzeptanz durch die Bevölkerung. Zur Sicherung des Erfolgs ist eine Ausweitung auf weitere Regionen geplant.“",
+          "checklist_vi": ["Đổi nach → nachdem (động từ cuối câu phụ, đúng thì)", "Đổi trotz → obwohl", "Đổi zur → um … zu", "Giữ nguyên nội dung, không thêm ý", "Chủ ngữ rõ ràng (die Händler, die Bevölkerung, man)", "Câu ngắn, dễ nghe khi đọc to"],
+          "sample": "Nachdem man auf der Insel ein Pfandsystem eingeführt hatte, ging der Plastikmüll deutlich zurück. Obwohl die Händler anfangs skeptisch waren, akzeptierte die Bevölkerung das System schnell. Um diesen Erfolg zu sichern, will man das System auf weitere Regionen ausweiten."
+        },
+        {
+          "title_vi": "Teil 2: Thư bạn đọc (gợi ý khoảng 350 từ)",
+          "prompt_vi": "Một tờ báo đăng bài „Zu viele Touristen – sollen Altstädte Eintritt verlangen?“. Viết thư bạn đọc: dẫn bài báo, nêu quan điểm, ít nhất hai lập luận có ví dụ (có thể lấy ví dụ ở Việt Nam), thừa nhận và đáp lại quan điểm đối lập, đưa đề xuất cụ thể. Dùng ngôn ngữ C2: was … betrifft, umso …, als, so … auch, mag … auch, hätte … müssen.",
+          "checklist_vi": ["Dẫn bài báo rõ ràng (tên bài, ngày)", "Nêu quan điểm ngay đầu", "Ít nhất hai lập luận, mỗi lập luận có ví dụ cụ thể", "Thừa nhận ý đối lập rồi đáp lại (Zwar …, doch …; so … auch)", "Dùng was … betrifft, umso …, als", "Có đề xuất cụ thể (Ich rege an, …)", "Văn phong khách quan, không quơ đũa cả nắm", "Khoảng 350 từ"],
+          "sample": "Mit großem Interesse habe ich Ihren Artikel „Zu viele Touristen – sollen Altstädte Eintritt verlangen?“ gelesen. Ich halte ein Eintrittsgeld für sinnvoll, sofern es klug gestaltet wird.\nWas die Finanzierung betrifft, so ist der Erhalt historischer Häuser teuer. Viele alte Gebäude in Hội An oder Huế wären ohne regelmäßige Restaurierung längst verfallen. Ein Eintrittsgeld, das direkt in die Pflege der Altstadt fließt, ist daher umso gerechtfertigter, als gerade die Besucher von diesem Erbe profitieren.\nZweitens kann ein Eintritt helfen, Besucherströme zu lenken. Wenn der Preis am Abend höher ist als am Vormittag, verteilen sich die Gäste besser über den Tag.\nZwar wenden Kritiker ein, eine Stadt sei kein Museum, und die Bewohner dürften nicht ausgesperrt werden. Dieser Einwand ist berechtigt. So wichtig er auch ist, er spricht nicht gegen eine Gebühr, sondern nur gegen eine schlecht durchdachte. Einheimische sollten selbstverständlich befreit sein.\nMan hätte, offen gesagt, schon vor Jahren über solche Modelle nachdenken müssen, bevor die Probleme so groß wurden. Ich rege daher an, ein Eintrittsgeld zunächst testweise einzuführen und die Einnahmen öffentlich nachvollziehbar zu machen. Nur so lässt sich das Vertrauen der Bevölkerung gewinnen."
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "title": "Sprechen (Nói)",
+      "skill": "speaking",
+      "intro_vi": "Đề thật là thi riêng từng người, khoảng 15 phút. Ở đây mày tự luyện: chuẩn bị, thu âm, nghe lại và tự chấm.",
+      "parts": [
+        {
+          "title_vi": "Teil 1: Thuyết trình + trả lời câu hỏi",
+          "prompt": "Thema: \"Globalisierung und Tourismus – Gewinn oder Verlust für lokale Kulturen?\" Halten Sie einen gut gegliederten Vortrag von etwa vier Minuten und erläutern Sie danach auf Nachfragen Ihre Argumentation.",
+          "prompt_vi": "Bố cục rõ (mở bài – thân bài – kết), có ví dụ cụ thể, thể hiện sắc thái (vorausgesetzt, nichtsdestotrotz, Futur II để phỏng đoán). Khi được hỏi lại thì giải thích sâu hơn, không lặp lại.",
+          "sample": "Ich möchte heute der Frage nachgehen, ob die Globalisierung des Tourismus lokale Kulturen eher bereichert oder bedroht. Zunächst skizziere ich die Entwicklung, danach wäge ich Vor- und Nachteile ab, und abschließend nenne ich meine eigene Position. Durch Billigflüge und soziale Medien sind auch abgelegene Orte weltweit bekannt geworden. Viele Gemeinden profitieren davon: Handwerkstraditionen, die schon fast verschwunden waren, werden wiederbelebt, weil Touristen sie schätzen. Nichtsdestotrotz besteht die Gefahr, dass Kultur zur Kulisse wird – Feste werden für Besucher inszeniert, statt für die Gemeinschaft gefeiert. Meine Position ist daher differenziert: Der Tourismus kann Kulturen stärken, vorausgesetzt, die Einheimischen bestimmen selbst, was sie zeigen und was nicht."
+        },
+        {
+          "title_vi": "Teil 2: Tranh luận ủng hộ – phản đối",
+          "prompt": "Diskussion: \"Sollten Flugreisen unter 1000 Kilometern verboten werden?\" Vertreten Sie Ihre Meinung, reagieren Sie auf Gegenargumente und versuchen Sie, Ihren Gesprächspartner zu überzeugen.",
+          "prompt_vi": "Thừa nhận ý đúng của đối phương (Da kann ich Ihnen nur beipflichten, allerdings …), phản bác có lý lẽ, dùng cấu trúc nhượng bộ C2 và cố thuyết phục.",
+          "sample": "Ein generelles Verbot halte ich für zu radikal. – Da kann ich Ihnen nur teilweise beipflichten. Gerade auf kurzen Strecken ist der Zug oft kaum langsamer. – Mag das in Europa auch stimmen, in Vietnam dauert die Bahnfahrt von Hanoi nach Saigon über dreißig Stunden. – Ein triftiges Argument. Gleichwohl könnte man Kurzstreckenflüge zumindest dort verbieten, wo es schnelle Zugverbindungen gibt. – Auf diesen Kompromiss könnte ich mich einlassen."
+        }
+      ],
+      "checklist_vi": ["Thuyết trình có bố cục rõ và từ nối mạch lạc", "Giải thích sâu khi được hỏi, không lặp ý", "Thừa nhận ý đối phương trước khi phản bác", "Dùng cấu trúc C2 (mag … auch, so … auch, gleichwohl, vorausgesetzt)", "Có ví dụ cụ thể, nêu được sắc thái", "Nói trôi chảy, tự nhiên, đúng văn phong"]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "id": "de-c2-u05",
+  "level": "C2",
+  "order": 5,
+  "title": "Stilebenen",
+  "title_vi": "Các tầng văn phong",
+  "can_do": [
+    "Ich kann gehobene, neutrale und umgangssprachliche Ausdrücke unterscheiden.",
+    "Ich kann ein und denselben Inhalt in verschiedenen Stilebenen formulieren.",
+    "Ich kann Floskeln und geschraubte Formulierungen erkennen und vermeiden."
+  ],
+  "can_do_vi": [
+    "Tôi phân biệt được từ trang trọng, trung tính và khẩu ngữ.",
+    "Tôi diễn đạt cùng một nội dung theo nhiều tầng văn phong khác nhau.",
+    "Tôi nhận ra và tránh được sáo ngữ và lối diễn đạt kiểu cách."
+  ],
+  "vocab": [
+    {
+      "noun": "Stilebene",
+      "g": "f",
+      "pl": "Stilebenen",
+      "vi": "tầng văn phong",
+      "ex": "Ein guter Text bleibt auf einer Stilebene.",
+      "exvi": "Một văn bản tốt giữ nguyên một tầng văn phong.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Umgangssprache",
+      "g": "f",
+      "pl": "Umgangssprachen",
+      "vi": "khẩu ngữ, ngôn ngữ đời thường",
+      "ex": "\"Kriegen\" statt \"bekommen\" ist Umgangssprache.",
+      "exvi": "Dùng \"kriegen\" thay cho \"bekommen\" là khẩu ngữ.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Ausdrucksweise",
+      "g": "f",
+      "pl": "Ausdrucksweisen",
+      "vi": "cách diễn đạt",
+      "ex": "Seine Ausdrucksweise ist für einen Geschäftsbrief zu locker.",
+      "exvi": "Cách diễn đạt của anh ấy quá thoải mái cho thư công việc.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Wortwahl",
+      "g": "f",
+      "nopl": true,
+      "vi": "cách chọn từ",
+      "ex": "Achten Sie bei Beschwerden auf eine sachliche Wortwahl.",
+      "exvi": "Khi xử lý phàn nàn, hãy chú ý chọn từ khách quan.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Jargon",
+      "g": "m",
+      "pl": "Jargons",
+      "vi": "biệt ngữ (của một nhóm, ngành)",
+      "ex": "Im Jargon der Reisebranche heißt das \"Overbooking\".",
+      "exvi": "Trong biệt ngữ ngành du lịch, cái đó gọi là \"overbooking\"."
+    },
+    {
+      "noun": "Floskel",
+      "g": "f",
+      "pl": "Floskeln",
+      "vi": "câu sáo rỗng",
+      "ex": "\"Wir bitten um Ihr Verständnis\" ist oft nur eine Floskel.",
+      "exvi": "\"Mong quý khách thông cảm\" thường chỉ là câu sáo rỗng."
+    },
+    {
+      "noun": "Mundart",
+      "g": "f",
+      "pl": "Mundarten",
+      "vi": "phương ngữ",
+      "ex": "In den Dörfern spricht man noch Mundart.",
+      "exvi": "Ở các làng người ta vẫn nói phương ngữ.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Anrede",
+      "g": "f",
+      "pl": "Anreden",
+      "vi": "cách xưng hô, lời chào đầu thư",
+      "ex": "Die richtige Anrede ist im Deutschen sehr wichtig.",
+      "exvi": "Xưng hô đúng rất quan trọng trong tiếng Đức.",
+      "rule": "e"
+    },
+    {
+      "verb": "speisen",
+      "p3": "speist",
+      "pf": "hat gespeist",
+      "vi": "dùng bữa (trang trọng)",
+      "ex": "Im Restaurant des Hotels speisen Sie mit Blick auf den Fluss.",
+      "exvi": "Ở nhà hàng khách sạn, quý khách dùng bữa với tầm nhìn ra sông."
+    },
+    {
+      "verb": "entgegennehmen",
+      "sep": true,
+      "p3": "nimmt entgegen",
+      "pf": "hat entgegengenommen",
+      "vi": "tiếp nhận (trang trọng)",
+      "ex": "Die Rezeption nimmt Ihre Wünsche gern entgegen.",
+      "exvi": "Lễ tân xin tiếp nhận mọi yêu cầu của quý khách.",
+      "forms": [
+        "nimmt"
+      ]
+    },
+    {
+      "verb": "loslegen",
+      "sep": true,
+      "p3": "legt los",
+      "pf": "hat losgelegt",
+      "vi": "bắt tay vào làm (khẩu ngữ)",
+      "ex": "Alles klar, dann legen wir los!",
+      "exvi": "Rồi, vậy mình bắt đầu thôi!",
+      "forms": [
+        "legen"
+      ]
+    },
+    {
+      "verb": "ersuchen",
+      "p3": "ersucht",
+      "pf": "hat ersucht",
+      "vi": "yêu cầu, đề nghị (rất trang trọng)",
+      "ex": "Die Gäste werden ersucht, das Rauchverbot zu beachten.",
+      "exvi": "Đề nghị quý khách tuân thủ lệnh cấm hút thuốc."
+    },
+    {
+      "word": "gehoben",
+      "pos": "adj",
+      "vi": "trang trọng, văn hoa",
+      "ex": "\"Speisen\" ist gehoben, \"essen\" ist neutral.",
+      "exvi": "\"Speisen\" là trang trọng, \"essen\" là trung tính."
+    },
+    {
+      "word": "salopp",
+      "pos": "adj",
+      "vi": "suồng sã",
+      "ex": "Diese Formulierung ist für eine Bewerbung zu salopp.",
+      "exvi": "Cách diễn đạt này quá suồng sã cho thư xin việc."
+    },
+    {
+      "word": "derb",
+      "pos": "adj",
+      "vi": "thô (lời nói)",
+      "ex": "Sein Humor ist manchmal etwas derb.",
+      "exvi": "Kiểu hài hước của anh ấy đôi khi hơi thô."
+    },
+    {
+      "word": "geschraubt",
+      "pos": "adj",
+      "vi": "kiểu cách, cầu kỳ quá mức",
+      "ex": "Der Brief klingt geschraubt und unpersönlich.",
+      "exvi": "Lá thư nghe kiểu cách và thiếu tình người."
+    }
+  ],
+  "grammar": {
+    "id": "de-g-stilebenen",
+    "title": "Stilebenen: gehoben – neutral – umgangssprachlich",
+    "title_vi": "Tầng văn phong: trang trọng – trung tính – khẩu ngữ",
+    "explain": [
+      "Viele Inhalte lassen sich auf drei Stilebenen ausdrücken. Gehoben: in offiziellen Texten, Speisekarten, Festreden. Neutral: in den meisten Situationen. Umgangssprachlich: unter Freunden und in Chats.",
+      "Beispiele: speisen – essen – futtern · erhalten – bekommen – kriegen · beginnen – anfangen – loslegen. Noch lockerer (salopp) ist zum Beispiel die Kohle für Geld.",
+      "Gehobene Texte nutzen oft Nominalstil, Passiv und Konjunktiv: Die Gäste werden ersucht, … / Wir würden uns freuen, wenn … Umgangssprache nutzt Verkürzungen und Partikeln: Haste mal 'ne Minute?",
+      "Ein häufiger Fehler ist der Stilbruch: Ein Satz mischt zwei Ebenen. \"Sehr geehrter Herr Lang, ich krieg leider keine Kohle zurück\" wirkt unfreiwillig komisch.",
+      "Auch zu gehobene Sprache kann schaden: Ein geschraubter Text voller Floskeln wirkt distanziert. Für die meisten Gästebriefe ist ein freundlicher, neutraler Stil am besten.",
+      "Wörterbücher wie der Duden markieren die Stilebene: gehoben, umgangssprachlich, salopp, derb. Achten Sie auf diese Angaben, bevor Sie ein neues Wort verwenden."
+    ],
+    "explain_vi": [
+      "Nhiều nội dung có thể nói theo ba tầng. Trang trọng: văn bản chính thức, thực đơn, diễn văn. Trung tính: hầu hết tình huống. Khẩu ngữ: giữa bạn bè, nhắn tin.",
+      "Ví dụ: speisen – essen – futtern (dùng bữa – ăn – chén) · erhalten – bekommen – kriegen (nhận) · beginnen – anfangen – loslegen (bắt đầu). Suồng sã hơn nữa (salopp) là die Kohle (\"xèng\") để chỉ tiền.",
+      "Văn trang trọng hay dùng văn danh từ, bị động và Konjunktiv: Die Gäste werden ersucht… (Đề nghị quý khách…). Khẩu ngữ dùng rút gọn và tiểu từ: Haste mal 'ne Minute? (Rảnh một phút không?).",
+      "Lỗi hay gặp là trộn tầng văn phong trong một câu: \"Kính gửi ông Lang, tôi chả được hoàn xèng nào\" nghe buồn cười.",
+      "Quá trang trọng cũng hại: văn kiểu cách đầy sáo ngữ nghe xa cách. Với phần lớn thư gửi khách, giọng trung tính thân thiện là tốt nhất.",
+      "Từ điển như Duden ghi rõ tầng văn phong: gehoben (trang trọng), umgangssprachlich (khẩu ngữ), salopp (suồng sã), derb (thô). Xem ghi chú này trước khi dùng từ mới."
+    ],
+    "table": {
+      "head": [
+        "gehoben",
+        "neutral",
+        "umgangssprachlich"
+      ],
+      "rows": [
+        [
+          "speisen",
+          "essen",
+          "futtern"
+        ],
+        [
+          "erhalten",
+          "bekommen",
+          "kriegen"
+        ],
+        [
+          "beginnen",
+          "anfangen",
+          "loslegen"
+        ],
+        [
+          "Wir würden uns freuen, …",
+          "Wir freuen uns, …",
+          "Wär super, …"
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt cũng có các tầng như \"dùng bữa – ăn – chén\", \"tiền – xèng\", \"đề nghị – nhờ – bảo\". Học viên Việt hay mắc hai lỗi ngược nhau: viết thư cho khách quá cứng nhắc vì dịch kiểu công văn, hoặc lấy từ khẩu ngữ trên mạng (krass, Kohle) đưa vào bài viết. Quy tắc an toàn: thư cho khách dùng giọng trung tính lịch sự, chỉ dùng tầng trang trọng ở biển báo, thực đơn và văn bản chính thức.",
+    "correct": [
+      "Im Restaurant speisen Sie mit Blick auf den Fluss.",
+      "Wir freuen uns, Sie bald wieder begrüßen zu dürfen.",
+      "Alles klar, dann legen wir los!",
+      "Die Gäste werden ersucht, die Ruhezeiten zu beachten."
+    ],
+    "wrong": [
+      {
+        "text": "Sehr geehrter Herr Lang, ich krieg leider keine Kohle zurück.",
+        "fix": "Sehr geehrter Herr Lang, leider habe ich keine Erstattung erhalten.",
+        "why_vi": "Trộn tầng: kriegen, Kohle là khẩu ngữ trong thư trang trọng."
+      },
+      {
+        "text": "Hey Mia! Ich ersuche dich, mir das Buch zurückzugeben.",
+        "fix": "Hey Mia! Kannst du mir das Buch zurückgeben?",
+        "why_vi": "ersuchen quá trang trọng khi nhắn bạn."
+      },
+      {
+        "text": "Liebe Gäste, futtern Sie gern in unserem Restaurant!",
+        "fix": "Liebe Gäste, speisen Sie in unserem Restaurant!",
+        "why_vi": "futtern là khẩu ngữ, không dùng trong thông báo khách sạn."
+      },
+      {
+        "text": "Bezugnehmend auf Ihr geschätztes Schreiben erlauben wir uns, Ihnen mitzuteilen …",
+        "fix": "Vielen Dank für Ihre E-Mail. Gern teilen wir Ihnen mit …",
+        "why_vi": "Quá kiểu cách, đầy sáo ngữ; giọng trung tính tốt hơn."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Hai cách kể cùng một chuyện",
+    "lines": [
+      {
+        "speaker": "Leon (zu einem Freund)",
+        "text": "Alter, der Flug war ein Albtraum. Sechs Stunden Verspätung, und Kohle zurück kriegen wir auch nicht.",
+        "vi": "Ông ơi, chuyến bay như ác mộng. Trễ sáu tiếng, mà cũng chẳng được hoàn xèng."
+      },
+      {
+        "speaker": "Freund",
+        "text": "Echt jetzt? Da würde ich mich beschweren.",
+        "vi": "Thật á? Tao thì đi khiếu nại."
+      },
+      {
+        "speaker": "Leon (am Telefon mit der Airline)",
+        "text": "Guten Tag, mein Name ist Leon Brandt. Mein Flug hatte gestern sechs Stunden Verspätung. Ich möchte mich nach einer Entschädigung erkundigen.",
+        "vi": "Xin chào, tôi là Leon Brandt. Chuyến bay hôm qua của tôi trễ sáu tiếng. Tôi muốn hỏi về khoản bồi thường."
+      },
+      {
+        "speaker": "Mitarbeiterin",
+        "text": "Ich nehme Ihr Anliegen gern entgegen. Bitte nennen Sie mir Ihre Buchungsnummer.",
+        "vi": "Tôi xin tiếp nhận yêu cầu của anh. Anh cho tôi số đặt chỗ."
+      },
+      {
+        "speaker": "Leon (am Telefon mit der Airline)",
+        "text": "Selbstverständlich. Und ich wäre Ihnen dankbar, wenn Sie mir die Antwort schriftlich zukommen lassen könnten.",
+        "vi": "Tất nhiên. Và tôi sẽ rất biết ơn nếu chị gửi câu trả lời bằng văn bản cho tôi."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "Wie viele Stunden Verspätung hatte der Flug?",
+        "options": [
+          "sechs",
+          "zwei",
+          "zwölf"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Welches Wort benutzt Leon beim Freund für Geld?",
+        "options": [
+          "Kohle",
+          "Entschädigung",
+          "Erstattung"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Worum bittet Leon am Ende?",
+        "options": [
+          "um eine schriftliche Antwort",
+          "um einen neuen Flug",
+          "um ein Hotelzimmer"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bài viết: Thư gửi khách – trang trọng đến đâu là vừa?",
+    "text": "Der richtige Ton\n\"Bezugnehmend auf Ihr geschätztes Schreiben vom 3. d. M. erlauben wir uns, Ihnen mitzuteilen …\" So klangen Geschäftsbriefe vor fünfzig Jahren, und manche Firmen schreiben bis heute so. Kommunikationsberater halten diesen Stil für überholt. Er wirke geschraubt und lenke vom eigentlichen Anliegen ab. Ebenso problematisch sei allerdings das andere Extrem: E-Mails, die mit \"Hey\" beginnen und mit \"LG\" enden, passen nicht zu jedem Gast. Empfohlen wird ein freundlich-neutraler Stil: kurze Sätze, aktive Verben, eine persönliche Anrede und keine Floskeln. Wer unsicher ist, kann sich an der Ausdrucksweise des Gastes orientieren – schreibt er förmlich, antwortet man förmlich.",
+    "vi": "Giọng điệu đúng\n\"Căn cứ vào bức thư quý giá của quý vị đề ngày 3 tháng này, chúng tôi xin phép thông báo…\" Thư thương mại năm mươi năm trước nghe như vậy, và vài công ty đến nay vẫn viết thế. Các chuyên gia truyền thông cho rằng lối văn này đã lỗi thời: nó kiểu cách và làm lu mờ nội dung chính. Nhưng thái cực kia cũng có vấn đề: email mở đầu bằng \"Hey\" và kết bằng \"LG\" không hợp với mọi vị khách. Lời khuyên là giọng thân thiện trung tính: câu ngắn, động từ chủ động, xưng hô cá nhân và không sáo ngữ. Ai không chắc có thể dựa vào cách diễn đạt của khách: khách viết trang trọng thì đáp trang trọng.",
+    "questions": [
+      {
+        "q_vi": "Wie bewerten Berater den alten Briefstil?",
+        "options": [
+          "als überholt und geschraubt",
+          "als modern",
+          "als zu locker"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was wird empfohlen?",
+        "options": [
+          "ein freundlich-neutraler Stil",
+          "ein sehr förmlicher Stil",
+          "Umgangssprache"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Woran kann man sich orientieren, wenn man unsicher ist?",
+        "options": [
+          "an der Ausdrucksweise des Gastes",
+          "an alten Briefen",
+          "am Wörterbuch"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "Die Rezeption nimmt Ihre Wünsche gern entgegen.",
+        "vi": "Lễ tân xin tiếp nhận mọi yêu cầu của quý khách."
+      },
+      {
+        "text": "Alles klar, dann legen wir los!",
+        "vi": "Rồi, vậy mình bắt đầu thôi!"
+      },
+      {
+        "text": "Diese Formulierung ist für eine Bewerbung zu salopp.",
+        "vi": "Cách diễn đạt này quá suồng sã cho thư xin việc."
+      },
+      {
+        "text": "Wir freuen uns, Sie bald wieder begrüßen zu dürfen.",
+        "vi": "Chúng tôi mong sớm được đón quý khách trở lại."
+      },
+      {
+        "text": "Achten Sie auf eine sachliche Wortwahl.",
+        "vi": "Hãy chú ý chọn từ khách quan."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "Dann legen wir los!",
+        "vi": "Vậy mình bắt đầu thôi!"
+      },
+      {
+        "answer": "Der Brief klingt geschraubt.",
+        "vi": "Lá thư nghe kiểu cách."
+      },
+      {
+        "answer": "Das ist für eine Bewerbung zu salopp.",
+        "vi": "Cái đó quá suồng sã cho thư xin việc."
+      },
+      {
+        "answer": "In den Dörfern spricht man Mundart.",
+        "vi": "Ở các làng người ta nói phương ngữ."
+      },
+      {
+        "answer": "Die Rezeption nimmt Ihre Wünsche entgegen.",
+        "vi": "Lễ tân tiếp nhận yêu cầu của quý khách."
+      }
+    ],
+    "gap": [
+      {
+        "text": "gehoben: ___ – neutral: essen – umgangssprachlich: futtern",
+        "vi": "dùng bữa – ăn – chén",
+        "options": [
+          "speisen",
+          "kriegen",
+          "loslegen"
+        ],
+        "answer": "speisen",
+        "hint_vi": "trang trọng của essen"
+      },
+      {
+        "text": "gehoben: erhalten – neutral: bekommen – umgangssprachlich: ___",
+        "vi": "nhận",
+        "options": [
+          "kriegen",
+          "speisen",
+          "ersuchen"
+        ],
+        "answer": "kriegen",
+        "hint_vi": "khẩu ngữ của bekommen"
+      },
+      {
+        "text": "gehoben: beginnen – neutral: anfangen – umgangssprachlich: ___",
+        "vi": "bắt đầu",
+        "options": [
+          "loslegen",
+          "entgegennehmen",
+          "speisen"
+        ],
+        "answer": "loslegen",
+        "hint_vi": "khẩu ngữ của anfangen"
+      },
+      {
+        "text": "Die Gäste werden ___, nicht zu rauchen.",
+        "vi": "Đề nghị quý khách không hút thuốc.",
+        "options": [
+          "ersucht",
+          "gekriegt",
+          "losgelegt"
+        ],
+        "answer": "ersucht",
+        "hint_vi": "biển báo trang trọng → ersuchen"
+      },
+      {
+        "text": "\"Wir bitten um Ihr Verständnis\" ist oft nur eine ___.",
+        "vi": "\"Mong quý khách thông cảm\" thường chỉ là câu sáo rỗng.",
+        "options": [
+          "Floskel",
+          "Mundart",
+          "Anrede"
+        ],
+        "answer": "Floskel",
+        "hint_vi": "câu sáo rỗng → Floskel"
+      },
+      {
+        "text": "Sein Humor ist manchmal etwas ___.",
+        "vi": "Kiểu hài của anh ấy đôi khi hơi thô.",
+        "options": [
+          "derb",
+          "gehoben",
+          "geschraubt"
+        ],
+        "answer": "derb",
+        "hint_vi": "thô → derb"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "Die richtige Anrede ist sehr wichtig.",
+        "vi": "Xưng hô đúng rất quan trọng."
+      },
+      {
+        "text": "Der Brief klingt geschraubt und unpersönlich.",
+        "vi": "Lá thư nghe kiểu cách và thiếu tình người."
+      },
+      {
+        "text": "Achten Sie auf eine sachliche Wortwahl.",
+        "vi": "Hãy chú ý chọn từ khách quan."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Sửa thông báo của khách sạn",
+      "scene_vi": "Anh Becker (quản lý mới) nhờ mày xem lại các câu trên website khách sạn.",
+      "turns": [
+        {
+          "speaker": "Herr Becker",
+          "text": "Unser Praktikant hat geschrieben: \"Bei uns könnt ihr super futtern!\" Passt das?",
+          "vi": "Bạn thực tập viết: \"Ở chỗ bọn mình các bạn chén thả ga!\" Có ổn không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "Eher nicht, das ist zu salopp. Besser: \"In unserem Restaurant speisen Sie mit Blick auf den Fluss.\"",
+              "ok": true,
+              "why_vi": "Nhận ra khẩu ngữ, đề xuất câu trang trọng vừa phải."
+            },
+            {
+              "text": "Ja, futtern ist gehoben und passt gut.",
+              "ok": false,
+              "why_vi": "futtern là khẩu ngữ, không phải trang trọng."
+            }
+          ]
+        },
+        {
+          "speaker": "Herr Becker",
+          "text": "Und hier: \"Bezugnehmend auf Ihre werte Anfrage erlauben wir uns, Ihnen ein Angebot zu unterbreiten.\"",
+          "vi": "Còn đây: \"Căn cứ vào yêu cầu quý báu của quý vị, chúng tôi xin phép gửi một báo giá.\""
+        },
+        {
+          "choose": [
+            {
+              "text": "Das klingt geschraubt. Vorschlag: \"Vielen Dank für Ihre Anfrage. Gern senden wir Ihnen unser Angebot.\"",
+              "ok": true,
+              "why_vi": "Bỏ sáo ngữ, giữ lịch sự."
+            },
+            {
+              "text": "Das ist perfekt, je mehr Floskeln, desto höflicher.",
+              "ok": false,
+              "why_vi": "Nhiều sáo ngữ khiến thư xa cách."
+            }
+          ]
+        },
+        {
+          "speaker": "Herr Becker",
+          "text": "Super, danke. Dann legen wir mit der Überarbeitung los!",
+          "vi": "Tuyệt, cảm ơn. Vậy mình bắt tay sửa thôi!"
+        },
+        {
+          "choose": [
+            {
+              "text": "Gern! Ich schicke Ihnen meine Vorschläge bis morgen.",
+              "ok": true,
+              "why_vi": "Trả lời phù hợp với đồng nghiệp, trung tính."
+            },
+            {
+              "text": "Gern! Ich ersuche Sie untertänigst, meine Vorschläge entgegenzunehmen.",
+              "ok": false,
+              "why_vi": "Quá kiểu cách với đồng nghiệp."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "Sehr",
+          "geehrter",
+          "Herr",
+          "Lang,",
+          "ich",
+          "kriege",
+          "keine",
+          "Antwort."
+        ],
+        "wrong": 5,
+        "fix": "erhalte",
+        "why_vi": "Thư trang trọng: kriegen → erhalten."
+      },
+      {
+        "words": [
+          "Liebe",
+          "Gäste,",
+          "futtern",
+          "Sie",
+          "in",
+          "unserem",
+          "Restaurant!"
+        ],
+        "wrong": 2,
+        "fix": "speisen",
+        "why_vi": "Thông báo khách sạn: futtern → speisen."
+      },
+      {
+        "words": [
+          "Hey",
+          "Mia,",
+          "ich",
+          "ersuche",
+          "dich",
+          "um",
+          "Rückruf!"
+        ],
+        "wrong": 3,
+        "fix": "bitte",
+        "why_vi": "Nhắn bạn: ersuchen quá trang trọng → bitten."
+      },
+      {
+        "words": [
+          "Der",
+          "Brief",
+          "klingt",
+          "salopp:",
+          "\"Bezugnehmend",
+          "auf",
+          "Ihr",
+          "werte",
+          "Schreiben\"."
+        ],
+        "wrong": 3,
+        "fix": "geschraubt:",
+        "why_vi": "Văn kiểu cách → geschraubt; salopp là suồng sã."
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Từ nào trang trọng nhất?",
+        "options": [
+          "speisen",
+          "essen",
+          "futtern"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Từ nào là khẩu ngữ?",
+        "options": [
+          "kriegen",
+          "erhalten",
+          "bekommen"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Câu nào bị trộn tầng văn phong?",
+        "options": [
+          "Sehr geehrte Frau Ott, ich krieg keine Kohle zurück.",
+          "Sehr geehrte Frau Ott, ich habe keine Erstattung erhalten.",
+          "Hey Lisa, ich krieg keine Kohle zurück."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Câu nào hợp nhất cho email trả lời khách?",
+        "options": [
+          "Vielen Dank für Ihre Anfrage. Gern senden wir Ihnen unser Angebot.",
+          "Bezugnehmend auf Ihre werte Anfrage erlauben wir uns …",
+          "Hey, hier ist das Angebot, LG"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"die Kohle\" (= Geld) thuộc tầng nào?",
+        "options": [
+          "salopp",
+          "gehoben",
+          "neutral"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"geschraubt\" nghĩa là gì?",
+        "options": [
+          "kiểu cách quá mức",
+          "suồng sã",
+          "thô"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"die Mundart\" nghĩa là gì?",
+        "options": [
+          "phương ngữ",
+          "biệt ngữ",
+          "câu sáo rỗng"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"cách chọn từ\" (có mạo từ)",
+        "answer": [
+          "die Wortwahl"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"khẩu ngữ\" (có mạo từ)",
+        "answer": [
+          "die Umgangssprache"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Ich nehme Ihr Anliegen gern entgegen. Bitte nennen Sie mir Ihre Buchungsnummer.",
+        "q_vi": "Nhân viên cần gì?",
+        "options": [
+          "số đặt chỗ",
+          "số điện thoại",
+          "hộ chiếu"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Alter, der Flug war ein Albtraum. Sechs Stunden Verspätung.",
+        "q_vi": "Người nói đang nói theo tầng nào?",
+        "options": [
+          "khẩu ngữ",
+          "trang trọng",
+          "hành chính"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Wer unsicher ist, kann sich an der Ausdrucksweise des Gastes orientieren – schreibt er förmlich, antwortet man förmlich.",
+        "q_vi": "Wie soll man antworten, wenn der Gast förmlich schreibt?",
+        "options": [
+          "förmlich",
+          "locker",
+          "gar nicht"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

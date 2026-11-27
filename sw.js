@@ -1,6 +1,6 @@
 // Service worker: giữ bản sao app để dùng offline sau lần mở đầu.
 // Đổi VERSION mỗi khi cập nhật app để máy tải bản mới.
-const VERSION = 'v11-lap-lanh';
+const VERSION = 'v12-c2';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 

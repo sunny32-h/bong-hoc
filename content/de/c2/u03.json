@@ -1,0 +1,176 @@
+{
+  "id": "de-c2-u03", "level": "C2", "order": 3,
+  "title": "Globalisierung", "title_vi": "Toàn cầu hóa",
+  "can_do": [
+    "Ich kann über Chancen und Risiken der Globalisierung differenziert sprechen.",
+    "Ich kann Bedingungen und Annahmen präzise ausdrücken (vorausgesetzt, angenommen, gesetzt den Fall).",
+    "Ich kann Folgen und Gegensätze mit gehobenen Konnektoren verbinden (infolgedessen, nichtsdestotrotz)."
+  ],
+  "can_do_vi": [
+    "Tôi nói được một cách tinh tế về cơ hội và rủi ro của toàn cầu hóa.",
+    "Tôi diễn đạt chính xác điều kiện và giả định (với điều kiện là, giả sử, trong trường hợp).",
+    "Tôi nối được hệ quả và đối lập bằng liên từ trang trọng (do đó, dù vậy)."
+  ],
+  "vocab": [
+    {"noun": "Globalisierung", "g": "f", "nopl": true, "vi": "toàn cầu hóa", "ex": "Die Globalisierung hat den Tourismus stark verändert.", "exvi": "Toàn cầu hóa đã thay đổi mạnh ngành du lịch.", "rule": "ung"},
+    {"noun": "Auslagerung", "g": "f", "pl": "Auslagerungen", "vi": "sự chuyển ra ngoài, thuê ngoài", "ex": "Die Auslagerung der Produktion nach Asien senkte die Kosten.", "exvi": "Chuyển sản xuất sang châu Á đã giảm chi phí.", "rule": "ung"},
+    {"noun": "Abhängigkeit", "g": "f", "pl": "Abhängigkeiten", "vi": "sự phụ thuộc", "ex": "Die Abhängigkeit vom Tourismus macht die Insel verletzlich.", "exvi": "Sự phụ thuộc vào du lịch khiến hòn đảo dễ tổn thương.", "rule": "keit"},
+    {"noun": "Wettbewerbsfähigkeit", "g": "f", "nopl": true, "vi": "năng lực cạnh tranh", "ex": "Niedrige Löhne allein sichern keine Wettbewerbsfähigkeit.", "exvi": "Chỉ lương thấp thì không đảm bảo năng lực cạnh tranh.", "rule": "keit"},
+    {"noun": "Standort", "g": "m", "pl": "Standorte", "vi": "địa điểm đặt cơ sở (nhà máy, công ty)", "ex": "Vietnam gilt als attraktiver Standort für Elektronikfirmen.", "exvi": "Việt Nam được xem là địa điểm hấp dẫn cho các hãng điện tử.", "rule": "compound"},
+    {"noun": "Wohlstand", "g": "m", "nopl": true, "vi": "sự thịnh vượng, sung túc", "ex": "Der Handel hat vielen Menschen Wohlstand gebracht.", "exvi": "Thương mại đã mang lại sung túc cho nhiều người.", "rule": "compound"},
+    {"noun": "Ungleichheit", "g": "f", "pl": "Ungleichheiten", "vi": "sự bất bình đẳng", "ex": "Zugleich wächst die Ungleichheit zwischen Stadt und Land.", "exvi": "Đồng thời bất bình đẳng giữa thành thị và nông thôn tăng lên.", "rule": "heit"},
+    {"noun": "Freihandel", "g": "m", "nopl": true, "vi": "thương mại tự do", "ex": "Das Abkommen über Freihandel trat 2020 in Kraft.", "exvi": "Hiệp định thương mại tự do có hiệu lực năm 2020.", "rule": "compound"},
+    {"verb": "verlagern", "p3": "verlagert", "pf": "hat verlagert", "vi": "dời, chuyển (sang nơi khác)", "ex": "Viele Firmen verlagern ihre Produktion ins Ausland.", "exvi": "Nhiều hãng dời sản xuất ra nước ngoài."},
+    {"verb": "abfedern", "sep": true, "p3": "federt ab", "pf": "hat abgefedert", "vi": "giảm nhẹ (tác động)", "ex": "Staatliche Hilfen sollen die Folgen der Krise abfedern.", "exvi": "Hỗ trợ của nhà nước nhằm giảm nhẹ hậu quả khủng hoảng."},
+    {"verb": "verschärfen", "p3": "verschärft", "pf": "hat verschärft", "vi": "làm gay gắt thêm", "ex": "Der Massentourismus verschärft die Wasserknappheit.", "exvi": "Du lịch đại trà làm tình trạng thiếu nước thêm gay gắt."},
+    {"verb": "einbüßen", "sep": true, "p3": "büßt ein", "pf": "hat eingebüßt", "vi": "mất đi, bị tổn thất", "ex": "Die Region hat an Attraktivität eingebüßt.", "exvi": "Vùng này đã mất đi sức hấp dẫn."},
+    {"word": "vorausgesetzt", "pos": "conj", "vi": "với điều kiện là", "ex": "Wir fahren morgen, vorausgesetzt, das Wetter ist gut.", "exvi": "Mai chúng ta đi, với điều kiện trời đẹp."},
+    {"word": "nichtsdestotrotz", "pos": "adv", "vi": "dù vậy, tuy nhiên", "ex": "Die Preise sind gestiegen; nichtsdestotrotz kommen mehr Gäste.", "exvi": "Giá đã tăng; dù vậy khách vẫn đến nhiều hơn."},
+    {"word": "infolgedessen", "pos": "adv", "vi": "do đó, vì thế", "ex": "Der Flughafen wurde ausgebaut; infolgedessen stieg die Zahl der Besucher.", "exvi": "Sân bay được mở rộng; vì thế lượng khách tăng."},
+    {"word": "weltweit", "pos": "adj", "vi": "trên toàn thế giới", "ex": "Die Ha-Long-Bucht ist weltweit bekannt.", "exvi": "Vịnh Hạ Long nổi tiếng khắp thế giới."}
+  ],
+  "grammar": {
+    "id": "de-g-bedingung-folge-c2",
+    "title": "Bedingung, Annahme und Folge",
+    "title_vi": "Điều kiện, giả định và hệ quả",
+    "explain": [
+      "vorausgesetzt, (dass) …: Bedingung, die erfüllt sein muss. Ohne dass steht Verbzweitstellung: Wir fahren, vorausgesetzt, das Wetter ist gut. / … vorausgesetzt, dass das Wetter gut ist.",
+      "angenommen, (dass) …: eine Hypothese, oft im Konjunktiv II: Angenommen, die Preise stiegen um die Hälfte – würden die Gäste dann noch kommen?",
+      "gesetzt den Fall, (dass) …: sehr gehoben, für unwahrscheinliche Fälle: Gesetzt den Fall, der Flug wird gestrichen, übernimmt die Agentur die Kosten.",
+      "im Falle + Genitiv / im Falle, dass …: Im Falle eines Unfalls … / Im Falle, dass der Flug ausfällt, …",
+      "Folge: infolgedessen, demzufolge, folglich (Adverbien, Verb direkt danach): Der Flughafen wurde ausgebaut; infolgedessen stieg die Zahl der Besucher.",
+      "Gegensatz trotz allem: nichtsdestotrotz, dennoch, gleichwohl (Adverbien): Die Preise sind gestiegen; nichtsdestotrotz kommen mehr Gäste."
+    ],
+    "explain_vi": [
+      "vorausgesetzt, (dass) …: điều kiện bắt buộc (với điều kiện là). Không có dass thì động từ đứng thứ hai: …, vorausgesetzt, das Wetter ist gut.",
+      "angenommen, (dass) …: giả thuyết (giả sử), hay đi với Konjunktiv II: Angenommen, die Preise stiegen um die Hälfte – würden…?",
+      "gesetzt den Fall, (dass) …: rất trang trọng, cho trường hợp ít khả năng (giả như, trong trường hợp).",
+      "im Falle + Genitiv / im Falle, dass …: trong trường hợp: Im Falle eines Unfalls … (trong trường hợp có tai nạn).",
+      "Hệ quả: infolgedessen, demzufolge, folglich (do đó). Là trạng từ, động từ đi liền sau: …; infolgedessen stieg die Zahl…",
+      "Đối lập \"dù sao vẫn\": nichtsdestotrotz, dennoch, gleichwohl (dù vậy). Cũng là trạng từ, động từ đi liền sau."
+    ],
+    "table": {
+      "head": ["Ausdruck", "Funktion", "Beispiel"],
+      "rows": [
+        ["vorausgesetzt, (dass)", "notwendige Bedingung", "…, vorausgesetzt, es regnet nicht."],
+        ["angenommen, (dass)", "Hypothese", "Angenommen, du hättest Recht, …"],
+        ["gesetzt den Fall, (dass)", "unwahrscheinlicher Fall", "Gesetzt den Fall, der Flug fällt aus, …"],
+        ["infolgedessen / folglich", "Folge", "…; infolgedessen stieg die Zahl."],
+        ["nichtsdestotrotz / gleichwohl", "Gegensatz", "…; nichtsdestotrotz kamen viele."]
+      ]
+    },
+    "compare_vi": "Tiếng Việt có \"với điều kiện là\", \"giả sử\", \"trong trường hợp\", \"do đó\", \"dù vậy\". Điểm khó của tiếng Đức là trật tự từ: sau vorausgesetzt/angenommen không có dass thì động từ đứng thứ hai, có dass thì động từ xuống cuối; sau infolgedessen, nichtsdestotrotz (trạng từ đứng đầu câu) thì động từ đi liền sau. Lỗi hay gặp: viết …, infolgedessen die Zahl stieg (sai), nhầm nichtsdestotrotz (dù vậy) với infolgedessen (do đó), và dùng gesetzt den Fall trong lời nói thường ngày (quá trang trọng).",
+    "correct": [
+      "Wir fahren morgen, vorausgesetzt, das Wetter ist gut.",
+      "Angenommen, die Preise stiegen stark – würden die Gäste trotzdem kommen?",
+      "Der Flughafen wurde ausgebaut; infolgedessen stieg die Zahl der Besucher.",
+      "Die Preise sind gestiegen; nichtsdestotrotz kommen mehr Gäste."
+    ],
+    "wrong": [
+      {"text": "Der Flughafen wurde ausgebaut; infolgedessen die Zahl der Besucher stieg.", "fix": "Der Flughafen wurde ausgebaut; infolgedessen stieg die Zahl der Besucher.", "why_vi": "infolgedessen là trạng từ: động từ đi liền sau."},
+      {"text": "Wir fahren, vorausgesetzt, dass das Wetter ist gut.", "fix": "Wir fahren, vorausgesetzt, dass das Wetter gut ist.", "why_vi": "Có dass → động từ cuối câu."},
+      {"text": "Die Preise sind gestiegen; infolgedessen kommen mehr Gäste.", "fix": "Die Preise sind gestiegen; nichtsdestotrotz kommen mehr Gäste.", "why_vi": "Ý đối lập (giá tăng mà khách vẫn tăng) → nichtsdestotrotz."},
+      {"text": "Im Falle des Regen fällt die Tour aus.", "fix": "Im Falle von Regen fällt die Tour aus.", "why_vi": "im Falle + Genitiv có mạo từ (eines Unfalls); danh từ không mạo từ thì dùng von: im Falle von Regen."}
+    ]
+  },
+  "listening": {
+    "title_vi": "Phỏng vấn chuyên gia: toàn cầu hóa và du lịch Việt Nam",
+    "lines": [
+      {"speaker": "Moderatorin", "text": "Herr Dr. Vogel, hat die Globalisierung dem Tourismus in Vietnam genützt?", "vi": "Thưa tiến sĩ Vogel, toàn cầu hóa có lợi cho du lịch Việt Nam không?"},
+      {"speaker": "Dr. Vogel", "text": "Eindeutig ja. Durch Billigflüge und das Internet ist das Land weltweit sichtbar geworden; infolgedessen hat sich die Zahl der Gäste vervielfacht.", "vi": "Chắc chắn có. Nhờ vé máy bay giá rẻ và internet, đất nước được cả thế giới biết đến; do đó lượng khách tăng gấp nhiều lần."},
+      {"speaker": "Moderatorin", "text": "Und die Schattenseiten?", "vi": "Còn mặt trái?"},
+      {"speaker": "Dr. Vogel", "text": "Die Abhängigkeit ist gewachsen. Die Pandemie hat gezeigt, wie schnell Regionen ihr Einkommen einbüßen können. Gesetzt den Fall, eine solche Krise wiederholt sich, braucht man Strategien, um die Folgen abzufedern.", "vi": "Sự phụ thuộc đã tăng. Đại dịch cho thấy các vùng có thể mất thu nhập nhanh thế nào. Trong trường hợp khủng hoảng như vậy lặp lại, cần có chiến lược để giảm nhẹ hậu quả."},
+      {"speaker": "Dr. Vogel", "text": "Nichtsdestotrotz bin ich optimistisch, vorausgesetzt, die Einnahmen bleiben auch in den Dörfern und nicht nur bei großen Konzernen.", "vi": "Dù vậy tôi vẫn lạc quan, với điều kiện là nguồn thu ở lại cả trong làng chứ không chỉ ở các tập đoàn lớn."}
+    ],
+    "questions": [
+      {"q_vi": "Warum ist Vietnam weltweit sichtbar geworden?", "options": ["durch Billigflüge und das Internet", "durch Freihandel", "durch große Hotels"], "answer": 0},
+      {"q_vi": "Was hat die Pandemie gezeigt?", "options": ["wie schnell Regionen Einkommen verlieren können", "dass Tourismus unwichtig ist", "dass die Preise fallen"], "answer": 0},
+      {"q_vi": "Unter welcher Bedingung ist Dr. Vogel optimistisch?", "options": ["wenn die Einnahmen auch in den Dörfern bleiben", "wenn mehr Konzerne kommen", "wenn die Flüge teurer werden"], "answer": 0}
+    ]
+  },
+  "reading": {
+    "title_vi": "Bình luận: Chuỗi cung ứng toàn cầu sau khủng hoảng",
+    "text": "Nähe statt Ferne?\nJahrzehntelang galt die Auslagerung der Produktion als Erfolgsrezept: Was in Asien günstiger hergestellt werden konnte, wurde dorthin verlagert. Die Krisen der letzten Jahre haben jedoch die Kehrseite dieser Strategie offengelegt. Fehlte ein einziges Bauteil, standen in Europa ganze Fabriken still. Infolgedessen denken viele Unternehmen heute über eine Rückverlagerung nach. Ganz so einfach ist das allerdings nicht. Angenommen, alle Firmen produzierten wieder in Europa, so stiegen die Preise erheblich – und viele Arbeitsplätze in Asien gingen verloren. Realistischer ist daher eine Streuung der Standorte. Sie mindert die Abhängigkeit von einzelnen Ländern, ohne die Vorteile des Freihandels aufzugeben.",
+    "vi": "Gần thay vì xa?\nHàng chục năm, chuyển sản xuất ra nước ngoài được coi là công thức thành công: thứ gì sản xuất ở châu Á rẻ hơn thì dời sang đó. Nhưng các cuộc khủng hoảng vài năm qua đã phơi bày mặt trái của chiến lược này. Chỉ thiếu một linh kiện là cả nhà máy ở châu Âu đứng im. Vì thế nhiều doanh nghiệp nay tính đến việc đưa sản xuất về. Nhưng việc đó không đơn giản. Giả sử mọi hãng lại sản xuất ở châu Âu thì giá sẽ tăng đáng kể, và nhiều việc làm ở châu Á sẽ mất. Vì vậy thực tế hơn là phân tán địa điểm sản xuất. Cách đó giảm phụ thuộc vào từng nước mà không từ bỏ lợi ích của thương mại tự do.",
+    "questions": [
+      {"q_vi": "Was haben die Krisen gezeigt?", "options": ["die Kehrseite der Auslagerung", "dass Asien zu teuer ist", "dass Fabriken unnötig sind"], "answer": 0},
+      {"q_vi": "Was wäre die Folge, wenn alle Firmen in Europa produzierten?", "options": ["höhere Preise und Jobverluste in Asien", "niedrigere Preise", "mehr Freihandel"], "answer": 0},
+      {"q_vi": "Was hält der Autor für realistischer?", "options": ["eine Streuung der Standorte", "eine vollständige Rückverlagerung", "das Ende des Freihandels"], "answer": 0}
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {"text": "Wir fahren morgen, vorausgesetzt, das Wetter ist gut.", "vi": "Mai ta đi, với điều kiện trời đẹp."},
+      {"text": "Angenommen, die Preise stiegen stark, würden die Gäste trotzdem kommen?", "vi": "Giả sử giá tăng mạnh, khách có còn đến không?"},
+      {"text": "Die Abhängigkeit vom Tourismus macht die Insel verletzlich.", "vi": "Phụ thuộc vào du lịch khiến hòn đảo dễ tổn thương."},
+      {"text": "Nichtsdestotrotz bin ich optimistisch.", "vi": "Dù vậy tôi vẫn lạc quan."},
+      {"text": "Staatliche Hilfen sollen die Folgen der Krise abfedern.", "vi": "Hỗ trợ của nhà nước nhằm giảm nhẹ hậu quả khủng hoảng."}
+    ]
+  },
+  "practice": {
+    "build": [
+      {"answer": "Wir kommen, vorausgesetzt, es regnet nicht.", "vi": "Chúng tôi sẽ đến, với điều kiện trời không mưa."},
+      {"answer": "Infolgedessen stieg die Zahl der Gäste.", "vi": "Do đó lượng khách tăng."},
+      {"answer": "Nichtsdestotrotz bin ich optimistisch.", "vi": "Dù vậy tôi vẫn lạc quan."},
+      {"answer": "Viele Firmen verlagern ihre Produktion.", "vi": "Nhiều hãng dời sản xuất đi nơi khác."},
+      {"answer": "Die Region hat an Attraktivität eingebüßt.", "vi": "Vùng này mất đi sức hấp dẫn."}
+    ],
+    "gap": [
+      {"text": "Wir fahren, ___, das Wetter ist gut.", "vi": "Chúng ta đi, với điều kiện trời đẹp.", "options": ["vorausgesetzt", "infolgedessen", "nichtsdestotrotz"], "answer": "vorausgesetzt", "hint_vi": "điều kiện → vorausgesetzt"},
+      {"text": "Die Straße wurde gesperrt; ___ kamen weniger Gäste.", "vi": "Đường bị chặn; do đó ít khách đến hơn.", "options": ["infolgedessen", "nichtsdestotrotz", "vorausgesetzt"], "answer": "infolgedessen", "hint_vi": "hệ quả → infolgedessen"},
+      {"text": "Es regnete stark; ___ war der Strand voll.", "vi": "Trời mưa to; dù vậy bãi biển vẫn đông.", "options": ["nichtsdestotrotz", "infolgedessen", "folglich"], "answer": "nichtsdestotrotz", "hint_vi": "trái với dự đoán → nichtsdestotrotz"},
+      {"text": "___, du hättest eine Million Euro – was würdest du tun?", "vi": "Giả sử mày có một triệu euro – mày sẽ làm gì?", "options": ["Angenommen", "Vorausgesetzt", "Infolgedessen"], "answer": "Angenommen", "hint_vi": "giả thuyết → angenommen"},
+      {"text": "Der Massentourismus ___ die Wasserknappheit.", "vi": "Du lịch đại trà làm thiếu nước thêm gay gắt.", "options": ["verschärft", "federt ab", "verlagert"], "answer": "verschärft", "hint_vi": "làm gay gắt thêm → verschärfen"},
+      {"text": "Hilfen sollen die Folgen der Krise ___.", "vi": "Hỗ trợ nhằm giảm nhẹ hậu quả khủng hoảng.", "options": ["abfedern", "einbüßen", "verschärfen"], "answer": "abfedern", "hint_vi": "giảm nhẹ → abfedern"}
+    ],
+    "dictation": [
+      {"text": "Die Globalisierung hat den Tourismus stark verändert.", "vi": "Toàn cầu hóa đã thay đổi mạnh ngành du lịch."},
+      {"text": "Viele Firmen verlagern ihre Produktion ins Ausland.", "vi": "Nhiều hãng dời sản xuất ra nước ngoài."},
+      {"text": "Nichtsdestotrotz kommen mehr Gäste.", "vi": "Dù vậy khách vẫn đến nhiều hơn."}
+    ],
+    "dialogue": {
+      "title_vi": "Thảo luận ở lớp: du lịch có làm làng giàu lên?",
+      "scene_vi": "Bạn Lukas (sinh viên trao đổi) hỏi ý kiến mày trong giờ thảo luận.",
+      "turns": [
+        {"speaker": "Lukas", "text": "Ich finde, der Tourismus bringt den Dörfern in Sa Pa nur Nachteile.", "vi": "Tôi thấy du lịch chỉ mang lại bất lợi cho các làng ở Sa Pa."},
+        {"choose": [
+          {"text": "Das sehe ich differenzierter. Viele Familien haben dadurch ein Einkommen; nichtsdestotrotz gibt es natürlich Probleme.", "ok": true, "why_vi": "Nêu quan điểm cân bằng, nichtsdestotrotz đúng nghĩa và trật tự."},
+          {"text": "Das sehe ich anders. Viele Familien haben ein Einkommen; infolgedessen gibt es Probleme.", "ok": false, "why_vi": "infolgedessen (do đó) sai logic: có thu nhập không dẫn tới vấn đề."}
+        ]},
+        {"speaker": "Lukas", "text": "Welche Probleme meinst du?", "vi": "Cậu nói vấn đề nào?"},
+        {"choose": [
+          {"text": "Die Ungleichheit zwischen den Dörfern wächst, und die Abhängigkeit vom Tourismus ist groß.", "ok": true, "why_vi": "Dùng đúng từ vựng của unit."},
+          {"text": "Der Wohlstand wächst, und das ist schlecht.", "ok": false, "why_vi": "Không phải là vấn đề; lập luận vô lý."}
+        ]},
+        {"speaker": "Lukas", "text": "Und was schlägst du vor?", "vi": "Thế cậu đề xuất gì?"},
+        {"choose": [
+          {"text": "Homestays können helfen, vorausgesetzt, das Geld bleibt bei den Familien im Dorf.", "ok": true, "why_vi": "vorausgesetzt + câu động từ thứ hai, đúng."},
+          {"text": "Homestays können helfen, vorausgesetzt, dass das Geld bleibt bei den Familien.", "ok": false, "why_vi": "Có dass thì động từ phải xuống cuối: … dass das Geld bei den Familien bleibt."}
+        ]}
+      ]
+    },
+    "fix": [
+      {"words": ["Die", "Preise", "stiegen;", "infolgedessen", "kamen", "trotzdem", "mehr", "Gäste."], "wrong": 3, "fix": "nichtsdestotrotz", "why_vi": "Ý đối lập (trotzdem) → nichtsdestotrotz; infolgedessen là hệ quả."},
+      {"words": ["Wir", "fahren,", "angenommen,", "das", "Wetter", "ist", "gut."], "wrong": 2, "fix": "vorausgesetzt,", "why_vi": "Điều kiện thật (với điều kiện) → vorausgesetzt; angenommen là giả thuyết."},
+      {"words": ["Die", "Krise", "hat", "die", "Wasserknappheit", "abgefedert."], "wrong": 5, "fix": "verschärft.", "why_vi": "Khủng hoảng làm thiếu nước nặng thêm → verschärfen."},
+      {"words": ["Viele", "Firmen", "einbüßen", "ihre", "Produktion", "nach", "Asien."], "wrong": 2, "fix": "verlagern", "why_vi": "dời sản xuất → verlagern."}
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {"type": "mc", "skill": "grammar", "q_vi": "Der Flughafen wurde ausgebaut; infolgedessen ___", "options": ["stieg die Zahl der Gäste.", "die Zahl der Gäste stieg.", "die Zahl der Gäste gestiegen."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Wir kommen, vorausgesetzt, dass ___", "options": ["es nicht regnet.", "es regnet nicht.", "regnet es nicht."], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Es war teuer; ___ war das Hotel ausgebucht. (dù vậy)", "options": ["nichtsdestotrotz", "infolgedessen", "folglich"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "___, du wärst Bürgermeister – was würdest du ändern?", "options": ["Angenommen", "Infolgedessen", "Nichtsdestotrotz"], "answer": 0},
+      {"type": "mc", "skill": "grammar", "q_vi": "Cụm nào trang trọng nhất cho trường hợp ít khả năng?", "options": ["gesetzt den Fall", "wenn", "falls mal"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"einbüßen\" nghĩa là gì?", "options": ["mất đi", "giảm nhẹ", "dời đi"], "answer": 0},
+      {"type": "mc", "skill": "vocab", "q_vi": "\"der Standort\" nghĩa là gì?", "options": ["địa điểm đặt cơ sở", "sự thịnh vượng", "thương mại tự do"], "answer": 0},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"sự phụ thuộc\" (có mạo từ)", "answer": ["die Abhängigkeit"]},
+      {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Đức: \"sự bất bình đẳng\" (có mạo từ)", "answer": ["die Ungleichheit"]},
+      {"type": "listen", "skill": "listening", "audio": "Infolgedessen hat sich die Zahl der Gäste vervielfacht.", "q_vi": "Lượng khách thay đổi thế nào?", "options": ["tăng gấp nhiều lần", "giảm", "giữ nguyên"], "answer": 0},
+      {"type": "listen", "skill": "listening", "audio": "Nichtsdestotrotz bin ich optimistisch, vorausgesetzt, die Einnahmen bleiben auch in den Dörfern.", "q_vi": "Người nói lạc quan với điều kiện gì?", "options": ["thu nhập ở lại cả trong làng", "có thêm khách sạn lớn", "giá vé giảm"], "answer": 0},
+      {"type": "mc", "skill": "reading", "passage": "Fehlte ein einziges Bauteil, standen in Europa ganze Fabriken still.", "q_vi": "Was passierte, wenn ein Bauteil fehlte?", "options": ["Ganze Fabriken standen still.", "Die Preise fielen.", "Die Firmen zogen nach Asien."], "answer": 0}
+    ]
+  }
+}

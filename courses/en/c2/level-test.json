@@ -1,0 +1,89 @@
+{
+  "id": "en-c2-level",
+  "course": "en",
+  "level": "C2",
+  "title_vi": "Thi thử cuối cấp C2",
+  "note_vi": "Mô phỏng Cambridge C2 Proficiency theo trang chính thức cambridgeenglish.org, đối chiếu với Wikipedia (đọc tháng 11/2026). Reading and Use of English 1 giờ 30 phút (7 phần, 53 câu). Writing 1 giờ 30 phút: Part 1 bắt buộc, đọc hai đoạn khoảng 100 từ rồi viết bài luận 240–280 từ tóm tắt và đánh giá; Part 2 chọn 1 trong 3 đề (bài báo, thư, báo cáo hoặc review), 280–320 từ. Listening khoảng 40 phút (4 phần, 30 câu, nghe 2 lần). Speaking 16 phút theo cặp, 3 phần. Bài này rút gọn, câu hỏi do app tự viết.",
+  "pass": 0.6,
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading and Use of English",
+      "skill": "reading",
+      "intro_vi": "Câu hỏi đọc hiểu, cấu tạo từ và viết lại câu, giống các phần của đề CPE.",
+      "items": [
+        {"passage": "Few destinations have been transformed as rapidly as the small fishing town. Twenty years ago, visitors were a rarity; today they outnumber residents for much of the year. Yet the change has been far from uniformly positive.", "q_vi": "What does the writer suggest about the changes?", "options": ["They have had both good and bad effects.", "They have been entirely positive.", "They happened very slowly."], "answer": 0},
+        {"passage": "Few destinations have been transformed as rapidly as the small fishing town. Twenty years ago, visitors were a rarity; today they outnumber residents for much of the year.", "q_vi": "What is true today?", "options": ["There are more visitors than residents for much of the year.", "There are no residents left.", "Visitors are rare."], "answer": 0},
+        {"passage": "Word formation: The temple's carvings are ___ (REPLACE); once damaged, they can never be restored.", "q_vi": "Choose the correct word.", "options": ["irreplaceable", "unreplaceable", "replaceless"], "answer": 0},
+        {"passage": "Word formation: Visitors were impressed by the ___ (AUTHENTIC) of the village market.", "q_vi": "Choose the correct word.", "options": ["authenticity", "authentic", "authentically"], "answer": 0},
+        {"passage": "Key word transformation: As soon as the boat left, it started to rain. (SOONER) → No ___ than it started to rain.", "q_vi": "Choose the correct completion.", "options": ["sooner had the boat left", "sooner the boat had left", "sooner did the boat leave"], "answer": 0},
+        {"passage": "Key word transformation: We should really leave now. (HIGH) → It's ___.", "q_vi": "Choose the correct completion.", "options": ["high time we left", "high time we leave", "high time to leaving"], "answer": 0},
+        {"passage": "Much as the council would like to protect the old market, the cost of restoring it is, by any reasonable measure, prohibitive. Be that as it may, residents argue that demolition would be irreversible, whereas the funding problem may well be temporary.", "q_vi": "What is the residents' main argument?", "options": ["Demolition cannot be undone, but money problems may pass.", "The market is too expensive to keep.", "The council does not care."], "answer": 0},
+        {"passage": "Hailed as a masterpiece on its release, the novel now strikes many readers as utterly predictable, its once daring plot having been copied so often that it has become a cliché.", "q_vi": "Why does the novel now seem predictable?", "options": ["Its plot has been copied many times.", "It was badly written.", "It was never popular."], "answer": 0}
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "skill": "listening",
+      "intro_vi": "Nghe đoạn độc thoại và hội thoại ngắn; ở đề thật mỗi bài nghe 2 lần. Chú ý thái độ, ẩn ý và lối nói giảm.",
+      "items": [
+        {"audio": "Woman: How was the hotel? Man: Well, let's just say it wasn't the most peaceful night I've ever had.", "q_vi": "What does the man mean?", "options": ["The hotel was noisy.", "The hotel was very quiet.", "He didn't stay at the hotel."], "answer": 0},
+        {"audio": "Man: The new road was supposed to open in 2020. Woman: Yes, it was to have opened then, but the funding ran out.", "q_vi": "What happened to the road?", "options": ["It did not open as planned.", "It opened in 2020.", "It was never planned."], "answer": 0},
+        {"audio": "Reporter: Coastal villages bore the brunt of last night's storm, while the city escaped with only minor damage.", "q_vi": "Which area suffered most?", "options": ["the coastal villages", "the city", "neither"], "answer": 0},
+        {"audio": "Manager: I do understand your frustration, and I won't downplay it. We've arranged a coach, and the airline will reimburse your meals.", "q_vi": "What will the airline do?", "options": ["pay back the cost of meals", "provide a hotel", "cancel the trip"], "answer": 0},
+        {"audio": "Guide: Seen from the top of the hill, the paddies look like a giant staircase. Having walked up here, you'll agree it was worth the effort.", "q_vi": "What do the paddies look like from the hill?", "options": ["a giant staircase", "a lake", "a forest"], "answer": 0},
+        {"audio": "Critic: Admittedly, the acting is superb. That said, the plot is painfully slow, and the ending is a real letdown.", "q_vi": "What is the critic's overall view?", "options": ["mixed, with serious criticism", "entirely positive", "entirely negative"], "answer": 0},
+        {"audio": "Speaker: Not only does the new policy cut waste, but it also saves the resort money. The more we reduce plastic, the more our guests notice.", "q_vi": "What are the two benefits of the policy?", "options": ["less waste and lower costs", "more guests and higher prices", "faster service"], "answer": 0},
+        {"audio": "Woman: The brochure called the room cozy. Man: Cozy? It was tiny! That's a euphemism if ever I heard one.", "q_vi": "What does the man think of the word \"cozy\"?", "options": ["It hides the fact that the room was small.", "It describes the room accurately.", "It is too negative."], "answer": 0}
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "skill": "writing",
+      "intro_vi": "Hai bài viết giống hai phần của đề CPE: Part 1 bài luận tóm tắt và đánh giá hai đoạn văn (240–280 từ), Part 2 một bài review (280–320 từ).",
+      "tasks": [
+        {
+          "title_vi": "Part 1: Bài luận tóm tắt và đánh giá (240–280 từ)",
+          "prompt_vi": "Đọc hai đoạn sau, viết bài luận tóm tắt và đánh giá ý chính của cả hai, kèm quan điểm của mày. Viết bằng lời của mình. Đoạn 1: \"Low-cost airlines have democratized travel. Destinations that were once accessible only to the wealthy are now within reach of students and families. This exchange broadens horizons, supports local economies and fosters understanding between cultures. To restrict cheap flights would be to make travel a privilege once again.\" Đoạn 2: \"The true cost of a cheap flight is not shown on the ticket. Aviation is one of the fastest-growing sources of emissions, and short-haul flights are often replaceable by rail. Moreover, budget travel has fueled overtourism in fragile places. Cheap does not mean sustainable.\"",
+          "checklist_vi": ["Tóm tắt đủ ý chính của CẢ HAI đoạn bằng lời của mình", "Đánh giá, không chỉ tóm tắt (điểm mạnh, điểm yếu, tiền đề)", "Thừa nhận rồi phản bác (Much as …, Admittedly …, Be that as it may …)", "Nêu rõ quan điểm cá nhân và lý do", "Liên kết mạch lạc (whereas, that said, on balance)", "Không chép nguyên câu từ đề", "240–280 từ"],
+          "sample": "The two texts take opposing views on low-cost air travel. The first argues that cheap flights have opened up the world to ordinary people, bringing economic and cultural benefits, and warns that restricting them would turn travel back into a luxury. The second focuses on the hidden costs: rising emissions, the availability of rail alternatives on short routes, and the pressure that mass travel places on vulnerable destinations.\nMuch as I agree with the first writer that travel broadens the mind, his argument rests on a somewhat optimistic premise. Not every trip leads to genuine cultural exchange; a weekend spent in a crowded old town may do more harm than good, both to the place and to the visitor's understanding of it. Moreover, the claim that restrictions would make travel a privilege overlooks the fact that trains and buses can be equally affordable.\nThe second text, admittedly, offers few concrete figures to support its claims. Be that as it may, its central point is difficult to refute: a ticket price that ignores environmental damage is not a true price. Its reference to short-haul routes is particularly convincing, since this is where alternatives already exist.\nOn balance, I find the second writer's position more persuasive, with one caveat. Rather than banning cheap flights, governments should make rail travel faster and more attractive, so that people choose the greener option because it is better, not because they are forced to."
+        },
+        {
+          "title_vi": "Part 2: Review (280–320 từ)",
+          "prompt_vi": "Một tạp chí du lịch quốc tế mời độc giả viết review về một trải nghiệm ẩm thực đáng nhớ ở đất nước mình (tour ẩm thực, lớp nấu ăn, chợ đêm…). Mô tả trải nghiệm, đánh giá cả điểm mạnh và điểm yếu, và cho biết nó hợp với ai.",
+          "checklist_vi": ["Tiêu đề cuốn hút", "Mở bài gây chú ý, không sáo ngữ", "Chi tiết cụ thể (món, người, nơi chốn)", "Cụm trạng từ + tính từ chính xác (thoroughly enjoyable, painfully slow…)", "Cân bằng khen và chê", "Lời khuyên rõ: hợp với ai, cần lưu ý gì", "280–320 từ"],
+          "sample": "Hue after dark: a street food tour worth staying up for\nI have eaten my way through many food tours, and most follow a familiar script: a few photogenic dishes, a short history lesson and a souvenir shop at the end. The evening tour I joined in Hue was refreshingly different.\nOur guide, a retired literature teacher called Mr. Hoa, met us at the river at seven and led us not to the famous restaurants but into the narrow lanes of the old citadel. The first stop, a family kitchen with four plastic stools, served bánh bèo: tiny steamed rice cakes topped with dried shrimp. They were exquisite, and the owner's account of cooking for royal descendants was deeply moving. The standout, however, came later: a bowl of bún bò Huế so fragrant with lemongrass that two members of our group ordered seconds.\nIf I had one criticism, it would be the pace. We spent nearly forty minutes at a dessert stall while Mr. Hoa chatted with an old friend, which was charming at first and painfully slow by the end. The tour also involves a fair amount of walking on uneven streets, so it is not ideal for anyone with limited mobility.\nThese are minor points, though. What made the evening memorable was not only the food but the sense of being welcomed into a city rather than shown around it. My verdict? Thoroughly enjoyable and excellent value. I would wholeheartedly recommend it to curious travelers who prefer conversations to checklists, provided they bring comfortable shoes and an empty stomach. (Bài mẫu do app viết, nhân vật hư cấu.)"
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "skill": "speaking",
+      "intro_vi": "Đề thật thi theo cặp, 16 phút, 3 phần. Ở đây mày tự luyện: chuẩn bị, thu âm, nghe lại và tự chấm.",
+      "parts": [
+        {
+          "title_vi": "Part 1: Phỏng vấn ngắn (khoảng 2 phút)",
+          "prompt": "Tell me about a place in your country that you think is underrated. What would you change about tourism in your hometown?",
+          "prompt_vi": "Trả lời tự nhiên, có chi tiết, dùng từ vựng đánh giá chính xác (underrated, secluded, overrated).",
+          "sample": "I'd say the Mekong Delta is rather underrated. Most visitors only do a day trip from Ho Chi Minh City, which barely scratches the surface. If you stay in a homestay for a few nights, you see a completely different side of it: floating markets at dawn, secluded canals, and some of the friendliest people in the country. As for my hometown, I'd like to see the old quarter closed to motorbikes in the evenings. It would make it far more pleasant for residents and visitors alike."
+        },
+        {
+          "title_vi": "Part 2: Thảo luận cùng bạn thi (khoảng 4 phút)",
+          "prompt": "Imagine a city is planning a campaign to reduce overtourism. Discuss how effective these measures might be: an entrance fee for the old town, a limit on cruise ships, promoting lesser-known areas, a tourist tax on hotels. Then decide which measure would be most effective.",
+          "prompt_vi": "Trao đổi qua lại, thừa nhận ý của bạn thi rồi bổ sung, cùng đi đến quyết định.",
+          "sample": "Shall we start with the entrance fee? I think it could work, provided the money goes directly into maintaining the old town. – Granted, but it might simply move the crowds elsewhere. – That's a fair point. What about promoting lesser-known areas? – That's my favorite, actually. Not only does it spread the visitors out, but it also benefits communities that currently see very little tourism income. – So shall we agree on that one as the most effective? – Yes, although I'd combine it with a limit on cruise ships."
+        },
+        {
+          "title_vi": "Part 3: Nói một mình (khoảng 2 phút) rồi thảo luận",
+          "prompt": "Long turn: \"What is the value of preserving historic buildings?\" Consider: cultural identity, the economy, the needs of modern residents. Afterwards: Should old buildings ever be demolished to make way for new developments?",
+          "prompt_vi": "Bố cục rõ, nêu nhiều khía cạnh, dùng cấu trúc C2 (Much as …, However + tính từ …, participle clauses) và kết luận có sắc thái.",
+          "sample": "I'd like to look at this question from three angles. First, cultural identity. Historic buildings tell the story of a place in a way that books cannot; walking through Hue's citadel, you understand the country's past almost physically. Second, the economy. Preserved old towns are among the strongest tourist attractions in Vietnam, so conservation is often an investment rather than a cost. That said, we cannot ignore the needs of the people who live in these buildings. However beautiful an old house may be, a family needs modern plumbing and safe wiring. So my conclusion is that preservation is essential, but it has to be combined with sensitive modernization; otherwise, we risk creating beautiful museums that no one actually lives in."
+        }
+      ],
+      "checklist_vi": ["Trả lời có chi tiết, không ngắn cụt", "Trao đổi thật với bạn thi: thừa nhận, bổ sung, phản bác lịch sự", "Bài nói một mình có bố cục và kết luận rõ", "Dùng cấu trúc C2 (Much as …, However + adj …, Not only does …)", "Từ vựng chính xác, có sắc thái", "Nói trôi chảy, tự nhiên"]
+    }
+  ]
+}

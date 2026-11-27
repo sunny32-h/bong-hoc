@@ -1,0 +1,747 @@
+{
+  "id": "en-c2-u02",
+  "level": "C2",
+  "order": 2,
+  "title": "Saying it another way",
+  "title_vi": "Nói cách khác",
+  "can_do": [
+    "I can rewrite a sentence using a given key word without changing its meaning, as in Part 4 of the C2 Proficiency exam.",
+    "I can use structures such as no sooner … than, it's high time, would rather and it was not until … that.",
+    "I can explain travel disruptions to guests clearly and calmly."
+  ],
+  "can_do_vi": [
+    "Tôi viết lại được câu với từ khóa cho sẵn mà không đổi nghĩa, như Part 4 đề C2 Proficiency.",
+    "Tôi dùng được các cấu trúc no sooner … than, it's high time, would rather, it was not until … that.",
+    "Tôi giải thích được các sự cố đi lại cho khách một cách rõ ràng, bình tĩnh."
+  ],
+  "vocab": [
+    {
+      "noun": "disruption",
+      "art": "a",
+      "pl": "disruptions",
+      "ps": "z",
+      "vi": "sự gián đoạn",
+      "ex": "The storm caused severe disruption to flights.",
+      "exvi": "Cơn bão gây gián đoạn nghiêm trọng các chuyến bay."
+    },
+    {
+      "noun": "setback",
+      "art": "a",
+      "pl": "setbacks",
+      "ps": "s",
+      "vi": "trở ngại, bước lùi",
+      "ex": "Losing our luggage was a minor setback.",
+      "exvi": "Mất hành lý là một trở ngại nhỏ."
+    },
+    {
+      "noun": "backlog",
+      "art": "a",
+      "pl": "backlogs",
+      "ps": "z",
+      "vi": "việc tồn đọng",
+      "ex": "The airline is still clearing a backlog of passengers.",
+      "exvi": "Hãng bay vẫn đang giải quyết lượng khách tồn đọng."
+    },
+    {
+      "noun": "predicament",
+      "art": "a",
+      "pl": "predicaments",
+      "ps": "s",
+      "vi": "tình thế khó khăn",
+      "ex": "We were in a real predicament when the last ferry left without us.",
+      "exvi": "Chúng tôi lâm vào tình thế khó khi chuyến phà cuối rời đi mất."
+    },
+    {
+      "noun": "turbulence",
+      "nopl": true,
+      "vi": "nhiễu động (máy bay); biến động",
+      "ex": "Please fasten your seatbelts; we are expecting some turbulence.",
+      "exvi": "Vui lòng thắt dây an toàn; máy bay sắp gặp nhiễu động."
+    },
+    {
+      "noun": "layover",
+      "art": "a",
+      "pl": "layovers",
+      "ps": "z",
+      "vi": "điểm dừng quá cảnh (Mỹ)",
+      "ex": "We have a six-hour layover in Bangkok.",
+      "exvi": "Chúng tôi quá cảnh sáu tiếng ở Bangkok."
+    },
+    {
+      "noun": "voucher",
+      "art": "a",
+      "pl": "vouchers",
+      "ps": "z",
+      "vi": "phiếu, vé thay tiền",
+      "ex": "The airline gave us a meal voucher.",
+      "exvi": "Hãng bay cho chúng tôi phiếu ăn."
+    },
+    {
+      "verb": "reimburse",
+      "s3": "reimburses",
+      "past": "reimbursed",
+      "vi": "hoàn trả (chi phí)",
+      "ex": "We will reimburse any reasonable expenses.",
+      "exvi": "Chúng tôi sẽ hoàn trả mọi chi phí hợp lý."
+    },
+    {
+      "verb": "divert",
+      "s3": "diverts",
+      "past": "diverted",
+      "vi": "chuyển hướng",
+      "ex": "Our flight was diverted to Da Nang because of fog.",
+      "exvi": "Chuyến bay của chúng tôi bị chuyển hướng về Đà Nẵng vì sương mù."
+    },
+    {
+      "verb": "strand",
+      "s3": "strands",
+      "past": "stranded",
+      "vi": "làm mắc kẹt",
+      "ex": "Hundreds of passengers were stranded at the airport.",
+      "exvi": "Hàng trăm hành khách bị mắc kẹt ở sân bay."
+    },
+    {
+      "verb": "waive",
+      "s3": "waives",
+      "past": "waived",
+      "vi": "miễn (phí, quy định)",
+      "ex": "The hotel agreed to waive the cancellation fee.",
+      "exvi": "Khách sạn đồng ý miễn phí hủy phòng."
+    },
+    {
+      "word": "unforeseen",
+      "pos": "adj",
+      "vi": "không lường trước",
+      "ex": "Due to unforeseen circumstances, the tour has been canceled.",
+      "exvi": "Do tình huống không lường trước, tour đã bị hủy."
+    },
+    {
+      "word": "imminent",
+      "pos": "adj",
+      "vi": "sắp xảy ra",
+      "ex": "A typhoon warning means that a storm is imminent.",
+      "exvi": "Cảnh báo bão nghĩa là bão sắp đến."
+    },
+    {
+      "word": "overdue",
+      "pos": "adj",
+      "vi": "quá hạn, đáng lẽ phải có từ lâu",
+      "ex": "The refund is now three weeks overdue.",
+      "exvi": "Khoản hoàn tiền đã quá hạn ba tuần."
+    },
+    {
+      "word": "adverse",
+      "pos": "adj",
+      "vi": "bất lợi",
+      "ex": "The boat trip was canceled due to adverse weather.",
+      "exvi": "Chuyến thuyền bị hủy do thời tiết bất lợi."
+    },
+    {
+      "word": "tentative",
+      "pos": "adj",
+      "vi": "tạm thời, chưa chắc chắn",
+      "ex": "We have made a tentative booking for Friday.",
+      "exvi": "Chúng tôi đã đặt tạm cho thứ Sáu."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-transformations",
+    "title": "Key word transformations",
+    "title_vi": "Viết lại câu với từ khóa",
+    "explain": [
+      "In Part 4 of the C2 Proficiency Reading and Use of English paper, you complete a second sentence so that it means the same as the first, using a given word (3–8 words). The tested structures are usually fixed patterns.",
+      "Time and sequence: No sooner had we landed than the rain started. / Hardly (Scarcely) had we landed when … / It was not until midnight that the bus arrived. (= The bus didn't arrive until midnight.)",
+      "Preference and criticism: I'd rather you didn't smoke here (past tense for another person). / It's high time we left (past tense = we should leave now). / You'd better book early.",
+      "Pointlessness and intention: There's no point (in) complaining. / It's no use waiting. / I have no intention of paying for that.",
+      "Being close to something: The airline is on the verge of bankruptcy. / They were on the point of leaving when we arrived.",
+      "Condition and expectation: In the event of a delay, … (= If there is a delay) / The cancellation came as no surprise to us. (= We expected it.) / Little did we know that …"
+    ],
+    "explain_vi": [
+      "Part 4 đề C2 Proficiency: hoàn thành câu thứ hai sao cho cùng nghĩa câu đầu, dùng từ cho sẵn (3–8 từ). Cấu trúc được kiểm tra thường là mẫu cố định.",
+      "Thời gian, trình tự: No sooner had we landed than… (vừa hạ cánh thì…) / Hardly (Scarcely) had we landed when… / It was not until midnight that the bus arrived (mãi đến nửa đêm xe mới tới).",
+      "Mong muốn, phê bình: I'd rather you didn't smoke here (mong anh đừng hút; người khác → động từ quá khứ) / It's high time we left (đã đến lúc phải đi) / You'd better book early (tốt hơn nên đặt sớm).",
+      "Vô ích, ý định: There's no point (in) complaining (phàn nàn chẳng ích gì) / It's no use waiting / I have no intention of paying (tôi không hề định trả).",
+      "Sắp xảy ra: on the verge of bankruptcy (bên bờ phá sản) / on the point of leaving (sắp sửa đi).",
+      "Điều kiện, dự đoán: In the event of a delay (trong trường hợp bị trễ) / came as no surprise (chẳng có gì bất ngờ) / Little did we know that… (chúng tôi nào có biết…)."
+    ],
+    "table": {
+      "head": [
+        "original",
+        "key word",
+        "rewritten"
+      ],
+      "rows": [
+        [
+          "As soon as we landed, it started to rain.",
+          "SOONER",
+          "No sooner had we landed than it started to rain."
+        ],
+        [
+          "The bus didn't arrive until midnight.",
+          "UNTIL",
+          "It was not until midnight that the bus arrived."
+        ],
+        [
+          "We should leave now.",
+          "HIGH",
+          "It's high time we left."
+        ],
+        [
+          "Complaining is pointless.",
+          "POINT",
+          "There's no point in complaining."
+        ],
+        [
+          "We expected the cancellation.",
+          "SURPRISE",
+          "The cancellation came as no surprise to us."
+        ],
+        [
+          "If there is a delay, call us.",
+          "EVENT",
+          "In the event of a delay, call us."
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt diễn đạt các ý này bằng từ nối đơn giản (\"vừa… thì\", \"mãi đến… mới\", \"đã đến lúc\"), không đảo ngữ, không lùi thì. Lỗi hay gặp: quên đảo ngữ sau No sooner/Hardly (No sooner we had landed…), dùng when sau no sooner (phải là than), dùng hiện tại sau it's high time (It's high time we leave), và đổi nghĩa khi viết lại (quá 8 từ hoặc đổi từ khóa).",
+    "correct": [
+      "No sooner had we landed than it started to rain.",
+      "It was not until midnight that the bus arrived.",
+      "It's high time we left for the airport.",
+      "There's no point in complaining to the driver."
+    ],
+    "wrong": [
+      {
+        "text": "No sooner we had landed than it started to rain.",
+        "fix": "No sooner had we landed than it started to rain.",
+        "why_vi": "Sau No sooner phải đảo ngữ: had we."
+      },
+      {
+        "text": "No sooner had we landed when it started to rain.",
+        "fix": "No sooner had we landed than it started to rain.",
+        "why_vi": "no sooner … than (hardly … when)."
+      },
+      {
+        "text": "It's high time we leave.",
+        "fix": "It's high time we left.",
+        "why_vi": "Sau it's high time dùng quá khứ."
+      },
+      {
+        "text": "I'd rather you don't smoke in the bus.",
+        "fix": "I'd rather you didn't smoke on the bus.",
+        "why_vi": "would rather + người khác + quá khứ; on the bus."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Hướng dẫn viên báo tin chuyến bay bị chuyển hướng",
+    "lines": [
+      {
+        "speaker": "Guide",
+        "text": "Good morning, everyone. I'm afraid there's been some disruption. Our flight to Hue has been diverted to Da Nang because of fog.",
+        "vi": "Chào mọi người. Tôi e là có gián đoạn. Chuyến bay ra Huế bị chuyển hướng về Đà Nẵng vì sương mù."
+      },
+      {
+        "speaker": "Guest",
+        "text": "Again? It's high time the airline sorted this out. Are we stranded?",
+        "vi": "Lại nữa à? Đã đến lúc hãng bay phải giải quyết chuyện này rồi. Chúng ta bị kẹt à?"
+      },
+      {
+        "speaker": "Guide",
+        "text": "Not at all. No sooner had I heard the news than I booked a coach. It's only two and a half hours from Da Nang to Hue.",
+        "vi": "Không đâu ạ. Vừa nghe tin là tôi đặt ngay xe khách. Từ Đà Nẵng ra Huế chỉ hai tiếng rưỡi."
+      },
+      {
+        "speaker": "Guest",
+        "text": "And what about the boat trip this afternoon?",
+        "vi": "Thế còn chuyến thuyền chiều nay?"
+      },
+      {
+        "speaker": "Guide",
+        "text": "That's only a minor setback. I've made a tentative booking for tomorrow morning, and the operator has agreed to waive the change fee.",
+        "vi": "Đó chỉ là trở ngại nhỏ. Tôi đã đặt tạm cho sáng mai, và bên tổ chức đồng ý miễn phí đổi lịch."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "Why was the flight diverted?",
+        "options": [
+          "because of fog",
+          "because of a storm",
+          "because of a technical problem"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What did the guide do as soon as she heard the news?",
+        "options": [
+          "She booked a coach.",
+          "She canceled the tour.",
+          "She called the airline."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What happens to the boat trip?",
+        "options": [
+          "It is moved to tomorrow morning without a fee.",
+          "It is canceled.",
+          "It costs more."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Thông báo: Quyền lợi khi chuyến bay bị gián đoạn",
+    "text": "When things go wrong\nIn the event of a delay of more than three hours, passengers on our flights are entitled to a meal voucher and, where necessary, hotel accommodation. Should your flight be canceled due to unforeseen circumstances, we will rebook you on the next available flight or refund the ticket in full. Please keep all receipts: we reimburse reasonable expenses such as taxis and meals, but not luxury hotels or alcohol. Please note that delays caused by adverse weather are outside our control; in such cases, we cannot pay additional compensation, although we will of course provide care at the airport. There's no point in queuing at the desk if you have already received a text message; your new booking will be confirmed automatically. (Example notice written by the app; rules differ between airlines and countries.)",
+    "vi": "Khi có sự cố\nTrong trường hợp chậm trên ba tiếng, hành khách các chuyến bay của chúng tôi được nhận phiếu ăn và, khi cần, chỗ ở khách sạn. Nếu chuyến bay bị hủy do tình huống không lường trước, chúng tôi sẽ đổi sang chuyến sớm nhất còn chỗ hoặc hoàn toàn bộ tiền vé. Vui lòng giữ mọi hóa đơn: chúng tôi hoàn chi phí hợp lý như taxi và ăn uống, nhưng không hoàn khách sạn hạng sang hay đồ uống có cồn. Lưu ý rằng chậm trễ do thời tiết bất lợi nằm ngoài tầm kiểm soát của chúng tôi; khi đó chúng tôi không thể trả bồi thường thêm, dù dĩ nhiên vẫn chăm sóc quý khách tại sân bay. Nếu đã nhận tin nhắn thì xếp hàng ở quầy cũng chẳng ích gì; đặt chỗ mới sẽ được xác nhận tự động. (Thông báo mẫu do app viết; quy định thực tế khác nhau giữa các hãng và các nước.)",
+    "questions": [
+      {
+        "q_vi": "What do passengers get after a delay of more than three hours?",
+        "options": [
+          "a meal voucher and, if necessary, a hotel",
+          "a free flight",
+          "cash compensation"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Which expenses are NOT reimbursed?",
+        "options": [
+          "luxury hotels and alcohol",
+          "taxis",
+          "meals"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Why is there no point in queuing at the desk?",
+        "options": [
+          "The new booking is confirmed automatically by text.",
+          "The desk is closed.",
+          "There are no more flights."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "No sooner had we landed than it started to rain.",
+        "vi": "Vừa hạ cánh thì trời đổ mưa."
+      },
+      {
+        "text": "It's high time we left for the airport.",
+        "vi": "Đã đến lúc chúng ta ra sân bay rồi."
+      },
+      {
+        "text": "There's no point in complaining to the driver.",
+        "vi": "Phàn nàn với tài xế cũng chẳng ích gì."
+      },
+      {
+        "text": "We will reimburse any reasonable expenses.",
+        "vi": "Chúng tôi sẽ hoàn mọi chi phí hợp lý."
+      },
+      {
+        "text": "The hotel agreed to waive the cancellation fee.",
+        "vi": "Khách sạn đồng ý miễn phí hủy phòng."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "It's high time we left.",
+        "vi": "Đã đến lúc phải đi rồi."
+      },
+      {
+        "answer": "There's no point in waiting.",
+        "vi": "Chờ đợi chẳng ích gì."
+      },
+      {
+        "answer": "The flight was diverted to Da Nang.",
+        "vi": "Chuyến bay bị chuyển hướng về Đà Nẵng."
+      },
+      {
+        "answer": "We have a six-hour layover.",
+        "vi": "Chúng tôi quá cảnh sáu tiếng."
+      },
+      {
+        "answer": "The refund is three weeks overdue.",
+        "vi": "Khoản hoàn tiền đã quá hạn ba tuần."
+      }
+    ],
+    "gap": [
+      {
+        "text": "No sooner had we arrived ___ it began to snow.",
+        "vi": "Vừa đến nơi thì tuyết rơi.",
+        "options": [
+          "than",
+          "when",
+          "that"
+        ],
+        "answer": "than",
+        "hint_vi": "no sooner … than"
+      },
+      {
+        "text": "Hardly had we sat down ___ the bus left.",
+        "vi": "Vừa ngồi xuống thì xe chạy.",
+        "options": [
+          "when",
+          "than",
+          "then"
+        ],
+        "answer": "when",
+        "hint_vi": "hardly … when"
+      },
+      {
+        "text": "It's high time we ___ the tickets.",
+        "vi": "Đã đến lúc phải mua vé rồi.",
+        "options": [
+          "bought",
+          "buy",
+          "will buy"
+        ],
+        "answer": "bought",
+        "hint_vi": "it's high time + quá khứ"
+      },
+      {
+        "text": "It was not ___ midnight that the bus arrived.",
+        "vi": "Mãi đến nửa đêm xe mới tới.",
+        "options": [
+          "until",
+          "since",
+          "before"
+        ],
+        "answer": "until",
+        "hint_vi": "It was not until … that"
+      },
+      {
+        "text": "The cancellation came as no ___ to us.",
+        "vi": "Việc hủy chẳng có gì bất ngờ với chúng tôi.",
+        "options": [
+          "surprise",
+          "shock",
+          "wonder"
+        ],
+        "answer": "surprise",
+        "hint_vi": "come as no surprise"
+      },
+      {
+        "text": "Hundreds of passengers were ___ at the airport.",
+        "vi": "Hàng trăm hành khách bị mắc kẹt ở sân bay.",
+        "options": [
+          "stranded",
+          "diverted",
+          "waived"
+        ],
+        "answer": "stranded",
+        "hint_vi": "mắc kẹt → stranded"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "It's high time we left.",
+        "vi": "Đã đến lúc phải đi rồi."
+      },
+      {
+        "text": "The airline gave us a meal voucher.",
+        "vi": "Hãng bay cho chúng tôi phiếu ăn."
+      },
+      {
+        "text": "Our flight was diverted because of fog.",
+        "vi": "Chuyến bay bị chuyển hướng vì sương mù."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Khách bị lỡ chuyến phà cuối",
+      "scene_vi": "Ông bà Carter lỡ chuyến phà cuối ra Cô Tô. Mày là hướng dẫn viên.",
+      "turns": [
+        {
+          "speaker": "Mr. Carter",
+          "text": "The last ferry has gone! We're stranded. This is a disaster.",
+          "vi": "Chuyến phà cuối đi mất rồi! Chúng tôi bị kẹt. Thật là thảm họa."
+        },
+        {
+          "choose": [
+            {
+              "text": "I understand it's frustrating, but there's no point in worrying. I'll find a solution.",
+              "ok": true,
+              "why_vi": "Đồng cảm, dùng đúng there's no point in -ing."
+            },
+            {
+              "text": "There's no point to worry.",
+              "ok": false,
+              "why_vi": "Cấu trúc đúng: no point in worrying."
+            }
+          ]
+        },
+        {
+          "speaker": "Mrs. Carter",
+          "text": "But our hotel on the island is already paid for.",
+          "vi": "Nhưng khách sạn trên đảo đã trả tiền rồi."
+        },
+        {
+          "choose": [
+            {
+              "text": "I've just called them, and they've agreed to waive the fee for tonight. I've also made a tentative booking for a hotel here in town.",
+              "ok": true,
+              "why_vi": "Giải pháp cụ thể, dùng từ của unit."
+            },
+            {
+              "text": "I've just called them, and they've agreed to strand the fee.",
+              "ok": false,
+              "why_vi": "strand là làm mắc kẹt; miễn phí → waive."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr. Carter",
+          "text": "Well, that's a relief. Will we be reimbursed for the taxi?",
+          "vi": "Thế thì nhẹ người. Chúng tôi có được hoàn tiền taxi không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "Yes, just keep the receipt. And now I think it's high time we got you some dinner.",
+              "ok": true,
+              "why_vi": "Trả lời rõ; it's high time + quá khứ (got)."
+            },
+            {
+              "text": "Yes. And it's high time we get you some dinner.",
+              "ok": false,
+              "why_vi": "Sau it's high time phải dùng quá khứ: got."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "No",
+          "sooner",
+          "had",
+          "we",
+          "landed",
+          "when",
+          "it",
+          "rained."
+        ],
+        "wrong": 5,
+        "fix": "than",
+        "why_vi": "no sooner … than."
+      },
+      {
+        "words": [
+          "It's",
+          "high",
+          "time",
+          "we",
+          "go",
+          "home."
+        ],
+        "wrong": 4,
+        "fix": "went",
+        "why_vi": "it's high time + quá khứ."
+      },
+      {
+        "words": [
+          "There's",
+          "no",
+          "point",
+          "to",
+          "complaining."
+        ],
+        "wrong": 3,
+        "fix": "in",
+        "why_vi": "no point in -ing."
+      },
+      {
+        "words": [
+          "The",
+          "hotel",
+          "agreed",
+          "to",
+          "divert",
+          "the",
+          "cancellation",
+          "fee."
+        ],
+        "wrong": 4,
+        "fix": "waive",
+        "why_vi": "miễn phí → waive."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "unforeseen problem",
+        "answer": "an",
+        "why_vi": "/ʌ/ là nguyên âm"
+      },
+      {
+        "word": "imminent storm",
+        "answer": "an",
+        "why_vi": "/ɪ/ là nguyên âm"
+      },
+      {
+        "word": "overdue refund",
+        "answer": "an",
+        "why_vi": "/oʊ/ là nguyên âm"
+      },
+      {
+        "word": "six-hour layover",
+        "answer": "a",
+        "why_vi": "/s/ là phụ âm"
+      },
+      {
+        "word": "hour-long delay",
+        "answer": "an",
+        "why_vi": "h câm, âm đầu /aʊ/"
+      },
+      {
+        "word": "adverse effect",
+        "answer": "an",
+        "why_vi": "/æ/ là nguyên âm"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "No sooner ___ than the phone rang.",
+        "options": [
+          "had I arrived",
+          "I had arrived",
+          "I arrived"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "It's high time you ___ a decision.",
+        "options": [
+          "made",
+          "make",
+          "will make"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"We didn't see the sea until the third day.\" = It was not until the third day ___ the sea.",
+        "options": [
+          "that we saw",
+          "when we saw",
+          "we saw that"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "I'd rather you ___ here.",
+        "options": [
+          "didn't park",
+          "don't park",
+          "not park"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"If there is a fire, use the stairs.\" = In the ___ of a fire, use the stairs.",
+        "options": [
+          "event",
+          "case of",
+          "time"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"waive\" nghĩa là gì?",
+        "options": [
+          "miễn (phí)",
+          "vẫy tay",
+          "hoàn trả"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"imminent\" nghĩa là gì?",
+        "options": [
+          "sắp xảy ra",
+          "quá hạn",
+          "bất lợi"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"hoàn trả (chi phí)\" (động từ)",
+        "answer": [
+          "reimburse",
+          "to reimburse"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"sự gián đoạn\"",
+        "answer": [
+          "disruption",
+          "a disruption"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "No sooner had I heard the news than I booked a coach.",
+        "q_vi": "Người nói làm gì?",
+        "options": [
+          "đặt xe khách ngay",
+          "gọi hãng bay",
+          "hủy tour"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "The operator has agreed to waive the change fee.",
+        "q_vi": "Phí đổi lịch thế nào?",
+        "options": [
+          "được miễn",
+          "tăng gấp đôi",
+          "phải trả trước"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Please note that delays caused by adverse weather are outside our control; in such cases, we cannot pay additional compensation.",
+        "q_vi": "What happens if bad weather causes a delay?",
+        "options": [
+          "No additional compensation is paid.",
+          "Passengers get double compensation.",
+          "The flight is free."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

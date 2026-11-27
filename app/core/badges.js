@@ -29,6 +29,8 @@ export function badges(state) {
     ['en-b2', 'Anh B2', 'Đạt bài thi thử cuối cấp B2 tiếng Anh', 'target', levelPassed(en, 'B2')],
     ['de-c1', 'Đức C1', 'Đạt bài thi thử cuối cấp C1 tiếng Đức', 'target', levelPassed(de, 'C1')],
     ['en-c1', 'Anh C1', 'Đạt bài thi thử cuối cấp C1 tiếng Anh', 'target', levelPassed(en, 'C1')],
+    ['de-c2', 'Đức C2', 'Đạt bài thi thử cuối cấp C2 tiếng Đức', 'target', levelPassed(de, 'C2')],
+    ['en-c2', 'Anh C2', 'Đạt bài thi thử cuối cấp C2 tiếng Anh', 'target', levelPassed(en, 'C2')],
     ['words-100', '100 từ nhớ vững', 'Cộng cả hai khóa, mỗi từ ôn cách ≥ 21 ngày', 'sparkle', masteredCount(state, 'de') + masteredCount(state, 'en') >= 100],
     ['bridge', 'Người bắc cầu', 'Đạt 80% bài luyện Cầu nối Anh–Đức', 'sparkle', (state.extras?.bridge?.best || 0) >= 0.8],
     ['travel', 'Hướng dẫn viên tương lai', 'Xong cả 8 gói Tiếng Anh du lịch', 'coffee', travelDone >= 8],

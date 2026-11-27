@@ -1,0 +1,747 @@
+{
+  "id": "en-c2-u03",
+  "level": "C2",
+  "order": 3,
+  "title": "Idioms in the news",
+  "title_vi": "Thành ngữ trên báo chí",
+  "can_do": [
+    "I can understand metaphorical idioms commonly used in news reports and commentary.",
+    "I can explain what an idiom means in plain English.",
+    "I can use a few idioms naturally in spoken discussion without overusing them."
+  ],
+  "can_do_vi": [
+    "Tôi hiểu các thành ngữ ẩn dụ hay gặp trong tin tức và bình luận.",
+    "Tôi giải thích được nghĩa thành ngữ bằng tiếng Anh đơn giản.",
+    "Tôi dùng được vài thành ngữ tự nhiên khi thảo luận mà không lạm dụng."
+  ],
+  "vocab": [
+    {
+      "noun": "iceberg",
+      "art": "an",
+      "pl": "icebergs",
+      "ps": "z",
+      "vi": "tảng băng trôi",
+      "ex": "These complaints are just the tip of the iceberg.",
+      "exvi": "Những lời phàn nàn này chỉ là phần nổi của tảng băng."
+    },
+    {
+      "noun": "brunt",
+      "nopl": true,
+      "vi": "phần nặng nề nhất (của tác động)",
+      "ex": "Coastal villages bore the brunt of the storm.",
+      "exvi": "Các làng ven biển hứng chịu nặng nề nhất cơn bão."
+    },
+    {
+      "noun": "pipeline",
+      "art": "a",
+      "pl": "pipelines",
+      "ps": "z",
+      "vi": "đường ống; (in the pipeline) đang chuẩn bị",
+      "ex": "Several new hotels are in the pipeline.",
+      "exvi": "Nhiều khách sạn mới đang được chuẩn bị."
+    },
+    {
+      "noun": "headway",
+      "nopl": true,
+      "vi": "tiến triển",
+      "ex": "Negotiations have made little headway.",
+      "exvi": "Đàm phán ít tiến triển."
+    },
+    {
+      "noun": "bandwagon",
+      "art": "a",
+      "pl": "bandwagons",
+      "ps": "z",
+      "vi": "trào lưu (jump on the bandwagon: chạy theo)",
+      "ex": "Many resorts have jumped on the eco-tourism bandwagon.",
+      "exvi": "Nhiều khu nghỉ dưỡng chạy theo trào lưu du lịch sinh thái."
+    },
+    {
+      "noun": "scrutiny",
+      "nopl": true,
+      "vi": "sự soi xét kỹ",
+      "ex": "The project has come under close scrutiny.",
+      "exvi": "Dự án bị soi xét kỹ."
+    },
+    {
+      "noun": "backlash",
+      "art": "a",
+      "pl": "backlashes",
+      "ps": "iz",
+      "vi": "phản ứng dữ dội",
+      "ex": "The new entrance fee provoked a backlash from residents.",
+      "exvi": "Phí vào cửa mới gây phản ứng dữ dội từ người dân."
+    },
+    {
+      "noun": "loophole",
+      "art": "a",
+      "pl": "loopholes",
+      "ps": "z",
+      "vi": "kẽ hở (luật)",
+      "ex": "Some developers exploited a loophole in the law.",
+      "exvi": "Một số nhà đầu tư lợi dụng kẽ hở luật."
+    },
+    {
+      "verb": "undermine",
+      "s3": "undermines",
+      "past": "undermined",
+      "vi": "làm suy yếu, phá hoại ngầm",
+      "ex": "One scandal can undermine a destination's image for years.",
+      "exvi": "Một vụ bê bối có thể làm suy yếu hình ảnh điểm đến nhiều năm."
+    },
+    {
+      "verb": "plummet",
+      "s3": "plummets",
+      "past": "plummeted",
+      "vi": "tụt mạnh, lao dốc",
+      "ex": "Bookings plummeted after the news broke.",
+      "exvi": "Lượng đặt chỗ lao dốc sau khi tin lan ra."
+    },
+    {
+      "verb": "soar",
+      "s3": "soars",
+      "past": "soared",
+      "vi": "tăng vọt",
+      "ex": "Hotel prices soar during the Lunar New Year.",
+      "exvi": "Giá khách sạn tăng vọt dịp Tết Nguyên đán."
+    },
+    {
+      "verb": "spark",
+      "s3": "sparks",
+      "past": "sparked",
+      "vi": "châm ngòi, gây ra",
+      "ex": "The plan to build a cable car sparked a heated debate.",
+      "exvi": "Kế hoạch xây cáp treo châm ngòi cho cuộc tranh luận gay gắt."
+    },
+    {
+      "word": "precarious",
+      "pos": "adj",
+      "vi": "bấp bênh",
+      "ex": "With no tourists at all, the industry was in a precarious position.",
+      "exvi": "Không có du khách nào, ngành du lịch rơi vào tình thế bấp bênh."
+    },
+    {
+      "word": "absurd",
+      "pos": "adj",
+      "vi": "vô lý, phi lý",
+      "ex": "The idea of a bridge to the island is not as absurd as it sounds.",
+      "exvi": "Ý tưởng xây cầu ra đảo không vô lý như nghe có vẻ."
+    },
+    {
+      "word": "short-lived",
+      "pos": "adj",
+      "vi": "ngắn ngủi",
+      "ex": "The boom in visitor numbers was short-lived.",
+      "exvi": "Đợt tăng vọt lượng khách chỉ ngắn ngủi."
+    },
+    {
+      "word": "contentious",
+      "pos": "adj",
+      "vi": "gây tranh cãi",
+      "ex": "The cable car is a contentious project.",
+      "exvi": "Cáp treo là một dự án gây tranh cãi."
+    }
+  ],
+  "grammar": {
+    "id": "en-g-news-idioms",
+    "title": "Metaphorical idioms in the news",
+    "title_vi": "Thành ngữ ẩn dụ trong tin tức",
+    "explain": [
+      "Journalists use metaphorical idioms to make news vivid and concise. Understanding them is essential for C2 reading and listening.",
+      "Size and visibility: the tip of the iceberg (a small visible part of a much bigger problem), a drop in the ocean (far too small to make a difference).",
+      "Impact and criticism: bear the brunt of (suffer the worst part of), come under fire / under scrutiny (be criticized / examined closely), spark a backlash (cause strong negative reaction).",
+      "Change and progress: make headway (make progress), in the pipeline (being planned), uncharted waters (a new, unknown situation), jump on the bandwagon (join a popular trend), short-lived (lasting only a short time).",
+      "Evaluation: a double-edged sword (something with both advantages and disadvantages), far-fetched (hard to believe), a far cry from (very different from).",
+      "Verbs of movement for numbers: soar, rocket (rise fast); plummet, plunge (fall fast). Prices soared; bookings plummeted."
+    ],
+    "explain_vi": [
+      "Báo chí dùng thành ngữ ẩn dụ để tin sinh động và gọn. Hiểu chúng là điều cần thiết khi đọc, nghe ở trình độ C2.",
+      "Quy mô: the tip of the iceberg (phần nổi của tảng băng), a drop in the ocean (muối bỏ bể).",
+      "Tác động, phê bình: bear the brunt of (hứng chịu nặng nhất), come under fire / under scrutiny (bị chỉ trích / bị soi xét), spark a backlash (gây phản ứng dữ dội).",
+      "Thay đổi, tiến triển: make headway (tiến triển), in the pipeline (đang chuẩn bị), uncharted waters (tình huống chưa từng gặp), jump on the bandwagon (chạy theo trào lưu), short-lived (ngắn ngủi).",
+      "Đánh giá: a double-edged sword (con dao hai lưỡi), far-fetched (khó tin), a far cry from (khác xa với).",
+      "Động từ chuyển động cho số liệu: soar, rocket (tăng vọt); plummet, plunge (lao dốc)."
+    ],
+    "table": {
+      "head": [
+        "idiom",
+        "plain English",
+        "Vietnamese"
+      ],
+      "rows": [
+        [
+          "the tip of the iceberg",
+          "a small part of a big problem",
+          "phần nổi của tảng băng"
+        ],
+        [
+          "bear the brunt of",
+          "suffer the worst effects",
+          "hứng chịu nặng nhất"
+        ],
+        [
+          "make headway",
+          "make progress",
+          "có tiến triển"
+        ],
+        [
+          "jump on the bandwagon",
+          "follow a popular trend",
+          "chạy theo trào lưu"
+        ],
+        [
+          "a double-edged sword",
+          "good and bad at the same time",
+          "con dao hai lưỡi"
+        ],
+        [
+          "uncharted waters",
+          "a new, unknown situation",
+          "tình huống chưa từng có"
+        ]
+      ]
+    },
+    "compare_vi": "Một số thành ngữ trùng khớp với tiếng Việt (con dao hai lưỡi, phần nổi của tảng băng), nhưng nhiều cái khác hẳn: a drop in the ocean là \"muối bỏ bể\", jump on the bandwagon là \"đu trend\". Lỗi hay gặp: đổi từ trong thành ngữ (the top of the iceberg), dùng thành ngữ báo chí trong email cho khách (quá kịch tính), và dịch thành ngữ Việt sang tiếng Anh từng chữ.",
+    "correct": [
+      "These complaints are just the tip of the iceberg.",
+      "Coastal villages bore the brunt of the storm.",
+      "Talks have made little headway.",
+      "Social media is a double-edged sword for small destinations."
+    ],
+    "wrong": [
+      {
+        "text": "These complaints are just the top of the iceberg.",
+        "fix": "These complaints are just the tip of the iceberg.",
+        "why_vi": "Thành ngữ cố định: the tip of the iceberg."
+      },
+      {
+        "text": "Coastal villages carried the brunt of the storm.",
+        "fix": "Coastal villages bore the brunt of the storm.",
+        "why_vi": "Cụm cố định: bear the brunt of."
+      },
+      {
+        "text": "Bookings soared after the scandal, so the hotel closed.",
+        "fix": "Bookings plummeted after the scandal, so the hotel closed.",
+        "why_vi": "Ý giảm mạnh → plummet; soar là tăng vọt."
+      },
+      {
+        "text": "Dear Mr. Lee, your refund is in the pipeline and we are in uncharted waters.",
+        "fix": "Dear Mr. Lee, your refund is being processed.",
+        "why_vi": "Thành ngữ báo chí quá kịch tính cho email gửi khách."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Bản tin du lịch trên đài",
+    "lines": [
+      {
+        "speaker": "Newsreader",
+        "text": "Good evening. Plans for a new cable car on the island have sparked a fierce backlash from local residents.",
+        "vi": "Chào buổi tối. Kế hoạch xây cáp treo mới trên đảo đã gây phản ứng dữ dội từ người dân địa phương."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "Critics say the project is a double-edged sword: it would bring jobs, but fishing villages would bear the brunt of the construction.",
+        "vi": "Giới phê bình nói dự án là con dao hai lưỡi: nó mang lại việc làm, nhưng các làng chài sẽ hứng chịu nặng nhất việc xây dựng."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "Meanwhile, hotel prices in the city have soared ahead of the festival, with some rooms costing three times the usual rate.",
+        "vi": "Trong khi đó, giá khách sạn ở thành phố tăng vọt trước lễ hội, có phòng giá gấp ba bình thường."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "The tourism board says new regulations are in the pipeline, but admits that so far it has made little headway.",
+        "vi": "Sở du lịch nói các quy định mới đang được chuẩn bị, nhưng thừa nhận đến nay ít tiến triển."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "And finally, after a short-lived boom last year, visitor numbers at the old fortress have plummeted. Officials blame the closure of the nearby airport.",
+        "vi": "Cuối cùng, sau đợt tăng vọt ngắn ngủi năm ngoái, lượng khách tới pháo đài cổ đã lao dốc. Giới chức đổ lỗi cho việc đóng cửa sân bay gần đó."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "How have residents reacted to the cable car plan?",
+        "options": [
+          "with strong opposition",
+          "with enthusiasm",
+          "with no interest"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What has happened to hotel prices?",
+        "options": [
+          "They have risen sharply.",
+          "They have fallen.",
+          "They have stayed the same."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Why have visitor numbers at the fortress fallen?",
+        "options": [
+          "The nearby airport closed.",
+          "The fortress closed.",
+          "Prices rose."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Bình luận: Mạng xã hội và những điểm đến \"bùng nổ\"",
+    "text": "Famous overnight\nA single viral video can turn a quiet village into a must-see destination within weeks. For local businesses, this is a double-edged sword. At first, visitor numbers soar and everyone wants to jump on the bandwagon: cafés open, prices rise, roads fill with motorbikes. But the boom is often short-lived. Infrastructure that was built for a few hundred residents cannot cope with thousands of day-trippers, and the very charm that attracted people begins to disappear. When the next viral location appears, the crowds move on, leaving behind half-empty guesthouses and debts. Complaints about rubbish and noise are only the tip of the iceberg. The real challenge, experts argue, is to plan for growth before it happens, not after the backlash has begun.",
+    "vi": "Nổi tiếng sau một đêm\nMột video lan truyền có thể biến một làng yên tĩnh thành điểm phải đến chỉ trong vài tuần. Với doanh nghiệp địa phương, đó là con dao hai lưỡi. Ban đầu lượng khách tăng vọt và ai cũng muốn đu theo: quán cà phê mọc lên, giá tăng, đường đầy xe máy. Nhưng cơn sốt thường ngắn ngủi. Hạ tầng xây cho vài trăm cư dân không chịu nổi hàng nghìn khách đi trong ngày, và chính nét duyên thu hút người ta bắt đầu biến mất. Khi điểm \"viral\" tiếp theo xuất hiện, đám đông kéo đi, để lại nhà nghỉ vắng một nửa và nợ nần. Phàn nàn về rác và tiếng ồn chỉ là phần nổi của tảng băng. Thách thức thật sự, theo các chuyên gia, là lập kế hoạch cho tăng trưởng trước khi nó xảy ra, chứ không phải sau khi phản ứng dữ dội đã bắt đầu.",
+    "questions": [
+      {
+        "q_vi": "Why is a viral video a double-edged sword?",
+        "options": [
+          "It brings visitors but also serious problems.",
+          "It is always positive.",
+          "It costs a lot of money."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What happens when the next viral location appears?",
+        "options": [
+          "The crowds move on.",
+          "Prices rise further.",
+          "More cafés open."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "What do experts recommend?",
+        "options": [
+          "planning for growth before it happens",
+          "banning videos",
+          "building more cafés"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "These complaints are just the tip of the iceberg.",
+        "vi": "Những phàn nàn này chỉ là phần nổi của tảng băng."
+      },
+      {
+        "text": "Social media is a double-edged sword.",
+        "vi": "Mạng xã hội là con dao hai lưỡi."
+      },
+      {
+        "text": "Hotel prices soar during the Lunar New Year.",
+        "vi": "Giá khách sạn tăng vọt dịp Tết."
+      },
+      {
+        "text": "The boom was short-lived.",
+        "vi": "Cơn sốt chỉ ngắn ngủi."
+      },
+      {
+        "text": "Coastal villages bore the brunt of the storm.",
+        "vi": "Các làng ven biển hứng chịu nặng nhất cơn bão."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "This is just the tip of the iceberg.",
+        "vi": "Đây chỉ là phần nổi của tảng băng."
+      },
+      {
+        "answer": "Bookings plummeted after the news.",
+        "vi": "Lượng đặt chỗ lao dốc sau tin đó."
+      },
+      {
+        "answer": "Several new hotels are in the pipeline.",
+        "vi": "Nhiều khách sạn mới đang được chuẩn bị."
+      },
+      {
+        "answer": "The plan sparked a heated debate.",
+        "vi": "Kế hoạch châm ngòi một cuộc tranh luận gay gắt."
+      },
+      {
+        "answer": "The idea is not so absurd.",
+        "vi": "Ý tưởng không viển vông đến thế."
+      }
+    ],
+    "gap": [
+      {
+        "text": "These complaints are just the ___ of the iceberg.",
+        "vi": "Những phàn nàn này chỉ là phần nổi của tảng băng.",
+        "options": [
+          "tip",
+          "top",
+          "end"
+        ],
+        "answer": "tip",
+        "hint_vi": "the tip of the iceberg"
+      },
+      {
+        "text": "Fishing villages bore the ___ of the storm.",
+        "vi": "Làng chài hứng chịu nặng nhất cơn bão.",
+        "options": [
+          "brunt",
+          "backlash",
+          "scrutiny"
+        ],
+        "answer": "brunt",
+        "hint_vi": "bear the brunt of"
+      },
+      {
+        "text": "Talks have made little ___.",
+        "vi": "Đàm phán ít tiến triển.",
+        "options": [
+          "headway",
+          "pipeline",
+          "bandwagon"
+        ],
+        "answer": "headway",
+        "hint_vi": "make headway"
+      },
+      {
+        "text": "Many resorts jumped on the eco-tourism ___.",
+        "vi": "Nhiều khu nghỉ chạy theo trào lưu du lịch sinh thái.",
+        "options": [
+          "bandwagon",
+          "pipeline",
+          "loophole"
+        ],
+        "answer": "bandwagon",
+        "hint_vi": "jump on the bandwagon"
+      },
+      {
+        "text": "Prices ___ during the festival. (rose fast)",
+        "vi": "Giá tăng vọt dịp lễ hội.",
+        "options": [
+          "soared",
+          "plummeted",
+          "undermined"
+        ],
+        "answer": "soared",
+        "hint_vi": "tăng vọt → soar"
+      },
+      {
+        "text": "One scandal can ___ a city's image.",
+        "vi": "Một vụ bê bối có thể làm suy yếu hình ảnh thành phố.",
+        "options": [
+          "undermine",
+          "spark",
+          "soar"
+        ],
+        "answer": "undermine",
+        "hint_vi": "làm suy yếu → undermine"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "This is just the tip of the iceberg.",
+        "vi": "Đây chỉ là phần nổi của tảng băng."
+      },
+      {
+        "text": "The boom in visitor numbers was short-lived.",
+        "vi": "Đợt tăng vọt lượng khách chỉ ngắn ngủi."
+      },
+      {
+        "text": "The project has come under close scrutiny.",
+        "vi": "Dự án bị soi xét kỹ."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Bàn tin tức với khách trên xe",
+      "scene_vi": "Bà Hughes đọc báo trên xe và hỏi mày về một tiêu đề.",
+      "turns": [
+        {
+          "speaker": "Mrs. Hughes",
+          "text": "The headline says \"Island villages bear the brunt of the typhoon\". Is it serious?",
+          "vi": "Tiêu đề viết \"Các làng trên đảo hứng chịu nặng nhất cơn bão\". Có nghiêm trọng không?"
+        },
+        {
+          "choose": [
+            {
+              "text": "It means those villages suffered the worst damage. Our route is safe, but I'll check for updates.",
+              "ok": true,
+              "why_vi": "Giải thích đúng nghĩa bằng tiếng Anh đơn giản và trấn an."
+            },
+            {
+              "text": "It means the villages hit the typhoon back.",
+              "ok": false,
+              "why_vi": "Hiểu sai thành ngữ."
+            }
+          ]
+        },
+        {
+          "speaker": "Mrs. Hughes",
+          "text": "And this one: \"Resorts jump on the green bandwagon\"?",
+          "vi": "Còn câu này: \"Các khu nghỉ nhảy lên chuyến xe xanh\"?"
+        },
+        {
+          "choose": [
+            {
+              "text": "It means many resorts are following the popular trend of calling themselves eco-friendly, sometimes without real changes.",
+              "ok": true,
+              "why_vi": "Giải thích đúng nghĩa \"chạy theo trào lưu\"."
+            },
+            {
+              "text": "It means the resorts bought green buses.",
+              "ok": false,
+              "why_vi": "Hiểu theo nghĩa đen."
+            }
+          ]
+        },
+        {
+          "speaker": "Mrs. Hughes",
+          "text": "So social media and trends can help or hurt, then.",
+          "vi": "Vậy mạng xã hội và trào lưu có thể giúp hoặc hại nhỉ."
+        },
+        {
+          "choose": [
+            {
+              "text": "Exactly, it's a double-edged sword.",
+              "ok": true,
+              "why_vi": "Dùng thành ngữ đúng lúc."
+            },
+            {
+              "text": "Exactly, it's the tip of the bandwagon.",
+              "ok": false,
+              "why_vi": "Trộn hai thành ngữ, vô nghĩa."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "These",
+          "are",
+          "just",
+          "the",
+          "top",
+          "of",
+          "the",
+          "iceberg."
+        ],
+        "wrong": 4,
+        "fix": "tip",
+        "why_vi": "the tip of the iceberg."
+      },
+      {
+        "words": [
+          "Bookings",
+          "soared",
+          "after",
+          "the",
+          "scandal",
+          "and",
+          "hotels",
+          "closed."
+        ],
+        "wrong": 1,
+        "fix": "plummeted",
+        "why_vi": "Giảm mạnh → plummet."
+      },
+      {
+        "words": [
+          "Several",
+          "hotels",
+          "are",
+          "in",
+          "the",
+          "loophole."
+        ],
+        "wrong": 5,
+        "fix": "pipeline.",
+        "why_vi": "in the pipeline = đang chuẩn bị."
+      },
+      {
+        "words": [
+          "The",
+          "boom",
+          "was",
+          "absurd",
+          "and",
+          "ended",
+          "quickly."
+        ],
+        "wrong": 3,
+        "fix": "short-lived",
+        "why_vi": "ngắn ngủi → short-lived."
+      }
+    ],
+    "aanthe": [
+      {
+        "word": "iceberg",
+        "answer": "an",
+        "why_vi": "/aɪ/ là nguyên âm"
+      },
+      {
+        "word": "absurd claim",
+        "answer": "an",
+        "why_vi": "/ə/ là nguyên âm"
+      },
+      {
+        "word": "backlash",
+        "answer": "a",
+        "why_vi": "/b/ là phụ âm"
+      },
+      {
+        "word": "eco-tourism trend",
+        "answer": "an",
+        "why_vi": "/i/ là nguyên âm"
+      },
+      {
+        "word": "one-sided report",
+        "answer": "a",
+        "why_vi": "/w/ là phụ âm"
+      },
+      {
+        "word": "honest headline",
+        "answer": "an",
+        "why_vi": "h câm, âm đầu /ɑ/"
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"the tip of the iceberg\" means:",
+        "options": [
+          "a small part of a much bigger problem",
+          "the best part of something",
+          "a very cold place"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Villages near the river bore the ___ of the flood.",
+        "options": [
+          "brunt",
+          "tip",
+          "headway"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Prices rose very fast\" = Prices ___.",
+        "options": [
+          "soared",
+          "plummeted",
+          "sparked"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"jump on the bandwagon\" means:",
+        "options": [
+          "follow a popular trend",
+          "start a band",
+          "travel by bus"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "Which sentence is best for an email to a guest?",
+        "options": [
+          "Your refund is being processed.",
+          "Your refund is in uncharted waters.",
+          "Your refund is the tip of the iceberg."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"loophole\" nghĩa là gì?",
+        "options": [
+          "kẽ hở (luật)",
+          "lỗ thủng trên đường",
+          "đường ống"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"short-lived\" nghĩa là gì?",
+        "options": [
+          "ngắn ngủi",
+          "khó tin",
+          "hai mặt"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"phản ứng dữ dội\" (danh từ)",
+        "answer": [
+          "backlash",
+          "a backlash"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Anh: \"lao dốc, tụt mạnh\" (động từ)",
+        "answer": [
+          "plummet",
+          "to plummet"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Hotel prices in the city have soared ahead of the festival.",
+        "q_vi": "Giá khách sạn thế nào?",
+        "options": [
+          "tăng vọt",
+          "giảm mạnh",
+          "không đổi"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "New regulations are in the pipeline, but so far little headway has been made.",
+        "q_vi": "Quy định mới đang ở giai đoạn nào?",
+        "options": [
+          "đang chuẩn bị, ít tiến triển",
+          "đã có hiệu lực",
+          "bị hủy bỏ"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "Complaints about rubbish and noise are only the tip of the iceberg.",
+        "q_vi": "What does the writer suggest?",
+        "options": [
+          "There are bigger problems behind the complaints.",
+          "There are only a few complaints.",
+          "The complaints are false."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

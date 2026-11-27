@@ -1,0 +1,722 @@
+{
+  "id": "de-c2-u02",
+  "level": "C2",
+  "order": 2,
+  "title": "Wissen vermitteln",
+  "title_vi": "Truyền đạt kiến thức",
+  "can_do": [
+    "Ich kann Sätze vom Nominalstil in den Verbalstil umformulieren und umgekehrt.",
+    "Ich kann ein Kurzreferat gliedern und Teile davon in eigenen Worten wiedergeben.",
+    "Ich kann Fachbegriffe für ein allgemeines Publikum verständlich erklären."
+  ],
+  "can_do_vi": [
+    "Tôi chuyển được câu từ văn danh từ sang văn động từ và ngược lại.",
+    "Tôi sắp xếp được một bài thuyết trình ngắn và diễn đạt lại từng phần bằng lời của mình.",
+    "Tôi giải thích được thuật ngữ chuyên môn cho người bình thường hiểu."
+  ],
+  "vocab": [
+    {
+      "noun": "Referat",
+      "g": "n",
+      "pl": "Referate",
+      "vi": "bài thuyết trình (ở trường)",
+      "ex": "Sie hält morgen ein Referat über nachhaltigen Tourismus.",
+      "exvi": "Ngày mai cô ấy thuyết trình về du lịch bền vững."
+    },
+    {
+      "noun": "Fragestellung",
+      "g": "f",
+      "pl": "Fragestellungen",
+      "vi": "vấn đề nghiên cứu, câu hỏi đặt ra",
+      "ex": "Die Fragestellung der Studie ist klar formuliert.",
+      "exvi": "Vấn đề nghiên cứu của công trình được nêu rõ ràng.",
+      "rule": "ung"
+    },
+    {
+      "noun": "Befund",
+      "g": "m",
+      "pl": "Befunde",
+      "vi": "kết quả (nghiên cứu, xét nghiệm)",
+      "ex": "Die Befunde der Untersuchung überraschten die Forscher.",
+      "exvi": "Kết quả cuộc khảo sát khiến các nhà nghiên cứu bất ngờ."
+    },
+    {
+      "noun": "Sachverhalt",
+      "g": "m",
+      "pl": "Sachverhalte",
+      "vi": "sự việc, tình hình thực tế",
+      "ex": "Bitte schildern Sie den Sachverhalt kurz.",
+      "exvi": "Xin trình bày ngắn gọn sự việc.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Quellenangabe",
+      "g": "f",
+      "pl": "Quellenangaben",
+      "vi": "ghi nguồn trích dẫn",
+      "ex": "Ohne Quellenangabe dürfen Sie das Zitat nicht verwenden.",
+      "exvi": "Không ghi nguồn thì không được dùng câu trích.",
+      "rule": "compound"
+    },
+    {
+      "noun": "Erläuterung",
+      "g": "f",
+      "pl": "Erläuterungen",
+      "vi": "lời giải thích, chú giải",
+      "ex": "Ohne Erläuterung versteht niemand diese Tabelle.",
+      "exvi": "Không có lời giải thích thì không ai hiểu bảng này.",
+      "rule": "ung"
+    },
+    {
+      "noun": "Zusammenfassung",
+      "g": "f",
+      "pl": "Zusammenfassungen",
+      "vi": "bản tóm tắt",
+      "ex": "Am Ende des Referats steht eine kurze Zusammenfassung.",
+      "exvi": "Cuối bài thuyết trình có phần tóm tắt ngắn.",
+      "rule": "ung"
+    },
+    {
+      "noun": "Fachbegriff",
+      "g": "m",
+      "pl": "Fachbegriffe",
+      "vi": "thuật ngữ chuyên môn",
+      "ex": "Erklären Sie jeden Fachbegriff mit einem Beispiel.",
+      "exvi": "Hãy giải thích mỗi thuật ngữ bằng một ví dụ.",
+      "rule": "compound"
+    },
+    {
+      "verb": "umformulieren",
+      "sep": true,
+      "p3": "formuliert um",
+      "pf": "hat umformuliert",
+      "vi": "diễn đạt lại",
+      "ex": "Formulieren Sie den Satz im Verbalstil um.",
+      "exvi": "Hãy diễn đạt lại câu theo văn động từ.",
+      "forms": [
+        "formulieren"
+      ]
+    },
+    {
+      "verb": "ableiten",
+      "sep": true,
+      "p3": "leitet ab",
+      "pf": "hat abgeleitet",
+      "vi": "suy ra, rút ra",
+      "ex": "Aus den Befunden lässt sich eine klare Empfehlung ableiten.",
+      "exvi": "Từ kết quả có thể rút ra một khuyến nghị rõ ràng."
+    },
+    {
+      "verb": "gliedern",
+      "p3": "gliedert",
+      "pf": "hat gegliedert",
+      "vi": "chia bố cục",
+      "ex": "Ich habe mein Referat in drei Teile gegliedert.",
+      "exvi": "Tôi chia bài thuyết trình thành ba phần."
+    },
+    {
+      "verb": "präzisieren",
+      "p3": "präzisiert",
+      "pf": "hat präzisiert",
+      "vi": "làm rõ, nói chính xác hơn",
+      "ex": "Könnten Sie Ihre Frage bitte präzisieren?",
+      "exvi": "Anh có thể nói rõ hơn câu hỏi không?"
+    },
+    {
+      "word": "stichhaltig",
+      "pos": "adj",
+      "vi": "có cơ sở, vững chắc (lập luận)",
+      "ex": "Seine Argumente sind nicht stichhaltig.",
+      "exvi": "Lập luận của anh ấy không có cơ sở."
+    },
+    {
+      "word": "prägnant",
+      "pos": "adj",
+      "vi": "súc tích, cô đọng",
+      "ex": "Fassen Sie die Ergebnisse prägnant zusammen.",
+      "exvi": "Hãy tóm tắt kết quả thật súc tích."
+    },
+    {
+      "word": "fachsprachlich",
+      "pos": "adj",
+      "vi": "thuộc ngôn ngữ chuyên ngành",
+      "ex": "Der Text ist für Laien zu fachsprachlich.",
+      "exvi": "Văn bản quá chuyên ngành với người ngoài nghề."
+    },
+    {
+      "word": "allgemeinverständlich",
+      "pos": "adj",
+      "vi": "dễ hiểu với mọi người",
+      "ex": "Das Museum erklärt die Geschichte allgemeinverständlich.",
+      "exvi": "Bảo tàng giải thích lịch sử theo cách ai cũng hiểu."
+    }
+  ],
+  "grammar": {
+    "id": "de-g-nominal-verbal",
+    "title": "Umformulieren: Nominalstil ↔ Verbalstil",
+    "title_vi": "Diễn đạt lại: văn danh từ ↔ văn động từ",
+    "explain": [
+      "In der Prüfung (Goethe C2, Schreiben Teil 1) und im Studium muss man Texte umformulieren können, ohne den Inhalt zu verändern. Der wichtigste Wechsel ist der zwischen Nominalstil (Präposition + Nomen) und Verbalstil (Nebensatz mit Verb).",
+      "Zeit: bei + Nomen → wenn/als: Bei der Ankunft der Gäste … → Wenn/Als die Gäste ankommen/ankamen, … · nach → nachdem · vor → bevor · während → während.",
+      "Grund und Gegengrund: wegen/aufgrund → weil: Wegen des starken Regens … → Weil es stark regnete, … · trotz → obwohl: Trotz hoher Preise … → Obwohl die Preise hoch sind, …",
+      "Art und Weise und Ziel: durch → indem: Durch den Ausbau des Flughafens … → Indem man den Flughafen ausbaut, … · zur/zum → um … zu / damit: Zur Förderung des Tourismus … → Um den Tourismus zu fördern, …",
+      "Bedingung: bei + Nomen → wenn / falls: Bei Nichtgefallen … → Wenn es Ihnen nicht gefällt, … · ohne → ohne dass / ohne … zu.",
+      "Achten Sie beim Umformulieren auf das Subjekt (wer handelt?), auf die Zeitform und auf Genitivattribute, die zu Subjekt oder Objekt werden: die Renovierung des Tempels → man renoviert den Tempel / der Tempel wird renoviert."
+    ],
+    "explain_vi": [
+      "Khi thi (Goethe C2, Schreiben phần 1) và khi học đại học, phải biết diễn đạt lại mà không đổi nội dung. Quan trọng nhất là chuyển giữa văn danh từ (giới từ + danh từ) và văn động từ (câu phụ có động từ).",
+      "Thời gian: bei + danh từ → wenn/als; nach → nachdem; vor → bevor; während → während.",
+      "Nguyên nhân và nhượng bộ: wegen/aufgrund → weil; trotz → obwohl.",
+      "Cách thức và mục đích: durch → indem (bằng cách); zur/zum → um … zu hoặc damit (để).",
+      "Điều kiện: bei + danh từ → wenn / falls (nếu); ohne → ohne dass / ohne … zu.",
+      "Khi diễn đạt lại, chú ý chủ ngữ (ai làm?), thì của động từ và các cụm Genitiv biến thành chủ ngữ hay tân ngữ: die Renovierung des Tempels (việc trùng tu ngôi chùa) → man renoviert den Tempel / der Tempel wird renoviert."
+    ],
+    "table": {
+      "head": [
+        "Nominalstil",
+        "Verbalstil",
+        "Konnektor"
+      ],
+      "rows": [
+        [
+          "Bei der Ankunft der Gäste …",
+          "Wenn die Gäste ankommen, …",
+          "wenn / als"
+        ],
+        [
+          "Nach der Besichtigung …",
+          "Nachdem wir besichtigt hatten, …",
+          "nachdem"
+        ],
+        [
+          "Wegen des Regens …",
+          "Weil es regnete, …",
+          "weil"
+        ],
+        [
+          "Trotz der hohen Preise …",
+          "Obwohl die Preise hoch sind, …",
+          "obwohl"
+        ],
+        [
+          "Durch den Ausbau der Straße …",
+          "Indem man die Straße ausbaut, …",
+          "indem"
+        ],
+        [
+          "Zur Förderung des Tourismus …",
+          "Um den Tourismus zu fördern, …",
+          "um … zu"
+        ]
+      ]
+    },
+    "compare_vi": "Tiếng Việt hành chính cũng có văn danh từ: \"Do việc nâng cấp sân bay…\" so với \"Vì người ta nâng cấp sân bay…\". Tiếng Đức chuyển sâu hơn vì phải đổi cả trật tự từ (động từ xuống cuối câu phụ) và cách (Genitiv → chủ ngữ/tân ngữ). Lỗi hay gặp: dùng indem cho nghĩa thời gian, giữ nguyên Genitiv khi đã đổi sang câu (Weil des Regens…), quên đẩy động từ xuống cuối, và đổi nghĩa khi đổi thì.",
+    "correct": [
+      "Weil es stark regnete, wurde die Bootsfahrt abgesagt.",
+      "Indem man den Flughafen ausbaut, will man mehr Touristen anlocken.",
+      "Nachdem wir den Tempel besichtigt hatten, aßen wir zu Mittag.",
+      "Um den Tourismus zu fördern, senkt die Stadt die Gebühren."
+    ],
+    "wrong": [
+      {
+        "text": "Weil des starken Regens wurde die Fahrt abgesagt.",
+        "fix": "Weil es stark regnete, wurde die Fahrt abgesagt.",
+        "why_vi": "weil mở câu phụ với động từ, không đi với Genitiv."
+      },
+      {
+        "text": "Indem wir angekommen waren, gingen wir essen.",
+        "fix": "Nachdem wir angekommen waren, gingen wir essen.",
+        "why_vi": "indem chỉ cách thức, không chỉ thời gian."
+      },
+      {
+        "text": "Obwohl die Preise hoch sind, kommen viele Gäste trotz.",
+        "fix": "Obwohl die Preise hoch sind, kommen viele Gäste.",
+        "why_vi": "Đã dùng obwohl thì bỏ trotz."
+      },
+      {
+        "text": "Um den Tourismus fördern, senkt die Stadt die Gebühren.",
+        "fix": "Um den Tourismus zu fördern, senkt die Stadt die Gebühren.",
+        "why_vi": "um … zu: thiếu zu."
+      }
+    ]
+  },
+  "listening": {
+    "title_vi": "Sinh viên thuyết trình và nhận góp ý của giảng viên",
+    "lines": [
+      {
+        "speaker": "Studentin",
+        "text": "Mein Referat ist in drei Teile gegliedert: Fragestellung, Befunde und Empfehlungen.",
+        "vi": "Bài thuyết trình của em chia ba phần: vấn đề nghiên cứu, kết quả và khuyến nghị."
+      },
+      {
+        "speaker": "Studentin",
+        "text": "Zur Verringerung des Plastikmülls auf Phú Quốc wurde ein Pfandsystem eingeführt.",
+        "vi": "Để giảm rác nhựa ở Phú Quốc, người ta đã áp dụng hệ thống ký quỹ chai lọ."
+      },
+      {
+        "speaker": "Dozent",
+        "text": "Inhaltlich gut, aber der Satz ist sehr fachsprachlich. Wie würden Sie das Ihrer Großmutter sagen?",
+        "vi": "Nội dung tốt, nhưng câu rất nặng chuyên ngành. Em sẽ nói điều đó với bà em thế nào?"
+      },
+      {
+        "speaker": "Studentin",
+        "text": "Um weniger Plastikmüll zu haben, bekommt man auf der Insel Geld zurück, wenn man Flaschen zurückbringt.",
+        "vi": "Để bớt rác nhựa, trên đảo ai mang chai trả lại thì được hoàn tiền."
+      },
+      {
+        "speaker": "Dozent",
+        "text": "Genau so. Allgemeinverständlich und trotzdem präzise. Und vergessen Sie die Quellenangaben nicht.",
+        "vi": "Đúng vậy. Dễ hiểu mà vẫn chính xác. Và đừng quên ghi nguồn."
+      }
+    ],
+    "questions": [
+      {
+        "q_vi": "Wie viele Teile hat das Referat?",
+        "options": [
+          "drei",
+          "zwei",
+          "vier"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was kritisiert der Dozent?",
+        "options": [
+          "Der Satz ist zu fachsprachlich.",
+          "Der Inhalt ist falsch.",
+          "Das Referat ist zu kurz."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was soll die Studentin nicht vergessen?",
+        "options": [
+          "die Quellenangaben",
+          "die Fotos",
+          "die Zusammenfassung"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title_vi": "Hướng dẫn viết: Khi văn danh từ thành gánh nặng",
+    "text": "Verständlich schreiben\nIn Fachtexten und Behördenschreiben häufen sich Nomen: \"Nach erfolgter Prüfung der Unterlagen erfolgt die Benachrichtigung der Antragsteller.\" Solche Sätze sind korrekt, aber schwer verdaulich. Durch die Umformulierung in den Verbalstil wird derselbe Sachverhalt sofort klarer: \"Sobald wir die Unterlagen geprüft haben, benachrichtigen wir Sie.\" Der Nominalstil hat dennoch seine Berechtigung. In Überschriften, Tabellen und Zusammenfassungen ist er prägnanter, und in wissenschaftlichen Texten erlaubt er, viele Informationen auf engem Raum unterzubringen. Entscheidend ist also nicht der Stil an sich, sondern die Frage, für wen man schreibt.",
+    "vi": "Viết cho dễ hiểu\nTrong văn bản chuyên ngành và công văn, danh từ chồng chất: \"Sau khi việc kiểm tra hồ sơ được tiến hành sẽ tiến hành việc thông báo cho người nộp đơn.\" Những câu như vậy đúng nhưng khó tiêu. Chuyển sang văn động từ thì cùng sự việc ấy rõ ngay: \"Khi kiểm tra xong hồ sơ, chúng tôi sẽ báo cho quý vị.\" Dù vậy văn danh từ vẫn có chỗ đứng. Trong tiêu đề, bảng biểu và tóm tắt nó súc tích hơn, và trong văn bản khoa học nó cho phép xếp nhiều thông tin trong ít chỗ. Vậy điều quyết định không phải bản thân văn phong mà là viết cho ai.",
+    "questions": [
+      {
+        "q_vi": "Was ist das Problem des ersten Beispielsatzes?",
+        "options": [
+          "Er ist korrekt, aber schwer verständlich.",
+          "Er ist grammatisch falsch.",
+          "Er ist zu kurz."
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Wo ist der Nominalstil laut Text sinnvoll?",
+        "options": [
+          "in Überschriften und Tabellen",
+          "in Briefen an Freunde",
+          "in Gesprächen"
+        ],
+        "answer": 0
+      },
+      {
+        "q_vi": "Was ist laut Autor entscheidend?",
+        "options": [
+          "für wen man schreibt",
+          "welcher Stil schöner ist",
+          "wie lang der Text ist"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "speaking": {
+    "sentences": [
+      {
+        "text": "Mein Referat ist in drei Teile gegliedert.",
+        "vi": "Bài thuyết trình của tôi chia ba phần."
+      },
+      {
+        "text": "Könnten Sie Ihre Frage bitte präzisieren?",
+        "vi": "Anh có thể nói rõ hơn câu hỏi không?"
+      },
+      {
+        "text": "Aus den Befunden lässt sich eine klare Empfehlung ableiten.",
+        "vi": "Từ kết quả có thể rút ra khuyến nghị rõ ràng."
+      },
+      {
+        "text": "Weil es stark regnete, wurde die Bootsfahrt abgesagt.",
+        "vi": "Vì trời mưa to nên chuyến thuyền bị hủy."
+      },
+      {
+        "text": "Indem man die Straße ausbaut, verkürzt man die Fahrzeit.",
+        "vi": "Bằng cách mở rộng đường, người ta rút ngắn thời gian đi."
+      }
+    ]
+  },
+  "practice": {
+    "build": [
+      {
+        "answer": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+        "vi": "Ăn xong, chúng tôi đi dạo."
+      },
+      {
+        "answer": "Obwohl die Preise hoch sind, kommen viele Gäste.",
+        "vi": "Dù giá cao, khách vẫn đến đông."
+      },
+      {
+        "answer": "Um Geld zu sparen, fahren wir mit dem Bus.",
+        "vi": "Để tiết kiệm, chúng tôi đi xe buýt."
+      },
+      {
+        "answer": "Bitte schildern Sie den Sachverhalt kurz.",
+        "vi": "Xin trình bày ngắn gọn sự việc."
+      },
+      {
+        "answer": "Seine Argumente sind nicht stichhaltig.",
+        "vi": "Lập luận của anh ấy không có cơ sở."
+      }
+    ],
+    "gap": [
+      {
+        "text": "Wegen des Regens … → ___ es regnete, …",
+        "vi": "Vì trời mưa…",
+        "options": [
+          "Weil",
+          "Obwohl",
+          "Indem"
+        ],
+        "answer": "Weil",
+        "hint_vi": "wegen → weil"
+      },
+      {
+        "text": "Trotz der Kälte … → ___ es kalt war, …",
+        "vi": "Dù trời lạnh…",
+        "options": [
+          "Obwohl",
+          "Weil",
+          "Nachdem"
+        ],
+        "answer": "Obwohl",
+        "hint_vi": "trotz → obwohl"
+      },
+      {
+        "text": "Durch den Bau der Brücke … → ___ man die Brücke baut, …",
+        "vi": "Bằng cách xây cầu…",
+        "options": [
+          "Indem",
+          "Wenn",
+          "Bevor"
+        ],
+        "answer": "Indem",
+        "hint_vi": "durch → indem"
+      },
+      {
+        "text": "Nach der Besichtigung … → ___ wir besichtigt hatten, …",
+        "vi": "Sau khi tham quan…",
+        "options": [
+          "Nachdem",
+          "Bevor",
+          "Indem"
+        ],
+        "answer": "Nachdem",
+        "hint_vi": "nach → nachdem"
+      },
+      {
+        "text": "Zur Förderung des Tourismus … → Um den Tourismus zu ___, …",
+        "vi": "Để thúc đẩy du lịch…",
+        "options": [
+          "fördern",
+          "gefördert",
+          "fördernd"
+        ],
+        "answer": "fördern",
+        "hint_vi": "um … zu + nguyên mẫu"
+      },
+      {
+        "text": "Fassen Sie die Ergebnisse ___ zusammen.",
+        "vi": "Hãy tóm tắt kết quả thật súc tích.",
+        "options": [
+          "prägnant",
+          "fachsprachlich",
+          "langatmig"
+        ],
+        "answer": "prägnant",
+        "hint_vi": "súc tích → prägnant"
+      }
+    ],
+    "dictation": [
+      {
+        "text": "Mein Referat ist in drei Teile gegliedert.",
+        "vi": "Bài thuyết trình của tôi chia ba phần."
+      },
+      {
+        "text": "Erklären Sie jeden Fachbegriff mit einem Beispiel.",
+        "vi": "Hãy giải thích mỗi thuật ngữ bằng một ví dụ."
+      },
+      {
+        "text": "Der Text ist für Laien zu fachsprachlich.",
+        "vi": "Văn bản quá chuyên ngành với người ngoài nghề."
+      }
+    ],
+    "dialogue": {
+      "title_vi": "Viết lại thông báo khách sạn cho dễ hiểu",
+      "scene_vi": "Chị Hoffmann (quản lý) nhờ mày sửa tấm biển thông báo cho khách.",
+      "turns": [
+        {
+          "speaker": "Frau Hoffmann",
+          "text": "Auf dem Schild steht: \"Bei Verlassen des Zimmers ist die Abschaltung der Klimaanlage erforderlich.\" Das klingt furchtbar.",
+          "vi": "Trên biển ghi: \"Khi rời phòng cần thực hiện việc tắt điều hòa.\" Nghe kinh khủng quá."
+        },
+        {
+          "choose": [
+            {
+              "text": "Wie wäre es mit: \"Bitte schalten Sie die Klimaanlage aus, wenn Sie das Zimmer verlassen.\"",
+              "ok": true,
+              "why_vi": "bei + danh từ → wenn + câu phụ, lịch sự."
+            },
+            {
+              "text": "Wie wäre es mit: \"Bitte schalten Sie die Klimaanlage aus, indem Sie das Zimmer verlassen.\"",
+              "ok": false,
+              "why_vi": "indem = bằng cách; sai nghĩa."
+            }
+          ]
+        },
+        {
+          "speaker": "Frau Hoffmann",
+          "text": "Viel besser. Und hier: \"Zur Vermeidung von Wasserverschwendung werden Handtücher nur auf Wunsch gewechselt.\"",
+          "vi": "Tốt hơn nhiều. Còn đây: \"Nhằm tránh lãng phí nước, khăn chỉ được thay theo yêu cầu.\""
+        },
+        {
+          "choose": [
+            {
+              "text": "\"Um Wasser zu sparen, wechseln wir Handtücher nur, wenn Sie es wünschen.\"",
+              "ok": true,
+              "why_vi": "zur → um … zu; chủ ngữ rõ ràng (wir)."
+            },
+            {
+              "text": "\"Um Wasser sparen, werden Handtücher nur gewechselt.\"",
+              "ok": false,
+              "why_vi": "Thiếu zu và mất ý \"theo yêu cầu\"."
+            }
+          ]
+        },
+        {
+          "speaker": "Frau Hoffmann",
+          "text": "Perfekt. Allgemeinverständlich und freundlich.",
+          "vi": "Hoàn hảo. Dễ hiểu mà thân thiện."
+        },
+        {
+          "choose": [
+            {
+              "text": "Danke! Soll ich die anderen Schilder auch umformulieren?",
+              "ok": true,
+              "why_vi": "Đề nghị tiếp, dùng từ của unit."
+            },
+            {
+              "text": "Danke! Soll ich die anderen Schilder auch verreißen?",
+              "ok": false,
+              "why_vi": "verreißen = chê thậm tệ, sai nghĩa."
+            }
+          ]
+        }
+      ]
+    },
+    "fix": [
+      {
+        "words": [
+          "Weil",
+          "des",
+          "Regens",
+          "fiel",
+          "die",
+          "Fahrt",
+          "aus."
+        ],
+        "wrong": 0,
+        "fix": "Wegen",
+        "why_vi": "Đi với Genitiv → wegen; weil cần câu phụ."
+      },
+      {
+        "words": [
+          "Indem",
+          "wir",
+          "angekommen",
+          "waren,",
+          "gingen",
+          "wir",
+          "essen."
+        ],
+        "wrong": 0,
+        "fix": "Nachdem",
+        "why_vi": "Thời gian → nachdem."
+      },
+      {
+        "words": [
+          "Trotz",
+          "es",
+          "kalt",
+          "war,",
+          "badeten",
+          "wir."
+        ],
+        "wrong": 0,
+        "fix": "Obwohl",
+        "why_vi": "Câu phụ → obwohl; trotz đi với danh từ."
+      },
+      {
+        "words": [
+          "Wir",
+          "sparen",
+          "Wasser,",
+          "nachdem",
+          "wir",
+          "die",
+          "Handtücher",
+          "seltener",
+          "wechseln."
+        ],
+        "wrong": 3,
+        "fix": "indem",
+        "why_vi": "Cách thức (bằng cách thay khăn ít hơn) → indem."
+      }
+    ]
+  },
+  "test": {
+    "pass": 0.8,
+    "items": [
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Bei Regen fällt die Tour aus.\" = ___ es regnet, fällt die Tour aus.",
+        "options": [
+          "Wenn",
+          "Indem",
+          "Obwohl"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Trotz der Verspätung …\" = ___ der Zug Verspätung hatte, …",
+        "options": [
+          "Obwohl",
+          "Weil",
+          "Nachdem"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Durch Üben verbessert man sich.\" = ___ man übt, verbessert man sich.",
+        "options": [
+          "Indem",
+          "Bevor",
+          "Damit"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"Vor der Abreise …\" = ___ wir abreisen, …",
+        "options": [
+          "Bevor",
+          "Nachdem",
+          "Während"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "grammar",
+        "q_vi": "\"die Renovierung des Tempels\" → câu động từ nào đúng?",
+        "options": [
+          "Der Tempel wird renoviert.",
+          "Der Tempel renoviert.",
+          "Des Tempels wird renoviert."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"stichhaltig\" nghĩa là gì?",
+        "options": [
+          "có cơ sở, vững chắc",
+          "súc tích",
+          "dễ hiểu"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "vocab",
+        "q_vi": "\"präzisieren\" nghĩa là gì?",
+        "options": [
+          "làm rõ hơn",
+          "chia bố cục",
+          "suy ra"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"thuật ngữ chuyên môn\" (có mạo từ)",
+        "answer": [
+          "der Fachbegriff"
+        ]
+      },
+      {
+        "type": "type",
+        "skill": "vocab",
+        "q_vi": "Gõ tiếng Đức: \"bản tóm tắt\" (có mạo từ)",
+        "answer": [
+          "die Zusammenfassung"
+        ]
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Mein Referat ist in drei Teile gegliedert: Fragestellung, Befunde und Empfehlungen.",
+        "q_vi": "Phần thứ hai là gì?",
+        "options": [
+          "kết quả",
+          "khuyến nghị",
+          "vấn đề nghiên cứu"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "skill": "listening",
+        "audio": "Inhaltlich gut, aber der Satz ist sehr fachsprachlich.",
+        "q_vi": "Câu có vấn đề gì?",
+        "options": [
+          "quá chuyên ngành",
+          "sai nội dung",
+          "quá ngắn"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mc",
+        "skill": "reading",
+        "passage": "In Überschriften, Tabellen und Zusammenfassungen ist der Nominalstil prägnanter.",
+        "q_vi": "Welchen Vorteil hat der Nominalstil hier?",
+        "options": [
+          "Er ist prägnanter.",
+          "Er ist freundlicher.",
+          "Er ist leichter."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

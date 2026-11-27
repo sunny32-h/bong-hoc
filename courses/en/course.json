@@ -580,6 +580,93 @@
     }
    ],
    "levelTest": "c1/level-test.json"
+  },
+  {
+   "id": "C2",
+   "title_vi": "Thành thạo",
+   "units": [
+    {
+     "id": "en-c2-u00",
+     "order": 0,
+     "title": "Shades of meaning",
+     "title_vi": "Sắc thái nghĩa",
+     "grammar_vi": "Connotation, understatement, euphemism",
+     "file": "c2/u00.json"
+    },
+    {
+     "id": "en-c2-u01",
+     "order": 1,
+     "title": "Word formation",
+     "title_vi": "Cấu tạo từ",
+     "grammar_vi": "Word formation: mis-, counter-, out-, in-/ir-, -ity, -ence",
+     "file": "c2/u01.json"
+    },
+    {
+     "id": "en-c2-u02",
+     "order": 2,
+     "title": "Saying it another way",
+     "title_vi": "Nói cách khác",
+     "grammar_vi": "Key word transformations: no sooner … than, it's high time, would rather",
+     "file": "c2/u02.json"
+    },
+    {
+     "id": "en-c2-u03",
+     "order": 3,
+     "title": "Idioms in the news",
+     "title_vi": "Thành ngữ trên báo chí",
+     "grammar_vi": "Idioms in the news: tip of the iceberg, bear the brunt, make headway",
+     "file": "c2/u03.json"
+    },
+    {
+     "id": "en-c2-u04",
+     "order": 4,
+     "title": "Getting things done",
+     "title_vi": "Nhờ người khác làm việc",
+     "grammar_vi": "Causatives: have sth done, get sb to do, make/let sb do",
+     "file": "c2/u04.json"
+    },
+    {
+     "id": "en-c2-u05",
+     "order": 5,
+     "title": "Turning points",
+     "title_vi": "Những bước ngoặt",
+     "grammar_vi": "Future in the past: was to, was about to, was to have done",
+     "file": "c2/u05.json"
+    },
+    {
+     "id": "en-c2-u06",
+     "order": 6,
+     "title": "Persuasion",
+     "title_vi": "Nghệ thuật thuyết phục",
+     "grammar_vi": "Persuasion: emphatic do, rhetorical questions, tricolon",
+     "file": "c2/u06.json"
+    },
+    {
+     "id": "en-c2-u07",
+     "order": 7,
+     "title": "Weighing arguments",
+     "title_vi": "Cân nhắc lập luận",
+     "grammar_vi": "Concession: much as, however + adj, admittedly, be that as it may",
+     "file": "c2/u07.json"
+    },
+    {
+     "id": "en-c2-u08",
+     "order": 8,
+     "title": "Landscapes",
+     "title_vi": "Phong cảnh",
+     "grammar_vi": "Participle clauses, dangling participles",
+     "file": "c2/u08.json"
+    },
+    {
+     "id": "en-c2-u09",
+     "order": 9,
+     "title": "Reviews",
+     "title_vi": "Bài đánh giá",
+     "grammar_vi": "Reviews: adverb + adjective collocations, balanced evaluation",
+     "file": "c2/u09.json"
+    }
+   ],
+   "levelTest": "c2/level-test.json"
   }
  ]
 }

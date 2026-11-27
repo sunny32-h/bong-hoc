@@ -59,7 +59,7 @@ export function validateUnit(unit) {
   const g = unit.grammar;
   if (!g.explain_vi?.length || !g.compare_vi || !g.correct?.length || !g.wrong?.length) errors.push(where('ngữ pháp thiếu giải thích / so sánh / câu đúng / câu sai'));
   // Từ B1: hướng dẫn bằng ngôn ngữ đích, tiếng Việt chỉ hiện khi bấm "giải thích"
-  if (['B1', 'B2', 'C1'].includes(unit.level) && (!g.explain?.length || !unit.can_do?.length)) errors.push(where('từ B1 cần giải thích ngữ pháp (explain) và mục tiêu (can_do) bằng ngôn ngữ đích'));
+  if (['B1', 'B2', 'C1', 'C2'].includes(unit.level) && (!g.explain?.length || !unit.can_do?.length)) errors.push(where('từ B1 cần giải thích ngữ pháp (explain) và mục tiêu (can_do) bằng ngôn ngữ đích'));
 
   // Câu hỏi trắc nghiệm: đáp án phải nằm trong lựa chọn
   const checkMc = (q, label) => {

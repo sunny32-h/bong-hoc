@@ -1,5 +1,14 @@
 # Nhật ký thay đổi
 
+## Cấp C2 — 2026-11-28
+- **Đề cương C2 mới** (`docs/C2_DE_XUAT.md`): 10 unit mỗi khóa, tập trung vào sắc thái, văn phong, diễn đạt lại và kỹ năng làm bài thi; hướng dẫn bằng ngôn ngữ đích, tiếng Việt nằm sau nút.
+- **Đức C2, 10 unit:** tiểu từ tình thái (ja, doch, eben, halt, wohl…), mệnh đề phân từ (Kaum angekommen, …), viết lại văn danh từ ↔ văn động từ, vorausgesetzt / angenommen / infolgedessen / nichtsdestotrotz, thành ngữ, tầng văn phong, cấu trúc nhượng bộ (wenngleich, so … auch, mag … auch), Futur II, hätte … tun müssen, thư bạn đọc.
+- **Anh C2, 10 unit:** sắc thái nghĩa và nói giảm, cấu tạo từ (Part 3 CPE), viết lại câu với từ khóa (Part 4 CPE), thành ngữ báo chí, thể sai khiến, tương lai trong quá khứ, thuyết phục, nhượng bộ và bài luận tóm tắt – đánh giá (Writing Part 1), mệnh đề phân từ, viết review (Writing Part 2).
+- **Thi thử cuối cấp C2:** Đức theo Goethe-Zertifikat C2 (Schreiben: viết lại Kurzreferat + thư bạn đọc), Anh theo Cambridge C2 Proficiency (bài luận 240–280 từ + review 280–320 từ, Speaking 3 phần). Huy hiệu Đức C2, Anh C2.
+- Từ vựng C2 đối chiếu 2 nguồn: 320/320 (toàn bộ A1–C2: 2562/2562). Thay 23 từ chưa đủ nguồn (Đức: unterstellen, vieldeutig, Spannungsbogen, Umformulierung, Gegenposition, abwenden, unverzeihlich; Anh: tarnish, uncharted, far-fetched, double-edged, refurbishment, contractor, entice, perish, venture, ill-fated, counterargument, underpin, admittedly, tenuous, letdown, cliché, understated, overrated, exquisite – vài từ thay hai lần).
+- Thành ngữ, nhãn văn phong và mốc lịch sử trong bài được đối chiếu 2 nguồn (xem SOURCES.md); bỏ "sich begeben", "abhauen" vì chưa đủ nguồn.
+- Kiểm tra: course.json nay có 6 cấp; trình kiểm tra nội dung yêu cầu giải thích bằng ngôn ngữ đích cho cả C2. 107 test qua; quét tự động 324 màn hình C2 không có lỗi JavaScript.
+
 ## Lấp lánh, phần thưởng, âm thanh — 2026-11-28
 - **Mật ong của Bông:** trả lời đúng được mật, đúng liên tiếp có combo (×2 từ combo 5, ×3 từ combo 10), xong lượt +5, không sai câu nào (≥3 câu) +10. Ôn thẻ nhớ được +1/thẻ, qua unit +20, đạt thi cuối cấp +100, Luyện điểm yếu, Cầu nối, Du lịch, đề IELTS thử cũng có thưởng. Hũ mật ở thanh trên cùng, mật bay vào hũ mỗi lần nhận.
 - **Quà mỗi ngày:** 10 hũ, mở ngày liền nhau thì +2 mỗi ngày (tối đa 30), bỏ một ngày quay về 10. Chấm hồng trên hũ mật báo còn quà.

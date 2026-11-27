@@ -596,6 +596,93 @@
     }
    ],
    "levelTest": "c1/level-test.json"
+  },
+  {
+   "id": "C2",
+   "title_vi": "Thành thạo",
+   "units": [
+    {
+     "id": "de-c2-u00",
+     "order": 0,
+     "title": "Zwischen den Zeilen",
+     "title_vi": "Đọc giữa các dòng",
+     "grammar_vi": "Modalpartikeln: ja, doch, eben, halt, wohl, schon, eigentlich, bloß",
+     "file": "c2/u00.json"
+    },
+    {
+     "id": "de-c2-u01",
+     "order": 1,
+     "title": "Bücher & Rezensionen",
+     "title_vi": "Sách & bài điểm sách",
+     "grammar_vi": "Partizipialsätze: Kaum angekommen, … / Genau betrachtet, …",
+     "file": "c2/u01.json"
+    },
+    {
+     "id": "de-c2-u02",
+     "order": 2,
+     "title": "Wissen vermitteln",
+     "title_vi": "Truyền đạt kiến thức",
+     "grammar_vi": "Umformulieren: Nominalstil ↔ Verbalstil (bei → wenn, durch → indem …)",
+     "file": "c2/u02.json"
+    },
+    {
+     "id": "de-c2-u03",
+     "order": 3,
+     "title": "Globalisierung",
+     "title_vi": "Toàn cầu hóa",
+     "grammar_vi": "vorausgesetzt, angenommen, gesetzt den Fall; infolgedessen, nichtsdestotrotz",
+     "file": "c2/u03.json"
+    },
+    {
+     "id": "de-c2-u04",
+     "order": 4,
+     "title": "Redewendungen",
+     "title_vi": "Thành ngữ",
+     "grammar_vi": "Redewendungen: nghĩa, hình thức, văn phong",
+     "file": "c2/u04.json"
+    },
+    {
+     "id": "de-c2-u05",
+     "order": 5,
+     "title": "Stilebenen",
+     "title_vi": "Các tầng văn phong",
+     "grammar_vi": "Stilebenen: gehoben – neutral – umgangssprachlich",
+     "file": "c2/u05.json"
+    },
+    {
+     "id": "de-c2-u06",
+     "order": 6,
+     "title": "Pro und Kontra",
+     "title_vi": "Ủng hộ và phản đối",
+     "grammar_vi": "Konzessiv: wenngleich, so … auch, mag … auch, gleichwohl",
+     "file": "c2/u06.json"
+    },
+    {
+     "id": "de-c2-u07",
+     "order": 7,
+     "title": "Geschichte & Erinnerung",
+     "title_vi": "Lịch sử & ký ức",
+     "grammar_vi": "Futur II: phỏng đoán về quá khứ, việc sẽ hoàn tất",
+     "file": "c2/u07.json"
+    },
+    {
+     "id": "de-c2-u08",
+     "order": 8,
+     "title": "Versäumnisse & Kritik",
+     "title_vi": "Thiếu sót & phê bình",
+     "grammar_vi": "Doppelter Infinitiv: hätte … tun müssen, hätte … werden müssen",
+     "file": "c2/u08.json"
+    },
+    {
+     "id": "de-c2-u09",
+     "order": 9,
+     "title": "Leserbrief & Stellungnahme",
+     "title_vi": "Thư bạn đọc & bày tỏ quan điểm",
+     "grammar_vi": "Leserbrief: was … betrifft, umso …, als, es ist … zu verdanken",
+     "file": "c2/u09.json"
+    }
+   ],
+   "levelTest": "c2/level-test.json"
   }
  ]
 }
