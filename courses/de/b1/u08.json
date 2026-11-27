@@ -27,8 +27,11 @@
    ],
    "rule": "ung",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v02",
@@ -46,8 +49,11 @@
    ],
    "rule": "e",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v03",
@@ -64,8 +70,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v04",
@@ -83,8 +92,11 @@
    ],
    "rule": "in",
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v05",
@@ -101,8 +113,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v06",
@@ -119,8 +134,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v07",
@@ -137,8 +155,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v08",
@@ -155,8 +176,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v09",
@@ -176,8 +200,11 @@
     "verstehe"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v10",
@@ -196,8 +223,11 @@
     "vertraue"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v11",
@@ -214,8 +244,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v12",
@@ -229,8 +262,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v13",
@@ -244,8 +280,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v14",
@@ -259,8 +298,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v15",
@@ -274,8 +316,11 @@
     }
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   },
   {
    "id": "de-b1-u08-v16",
@@ -292,8 +337,11 @@
     "treuer"
    ],
    "cognate_group": null,
-   "refs": [],
-   "status": "needs_check"
+   "refs": [
+    "DWDS",
+    "de.wiktionary"
+   ],
+   "status": "verified"
   }
  ],
  "can_do": [

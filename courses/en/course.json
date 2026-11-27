@@ -337,21 +337,24 @@
      "order": 12,
      "title": "Booking emails",
      "title_vi": "Email đặt tour",
-     "grammar_vi": "Email trang trọng"
+     "grammar_vi": "Email trang trọng",
+     "file": "b1/u12.json"
     },
     {
      "id": "en-b1-u13",
      "order": 13,
      "title": "Before that…",
      "title_vi": "Trước đó…",
-     "grammar_vi": "Past perfect"
+     "grammar_vi": "Past perfect",
+     "file": "b1/u13.json"
     },
     {
      "id": "en-b1-u14",
      "order": 14,
      "title": "Tour talk",
      "title_vi": "Thuyết minh",
-     "grammar_vi": "Nêu ý kiến"
+     "grammar_vi": "Nêu ý kiến",
+     "file": "b1/u14.json"
     }
    ]
   },

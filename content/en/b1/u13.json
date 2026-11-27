@@ -1,0 +1,160 @@
+{
+ "id": "en-b1-u13", "level": "B1", "order": 13,
+ "title": "Before that…", "title_vi": "Trước đó…",
+ "can_do": ["I can tell a story using the past simple, past continuous and past perfect.", "I can show which event happened first with the past perfect.", "I can use linking words to make a story clear: by the time, afterwards, eventually."],
+ "can_do_vi": ["Tôi kể được một câu chuyện với quá khứ đơn, quá khứ tiếp diễn và quá khứ hoàn thành.", "Tôi dùng quá khứ hoàn thành để cho biết việc nào xảy ra trước.", "Tôi dùng từ nối để câu chuyện rõ ràng: by the time, afterwards, eventually."],
+ "vocab": [
+  {"verb": "realize", "s3": "realizes", "past": "realized", "vi": "nhận ra", "ex": "When I got to the airport, I realized I had left my passport at home.", "exvi": "Đến sân bay tôi mới nhận ra mình để quên hộ chiếu ở nhà."},
+  {"verb": "land", "s3": "lands", "past": "landed", "vi": "hạ cánh", "ex": "The plane had already landed when we arrived.", "exvi": "Máy bay đã hạ cánh khi chúng tôi đến."},
+  {"verb": "board", "s3": "boards", "past": "boarded", "vi": "lên (máy bay, tàu)", "ex": "By the time I got to the gate, everyone had boarded.", "exvi": "Lúc tôi đến cửa ra máy bay, mọi người đã lên hết."},
+  {"verb": "spill", "s3": "spills", "past": "spilled", "vi": "làm đổ (chất lỏng)", "ex": "I spilled coffee on my shirt.", "exvi": "Tôi làm đổ cà phê lên áo."},
+  {"verb": "lock", "s3": "locks", "past": "locked", "vi": "khóa", "ex": "I realized I hadn't locked the door.", "exvi": "Tôi nhận ra mình chưa khóa cửa.", "forms": ["locked"]},
+  {"noun": "gate", "art": "a", "pl": "gates", "ps": "s", "vi": "cửa (ra máy bay), cổng", "ex": "The flight to Da Nang leaves from Gate 12.", "exvi": "Chuyến bay đi Đà Nẵng ở cửa 12."},
+  {"noun": "boarding pass", "art": "a", "pl": "boarding passes", "ps": "iz", "vi": "thẻ lên máy bay", "ex": "Please show your boarding pass.", "exvi": "Vui lòng xuất trình thẻ lên máy bay."},
+  {"noun": "terminal", "art": "a", "pl": "terminals", "ps": "z", "vi": "nhà ga (sân bay)", "ex": "International flights leave from Terminal 2.", "exvi": "Chuyến bay quốc tế đi từ nhà ga 2."},
+  {"noun": "pilot", "art": "a", "pl": "pilots", "ps": "s", "vi": "phi công", "ex": "The pilot announced that we were landing.", "exvi": "Phi công thông báo chúng ta sắp hạ cánh."},
+  {"noun": "stranger", "art": "a", "pl": "strangers", "ps": "z", "vi": "người lạ", "ex": "A kind stranger helped me find my bag.", "exvi": "Một người lạ tốt bụng giúp tôi tìm túi."},
+  {"word": "by the time", "pos": "phrase", "vi": "vào lúc mà, trước khi", "ex": "By the time we arrived, the show had started.", "exvi": "Lúc chúng tôi đến, buổi diễn đã bắt đầu."},
+  {"word": "earlier", "pos": "adv", "vi": "trước đó, sớm hơn", "ex": "I had called the hotel earlier that day.", "exvi": "Trước đó trong ngày tôi đã gọi khách sạn."},
+  {"word": "afterwards", "pos": "adv", "vi": "sau đó", "ex": "We had dinner, and afterwards we walked by the river.", "exvi": "Chúng tôi ăn tối, sau đó đi dạo bờ sông."},
+  {"word": "eventually", "pos": "adv", "vi": "cuối cùng (sau một thời gian)", "ex": "Eventually, we found a taxi.", "exvi": "Cuối cùng chúng tôi cũng tìm được taxi."},
+  {"word": "luckily", "pos": "adv", "vi": "may mắn là", "ex": "Luckily, someone had found my wallet.", "exvi": "May là có người đã nhặt được ví của tôi."},
+  {"word": "unfortunately", "pos": "adv", "vi": "không may là", "ex": "Unfortunately, the last bus had already left.", "exvi": "Không may là chuyến xe cuối đã đi rồi."}
+ ],
+ "grammar": {
+  "id": "en-g-past-perfect",
+  "title": "Past perfect and narrative tenses",
+  "title_vi": "Quá khứ hoàn thành và các thì kể chuyện",
+  "explain": [
+   "Past perfect: had + past participle. Use it for an action that happened BEFORE another past action: When I got to the station, the train had left. (First the train left, then I arrived.)",
+   "Compare: When I got to the station, the train left. (I arrived, then the train left.)",
+   "Narrative tenses work together: past continuous for the background (It was raining), past simple for the main events (I ran to the station), past perfect for earlier events (I had forgotten my umbrella).",
+   "by the time + past simple, past perfect: By the time we arrived, the show had started.",
+   "We often use already, just and never with the past perfect: She had never seen snow before that trip."
+  ],
+  "explain_vi": [
+   "Quá khứ hoàn thành: had + V3. Dùng cho việc xảy ra TRƯỚC một việc khác trong quá khứ: When I got to the station, the train had left (tàu đi trước, tôi đến sau).",
+   "So sánh: When I got to the station, the train left (tôi đến rồi tàu mới chạy).",
+   "Các thì phối hợp khi kể chuyện: quá khứ tiếp diễn cho bối cảnh, quá khứ đơn cho sự việc chính, quá khứ hoàn thành cho việc xảy ra trước đó.",
+   "by the time + quá khứ đơn, quá khứ hoàn thành: By the time we arrived, the show had started.",
+   "Hay đi với already, just, never: She had never seen snow before that trip."
+  ],
+  "table": {
+   "head": ["tense", "use in a story", "example"],
+   "rows": [
+    ["past continuous", "background", "It was raining heavily."], ["past simple", "main events", "I ran to the station."],
+    ["past perfect", "earlier event", "I had forgotten my umbrella."], ["by the time", "two events", "By the time I arrived, the train had left."]
+   ]
+  },
+  "compare_vi": "Tiếng Việt chỉ dùng \"đã … rồi\", \"trước đó\" để cho biết việc nào xảy ra trước. Tiếng Anh dùng had + V3. Lỗi hay gặp: dùng quá khứ đơn cho cả hai việc làm sai nghĩa (\"When I arrived, the train left\" = tàu chạy sau khi tôi đến), và dùng V2 sau had (\"had went\").",
+  "correct": ["When I got to the station, the train had already left.", "By the time we arrived, the show had started.", "I realized I had left my passport at home.", "She had never seen snow before that trip."],
+  "wrong": [
+   {"text": "When I arrived, the train already left.", "fix": "When I arrived, the train had already left.", "why_vi": "Việc xảy ra trước → had left."},
+   {"text": "I realized I have forgotten my key.", "fix": "I realized I had forgotten my key.", "why_vi": "Trong câu kể quá khứ → had forgotten."},
+   {"text": "By the time we got there, the shop closed.", "fix": "By the time we got there, the shop had closed.", "why_vi": "by the time + past perfect."},
+   {"text": "She had went home.", "fix": "She had gone home.", "why_vi": "had + V3: gone."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Kể chuyện lỡ chuyến bay",
+  "lines": [
+   {"speaker": "Minh", "text": "Last month I nearly missed my flight to Bangkok.", "vi": "Tháng trước tôi suýt lỡ chuyến bay đi Bangkok."},
+   {"speaker": "Minh", "text": "It was raining heavily, and the traffic was terrible. By the time I got to the airport, check-in had closed.", "vi": "Trời mưa to và kẹt xe kinh khủng. Lúc tôi đến sân bay thì quầy làm thủ tục đã đóng."},
+   {"speaker": "Friend", "text": "Oh no! What did you do?", "vi": "Ôi! Rồi cậu làm gì?"},
+   {"speaker": "Minh", "text": "Luckily, I had checked in online the night before, so I ran to the gate.", "vi": "May mà tối hôm trước tôi đã làm thủ tục trực tuyến, nên tôi chạy thẳng ra cửa."},
+   {"speaker": "Minh", "text": "Most passengers had already boarded, but eventually I got on the plane. I was the last one!", "vi": "Phần lớn hành khách đã lên máy bay, nhưng cuối cùng tôi cũng lên được. Tôi là người cuối cùng!"}
+  ],
+  "questions": [
+   {"q_vi": "What was the weather like?", "options": ["It was raining heavily.", "It was sunny.", "It was snowing."], "answer": 0},
+   {"q_vi": "What had happened when Minh got to the airport?", "options": ["Check-in had closed.", "The plane had landed.", "The flight had been canceled."], "answer": 0},
+   {"q_vi": "Why could he still go to the gate?", "options": ["He had checked in online.", "He had a friend at the airport.", "The pilot waited for him."], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Một ngày đáng nhớ",
+  "text": "It was my first day as a tour guide. I had prepared everything carefully the night before, or so I thought. I was waiting for the group in the hotel lobby when I realized that I had left the tickets for the boat trip at the office. Unfortunately, the office was thirty minutes away. I called my colleague, who luckily had not left yet. She took a motorbike taxi and brought the tickets just in time. Afterwards, the guests said they had enjoyed the trip very much. They never knew how close I had been to disaster!",
+  "vi": "Đó là ngày đầu tiên tôi làm hướng dẫn viên. Tối hôm trước tôi đã chuẩn bị mọi thứ cẩn thận, ít nhất là tôi nghĩ vậy. Tôi đang chờ đoàn ở sảnh khách sạn thì nhận ra mình để quên vé đi thuyền ở văn phòng. Không may văn phòng cách đó ba mươi phút. Tôi gọi đồng nghiệp, may là cô ấy chưa về. Cô ấy đi xe ôm mang vé đến vừa kịp. Sau đó khách nói họ rất thích chuyến đi. Họ không bao giờ biết tôi đã suýt gặp thảm họa thế nào!",
+  "questions": [
+   {"q_vi": "What had the writer left at the office?", "options": ["the tickets for the boat trip", "her phone", "her passport"], "answer": 0},
+   {"q_vi": "Where was she when she realized it?", "options": ["in the hotel lobby", "on the boat", "at home"], "answer": 0},
+   {"q_vi": "How did her colleague bring the tickets?", "options": ["by motorbike taxi", "by bus", "on foot"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "When I got to the station, the train had already left.", "vi": "Khi tôi đến ga, tàu đã chạy mất."},
+  {"text": "By the time we arrived, the show had started.", "vi": "Lúc chúng tôi đến, buổi diễn đã bắt đầu."},
+  {"text": "I realized I had left my passport at home.", "vi": "Tôi nhận ra mình để quên hộ chiếu ở nhà."},
+  {"text": "Luckily, someone had found my wallet.", "vi": "May là có người đã nhặt được ví của tôi."},
+  {"text": "Eventually, we found a taxi.", "vi": "Cuối cùng chúng tôi cũng tìm được taxi."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "The train had already left.", "vi": "Tàu đã chạy mất rồi."},
+   {"answer": "I realized I had forgotten my key.", "vi": "Tôi nhận ra mình quên chìa khóa."},
+   {"answer": "By the time we arrived, the shop had closed.", "vi": "Lúc chúng tôi đến, cửa hàng đã đóng."},
+   {"answer": "She had never seen snow before.", "vi": "Trước đó cô ấy chưa bao giờ thấy tuyết."},
+   {"answer": "Afterwards, we went for a walk.", "vi": "Sau đó chúng tôi đi dạo."}
+  ],
+  "gap": [
+   {"text": "When we got there, the movie ___ already started.", "vi": "Khi chúng tôi đến, phim đã bắt đầu.", "options": ["had", "has", "was"], "answer": "had", "hint_vi": "việc trước → had + V3"},
+   {"text": "I realized I ___ my phone in the taxi.", "vi": "Tôi nhận ra mình để quên điện thoại trên taxi.", "options": ["had left", "have left", "leave"], "answer": "had left", "hint_vi": "past perfect"},
+   {"text": "By the time I arrived, everyone ___.", "vi": "Lúc tôi đến, mọi người đã đi hết.", "options": ["had gone", "went", "has gone"], "answer": "had gone", "hint_vi": "by the time → past perfect"},
+   {"text": "It ___ raining when we left the hotel.", "vi": "Trời đang mưa khi chúng tôi rời khách sạn.", "options": ["was", "had", "has"], "answer": "was", "hint_vi": "bối cảnh → past continuous"},
+   {"text": "She had ___ been to Vietnam before.", "vi": "Trước đó cô ấy chưa từng đến Việt Nam.", "options": ["never", "ever", "yet"], "answer": "never", "hint_vi": "had never + V3"},
+   {"text": "___, the last bus had already left.", "vi": "Không may, chuyến xe cuối đã đi rồi.", "options": ["Unfortunately", "Luckily", "Afterwards"], "answer": "Unfortunately", "hint_vi": "không may"}
+  ],
+  "dictation": [
+   {"text": "The train had already left.", "vi": "Tàu đã chạy rồi."},
+   {"text": "Luckily, I had my umbrella.", "vi": "May là tôi có ô."},
+   {"text": "Eventually, we got home.", "vi": "Cuối cùng chúng tôi về đến nhà."}
+  ],
+  "dialogue": {
+   "title_vi": "Kể lại sự cố cho quản lý", "scene_vi": "Quản lý hỏi vì sao đoàn đến bảo tàng muộn.",
+   "turns": [
+    {"speaker": "Manager", "text": "Why was the group late for the museum?", "vi": "Sao đoàn đến bảo tàng muộn?"},
+    {"choose": [
+     {"text": "When we got to the bus, we realized that one guest had left his bag in the restaurant.", "ok": true, "why_vi": "Việc trước (để quên túi) → had left."},
+     {"text": "When we got to the bus, we realized one guest has left his bag.", "ok": false, "why_vi": "Kể quá khứ → had left."}
+    ]},
+    {"speaker": "Manager", "text": "Did you find it?", "vi": "Có tìm thấy không?"},
+    {"choose": [
+     {"text": "Yes. Luckily, the waiter had kept it for us.", "ok": true, "why_vi": "had kept: việc xảy ra trước lúc họ quay lại."},
+     {"text": "Yes. Luckily, the waiter had keep it.", "ok": false, "why_vi": "had + V3: kept."}
+    ]},
+    {"speaker": "Manager", "text": "And the museum?", "vi": "Thế còn bảo tàng?"},
+    {"choose": [
+     {"text": "By the time we arrived, the guided tour had started, so we joined the next one.", "ok": true, "why_vi": "by the time + past perfect."},
+     {"text": "By the time we arrived, the guided tour started already.", "ok": false, "why_vi": "by the time → had started."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["She", "had", "went", "home."], "wrong": 2, "fix": "gone", "why_vi": "had + V3: gone."},
+   {"words": ["I", "realized", "I", "have", "forgotten", "my", "key."], "wrong": 3, "fix": "had", "why_vi": "Kể quá khứ → had."},
+   {"words": ["By", "the", "time", "we", "arrived,", "the", "shop", "has", "closed."], "wrong": 7, "fix": "had", "why_vi": "by the time → had closed."},
+   {"words": ["It", "rained", "heavily", "while", "we", "were", "driving,", "and", "luckly", "we", "had", "an", "umbrella."], "wrong": 8, "fix": "luckily", "why_vi": "Chính tả: luckily."}
+  ],
+  "aanthe": [
+   {"word": "early flight", "answer": "an", "why_vi": "/ɜ/ là nguyên âm"},
+   {"word": "gate", "answer": "a", "why_vi": "/g/ là phụ âm"},
+   {"word": "unfortunate event", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"},
+   {"word": "boarding pass", "answer": "a", "why_vi": "/b/ là phụ âm"},
+   {"word": "hour later", "answer": "an", "why_vi": "h câm"},
+   {"word": "unexpected delay", "answer": "an", "why_vi": "/ʌ/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "When I arrived, she ___ already gone.", "options": ["had", "has", "was"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "By the time the police came, the thief ___.", "options": ["had escaped", "escaped", "has escaped"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I ___ my homework when my friend called.", "options": ["was doing", "had doing", "do"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "He told me he ___ never ___ pho before.", "options": ["had … eaten", "has … eaten", "had … ate"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Chọn câu có nghĩa \"tàu chạy TRƯỚC khi tôi đến\":", "options": ["When I arrived, the train had left.", "When I arrived, the train left."], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"realize\" nghĩa là gì?", "options": ["nhận ra", "nhớ", "hạ cánh"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"eventually\" nghĩa là gì?", "options": ["cuối cùng", "may mắn là", "trước đó"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"thẻ lên máy bay\"", "answer": ["boarding pass", "a boarding pass"]},
+  {"type": "type", "skill": "grammar", "q_vi": "Past perfect của \"leave\" (I): I ___ left", "answer": ["had"]},
+  {"type": "listen", "skill": "listening", "audio": "By the time I got to the airport, check-in had closed.", "q_vi": "Khi Minh đến sân bay thì sao?", "options": ["quầy thủ tục đã đóng", "máy bay đã cất cánh", "chuyến bay bị hủy"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Luckily, I had checked in online the night before.", "q_vi": "Minh đã làm gì tối hôm trước?", "options": ["làm thủ tục trực tuyến", "đến sân bay", "gọi taxi"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "I realized that I had left the tickets for the boat trip at the office.", "q_vi": "Where had she left the tickets?", "options": ["at the office", "at the hotel"], "answer": 0}
+ ]}
+}

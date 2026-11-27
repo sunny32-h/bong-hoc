@@ -1,0 +1,161 @@
+{
+ "id": "en-b1-u14", "level": "B1", "order": 14,
+ "title": "Tour talk", "title_vi": "Thuyết minh",
+ "can_do": ["I can give and explain my opinion on familiar topics.", "I can talk about advantages and disadvantages and give examples.", "I can give a short, organized talk to a group of tourists."],
+ "can_do_vi": ["Tôi nêu và giải thích được ý kiến về chủ đề quen thuộc.", "Tôi nói được ưu, nhược điểm và đưa ví dụ.", "Tôi trình bày được một bài nói ngắn, có bố cục cho đoàn khách."],
+ "vocab": [
+  {"noun": "point", "art": "a", "pl": "points", "ps": "s", "vi": "ý, điểm", "ex": "That's a good point.", "exvi": "Đó là một ý hay."},
+  {"noun": "advantage", "art": "an", "pl": "advantages", "ps": "iz", "vi": "ưu điểm", "ex": "One advantage of the train is the view.", "exvi": "Một ưu điểm của tàu là cảnh đẹp."},
+  {"noun": "disadvantage", "art": "a", "pl": "disadvantages", "ps": "iz", "vi": "nhược điểm", "ex": "The main disadvantage is the long journey.", "exvi": "Nhược điểm chính là hành trình dài."},
+  {"noun": "example", "art": "an", "pl": "examples", "ps": "z", "vi": "ví dụ", "ex": "Hoi An is a good example of a historic town.", "exvi": "Hội An là ví dụ tốt về một đô thị cổ."},
+  {"noun": "tourism", "nopl": true, "vi": "ngành du lịch", "ex": "Tourism brings jobs to many villages.", "exvi": "Du lịch mang việc làm đến nhiều làng."},
+  {"noun": "environment", "nopl": true, "vi": "môi trường", "ex": "Too many boats can damage the environment.", "exvi": "Quá nhiều tàu có thể làm hại môi trường."},
+  {"noun": "crowd", "art": "a", "pl": "crowds", "ps": "z", "vi": "đám đông", "ex": "If you come early, you'll avoid the crowds.", "exvi": "Nếu đến sớm, bạn sẽ tránh được đám đông."},
+  {"noun": "impact", "art": "an", "pl": "impacts", "ps": "s", "vi": "tác động", "ex": "Tourism has a big impact on local life.", "exvi": "Du lịch có tác động lớn đến đời sống địa phương."},
+  {"verb": "argue", "s3": "argues", "past": "argued", "vi": "cho rằng, lập luận; cãi nhau", "ex": "Some people argue that tourism is bad for culture.", "exvi": "Một số người cho rằng du lịch có hại cho văn hóa."},
+  {"verb": "believe", "s3": "believes", "past": "believed", "vi": "tin, cho là", "ex": "I believe we should protect the old houses.", "exvi": "Tôi tin rằng chúng ta nên bảo vệ những ngôi nhà cổ."},
+  {"verb": "disagree", "s3": "disagrees", "past": "disagreed", "vi": "không đồng ý", "ex": "I'm afraid I disagree with you.", "exvi": "Tôi e là tôi không đồng ý với bạn."},
+  {"verb": "benefit", "s3": "benefits", "past": "benefited", "vi": "có lợi, hưởng lợi", "ex": "Local families benefit from homestays.", "exvi": "Các gia đình địa phương hưởng lợi từ homestay.", "tip": "Mỹ thường viết benefited; Anh có thể viết benefitted."},
+  {"word": "personally", "pos": "adv", "vi": "riêng tôi thì", "ex": "Personally, I prefer the countryside.", "exvi": "Riêng tôi thì thích vùng quê hơn."},
+  {"word": "however", "pos": "adv", "vi": "tuy nhiên", "ex": "The beach is beautiful. However, it's very crowded.", "exvi": "Bãi biển đẹp. Tuy nhiên rất đông."},
+  {"word": "therefore", "pos": "adv", "vi": "vì vậy", "ex": "The road is dangerous. Therefore, we'll take the bus.", "exvi": "Đường nguy hiểm. Vì vậy chúng ta đi xe buýt."},
+  {"word": "sustainable", "pos": "adj", "vi": "bền vững", "ex": "We should support sustainable tourism.", "exvi": "Chúng ta nên ủng hộ du lịch bền vững."}
+ ],
+ "grammar": {
+  "id": "en-g-opinions",
+  "title": "Giving opinions and organizing a talk",
+  "title_vi": "Nêu ý kiến và tổ chức bài nói",
+  "explain": [
+   "Giving opinions: I think / I believe (that) … · In my opinion, … · Personally, … · It seems to me that …",
+   "Agreeing: I agree with you. · That's a good point. · Exactly! — Disagreeing politely: I'm not sure I agree. · I see your point, but … · I'm afraid I disagree.",
+   "Advantages and disadvantages: One advantage of … is (that) … · The main disadvantage is … · On the one hand, … On the other hand, …",
+   "Linking ideas: however (contrast), therefore (result), for example / for instance (examples), also / in addition (more ideas).",
+   "Organizing a talk: First of all, … · Then / Next, … · Finally, … · To sum up, … · Thank you for listening. Are there any questions?"
+  ],
+  "explain_vi": [
+   "Nêu ý kiến: I think / I believe … · In my opinion, … · Personally, …",
+   "Đồng ý: I agree with you. · That's a good point. — Phản đối lịch sự: I'm not sure I agree. · I see your point, but … · I'm afraid I disagree.",
+   "Ưu nhược điểm: One advantage of … is … · The main disadvantage is … · On the one hand … On the other hand …",
+   "Nối ý: however (tương phản), therefore (kết quả), for example (ví dụ), in addition (thêm ý).",
+   "Bố cục bài nói: First of all … · Then … · Finally … · To sum up … · Thank you for listening."
+  ],
+  "table": {
+   "head": ["function", "phrases"],
+   "rows": [
+    ["opinion", "In my opinion, … / Personally, … / I believe …"], ["agree", "I agree. / That's a good point."],
+    ["disagree", "I see your point, but … / I'm afraid I disagree."], ["contrast", "However, … / On the other hand, …"],
+    ["result", "Therefore, … / So …"], ["organize", "First of all … Then … Finally … To sum up …"]
+   ]
+  },
+  "compare_vi": "Tiếng Việt: \"theo tôi\", \"tuy nhiên\", \"vì vậy\", \"tóm lại\" — tiếng Anh cũng có đủ, chỉ cần dùng đúng. Lỗi hay gặp: \"According to me\" (không tự nhiên — dùng In my opinion), \"I am agree\" (đúng: I agree), và dùng however như but giữa câu không có dấu chấm/chấm phẩy.",
+  "correct": ["In my opinion, tourism is good for Vietnam.", "I see your point, but I'm afraid I disagree.", "The beach is beautiful. However, it's very crowded.", "To sum up, we should support sustainable tourism."],
+  "wrong": [
+   {"text": "I am agree with you.", "fix": "I agree with you.", "why_vi": "agree là động từ: không có am."},
+   {"text": "According to me, it's too expensive.", "fix": "In my opinion, it's too expensive.", "why_vi": "Nêu ý kiến của mình: In my opinion."},
+   {"text": "One advantage of the train are the views.", "fix": "One advantage of the train is the views.", "why_vi": "Chủ ngữ là one advantage → is."},
+   {"text": "It's cheap, however it's slow.", "fix": "It's cheap. However, it's slow.", "why_vi": "however: tách câu hoặc dùng dấu chấm phẩy."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Thảo luận: có nên giới hạn khách ở Hội An?",
+  "lines": [
+   {"speaker": "Host", "text": "Should the number of tourists in Hoi An be limited?", "vi": "Có nên giới hạn số khách ở Hội An không?"},
+   {"speaker": "Mai", "text": "In my opinion, yes. The old town gets very crowded in the evening, and that has an impact on local life.", "vi": "Theo tôi là có. Phố cổ rất đông vào buổi tối, và điều đó tác động đến đời sống người dân."},
+   {"speaker": "Tom", "text": "I see your point, but many families benefit from tourism. Without visitors, they'd lose their income.", "vi": "Tôi hiểu ý chị, nhưng nhiều gia đình hưởng lợi từ du lịch. Không có khách, họ mất thu nhập."},
+   {"speaker": "Mai", "text": "That's a good point. However, if the town is ruined, tourists won't come anymore.", "vi": "Ý hay đấy. Tuy nhiên, nếu thị trấn bị hủy hoại thì khách cũng sẽ không đến nữa."},
+   {"speaker": "Tom", "text": "So maybe the answer is sustainable tourism, for example, spreading visitors across the whole day.", "vi": "Vậy có lẽ câu trả lời là du lịch bền vững, ví dụ dàn đều khách ra cả ngày."}
+  ],
+  "questions": [
+   {"q_vi": "What does Mai think?", "options": ["The number of tourists should be limited.", "There should be more tourists.", "Tourism doesn't matter."], "answer": 0},
+   {"q_vi": "What is Tom's main point?", "options": ["Many families benefit from tourism.", "Hoi An is boring.", "Tourists are too loud."], "answer": 0},
+   {"q_vi": "What solution do they suggest?", "options": ["sustainable tourism", "closing the town", "building more hotels"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Bài thuyết minh mẫu về chợ nổi",
+  "text": "Good morning, everyone. Today I'd like to tell you about the Cai Rang floating market. First of all, why do people sell on the river? In the past, the Mekong Delta had few roads, so boats were the easiest way to travel. Then, how do you know what a boat sells? Look at the tall pole on each boat: sellers hang their products on it, for example pineapples or sweet potatoes. One advantage of coming early is that you avoid the crowds and the heat. However, please be careful when you move between boats. To sum up, the market is a living part of local culture. Thank you for listening. Are there any questions?",
+  "vi": "Chào buổi sáng mọi người. Hôm nay tôi xin giới thiệu chợ nổi Cái Răng. Trước hết, vì sao người ta buôn bán trên sông? Ngày xưa đồng bằng sông Cửu Long ít đường bộ nên đi thuyền là tiện nhất. Tiếp theo, làm sao biết thuyền bán gì? Hãy nhìn cây sào cao trên mỗi thuyền: người bán treo hàng lên đó, ví dụ dứa hay khoai lang. Một ưu điểm của việc đến sớm là tránh được đông và nóng. Tuy nhiên, xin cẩn thận khi di chuyển giữa các thuyền. Tóm lại, chợ là một phần sống động của văn hóa địa phương. Cảm ơn mọi người đã lắng nghe. Có ai có câu hỏi không?",
+  "questions": [
+   {"q_vi": "Why did people sell on the river?", "options": ["There were few roads.", "It was cheaper.", "The river was clean."], "answer": 0},
+   {"q_vi": "How can you know what a boat sells?", "options": ["Look at the products on the tall pole.", "Ask the guide.", "Read a sign."], "answer": 0},
+   {"q_vi": "What is one advantage of coming early?", "options": ["You avoid the crowds and the heat.", "Prices are lower.", "The boats are bigger."], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "In my opinion, tourism is good for Vietnam.", "vi": "Theo tôi, du lịch tốt cho Việt Nam."},
+  {"text": "I see your point, but I'm afraid I disagree.", "vi": "Tôi hiểu ý bạn, nhưng tôi e là không đồng ý."},
+  {"text": "One advantage of the train is the view.", "vi": "Một ưu điểm của tàu là cảnh đẹp."},
+  {"text": "However, it can be very crowded.", "vi": "Tuy nhiên, có thể rất đông."},
+  {"text": "Thank you for listening. Are there any questions?", "vi": "Cảm ơn đã lắng nghe. Có ai có câu hỏi không?"}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "In my opinion, it's too expensive.", "vi": "Theo tôi, nó quá đắt."},
+   {"answer": "That's a good point.", "vi": "Đó là một ý hay."},
+   {"answer": "I'm afraid I disagree with you.", "vi": "Tôi e là không đồng ý với bạn."},
+   {"answer": "Local families benefit from tourism.", "vi": "Các gia đình địa phương hưởng lợi từ du lịch."},
+   {"answer": "To sum up, we should protect the town.", "vi": "Tóm lại, chúng ta nên bảo vệ thị trấn."}
+  ],
+  "gap": [
+   {"text": "In my ___, the train is better.", "vi": "Theo tôi, tàu tốt hơn.", "options": ["opinion", "think", "view of me"], "answer": "opinion", "hint_vi": "In my opinion"},
+   {"text": "I ___ with you.", "vi": "Tôi đồng ý với bạn.", "options": ["agree", "am agree", "agreeing"], "answer": "agree", "hint_vi": "agree là động từ"},
+   {"text": "It's beautiful. ___, it's crowded.", "vi": "Đẹp. Tuy nhiên, đông.", "options": ["However", "Therefore", "For example"], "answer": "However", "hint_vi": "tương phản → however"},
+   {"text": "It's raining. ___, the boat trip is canceled.", "vi": "Trời mưa. Vì vậy chuyến đi thuyền bị hủy.", "options": ["Therefore", "However", "Personally"], "answer": "Therefore", "hint_vi": "kết quả → therefore"},
+   {"text": "One ___ of the bus is the low price.", "vi": "Một ưu điểm của xe buýt là giá rẻ.", "options": ["advantage", "impact", "crowd"], "answer": "advantage", "hint_vi": "ưu điểm"},
+   {"text": "To ___ up, Hue is worth visiting.", "vi": "Tóm lại, Huế đáng để tham quan.", "options": ["sum", "end", "finish"], "answer": "sum", "hint_vi": "To sum up"}
+  ],
+  "dictation": [
+   {"text": "That's a good point.", "vi": "Ý hay đấy."},
+   {"text": "In my opinion, it's great.", "vi": "Theo tôi, nó tuyệt."},
+   {"text": "Thank you for listening.", "vi": "Cảm ơn đã lắng nghe."}
+  ],
+  "dialogue": {
+   "title_vi": "Khách hỏi ý kiến về du lịch Việt Nam", "scene_vi": "Trên thuyền, ông Taylor hỏi mày nghĩ gì về du lịch đại trà.",
+   "turns": [
+    {"speaker": "Mr. Taylor", "text": "Do you think there are too many tourists in Ha Long Bay?", "vi": "Cô có nghĩ có quá nhiều khách ở vịnh Hạ Long không?"},
+    {"choose": [
+     {"text": "Personally, I think it can be too crowded in summer.", "ok": true, "why_vi": "Nêu ý kiến tự nhiên."},
+     {"text": "According to me, it is too crowded.", "ok": false, "why_vi": "According to me không tự nhiên → In my opinion / Personally."}
+    ]},
+    {"speaker": "Mr. Taylor", "text": "But tourism helps the local economy, doesn't it?", "vi": "Nhưng du lịch giúp kinh tế địa phương mà, phải không?"},
+    {"choose": [
+     {"text": "That's a good point. Many families benefit from it. However, we need to protect the environment too.", "ok": true, "why_vi": "Công nhận ý, rồi nêu tương phản với However."},
+     {"text": "I am agree, but environment.", "ok": false, "why_vi": "I agree (không có am); câu thiếu ý."}
+    ]},
+    {"speaker": "Mr. Taylor", "text": "So what's the solution?", "vi": "Vậy giải pháp là gì?"},
+    {"choose": [
+     {"text": "In my opinion, sustainable tourism is the answer, for example, fewer boats and better waste control.", "ok": true, "why_vi": "Ý kiến + ví dụ cụ thể."},
+     {"text": "Solution is tourism sustainable.", "ok": false, "why_vi": "Sai trật tự từ và thiếu mạo từ."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "am", "agree", "with", "you."], "wrong": 1, "fix": "–", "why_vi": "Bỏ am (gõ –)."},
+   {"words": ["One", "advantage", "of", "the", "train", "are", "the", "views."], "wrong": 5, "fix": "is", "why_vi": "One advantage → is."},
+   {"words": ["To", "sum", "on,", "it's", "a", "great", "place."], "wrong": 2, "fix": "up,", "why_vi": "To sum up."},
+   {"words": ["Local", "families", "benefits", "from", "tourism."], "wrong": 2, "fix": "benefit", "why_vi": "families (số nhiều) → benefit."}
+  ],
+  "aanthe": [
+   {"word": "advantage", "answer": "an", "why_vi": "/ə/ là nguyên âm"},
+   {"word": "impact", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "example", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "disadvantage", "answer": "a", "why_vi": "/d/ là phụ âm"},
+   {"word": "huge crowd", "answer": "a", "why_vi": "/hj/ phụ âm"},
+   {"word": "honest opinion", "answer": "an", "why_vi": "h câm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Nêu ý kiến tự nhiên:", "options": ["In my opinion, …", "According to me, …", "I am think …"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Phản đối lịch sự:", "options": ["I see your point, but …", "You're wrong.", "No way."], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "It's cheap. ___, it's very slow.", "options": ["However", "Therefore", "For example"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "The road is closed. ___, we'll take the boat.", "options": ["Therefore", "However", "In my opinion"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Kết thúc bài nói:", "options": ["To sum up, …", "First of all, …", "For example, …"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"sustainable\" nghĩa là gì?", "options": ["bền vững", "đông đúc", "riêng tư"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"impact\" nghĩa là gì?", "options": ["tác động", "ưu điểm", "ví dụ"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"môi trường\"", "answer": ["environment", "the environment"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"nhược điểm\"", "answer": ["disadvantage", "a disadvantage"]},
+  {"type": "listen", "skill": "listening", "audio": "In my opinion, yes. The old town gets very crowded in the evening.", "q_vi": "Mai nói phố cổ thế nào vào buổi tối?", "options": ["rất đông", "vắng", "đóng cửa"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "Many families benefit from tourism.", "q_vi": "Ai hưởng lợi từ du lịch?", "options": ["nhiều gia đình", "chỉ khách sạn lớn", "không ai"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "In the past, the Mekong Delta had few roads, so boats were the easiest way to travel.", "q_vi": "Why were boats the easiest way to travel?", "options": ["There were few roads.", "Boats were cheap."], "answer": 0}
+ ]}
+}

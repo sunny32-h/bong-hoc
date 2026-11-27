@@ -1,0 +1,161 @@
+{
+ "id": "en-b1-u12", "level": "B1", "order": 12,
+ "title": "Booking emails", "title_vi": "Email đặt tour",
+ "can_do": ["I can write formal and informal emails about bookings.", "I can use polite phrases to ask, confirm, apologize and thank.", "I can organize an email clearly with paragraphs and linking words."],
+ "can_do_vi": ["Tôi viết được email trang trọng và thân mật về đặt chỗ.", "Tôi dùng câu lịch sự để hỏi, xác nhận, xin lỗi và cảm ơn.", "Tôi sắp xếp email rõ ràng thành đoạn, có từ nối."],
+ "vocab": [
+  {"noun": "inquiry", "art": "an", "pl": "inquiries", "ps": "z", "vi": "yêu cầu thông tin", "ex": "Thank you for your inquiry about our tours.", "exvi": "Cảm ơn quý khách đã hỏi thông tin về tour.", "tip": "Mỹ: inquiry; Anh hay viết enquiry."},
+  {"noun": "quote", "art": "a", "pl": "quotes", "ps": "s", "vi": "báo giá", "ex": "Could you send me a quote for four people?", "exvi": "Bạn gửi báo giá cho bốn người được không?"},
+  {"noun": "deposit", "art": "a", "pl": "deposits", "ps": "s", "vi": "tiền đặt cọc", "ex": "A deposit of thirty percent is required.", "exvi": "Cần đặt cọc ba mươi phần trăm."},
+  {"noun": "invoice", "art": "an", "pl": "invoices", "ps": "iz", "vi": "hóa đơn (thanh toán)", "ex": "Please find the invoice attached.", "exvi": "Hóa đơn được đính kèm."},
+  {"noun": "itinerary", "art": "an", "pl": "itineraries", "ps": "z", "vi": "lịch trình chi tiết", "ex": "I have attached the full itinerary.", "exvi": "Tôi đã đính kèm lịch trình đầy đủ."},
+  {"noun": "availability", "nopl": true, "vi": "tình trạng còn chỗ", "ex": "Could you check the availability for June?", "exvi": "Bạn kiểm tra còn chỗ tháng Sáu không giúp tôi?"},
+  {"noun": "attachment", "art": "an", "pl": "attachments", "ps": "s", "vi": "tệp đính kèm", "ex": "Please open the attachment for the details.", "exvi": "Vui lòng mở tệp đính kèm để xem chi tiết."},
+  {"verb": "attach", "s3": "attaches", "past": "attached", "vi": "đính kèm", "ex": "I've attached a copy of my passport.", "exvi": "Tôi đã đính kèm bản sao hộ chiếu."},
+  {"verb": "reserve", "s3": "reserves", "past": "reserved", "vi": "đặt trước, giữ chỗ", "ex": "We have reserved a table for you at seven.", "exvi": "Chúng tôi đã giữ bàn cho quý khách lúc bảy giờ."},
+  {"verb": "arrange", "s3": "arranges", "past": "arranged", "vi": "sắp xếp", "ex": "We can arrange an airport transfer for you.", "exvi": "Chúng tôi có thể sắp xếp xe đưa đón sân bay."},
+  {"verb": "appreciate", "s3": "appreciates", "past": "appreciated", "vi": "cảm kích, trân trọng", "ex": "I would appreciate a quick reply.", "exvi": "Tôi rất cảm kích nếu được trả lời sớm."},
+  {"verb": "hesitate", "s3": "hesitates", "past": "hesitated", "vi": "ngần ngại", "ex": "Please do not hesitate to contact me.", "exvi": "Xin đừng ngần ngại liên hệ với tôi."},
+  {"verb": "forward", "s3": "forwards", "past": "forwarded", "vi": "chuyển tiếp (email)", "ex": "I'll forward your email to my manager.", "exvi": "Tôi sẽ chuyển email của anh/chị cho quản lý."},
+  {"word": "grateful", "pos": "adj", "vi": "biết ơn", "ex": "I would be grateful if you could reply by Friday.", "exvi": "Tôi sẽ rất biết ơn nếu anh/chị trả lời trước thứ sáu."},
+  {"word": "sincerely", "pos": "adv", "vi": "trân trọng (kết thư)", "ex": "Sincerely, Lan Nguyen", "exvi": "Trân trọng, Nguyễn Lan", "tip": "Mỹ: Sincerely, / Sincerely yours,; Anh: Yours sincerely (biết tên) / Yours faithfully (không biết tên)."},
+  {"word": "further", "pos": "adj", "vi": "thêm (thông tin)", "ex": "If you need further information, please let me know.", "exvi": "Nếu cần thêm thông tin, xin cho tôi biết."}
+ ],
+ "grammar": {
+  "id": "en-g-formal-emails",
+  "title": "Formal and informal emails",
+  "title_vi": "Email trang trọng và thân mật",
+  "explain": [
+   "Formal greeting: Dear Mr. Brown, / Dear Ms. Lee, / Dear Sir or Madam, (if you don't know the name). Informal: Hi Tom, / Hello Mai,",
+   "Formal opening: Thank you for your email / inquiry. I am writing to confirm / ask about … Informal: Thanks for your message! Great to hear from you.",
+   "Polite requests: Could you please …? I would be grateful if you could … I would appreciate it if … Informal: Can you …?",
+   "Formal closing: Please do not hesitate to contact me. I look forward to hearing from you. Sincerely, / Best regards, Informal: See you soon! / Take care, / Best,",
+   "Formal emails use full forms (I am, I would) and avoid slang. Use paragraphs: reason for writing → details → request → closing."
+  ],
+  "explain_vi": [
+   "Chào trang trọng: Dear Mr. Brown, / Dear Ms. Lee, / Dear Sir or Madam, (không biết tên). Thân mật: Hi Tom,",
+   "Mở đầu trang trọng: Thank you for your email. I am writing to … Thân mật: Thanks for your message!",
+   "Nhờ lịch sự: Could you please …? I would be grateful if you could …",
+   "Kết trang trọng: Please do not hesitate to contact me. I look forward to hearing from you. Sincerely, / Best regards,",
+   "Email trang trọng viết đầy đủ (I am, I would), không dùng tiếng lóng. Chia đoạn: lý do viết → chi tiết → đề nghị → kết."
+  ],
+  "table": {
+   "head": ["", "formal", "informal"],
+   "rows": [
+    ["greeting", "Dear Ms. Lee,", "Hi Mai,"], ["opening", "Thank you for your inquiry.", "Thanks for your message!"],
+    ["request", "Could you please send …? / I would be grateful if …", "Can you send …?"], ["closing", "I look forward to hearing from you.", "See you soon!"],
+    ["sign-off", "Sincerely, / Best regards,", "Best, / Take care,"]
+   ]
+  },
+  "compare_vi": "Email tiếng Việt trang trọng thường dài, nhiều lời chào hỏi. Email tiếng Anh trang trọng ngắn gọn, đi thẳng vào việc nhưng vẫn lịch sự nhờ các mẫu câu cố định. Lỗi hay gặp: \"Dear Mr. Tom\" (với người nói tiếng Anh, Mr./Ms. đi với HỌ: Dear Mr. Brown), lẫn trang trọng và thân mật trong cùng một email, và kết \"Thanks and best regard\" (phải là regards).",
+  "correct": ["Dear Ms. Lee, thank you for your inquiry.", "I would be grateful if you could send me a quote.", "Please do not hesitate to contact me.", "I look forward to hearing from you. Best regards, Lan"],
+  "wrong": [
+   {"text": "Dear Ms. Lee, hey, how are you?", "fix": "Dear Ms. Lee, I hope you are well.", "why_vi": "Không trộn trang trọng và thân mật."},
+   {"text": "I look forward to hear from you.", "fix": "I look forward to hearing from you.", "why_vi": "look forward to + -ing."},
+   {"text": "Best regard,", "fix": "Best regards,", "why_vi": "regards (số nhiều)."},
+   {"text": "Please don't hesitate contact me.", "fix": "Please do not hesitate to contact me.", "why_vi": "hesitate + to + V."}
+  ]
+ },
+ "listening": {
+  "title_vi": "Đọc lại email trả lời khách",
+  "lines": [
+   {"speaker": "Manager", "text": "Lan, can you read me the email to Mr. Green before you send it?", "vi": "Lan, em đọc anh nghe email gửi ông Green trước khi gửi nhé?"},
+   {"speaker": "Lan", "text": "Sure. Dear Mr. Green, thank you for your inquiry about our Mekong Delta tour.", "vi": "Dạ. Kính gửi ông Green, cảm ơn ông đã hỏi về tour đồng bằng sông Cửu Long."},
+   {"speaker": "Lan", "text": "I am happy to confirm that we have availability on 14 March. I have attached the itinerary and a quote for two people.", "vi": "Tôi xin xác nhận chúng tôi còn chỗ ngày 14 tháng 3. Tôi đã đính kèm lịch trình và báo giá cho hai người."},
+   {"speaker": "Lan", "text": "A deposit of thirty percent is required to reserve your places. Please do not hesitate to contact me if you need further information.", "vi": "Cần đặt cọc ba mươi phần trăm để giữ chỗ. Xin đừng ngần ngại liên hệ nếu ông cần thêm thông tin."},
+   {"speaker": "Manager", "text": "Perfect. Send it!", "vi": "Hoàn hảo. Gửi đi!"}
+  ],
+  "questions": [
+   {"q_vi": "Which tour did Mr. Green ask about?", "options": ["the Mekong Delta tour", "the Ha Long tour", "the Hue tour"], "answer": 0},
+   {"q_vi": "What did Lan attach?", "options": ["the itinerary and a quote", "an invoice", "photos"], "answer": 0},
+   {"q_vi": "How much is the deposit?", "options": ["thirty percent", "ten percent", "fifty percent"], "answer": 0}
+  ]
+ },
+ "reading": {
+  "title_vi": "Hai email: trang trọng và thân mật",
+  "text": "Email 1 — Dear Ms. Walker, Thank you for choosing Lotus Travel. I am writing to confirm your booking for the Hue city tour on 10 April. Our guide will pick you up from your hotel at 8 a.m. Please find the invoice attached. I would be grateful if you could pay the deposit by 1 April. Best regards, Nguyen Lan.\n\nEmail 2 — Hi Sarah! Thanks for your message. It was great to show you around Hue last week! I've attached the photos from the boat trip. Can you send me the one from the pagoda? Hope to see you again soon. Take care, Lan",
+  "vi": "Email 1 — Kính gửi bà Walker, cảm ơn bà đã chọn Lotus Travel. Tôi viết để xác nhận đặt chỗ tour thành phố Huế ngày 10 tháng 4. Hướng dẫn viên sẽ đón bà ở khách sạn lúc 8 giờ sáng. Hóa đơn được đính kèm. Tôi rất biết ơn nếu bà thanh toán tiền cọc trước ngày 1 tháng 4. Trân trọng, Nguyễn Lan.\n\nEmail 2 — Chào Sarah! Cảm ơn tin nhắn của bạn. Tuần trước dẫn bạn đi Huế vui lắm! Mình đính kèm ảnh chuyến đi thuyền. Bạn gửi mình tấm ở chùa được không? Mong sớm gặp lại. Giữ gìn sức khỏe nhé, Lan",
+  "questions": [
+   {"q_vi": "When should Ms. Walker pay the deposit?", "options": ["by 1 April", "on 10 April", "today"], "answer": 0},
+   {"q_vi": "What did Lan attach in the second email?", "options": ["photos from the boat trip", "an invoice", "a map"], "answer": 0},
+   {"q_vi": "Which email is informal?", "options": ["Email 2", "Email 1", "both"], "answer": 0}
+  ]
+ },
+ "speaking": {"sentences": [
+  {"text": "Thank you for your inquiry about our tours.", "vi": "Cảm ơn quý khách đã hỏi về tour của chúng tôi."},
+  {"text": "I am writing to confirm your booking.", "vi": "Tôi viết để xác nhận đặt chỗ của quý khách."},
+  {"text": "I would be grateful if you could reply by Friday.", "vi": "Tôi sẽ rất biết ơn nếu quý khách trả lời trước thứ sáu."},
+  {"text": "Please do not hesitate to contact me.", "vi": "Xin đừng ngần ngại liên hệ với tôi."},
+  {"text": "I look forward to hearing from you.", "vi": "Tôi mong nhận được hồi âm."}
+ ]},
+ "practice": {
+  "build": [
+   {"answer": "Thank you for your inquiry.", "vi": "Cảm ơn quý khách đã hỏi thông tin."},
+   {"answer": "I have attached the itinerary.", "vi": "Tôi đã đính kèm lịch trình."},
+   {"answer": "Please do not hesitate to contact me.", "vi": "Xin đừng ngần ngại liên hệ."},
+   {"answer": "I look forward to hearing from you.", "vi": "Tôi mong nhận được hồi âm."},
+   {"answer": "We can arrange an airport transfer.", "vi": "Chúng tôi có thể sắp xếp xe đón sân bay."}
+  ],
+  "gap": [
+   {"text": "___ Mr. Brown,", "vi": "Kính gửi ông Brown,", "options": ["Dear", "Hi", "Hey"], "answer": "Dear", "hint_vi": "trang trọng → Dear"},
+   {"text": "I look forward to ___ from you.", "vi": "Tôi mong nhận được hồi âm.", "options": ["hearing", "hear", "heard"], "answer": "hearing", "hint_vi": "look forward to + -ing"},
+   {"text": "I would be ___ if you could help.", "vi": "Tôi sẽ rất biết ơn nếu anh/chị giúp.", "options": ["grateful", "thankful to", "glad of"], "answer": "grateful", "hint_vi": "I would be grateful if …"},
+   {"text": "Please do not hesitate ___ contact me.", "vi": "Xin đừng ngần ngại liên hệ với tôi.", "options": ["to", "for", "–"], "answer": "to", "hint_vi": "hesitate to + V"},
+   {"text": "I have ___ the invoice to this email.", "vi": "Tôi đã đính kèm hóa đơn vào email này.", "options": ["attached", "attach", "attaching"], "answer": "attached", "hint_vi": "have + V3"},
+   {"text": "Best ___,", "vi": "Trân trọng,", "options": ["regards", "regard", "regarding"], "answer": "regards", "hint_vi": "Best regards"}
+  ],
+  "dictation": [
+   {"text": "Thank you for your email.", "vi": "Cảm ơn email của quý khách."},
+   {"text": "Please find the invoice attached.", "vi": "Hóa đơn được đính kèm."},
+   {"text": "Best regards,", "vi": "Trân trọng,"}
+  ],
+  "dialogue": {
+   "title_vi": "Chọn câu cho email trả lời", "scene_vi": "Bà Walker hỏi về tour; mày chọn câu cho email trả lời.",
+   "turns": [
+    {"speaker": "Ms. Walker (email)", "text": "Hello, do you have a tour to Hoi An on 5 May for three people?", "vi": "Xin chào, ngày 5 tháng 5 có tour Hội An cho ba người không?"},
+    {"choose": [
+     {"text": "Dear Ms. Walker, thank you for your inquiry. I am happy to confirm that we have availability on 5 May.", "ok": true, "why_vi": "Mở đầu trang trọng, xác nhận rõ."},
+     {"text": "Hey Walker! Yep, we got space!", "ok": false, "why_vi": "Quá suồng sã cho email với khách."}
+    ]},
+    {"speaker": "Ms. Walker (email)", "text": "How much is it, and how do I pay?", "vi": "Giá bao nhiêu và thanh toán thế nào?"},
+    {"choose": [
+     {"text": "I have attached a quote. A deposit of thirty percent is required to reserve your places.", "ok": true, "why_vi": "Thông tin rõ ràng, trang trọng."},
+     {"text": "I attach quote. You must pay money now.", "ok": false, "why_vi": "Thiếu từ, giọng ra lệnh."}
+    ]},
+    {"speaker": "Ms. Walker (email)", "text": "Thank you!", "vi": "Cảm ơn!"},
+    {"choose": [
+     {"text": "Please do not hesitate to contact me if you have any questions. Best regards, Lan", "ok": true, "why_vi": "Kết trang trọng đúng mẫu."},
+     {"text": "Please don't hesitate contact me. Best regard, Lan", "ok": false, "why_vi": "hesitate to + V; Best regards."}
+    ]}
+   ]
+  },
+  "fix": [
+   {"words": ["I", "look", "forward", "to", "hear", "from", "you."], "wrong": 4, "fix": "hearing", "why_vi": "look forward to + -ing."},
+   {"words": ["Best", "regard,", "Lan"], "wrong": 1, "fix": "regards,", "why_vi": "Best regards."},
+   {"words": ["Please", "do", "not", "hesitate", "contacting", "me."], "wrong": 4, "fix": "to contact", "why_vi": "hesitate to + V."},
+   {"words": ["I", "have", "attach", "the", "invoice."], "wrong": 2, "fix": "attached", "why_vi": "have + V3."}
+  ],
+  "aanthe": [
+   {"word": "inquiry", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "invoice", "answer": "an", "why_vi": "/ɪ/ là nguyên âm"},
+   {"word": "itinerary", "answer": "an", "why_vi": "/aɪ/ là nguyên âm"},
+   {"word": "quote", "answer": "a", "why_vi": "/k/ là phụ âm"},
+   {"word": "deposit", "answer": "a", "why_vi": "/d/ là phụ âm"},
+   {"word": "attachment", "answer": "an", "why_vi": "/ə/ là nguyên âm"}
+  ]
+ },
+ "test": {"pass": 0.8, "items": [
+  {"type": "mc", "skill": "grammar", "q_vi": "Trang trọng, không biết tên người nhận:", "options": ["Dear Sir or Madam,", "Hi there,", "Hey,"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I look forward to ___ you.", "options": ["meeting", "meet", "met"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "I would be grateful if you ___ send me the details.", "options": ["could", "can to", "will"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Câu kết thân mật:", "options": ["See you soon!", "I look forward to hearing from you.", "Yours faithfully,"], "answer": 0},
+  {"type": "mc", "skill": "grammar", "q_vi": "Please do not hesitate ___ us.", "options": ["to contact", "contacting", "contact"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"itinerary\" nghĩa là gì?", "options": ["lịch trình chi tiết", "hóa đơn", "tiền đặt cọc"], "answer": 0},
+  {"type": "mc", "skill": "vocab", "q_vi": "\"deposit\" nghĩa là gì?", "options": ["tiền đặt cọc", "báo giá", "tệp đính kèm"], "answer": 0},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"đính kèm\" (động từ)", "answer": ["attach"]},
+  {"type": "type", "skill": "vocab", "q_vi": "Gõ tiếng Anh: \"báo giá\"", "answer": ["quote", "a quote"]},
+  {"type": "listen", "skill": "listening", "audio": "I am happy to confirm that we have availability on 14 March.", "q_vi": "Còn chỗ ngày nào?", "options": ["14 tháng 3", "4 tháng 3", "14 tháng 5"], "answer": 0},
+  {"type": "listen", "skill": "listening", "audio": "A deposit of thirty percent is required to reserve your places.", "q_vi": "Tiền cọc bao nhiêu?", "options": ["30%", "13%", "50%"], "answer": 0},
+  {"type": "mc", "skill": "reading", "passage": "Our guide will pick you up from your hotel at 8 a.m.", "q_vi": "When will the guide pick her up?", "options": ["at 8 a.m.", "at 10 a.m."], "answer": 0}
+ ]}
+}
