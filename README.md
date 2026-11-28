@@ -40,9 +40,9 @@ Giới hạn của cách này: địa chỉ `http://192.168…` không phải HT
 
 ## 2. Code trên GitHub
 
-Code đã ở repo **riêng tư** `sunny32-h/bong-hoc`. Mỗi giai đoạn, sau khi commit sẽ đẩy lên bằng `git push`.
+Code ở repo **công khai** `sunny32-h/bong-hoc` (chuyển sang công khai và bật GitHub Pages ngày 28/11/2026). App chạy tại **https://sunny32-h.github.io/bong-hoc/**. Mỗi lần `git push` lên nhánh `main`, GitHub tự cập nhật trang sau 1–2 phút.
 
-Lưu ý: theo tài liệu GitHub, tài khoản miễn phí chỉ bật được GitHub Pages cho repo **công khai**. Repo hiện đang riêng tư, nên muốn có địa chỉ để cài app lên điện thoại thì phải chuyển repo sang công khai (Settings → General → Danger Zone → Change visibility) hoặc dùng gói trả phí. App không chứa dữ liệu cá nhân: tiến độ học chỉ nằm trong trình duyệt trên máy mày. Phần dưới đây là các bước khi mày quyết định bật.
+App không chứa dữ liệu cá nhân: tiến độ học chỉ nằm trong trình duyệt trên máy mày. Các bước dưới đây ghi lại cách đã làm, để làm lại nếu cần.
 
 ### Đưa lên mạng bằng GitHub Pages
 
